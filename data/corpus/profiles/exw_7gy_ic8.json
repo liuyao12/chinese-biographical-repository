@@ -172,10 +172,71 @@
       "chapter_id": "c-sanguozhi-059-he",
       "source_id": "s-sanguozhi-059-he",
       "work_title": "三國志"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "晉書卷七十七·諸葛恢",
+      "paragraph_id": "c-jinshu-077-zhugehui:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "諸葛恢，字道明，琅邪陽都人也。祖誕，魏司空，為文帝所誅。父靚，奔吳，為大司馬。吳平，逃竄不出。武帝與靚有舊，靚姊又為琅邪王妃，帝知靚在姊間，因就見焉。靚逃於廁，帝又逼見之，謂曰：「不謂今日復得相見。」靚流涕曰：「不能漆身皮面，復睹聖顏！」詔以為侍中，固辭不拜，",
+      "paragraph_ids": [
+        "c-jinshu-077-zhugehui:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-zhugehui:p001:m0029"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-zhugehui:p001:m0029": "c-jinshu-077-zhugehui:p001"
+      },
+      "mention_id": "c-jinshu-077-zhugehui:p001:m0029",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-zhugehui:p001:m0029",
+          "mention_ids": [
+            "c-jinshu-077-zhugehui:p001:m0029"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·諸葛恢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·諸葛恢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
@@ -258,16 +319,87 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin077-zhuge-jing",
+      "subject_person_id": "diz_4yo_5k7",
+      "object_person_id": "exw_7gy_ic8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父靚，奔吳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-077",
+          "chapter_id": "c-jinshu-077-zhugehui",
+          "source_id": "s-jinshu-077-zhugehui-ws8750392",
+          "paragraph_id": "c-jinshu-077-zhugehui:p001",
+          "quote": "諸葛恢，字道明，琅邪陽都人也。祖誕，魏司空，為文帝所誅。父靚，奔吳，為大司馬。吳平，逃竄不出。武帝與靚有舊，靚姊又為琅邪王妃，帝知靚在姊間，因就見焉。靚逃於廁，帝又逼見之，謂曰：「不謂今日復得相見。」靚流涕曰：「不能漆身皮面，復睹聖顏！」詔以為侍中，固辭不拜，歸於鄉里，終身不向朝廷而坐。",
+          "subject_person_mention_id": "c-jinshu-077-zhugehui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-077-zhugehui:p001:m0029"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此段兼敘靚入吳及吳亡後事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "diz_4yo_5k7": "諸葛恢",
     "exw_7gy_ic8": "諸葛靚"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-077-zhugehui:kinship1-54",
+      "kind": "kinship",
+      "person_id": "exw_7gy_ic8",
+      "source_quote": "靚姊又為琅邪王妃",
+      "reading": "與晉武帝見靚之敘相接，依源文記稱位。",
+      "note": "與晉武帝見靚之敘相接，依源文記稱位。",
+      "paragraph_id": "c-jinshu-077-zhugehui:p001",
+      "start_codepoint": 54,
+      "end_codepoint": 62,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392"
+    }
+  ],
   "person_ids": [
     "exw_7gy_ic8"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin077-zhuge-jing",
+      "subject_person_id": "diz_4yo_5k7",
+      "object_person_id": "exw_7gy_ic8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父靚，奔吳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-077",
+          "chapter_id": "c-jinshu-077-zhugehui",
+          "source_id": "s-jinshu-077-zhugehui-ws8750392",
+          "paragraph_id": "c-jinshu-077-zhugehui:p001",
+          "quote": "諸葛恢，字道明，琅邪陽都人也。祖誕，魏司空，為文帝所誅。父靚，奔吳，為大司馬。吳平，逃竄不出。武帝與靚有舊，靚姊又為琅邪王妃，帝知靚在姊間，因就見焉。靚逃於廁，帝又逼見之，謂曰：「不謂今日復得相見。」靚流涕曰：「不能漆身皮面，復睹聖顏！」詔以為侍中，固辭不拜，歸於鄉里，終身不向朝廷而坐。",
+          "subject_person_mention_id": "c-jinshu-077-zhugehui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-077-zhugehui:p001:m0029"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此段兼敘靚入吳及吳亡後事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -6,7 +6,8 @@
   "identity_note": "何松，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "何松"
+    "何松",
+    "松"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-jinshu-066-liuhong",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
       "work_title": "晉書"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "晉書卷七十七·何充",
+      "paragraph_id": "c-jinshu-077-hechong:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "卒，時年五十五，贈司空，諡曰文穆。無子，弟子放嗣。卒，又無子，又以兄孫松嗣，位至驃騎諮議參軍。充弟准，見《外戚傳》。",
+      "paragraph_ids": [
+        "c-jinshu-077-hechong:p008"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-hechong:p008:m0039"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-hechong:p008:m0039": "c-jinshu-077-hechong:p008"
+      },
+      "mention_id": "c-jinshu-077-hechong:p008:m0039",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-hechong:p008:m0039",
+          "mention_ids": [
+            "c-jinshu-077-hechong:p008:m0039"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-hechong",
+      "source_id": "s-jinshu-077-hechong-ws8750392",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +110,32 @@
           "source-evidence/jin066-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-077-hechong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-hechong-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·何充",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·何充",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -82,6 +144,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-077-hechong:kinship8-35",
+      "kind": "kinship",
+      "person_id": "s75_tia_8eu",
+      "source_quote": "又以兄孫松嗣",
+      "reading": "何放卒無子後續嗣，按原文「兄孫」保留。",
+      "note": "何放卒無子後續嗣，按原文「兄孫」保留。",
+      "paragraph_id": "c-jinshu-077-hechong:p008",
+      "start_codepoint": 35,
+      "end_codepoint": 41,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-077-hechong",
+      "source_id": "s-jinshu-077-hechong-ws8750392"
+    }
+  ],
   "person_ids": [
     "s75_tia_8eu"
   ],
