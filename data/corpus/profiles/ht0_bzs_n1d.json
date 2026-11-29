@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "禪",
-    "劉禪"
+    "劉禪",
+    "安樂公"
   ],
   "titles": [],
   "addresses": [],
@@ -90,6 +91,50 @@
       "chapter_id": "c-sanguozhi-058-luxun",
       "source_id": "s-sanguozhi-058-luxun",
       "work_title": "三國志"
+    },
+    {
+      "number": 88,
+      "category": "",
+      "title": "晉書卷八十八·李密",
+      "paragraph_id": "c-jinshu-088-limi:p007",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，不虛然哉！」乃停召。後劉終，服闋，復以洗馬徵至洛。司空張華問之曰：「安樂公何如？」密曰：「可次齊桓。」華問其故，對曰：「齊桓得管仲而霸，用豎刁而蟲流。安樂公得諸葛亮而抗魏，任黃皓而喪國，是知成敗一也。」次問：「孔明言教何碎？」密曰：「昔舜、禹、皋陶相與語，故得簡雅；《大誥》",
+      "paragraph_ids": [
+        "c-jinshu-088-limi:p007"
+      ],
+      "mention_ids": [
+        "c-jinshu-088-limi:p007:m0045",
+        "c-jinshu-088-limi:p007:m0086"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-088-limi:p007:m0045": "c-jinshu-088-limi:p007",
+        "c-jinshu-088-limi:p007:m0086": "c-jinshu-088-limi:p007"
+      },
+      "mention_id": "c-jinshu-088-limi:p007:m0045",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-088-limi:p007:m0045",
+          "mention_ids": [
+            "c-jinshu-088-limi:p007:m0045"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-088-limi:p007:m0086",
+          "mention_ids": [
+            "c-jinshu-088-limi:p007:m0086"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-088",
+      "chapter_id": "c-jinshu-088-limi",
+      "source_id": "s-jinshu-088-limi-ws2837021",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -117,6 +162,32 @@
         "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
         "collation_witnesses": [
           "source-evidence/jin057-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-088-limi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-088",
+      "source_id": "s-jinshu-088-limi-ws2837021",
+      "source": {
+        "title": "晉書卷八十八·李密",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2837021",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2837021",
+        "revision_id": 2837021,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十八·李密",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin088-roll/ws2837021.wikitext",
+        "raw_file_sha256": "fab1b67679af144752e3f59bc39d913c31ef434bd810c899dc8faf2a3bb0107f",
+        "collation_witnesses": [
+          "source-evidence/jin088-roll/volume-reading.json"
         ]
       }
     },

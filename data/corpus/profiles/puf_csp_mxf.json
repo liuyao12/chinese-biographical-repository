@@ -6,7 +6,8 @@
   "identity_note": "《晉書》康獻褚皇后完整傳文人物；名、字與生母不由稱號推補，群體典故及待定人物另存。",
   "review": "ai_provisional",
   "names": [
-    "靖后"
+    "靖后",
+    "哀靖皇后"
   ],
   "titles": [],
   "addresses": [],
@@ -44,6 +45,41 @@
       "book_id": "b-jinshu-032",
       "chapter_id": "c-jinshu-032-chu-suanzi",
       "source_id": "s-jinshu-032-chu-suanzi",
+      "work_title": "晉書"
+    },
+    {
+      "number": 93,
+      "category": "",
+      "title": "晉書卷九十三·王濛",
+      "paragraph_id": "c-jinshu-093-wangmeng:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王濛，字仲祖，哀靖皇后父也。曾祖黯，歷位尚書。祖佑，北軍中候。父訥，新淦令。濛少時放縱不羈，不為鄉曲所齒，晚節始克己勵行，有風流美譽，虛己應物，恕而後行，莫不敬愛焉。事諸母甚謹，奉祿資產常推厚居薄，喜慍不形於色，不修小潔，",
+      "paragraph_ids": [
+        "c-jinshu-093-wangmeng:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-093-wangmeng:p001:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-093-wangmeng:p001:m0007": "c-jinshu-093-wangmeng:p001"
+      },
+      "mention_id": "c-jinshu-093-wangmeng:p001:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-093-wangmeng:p001:m0007",
+          "mention_ids": [
+            "c-jinshu-093-wangmeng:p001:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-093",
+      "chapter_id": "c-jinshu-093-wangmeng",
+      "source_id": "s-jinshu-093-wangmeng-ws1548000",
       "work_title": "晉書"
     }
   ],
@@ -163,10 +199,64 @@
           ]
         }
       }
+    },
+    {
+      "chapter_id": "c-jinshu-093-wangmeng",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-093",
+      "source_id": "s-jinshu-093-wangmeng-ws1548000",
+      "source": {
+        "title": "晉書卷九十三·王濛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1548000",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1548000",
+        "revision_id": 1548000,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十三·王濛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin093-roll/ws1548000.wikitext",
+        "raw_file_sha256": "8fc7f8b8a8a5a33a18c016006082a49f92e418f8fba965e1068b3e4e2016ff7e",
+        "collation_witnesses": [
+          "source-evidence/jin093-roll/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin093-wang-muzhi",
+      "subject_person_id": "puf_csp_mxf",
+      "object_person_id": "2pg_br4_mcl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "哀靖皇后父也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-093",
+          "chapter_id": "c-jinshu-093-wangmeng",
+          "source_id": "s-jinshu-093-wangmeng-ws1548000",
+          "paragraph_id": "c-jinshu-093-wangmeng:p001",
+          "quote": "王濛，字仲祖，哀靖皇后父也。曾祖黯，歷位尚書。祖佑，北軍中候。父訥，新淦令。濛少時放縱不羈，不為鄉曲所齒，晚節始克己勵行，有風流美譽，虛己應物，恕而後行，莫不敬愛焉。事諸母甚謹，奉祿資產常推厚居薄，喜慍不形於色，不修小潔，而以清約見稱。善隸書。美姿容，嘗覽鏡自照，稱其父字曰：「王文開生如此兒邪！」居貧，帽敗，自入市買之，嫗悅其貌，遺以新帽，時人以為達。與沛國劉惔齊名友善，惔常稱濛性至通，而自然有節，濛每云：「劉君知我，勝我自知。」時人以惔方荀奉倩，濛比袁曜卿，凡稱風流者，舉濛、惔為宗焉。",
+          "subject_person_mention_id": "c-jinshu-093-wangmeng:p001:m0007",
+          "object_person_mention_id": "c-jinshu-093-wangmeng:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本篇與卷三十二均明父女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "2pg_br4_mcl": "王濛",
     "puf_csp_mxf": "王穆之（晉哀靖皇后）"
   },
   "dates": [],
@@ -219,7 +309,34 @@
   "person_ids": [
     "puf_csp_mxf"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin093-wang-muzhi",
+      "subject_person_id": "puf_csp_mxf",
+      "object_person_id": "2pg_br4_mcl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "哀靖皇后父也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-093",
+          "chapter_id": "c-jinshu-093-wangmeng",
+          "source_id": "s-jinshu-093-wangmeng-ws1548000",
+          "paragraph_id": "c-jinshu-093-wangmeng:p001",
+          "quote": "王濛，字仲祖，哀靖皇后父也。曾祖黯，歷位尚書。祖佑，北軍中候。父訥，新淦令。濛少時放縱不羈，不為鄉曲所齒，晚節始克己勵行，有風流美譽，虛己應物，恕而後行，莫不敬愛焉。事諸母甚謹，奉祿資產常推厚居薄，喜慍不形於色，不修小潔，而以清約見稱。善隸書。美姿容，嘗覽鏡自照，稱其父字曰：「王文開生如此兒邪！」居貧，帽敗，自入市買之，嫗悅其貌，遺以新帽，時人以為達。與沛國劉惔齊名友善，惔常稱濛性至通，而自然有節，濛每云：「劉君知我，勝我自知。」時人以惔方荀奉倩，濛比袁曜卿，凡稱風流者，舉濛、惔為宗焉。",
+          "subject_person_mention_id": "c-jinshu-093-wangmeng:p001:m0007",
+          "object_person_mention_id": "c-jinshu-093-wangmeng:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本篇與卷三十二均明父女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -6,7 +6,8 @@
   "identity_note": "限008全年及077完整本傳的來源辨識；不補缺父母、生年或排行。曹顏遠字橋另存外部固定090，不作姓名構件。",
   "review": "ai_provisional",
   "names": [
-    "顧悅之"
+    "顧悅之",
+    "悅之"
   ],
   "titles": [],
   "addresses": [],
@@ -80,6 +81,41 @@
       "chapter_id": "c-jinshu-077-yinhao",
       "source_id": "s-jinshu-077-yinhao",
       "work_title": "晉書"
+    },
+    {
+      "number": 92,
+      "category": "",
+      "title": "晉書卷九十二·顧愷之",
+      "paragraph_id": "c-jinshu-092-gukaizhi:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "顧愷之，字長康，晉陵無錫人也。父悅之，尚書左丞。愷之博學有才氣，嘗為《箏賦》成，謂人曰：「吾賦之比嵇康琴，不賞者必以後出相遺，深識者亦當以高奇見貴。」桓溫引為大司馬參軍，甚見親昵。溫薨後，愷之拜溫墓，賦詩云：「山崩溟海竭，魚鳥將何依！」",
+      "paragraph_ids": [
+        "c-jinshu-092-gukaizhi:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-092-gukaizhi:p001:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-092-gukaizhi:p001:m0016": "c-jinshu-092-gukaizhi:p001"
+      },
+      "mention_id": "c-jinshu-092-gukaizhi:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-092-gukaizhi:p001:m0016",
+          "mention_ids": [
+            "c-jinshu-092-gukaizhi:p001:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "chapter_id": "c-jinshu-092-gukaizhi",
+      "source_id": "s-jinshu-092-gukaizhi-ws2835641",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -137,6 +173,32 @@
           "source-evidence/jin077-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-092-gukaizhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "source_id": "s-jinshu-092-gukaizhi-ws2835641",
+      "source": {
+        "title": "晉書卷九十二·顧愷之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "revision_id": 2835641,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十二·顧愷之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin092-roll/ws2835641.wikitext",
+        "raw_file_sha256": "2088778269922e63797ae3420bf72ddf97e4615516dfab674b8b504e2fc47233",
+        "collation_witnesses": [
+          "source-evidence/jin092-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -162,6 +224,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "卷九十二作顧愷之，並載父悅之及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin092-gu-yuezhi",
+      "subject_person_id": "x9r_ggw_8ul",
+      "object_person_id": "ha8_qxe_86d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父悅之，尚書左丞"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-gukaizhi",
+          "source_id": "s-jinshu-092-gukaizhi-ws2835641",
+          "paragraph_id": "c-jinshu-092-gukaizhi:p001",
+          "quote": "顧愷之，字長康，晉陵無錫人也。父悅之，尚書左丞。愷之博學有才氣，嘗為《箏賦》成，謂人曰：「吾賦之比嵇康琴，不賞者必以後出相遺，深識者亦當以高奇見貴。」桓溫引為大司馬參軍，甚見親昵。溫薨後，愷之拜溫墓，賦詩云：「山崩溟海竭，魚鳥將何依！」或問之曰：「卿憑重桓公乃爾，哭狀其可見乎？」答曰：「聲如震雷破山，淚如傾河注海。」愷之好諧謔，人多愛狎之。後為殷仲堪參軍，亦深被眷接。仲堪在荊州，愷之嘗因假還，仲堪特以布帆借之，至破塚，遭風大敗。愷之與仲堪箋曰：「地名破塚，真破塚而出。行人安穩，布帆無恙。」還至荊州，人問以會稽山川之狀。愷之云：「千岩競秀，萬壑爭流。草木蒙籠，若雲興霞蔚。」桓玄時與愷之同在仲堪坐，共作了語。愷之先曰：「火燒平原無遺燎。」玄曰：「白布纏根樹旒旐。」仲堪曰：「投魚深泉放飛鳥。」復作危語。玄曰：「矛頭淅米劍頭炊。」仲堪曰：「百歲老翁攀枯枝。」有一參軍云：「盲人騎瞎馬臨深池。」仲堪眇目，驚曰：「此太逼人！」因罷。愷之每食甘蔗，恆自尾至本。人或怪之，云：「漸入佳境。」",
+          "subject_person_mention_id": "c-jinshu-092-gukaizhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-092-gukaizhi:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷七十七作父官右丞，子名凱之，均並錄。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -225,6 +313,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "卷九十二作顧愷之，並載父悅之及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin092-gu-yuezhi",
+      "subject_person_id": "x9r_ggw_8ul",
+      "object_person_id": "ha8_qxe_86d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父悅之，尚書左丞"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-gukaizhi",
+          "source_id": "s-jinshu-092-gukaizhi-ws2835641",
+          "paragraph_id": "c-jinshu-092-gukaizhi:p001",
+          "quote": "顧愷之，字長康，晉陵無錫人也。父悅之，尚書左丞。愷之博學有才氣，嘗為《箏賦》成，謂人曰：「吾賦之比嵇康琴，不賞者必以後出相遺，深識者亦當以高奇見貴。」桓溫引為大司馬參軍，甚見親昵。溫薨後，愷之拜溫墓，賦詩云：「山崩溟海竭，魚鳥將何依！」或問之曰：「卿憑重桓公乃爾，哭狀其可見乎？」答曰：「聲如震雷破山，淚如傾河注海。」愷之好諧謔，人多愛狎之。後為殷仲堪參軍，亦深被眷接。仲堪在荊州，愷之嘗因假還，仲堪特以布帆借之，至破塚，遭風大敗。愷之與仲堪箋曰：「地名破塚，真破塚而出。行人安穩，布帆無恙。」還至荊州，人問以會稽山川之狀。愷之云：「千岩競秀，萬壑爭流。草木蒙籠，若雲興霞蔚。」桓玄時與愷之同在仲堪坐，共作了語。愷之先曰：「火燒平原無遺燎。」玄曰：「白布纏根樹旒旐。」仲堪曰：「投魚深泉放飛鳥。」復作危語。玄曰：「矛頭淅米劍頭炊。」仲堪曰：「百歲老翁攀枯枝。」有一參軍云：「盲人騎瞎馬臨深池。」仲堪眇目，驚曰：「此太逼人！」因罷。愷之每食甘蔗，恆自尾至本。人或怪之，云：「漸入佳境。」",
+          "subject_person_mention_id": "c-jinshu-092-gukaizhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-092-gukaizhi:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷七十七作父官右丞，子名凱之，均並錄。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

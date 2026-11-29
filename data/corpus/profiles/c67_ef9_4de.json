@@ -6,7 +6,8 @@
   "identity_note": "限固定晉書039荀勖完整單元之具名/稱號；無明載不補本名、母、生卒及官爵年。名字同字不合併；嗣不當生父。",
   "review": "ai_provisional",
   "names": [
-    "馮懷"
+    "馮懷",
+    "馮祖思"
   ],
   "titles": [],
   "addresses": [],
@@ -79,6 +80,50 @@
       "book_id": "b-jinshu-077",
       "chapter_id": "c-jinshu-077-luye",
       "source_id": "s-jinshu-077-luye-ws8750392",
+      "work_title": "晉書"
+    },
+    {
+      "number": 88,
+      "category": "",
+      "title": "晉書卷八十八·顏含",
+      "paragraph_id": "c-jinshu-088-yanhan:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "于時論者以王導帝之師傅，名位隆重，百僚宜為降禮。太常馮懷以問於含，含曰：「王公雖重，理無偏敬，降禮之言，或是諸君事宜。鄙人老矣，不識時務。」既而告人曰：「吾聞伐國不問仁人。向馮祖思問佞於我，我有邪德乎？」人嘗論少正卯、盜蹠其惡孰深。或曰：「正卯雖奸，不至剖",
+      "paragraph_ids": [
+        "c-jinshu-088-yanhan:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-088-yanhan:p004:m0026",
+        "c-jinshu-088-yanhan:p004:m0087"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-088-yanhan:p004:m0026": "c-jinshu-088-yanhan:p004",
+        "c-jinshu-088-yanhan:p004:m0087": "c-jinshu-088-yanhan:p004"
+      },
+      "mention_id": "c-jinshu-088-yanhan:p004:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-088-yanhan:p004:m0026",
+          "mention_ids": [
+            "c-jinshu-088-yanhan:p004:m0026"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-088-yanhan:p004:m0087",
+          "mention_ids": [
+            "c-jinshu-088-yanhan:p004:m0087"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-088",
+      "chapter_id": "c-jinshu-088-yanhan",
+      "source_id": "s-jinshu-088-yanhan-ws2837021",
       "work_title": "晉書"
     }
   ],
@@ -11965,6 +12010,32 @@
         "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
         "collation_witnesses": [
           "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-088-yanhan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-088",
+      "source_id": "s-jinshu-088-yanhan-ws2837021",
+      "source": {
+        "title": "晉書卷八十八·顏含",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2837021",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2837021",
+        "revision_id": 2837021,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十八·顏含",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin088-roll/ws2837021.wikitext",
+        "raw_file_sha256": "fab1b67679af144752e3f59bc39d913c31ef434bd810c899dc8faf2a3bb0107f",
+        "collation_witnesses": [
+          "source-evidence/jin088-roll/volume-reading.json"
         ]
       }
     }

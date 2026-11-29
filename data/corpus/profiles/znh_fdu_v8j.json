@@ -6,7 +6,9 @@
   "identity_note": "王法慧〔晉孝武定皇后〕，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "定皇后"
+    "定皇后",
+    "孝武定皇后",
+    "定后"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,51 @@
       "chapter_id": "c-jinshu-084-wanggong",
       "source_id": "s-jinshu-084-wanggong-ws2837495",
       "work_title": "晉書"
+    },
+    {
+      "number": 93,
+      "category": "",
+      "title": "晉書卷九十三·王蘊",
+      "paragraph_id": "c-jinshu-093-wangyun:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王蘊，字叔仁，孝武定皇后父，司徒左長史濛之子也。起家佐著作郎，累遷尚書吏部郎。性平和，不抑寒素，每一官缺，求者十輩，蘊無所是非。時簡文帝為會稽王，輔政，蘊輒連狀白之，曰：「某人有地，某人有才。」務存進達，各隨其方，故不得者無",
+      "paragraph_ids": [
+        "c-jinshu-093-wangyun:p001",
+        "c-jinshu-093-wangyun:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-093-wangyun:p001:m0007",
+        "c-jinshu-093-wangyun:p002:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-093-wangyun:p001:m0007": "c-jinshu-093-wangyun:p001",
+        "c-jinshu-093-wangyun:p002:m0000": "c-jinshu-093-wangyun:p002"
+      },
+      "mention_id": "c-jinshu-093-wangyun:p001:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-093-wangyun:p001:m0007",
+          "mention_ids": [
+            "c-jinshu-093-wangyun:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-093-wangyun:p002:m0000",
+          "mention_ids": [
+            "c-jinshu-093-wangyun:p002:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-093",
+      "chapter_id": "c-jinshu-093-wangyun",
+      "source_id": "s-jinshu-093-wangyun-ws1548000",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +119,32 @@
         "raw_file_sha256": "af71f3fcd1fb90fa3e9046f3f4fec4d5508fa590705df53c871561655260662f",
         "collation_witnesses": [
           "source-evidence/jin084-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-093-wangyun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-093",
+      "source_id": "s-jinshu-093-wangyun-ws1548000",
+      "source": {
+        "title": "晉書卷九十三·王蘊",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1548000",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1548000",
+        "revision_id": 1548000,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十三·王蘊",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin093-roll/ws1548000.wikitext",
+        "raw_file_sha256": "8fc7f8b8a8a5a33a18c016006082a49f92e418f8fba965e1068b3e4e2016ff7e",
+        "collation_witnesses": [
+          "source-evidence/jin093-roll/volume-reading.json"
         ]
       }
     }
@@ -102,10 +175,37 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jin093-wang-fahui",
+      "subject_person_id": "znh_fdu_v8j",
+      "object_person_id": "kg4_lo3_f11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武定皇后父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-093",
+          "chapter_id": "c-jinshu-093-wangyun",
+          "source_id": "s-jinshu-093-wangyun-ws1548000",
+          "paragraph_id": "c-jinshu-093-wangyun:p001",
+          "quote": "王蘊，字叔仁，孝武定皇后父，司徒左長史濛之子也。起家佐著作郎，累遷尚書吏部郎。性平和，不抑寒素，每一官缺，求者十輩，蘊無所是非。時簡文帝為會稽王，輔政，蘊輒連狀白之，曰：「某人有地，某人有才。」務存進達，各隨其方，故不得者無怨焉。補吳興太守，甚有德政。屬郡荒人饑，輒開倉贍恤。主簿執諫，請先列表上待報，蘊曰：「今百姓嗷然，路有饑饉，若表上須報，何以救將死之命乎！專輒之愆，罪在太守，且行仁義而敗，無所恨也。」於是大振貸之，賴蘊全者十七八焉。朝廷以違科免蘊官，士庶詣闕訟之，詔特左降晉陵太守。復有惠化，百姓歌之。",
+          "subject_person_mention_id": "c-jinshu-093-wangyun:p001:m0007",
+          "object_person_mention_id": "c-jinshu-093-wangyun:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷三十二亦見訪蘊女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "50j_txw_zn0": "王恭",
+    "kg4_lo3_f11": "王蘊",
     "znh_fdu_v8j": "王法慧〔晉孝武定皇后〕"
   },
   "dates": [],
@@ -136,6 +236,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "卷三十二具諱法慧及父蘊。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin093-wang-fahui",
+      "subject_person_id": "znh_fdu_v8j",
+      "object_person_id": "kg4_lo3_f11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武定皇后父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-093",
+          "chapter_id": "c-jinshu-093-wangyun",
+          "source_id": "s-jinshu-093-wangyun-ws1548000",
+          "paragraph_id": "c-jinshu-093-wangyun:p001",
+          "quote": "王蘊，字叔仁，孝武定皇后父，司徒左長史濛之子也。起家佐著作郎，累遷尚書吏部郎。性平和，不抑寒素，每一官缺，求者十輩，蘊無所是非。時簡文帝為會稽王，輔政，蘊輒連狀白之，曰：「某人有地，某人有才。」務存進達，各隨其方，故不得者無怨焉。補吳興太守，甚有德政。屬郡荒人饑，輒開倉贍恤。主簿執諫，請先列表上待報，蘊曰：「今百姓嗷然，路有饑饉，若表上須報，何以救將死之命乎！專輒之愆，罪在太守，且行仁義而敗，無所恨也。」於是大振貸之，賴蘊全者十七八焉。朝廷以違科免蘊官，士庶詣闕訟之，詔特左降晉陵太守。復有惠化，百姓歌之。",
+          "subject_person_mention_id": "c-jinshu-093-wangyun:p001:m0007",
+          "object_person_mention_id": "c-jinshu-093-wangyun:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷三十二亦見訪蘊女。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

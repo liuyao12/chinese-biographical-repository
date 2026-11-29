@@ -128,10 +128,71 @@
       "chapter_id": "c-sanguozhi-056-zhuyi",
       "source_id": "s-sanguozhi-056-zhuyi",
       "work_title": "三國志"
+    },
+    {
+      "number": 92,
+      "category": "",
+      "title": "晉書卷九十二·張翰",
+      "paragraph_id": "c-jinshu-092-zhanghan:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "張翰，字季鷹，吳郡吳人也。父儼，吳大鴻臚。翰有清才，善屬文，而縱任不拘，時人號為「江東步兵。」會稽賀循赴命入洛，經吳閶門，於船中彈琴。翰初不相識，乃就循言譚，便大相欽悅。問循，知其入洛，翰曰：「吾亦有事北京。」便同載即去，而不告家",
+      "paragraph_ids": [
+        "c-jinshu-092-zhanghan:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-092-zhanghan:p001:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-092-zhanghan:p001:m0014": "c-jinshu-092-zhanghan:p001"
+      },
+      "mention_id": "c-jinshu-092-zhanghan:p001:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-092-zhanghan:p001:m0014",
+          "mention_ids": [
+            "c-jinshu-092-zhanghan:p001:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "chapter_id": "c-jinshu-092-zhanghan",
+      "source_id": "s-jinshu-092-zhanghan-ws2835641",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-092-zhanghan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "source_id": "s-jinshu-092-zhanghan-ws2835641",
+      "source": {
+        "title": "晉書卷九十二·張翰",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "revision_id": 2835641,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十二·張翰",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin092-roll/ws2835641.wikitext",
+        "raw_file_sha256": "2088778269922e63797ae3420bf72ddf97e4615516dfab674b8b504e2fc47233",
+        "collation_witnesses": [
+          "source-evidence/jin092-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
@@ -188,16 +249,71 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin092-zhang-yan",
+      "subject_person_id": "7w9_3j2_lg2",
+      "object_person_id": "1p0_b3p_e5e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父儼，吳大鴻臚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-zhanghan",
+          "source_id": "s-jinshu-092-zhanghan-ws2835641",
+          "paragraph_id": "c-jinshu-092-zhanghan:p001",
+          "quote": "張翰，字季鷹，吳郡吳人也。父儼，吳大鴻臚。翰有清才，善屬文，而縱任不拘，時人號為「江東步兵。」會稽賀循赴命入洛，經吳閶門，於船中彈琴。翰初不相識，乃就循言譚，便大相欽悅。問循，知其入洛，翰曰：「吾亦有事北京。」便同載即去，而不告家人。齊王冏辟為大司馬東曹掾。冏時執權，翰謂同郡顧榮曰：「天下紛紛，禍難未已。夫有四海之名者，求退良難。吾本山林間人，無望于時。子善以明防前，以智慮後。」榮執其手，愴然曰：「吾亦與子采南山蕨，飲三江水耳。」翰因見秋風起，乃思吳中菰菜、蓴羹、鱸魚膾，曰：「人生貴得適志，何能羈宦數千里以要名爵乎！」遂命駕而歸。著《首丘賦》，文多不載。俄而冏敗，人皆謂之見機。然府以其輒去，除吏名。翰任心自適，不求當世。或謂之曰：「卿乃可縱適一時，獨不為身後名邪？」答曰：「使我有身後名，不如即時一杯酒。」時人貴其曠達。性至孝，遭母憂，哀毀過禮。年五十七卒。其文筆數十篇行於世。",
+          "subject_person_mention_id": "c-jinshu-092-zhanghan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-092-zhanghan:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "吳官明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "1p0_b3p_e5e": "張儼"
+    "1p0_b3p_e5e": "張儼",
+    "7w9_3j2_lg2": "張翰"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "1p0_b3p_e5e"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin092-zhang-yan",
+      "subject_person_id": "7w9_3j2_lg2",
+      "object_person_id": "1p0_b3p_e5e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父儼，吳大鴻臚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-zhanghan",
+          "source_id": "s-jinshu-092-zhanghan-ws2835641",
+          "paragraph_id": "c-jinshu-092-zhanghan:p001",
+          "quote": "張翰，字季鷹，吳郡吳人也。父儼，吳大鴻臚。翰有清才，善屬文，而縱任不拘，時人號為「江東步兵。」會稽賀循赴命入洛，經吳閶門，於船中彈琴。翰初不相識，乃就循言譚，便大相欽悅。問循，知其入洛，翰曰：「吾亦有事北京。」便同載即去，而不告家人。齊王冏辟為大司馬東曹掾。冏時執權，翰謂同郡顧榮曰：「天下紛紛，禍難未已。夫有四海之名者，求退良難。吾本山林間人，無望于時。子善以明防前，以智慮後。」榮執其手，愴然曰：「吾亦與子采南山蕨，飲三江水耳。」翰因見秋風起，乃思吳中菰菜、蓴羹、鱸魚膾，曰：「人生貴得適志，何能羈宦數千里以要名爵乎！」遂命駕而歸。著《首丘賦》，文多不載。俄而冏敗，人皆謂之見機。然府以其輒去，除吏名。翰任心自適，不求當世。或謂之曰：「卿乃可縱適一時，獨不為身後名邪？」答曰：「使我有身後名，不如即時一杯酒。」時人貴其曠達。性至孝，遭母憂，哀毀過禮。年五十七卒。其文筆數十篇行於世。",
+          "subject_person_mention_id": "c-jinshu-092-zhanghan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-092-zhanghan:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "吳官明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [
     {
