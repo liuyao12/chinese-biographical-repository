@@ -10,7 +10,8 @@
     "㑹",
     "鍾會",
     "會",
-    "鐘會"
+    "鐘會",
+    "鐘士季"
   ],
   "titles": [],
   "addresses": [],
@@ -597,6 +598,50 @@
       "book_id": "b-jinshu-090",
       "chapter_id": "c-jinshu-090-dengyou",
       "source_id": "s-jinshu-090-dengyou-ws2835599",
+      "work_title": "晉書"
+    },
+    {
+      "number": 96,
+      "category": "",
+      "title": "晉書卷九十六·羊耽妻辛憲英",
+      "paragraph_id": "c-jinshu-096-xinxianying:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "其後鐘會為鎮西將軍，憲英謂耽從子祜曰：「鐘士季何故西出？」祐曰：「將為滅蜀也。」憲英曰：「會在事縱恣，非持久處下之道，吾畏其有他志也。」及會將行，請其子琇為參軍，憲英憂曰：「他日吾為國憂，今日難至吾家矣。」琇",
+      "paragraph_ids": [
+        "c-jinshu-096-xinxianying:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-096-xinxianying:p003:m0002",
+        "c-jinshu-096-xinxianying:p003:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-096-xinxianying:p003:m0002": "c-jinshu-096-xinxianying:p003",
+        "c-jinshu-096-xinxianying:p003:m0020": "c-jinshu-096-xinxianying:p003"
+      },
+      "mention_id": "c-jinshu-096-xinxianying:p003:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-096-xinxianying:p003:m0002",
+          "mention_ids": [
+            "c-jinshu-096-xinxianying:p003:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-096-xinxianying:p003:m0020",
+          "mention_ids": [
+            "c-jinshu-096-xinxianying:p003:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "chapter_id": "c-jinshu-096-xinxianying",
+      "source_id": "s-jinshu-096-xinxianying-ws2625341",
       "work_title": "晉書"
     }
   ],
@@ -12650,6 +12695,32 @@
         "raw_file_sha256": "c23510cb7b1d2c2944c9846d50fea7af1ae654ef3b70f73e5bd9c37f4e080a7c",
         "collation_witnesses": [
           "source-evidence/jin090-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-096-xinxianying",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "source_id": "s-jinshu-096-xinxianying-ws2625341",
+      "source": {
+        "title": "晉書卷九十六·羊耽妻辛憲英",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "revision_id": 2625341,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十六·羊耽妻辛憲英",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin096-roll/ws2625341.wikitext",
+        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
+        "collation_witnesses": [
+          "source-evidence/jin096-roll/volume-reading.json"
         ]
       }
     },

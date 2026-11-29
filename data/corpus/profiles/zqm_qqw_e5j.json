@@ -6,7 +6,9 @@
   "identity_note": "孫泰〔晉新安太守〕，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "孫泰"
+    "孫泰",
+    "泰",
+    "敬遠"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,59 @@
       "chapter_id": "c-jinshu-064-simadaozi",
       "source_id": "s-jinshu-064-simadaozi-ws2622004",
       "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·孫恩",
+      "paragraph_id": "c-jinshu-100-sunen:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孫恩，字靈秀，琅邪人，孫秀之族也。世奉五斗米道。恩叔父泰，字敬遠，師事錢唐杜子恭。而子恭有秘術，嘗就人借瓜刀，其主求之，子恭曰：「當即相還耳。」既而刀主行至嘉興，有魚躍入船中，破魚得瓜刀。其為神效往往如此。子恭死，泰傳其術。然浮狡有小才，誑誘百姓，愚者敬之",
+      "paragraph_ids": [
+        "c-jinshu-100-sunen:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-sunen:p001:m0027",
+        "c-jinshu-100-sunen:p001:m0030",
+        "c-jinshu-100-sunen:p001:m0107"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-sunen:p001:m0027": "c-jinshu-100-sunen:p001",
+        "c-jinshu-100-sunen:p001:m0030": "c-jinshu-100-sunen:p001",
+        "c-jinshu-100-sunen:p001:m0107": "c-jinshu-100-sunen:p001"
+      },
+      "mention_id": "c-jinshu-100-sunen:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-sunen:p001:m0027",
+          "mention_ids": [
+            "c-jinshu-100-sunen:p001:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-100-sunen:p001:m0030",
+          "mention_ids": [
+            "c-jinshu-100-sunen:p001:m0030"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-100-sunen:p001:m0107",
+          "mention_ids": [
+            "c-jinshu-100-sunen:p001:m0107"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-sunen",
+      "source_id": "s-jinshu-100-sunen-ws2614279",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +129,32 @@
           "source-evidence/jin064-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-100-sunen",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-sunen-ws2614279",
+      "source": {
+        "title": "晉書卷一百·孫恩",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·孫恩",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -82,6 +163,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-100-sunen:kinship1-24",
+      "kind": "kinship",
+      "person_id": "zqm_qqw_e5j",
+      "source_quote": "恩叔父泰，字敬遠",
+      "reading": "叔父敬遠，晉初及吳名同的孫泰分立。",
+      "note": "叔父敬遠，晉初及吳名同的孫泰分立。",
+      "paragraph_id": "c-jinshu-100-sunen:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-100-sunen",
+      "source_id": "s-jinshu-100-sunen-ws2614279"
+    }
+  ],
   "person_ids": [
     "zqm_qqw_e5j"
   ],

@@ -6,7 +6,9 @@
   "identity_note": "本傳上虞潭領廬陵者。長沙王乂左常侍王矩與前南平內史王矩的同一性待考。",
   "review": "ai_provisional",
   "names": [
-    "王矩"
+    "王矩",
+    "矩",
+    "令式"
   ],
   "titles": [
     {
@@ -94,6 +96,50 @@
       "chapter_id": "c-jinshu-076-yutan",
       "source_id": "s-jinshu-076-yutan",
       "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·王機",
+      "paragraph_id": "c-jinshu-100-wangji:p005",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "機兄矩，字令式。美姿容，每出遊，觀者盈路。初為南平太守，豫討陳恢有功，遷廣州刺史。將赴職，忽見一人持奏謁矩，自云京兆杜靈之。矩問之，答稱：「天上京兆，被使召君為主簿。」矩意甚惡之。至州月餘卒。",
+      "paragraph_ids": [
+        "c-jinshu-100-wangji:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-wangji:p005:m0002",
+        "c-jinshu-100-wangji:p005:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-wangji:p005:m0002": "c-jinshu-100-wangji:p005",
+        "c-jinshu-100-wangji:p005:m0005": "c-jinshu-100-wangji:p005"
+      },
+      "mention_id": "c-jinshu-100-wangji:p005:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-wangji:p005:m0002",
+          "mention_ids": [
+            "c-jinshu-100-wangji:p005:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-100-wangji:p005:m0005",
+          "mention_ids": [
+            "c-jinshu-100-wangji:p005:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-wangji",
+      "source_id": "s-jinshu-100-wangji-ws2614279",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -125,6 +171,32 @@
           "source-evidence/jin076-yutan/reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-100-wangji",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-wangji-ws2614279",
+      "source": {
+        "title": "晉書卷一百·王機",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·王機",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -133,6 +205,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-100-wangji:kinship5-0",
+      "kind": "kinship",
+      "person_id": "bgl_5av_icl",
+      "source_quote": "機兄矩，字令式",
+      "reading": "王機兄。殿本數位以單列小題引入，舊文庫仍處王機題內。",
+      "note": "王機兄。殿本數位以單列小題引入，舊文庫仍處王機題內。",
+      "paragraph_id": "c-jinshu-100-wangji:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-100-wangji",
+      "source_id": "s-jinshu-100-wangji-ws2614279"
+    }
+  ],
   "person_ids": [
     "bgl_5av_icl"
   ],

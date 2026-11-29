@@ -27,17 +27,20 @@
     "raw_file_sha256": "710aeeace35e122a76ad7762035418cef8310c25020749273023c1b6a3af98d4",
     "raw_path": "sources/jinshu/wikisource-2644703-raw.wikitext",
     "accessed_on": "2026-10-20",
-    "text_scope": "partial_chapter",
+    "text_scope": "complete_biography_unit",
     "review_status": "text_checked",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collation_witnesses": [
+      "source-evidence/jin099-roll/volume-reading.json"
+    ]
   },
   "annotation": {
-    "status": "in_progress",
+    "status": "reviewed",
     "scope": "full_selected_biography_contextual_person_pass",
     "human_reviewed": false,
     "model": null,
     "reviewer": "Codex（AI代理）",
-    "completion_note": "完整選定單元正文及旁涉人名/稱謂初讀；未冒稱全書/全卷/已圖校或親讀底本；未決與史料衝突留原文，親屬65項仍提案未消費。"
+    "completion_note": "完整題傳按固定卷文逐段覆核，沿用既有段碼與提及，未解身份逐條列於卷證據。"
   },
   "paragraphs": [
     {
@@ -459,7 +462,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-yinzhongwen:p002",
@@ -691,7 +695,8 @@
             "m9r_lxq_vmo"
           ]
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-yinzhongwen:p003",
@@ -1074,7 +1079,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "同表"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-yinzhongwen:p004",
@@ -1611,7 +1617,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-yinzhongwen:p005",
@@ -1722,7 +1729,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     }
   ],
   "text_sha256": "304ec97121df9457c3d44b551b6ea4c30b37e3e7c00f87dd57e146f03cb7558a"

@@ -115,10 +115,71 @@
       "chapter_id": "c-jinshu-100-luxun-ancestry",
       "source_id": "s-jinshu-100-luxun-ancestry-ws2614279",
       "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·盧循",
+      "paragraph_id": "c-jinshu-100-luxun:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "當死，某豈願生！」於是悉鴆諸辭死者，因自投于水。慧度取其屍斬之，及其父嘏；同黨盡獲，傳首京都。",
+      "paragraph_ids": [
+        "c-jinshu-100-luxun:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-luxun:p005:m0095"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-luxun:p005:m0095": "c-jinshu-100-luxun:p005"
+      },
+      "mention_id": "c-jinshu-100-luxun:p005:m0095",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-luxun:p005:m0095",
+          "mention_ids": [
+            "c-jinshu-100-luxun:p005:m0095"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-luxun",
+      "source_id": "s-jinshu-100-luxun-ws2614279",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-100-luxun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-luxun-ws2614279",
+      "source": {
+        "title": "晉書卷一百·盧循",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·盧循",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-jinshu-100-luxun-ancestry",
       "work_id": "w-jinshu",
@@ -267,6 +328,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-100-luxun:kinship5-92",
+      "kind": "kinship",
+      "person_id": "m8n_ntm_79h_ABBA*A",
+      "source_quote": "及其父嘏",
+      "reading": "盧循之父與舊摘錄同，所述處置依原文語法。",
+      "note": "盧循之父與舊摘錄同，所述處置依原文語法。",
+      "paragraph_id": "c-jinshu-100-luxun:p005",
+      "start_codepoint": 92,
+      "end_codepoint": 96,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-100-luxun",
+      "source_id": "s-jinshu-100-luxun-ws2614279"
+    }
+  ],
   "person_ids": [
     "m8n_ntm_79h_ABBA*A"
   ],

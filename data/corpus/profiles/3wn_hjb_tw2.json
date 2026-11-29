@@ -8,7 +8,8 @@
   "names": [
     "岳",
     "嶽",
-    "劉嶽"
+    "劉嶽",
+    "劉岳"
   ],
   "titles": [],
   "addresses": [],
@@ -74,6 +75,50 @@
       "chapter_id": "c-jinshu-063-liju",
       "source_id": "s-jinshu-063-liju-ws2025242",
       "work_title": "晉書"
+    },
+    {
+      "number": 95,
+      "category": "",
+      "title": "晉書卷九十五·佛圖澄",
+      "paragraph_id": "c-jinshu-095-fotucheng:p006",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉曜遣從弟岳攻勒，勒遣石季龍距之。岳敗，退保石梁塢，季龍堅柵守之。澄在襄國，忽歎曰：「劉岳可憫！」弟子法祚問其故，澄曰「昨日亥時，岳已敗被執。」果如所言。",
+      "paragraph_ids": [
+        "c-jinshu-095-fotucheng:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-095-fotucheng:p006:m0005",
+        "c-jinshu-095-fotucheng:p006:m0043"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-095-fotucheng:p006:m0005": "c-jinshu-095-fotucheng:p006",
+        "c-jinshu-095-fotucheng:p006:m0043": "c-jinshu-095-fotucheng:p006"
+      },
+      "mention_id": "c-jinshu-095-fotucheng:p006:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-095-fotucheng:p006:m0005",
+          "mention_ids": [
+            "c-jinshu-095-fotucheng:p006:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-095-fotucheng:p006:m0043",
+          "mention_ids": [
+            "c-jinshu-095-fotucheng:p006:m0043"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "chapter_id": "c-jinshu-095-fotucheng",
+      "source_id": "s-jinshu-095-fotucheng-ws2812436",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -103,6 +148,32 @@
           "source-evidence/jin063-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-095-fotucheng",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "source_id": "s-jinshu-095-fotucheng-ws2812436",
+      "source": {
+        "title": "晉書卷九十五·佛圖澄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "revision_id": 2812436,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十五·佛圖澄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin095-roll/ws2812436.wikitext",
+        "raw_file_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd",
+        "collation_witnesses": [
+          "source-evidence/jin095-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -111,6 +182,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-095-fotucheng:kinship6-0",
+      "kind": "kinship",
+      "person_id": "3wn_hjb_tw2",
+      "source_quote": "劉曜遣從弟岳攻勒",
+      "reading": "從弟原稱。卷六十三亦見劉曜遣從弟岳與石季龍同事。",
+      "note": "從弟原稱。卷六十三亦見劉曜遣從弟岳與石季龍同事。",
+      "paragraph_id": "c-jinshu-095-fotucheng:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-095-fotucheng",
+      "source_id": "s-jinshu-095-fotucheng-ws2812436"
+    }
+  ],
   "person_ids": [
     "3wn_hjb_tw2"
   ],

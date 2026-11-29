@@ -248,6 +248,41 @@
       "chapter_id": "c-jinshu-084-liulaozhi",
       "source_id": "s-jinshu-084-liulaozhi-ws2837495",
       "work_title": "晉書"
+    },
+    {
+      "number": 96,
+      "category": "",
+      "title": "晉書卷九十六·何無忌母劉氏",
+      "paragraph_id": "c-jinshu-096-hewujimother:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "何無忌母劉氏，征虜將軍建之女也。少有志節。弟牢之為桓玄所害，劉氏每銜之，常思報復。及無忌與劉裕定謀，而劉氏察其舉厝有異，喜而不言。會無忌夜于屏風裹制檄文，劉氏潛以器覆燭，徐登橙于屏風上窺之，既知，泣而撫之曰：「我不如東海呂母",
+      "paragraph_ids": [
+        "c-jinshu-096-hewujimother:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-096-hewujimother:p001:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-096-hewujimother:p001:m0011": "c-jinshu-096-hewujimother:p001"
+      },
+      "mention_id": "c-jinshu-096-hewujimother:p001:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-096-hewujimother:p001:m0011",
+          "mention_ids": [
+            "c-jinshu-096-hewujimother:p001:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "chapter_id": "c-jinshu-096-hewujimother",
+      "source_id": "s-jinshu-096-hewujimother-ws2625341",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -966,6 +1001,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-096-hewujimother",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "source_id": "s-jinshu-096-hewujimother-ws2625341",
+      "source": {
+        "title": "晉書卷九十六·何無忌母劉氏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "revision_id": 2625341,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十六·何無忌母劉氏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin096-roll/ws2625341.wikitext",
+        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
+        "collation_witnesses": [
+          "source-evidence/jin096-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-047-liujingxuan",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
@@ -1044,6 +1105,32 @@
       "human_reviewed": false
     },
     {
+      "id": "a-jin096-liu-jian",
+      "subject_person_id": "i54_s0n_zh4",
+      "object_person_id": "nl3_v2w_t8o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "征虜將軍建之女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-096",
+          "chapter_id": "c-jinshu-096-hewujimother",
+          "source_id": "s-jinshu-096-hewujimother-ws2625341",
+          "paragraph_id": "c-jinshu-096-hewujimother:p001",
+          "quote": "何無忌母劉氏，征虜將軍建之女也。少有志節。弟牢之為桓玄所害，劉氏每銜之，常思報復。及無忌與劉裕定謀，而劉氏察其舉厝有異，喜而不言。會無忌夜于屏風裹制檄文，劉氏潛以器覆燭，徐登橙于屏風上窺之，既知，泣而撫之曰：「我不如東海呂母明矣！既孤其誠，常恐壽促，汝能如此，吾仇恥雪矣。」因問其同謀，知事在裕，彌喜，乃說桓玄必敗、義師必成之理以勸勉之。後果如其言。",
+          "subject_person_mention_id": "c-jinshu-096-hewujimother:p001:m0004",
+          "object_person_mention_id": "c-jinshu-096-hewujimother:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名與官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song047-jingxuan-jian",
       "subject_person_id": "er7_nw6_n6w",
       "object_person_id": "nl3_v2w_t8o",
@@ -1074,6 +1161,7 @@
   "related_people": {
     "2f0_e77_32c": "劉牢之",
     "er7_nw6_n6w": "劉敬宣",
+    "i54_s0n_zh4": "劉氏〔何無忌母〕",
     "nl3_v2w_t8o": "劉建（謝萬北征將軍）"
   },
   "dates": [],
@@ -1131,6 +1219,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "宋47同記敬宣祖建及父牢之。晉79同時代同名劉建亦為征虜將軍，沿用已有號。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin096-liu-jian",
+      "subject_person_id": "i54_s0n_zh4",
+      "object_person_id": "nl3_v2w_t8o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "征虜將軍建之女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-096",
+          "chapter_id": "c-jinshu-096-hewujimother",
+          "source_id": "s-jinshu-096-hewujimother-ws2625341",
+          "paragraph_id": "c-jinshu-096-hewujimother:p001",
+          "quote": "何無忌母劉氏，征虜將軍建之女也。少有志節。弟牢之為桓玄所害，劉氏每銜之，常思報復。及無忌與劉裕定謀，而劉氏察其舉厝有異，喜而不言。會無忌夜于屏風裹制檄文，劉氏潛以器覆燭，徐登橙于屏風上窺之，既知，泣而撫之曰：「我不如東海呂母明矣！既孤其誠，常恐壽促，汝能如此，吾仇恥雪矣。」因問其同謀，知事在裕，彌喜，乃說桓玄必敗、義師必成之理以勸勉之。後果如其言。",
+          "subject_person_mention_id": "c-jinshu-096-hewujimother:p001:m0004",
+          "object_person_mention_id": "c-jinshu-096-hewujimother:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名與官。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

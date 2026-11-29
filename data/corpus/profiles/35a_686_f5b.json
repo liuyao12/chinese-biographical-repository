@@ -9,7 +9,8 @@
     "棗嵩",
     "嵩",
     "棗郎",
-    "台產"
+    "台產",
+    "國俊"
   ],
   "titles": [
     {
@@ -388,6 +389,50 @@
       "book_id": "b-jinshu-092",
       "chapter_id": "c-jinshu-092-zaoju",
       "source_id": "s-jinshu-092-zaoju-ws2835641",
+      "work_title": "晉書"
+    },
+    {
+      "number": 95,
+      "category": "",
+      "title": "晉書卷九十五·台產",
+      "paragraph_id": "c-jinshu-095-taichan:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "台產，字國俊，上洛人，漢侍中崇之後也。少專京氏《易》，善圖讖、秘緯、天文、洛書、風角、星算、六日七分之學，尤善望氣、占候、推步之術。隱居商洛南山，兼善經學，泛情教授，不交當世。劉曜時，災異特甚，命公卿各舉",
+      "paragraph_ids": [
+        "c-jinshu-095-taichan:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-095-taichan:p001:m0000",
+        "c-jinshu-095-taichan:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-095-taichan:p001:m0000": "c-jinshu-095-taichan:p001",
+        "c-jinshu-095-taichan:p001:m0004": "c-jinshu-095-taichan:p001"
+      },
+      "mention_id": "c-jinshu-095-taichan:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-095-taichan:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-095-taichan:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-095-taichan:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-095-taichan:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "chapter_id": "c-jinshu-095-taichan",
+      "source_id": "s-jinshu-095-taichan-ws2812436",
       "work_title": "晉書"
     }
   ],
@@ -12330,6 +12375,32 @@
           "source-evidence/jin092-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-095-taichan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "source_id": "s-jinshu-095-taichan-ws2812436",
+      "source": {
+        "title": "晉書卷九十五·台產",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "revision_id": 2812436,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十五·台產",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin095-roll/ws2812436.wikitext",
+        "raw_file_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd",
+        "collation_witnesses": [
+          "source-evidence/jin095-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -12366,6 +12437,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-095-taichan:kinship1-11",
+      "kind": "kinship",
+      "person_id": "35a_686_f5b",
+      "source_quote": "漢侍中崇之後也",
+      "reading": "遠裔稱，中間代未載。",
+      "note": "遠裔稱，中間代未載。",
+      "paragraph_id": "c-jinshu-095-taichan:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-095-taichan",
+      "source_id": "s-jinshu-095-taichan-ws2812436"
+    }
+  ],
   "person_ids": [
     "35a_686_f5b"
   ],

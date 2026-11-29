@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "傅咸",
-    "臣"
+    "臣",
+    "咸"
   ],
   "titles": [
     {
@@ -140,6 +141,41 @@
       "chapter_id": "c-jinshu-060-lihan",
       "source_id": "s-jinshu-060-lihan-ws2413335",
       "work_title": "晉書"
+    },
+    {
+      "number": 96,
+      "category": "",
+      "title": "晉書卷九十六·杜有道妻嚴憲",
+      "paragraph_id": "c-jinshu-096-yanxian:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "辱至三公。卿今可謂辱矣，能忍之，公是卿坐。」預後果為儀同三司。玄前妻子咸年六歲，嘗隨其繼母省憲，謂咸曰：「汝千里駒也，必當遠至。」以其妹之女妻之。咸後亦有名於海內。其知人之鑒如此。年六十六卒。",
+      "paragraph_ids": [
+        "c-jinshu-096-yanxian:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-096-yanxian:p002:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-096-yanxian:p002:m0063": "c-jinshu-096-yanxian:p002"
+      },
+      "mention_id": "c-jinshu-096-yanxian:p002:m0063",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-096-yanxian:p002:m0063",
+          "mention_ids": [
+            "c-jinshu-096-yanxian:p002:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "chapter_id": "c-jinshu-096-yanxian",
+      "source_id": "s-jinshu-096-yanxian-ws2625341",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -199,6 +235,32 @@
           "source-evidence/jin060-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-096-yanxian",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "source_id": "s-jinshu-096-yanxian-ws2625341",
+      "source": {
+        "title": "晉書卷九十六·杜有道妻嚴憲",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "revision_id": 2625341,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十六·杜有道妻嚴憲",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin096-roll/ws2625341.wikitext",
+        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
+        "collation_witnesses": [
+          "source-evidence/jin096-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -235,6 +297,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-096-yanxian:kinship2-59",
+      "kind": "kinship",
+      "person_id": "2rh_opu_xtn",
+      "source_quote": "玄前妻子咸年六歲",
+      "reading": "原隨繼母省嚴憲，傳另述其後婚姻。",
+      "note": "原隨繼母省嚴憲，傳另述其後婚姻。",
+      "paragraph_id": "c-jinshu-096-yanxian:p002",
+      "start_codepoint": 59,
+      "end_codepoint": 67,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-096-yanxian",
+      "source_id": "s-jinshu-096-yanxian-ws2625341"
+    }
+  ],
   "person_ids": [
     "2rh_opu_xtn"
   ],

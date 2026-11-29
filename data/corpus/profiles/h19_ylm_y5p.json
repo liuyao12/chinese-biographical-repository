@@ -6,7 +6,9 @@
   "identity_note": "陶淵明集卷六所收孟府君傳署名。",
   "review": "ai_provisional",
   "names": [
-    "淵明"
+    "淵明",
+    "陶潛",
+    "元亮"
   ],
   "titles": [],
   "addresses": [],
@@ -45,10 +47,80 @@
       "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
       "source_id": "s-taoyuanmingji-006-jin098-mengjia",
       "work_title": "陶淵明集"
+    },
+    {
+      "number": 94,
+      "category": "",
+      "title": "晉書卷九十四·陶潛",
+      "paragraph_id": "c-jinshu-094-taoqian:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "陶潛，字元亮，大司馬侃之曾孫也。祖茂，武昌太守。潛少懷高尚，博學善屬文，穎脫不羈，任真自得，為鄉鄰之所貴。嘗著《五柳先生傳》以自況曰：「先生不知何許人，不詳姓字，宅邊有五柳樹，因以為號焉。閒靜少言，不慕榮",
+      "paragraph_ids": [
+        "c-jinshu-094-taoqian:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-094-taoqian:p001:m0000",
+        "c-jinshu-094-taoqian:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-094-taoqian:p001:m0000": "c-jinshu-094-taoqian:p001",
+        "c-jinshu-094-taoqian:p001:m0004": "c-jinshu-094-taoqian:p001"
+      },
+      "mention_id": "c-jinshu-094-taoqian:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-094-taoqian:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-094-taoqian:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-094-taoqian:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-094-taoqian:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-094",
+      "chapter_id": "c-jinshu-094-taoqian",
+      "source_id": "s-jinshu-094-taoqian-ws5854886",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-094-taoqian",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-094",
+      "source_id": "s-jinshu-094-taoqian-ws5854886",
+      "source": {
+        "title": "晉書卷九十四·陶潛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=5854886",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=5854886",
+        "revision_id": 5854886,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十四·陶潛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin094-roll/ws5854886.wikitext",
+        "raw_file_sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+        "collation_witnesses": [
+          "source-evidence/jin094-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
       "work_id": "w-taoyuanmingji",
@@ -86,6 +158,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin094-tao-mao",
+      "subject_person_id": "h19_ylm_y5p",
+      "object_person_id": "l6w_iej_gs2",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖茂，武昌太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-094",
+          "chapter_id": "c-jinshu-094-taoqian",
+          "source_id": "s-jinshu-094-taoqian-ws5854886",
+          "paragraph_id": "c-jinshu-094-taoqian:p001",
+          "quote": "陶潛，字元亮，大司馬侃之曾孫也。祖茂，武昌太守。潛少懷高尚，博學善屬文，穎脫不羈，任真自得，為鄉鄰之所貴。嘗著《五柳先生傳》以自況曰：「先生不知何許人，不詳姓字，宅邊有五柳樹，因以為號焉。閒靜少言，不慕榮利。好讀書，不求甚解，每有會意，欣然忘食。性嗜酒，而家貧不能恆得。親舊知其如此，或置酒招之，造飲必盡，期在必醉。既醉而退，曾不吝情。環堵蕭然，不蔽風日，短褐穿結，簞瓢屢空，晏如也。常著文章自娛，頗示己志，忘懷得失，以此自終。」其自序如此，時人謂之實錄。",
+          "subject_person_mention_id": "c-jinshu-094-taoqian:p001:m0000",
+          "object_person_mention_id": "c-jinshu-094-taoqian:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本傳祖稱，並不從別篇添入未載父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-w098-meng-tao-mother",
       "subject_person_id": "h19_ylm_y5p",
       "object_person_id": "gzc_9vs_o43_A",
@@ -117,14 +215,85 @@
   ],
   "related_people": {
     "gzc_9vs_o43_A": "孟氏〔孟嘉第四女、陶淵明母〕",
-    "h19_ylm_y5p": "陶淵明"
+    "h19_ylm_y5p": "陶淵明",
+    "l6w_iej_gs2": "陶茂"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-094-taoqian:kinship1-7",
+      "kind": "kinship",
+      "person_id": "h19_ylm_y5p",
+      "source_quote": "大司馬侃之曾孫也",
+      "reading": "晉、宋、南史三書均載曾孫，個別中間世次依見證。",
+      "note": "晉、宋、南史三書均載曾孫，個別中間世次依見證。",
+      "paragraph_id": "c-jinshu-094-taoqian:p001",
+      "start_codepoint": 7,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-094-taoqian",
+      "source_id": "s-jinshu-094-taoqian-ws5854886"
+    },
+    {
+      "id": "c-jinshu-094-taoqian:textual_variant2-181",
+      "kind": "textual_variant",
+      "person_id": "h19_ylm_y5p",
+      "source_quote": "義熙二年，解印去縣",
+      "reading": "本傳保存義熙二年；陶氏自序另自署乙巳歲十一月。",
+      "note": "本傳保存義熙二年；陶氏自序另自署乙巳歲十一月。",
+      "paragraph_id": "c-jinshu-094-taoqian:p002",
+      "start_codepoint": 181,
+      "end_codepoint": 190,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-094-taoqian",
+      "source_id": "s-jinshu-094-taoqian-ws5854886"
+    },
+    {
+      "id": "c-jinshu-094-taoqian:chronology8-140",
+      "kind": "chronology",
+      "person_id": "h19_ylm_y5p",
+      "source_quote": "以宋元嘉中卒，時年六十三",
+      "reading": "本傳記時段，《宋書》元嘉四年同年齒。",
+      "note": "本傳記時段，《宋書》元嘉四年同年齒。",
+      "paragraph_id": "c-jinshu-094-taoqian:p008",
+      "start_codepoint": 140,
+      "end_codepoint": 152,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-094-taoqian",
+      "source_id": "s-jinshu-094-taoqian-ws5854886"
+    }
+  ],
   "person_ids": [
     "h19_ylm_y5p"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin094-tao-mao",
+      "subject_person_id": "h19_ylm_y5p",
+      "object_person_id": "l6w_iej_gs2",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖茂，武昌太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-094",
+          "chapter_id": "c-jinshu-094-taoqian",
+          "source_id": "s-jinshu-094-taoqian-ws5854886",
+          "paragraph_id": "c-jinshu-094-taoqian:p001",
+          "quote": "陶潛，字元亮，大司馬侃之曾孫也。祖茂，武昌太守。潛少懷高尚，博學善屬文，穎脫不羈，任真自得，為鄉鄰之所貴。嘗著《五柳先生傳》以自況曰：「先生不知何許人，不詳姓字，宅邊有五柳樹，因以為號焉。閒靜少言，不慕榮利。好讀書，不求甚解，每有會意，欣然忘食。性嗜酒，而家貧不能恆得。親舊知其如此，或置酒招之，造飲必盡，期在必醉。既醉而退，曾不吝情。環堵蕭然，不蔽風日，短褐穿結，簞瓢屢空，晏如也。常著文章自娛，頗示己志，忘懷得失，以此自終。」其自序如此，時人謂之實錄。",
+          "subject_person_mention_id": "c-jinshu-094-taoqian:p001:m0000",
+          "object_person_mention_id": "c-jinshu-094-taoqian:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本傳祖稱，並不從別篇添入未載父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-w098-meng-tao-mother",
       "subject_person_id": "h19_ylm_y5p",

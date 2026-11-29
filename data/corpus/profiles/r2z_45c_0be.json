@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "r2z_45c_0be",
+  "canonical_person_id": "r2z_45c_0be",
+  "label": "范佛",
+  "identity_note": "范佛，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "佛"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 97,
+      "category": "",
+      "title": "晉書卷九十七·林邑",
+      "paragraph_id": "c-jinshu-097-linyi:p004",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，征西督護滕畯率交廣之兵伐文于盧容，爲文所敗，退次九真。其年，文死，子佛嗣。",
+      "paragraph_ids": [
+        "c-jinshu-097-linyi:p004",
+        "c-jinshu-097-linyi:p005",
+        "c-jinshu-097-linyi:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-097-linyi:p004:m0081",
+        "c-jinshu-097-linyi:p005:m0015",
+        "c-jinshu-097-linyi:p006:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-097-linyi:p004:m0081": "c-jinshu-097-linyi:p004",
+        "c-jinshu-097-linyi:p005:m0015": "c-jinshu-097-linyi:p005",
+        "c-jinshu-097-linyi:p006:m0000": "c-jinshu-097-linyi:p006"
+      },
+      "mention_id": "c-jinshu-097-linyi:p004:m0081",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-097-linyi:p004:m0081",
+          "mention_ids": [
+            "c-jinshu-097-linyi:p004:m0081"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-097-linyi:p005:m0015",
+          "mention_ids": [
+            "c-jinshu-097-linyi:p005:m0015"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-097-linyi:p006:m0000",
+          "mention_ids": [
+            "c-jinshu-097-linyi:p006:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-097",
+      "chapter_id": "c-jinshu-097-linyi",
+      "source_id": "s-jinshu-097-linyi-ws2638632",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-097-linyi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-097",
+      "source_id": "s-jinshu-097-linyi-ws2638632",
+      "source": {
+        "title": "晉書卷九十七·林邑",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638632",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638632",
+        "revision_id": 2638632,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十七·林邑",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin097-roll/ws2638632.wikitext",
+        "raw_file_sha256": "7f68d60c03c121ab73bdd7b0db21c3704a4a74d32163b9543a8cce4367ead37e",
+        "collation_witnesses": [
+          "source-evidence/jin097-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin097-linyi-fo-father",
+      "subject_person_id": "r2z_45c_0be",
+      "object_person_id": "pfb_bw2_6no",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其年，文死，子佛嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-linyi",
+          "source_id": "s-jinshu-097-linyi-ws2638632",
+          "paragraph_id": "c-jinshu-097-linyi:p004",
+          "quote": "既而文還林邑。是歲，硃蕃使督護劉雄戍于日南，文復攻陷之。四年，文又襲九真，害士庶十八九。明年，征西督護滕畯率交廣之兵伐文于盧容，爲文所敗，退次九真。其年，文死，子佛嗣。",
+          "subject_person_mention_id": "c-jinshu-097-linyi:p004:m0081",
+          "object_person_mention_id": "c-jinshu-097-linyi:p004:m0077"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文即前段奴文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin097-linyi-huda-father",
+      "subject_person_id": "dgp_tem_8b9",
+      "object_person_id": "r2z_45c_0be",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "佛死，子胡達立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-linyi",
+          "source_id": "s-jinshu-097-linyi-ws2638632",
+          "paragraph_id": "c-jinshu-097-linyi:p006",
+          "quote": "佛死，子胡達立，上疏貢金盤椀及金鉦等物。",
+          "subject_person_mention_id": "c-jinshu-097-linyi:p006:m0004",
+          "object_person_mention_id": "c-jinshu-097-linyi:p006:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "世次據本卷，宋書杜瑗事補其稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "dgp_tem_8b9": "范胡達（林邑王）",
+    "pfb_bw2_6no": "文（范稚家奴）",
+    "r2z_45c_0be": "范佛"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "r2z_45c_0be"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin097-linyi-fo-father",
+      "subject_person_id": "r2z_45c_0be",
+      "object_person_id": "pfb_bw2_6no",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其年，文死，子佛嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-linyi",
+          "source_id": "s-jinshu-097-linyi-ws2638632",
+          "paragraph_id": "c-jinshu-097-linyi:p004",
+          "quote": "既而文還林邑。是歲，硃蕃使督護劉雄戍于日南，文復攻陷之。四年，文又襲九真，害士庶十八九。明年，征西督護滕畯率交廣之兵伐文于盧容，爲文所敗，退次九真。其年，文死，子佛嗣。",
+          "subject_person_mention_id": "c-jinshu-097-linyi:p004:m0081",
+          "object_person_mention_id": "c-jinshu-097-linyi:p004:m0077"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文即前段奴文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin097-linyi-huda-father",
+      "subject_person_id": "dgp_tem_8b9",
+      "object_person_id": "r2z_45c_0be",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "佛死，子胡達立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-linyi",
+          "source_id": "s-jinshu-097-linyi-ws2638632",
+          "paragraph_id": "c-jinshu-097-linyi:p006",
+          "quote": "佛死，子胡達立，上疏貢金盤椀及金鉦等物。",
+          "subject_person_mention_id": "c-jinshu-097-linyi:p006:m0004",
+          "object_person_mention_id": "c-jinshu-097-linyi:p006:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "世次據本卷，宋書杜瑗事補其稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

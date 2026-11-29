@@ -6,7 +6,8 @@
   "identity_note": "戴洋，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "戴洋"
+    "戴洋",
+    "國流"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,50 @@
       "chapter_id": "c-jinshu-062-zuti",
       "source_id": "s-jinshu-062-zuti-ws2629226",
       "work_title": "晉書"
+    },
+    {
+      "number": 95,
+      "category": "",
+      "title": "晉書卷九十五·戴洋",
+      "paragraph_id": "c-jinshu-095-daiyang:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "戴洋，字國流，吳興長城人也。年十二，遇病死，五日而蘇。說死時天使其為酒藏吏，授符錄，給吏從幡麾，將上蓬萊、昆侖、積石、太室、恆、廬、衡等諸山。既而遣歸，逢一老父，謂之曰：「汝後當得道，為貴人所識。」及長，",
+      "paragraph_ids": [
+        "c-jinshu-095-daiyang:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-095-daiyang:p001:m0000",
+        "c-jinshu-095-daiyang:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-095-daiyang:p001:m0000": "c-jinshu-095-daiyang:p001",
+        "c-jinshu-095-daiyang:p001:m0004": "c-jinshu-095-daiyang:p001"
+      },
+      "mention_id": "c-jinshu-095-daiyang:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-095-daiyang:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-095-daiyang:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-095-daiyang:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-095-daiyang:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "chapter_id": "c-jinshu-095-daiyang",
+      "source_id": "s-jinshu-095-daiyang-ws2812436",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +119,32 @@
           "source-evidence/jin062-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-095-daiyang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "source_id": "s-jinshu-095-daiyang-ws2812436",
+      "source": {
+        "title": "晉書卷九十五·戴洋",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "revision_id": 2812436,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十五·戴洋",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin095-roll/ws2812436.wikitext",
+        "raw_file_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd",
+        "collation_witnesses": [
+          "source-evidence/jin095-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -82,6 +153,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-095-daiyang:chronology2-21",
+      "kind": "chronology",
+      "person_id": "ji7_xjz_coi",
+      "source_quote": "吳末為台吏",
+      "reading": "吳末為台吏、吳平歸鄉先後明見。",
+      "note": "吳末為台吏、吳平歸鄉先後明見。",
+      "paragraph_id": "c-jinshu-095-daiyang:p002",
+      "start_codepoint": 21,
+      "end_codepoint": 26,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-095-daiyang",
+      "source_id": "s-jinshu-095-daiyang-ws2812436"
+    },
+    {
+      "id": "c-jinshu-095-daiyang:chronology6-16",
+      "kind": "chronology",
+      "person_id": "ji7_xjz_coi",
+      "source_quote": "三月二十四日丙午",
+      "reading": "本句是戴洋所議之日。陳卓另奏二十二日，兩議與本紀即位日期分存。",
+      "note": "本句是戴洋所議之日。陳卓另奏二十二日，兩議與本紀即位日期分存。",
+      "paragraph_id": "c-jinshu-095-daiyang:p006",
+      "start_codepoint": 16,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-095-daiyang",
+      "source_id": "s-jinshu-095-daiyang-ws2812436"
+    }
+  ],
   "person_ids": [
     "ji7_xjz_coi"
   ],

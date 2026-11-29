@@ -12,7 +12,9 @@ GLYPH_PROJECTED_LAYOUTS = (
     'nanqi048_fixed_text', 'nanqi050_fixed_text', 'nanqi051_fixed_text', 'nanqi052_fixed_text', 'nanqi053_fixed_text',
     'nanqi054_fixed_text', 'nanqi055_fixed_text', 'nanqi056_fixed_text', 'nanqi057_fixed_text', 'nanqi058_fixed_text',
     'nanqi059_fixed_text', 'jinshu055_received_text',
+    'jinshu094_glyph_text',
 )
+GLYPH_LAYOUTS_WITH_INDENT = ('nanqi046_legacy_text', 'jinshu094_glyph_text')
 EARLY_WU_SLICE_LAYOUTS = ('sanguozhi047_projected_slice', 'sanguozhi048_projected_slice')
 
 
@@ -309,7 +311,7 @@ def source_paragraphs(lines, layout=None):
         except ImportError:
             from nanqi041_projection import decode_line
         paragraphs = [text for line in lines if (text := decode_line(line)[0])]
-        if layout == 'nanqi046_legacy_text':
+        if layout in GLYPH_LAYOUTS_WITH_INDENT:
             return [text.removeprefix('　　') for text in paragraphs]
         return paragraphs
     if layout == 'jin065_indented_text':
@@ -499,7 +501,7 @@ def verify(root=ROOT):
                     from nanqi041_projection import verify_positions
                 verify_positions(
                     chapter, (root / survey['raw_path']).read_text(),
-                    omit_leading_indent=entry['source_layout'] == 'nanqi046_legacy_text',
+                    omit_leading_indent=entry['source_layout'] in GLYPH_LAYOUTS_WITH_INDENT,
                 )
             if entry['item_reviewed']:
                 assert all(reviewed_slices(p, entry, chapter) for p in paragraphs), title

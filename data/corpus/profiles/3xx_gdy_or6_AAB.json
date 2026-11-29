@@ -346,6 +346,51 @@
       "work_title": "晉書"
     },
     {
+      "number": 96,
+      "category": "",
+      "title": "晉書卷九十六·周顗母李氏",
+      "paragraph_id": "c-jinshu-096-liluoxiu:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "「門戶殄瘁，何惜一女！若連姻貴族，將來庶有大益矣。」父兄許之。遂生顗及嵩、謨。而顗等既長，絡秀謂之曰：「我屈節為汝家作妾，門戶計耳。汝不與我家為親親者，吾亦何惜餘年！」顗等從命，由此李氏遂得為方雅之族。",
+      "paragraph_ids": [
+        "c-jinshu-096-liluoxiu:p001",
+        "c-jinshu-096-liluoxiu:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-096-liluoxiu:p001:m0148",
+        "c-jinshu-096-liluoxiu:p002:m0093"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-096-liluoxiu:p001:m0148": "c-jinshu-096-liluoxiu:p001",
+        "c-jinshu-096-liluoxiu:p002:m0093": "c-jinshu-096-liluoxiu:p002"
+      },
+      "mention_id": "c-jinshu-096-liluoxiu:p001:m0148",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-096-liluoxiu:p001:m0148",
+          "mention_ids": [
+            "c-jinshu-096-liluoxiu:p001:m0148"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-096-liluoxiu:p002:m0093",
+          "mention_ids": [
+            "c-jinshu-096-liluoxiu:p002:m0093"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "chapter_id": "c-jinshu-096-liluoxiu",
+      "source_id": "s-jinshu-096-liluoxiu-ws2625341",
+      "work_title": "晉書"
+    },
+    {
       "number": 98,
       "category": "",
       "title": "晉書卷九十八·王敦傳",
@@ -589,6 +634,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-096-liluoxiu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-096",
+      "source_id": "s-jinshu-096-liluoxiu-ws2625341",
+      "source": {
+        "title": "晉書卷九十六·周顗母李氏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
+        "revision_id": 2625341,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十六·周顗母李氏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin096-roll/ws2625341.wikitext",
+        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
+        "collation_witnesses": [
+          "source-evidence/jin096-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
@@ -732,13 +803,40 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin096-zhou-song",
+      "subject_person_id": "3xx_gdy_or6_AAB",
+      "object_person_id": "49r_wwo_go5",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "遂生顗及嵩、謨"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-096",
+          "chapter_id": "c-jinshu-096-liluoxiu",
+          "source_id": "s-jinshu-096-liluoxiu-ws2625341",
+          "paragraph_id": "c-jinshu-096-liluoxiu:p001",
+          "quote": "周顗母李氏，字絡秀，汝南人也。少時在室，顗父浚為安東將軍，時嘗出獵，遇雨，過止絡秀之家。會其家父兄不在，絡秀聞浚至，與一婢於內宰豬羊，具數十人之饌，甚精辦而不聞人聲。浚怪使覘之，獨見一女子甚美，浚因求為妾。其父兄不許，絡秀曰：「門戶殄瘁，何惜一女！若連姻貴族，將來庶有大益矣。」父兄許之。遂生顗及嵩、謨。而顗等既長，絡秀謂之曰：「我屈節為汝家作妾，門戶計耳。汝不與我家為親親者，吾亦何惜餘年！」顗等從命，由此李氏遂得為方雅之族。",
+          "subject_person_mention_id": "c-jinshu-096-liluoxiu:p001:m0148",
+          "object_person_mention_id": "c-jinshu-096-liluoxiu:p001:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段三子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "3xx_gdy_or6_AA": "周浚",
     "3xx_gdy_or6_AAA": "周顗",
     "3xx_gdy_or6_AAB": "周嵩",
-    "3xx_gdy_or6_AABA": "王應之嫂〔嵩之女，未名〕"
+    "3xx_gdy_or6_AABA": "王應之嫂〔嵩之女，未名〕",
+    "49r_wwo_go5": "李絡秀"
   },
   "dates": [],
   "name_components": [
@@ -758,6 +856,22 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-061",
       "source_id": "s-jinshu-061-ws7903772"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-096-liluoxiu:textual_variant2-55",
+      "kind": "textual_variant",
+      "person_id": "3xx_gdy_or6_AAB",
+      "source_quote": "高起曰",
+      "reading": "殿本數位作嵩起曰，按前文三子及說話次第。",
+      "note": "殿本數位作嵩起曰，按前文三子及說話次第。",
+      "paragraph_id": "c-jinshu-096-liluoxiu:p002",
+      "start_codepoint": 55,
+      "end_codepoint": 58,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-096-liluoxiu",
+      "source_id": "s-jinshu-096-liluoxiu-ws2625341"
     }
   ],
   "person_ids": [
@@ -877,6 +991,32 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin096-zhou-song",
+      "subject_person_id": "3xx_gdy_or6_AAB",
+      "object_person_id": "49r_wwo_go5",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "遂生顗及嵩、謨"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-096",
+          "chapter_id": "c-jinshu-096-liluoxiu",
+          "source_id": "s-jinshu-096-liluoxiu-ws2625341",
+          "paragraph_id": "c-jinshu-096-liluoxiu:p001",
+          "quote": "周顗母李氏，字絡秀，汝南人也。少時在室，顗父浚為安東將軍，時嘗出獵，遇雨，過止絡秀之家。會其家父兄不在，絡秀聞浚至，與一婢於內宰豬羊，具數十人之饌，甚精辦而不聞人聲。浚怪使覘之，獨見一女子甚美，浚因求為妾。其父兄不許，絡秀曰：「門戶殄瘁，何惜一女！若連姻貴族，將來庶有大益矣。」父兄許之。遂生顗及嵩、謨。而顗等既長，絡秀謂之曰：「我屈節為汝家作妾，門戶計耳。汝不與我家為親親者，吾亦何惜餘年！」顗等從命，由此李氏遂得為方雅之族。",
+          "subject_person_mention_id": "c-jinshu-096-liluoxiu:p001:m0148",
+          "object_person_mention_id": "c-jinshu-096-liluoxiu:p001:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段三子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

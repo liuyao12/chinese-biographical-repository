@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "王曠",
-    "曠"
+    "曠",
+    "王廣"
   ],
   "titles": [
     {
@@ -244,6 +245,76 @@
       "chapter_id": "c-jinshu-099-huanxuan",
       "source_id": "s-jinshu-099-huanxuan-ws2644703",
       "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·陳敏",
+      "paragraph_id": "c-jinshu-100-chenmin:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "軍、郡守，榮並偽從之。敏為息娶卓女，遂相為表裏。揚州刺史劉機、丹陽太守王廣等皆棄官奔走。敏弟昶知顧榮等有貳心，勸敏殺之，敏不從。昶將精兵數萬據烏江，弟恢率錢端等南寇江州，刺史應邈奔走，弟斌東略諸郡，遂據有吳越之地。敏命寮佐以己為都督江東軍事、大司馬、楚公，封十郡，加九錫，列",
+      "paragraph_ids": [
+        "c-jinshu-100-chenmin:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-chenmin:p005:m0119"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-chenmin:p005:m0119": "c-jinshu-100-chenmin:p005"
+      },
+      "mention_id": "c-jinshu-100-chenmin:p005:m0119",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-chenmin:p005:m0119",
+          "mention_ids": [
+            "c-jinshu-100-chenmin:p005:m0119"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-chenmin",
+      "source_id": "s-jinshu-100-chenmin-ws2614279",
+      "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·王彌",
+      "paragraph_id": "c-jinshu-100-wangmi:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "永嘉初，寇上黨，圍壺關，東海王越遣淮南內史王曠、安豐太守衛乾等討之，及彌戰于高都、長平間，大敗之，死者十六七。元海進彌征東大將軍，封東萊公。與劉曜、石勒等攻魏郡、汲郡、頓丘，陷五十餘壁，皆調為軍士。又與勒攻鄴，安北將軍和郁棄城而走。懷帝遣北中郎將",
+      "paragraph_ids": [
+        "c-jinshu-100-wangmi:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-wangmi:p003:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-wangmi:p003:m0021": "c-jinshu-100-wangmi:p003"
+      },
+      "mention_id": "c-jinshu-100-wangmi:p003:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-wangmi:p003:m0021",
+          "mention_ids": [
+            "c-jinshu-100-wangmi:p003:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-wangmi",
+      "source_id": "s-jinshu-100-wangmi-ws2614279",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -324,9 +395,64 @@
         "raw_file_sha256": "710aeeace35e122a76ad7762035418cef8310c25020749273023c1b6a3af98d4",
         "raw_path": "sources/jinshu/wikisource-2644703-raw.wikitext",
         "accessed_on": "2026-10-20",
-        "text_scope": "partial_chapter",
+        "text_scope": "complete_biography_unit",
         "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "collation_witnesses": [
+          "source-evidence/jin099-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-100-chenmin",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-chenmin-ws2614279",
+      "source": {
+        "title": "晉書卷一百·陳敏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·陳敏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-100-wangmi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-wangmi-ws2614279",
+      "source": {
+        "title": "晉書卷一百·王彌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·王彌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -412,6 +538,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-100-chenmin:textual_variant5-115",
+      "kind": "textual_variant",
+      "person_id": "2hq_5un_2av",
+      "source_quote": "丹陽太守王廣",
+      "reading": "《惠帝紀》作王曠，《顧榮傳》記王曠及劉機與同一陳敏事。",
+      "note": "《惠帝紀》作王曠，《顧榮傳》記王曠及劉機與同一陳敏事。",
+      "paragraph_id": "c-jinshu-100-chenmin:p005",
+      "start_codepoint": 115,
+      "end_codepoint": 121,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-100-chenmin",
+      "source_id": "s-jinshu-100-chenmin-ws2614279"
+    }
+  ],
   "person_ids": [
     "2hq_5un_2av"
   ],

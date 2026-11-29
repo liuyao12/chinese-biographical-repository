@@ -6,7 +6,8 @@
   "identity_note": "混填（扶南早期諸王），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "混填"
+    "混填",
+    "混潰"
   ],
   "titles": [],
   "addresses": [],
@@ -72,10 +73,98 @@
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
       "work_title": "南齊書"
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "晉書卷九十七·扶南",
+      "paragraph_id": "c-jinshu-097-funan:p002",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "其王本是女子，字葉柳。時有外國人混潰者，先事神，夢神賜之弓，又教載舶入海。混潰旦詣神祠，得弓，遂隨賈人泛海至扶南外邑。葉柳率衆禦之，混潰舉弓，葉柳懼，遂降之。於是混潰納以爲妻，而據其國。後胤衰微，子孫不紹，其將範尋復世王扶南矣。",
+      "paragraph_ids": [
+        "c-jinshu-097-funan:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-097-funan:p002:m0016",
+        "c-jinshu-097-funan:p002:m0037",
+        "c-jinshu-097-funan:p002:m0066",
+        "c-jinshu-097-funan:p002:m0081"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-097-funan:p002:m0016": "c-jinshu-097-funan:p002",
+        "c-jinshu-097-funan:p002:m0037": "c-jinshu-097-funan:p002",
+        "c-jinshu-097-funan:p002:m0066": "c-jinshu-097-funan:p002",
+        "c-jinshu-097-funan:p002:m0081": "c-jinshu-097-funan:p002"
+      },
+      "mention_id": "c-jinshu-097-funan:p002:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-097-funan:p002:m0016",
+          "mention_ids": [
+            "c-jinshu-097-funan:p002:m0016"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-097-funan:p002:m0037",
+          "mention_ids": [
+            "c-jinshu-097-funan:p002:m0037"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-097-funan:p002:m0066",
+          "mention_ids": [
+            "c-jinshu-097-funan:p002:m0066"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-097-funan:p002:m0081",
+          "mention_ids": [
+            "c-jinshu-097-funan:p002:m0081"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-097",
+      "chapter_id": "c-jinshu-097-funan",
+      "source_id": "s-jinshu-097-funan-ws2638632",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-097-funan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-097",
+      "source_id": "s-jinshu-097-funan-ws2638632",
+      "source": {
+        "title": "晉書卷九十七·扶南",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638632",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638632",
+        "revision_id": 2638632,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十七·扶南",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin097-roll/ws2638632.wikitext",
+        "raw_file_sha256": "7f68d60c03c121ab73bdd7b0db21c3704a4a74d32163b9543a8cce4367ead37e",
+        "collation_witnesses": [
+          "source-evidence/jin097-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "work_id": "w-nanqishu",
@@ -104,6 +193,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin097-funan-marriage",
+      "subject_person_id": "mis_qjb_w5f",
+      "object_person_id": "kof_ngn_8rb",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "混潰納以爲妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-funan",
+          "source_id": "s-jinshu-097-funan-ws2638632",
+          "paragraph_id": "c-jinshu-097-funan:p002",
+          "quote": "其王本是女子，字葉柳。時有外國人混潰者，先事神，夢神賜之弓，又教載舶入海。混潰旦詣神祠，得弓，遂隨賈人泛海至扶南外邑。葉柳率衆禦之，混潰舉弓，葉柳懼，遂降之。於是混潰納以爲妻，而據其國。後胤衰微，子孫不紹，其將範尋復世王扶南矣。",
+          "subject_person_mention_id": "c-jinshu-097-funan:p002:m0008",
+          "object_person_mention_id": "c-jinshu-097-funan:p002:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《南齊書》相應人名作柳葉、混填。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-qi058-liu-ye-spouse",
       "subject_person_id": "mis_qjb_w5f",
@@ -141,6 +256,32 @@
     "kof_ngn_8rb"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin097-funan-marriage",
+      "subject_person_id": "mis_qjb_w5f",
+      "object_person_id": "kof_ngn_8rb",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "混潰納以爲妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-097",
+          "chapter_id": "c-jinshu-097-funan",
+          "source_id": "s-jinshu-097-funan-ws2638632",
+          "paragraph_id": "c-jinshu-097-funan:p002",
+          "quote": "其王本是女子，字葉柳。時有外國人混潰者，先事神，夢神賜之弓，又教載舶入海。混潰旦詣神祠，得弓，遂隨賈人泛海至扶南外邑。葉柳率衆禦之，混潰舉弓，葉柳懼，遂降之。於是混潰納以爲妻，而據其國。後胤衰微，子孫不紹，其將範尋復世王扶南矣。",
+          "subject_person_mention_id": "c-jinshu-097-funan:p002:m0008",
+          "object_person_mention_id": "c-jinshu-097-funan:p002:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《南齊書》相應人名作柳葉、混填。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-qi058-liu-ye-spouse",
       "subject_person_id": "mis_qjb_w5f",

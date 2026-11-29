@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "勰",
-    "彥和"
+    "彥和",
+    "周勰"
   ],
   "titles": [],
   "addresses": [],
@@ -231,6 +232,41 @@
       "chapter_id": "c-jinshu-058-zhou-zha",
       "source_id": "s-jinshu-058-zhou-zha-ws1775463",
       "work_title": "晉書"
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "晉書卷一百·孫恩",
+      "paragraph_id": "c-jinshu-100-sunen:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，泰私合義兵，得數千人，為國討恭。黃門郎孔道、鄱陽太守桓放之、驃騎諮議周勰等皆敬事之，會稽世子元顯亦數詣泰求其秘術。泰見天下兵起，以為晉祚將終，乃扇動百姓，私集徒眾，三吳士庶多從之。于時朝士皆懼泰為亂，以其與元顯交厚，咸莫敢言。會稽內史謝輶發其謀，道子誅之。恩逃於海。眾聞泰",
+      "paragraph_ids": [
+        "c-jinshu-100-sunen:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-sunen:p001:m0280"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-sunen:p001:m0280": "c-jinshu-100-sunen:p001"
+      },
+      "mention_id": "c-jinshu-100-sunen:p001:m0280",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-sunen:p001:m0280",
+          "mention_ids": [
+            "c-jinshu-100-sunen:p001:m0280"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-sunen",
+      "source_id": "s-jinshu-100-sunen-ws2614279",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -362,6 +398,32 @@
         "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
         "collation_witnesses": [
           "source-evidence/jin058-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-100-sunen",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-sunen-ws2614279",
+      "source": {
+        "title": "晉書卷一百·孫恩",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2614279",
+        "revision_id": 2614279,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷一百·孫恩",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin100-roll/ws2614279.wikitext",
+        "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+        "collation_witnesses": [
+          "source-evidence/jin100-roll/volume-reading.json"
         ]
       }
     }
