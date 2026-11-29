@@ -6,7 +6,8 @@
   "identity_note": "四晉完整選定單元來源內身份暫定；不把近似人名、同姓、遠祖報說變成近親或同人。",
   "review": "ai_provisional",
   "names": [
-    "陶無忌"
+    "陶無忌",
+    "無忌"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,50 @@
       "chapter_id": "c-jinshu-074-huan-family",
       "source_id": "s-jinshu-074-ws1536331",
       "work_title": "晉書"
+    },
+    {
+      "number": 78,
+      "category": "",
+      "title": "晉書卷七十八·陶回",
+      "paragraph_id": "c-jinshu-078-taohui:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "四子：汪、陋、隱、無忌。汪嗣爵，位至輔國將軍、宣城內史，陋冠軍將軍，隱少府，無忌光祿勳，兄弟咸有于用。",
+      "paragraph_ids": [
+        "c-jinshu-078-taohui:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-078-taohui:p004:m0009",
+        "c-jinshu-078-taohui:p004:m0038"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-078-taohui:p004:m0009": "c-jinshu-078-taohui:p004",
+        "c-jinshu-078-taohui:p004:m0038": "c-jinshu-078-taohui:p004"
+      },
+      "mention_id": "c-jinshu-078-taohui:p004:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-078-taohui:p004:m0009",
+          "mention_ids": [
+            "c-jinshu-078-taohui:p004:m0009"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-078-taohui:p004:m0038",
+          "mention_ids": [
+            "c-jinshu-078-taohui:p004:m0038"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-078",
+      "chapter_id": "c-jinshu-078-taohui",
+      "source_id": "s-jinshu-078-taohui-ws1506266",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -80,6 +125,32 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "collation_witnesses": [
           "source-evidence/jin074-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-078-taohui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-078",
+      "source_id": "s-jinshu-078-taohui-ws1506266",
+      "source": {
+        "title": "晉書卷七十八·陶回",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1506266",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1506266",
+        "revision_id": 1506266,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十八·陶回",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin078-roll/ws1506266.wikitext",
+        "raw_file_sha256": "a966c78ffbb3317e62fd0adba704b52c557be2c7e90079896721db04abd4eaee",
+        "collation_witnesses": [
+          "source-evidence/jin078-roll/volume-reading.json"
         ]
       }
     }

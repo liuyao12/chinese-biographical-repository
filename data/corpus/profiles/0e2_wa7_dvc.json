@@ -6,7 +6,8 @@
   "identity_note": "固定正文具名或明示親屬；未知姓名、年月與親等不補。",
   "review": "ai_provisional",
   "names": [
-    "諸葛頤"
+    "諸葛頤",
+    "頤"
   ],
   "titles": [],
   "addresses": [],
@@ -44,6 +45,41 @@
       "book_id": "b-jinshu-032",
       "chapter_id": "c-jinshu-032-zheng-achun-family",
       "source_id": "s-jinshu-032-zheng-achun-family",
+      "work_title": "晉書"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "晉書卷七十七·諸葛恢",
+      "paragraph_id": "c-jinshu-077-zhugehui:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "恢兄頤，字道回，亦為元帝所器重，終於太常。",
+      "paragraph_ids": [
+        "c-jinshu-077-zhugehui:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-zhugehui:p005:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-zhugehui:p005:m0002": "c-jinshu-077-zhugehui:p005"
+      },
+      "mention_id": "c-jinshu-077-zhugehui:p005:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-zhugehui:p005:m0002",
+          "mention_ids": [
+            "c-jinshu-077-zhugehui:p005:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392",
       "work_title": "晉書"
     }
   ],
@@ -161,6 +197,32 @@
           ]
         }
       }
+    },
+    {
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·諸葛恢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·諸葛恢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -185,6 +247,22 @@
       "human_reviewed": false,
       "model": null,
       "note": "依具名家世及本段上下文暫分姓名；未知字號與年份留空，不以同姓接族。稱號僅為人物辨認，不指定敘事所有時點的任期。"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-077-zhugehui:kinship5-0",
+      "kind": "kinship",
+      "person_id": "0e2_wa7_dvc",
+      "source_quote": "恢兄頤，字道回",
+      "reading": "諸葛恢兄頤，終太常。",
+      "note": "諸葛恢兄頤，終太常。",
+      "paragraph_id": "c-jinshu-077-zhugehui:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-077-zhugehui",
+      "source_id": "s-jinshu-077-zhugehui-ws8750392"
     }
   ],
   "person_ids": [
