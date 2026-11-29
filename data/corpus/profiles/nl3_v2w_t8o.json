@@ -213,6 +213,41 @@
       "chapter_id": "c-jinshu-084-liulaozhi-family",
       "source_id": "s-jinshu-084-liulaozhi-family-ws2837495",
       "work_title": "晉書"
+    },
+    {
+      "number": 84,
+      "category": "",
+      "title": "晉書卷八十四·劉牢之",
+      "paragraph_id": "c-jinshu-084-liulaozhi:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉牢之，字道堅，彭城人也。曾祖羲，以善射事武帝，曆北地、雁門太守。父建，有武幹，為征虜將軍。世以壯勇稱。牢之面紫赤色，須目驚人，而沈毅多計畫。太元初，謝玄北鎮廣陵，時苻堅方盛，玄多募勁勇，牢之與東海何謙、琅邪諸葛侃、樂安高衡、東平劉軌、西河田洛及晉陵孫無終等以驍猛應選。",
+      "paragraph_ids": [
+        "c-jinshu-084-liulaozhi:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-084-liulaozhi:p001:m0034"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-084-liulaozhi:p001:m0034": "c-jinshu-084-liulaozhi:p001"
+      },
+      "mention_id": "c-jinshu-084-liulaozhi:p001:m0034",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-084-liulaozhi:p001:m0034",
+          "mention_ids": [
+            "c-jinshu-084-liulaozhi:p001:m0034"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-084",
+      "chapter_id": "c-jinshu-084-liulaozhi",
+      "source_id": "s-jinshu-084-liulaozhi-ws2837495",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -882,6 +917,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-084-liulaozhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-084",
+      "source_id": "s-jinshu-084-liulaozhi-ws2837495",
+      "source": {
+        "title": "晉書卷八十四·劉牢之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2837495",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2837495",
+        "revision_id": 2837495,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十四·劉牢之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin084-roll/ws2837495.wikitext",
+        "raw_file_sha256": "af71f3fcd1fb90fa3e9046f3f4fec4d5508fa590705df53c871561655260662f",
+        "collation_witnesses": [
+          "source-evidence/jin084-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-084-liulaozhi-family",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-084",
@@ -929,6 +990,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin084-liu-jian",
+      "subject_person_id": "2f0_e77_32c",
+      "object_person_id": "nl3_v2w_t8o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父建，有武幹，為征虜將軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-084",
+          "chapter_id": "c-jinshu-084-liulaozhi",
+          "source_id": "s-jinshu-084-liulaozhi-ws2837495",
+          "paragraph_id": "c-jinshu-084-liulaozhi:p001",
+          "quote": "劉牢之，字道堅，彭城人也。曾祖羲，以善射事武帝，曆北地、雁門太守。父建，有武幹，為征虜將軍。世以壯勇稱。牢之面紫赤色，須目驚人，而沈毅多計畫。太元初，謝玄北鎮廣陵，時苻堅方盛，玄多募勁勇，牢之與東海何謙、琅邪諸葛侃、樂安高衡、東平劉軌、西河田洛及晉陵孫無終等以驍猛應選。玄以牢之為參軍，領精銳為前鋒，百戰百勝，號為「北府兵」，敵人畏之。及堅將句難南侵，玄率何謙等距之。牢之破難輜重於盱眙，獲其運船，遷鷹揚將軍、廣陵相。",
+          "subject_person_mention_id": "c-jinshu-084-liulaozhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-084-liulaozhi:p001:m0034"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "重見《宋書》劉敬宣傳所載祖建。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song047-laozhi-jian",
       "subject_person_id": "2f0_e77_32c",
@@ -995,6 +1082,32 @@
     "nl3_v2w_t8o"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin084-liu-jian",
+      "subject_person_id": "2f0_e77_32c",
+      "object_person_id": "nl3_v2w_t8o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父建，有武幹，為征虜將軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-084",
+          "chapter_id": "c-jinshu-084-liulaozhi",
+          "source_id": "s-jinshu-084-liulaozhi-ws2837495",
+          "paragraph_id": "c-jinshu-084-liulaozhi:p001",
+          "quote": "劉牢之，字道堅，彭城人也。曾祖羲，以善射事武帝，曆北地、雁門太守。父建，有武幹，為征虜將軍。世以壯勇稱。牢之面紫赤色，須目驚人，而沈毅多計畫。太元初，謝玄北鎮廣陵，時苻堅方盛，玄多募勁勇，牢之與東海何謙、琅邪諸葛侃、樂安高衡、東平劉軌、西河田洛及晉陵孫無終等以驍猛應選。玄以牢之為參軍，領精銳為前鋒，百戰百勝，號為「北府兵」，敵人畏之。及堅將句難南侵，玄率何謙等距之。牢之破難輜重於盱眙，獲其運船，遷鷹揚將軍、廣陵相。",
+          "subject_person_mention_id": "c-jinshu-084-liulaozhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-084-liulaozhi:p001:m0034"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "重見《宋書》劉敬宣傳所載祖建。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song047-laozhi-jian",
       "subject_person_id": "2f0_e77_32c",

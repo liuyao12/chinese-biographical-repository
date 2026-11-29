@@ -1296,6 +1296,41 @@
       "work_title": "三國志"
     },
     {
+      "number": 86,
+      "category": "",
+      "title": "晉書卷八十六·張軌",
+      "paragraph_id": "c-jinshu-086-zhanggui:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "張軌，字士彥，安定烏氏人，漢常山景王耳十七代孫也。家世孝廉，以儒學顯。父溫，為太官令。軌少明敏好學，有器望，姿儀典則，與同郡皇甫謐善，隱于宜陽女幾山。泰始初，受叔父錫官五品。中書監張華與軌論經義及政事損益，甚器之，謂安定中正為蔽善抑才，乃",
+      "paragraph_ids": [
+        "c-jinshu-086-zhanggui:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-086-zhanggui:p001:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-086-zhanggui:p001:m0018": "c-jinshu-086-zhanggui:p001"
+      },
+      "mention_id": "c-jinshu-086-zhanggui:p001:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-086-zhanggui:p001:m0018",
+          "mention_ids": [
+            "c-jinshu-086-zhanggui:p001:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-086",
+      "chapter_id": "c-jinshu-086-zhanggui",
+      "source_id": "s-jinshu-086-zhanggui-ws2005053",
+      "work_title": "晉書"
+    },
+    {
       "number": 89,
       "category": "liezhuan",
       "title": "張耳陳餘列傳第二十九",
@@ -2421,6 +2456,32 @@
   ],
   "sources": [
     {
+      "chapter_id": "c-jinshu-086-zhanggui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-086",
+      "source_id": "s-jinshu-086-zhanggui-ws2005053",
+      "source": {
+        "title": "晉書卷八十六·張軌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2005053",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2005053",
+        "revision_id": 2005053,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十六·張軌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin086-roll/ws2005053.wikitext",
+        "raw_file_sha256": "462e1cda7d9c26701cb998a6989021d5957764818096bf2213e98e6d7f234177",
+        "collation_witnesses": [
+          "source-evidence/jin086-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-sanguozhi-052-zhugejin-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
@@ -2946,6 +3007,22 @@
       "work_id": "w-shiji",
       "book_id": "b-shiji-089",
       "source_id": "s-shiji-089-zhanger"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-086-zhanggui:kinship1-13",
+      "kind": "kinship",
+      "person_id": "agx_sqm_4ou",
+      "source_quote": "漢常山景王耳十七代孫也",
+      "reading": "照錄遠祖宣稱與代數，本文未載中間世系。",
+      "note": "照錄遠祖宣稱與代數，本文未載中間世系。",
+      "paragraph_id": "c-jinshu-086-zhanggui:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-086-zhanggui",
+      "source_id": "s-jinshu-086-zhanggui-ws2005053"
     }
   ],
   "person_ids": [

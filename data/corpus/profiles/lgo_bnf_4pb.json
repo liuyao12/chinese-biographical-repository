@@ -6,7 +6,8 @@
   "identity_note": "司馬彥璋〔會稽忠王次子、襲東海〕，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "彥璋"
+    "彥璋",
+    "彥章"
   ],
   "titles": [],
   "addresses": [],
@@ -115,6 +116,50 @@
       "chapter_id": "c-jinshu-064-simadaozi",
       "source_id": "s-jinshu-064-simadaozi-ws2622004",
       "work_title": "晉書"
+    },
+    {
+      "number": 85,
+      "category": "",
+      "title": "晉書卷八十五·何無忌",
+      "paragraph_id": "c-jinshu-085-hewuji:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "北將軍劉牢之，即其舅也，時鎮京口，每有大事，常與參議之。會稽世子元顯子彥章封東海王，以無忌為國中尉，加廣武將軍。及桓玄害彥章於市，無忌入市慟哭而出，時人義焉。隨牢之南征桓玄，牢之將降于玄也，無忌屢諫，辭旨甚切，牢之不從。及玄篡位，無忌與玄吏部郎曹靖之有舊，請蒞小縣。靖之白玄",
+      "paragraph_ids": [
+        "c-jinshu-085-hewuji:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-085-hewuji:p001:m0081",
+        "c-jinshu-085-hewuji:p001:m0106"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-085-hewuji:p001:m0081": "c-jinshu-085-hewuji:p001",
+        "c-jinshu-085-hewuji:p001:m0106": "c-jinshu-085-hewuji:p001"
+      },
+      "mention_id": "c-jinshu-085-hewuji:p001:m0081",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-085-hewuji:p001:m0081",
+          "mention_ids": [
+            "c-jinshu-085-hewuji:p001:m0081"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-085-hewuji:p001:m0106",
+          "mention_ids": [
+            "c-jinshu-085-hewuji:p001:m0106"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-085",
+      "chapter_id": "c-jinshu-085-hewuji",
+      "source_id": "s-jinshu-085-hewuji-ws1543643",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -196,6 +241,32 @@
           "source-evidence/jin064-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-085-hewuji",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-085",
+      "source_id": "s-jinshu-085-hewuji-ws1543643",
+      "source": {
+        "title": "晉書卷八十五·何無忌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543643",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543643",
+        "revision_id": 1543643,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十五·何無忌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin085-roll/ws1543643.wikitext",
+        "raw_file_sha256": "0f7e99b32af6f531fef72cbfde87ffb6f9798d551da078ff9af7d14cd3aab1c3",
+        "collation_witnesses": [
+          "source-evidence/jin085-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -247,6 +318,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "其指元顯；沖傳另明稱次子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin085-yan-zhang",
+      "subject_person_id": "lgo_bnf_4pb",
+      "object_person_id": "c03_362_4d7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "會稽世子元顯子彥章封東海王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-085",
+          "chapter_id": "c-jinshu-085-hewuji",
+          "source_id": "s-jinshu-085-hewuji-ws1543643",
+          "paragraph_id": "c-jinshu-085-hewuji:p001",
+          "quote": "何無忌，東海郯人也。少有大志，忠亮任氣，人有不稱其心者，輒形於言色。州辟從事，轉太學博士。鎮北將軍劉牢之，即其舅也，時鎮京口，每有大事，常與參議之。會稽世子元顯子彥章封東海王，以無忌為國中尉，加廣武將軍。及桓玄害彥章於市，無忌入市慟哭而出，時人義焉。隨牢之南征桓玄，牢之將降于玄也，無忌屢諫，辭旨甚切，牢之不從。及玄篡位，無忌與玄吏部郎曹靖之有舊，請蒞小縣。靖之白玄，玄不許，無忌乃還京口。",
+          "subject_person_mention_id": "c-jinshu-085-hewuji:p001:m0081",
+          "object_person_mention_id": "c-jinshu-085-hewuji:p001:m0078"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷六十四作彥璋；傳及武英殿數位轉錄作彥章。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -341,6 +438,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "其指元顯；沖傳另明稱次子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin085-yan-zhang",
+      "subject_person_id": "lgo_bnf_4pb",
+      "object_person_id": "c03_362_4d7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "會稽世子元顯子彥章封東海王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-085",
+          "chapter_id": "c-jinshu-085-hewuji",
+          "source_id": "s-jinshu-085-hewuji-ws1543643",
+          "paragraph_id": "c-jinshu-085-hewuji:p001",
+          "quote": "何無忌，東海郯人也。少有大志，忠亮任氣，人有不稱其心者，輒形於言色。州辟從事，轉太學博士。鎮北將軍劉牢之，即其舅也，時鎮京口，每有大事，常與參議之。會稽世子元顯子彥章封東海王，以無忌為國中尉，加廣武將軍。及桓玄害彥章於市，無忌入市慟哭而出，時人義焉。隨牢之南征桓玄，牢之將降于玄也，無忌屢諫，辭旨甚切，牢之不從。及玄篡位，無忌與玄吏部郎曹靖之有舊，請蒞小縣。靖之白玄，玄不許，無忌乃還京口。",
+          "subject_person_mention_id": "c-jinshu-085-hewuji:p001:m0081",
+          "object_person_mention_id": "c-jinshu-085-hewuji:p001:m0078"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷六十四作彥璋；傳及武英殿數位轉錄作彥章。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
