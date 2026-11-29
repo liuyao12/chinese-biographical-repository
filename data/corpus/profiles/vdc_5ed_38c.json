@@ -184,6 +184,41 @@
       "chapter_id": "c-jinshu-067-wenqiao",
       "source_id": "s-jinshu-067-wenqiao",
       "work_title": "晉書"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "晉書卷七十七·褚翜",
+      "paragraph_id": "c-jinshu-077-chusha:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "南尹舉翜行本縣事。及天下鼎沸，翜招合同志，將圖過江，先移住陽城界。潁川庾敳，即翜之舅也，亦憂世亂，以家付翜。翜道斷，不得前。東海王越以為參軍，辭疾不就。",
+      "paragraph_ids": [
+        "c-jinshu-077-chusha:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-chusha:p001:m0128"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-chusha:p001:m0128": "c-jinshu-077-chusha:p001"
+      },
+      "mention_id": "c-jinshu-077-chusha:p001:m0128",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-chusha:p001:m0128",
+          "mention_ids": [
+            "c-jinshu-077-chusha:p001:m0128"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-chusha",
+      "source_id": "s-jinshu-077-chusha-ws8750392",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -270,6 +305,32 @@
           "source-evidence/jin067-wenqiao-main/reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-077-chusha",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-chusha-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·褚翜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·褚翜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -278,6 +339,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-077-chusha:kinship1-126",
+      "kind": "kinship",
+      "person_id": "vdc_5ed_38c",
+      "source_quote": "潁川庾敳，即翜之舅也",
+      "reading": "記舅庾敳將家付翜。",
+      "note": "記舅庾敳將家付翜。",
+      "paragraph_id": "c-jinshu-077-chusha:p001",
+      "start_codepoint": 126,
+      "end_codepoint": 136,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-077-chusha",
+      "source_id": "s-jinshu-077-chusha-ws8750392"
+    }
+  ],
   "person_ids": [
     "vdc_5ed_38c"
   ],
