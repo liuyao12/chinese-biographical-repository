@@ -162,6 +162,41 @@
     {
       "number": 77,
       "category": "",
+      "title": "晉書卷七十七·蔡裔",
+      "paragraph_id": "c-jinshu-077-caiyi:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "蔡裔者，有勇氣，聲若雷震。嘗有二偷入室，裔拊床一呼，而盜俱隕，故浩委以軍鋒焉。",
+      "paragraph_ids": [
+        "c-jinshu-077-caiyi:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-caiyi:p001:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-caiyi:p001:m0000": "c-jinshu-077-caiyi:p001"
+      },
+      "mention_id": "c-jinshu-077-caiyi:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-caiyi:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-077-caiyi:p001:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-caiyi",
+      "source_id": "s-jinshu-077-caiyi-ws8750392",
+      "work_title": "晉書"
+    },
+    {
+      "number": 77,
+      "category": "",
       "title": "殷浩完整本傳",
       "paragraph_id": "c-jinshu-077-yinhao:p006",
       "count": 1,
@@ -198,6 +233,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-077-caiyi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-caiyi-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·蔡裔",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·蔡裔",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-077-yinhao",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-077",
@@ -219,7 +280,10 @@
         "normalization": {
           "character_conversion": "none",
           "extraction_note": "008除頁碼連接同一完整紀年；077僅去除維基排版前綴，原字／標點不校改。"
-        }
+        },
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
       }
     }
   ],

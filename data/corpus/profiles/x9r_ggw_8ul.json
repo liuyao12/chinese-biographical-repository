@@ -6,7 +6,8 @@
   "identity_note": "固定王衍敘事單元來源身份；不加typed親屬、不以同名逕合。",
   "review": "ai_provisional",
   "names": [
-    "顧愷之"
+    "顧愷之",
+    "凱之"
   ],
   "titles": [],
   "addresses": [],
@@ -44,6 +45,41 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-wangyan",
       "source_id": "s-jinshu-043-ws2618531-wangrong",
+      "work_title": "晉書"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "晉書卷七十七·顧悅之",
+      "paragraph_id": "c-jinshu-077-guyuezhi:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，又與朝臣爭論，故眾無以奪焉。時人咸稱之。為州別駕，曆尚書右丞，卒。子凱之，別有傳。",
+      "paragraph_ids": [
+        "c-jinshu-077-guyuezhi:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-077-guyuezhi:p001:m0116"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-077-guyuezhi:p001:m0116": "c-jinshu-077-guyuezhi:p001"
+      },
+      "mention_id": "c-jinshu-077-guyuezhi:p001:m0116",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-077-guyuezhi:p001:m0116",
+          "mention_ids": [
+            "c-jinshu-077-guyuezhi:p001:m0116"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "chapter_id": "c-jinshu-077-guyuezhi",
+      "source_id": "s-jinshu-077-guyuezhi-ws8750392",
       "work_title": "晉書"
     }
   ],
@@ -89,18 +125,115 @@
           "source-evidence/jin043-wangyan-main/reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-077-guyuezhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-077",
+      "source_id": "s-jinshu-077-guyuezhi-ws8750392",
+      "source": {
+        "title": "晉書卷七十七·顧悅之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=8750392",
+        "revision_id": "8750392",
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷七十七·顧悅之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin077-roll/ws8750392.wikitext",
+        "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
+        "collation_witnesses": [
+          "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin077-gu-kaizhi",
+      "subject_person_id": "x9r_ggw_8ul",
+      "object_person_id": "ha8_qxe_86d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子凱之，別有傳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-077",
+          "chapter_id": "c-jinshu-077-guyuezhi",
+          "source_id": "s-jinshu-077-guyuezhi-ws8750392",
+          "paragraph_id": "c-jinshu-077-guyuezhi:p001",
+          "quote": "顧悅之，字君叔，少有義行。與簡文同年，而髮早白。帝問其故。對曰：「松柏之姿，經霜猶茂；蒲柳常質，望秋先零。」簡文悅其對。始將抗表訟浩，浩親故多謂非宜，悅之決意以聞，又與朝臣爭論，故眾無以奪焉。時人咸稱之。為州別駕，曆尚書右丞，卒。子凱之，別有傳。",
+          "subject_person_mention_id": "c-jinshu-077-guyuezhi:p001:m0116",
+          "object_person_mention_id": "c-jinshu-077-guyuezhi:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷九十二作顧愷之，並載父悅之及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "ha8_qxe_86d": "顧悅之",
     "x9r_ggw_8ul": "顧愷之〔作王衍畫贊者〕"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-077-guyuezhi:textual_variant1-115",
+      "kind": "textual_variant",
+      "person_id": "x9r_ggw_8ul",
+      "source_quote": "子凱之，別有傳",
+      "reading": "卷九十二作愷之，所載父名一致。",
+      "note": "卷九十二作愷之，所載父名一致。",
+      "paragraph_id": "c-jinshu-077-guyuezhi:p001",
+      "start_codepoint": 115,
+      "end_codepoint": 122,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-077-guyuezhi",
+      "source_id": "s-jinshu-077-guyuezhi-ws8750392"
+    }
+  ],
   "person_ids": [
     "x9r_ggw_8ul"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin077-gu-kaizhi",
+      "subject_person_id": "x9r_ggw_8ul",
+      "object_person_id": "ha8_qxe_86d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子凱之，別有傳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-077",
+          "chapter_id": "c-jinshu-077-guyuezhi",
+          "source_id": "s-jinshu-077-guyuezhi-ws8750392",
+          "paragraph_id": "c-jinshu-077-guyuezhi:p001",
+          "quote": "顧悅之，字君叔，少有義行。與簡文同年，而髮早白。帝問其故。對曰：「松柏之姿，經霜猶茂；蒲柳常質，望秋先零。」簡文悅其對。始將抗表訟浩，浩親故多謂非宜，悅之決意以聞，又與朝臣爭論，故眾無以奪焉。時人咸稱之。為州別駕，曆尚書右丞，卒。子凱之，別有傳。",
+          "subject_person_mention_id": "c-jinshu-077-guyuezhi:p001:m0116",
+          "object_person_mention_id": "c-jinshu-077-guyuezhi:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷九十二作顧愷之，並載父悅之及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],
