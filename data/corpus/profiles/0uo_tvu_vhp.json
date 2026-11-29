@@ -8,7 +8,8 @@
   "names": [
     "范晷",
     "範晷",
-    "晷"
+    "晷",
+    "彥長"
   ],
   "titles": [
     {
@@ -214,6 +215,50 @@
       "chapter_id": "c-jinshu-075-fanwang",
       "source_id": "s-jinshu-075-fanwang-ws2645530",
       "work_title": "晉書"
+    },
+    {
+      "number": 90,
+      "category": "",
+      "title": "晉書卷九十·范晷",
+      "paragraph_id": "c-jinshu-090-fangui:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "范晷，字彥長，南陽順陽人也。少遊學清河，遂徙家僑居。郡命為五官掾，曆河內郡丞。太守裴楷雅知之，薦為侍御史。調補上谷太守，遭喪，不之官。後為司徒左長史，轉馮翊太守，甚有政能，善於綏撫，百姓愛悅之。徵拜少府，",
+      "paragraph_ids": [
+        "c-jinshu-090-fangui:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-090-fangui:p001:m0000",
+        "c-jinshu-090-fangui:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-090-fangui:p001:m0000": "c-jinshu-090-fangui:p001",
+        "c-jinshu-090-fangui:p001:m0004": "c-jinshu-090-fangui:p001"
+      },
+      "mention_id": "c-jinshu-090-fangui:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-090-fangui:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-090-fangui:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-090-fangui:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-090-fangui:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-090",
+      "chapter_id": "c-jinshu-090-fangui",
+      "source_id": "s-jinshu-090-fangui-ws2835599",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -298,6 +343,32 @@
           "source-evidence/jin075-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-090-fangui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-090",
+      "source_id": "s-jinshu-090-fangui-ws2835599",
+      "source": {
+        "title": "晉書卷九十·范晷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835599",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835599",
+        "revision_id": 2835599,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十·范晷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin090-roll/ws2835599.wikitext",
+        "raw_file_sha256": "c23510cb7b1d2c2944c9846d50fea7af1ae654ef3b70f73e5bd9c37f4e080a7c",
+        "collation_witnesses": [
+          "source-evidence/jin090-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -326,11 +397,65 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jin090-fan-guang",
+      "subject_person_id": "v4u_myq_qwt",
+      "object_person_id": "0uo_tvu_vhp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "二子：廣、稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-090",
+          "chapter_id": "c-jinshu-090-fangui",
+          "source_id": "s-jinshu-090-fangui-ws2835599",
+          "paragraph_id": "c-jinshu-090-fangui:p001",
+          "quote": "范晷，字彥長，南陽順陽人也。少遊學清河，遂徙家僑居。郡命為五官掾，曆河內郡丞。太守裴楷雅知之，薦為侍御史。調補上谷太守，遭喪，不之官。後為司徒左長史，轉馮翊太守，甚有政能，善於綏撫，百姓愛悅之。徵拜少府，出為涼州刺史，轉雍州。于時西土荒毀，氏羌蹈藉，田桑失收，百姓困弊，晷傾心化導，勸以農桑，所部甚賴之。元康中，加左將軍，卒于官。二子：廣、稚。",
+          "subject_person_mention_id": "c-jinshu-090-fangui:p001:m0168",
+          "object_person_mention_id": "c-jinshu-090-fangui:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與後一章晷子廣之題互證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin090-fan-zhi",
+      "subject_person_id": "5cs_x81_qgm",
+      "object_person_id": "0uo_tvu_vhp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "二子：廣、稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-090",
+          "chapter_id": "c-jinshu-090-fangui",
+          "source_id": "s-jinshu-090-fangui-ws2835599",
+          "paragraph_id": "c-jinshu-090-fangui:p001",
+          "quote": "范晷，字彥長，南陽順陽人也。少遊學清河，遂徙家僑居。郡命為五官掾，曆河內郡丞。太守裴楷雅知之，薦為侍御史。調補上谷太守，遭喪，不之官。後為司徒左長史，轉馮翊太守，甚有政能，善於綏撫，百姓愛悅之。徵拜少府，出為涼州刺史，轉雍州。于時西土荒毀，氏羌蹈藉，田桑失收，百姓困弊，晷傾心化導，勸以農桑，所部甚賴之。元康中，加左將軍，卒于官。二子：廣、稚。",
+          "subject_person_mention_id": "c-jinshu-090-fangui:p001:m0170",
+          "object_person_mention_id": "c-jinshu-090-fangui:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與卷七十五范汪祖晷、父稚互證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "0uo_tvu_vhp": "范晷〔少府〕",
-    "ae7_dcf_084": "范汪"
+    "5cs_x81_qgm": "范稚〔范汪父〕",
+    "ae7_dcf_084": "范汪",
+    "v4u_myq_qwt": "范廣"
   },
   "dates": [],
   "name_components": [],
@@ -360,6 +485,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "卷九十范晷傳記轉雍州與二子廣、稚。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin090-fan-guang",
+      "subject_person_id": "v4u_myq_qwt",
+      "object_person_id": "0uo_tvu_vhp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "二子：廣、稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-090",
+          "chapter_id": "c-jinshu-090-fangui",
+          "source_id": "s-jinshu-090-fangui-ws2835599",
+          "paragraph_id": "c-jinshu-090-fangui:p001",
+          "quote": "范晷，字彥長，南陽順陽人也。少遊學清河，遂徙家僑居。郡命為五官掾，曆河內郡丞。太守裴楷雅知之，薦為侍御史。調補上谷太守，遭喪，不之官。後為司徒左長史，轉馮翊太守，甚有政能，善於綏撫，百姓愛悅之。徵拜少府，出為涼州刺史，轉雍州。于時西土荒毀，氏羌蹈藉，田桑失收，百姓困弊，晷傾心化導，勸以農桑，所部甚賴之。元康中，加左將軍，卒于官。二子：廣、稚。",
+          "subject_person_mention_id": "c-jinshu-090-fangui:p001:m0168",
+          "object_person_mention_id": "c-jinshu-090-fangui:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與後一章晷子廣之題互證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin090-fan-zhi",
+      "subject_person_id": "5cs_x81_qgm",
+      "object_person_id": "0uo_tvu_vhp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "二子：廣、稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-090",
+          "chapter_id": "c-jinshu-090-fangui",
+          "source_id": "s-jinshu-090-fangui-ws2835599",
+          "paragraph_id": "c-jinshu-090-fangui:p001",
+          "quote": "范晷，字彥長，南陽順陽人也。少遊學清河，遂徙家僑居。郡命為五官掾，曆河內郡丞。太守裴楷雅知之，薦為侍御史。調補上谷太守，遭喪，不之官。後為司徒左長史，轉馮翊太守，甚有政能，善於綏撫，百姓愛悅之。徵拜少府，出為涼州刺史，轉雍州。于時西土荒毀，氏羌蹈藉，田桑失收，百姓困弊，晷傾心化導，勸以農桑，所部甚賴之。元康中，加左將軍，卒于官。二子：廣、稚。",
+          "subject_person_mention_id": "c-jinshu-090-fangui:p001:m0170",
+          "object_person_mention_id": "c-jinshu-090-fangui:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與卷七十五范汪祖晷、父稚互證。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

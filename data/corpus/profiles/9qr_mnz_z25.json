@@ -6,7 +6,8 @@
   "identity_note": "四晉完整選定單元來源內身份暫定；不把近似人名、同姓、遠祖報說變成近親或同人。",
   "review": "ai_provisional",
   "names": [
-    "吉挹"
+    "吉挹",
+    "祖沖"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,60 @@
       "chapter_id": "c-jinshu-074-huan-family",
       "source_id": "s-jinshu-074-ws1536331",
       "work_title": "晉書"
+    },
+    {
+      "number": 89,
+      "category": "",
+      "title": "晉書卷八十九·吉挹",
+      "paragraph_id": "c-jinshu-089-jiyi:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "吉挹，字祖沖，馮翊蓮芍人也。祖朗，湣帝時為御史中丞。西朝不守，朗歎曰：「吾智不能謀，勇不能死，何忍君臣相隨北面事賊虜乎！」乃自殺。挹少有志節。孝武帝初，苻堅陷梁益，桓豁表挹為魏興太守，尋加輕車將軍，領晉昌",
+      "paragraph_ids": [
+        "c-jinshu-089-jiyi:p001",
+        "c-jinshu-089-jiyi:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-089-jiyi:p001:m0000",
+        "c-jinshu-089-jiyi:p001:m0004",
+        "c-jinshu-089-jiyi:p002:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-089-jiyi:p001:m0000": "c-jinshu-089-jiyi:p001",
+        "c-jinshu-089-jiyi:p001:m0004": "c-jinshu-089-jiyi:p001",
+        "c-jinshu-089-jiyi:p002:m0021": "c-jinshu-089-jiyi:p002"
+      },
+      "mention_id": "c-jinshu-089-jiyi:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-089-jiyi:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-089-jiyi:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-089-jiyi:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-089-jiyi:p001:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-089-jiyi:p002:m0021",
+          "mention_ids": [
+            "c-jinshu-089-jiyi:p002:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-089",
+      "chapter_id": "c-jinshu-089-jiyi",
+      "source_id": "s-jinshu-089-jiyi-ws2835777",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -82,10 +137,64 @@
           "source-evidence/jin074-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-089-jiyi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-089",
+      "source_id": "s-jinshu-089-jiyi-ws2835777",
+      "source": {
+        "title": "晉書卷八十九·吉挹",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835777",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835777",
+        "revision_id": 2835777,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十九·吉挹",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin089-roll/ws2835777.wikitext",
+        "raw_file_sha256": "983884326e197c3a4d3f508040dea757f67f2db7c1900d0df32df360dd1cf79a",
+        "collation_witnesses": [
+          "source-evidence/jin089-roll/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin089-ji-lang",
+      "subject_person_id": "9qr_mnz_z25",
+      "object_person_id": "7kg_bsj_yc8",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖朗，湣帝時為御史中丞"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-089",
+          "chapter_id": "c-jinshu-089-jiyi",
+          "source_id": "s-jinshu-089-jiyi-ws2835777",
+          "paragraph_id": "c-jinshu-089-jiyi:p001",
+          "quote": "吉挹，字祖沖，馮翊蓮芍人也。祖朗，湣帝時為御史中丞。西朝不守，朗歎曰：「吾智不能謀，勇不能死，何忍君臣相隨北面事賊虜乎！」乃自殺。挹少有志節。孝武帝初，苻堅陷梁益，桓豁表挹為魏興太守，尋加輕車將軍，領晉昌太守。以距堅之功，拜員外散騎侍郎。苻堅將韋鐘攻魏興，挹遣眾距之，斬七百餘級，加督五郡軍事。鐘率眾欲趣襄陽，挹又邀擊，斬五千餘級。鐘怒，回軍圍之，挹又屢挫其銳。其後賊眾繼至，挹力不能抗，城將陷，引刃欲自殺，其友止之曰：「且苟存以展他計，為計不立，死未晚也。」挹不從，友人逼奪其刀。會賊執之，挹閉口不言，不食而死。",
+          "subject_person_mention_id": "c-jinshu-089-jiyi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-089-jiyi:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "桓沖表亦稱祖朗。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "7kg_bsj_yc8": "吉朗",
     "9qr_mnz_z25": "吉挹"
   },
   "dates": [],
@@ -93,7 +202,34 @@
   "person_ids": [
     "9qr_mnz_z25"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin089-ji-lang",
+      "subject_person_id": "9qr_mnz_z25",
+      "object_person_id": "7kg_bsj_yc8",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖朗，湣帝時為御史中丞"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-089",
+          "chapter_id": "c-jinshu-089-jiyi",
+          "source_id": "s-jinshu-089-jiyi-ws2835777",
+          "paragraph_id": "c-jinshu-089-jiyi:p001",
+          "quote": "吉挹，字祖沖，馮翊蓮芍人也。祖朗，湣帝時為御史中丞。西朝不守，朗歎曰：「吾智不能謀，勇不能死，何忍君臣相隨北面事賊虜乎！」乃自殺。挹少有志節。孝武帝初，苻堅陷梁益，桓豁表挹為魏興太守，尋加輕車將軍，領晉昌太守。以距堅之功，拜員外散騎侍郎。苻堅將韋鐘攻魏興，挹遣眾距之，斬七百餘級，加督五郡軍事。鐘率眾欲趣襄陽，挹又邀擊，斬五千餘級。鐘怒，回軍圍之，挹又屢挫其銳。其後賊眾繼至，挹力不能抗，城將陷，引刃欲自殺，其友止之曰：「且苟存以展他計，為計不立，死未晚也。」挹不從，友人逼奪其刀。會賊執之，挹閉口不言，不食而死。",
+          "subject_person_mention_id": "c-jinshu-089-jiyi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-089-jiyi:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "桓沖表亦稱祖朗。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

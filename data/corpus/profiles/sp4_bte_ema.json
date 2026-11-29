@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "id": "sp4_bte_ema",
+  "canonical_person_id": "sp4_bte_ema",
+  "label": "棗腆",
+  "identity_note": "棗腆，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "腆",
+    "玄方"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 92,
+      "category": "",
+      "title": "晉書卷九十二·棗據",
+      "paragraph_id": "c-jinshu-092-zaoju:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子腆，字玄方，亦以文章顯。永嘉中為襄城太守。弟嵩，字台產，才藝尤美，為太子中庶子、散騎常侍，為石勒所殺。",
+      "paragraph_ids": [
+        "c-jinshu-092-zaoju:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-092-zaoju:p002:m0001",
+        "c-jinshu-092-zaoju:p002:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-092-zaoju:p002:m0001": "c-jinshu-092-zaoju:p002",
+        "c-jinshu-092-zaoju:p002:m0004": "c-jinshu-092-zaoju:p002"
+      },
+      "mention_id": "c-jinshu-092-zaoju:p002:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-092-zaoju:p002:m0001",
+          "mention_ids": [
+            "c-jinshu-092-zaoju:p002:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-092-zaoju:p002:m0004",
+          "mention_ids": [
+            "c-jinshu-092-zaoju:p002:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "chapter_id": "c-jinshu-092-zaoju",
+      "source_id": "s-jinshu-092-zaoju-ws2835641",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-092-zaoju",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-092",
+      "source_id": "s-jinshu-092-zaoju-ws2835641",
+      "source": {
+        "title": "晉書卷九十二·棗據",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835641",
+        "revision_id": 2835641,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十二·棗據",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin092-roll/ws2835641.wikitext",
+        "raw_file_sha256": "2088778269922e63797ae3420bf72ddf97e4615516dfab674b8b504e2fc47233",
+        "collation_witnesses": [
+          "source-evidence/jin092-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin092-zao-song",
+      "subject_person_id": "sp4_bte_ema",
+      "object_person_id": "35a_686_f5b",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟嵩，字台產"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-zaoju",
+          "source_id": "s-jinshu-092-zaoju-ws2835641",
+          "paragraph_id": "c-jinshu-092-zaoju:p002",
+          "quote": "子腆，字玄方，亦以文章顯。永嘉中為襄城太守。弟嵩，字台產，才藝尤美，為太子中庶子、散騎常侍，為石勒所殺。",
+          "subject_person_mention_id": "c-jinshu-092-zaoju:p002:m0001",
+          "object_person_mention_id": "c-jinshu-092-zaoju:p002:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承棗腆，二人有字及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "35a_686_f5b": "棗嵩",
+    "sp4_bte_ema": "棗腆"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-092-zaoju:kinship2-0",
+      "kind": "kinship",
+      "person_id": "sp4_bte_ema",
+      "source_quote": "子腆，字玄方",
+      "reading": "緊承棗據。",
+      "note": "緊承棗據。",
+      "paragraph_id": "c-jinshu-092-zaoju:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-092-zaoju",
+      "source_id": "s-jinshu-092-zaoju-ws2835641"
+    }
+  ],
+  "person_ids": [
+    "sp4_bte_ema"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin092-zao-song",
+      "subject_person_id": "sp4_bte_ema",
+      "object_person_id": "35a_686_f5b",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟嵩，字台產"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-092",
+          "chapter_id": "c-jinshu-092-zaoju",
+          "source_id": "s-jinshu-092-zaoju-ws2835641",
+          "paragraph_id": "c-jinshu-092-zaoju:p002",
+          "quote": "子腆，字玄方，亦以文章顯。永嘉中為襄城太守。弟嵩，字台產，才藝尤美，為太子中庶子、散騎常侍，為石勒所殺。",
+          "subject_person_mention_id": "c-jinshu-092-zaoju:p002:m0001",
+          "object_person_mention_id": "c-jinshu-092-zaoju:p002:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承棗腆，二人有字及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

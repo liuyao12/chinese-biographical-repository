@@ -6,7 +6,8 @@
   "identity_note": "虞悝，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "虞悝"
+    "虞悝",
+    "悝"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,61 @@
       "chapter_id": "c-jinshu-070-dengqian",
       "source_id": "s-jinshu-070-dengqian-ws2595540",
       "work_title": "晉書"
+    },
+    {
+      "number": 89,
+      "category": "",
+      "title": "晉書卷八十九·虞悝",
+      "paragraph_id": "c-jinshu-089-yukui:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "虞悝，長沙人也。弟望，字子都。並有士操，孝悌廉信，為鄉黨所稱，而俱好臧否，以人倫為己任。少仕州郡，兄弟更為治中、別駕。元帝為丞相，招延四方之士，多辟府掾，時人謂之「百六掾」。望亦被召，恥而不應。",
+      "paragraph_ids": [
+        "c-jinshu-089-yukui:p001",
+        "c-jinshu-089-yukui:p002",
+        "c-jinshu-089-yukui:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-089-yukui:p001:m0000",
+        "c-jinshu-089-yukui:p002:m0319",
+        "c-jinshu-089-yukui:p003:m0106"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-089-yukui:p001:m0000": "c-jinshu-089-yukui:p001",
+        "c-jinshu-089-yukui:p002:m0319": "c-jinshu-089-yukui:p002",
+        "c-jinshu-089-yukui:p003:m0106": "c-jinshu-089-yukui:p003"
+      },
+      "mention_id": "c-jinshu-089-yukui:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-089-yukui:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-089-yukui:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-089-yukui:p002:m0319",
+          "mention_ids": [
+            "c-jinshu-089-yukui:p002:m0319"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-089-yukui:p003:m0106",
+          "mention_ids": [
+            "c-jinshu-089-yukui:p003:m0106"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-089",
+      "chapter_id": "c-jinshu-089-yukui",
+      "source_id": "s-jinshu-089-yukui-ws2835777",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -74,18 +130,99 @@
           "source-evidence/jin070-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-089-yukui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-089",
+      "source_id": "s-jinshu-089-yukui-ws2835777",
+      "source": {
+        "title": "晉書卷八十九·虞悝",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835777",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2835777",
+        "revision_id": 2835777,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十九·虞悝",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin089-roll/ws2835777.wikitext",
+        "raw_file_sha256": "983884326e197c3a4d3f508040dea757f67f2db7c1900d0df32df360dd1cf79a",
+        "collation_witnesses": [
+          "source-evidence/jin089-roll/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin089-yu-wang",
+      "subject_person_id": "04r_hvw_9ri",
+      "object_person_id": "6ee_qwo_wb0",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟望，字子都"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-089",
+          "chapter_id": "c-jinshu-089-yukui",
+          "source_id": "s-jinshu-089-yukui-ws2835777",
+          "paragraph_id": "c-jinshu-089-yukui:p001",
+          "quote": "虞悝，長沙人也。弟望，字子都。並有士操，孝悌廉信，為鄉黨所稱，而俱好臧否，以人倫為己任。少仕州郡，兄弟更為治中、別駕。元帝為丞相，招延四方之士，多辟府掾，時人謂之「百六掾」。望亦被召，恥而不應。",
+          "subject_person_mention_id": "c-jinshu-089-yukui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-089-yukui:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "虞望在同傳記官、作戰、卒與追贈。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "04r_hvw_9ri": "虞悝"
+    "04r_hvw_9ri": "虞悝",
+    "6ee_qwo_wb0": "虞望"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "04r_hvw_9ri"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin089-yu-wang",
+      "subject_person_id": "04r_hvw_9ri",
+      "object_person_id": "6ee_qwo_wb0",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟望，字子都"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-089",
+          "chapter_id": "c-jinshu-089-yukui",
+          "source_id": "s-jinshu-089-yukui-ws2835777",
+          "paragraph_id": "c-jinshu-089-yukui:p001",
+          "quote": "虞悝，長沙人也。弟望，字子都。並有士操，孝悌廉信，為鄉黨所稱，而俱好臧否，以人倫為己任。少仕州郡，兄弟更為治中、別駕。元帝為丞相，招延四方之士，多辟府掾，時人謂之「百六掾」。望亦被召，恥而不應。",
+          "subject_person_mention_id": "c-jinshu-089-yukui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-089-yukui:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "虞望在同傳記官、作戰、卒與追贈。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],
