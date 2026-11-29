@@ -10,7 +10,8 @@
     "勲",
     "司馬勳",
     "勳",
-    "司勳"
+    "司勳",
+    "偉長"
   ],
   "titles": [
     {
@@ -291,6 +292,70 @@
       "book_id": "b-jinshu-008",
       "chapter_id": "c-jinshu-008-yonghe5",
       "source_id": "s-jinshu-008-yonghe5",
+      "work_title": "晉書"
+    },
+    {
+      "number": 37,
+      "category": "",
+      "title": "晉書卷三十七·司馬勳",
+      "paragraph_id": "c-jinshu-037-simaxun:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "後遂之曾孫勳字偉長，年十餘歲，湣帝末，長安陷，劉曜將令狐泥養為子。及壯，便弓馬，能左右射，咸和六年，自關右還，自列云「是大長秋恂之玄孫，冠軍將軍濟南惠王遂之曾孫，略陽太守瓘之子」，遂拜謁者僕射，以勇聞。",
+      "paragraph_ids": [
+        "c-jinshu-037-simaxun:p001",
+        "c-jinshu-037-simaxun:p002",
+        "c-jinshu-037-simaxun:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-037-simaxun:p001:m0005",
+        "c-jinshu-037-simaxun:p001:m0007",
+        "c-jinshu-037-simaxun:p002:m0018",
+        "c-jinshu-037-simaxun:p003:m0169"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-037-simaxun:p001:m0005": "c-jinshu-037-simaxun:p001",
+        "c-jinshu-037-simaxun:p001:m0007": "c-jinshu-037-simaxun:p001",
+        "c-jinshu-037-simaxun:p002:m0018": "c-jinshu-037-simaxun:p002",
+        "c-jinshu-037-simaxun:p003:m0169": "c-jinshu-037-simaxun:p003"
+      },
+      "mention_id": "c-jinshu-037-simaxun:p001:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-037-simaxun:p001:m0005",
+          "mention_ids": [
+            "c-jinshu-037-simaxun:p001:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simaxun:p001:m0007",
+          "mention_ids": [
+            "c-jinshu-037-simaxun:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simaxun:p002:m0018",
+          "mention_ids": [
+            "c-jinshu-037-simaxun:p002:m0018"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simaxun:p003:m0169",
+          "mention_ids": [
+            "c-jinshu-037-simaxun:p003:m0169"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "chapter_id": "c-jinshu-037-simaxun",
+      "source_id": "s-jinshu-037-simaxun-ws2630018",
       "work_title": "晉書"
     },
     {
@@ -619,6 +684,32 @@
             "raw_quote_sha256": "467d4f73ed5ec054904e7a8c5a653931cd6682c80d08a4ee33b92f7fc8429e12",
             "whole_source_sha256": "6539d461157492a6e729e683ccd0f4abed8e7a5e05d52c9d5202591f8811fc42"
           }
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-037-simaxun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "source_id": "s-jinshu-037-simaxun-ws2630018",
+      "source": {
+        "title": "晉書卷三十七·司馬勳",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "revision_id": 2630018,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十七·司馬勳",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin098-wangdun-main/external/j37-ws2630018.wikitext",
+        "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
+        "collation_witnesses": [
+          "source-evidence/jin037-roll/volume-reading.json"
         ]
       }
     },
@@ -960,6 +1051,34 @@
     }
   ],
   "source_reading_cases": [
+    {
+      "id": "c-jinshu-037-simaxun:source_review1-55",
+      "kind": "source_review",
+      "person_id": "8dm_11s_z5x",
+      "source_quote": "自列云",
+      "reading": "分記司馬勳自陳曾祖、父之語和本傳題署。",
+      "note": "分記司馬勳自陳曾祖、父之語和本傳題署。",
+      "paragraph_id": "c-jinshu-037-simaxun:p001",
+      "start_codepoint": 55,
+      "end_codepoint": 58,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-037-simaxun",
+      "source_id": "s-jinshu-037-simaxun-ws2630018"
+    },
+    {
+      "id": "c-jinshu-037-simaxun:source_review3-151",
+      "kind": "source_review",
+      "person_id": "8dm_11s_z5x",
+      "source_quote": "自號梁益二州牧、成都王",
+      "reading": "帝紀分記起兵、自號和翌年被斬。",
+      "note": "帝紀分記起兵、自號和翌年被斬。",
+      "paragraph_id": "c-jinshu-037-simaxun:p003",
+      "start_codepoint": 151,
+      "end_codepoint": 162,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-037-simaxun",
+      "source_id": "s-jinshu-037-simaxun-ws2630018"
+    },
     {
       "id": "c-jinshu-073-yuyi:identity11-241",
       "kind": "identity",

@@ -6,7 +6,8 @@
   "identity_note": "本固定卷010單元及獨立大阪1670接口內辨識；正文與裴注、引古、書信及作者分域。未補本傳之外出生、母親、任職年代；異名疑讀另留未決。",
   "review": "ai_provisional",
   "names": [
-    "悝"
+    "悝",
+    "荀悝"
   ],
   "titles": [],
   "addresses": [],
@@ -45,10 +46,71 @@
       "chapter_id": "c-sanguozhi-010-xunyu-xunyou-jiaxu",
       "source_id": "s-sanguozhi-010-xunyu-xunyou-jiaxu",
       "work_title": "三國志"
+    },
+    {
+      "number": 31,
+      "category": "",
+      "title": "晉書卷三十一·武悼楊皇后",
+      "paragraph_id": "c-jinshu-031-yangzhi:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "駿既死，詔使後軍將軍荀悝送后于永寧宮。特全后母高都君龐氏之命，聽就后居止。賈后諷群公有司奏曰：「皇太后陰漸姦謀，圖危社稷，飛箭繫書，要募將士，同惡相濟，自絕于天。魯侯絕文姜，春秋所許，蓋以奉順祖宗，任至公於天下。陛下雖懷無已",
+      "paragraph_ids": [
+        "c-jinshu-031-yangzhi:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-031-yangzhi:p003:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-031-yangzhi:p003:m0010": "c-jinshu-031-yangzhi:p003"
+      },
+      "mention_id": "c-jinshu-031-yangzhi:p003:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-031-yangzhi:p003:m0010",
+          "mention_ids": [
+            "c-jinshu-031-yangzhi:p003:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "chapter_id": "c-jinshu-031-yangzhi",
+      "source_id": "s-jinshu-031-yangzhi-ws2479706",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-031-yangzhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "source_id": "s-jinshu-031-yangzhi-ws2479706",
+      "source": {
+        "title": "晉書卷三十一·武悼楊皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "revision_id": 2479706,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十一·武悼楊皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/jinshu/031-jia-ws2479706.wikitext",
+        "raw_file_sha256": "fce325e2f752536c45c0b03e3fb7ead1f6808bc797adc186cfa32af8173b21b5",
+        "collation_witnesses": [
+          "source-evidence/jin031-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-010-xunyu-xunyou-jiaxu",
       "work_id": "w-sanguozhi",

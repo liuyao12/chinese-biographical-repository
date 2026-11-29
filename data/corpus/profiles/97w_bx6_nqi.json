@@ -6,7 +6,9 @@
   "identity_note": "本傳江州刺史，上虞潭並領安成太守。",
   "review": "ai_provisional",
   "names": [
-    "衛展"
+    "衛展",
+    "展",
+    "道舒"
   ],
   "titles": [
     {
@@ -60,6 +62,59 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 36,
+      "category": "",
+      "title": "晉書卷三十六·衛玠",
+      "paragraph_id": "c-jinshu-036-weijie:p005",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "恆族弟展字道舒，歷尚書郎、南陽太守。永嘉中，為江州刺史，累遷晉王大理。詔有考子證父，或鞭父母問子所在，展以為恐傷正教，並奏除之。中興建，為廷尉，上疏宜復肉刑，語在《刑法志》。卒，贈光祿大夫。",
+      "paragraph_ids": [
+        "c-jinshu-036-weijie:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-036-weijie:p005:m0003",
+        "c-jinshu-036-weijie:p005:m0005",
+        "c-jinshu-036-weijie:p005:m0051"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-036-weijie:p005:m0003": "c-jinshu-036-weijie:p005",
+        "c-jinshu-036-weijie:p005:m0005": "c-jinshu-036-weijie:p005",
+        "c-jinshu-036-weijie:p005:m0051": "c-jinshu-036-weijie:p005"
+      },
+      "mention_id": "c-jinshu-036-weijie:p005:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-036-weijie:p005:m0003",
+          "mention_ids": [
+            "c-jinshu-036-weijie:p005:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-036-weijie:p005:m0005",
+          "mention_ids": [
+            "c-jinshu-036-weijie:p005:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-036-weijie:p005:m0051",
+          "mention_ids": [
+            "c-jinshu-036-weijie:p005:m0051"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "chapter_id": "c-jinshu-036-weijie",
+      "source_id": "s-jinshu-036-weijie-ws2108231",
+      "work_title": "晉書"
+    },
     {
       "number": 60,
       "category": "",
@@ -204,6 +259,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-036-weijie",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "source_id": "s-jinshu-036-weijie-ws2108231",
+      "source": {
+        "title": "晉書卷三十六·衛玠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2108231",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2108231",
+        "revision_id": 2108231,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十六·衛玠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin044-wenxian/external/j36-ws2108231.wikitext",
+        "raw_file_sha256": "bd8c83b4af6103dd70fc16a72fd25d06aac33d8b06a37d93aa6ddeb8dfb10ac0",
+        "collation_witnesses": [
+          "source-evidence/jin036-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-060-miaoyin",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-060",
@@ -316,6 +397,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-036-weijie:kinship5-0",
+      "kind": "kinship",
+      "person_id": "97w_bx6_nqi",
+      "source_quote": "恆族弟展字道舒",
+      "reading": "族弟，不從同姓及族稱補共同祖名。",
+      "note": "族弟，不從同姓及族稱補共同祖名。",
+      "paragraph_id": "c-jinshu-036-weijie:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-036-weijie",
+      "source_id": "s-jinshu-036-weijie-ws2108231"
+    }
+  ],
   "person_ids": [
     "97w_bx6_nqi"
   ],

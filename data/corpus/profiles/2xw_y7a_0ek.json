@@ -48,6 +48,41 @@
       "work_title": "梁書"
     },
     {
+      "number": 32,
+      "category": "",
+      "title": "晉書卷三十二·成恭杜皇后",
+      "paragraph_id": "c-jinshu-032-du-lingyang:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孝武帝立，寧康二年，以后母裴氏為廣德縣君。裴氏名穆，長水校尉綽孫，太傅主簿遐女，太尉王夷甫外孫。中表之美，高於當世。遐隨東海王越遇害，無子。唯穆渡江，遂享榮慶，立第南掖門外，世所謂杜姥宅云。",
+      "paragraph_ids": [
+        "c-jinshu-032-du-lingyang:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-032-du-lingyang:p003:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-032-du-lingyang:p003:m0030": "c-jinshu-032-du-lingyang:p003"
+      },
+      "mention_id": "c-jinshu-032-du-lingyang:p003:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-032-du-lingyang:p003:m0030",
+          "mention_ids": [
+            "c-jinshu-032-du-lingyang:p003:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "chapter_id": "c-jinshu-032-du-lingyang",
+      "source_id": "s-jinshu-032-du-lingyang-ws1543614",
+      "work_title": "晉書"
+    },
+    {
       "number": 35,
       "category": "",
       "title": "裴楷及附傳近系",
@@ -114,6 +149,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-032-du-lingyang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "source_id": "s-jinshu-032-du-lingyang-ws1543614",
+      "source": {
+        "title": "晉書卷三十二·成恭杜皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "revision_id": 1543614,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十二·成恭杜皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin080-wang-xianzhi/external/jin32-ws1543614.wikitext",
+        "raw_file_sha256": "82cd88cad08dac2b1bbb57371dc460a43806730b4da42c143f041374bd6866c5",
+        "collation_witnesses": [
+          "source-evidence/jin032-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-035-peikai-family",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-035",
@@ -175,6 +236,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin032-pei-grandfather",
+      "subject_person_id": "e27_dne_k7s",
+      "object_person_id": "2xw_y7a_0ek",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "長水校尉綽孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-du-lingyang",
+          "source_id": "s-jinshu-032-du-lingyang-ws1543614",
+          "paragraph_id": "c-jinshu-032-du-lingyang:p003",
+          "quote": "孝武帝立，寧康二年，以后母裴氏為廣德縣君。裴氏名穆，長水校尉綽孫，太傅主簿遐女，太尉王夷甫外孫。中表之美，高於當世。遐隨東海王越遇害，無子。唯穆渡江，遂享榮慶，立第南掖門外，世所謂杜姥宅云。",
+          "subject_person_mention_id": "c-jinshu-032-du-lingyang:p003:m0013",
+          "object_person_mention_id": "c-jinshu-032-du-lingyang:p003:m0030"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文綽孫；梁代同名別錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin035-pei-chuo-kai",
       "subject_person_id": "2xw_y7a_0ek",
@@ -311,6 +398,7 @@
   "related_people": {
     "2xw_y7a_0ek": "綽〔康弟，楷弟〕",
     "530_f9d_4bd": "裴楷",
+    "e27_dne_k7s": "裴穆〔杜乂妻〕",
     "xyc_ae4_fbe": "遐〔綽子〕",
     "y8f_xr3_osd": "康〔晉太子左率，子野遠祖〕"
   },
@@ -320,6 +408,32 @@
     "2xw_y7a_0ek"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin032-pei-grandfather",
+      "subject_person_id": "e27_dne_k7s",
+      "object_person_id": "2xw_y7a_0ek",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "長水校尉綽孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-du-lingyang",
+          "source_id": "s-jinshu-032-du-lingyang-ws1543614",
+          "paragraph_id": "c-jinshu-032-du-lingyang:p003",
+          "quote": "孝武帝立，寧康二年，以后母裴氏為廣德縣君。裴氏名穆，長水校尉綽孫，太傅主簿遐女，太尉王夷甫外孫。中表之美，高於當世。遐隨東海王越遇害，無子。唯穆渡江，遂享榮慶，立第南掖門外，世所謂杜姥宅云。",
+          "subject_person_mention_id": "c-jinshu-032-du-lingyang:p003:m0013",
+          "object_person_mention_id": "c-jinshu-032-du-lingyang:p003:m0030"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文綽孫；梁代同名別錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin035-pei-chuo-kai",
       "subject_person_id": "2xw_y7a_0ek",

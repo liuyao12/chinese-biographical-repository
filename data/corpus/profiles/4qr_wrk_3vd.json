@@ -49,6 +49,51 @@
     {
       "number": 32,
       "category": "",
+      "title": "晉書卷三十二·明穆庾皇后",
+      "paragraph_id": "c-jinshu-032-yu-wenjun:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "明穆庾皇后諱文君，潁川鄢陵人也。父琛，見《外戚傳》。后性仁慈，美姿儀。元帝聞之，聘為太子妃，以德行見重。",
+      "paragraph_ids": [
+        "c-jinshu-032-yu-wenjun:p001",
+        "c-jinshu-032-yu-wenjun:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-032-yu-wenjun:p001:m0017",
+        "c-jinshu-032-yu-wenjun:p004:m0043"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-032-yu-wenjun:p001:m0017": "c-jinshu-032-yu-wenjun:p001",
+        "c-jinshu-032-yu-wenjun:p004:m0043": "c-jinshu-032-yu-wenjun:p004"
+      },
+      "mention_id": "c-jinshu-032-yu-wenjun:p001:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-032-yu-wenjun:p001:m0017",
+          "mention_ids": [
+            "c-jinshu-032-yu-wenjun:p001:m0017"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-032-yu-wenjun:p004:m0043",
+          "mention_ids": [
+            "c-jinshu-032-yu-wenjun:p004:m0043"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "chapter_id": "c-jinshu-032-yu-wenjun",
+      "source_id": "s-jinshu-032-yu-wenjun-ws1543614",
+      "work_title": "晉書"
+    },
+    {
+      "number": 32,
+      "category": "",
       "title": "元明帝后妃與鄭阿春家世選段",
       "paragraph_id": "c-jinshu-032-zheng-achun-family:yuwenjun-intro:p001",
       "count": 1,
@@ -226,6 +271,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-032-yu-wenjun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "source_id": "s-jinshu-032-yu-wenjun-ws1543614",
+      "source": {
+        "title": "晉書卷三十二·明穆庾皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "revision_id": 1543614,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十二·明穆庾皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin080-wang-xianzhi/external/jin32-ws1543614.wikitext",
+        "raw_file_sha256": "82cd88cad08dac2b1bbb57371dc460a43806730b4da42c143f041374bd6866c5",
+        "collation_witnesses": [
+          "source-evidence/jin032-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-jinshu-032-zheng-achun-family",
       "work_id": "w-jinshu",
@@ -880,6 +951,32 @@
       "model": null
     },
     {
+      "id": "a-jin032-yu-wenjun-father",
+      "subject_person_id": "4qr_wrk_3vd_A",
+      "object_person_id": "4qr_wrk_3vd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父琛，見《外戚傳》"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-yu-wenjun",
+          "source_id": "s-jinshu-032-yu-wenjun-ws1543614",
+          "paragraph_id": "c-jinshu-032-yu-wenjun:p001",
+          "quote": "明穆庾皇后諱文君，潁川鄢陵人也。父琛，見《外戚傳》。后性仁慈，美姿儀。元帝聞之，聘為太子妃，以德行見重。",
+          "subject_person_mention_id": "c-jinshu-032-yu-wenjun:p001:m0000",
+          "object_person_mention_id": "c-jinshu-032-yu-wenjun:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "庾琛為父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jinshu073-yuliang-001",
       "subject_person_id": "4qr_wrk_3vd_B",
       "predicate": "father",
@@ -1057,6 +1154,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin032-yu-wenjun-father",
+      "subject_person_id": "4qr_wrk_3vd_A",
+      "object_person_id": "4qr_wrk_3vd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父琛，見《外戚傳》"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-yu-wenjun",
+          "source_id": "s-jinshu-032-yu-wenjun-ws1543614",
+          "paragraph_id": "c-jinshu-032-yu-wenjun:p001",
+          "quote": "明穆庾皇后諱文君，潁川鄢陵人也。父琛，見《外戚傳》。后性仁慈，美姿儀。元帝聞之，聘為太子妃，以德行見重。",
+          "subject_person_mention_id": "c-jinshu-032-yu-wenjun:p001:m0000",
+          "object_person_mention_id": "c-jinshu-032-yu-wenjun:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "庾琛為父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-jinshu073-yuliang-001",

@@ -178,6 +178,41 @@
       "work_title": "三國志"
     },
     {
+      "number": 35,
+      "category": "",
+      "title": "晉書卷三十五·裴頠",
+      "paragraph_id": "c-jinshu-035-peiwei:p007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "時以陳准子匡、韓蔚子嵩並侍東宮，頠諫曰：「東宮之建，以儲皇極。其所與遊接，必簡英俊，宜用成德。匡、嵩幼弱，未識人理立身之節。東宮實體夙成之表，而今有童子侍從之聲，未是光闡遐風之弘理也。」湣懷太子之廢也，頠與張",
+      "paragraph_ids": [
+        "c-jinshu-035-peiwei:p007"
+      ],
+      "mention_ids": [
+        "c-jinshu-035-peiwei:p007:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-035-peiwei:p007:m0002": "c-jinshu-035-peiwei:p007"
+      },
+      "mention_id": "c-jinshu-035-peiwei:p007:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-035-peiwei:p007:m0002",
+          "mention_ids": [
+            "c-jinshu-035-peiwei:p007:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "chapter_id": "c-jinshu-035-peiwei",
+      "source_id": "s-jinshu-035-peiwei-ws2506399",
+      "work_title": "晉書"
+    },
+    {
       "number": 58,
       "category": "",
       "title": "晉書卷五十八·周處",
@@ -471,6 +506,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-035-peiwei",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "source_id": "s-jinshu-035-peiwei-ws2506399",
+      "source": {
+        "title": "晉書卷三十五·裴頠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2506399",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2506399",
+        "revision_id": 2506399,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十五·裴頠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/jin035-ws2506399.wikitext",
+        "raw_file_sha256": "b27aa9fc386b5f40990822d615febffcb8b8cd6df3fe6f74585274ff733c12be",
+        "collation_witnesses": [
+          "source-evidence/jin035-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-jinshu-058-zhou-chu",
       "work_id": "w-jinshu",
@@ -818,6 +879,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin035-chenkuang-father",
+      "subject_person_id": "x2o_7rm_k04",
+      "object_person_id": "9w8_tqh_ysn_B*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "陳准子匡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-peiwei",
+          "source_id": "s-jinshu-035-peiwei-ws2506399",
+          "paragraph_id": "c-jinshu-035-peiwei:p007",
+          "quote": "時以陳准子匡、韓蔚子嵩並侍東宮，頠諫曰：「東宮之建，以儲皇極。其所與遊接，必簡英俊，宜用成德。匡、嵩幼弱，未識人理立身之節。東宮實體夙成之表，而今有童子侍從之聲，未是光闡遐風之弘理也。」湣懷太子之廢也，頠與張華苦爭不從，語在《華傳》。",
+          "subject_person_mention_id": "c-jinshu-035-peiwei:p007:m0005",
+          "object_person_mention_id": "c-jinshu-035-peiwei:p007:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "見東宮侍從奏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-sanguozhi022-chen-017",
       "subject_person_id": "9w8_tqh_ysn_B*AA",
       "predicate": "father",
@@ -1106,7 +1193,8 @@
     "9w8_tqh_ysn_B*AB": "戴（凖弟）",
     "9w8_tqh_ysn_B*AC": "徵（凖弟）",
     "ebp_cc5_u3h": "堪（陳凖從弟）",
-    "lir_36y_g5d": "陳茂先"
+    "lir_36y_g5d": "陳茂先",
+    "x2o_7rm_k04": "陳匡"
   },
   "dates": [],
   "name_components": [],
@@ -1114,6 +1202,32 @@
     "9w8_tqh_ysn_B*AA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin035-chenkuang-father",
+      "subject_person_id": "x2o_7rm_k04",
+      "object_person_id": "9w8_tqh_ysn_B*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "陳准子匡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-peiwei",
+          "source_id": "s-jinshu-035-peiwei-ws2506399",
+          "paragraph_id": "c-jinshu-035-peiwei:p007",
+          "quote": "時以陳准子匡、韓蔚子嵩並侍東宮，頠諫曰：「東宮之建，以儲皇極。其所與遊接，必簡英俊，宜用成德。匡、嵩幼弱，未識人理立身之節。東宮實體夙成之表，而今有童子侍從之聲，未是光闡遐風之弘理也。」湣懷太子之廢也，頠與張華苦爭不從，語在《華傳》。",
+          "subject_person_mention_id": "c-jinshu-035-peiwei:p007:m0005",
+          "object_person_mention_id": "c-jinshu-035-peiwei:p007:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "見東宮侍從奏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-sanguozhi022-chen-017",
       "subject_person_id": "9w8_tqh_ysn_B*AA",

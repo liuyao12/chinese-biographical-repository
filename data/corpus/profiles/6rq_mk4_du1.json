@@ -6,11 +6,76 @@
   "identity_note": "賈午〔韓壽妻〕，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "賈午"
+    "賈午",
+    "午"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "晉書卷三十一·惠賈皇后",
+      "paragraph_id": "c-jinshu-031-jiananfeng:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "少子，醜而短黑。」元后固請，荀顗、荀勖並稱充女之賢，乃定婚。始欲聘后妹午，午年十二，小太子一歲，短小未勝衣。更娶南風，時年十五，大太子二歲。泰始八年二月辛卯，冊拜太子妃。妒忌多權詐，太子畏而惑之，嬪御罕有進幸者。",
+      "paragraph_ids": [
+        "c-jinshu-031-jiananfeng:p001",
+        "c-jinshu-031-jiananfeng:p006",
+        "c-jinshu-031-jiananfeng:p007"
+      ],
+      "mention_ids": [
+        "c-jinshu-031-jiananfeng:p001:m0124",
+        "c-jinshu-031-jiananfeng:p006:m0203",
+        "c-jinshu-031-jiananfeng:p006:m0245",
+        "c-jinshu-031-jiananfeng:p007:m0239"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-031-jiananfeng:p001:m0124": "c-jinshu-031-jiananfeng:p001",
+        "c-jinshu-031-jiananfeng:p006:m0203": "c-jinshu-031-jiananfeng:p006",
+        "c-jinshu-031-jiananfeng:p006:m0245": "c-jinshu-031-jiananfeng:p006",
+        "c-jinshu-031-jiananfeng:p007:m0239": "c-jinshu-031-jiananfeng:p007"
+      },
+      "mention_id": "c-jinshu-031-jiananfeng:p001:m0124",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-031-jiananfeng:p001:m0124",
+          "mention_ids": [
+            "c-jinshu-031-jiananfeng:p001:m0124"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-031-jiananfeng:p006:m0203",
+          "mention_ids": [
+            "c-jinshu-031-jiananfeng:p006:m0203"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-031-jiananfeng:p006:m0245",
+          "mention_ids": [
+            "c-jinshu-031-jiananfeng:p006:m0245"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-031-jiananfeng:p007:m0239",
+          "mention_ids": [
+            "c-jinshu-031-jiananfeng:p007:m0239"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "chapter_id": "c-jinshu-031-jiananfeng",
+      "source_id": "s-jinshu-031-jiananfeng-ws2479706",
+      "work_title": "晉書"
+    },
     {
       "number": 53,
       "category": "",
@@ -85,6 +150,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-031-jiananfeng",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "source_id": "s-jinshu-031-jiananfeng-ws2479706",
+      "source": {
+        "title": "晉書卷三十一·惠賈皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "revision_id": 2479706,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十一·惠賈皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/jinshu/031-jia-ws2479706.wikitext",
+        "raw_file_sha256": "fce325e2f752536c45c0b03e3fb7ead1f6808bc797adc186cfa32af8173b21b5",
+        "collation_witnesses": [
+          "source-evidence/jin031-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
@@ -139,6 +230,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin031-jia-sister",
+      "subject_person_id": "lte_cz8_3pj",
+      "object_person_id": "6rq_mk4_du1",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "始欲聘后妹午"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-jiananfeng",
+          "source_id": "s-jinshu-031-jiananfeng-ws2479706",
+          "paragraph_id": "c-jinshu-031-jiananfeng:p001",
+          "quote": "惠賈皇后諱南風，平陽人也，小名時。父充，別有傳。初，武帝欲為太子取衛瓘女，元后納賈郭親黨之說，欲婚賈氏。帝曰：「衛公女有五可，賈公女有五不可。衛家種賢而多子，美而長白；賈家種妒而少子，醜而短黑。」元后固請，荀顗、荀勖並稱充女之賢，乃定婚。始欲聘后妹午，午年十二，小太子一歲，短小未勝衣。更娶南風，時年十五，大太子二歲。泰始八年二月辛卯，冊拜太子妃。妒忌多權詐，太子畏而惑之，嬪御罕有進幸者。",
+          "subject_person_mention_id": "c-jinshu-031-jiananfeng:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-jiananfeng:p001:m0124"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "年十二、大太子年差明記於本段，午為妹。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin053-volume-han-spouse",
       "subject_person_id": "wwi_1cy_1ui",
       "object_person_id": "6rq_mk4_du1",
@@ -167,6 +284,7 @@
   ],
   "related_people": {
     "6rq_mk4_du1": "賈午〔韓壽妻〕",
+    "lte_cz8_3pj": "賈南風〔惠賈皇后〕",
     "wwi_1cy_1ui": "韓壽〔字德真〕"
   },
   "dates": [],
@@ -175,6 +293,32 @@
     "6rq_mk4_du1"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin031-jia-sister",
+      "subject_person_id": "lte_cz8_3pj",
+      "object_person_id": "6rq_mk4_du1",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "始欲聘后妹午"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-jiananfeng",
+          "source_id": "s-jinshu-031-jiananfeng-ws2479706",
+          "paragraph_id": "c-jinshu-031-jiananfeng:p001",
+          "quote": "惠賈皇后諱南風，平陽人也，小名時。父充，別有傳。初，武帝欲為太子取衛瓘女，元后納賈郭親黨之說，欲婚賈氏。帝曰：「衛公女有五可，賈公女有五不可。衛家種賢而多子，美而長白；賈家種妒而少子，醜而短黑。」元后固請，荀顗、荀勖並稱充女之賢，乃定婚。始欲聘后妹午，午年十二，小太子一歲，短小未勝衣。更娶南風，時年十五，大太子二歲。泰始八年二月辛卯，冊拜太子妃。妒忌多權詐，太子畏而惑之，嬪御罕有進幸者。",
+          "subject_person_mention_id": "c-jinshu-031-jiananfeng:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-jiananfeng:p001:m0124"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "年十二、大太子年差明記於本段，午為妹。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin053-volume-han-spouse",
       "subject_person_id": "wwi_1cy_1ui",

@@ -7,11 +7,67 @@
   "review": "ai_provisional",
   "names": [
     "泰",
-    "高密王泰"
+    "高密王泰",
+    "高密文獻王泰",
+    "子舒"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 37,
+      "category": "",
+      "title": "晉書卷三十七·高密文獻王泰",
+      "paragraph_id": "c-jinshu-037-simatai:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "高密文獻王泰，字子舒，彭城穆王權之弟，魏陽亭侯，補陽翟令，遷扶風太守。武帝受禪，封隴西王，邑三千二百戶，拜遊擊將軍。出為兗州刺史，加鷹揚將軍。遷使持節、都督甯益二州諸軍事、安西將軍，領益州刺史，稱疾不行。轉安北將",
+      "paragraph_ids": [
+        "c-jinshu-037-simatai:p001",
+        "c-jinshu-037-simatai:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-037-simatai:p001:m0000",
+        "c-jinshu-037-simatai:p001:m0008",
+        "c-jinshu-037-simatai:p003:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-037-simatai:p001:m0000": "c-jinshu-037-simatai:p001",
+        "c-jinshu-037-simatai:p001:m0008": "c-jinshu-037-simatai:p001",
+        "c-jinshu-037-simatai:p003:m0000": "c-jinshu-037-simatai:p003"
+      },
+      "mention_id": "c-jinshu-037-simatai:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-037-simatai:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-037-simatai:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simatai:p001:m0008",
+          "mention_ids": [
+            "c-jinshu-037-simatai:p001:m0008"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simatai:p003:m0000",
+          "mention_ids": [
+            "c-jinshu-037-simatai:p003:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "chapter_id": "c-jinshu-037-simatai",
+      "source_id": "s-jinshu-037-simatai-ws2630018",
+      "work_title": "晉書"
+    },
     {
       "number": 53,
       "category": "",
@@ -191,6 +247,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-037-simatai",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "source_id": "s-jinshu-037-simatai-ws2630018",
+      "source": {
+        "title": "晉書卷三十七·高密文獻王泰",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "revision_id": 2630018,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十七·高密文獻王泰",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin098-wangdun-main/external/j37-ws2630018.wikitext",
+        "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
+        "collation_witnesses": [
+          "source-evidence/jin037-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
@@ -323,6 +405,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin037-tai-quan",
+      "subject_person_id": "x66_w2u_srq",
+      "object_person_id": "dkn_ge4_286_AAADA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "彭城穆王權之弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simatai",
+          "source_id": "s-jinshu-037-simatai-ws2630018",
+          "paragraph_id": "c-jinshu-037-simatai:p001",
+          "quote": "高密文獻王泰，字子舒，彭城穆王權之弟，魏陽亭侯，補陽翟令，遷扶風太守。武帝受禪，封隴西王，邑三千二百戶，拜遊擊將軍。出為兗州刺史，加鷹揚將軍。遷使持節、都督甯益二州諸軍事、安西將軍，領益州刺史，稱疾不行。轉安北將軍，代兄權督鄴城守事。安西將軍、都督關中事。太康初，入為散騎常侍、前將軍，領鄴城門校尉，以疾去官。後代下邳王晃為尚書左僕射。出為鎮西將軍，領護西戎校尉、假節，代扶風王駿都督關中軍事，以疾還京師。永熙初，代石鑒為司空，尋領太子太保。及楊駿誅，泰領駿營，加侍中，給步兵二千五百人，騎五百匹。泰固辭，乃給千兵百騎。",
+          "subject_person_mention_id": "c-jinshu-037-simatai:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simatai:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "泰詳見後續本支。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin053-volume-lue-father",
       "subject_person_id": "jgg_ap1_586",
       "object_person_id": "x66_w2u_srq",
@@ -377,6 +485,7 @@
   ],
   "related_people": {
     "9o2_vhv_r7y": "司馬越",
+    "dkn_ge4_286_AAADA": "彭城穆王權",
     "jgg_ap1_586": "司馬略〔司馬泰子〕",
     "x66_w2u_srq": "司馬泰〔司空、高密王〕"
   },
@@ -386,6 +495,32 @@
     "x66_w2u_srq"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin037-tai-quan",
+      "subject_person_id": "x66_w2u_srq",
+      "object_person_id": "dkn_ge4_286_AAADA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "彭城穆王權之弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simatai",
+          "source_id": "s-jinshu-037-simatai-ws2630018",
+          "paragraph_id": "c-jinshu-037-simatai:p001",
+          "quote": "高密文獻王泰，字子舒，彭城穆王權之弟，魏陽亭侯，補陽翟令，遷扶風太守。武帝受禪，封隴西王，邑三千二百戶，拜遊擊將軍。出為兗州刺史，加鷹揚將軍。遷使持節、都督甯益二州諸軍事、安西將軍，領益州刺史，稱疾不行。轉安北將軍，代兄權督鄴城守事。安西將軍、都督關中事。太康初，入為散騎常侍、前將軍，領鄴城門校尉，以疾去官。後代下邳王晃為尚書左僕射。出為鎮西將軍，領護西戎校尉、假節，代扶風王駿都督關中軍事，以疾還京師。永熙初，代石鑒為司空，尋領太子太保。及楊駿誅，泰領駿營，加侍中，給步兵二千五百人，騎五百匹。泰固辭，乃給千兵百騎。",
+          "subject_person_mention_id": "c-jinshu-037-simatai:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simatai:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "泰詳見後續本支。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin053-volume-lue-father",
       "subject_person_id": "jgg_ap1_586",

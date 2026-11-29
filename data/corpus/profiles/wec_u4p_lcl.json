@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "wec_u4p_lcl",
+  "canonical_person_id": "wec_u4p_lcl",
+  "label": "鄭簡",
+  "identity_note": "鄭簡，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "簡"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 33,
+      "category": "",
+      "title": "晉書卷三十三·鄭沖",
+      "paragraph_id": "c-jinshu-033-zhengchong:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "沖無子，以從子徽爲嗣，位至平原內史。徽卒，子簡嗣。",
+      "paragraph_ids": [
+        "c-jinshu-033-zhengchong:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-033-zhengchong:p006:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-033-zhengchong:p006:m0022": "c-jinshu-033-zhengchong:p006"
+      },
+      "mention_id": "c-jinshu-033-zhengchong:p006:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-033-zhengchong:p006:m0022",
+          "mention_ids": [
+            "c-jinshu-033-zhengchong:p006:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-033",
+      "chapter_id": "c-jinshu-033-zhengchong",
+      "source_id": "s-jinshu-033-zhengchong-ws2650519",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-033-zhengchong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-033",
+      "source_id": "s-jinshu-033-zhengchong-ws2650519",
+      "source": {
+        "title": "晉書卷三十三·鄭沖",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2650519",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2650519",
+        "revision_id": 2650519,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十三·鄭沖",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin076-wang-shu-yun/external/jin33-ws2650519.wikitext",
+        "raw_file_sha256": "2b422c350bf028f5d9b50e9791cc1b0caacd543dec80ad6fac445d99ae168721",
+        "collation_witnesses": [
+          "source-evidence/jin033-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin033-zhengjian",
+      "subject_person_id": "wec_u4p_lcl",
+      "object_person_id": "gwi_ekc_jjn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徽卒，子簡嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-033",
+          "chapter_id": "c-jinshu-033-zhengchong",
+          "source_id": "s-jinshu-033-zhengchong-ws2650519",
+          "paragraph_id": "c-jinshu-033-zhengchong:p006",
+          "quote": "沖無子，以從子徽爲嗣，位至平原內史。徽卒，子簡嗣。",
+          "subject_person_mention_id": "c-jinshu-033-zhengchong:p006:m0022",
+          "object_person_mention_id": "c-jinshu-033-zhengchong:p006:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父子嗣爵明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "gwi_ekc_jjn": "鄭徽",
+    "wec_u4p_lcl": "鄭簡"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "wec_u4p_lcl"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin033-zhengjian",
+      "subject_person_id": "wec_u4p_lcl",
+      "object_person_id": "gwi_ekc_jjn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徽卒，子簡嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-033",
+          "chapter_id": "c-jinshu-033-zhengchong",
+          "source_id": "s-jinshu-033-zhengchong-ws2650519",
+          "paragraph_id": "c-jinshu-033-zhengchong:p006",
+          "quote": "沖無子，以從子徽爲嗣，位至平原內史。徽卒，子簡嗣。",
+          "subject_person_mention_id": "c-jinshu-033-zhengchong:p006:m0022",
+          "object_person_mention_id": "c-jinshu-033-zhengchong:p006:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父子嗣爵明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

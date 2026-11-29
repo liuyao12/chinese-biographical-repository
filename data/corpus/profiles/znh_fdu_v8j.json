@@ -8,11 +8,68 @@
   "names": [
     "定皇后",
     "孝武定皇后",
-    "定后"
+    "定后",
+    "孝武定王皇后",
+    "法慧",
+    "女"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 32,
+      "category": "",
+      "title": "晉書卷三十二·孝武定王皇后",
+      "paragraph_id": "c-jinshu-032-wang-fahui:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孝武定王皇后諱法慧，哀靖皇后之姪也。父蘊，見《外戚傳》。",
+      "paragraph_ids": [
+        "c-jinshu-032-wang-fahui:p001",
+        "c-jinshu-032-wang-fahui:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-032-wang-fahui:p001:m0000",
+        "c-jinshu-032-wang-fahui:p001:m0007",
+        "c-jinshu-032-wang-fahui:p002:m0077"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-032-wang-fahui:p001:m0000": "c-jinshu-032-wang-fahui:p001",
+        "c-jinshu-032-wang-fahui:p001:m0007": "c-jinshu-032-wang-fahui:p001",
+        "c-jinshu-032-wang-fahui:p002:m0077": "c-jinshu-032-wang-fahui:p002"
+      },
+      "mention_id": "c-jinshu-032-wang-fahui:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-032-wang-fahui:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-032-wang-fahui:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-032-wang-fahui:p001:m0007",
+          "mention_ids": [
+            "c-jinshu-032-wang-fahui:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-032-wang-fahui:p002:m0077",
+          "mention_ids": [
+            "c-jinshu-032-wang-fahui:p002:m0077"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "chapter_id": "c-jinshu-032-wang-fahui",
+      "source_id": "s-jinshu-032-wang-fahui-ws1543614",
+      "work_title": "晉書"
+    },
     {
       "number": 84,
       "category": "",
@@ -97,6 +154,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-032-wang-fahui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "source_id": "s-jinshu-032-wang-fahui-ws1543614",
+      "source": {
+        "title": "晉書卷三十二·孝武定王皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543614",
+        "revision_id": 1543614,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十二·孝武定王皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin080-wang-xianzhi/external/jin32-ws1543614.wikitext",
+        "raw_file_sha256": "82cd88cad08dac2b1bbb57371dc460a43806730b4da42c143f041374bd6866c5",
+        "collation_witnesses": [
+          "source-evidence/jin032-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-084-wanggong",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-084",
@@ -150,6 +233,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin032-wang-fahui-father",
+      "subject_person_id": "znh_fdu_v8j",
+      "object_person_id": "kg4_lo3_f11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父蘊，見《外戚傳》"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-wang-fahui",
+          "source_id": "s-jinshu-032-wang-fahui-ws1543614",
+          "paragraph_id": "c-jinshu-032-wang-fahui:p001",
+          "quote": "孝武定王皇后諱法慧，哀靖皇后之姪也。父蘊，見《外戚傳》。",
+          "subject_person_mention_id": "c-jinshu-032-wang-fahui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-032-wang-fahui:p001:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與卷九十三互校。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin084-ding-huanghou",
       "subject_person_id": "50j_txw_zn0",
@@ -210,10 +319,52 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-032-wang-fahui:kinship1-10",
+      "kind": "kinship",
+      "person_id": "znh_fdu_v8j",
+      "source_quote": "哀靖皇后之姪也",
+      "reading": "王濛與王蘊世系參卷九十三，不對原文之姪另補父母關係。",
+      "note": "王濛與王蘊世系參卷九十三，不對原文之姪另補父母關係。",
+      "paragraph_id": "c-jinshu-032-wang-fahui:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-032-wang-fahui",
+      "source_id": "s-jinshu-032-wang-fahui-ws1543614"
+    }
+  ],
   "person_ids": [
     "znh_fdu_v8j"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin032-wang-fahui-father",
+      "subject_person_id": "znh_fdu_v8j",
+      "object_person_id": "kg4_lo3_f11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父蘊，見《外戚傳》"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "chapter_id": "c-jinshu-032-wang-fahui",
+          "source_id": "s-jinshu-032-wang-fahui-ws1543614",
+          "paragraph_id": "c-jinshu-032-wang-fahui:p001",
+          "quote": "孝武定王皇后諱法慧，哀靖皇后之姪也。父蘊，見《外戚傳》。",
+          "subject_person_mention_id": "c-jinshu-032-wang-fahui:p001:m0000",
+          "object_person_mention_id": "c-jinshu-032-wang-fahui:p001:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與卷九十三互校。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin084-ding-huanghou",
       "subject_person_id": "50j_txw_zn0",
