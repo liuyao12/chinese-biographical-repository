@@ -6,7 +6,8 @@
   "identity_note": "山濤妻，《世說新語》賢媛正文與劉注王隱晉書並載。",
   "review": "ai_provisional",
   "names": [
-    "韓氏"
+    "韓氏",
+    "韓"
   ],
   "titles": [],
   "addresses": [],
@@ -90,6 +91,41 @@
       "chapter_id": "c-jinshu-043-shantao",
       "source_id": "s-jinshu-043-shantao",
       "work_title": "晉書"
+    },
+    {
+      "number": 81,
+      "category": "",
+      "title": "晉書卷八十一·朱序",
+      "paragraph_id": "c-jinshu-081-zhuxu:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "將苻不等率眾圍序，序固守，賊糧將盡，率眾苦攻之。初，苻丕之來攻也，序母韓自登城履行，謖西北角當先受弊，遂領百餘婢並城中女子於其角斜築城二十餘丈。賊攻西北角，果潰，眾便固新築城。丕遂引退。襄陽人謂此城為夫人城。序累戰破賊，人情勞懈，又以賊退稍遠，疑未能來，守備不謹，督護李伯",
+      "paragraph_ids": [
+        "c-jinshu-081-zhuxu:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-081-zhuxu:p002:m0072"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-081-zhuxu:p002:m0072": "c-jinshu-081-zhuxu:p002"
+      },
+      "mention_id": "c-jinshu-081-zhuxu:p002:m0072",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-081-zhuxu:p002:m0072",
+          "mention_ids": [
+            "c-jinshu-081-zhuxu:p002:m0072"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "chapter_id": "c-jinshu-081-zhuxu",
+      "source_id": "s-jinshu-081-zhuxu-ws11237683",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -119,6 +155,32 @@
         "collation_witnesses": [
           "source-evidence/jin043-shan-children/reading.json",
           "source-evidence/jin043-shantao/reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-081-zhuxu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "source_id": "s-jinshu-081-zhuxu-ws11237683",
+      "source": {
+        "title": "晉書卷八十一·朱序",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "revision_id": 11237683,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十一·朱序",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin081-roll/ws11237683.wikitext",
+        "raw_file_sha256": "3140ce59998afa4ece0b29670f21e783ad88578b06781c384eb4b767a2fce698",
+        "collation_witnesses": [
+          "source-evidence/jin081-roll/volume-reading.json"
         ]
       }
     },
@@ -173,14 +235,57 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin081-zhu-han",
+      "subject_person_id": "qad_k9o_71k",
+      "object_person_id": "1ix_v4q_f6b",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "序母韓自登城履行"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-zhuxu",
+          "source_id": "s-jinshu-081-zhuxu-ws11237683",
+          "paragraph_id": "c-jinshu-081-zhuxu:p002",
+          "quote": "甯康初，拜使持節、監沔中諸軍事、南中郎將、梁州刺史，鎮襄陽。是歲，苻堅遣其將苻不等率眾圍序，序固守，賊糧將盡，率眾苦攻之。初，苻丕之來攻也，序母韓自登城履行，謖西北角當先受弊，遂領百餘婢並城中女子於其角斜築城二十餘丈。賊攻西北角，果潰，眾便固新築城。丕遂引退。襄陽人謂此城為夫人城。序累戰破賊，人情勞懈，又以賊退稍遠，疑未能來，守備不謹，督護李伯護密與賊相應，襄陽遂沒，序陷於苻堅。堅殺伯護徇之，以其不忠也。序欲逃歸，潛至宜陽，藏夏揆家。堅疑揆，收之，序乃詣苻暉自首，堅嘉而不問，以為尚書。",
+          "subject_person_mention_id": "c-jinshu-081-zhuxu:p002:m0070",
+          "object_person_mention_id": "c-jinshu-081-zhuxu:p002:m0072"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母姓韓，另錄築夫人城。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "1ix_v4q_f6b": "韓氏〔山濤妻〕",
-    "96a_987_925": "山濤"
+    "96a_987_925": "山濤",
+    "qad_k9o_71k": "朱序"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-081-zhuxu:textual_variant2-70",
+      "kind": "textual_variant",
+      "person_id": "1ix_v4q_f6b",
+      "source_quote": "序母韓自登城履行",
+      "reading": "殿本數位作謂西北角，底本謖；母姓見原文。",
+      "note": "殿本數位作謂西北角，底本謖；母姓見原文。",
+      "paragraph_id": "c-jinshu-081-zhuxu:p002",
+      "start_codepoint": 70,
+      "end_codepoint": 78,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-081-zhuxu",
+      "source_id": "s-jinshu-081-zhuxu-ws11237683"
+    }
+  ],
   "person_references": [
     {
       "id": "c-jinshu-043-shantao:line037:r0029",
@@ -227,6 +332,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin081-zhu-han",
+      "subject_person_id": "qad_k9o_71k",
+      "object_person_id": "1ix_v4q_f6b",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "序母韓自登城履行"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-zhuxu",
+          "source_id": "s-jinshu-081-zhuxu-ws11237683",
+          "paragraph_id": "c-jinshu-081-zhuxu:p002",
+          "quote": "甯康初，拜使持節、監沔中諸軍事、南中郎將、梁州刺史，鎮襄陽。是歲，苻堅遣其將苻不等率眾圍序，序固守，賊糧將盡，率眾苦攻之。初，苻丕之來攻也，序母韓自登城履行，謖西北角當先受弊，遂領百餘婢並城中女子於其角斜築城二十餘丈。賊攻西北角，果潰，眾便固新築城。丕遂引退。襄陽人謂此城為夫人城。序累戰破賊，人情勞懈，又以賊退稍遠，疑未能來，守備不謹，督護李伯護密與賊相應，襄陽遂沒，序陷於苻堅。堅殺伯護徇之，以其不忠也。序欲逃歸，潛至宜陽，藏夏揆家。堅疑揆，收之，序乃詣苻暉自首，堅嘉而不問，以為尚書。",
+          "subject_person_mention_id": "c-jinshu-081-zhuxu:p002:m0070",
+          "object_person_mention_id": "c-jinshu-081-zhuxu:p002:m0072"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母姓韓，另錄築夫人城。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

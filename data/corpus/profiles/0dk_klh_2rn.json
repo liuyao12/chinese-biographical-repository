@@ -335,6 +335,41 @@
     {
       "number": 81,
       "category": "",
+      "title": "晉書卷八十一·桓伊",
+      "paragraph_id": "c-jinshu-081-huanyi:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "伊字叔夏，父景，有當世才幹，仕至侍中、丹陽尹、中領軍、護軍將軍、長社侯，伊有武幹，標悟簡率，為王濛、劉惔所知，頻參諸府軍事，累遷大司馬參軍。時苻堅強盛，邊鄙多虞，朝議選能距捍疆場者，乃授伊淮南太守。以綏禦有方，進督",
+      "paragraph_ids": [
+        "c-jinshu-081-huanyi:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-081-huanyi:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-081-huanyi:p001:m0006": "c-jinshu-081-huanyi:p001"
+      },
+      "mention_id": "c-jinshu-081-huanyi:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-081-huanyi:p001:m0006",
+          "mention_ids": [
+            "c-jinshu-081-huanyi:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "chapter_id": "c-jinshu-081-huanyi",
+      "source_id": "s-jinshu-081-huanyi-ws11237683",
+      "work_title": "晉書"
+    },
+    {
+      "number": 81,
+      "category": "",
       "title": "桓宣、族子伊之傳首父名",
       "paragraph_id": "c-jinshu-081-jin098-huanwen-fangtou:yi",
       "count": 1,
@@ -423,6 +458,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-081-huanyi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "source_id": "s-jinshu-081-huanyi-ws11237683",
+      "source": {
+        "title": "晉書卷八十一·桓伊",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "revision_id": 11237683,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十一·桓伊",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin081-roll/ws11237683.wikitext",
+        "raw_file_sha256": "3140ce59998afa4ece0b29670f21e783ad88578b06781c384eb4b767a2fce698",
+        "collation_witnesses": [
+          "source-evidence/jin081-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-081-jin098-huanwen-fangtou",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-081",
@@ -454,6 +515,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin081-huan-jing",
+      "subject_person_id": "655_49c_8b1",
+      "object_person_id": "0dk_klh_2rn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父景，有當世才幹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-huanyi",
+          "source_id": "s-jinshu-081-huanyi-ws11237683",
+          "paragraph_id": "c-jinshu-081-huanyi:p001",
+          "quote": "伊字叔夏，父景，有當世才幹，仕至侍中、丹陽尹、中領軍、護軍將軍、長社侯，伊有武幹，標悟簡率，為王濛、劉惔所知，頻參諸府軍事，累遷大司馬參軍。時苻堅強盛，邊鄙多虞，朝議選能距捍疆場者，乃授伊淮南太守。以綏禦有方，進督豫州之十二郡揚州之江西五郡軍事、建威將軍、曆陽太守，淮南如故。與謝玄共破賊別將王鑒、張蠔等，以功封宣城縣子，又進都督豫州諸軍事、西中郎將、豫州刺史。及苻堅南寇，伊與冠軍將軍謝玄、輔國將軍謝琰俱破堅於肥水，以功封永修縣侯，進號右軍將軍，賜錢百萬，袍表千端。",
+          "subject_person_mention_id": "c-jinshu-081-huanyi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-081-huanyi:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以丹陽尹及護軍官與別卷對應。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-w098-fangtou-81-yi",
       "subject_person_id": "655_49c_8b1",
@@ -491,6 +578,32 @@
     "0dk_klh_2rn"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin081-huan-jing",
+      "subject_person_id": "655_49c_8b1",
+      "object_person_id": "0dk_klh_2rn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父景，有當世才幹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-huanyi",
+          "source_id": "s-jinshu-081-huanyi-ws11237683",
+          "paragraph_id": "c-jinshu-081-huanyi:p001",
+          "quote": "伊字叔夏，父景，有當世才幹，仕至侍中、丹陽尹、中領軍、護軍將軍、長社侯，伊有武幹，標悟簡率，為王濛、劉惔所知，頻參諸府軍事，累遷大司馬參軍。時苻堅強盛，邊鄙多虞，朝議選能距捍疆場者，乃授伊淮南太守。以綏禦有方，進督豫州之十二郡揚州之江西五郡軍事、建威將軍、曆陽太守，淮南如故。與謝玄共破賊別將王鑒、張蠔等，以功封宣城縣子，又進都督豫州諸軍事、西中郎將、豫州刺史。及苻堅南寇，伊與冠軍將軍謝玄、輔國將軍謝琰俱破堅於肥水，以功封永修縣侯，進號右軍將軍，賜錢百萬，袍表千端。",
+          "subject_person_mention_id": "c-jinshu-081-huanyi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-081-huanyi:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以丹陽尹及護軍官與別卷對應。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-w098-fangtou-81-yi",
       "subject_person_id": "655_49c_8b1",

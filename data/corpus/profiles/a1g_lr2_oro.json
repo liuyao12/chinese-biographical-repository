@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "a1g_lr2_oro",
+  "canonical_person_id": "a1g_lr2_oro",
+  "label": "袁沖〔袁準子、字景玄〕",
+  "identity_note": "袁沖〔袁準子、字景玄〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "沖"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 83,
+      "category": "",
+      "title": "晉書卷八十三·袁準",
+      "paragraph_id": "c-jinshu-083-yuanzhun:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "準字孝尼，以儒學知名，注《喪服經》。官至給事中。準子沖，字景玄，光祿勳。沖子耽。",
+      "paragraph_ids": [
+        "c-jinshu-083-yuanzhun:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-083-yuanzhun:p001:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-083-yuanzhun:p001:m0026": "c-jinshu-083-yuanzhun:p001"
+      },
+      "mention_id": "c-jinshu-083-yuanzhun:p001:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-083-yuanzhun:p001:m0026",
+          "mention_ids": [
+            "c-jinshu-083-yuanzhun:p001:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-083",
+      "chapter_id": "c-jinshu-083-yuanzhun",
+      "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-083-yuanzhun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-083",
+      "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+      "source": {
+        "title": "晉書卷八十三·袁準",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543649",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543649",
+        "revision_id": 1543649,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十三·袁準",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin083-roll/ws1543649.wikitext",
+        "raw_file_sha256": "bad08d09076fe7415813a7420abce5f1a95d6a26535839a49d96273d3616d417",
+        "collation_witnesses": [
+          "source-evidence/jin083-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin083-yuan-chong",
+      "subject_person_id": "a1g_lr2_oro",
+      "object_person_id": "ae2_620_2bc_B",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "準子沖，字景玄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-yuanzhun",
+          "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+          "paragraph_id": "c-jinshu-083-yuanzhun:p001",
+          "quote": "準字孝尼，以儒學知名，注《喪服經》。官至給事中。準子沖，字景玄，光祿勳。沖子耽。",
+          "subject_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0026",
+          "object_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "官光祿勳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin083-yuan-dan",
+      "subject_person_id": "e68_9ab_ade",
+      "object_person_id": "a1g_lr2_oro",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "沖子耽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-yuanzhun",
+          "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+          "paragraph_id": "c-jinshu-083-yuanzhun:p001",
+          "quote": "準字孝尼，以儒學知名，注《喪服經》。官至給事中。準子沖，字景玄，光祿勳。沖子耽。",
+          "subject_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0038",
+          "object_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0026"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "在袁準傳末具備中間一代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "a1g_lr2_oro": "袁沖〔袁準子、字景玄〕",
+    "ae2_620_2bc_B": "袁準",
+    "e68_9ab_ade": "袁耽"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "a1g_lr2_oro"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin083-yuan-chong",
+      "subject_person_id": "a1g_lr2_oro",
+      "object_person_id": "ae2_620_2bc_B",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "準子沖，字景玄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-yuanzhun",
+          "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+          "paragraph_id": "c-jinshu-083-yuanzhun:p001",
+          "quote": "準字孝尼，以儒學知名，注《喪服經》。官至給事中。準子沖，字景玄，光祿勳。沖子耽。",
+          "subject_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0026",
+          "object_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "官光祿勳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin083-yuan-dan",
+      "subject_person_id": "e68_9ab_ade",
+      "object_person_id": "a1g_lr2_oro",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "沖子耽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-yuanzhun",
+          "source_id": "s-jinshu-083-yuanzhun-ws1543649",
+          "paragraph_id": "c-jinshu-083-yuanzhun:p001",
+          "quote": "準字孝尼，以儒學知名，注《喪服經》。官至給事中。準子沖，字景玄，光祿勳。沖子耽。",
+          "subject_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0038",
+          "object_person_mention_id": "c-jinshu-083-yuanzhun:p001:m0026"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "在袁準傳末具備中間一代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

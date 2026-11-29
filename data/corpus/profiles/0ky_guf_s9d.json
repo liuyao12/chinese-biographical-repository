@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "劉藩",
-    "劉籓"
+    "劉籓",
+    "籓"
   ],
   "titles": [
     {
@@ -377,6 +378,51 @@
       "work_title": "宋書"
     },
     {
+      "number": 85,
+      "category": "",
+      "title": "晉書卷八十五·劉毅",
+      "paragraph_id": "c-jinshu-085-liuyi:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "變態。今修船垂畢，將居前撲之。克平之日，上流之任皆以相委。」又遣毅從弟籓往止之。毅大怒，謂籓曰：「我以一時之功相推耳，汝便謂我不及劉裕也！」投書於地。遂以舟師二萬發姑孰。徐道覆聞毅將至建鄴，報盧循曰：「劉毅兵重，成敗擊此一戰，宜並力距之。」循乃引兵發巴陵，與道覆連旗而下。",
+      "paragraph_ids": [
+        "c-jinshu-085-liuyi:p004",
+        "c-jinshu-085-liuyi:p009"
+      ],
+      "mention_ids": [
+        "c-jinshu-085-liuyi:p004:m0116",
+        "c-jinshu-085-liuyi:p009:m0222"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-085-liuyi:p004:m0116": "c-jinshu-085-liuyi:p004",
+        "c-jinshu-085-liuyi:p009:m0222": "c-jinshu-085-liuyi:p009"
+      },
+      "mention_id": "c-jinshu-085-liuyi:p004:m0116",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-085-liuyi:p004:m0116",
+          "mention_ids": [
+            "c-jinshu-085-liuyi:p004:m0116"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-085-liuyi:p009:m0222",
+          "mention_ids": [
+            "c-jinshu-085-liuyi:p009:m0222"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-085",
+      "chapter_id": "c-jinshu-085-liuyi",
+      "source_id": "s-jinshu-085-liuyi-ws1543643",
+      "work_title": "晉書"
+    },
+    {
       "number": 99,
       "category": "",
       "title": "桓玄完整本傳單元",
@@ -435,6 +481,32 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "raw_path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
         "raw_file_sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794"
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-085-liuyi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-085",
+      "source_id": "s-jinshu-085-liuyi-ws1543643",
+      "source": {
+        "title": "晉書卷八十五·劉毅",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543643",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543643",
+        "revision_id": 1543643,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十五·劉毅",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin085-roll/ws1543643.wikitext",
+        "raw_file_sha256": "0f7e99b32af6f531fef72cbfde87ffb6f9798d551da078ff9af7d14cd3aab1c3",
+        "collation_witnesses": [
+          "source-evidence/jin085-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -695,6 +767,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-085-liuyi:kinship4-112",
+      "kind": "kinship",
+      "person_id": "0ky_guf_s9d",
+      "source_quote": "遣毅從弟籓往止之",
+      "reading": "從弟原稱。安帝紀作籓，天文志異作蕃。",
+      "note": "從弟原稱。安帝紀作籓，天文志異作蕃。",
+      "paragraph_id": "c-jinshu-085-liuyi:p004",
+      "start_codepoint": 112,
+      "end_codepoint": 120,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-085-liuyi",
+      "source_id": "s-jinshu-085-liuyi-ws1543643"
+    }
+  ],
   "person_ids": [
     "0ky_guf_s9d"
   ],

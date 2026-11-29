@@ -45,6 +45,41 @@
       "chapter_id": "c-jinshu-077-caimo",
       "source_id": "s-jinshu-077-caimo-ws8750392",
       "work_title": "晉書"
+    },
+    {
+      "number": 81,
+      "category": "",
+      "title": "晉書卷八十一·蔡豹",
+      "paragraph_id": "c-jinshu-081-caibao:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "蔡豹，字士宣，陳留圉城人。高祖質，漢衛尉，左中郎將邕之叔父也。祖睦，魏尚書。父宏，陰平太守。豹有氣幹，曆河南丞，長樂、清河太守。避亂南渡，元帝以為振武將軍、臨淮太守，遷建威將軍、徐州刺史。初，祖逖為徐州，豹為司馬，素易豹。至是，逖為豫州，而豹為徐州，俱受征討之寄，逖",
+      "paragraph_ids": [
+        "c-jinshu-081-caibao:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-081-caibao:p001:m0032"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-081-caibao:p001:m0032": "c-jinshu-081-caibao:p001"
+      },
+      "mention_id": "c-jinshu-081-caibao:p001:m0032",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-081-caibao:p001:m0032",
+          "mention_ids": [
+            "c-jinshu-081-caibao:p001:m0032"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "chapter_id": "c-jinshu-081-caibao",
+      "source_id": "s-jinshu-081-caibao-ws11237683",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +107,32 @@
         "raw_file_sha256": "b7009c0cb62f5fab9554f509c71801f2d94a7185b05fea7f44270cd00dfb41b5",
         "collation_witnesses": [
           "source-evidence/jin077-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-081-caibao",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "source_id": "s-jinshu-081-caibao-ws11237683",
+      "source": {
+        "title": "晉書卷八十一·蔡豹",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "revision_id": 11237683,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十一·蔡豹",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin081-roll/ws11237683.wikitext",
+        "raw_file_sha256": "3140ce59998afa4ece0b29670f21e783ad88578b06781c384eb4b767a2fce698",
+        "collation_witnesses": [
+          "source-evidence/jin081-roll/volume-reading.json"
         ]
       }
     }
@@ -102,11 +163,38 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jin081-cai-mu",
+      "subject_person_id": "tu8_268_eey",
+      "object_person_id": "qdo_jtm_uw9",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖睦，魏尚書"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-caibao",
+          "source_id": "s-jinshu-081-caibao-ws11237683",
+          "paragraph_id": "c-jinshu-081-caibao:p001",
+          "quote": "蔡豹，字士宣，陳留圉城人。高祖質，漢衛尉，左中郎將邕之叔父也。祖睦，魏尚書。父宏，陰平太守。豹有氣幹，曆河南丞，長樂、清河太守。避亂南渡，元帝以為振武將軍、臨淮太守，遷建威將軍、徐州刺史。初，祖逖為徐州，豹為司馬，素易豹。至是，逖為豫州，而豹為徐州，俱受征討之寄，逖甚愧之。",
+          "subject_person_mention_id": "c-jinshu-081-caibao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-081-caibao:p001:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏尚書睦亦見卷七十七蔡謨曾祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "b98_957_r7h": "蔡謨",
-    "qdo_jtm_uw9": "蔡睦〔蔡謨曾祖、魏尚書〕"
+    "qdo_jtm_uw9": "蔡睦〔蔡謨曾祖、魏尚書〕",
+    "tu8_268_eey": "蔡豹〔臨淮太守〕"
   },
   "dates": [],
   "name_components": [],
@@ -136,6 +224,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "睦官魏尚書。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin081-cai-mu",
+      "subject_person_id": "tu8_268_eey",
+      "object_person_id": "qdo_jtm_uw9",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖睦，魏尚書"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-caibao",
+          "source_id": "s-jinshu-081-caibao-ws11237683",
+          "paragraph_id": "c-jinshu-081-caibao:p001",
+          "quote": "蔡豹，字士宣，陳留圉城人。高祖質，漢衛尉，左中郎將邕之叔父也。祖睦，魏尚書。父宏，陰平太守。豹有氣幹，曆河南丞，長樂、清河太守。避亂南渡，元帝以為振武將軍、臨淮太守，遷建威將軍、徐州刺史。初，祖逖為徐州，豹為司馬，素易豹。至是，逖為豫州，而豹為徐州，俱受征討之寄，逖甚愧之。",
+          "subject_person_mention_id": "c-jinshu-081-caibao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-081-caibao:p001:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏尚書睦亦見卷七十七蔡謨曾祖。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

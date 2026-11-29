@@ -378,6 +378,41 @@
       "work_title": "南史"
     },
     {
+      "number": 82,
+      "category": "",
+      "title": "晉書卷八十二·王隱",
+      "paragraph_id": "c-jinshu-082-wangyin:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王隱，字處叔，陳郡陳人也。世寒素。父銓，曆陽令，少好學，有著述之志，每私錄晉事及功臣行狀，未就而卒。隱以儒素自守，不交勢援，博學多聞，受父遺業，西都舊事多所諳究。",
+      "paragraph_ids": [
+        "c-jinshu-082-wangyin:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-082-wangyin:p001:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-082-wangyin:p001:m0018": "c-jinshu-082-wangyin:p001"
+      },
+      "mention_id": "c-jinshu-082-wangyin:p001:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-082-wangyin:p001:m0018",
+          "mention_ids": [
+            "c-jinshu-082-wangyin:p001:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-082",
+      "chapter_id": "c-jinshu-082-wangyin",
+      "source_id": "s-jinshu-082-wangyin-ws1777407",
+      "work_title": "晉書"
+    },
+    {
       "number": 258,
       "category": "",
       "title": "永嘉、餘姚二公主婚配",
@@ -415,6 +450,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-082-wangyin",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-082",
+      "source_id": "s-jinshu-082-wangyin-ws1777407",
+      "source": {
+        "title": "晉書卷八十二·王隱",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1777407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1777407",
+        "revision_id": 1777407,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十二·王隱",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin082-roll/ws1777407.wikitext",
+        "raw_file_sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+        "collation_witnesses": [
+          "source-evidence/jin082-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-nanshi-023-wangfen",
       "work_id": "w-nanshi",
@@ -580,6 +641,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin082-wang-quan",
+      "subject_person_id": "7er_nm9_kan",
+      "object_person_id": "q7m_r8k_2vn_ABAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父銓，曆陽令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-082",
+          "chapter_id": "c-jinshu-082-wangyin",
+          "source_id": "s-jinshu-082-wangyin-ws1777407",
+          "paragraph_id": "c-jinshu-082-wangyin:p001",
+          "quote": "王隱，字處叔，陳郡陳人也。世寒素。父銓，曆陽令，少好學，有著述之志，每私錄晉事及功臣行狀，未就而卒。隱以儒素自守，不交勢援，博學多聞，受父遺業，西都舊事多所諳究。",
+          "subject_person_mention_id": "c-jinshu-082-wangyin:p001:m0000",
+          "object_person_mention_id": "c-jinshu-082-wangyin:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父先記史事，隱續成其業。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nanshi-023-wangfen-m0098-lin-quan-father",
       "subject_person_id": "q7m_r8k_2vn_ABAA",
@@ -886,6 +973,7 @@
     }
   ],
   "related_people": {
+    "7er_nm9_kan": "王隱",
     "fo7_f8v_rmf_F": "梁永嘉公主（王銓妻）",
     "q7m_r8k_2vn_ABA": "王琳",
     "q7m_r8k_2vn_ABAA": "王銓",
@@ -931,6 +1019,32 @@
     "q7m_r8k_2vn_ABAA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin082-wang-quan",
+      "subject_person_id": "7er_nm9_kan",
+      "object_person_id": "q7m_r8k_2vn_ABAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父銓，曆陽令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-082",
+          "chapter_id": "c-jinshu-082-wangyin",
+          "source_id": "s-jinshu-082-wangyin-ws1777407",
+          "paragraph_id": "c-jinshu-082-wangyin:p001",
+          "quote": "王隱，字處叔，陳郡陳人也。世寒素。父銓，曆陽令，少好學，有著述之志，每私錄晉事及功臣行狀，未就而卒。隱以儒素自守，不交勢援，博學多聞，受父遺業，西都舊事多所諳究。",
+          "subject_person_mention_id": "c-jinshu-082-wangyin:p001:m0000",
+          "object_person_mention_id": "c-jinshu-082-wangyin:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父先記史事，隱續成其業。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nanshi-023-wangfen-m0098-lin-quan-father",
       "subject_person_id": "q7m_r8k_2vn_ABAA",

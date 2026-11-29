@@ -145,6 +145,60 @@
       "work_title": "宋書"
     },
     {
+      "number": 82,
+      "category": "",
+      "title": "晉書卷八十二·徐廣",
+      "paragraph_id": "c-jinshu-082-xuguang:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "徐廣，字野民，東莞姑幕人，侍中邈之弟也。世好學，至廣尤為精純，百家數術無不研覽。謝玄為兗州，辟從事。譙王恬為鎮北，補參軍。孝武世，除秘書郎，典校秘書省。增置省職，轉員外散騎侍郎，仍領校書。尚書令王珣深相欽",
+      "paragraph_ids": [
+        "c-jinshu-082-xuguang:p001",
+        "c-jinshu-082-xuguang:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-082-xuguang:p001:m0000",
+        "c-jinshu-082-xuguang:p001:m0302",
+        "c-jinshu-082-xuguang:p002:m0059"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-082-xuguang:p001:m0000": "c-jinshu-082-xuguang:p001",
+        "c-jinshu-082-xuguang:p001:m0302": "c-jinshu-082-xuguang:p001",
+        "c-jinshu-082-xuguang:p002:m0059": "c-jinshu-082-xuguang:p002"
+      },
+      "mention_id": "c-jinshu-082-xuguang:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-082-xuguang:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-082-xuguang:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-082-xuguang:p001:m0302",
+          "mention_ids": [
+            "c-jinshu-082-xuguang:p001:m0302"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-082-xuguang:p002:m0059",
+          "mention_ids": [
+            "c-jinshu-082-xuguang:p002:m0059"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-082",
+      "chapter_id": "c-jinshu-082-xuguang",
+      "source_id": "s-jinshu-082-xuguang-ws1777407",
+      "work_title": "晉書"
+    },
+    {
       "number": 92,
       "category": "",
       "title": "徐豁",
@@ -217,6 +271,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-082-xuguang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-082",
+      "source_id": "s-jinshu-082-xuguang-ws1777407",
+      "source": {
+        "title": "晉書卷八十二·徐廣",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1777407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1777407",
+        "revision_id": 1777407,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十二·徐廣",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin082-roll/ws1777407.wikitext",
+        "raw_file_sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+        "collation_witnesses": [
+          "source-evidence/jin082-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-jinshu-099-huanxuan",
       "work_id": "w-jinshu",
@@ -434,6 +514,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin082-xu-miao",
+      "subject_person_id": "qf8_544_pvp",
+      "object_person_id": "1b7_36b_29b",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "侍中邈之弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-082",
+          "chapter_id": "c-jinshu-082-xuguang",
+          "source_id": "s-jinshu-082-xuguang-ws1777407",
+          "paragraph_id": "c-jinshu-082-xuguang:p001",
+          "quote": "徐廣，字野民，東莞姑幕人，侍中邈之弟也。世好學，至廣尤為精純，百家數術無不研覽。謝玄為兗州，辟從事。譙王恬為鎮北，補參軍。孝武世，除秘書郎，典校秘書省。增置省職，轉員外散騎侍郎，仍領校書。尚書令王珣深相欽重，舉為祠部郎，會稽世子元顯時錄尚書，欲使百僚致敬，內外順之，使廣為議，廣常以為愧焉。元顯引為中軍參軍，遷領軍長史。桓玄輔政，以為大將軍文學祭酒，義熙初，奉詔撰車服儀注，除鎮軍諮議，領記室，封樂成侯，轉員外散騎常侍，領著作。尚書奏：「左史述言，右官書事，《乘》《志》顯于晉鄭，《春秋》著乎魯史。自聖代有造《中興記》者，道風帝典，煥乎史策。而太和以降，世曆三朝，玄風聖跡，倏為疇古。臣等參詳，宜敕著作郎徐廣撰成國史。」於是敕廣撰集焉。遷驍騎將軍，領徐州大中正，轉正員常侍、大司家、仍領著作如故。十二年，勒成《晉紀》，凡四十六卷，表上之。因乞解史任，不許。遷秘書監。",
+          "subject_person_mention_id": "c-jinshu-082-xuguang:p001:m0000",
+          "object_person_mention_id": "c-jinshu-082-xuguang:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書亦記兄邈，官稱依各書存。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song092-xuhuo-guang",
       "subject_person_id": "1b7_36b_29b_A",
       "object_person_id": "qf8_544_pvp",
@@ -505,10 +611,52 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-082-xuguang:source_review2-67",
+      "kind": "source_review",
+      "person_id": "qf8_544_pvp",
+      "source_quote": "君為宋朝佐命，吾乃晉室遺老",
+      "reading": "易代時與謝晦對語，原引用。",
+      "note": "易代時與謝晦對語，原引用。",
+      "paragraph_id": "c-jinshu-082-xuguang:p002",
+      "start_codepoint": 67,
+      "end_codepoint": 80,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-082-xuguang",
+      "source_id": "s-jinshu-082-xuguang-ws1777407"
+    }
+  ],
   "person_ids": [
     "qf8_544_pvp"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin082-xu-miao",
+      "subject_person_id": "qf8_544_pvp",
+      "object_person_id": "1b7_36b_29b",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "侍中邈之弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-082",
+          "chapter_id": "c-jinshu-082-xuguang",
+          "source_id": "s-jinshu-082-xuguang-ws1777407",
+          "paragraph_id": "c-jinshu-082-xuguang:p001",
+          "quote": "徐廣，字野民，東莞姑幕人，侍中邈之弟也。世好學，至廣尤為精純，百家數術無不研覽。謝玄為兗州，辟從事。譙王恬為鎮北，補參軍。孝武世，除秘書郎，典校秘書省。增置省職，轉員外散騎侍郎，仍領校書。尚書令王珣深相欽重，舉為祠部郎，會稽世子元顯時錄尚書，欲使百僚致敬，內外順之，使廣為議，廣常以為愧焉。元顯引為中軍參軍，遷領軍長史。桓玄輔政，以為大將軍文學祭酒，義熙初，奉詔撰車服儀注，除鎮軍諮議，領記室，封樂成侯，轉員外散騎常侍，領著作。尚書奏：「左史述言，右官書事，《乘》《志》顯于晉鄭，《春秋》著乎魯史。自聖代有造《中興記》者，道風帝典，煥乎史策。而太和以降，世曆三朝，玄風聖跡，倏為疇古。臣等參詳，宜敕著作郎徐廣撰成國史。」於是敕廣撰集焉。遷驍騎將軍，領徐州大中正，轉正員常侍、大司家、仍領著作如故。十二年，勒成《晉紀》，凡四十六卷，表上之。因乞解史任，不許。遷秘書監。",
+          "subject_person_mention_id": "c-jinshu-082-xuguang:p001:m0000",
+          "object_person_mention_id": "c-jinshu-082-xuguang:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書亦記兄邈，官稱依各書存。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song092-xuhuo-guang",
       "subject_person_id": "1b7_36b_29b_A",

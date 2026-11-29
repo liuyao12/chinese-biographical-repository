@@ -3398,6 +3398,41 @@
       "work_title": "三國志"
     },
     {
+      "number": 87,
+      "category": "",
+      "title": "晉書卷八十七·李暠",
+      "paragraph_id": "c-jinshu-087-ligao:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武昭王諱暠，字玄盛，小字長生，隴西成紀人，姓李氏，漢前將軍廣之十六世孫也。廣曾祖仲翔，漢初為將軍，討叛羌於素昌，素昌即狄道也，眾寡不敵，死之。仲翔子伯考奔喪，因葬于狄道之東川，遂家焉，世為西州右姓。高祖雍，曾祖柔，仕晉並歷位郡守。祖弇，仕張軌為武衛將軍、安世亭",
+      "paragraph_ids": [
+        "c-jinshu-087-ligao:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-087-ligao:p001:m0029"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-087-ligao:p001:m0029": "c-jinshu-087-ligao:p001"
+      },
+      "mention_id": "c-jinshu-087-ligao:p001:m0029",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-087-ligao:p001:m0029",
+          "mention_ids": [
+            "c-jinshu-087-ligao:p001:m0029"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-087",
+      "chapter_id": "c-jinshu-087-ligao",
+      "source_id": "s-jinshu-087-ligao-ws2837208",
+      "work_title": "晉書"
+    },
+    {
       "number": 107,
       "category": "liezhuan",
       "title": "魏其武安列傳第四十七",
@@ -4973,6 +5008,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-087-ligao",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-087",
+      "source_id": "s-jinshu-087-ligao-ws2837208",
+      "source": {
+        "title": "晉書卷八十七·李暠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2837208",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2837208",
+        "revision_id": 2837208,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十七·李暠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin087-roll/ws2837208.wikitext",
+        "raw_file_sha256": "54acd4ecb04fa99715ee7eb28a8dc1364eb66db378ee88c9e96fce8424cdc8c3",
+        "collation_witnesses": [
+          "source-evidence/jin087-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "work_id": "w-sanguozhi",
@@ -6749,6 +6810,22 @@
     }
   ],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-087-ligao:kinship1-25",
+      "kind": "kinship",
+      "person_id": "27j_f4p_jwp",
+      "source_quote": "漢前將軍廣之十六世孫也",
+      "reading": "保存十六世孫原稱。《魏書》用「後」，未列中間代。",
+      "note": "保存十六世孫原稱。《魏書》用「後」，未列中間代。",
+      "paragraph_id": "c-jinshu-087-ligao:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-087-ligao",
+      "source_id": "s-jinshu-087-ligao-ws2837208"
+    }
+  ],
   "person_ids": [
     "27j_f4p_jwp"
   ],

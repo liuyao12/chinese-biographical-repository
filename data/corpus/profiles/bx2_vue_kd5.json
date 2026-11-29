@@ -45,6 +45,41 @@
       "chapter_id": "c-jinshu-056-jiang-tong",
       "source_id": "s-jinshu-056-jiang-tong-ws1557685",
       "work_title": "晉書"
+    },
+    {
+      "number": 83,
+      "category": "",
+      "title": "晉書卷八十三·江逌",
+      "paragraph_id": "c-jinshu-083-jiangyou:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "江逌，字道載，陳留圉人也。曾祖蕤，譙郡太守。祖允，蕪湖令。父濟，安東參軍。逌少孤，與從弟灌共居，甚相友悌，由是獲當時之譽。避蘇峻之亂，屏居臨海，絕棄人事，翦茅結宇，耽玩載籍，有終焉之志。本州辟從事，除佐著作郎，並不就。征北將軍蔡謨命",
+      "paragraph_ids": [
+        "c-jinshu-083-jiangyou:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-083-jiangyou:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-083-jiangyou:p001:m0015": "c-jinshu-083-jiangyou:p001"
+      },
+      "mention_id": "c-jinshu-083-jiangyou:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-083-jiangyou:p001:m0015",
+          "mention_ids": [
+            "c-jinshu-083-jiangyou:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-083",
+      "chapter_id": "c-jinshu-083-jiangyou",
+      "source_id": "s-jinshu-083-jiangyou-ws1543649",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +107,32 @@
         "raw_file_sha256": "12f9b196f2f71020610ca6dfda9f8daae6535a852e87d1f5dabe805d9b1428af",
         "collation_witnesses": [
           "source-evidence/jin056-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-083-jiangyou",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-083",
+      "source_id": "s-jinshu-083-jiangyou-ws1543649",
+      "source": {
+        "title": "晉書卷八十三·江逌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1543649",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1543649",
+        "revision_id": 1543649,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十三·江逌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin083-roll/ws1543649.wikitext",
+        "raw_file_sha256": "bad08d09076fe7415813a7420abce5f1a95d6a26535839a49d96273d3616d417",
+        "collation_witnesses": [
+          "source-evidence/jin083-roll/volume-reading.json"
         ]
       }
     }
@@ -102,10 +163,37 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jin083-jiang-rui",
+      "subject_person_id": "iuq_5o2_wum",
+      "object_person_id": "bx2_vue_kd5",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖蕤，譙郡太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-jiangyou",
+          "source_id": "s-jinshu-083-jiangyou-ws1543649",
+          "paragraph_id": "c-jinshu-083-jiangyou:p001",
+          "quote": "江逌，字道載，陳留圉人也。曾祖蕤，譙郡太守。祖允，蕪湖令。父濟，安東參軍。逌少孤，與從弟灌共居，甚相友悌，由是獲當時之譽。避蘇峻之亂，屏居臨海，絕棄人事，翦茅結宇，耽玩載籍，有終焉之志。本州辟從事，除佐著作郎，並不就。征北將軍蔡謨命為參軍，何充復引為驃騎功曹。以家貧，求試守，為太末令。縣界深山中，有亡命數百家，恃險為阻，前後守宰莫能平。逌到官，召其魁帥，厚加撫接，諭以禍福，旬月之間，繈負而至，朝廷嘉之。州檄為治中，轉別駕，遷吳令。",
+          "subject_person_mention_id": "c-jinshu-083-jiangyou:p001:m0000",
+          "object_person_mention_id": "c-jinshu-083-jiangyou:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與其他陳留江氏記載互校，按原稱繫三代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "bx2_vue_kd5": "江蕤〔江統祖、譙郡太守〕",
+    "iuq_5o2_wum": "江逌（江秉之祖，晉太常）",
     "z8m_9y0_s2w": "江統〔字應元〕"
   },
   "dates": [],
@@ -136,6 +224,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "傳首明言祖蕤。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin083-jiang-rui",
+      "subject_person_id": "iuq_5o2_wum",
+      "object_person_id": "bx2_vue_kd5",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖蕤，譙郡太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-083",
+          "chapter_id": "c-jinshu-083-jiangyou",
+          "source_id": "s-jinshu-083-jiangyou-ws1543649",
+          "paragraph_id": "c-jinshu-083-jiangyou:p001",
+          "quote": "江逌，字道載，陳留圉人也。曾祖蕤，譙郡太守。祖允，蕪湖令。父濟，安東參軍。逌少孤，與從弟灌共居，甚相友悌，由是獲當時之譽。避蘇峻之亂，屏居臨海，絕棄人事，翦茅結宇，耽玩載籍，有終焉之志。本州辟從事，除佐著作郎，並不就。征北將軍蔡謨命為參軍，何充復引為驃騎功曹。以家貧，求試守，為太末令。縣界深山中，有亡命數百家，恃險為阻，前後守宰莫能平。逌到官，召其魁帥，厚加撫接，諭以禍福，旬月之間，繈負而至，朝廷嘉之。州檄為治中，轉別駕，遷吳令。",
+          "subject_person_mention_id": "c-jinshu-083-jiangyou:p001:m0000",
+          "object_person_mention_id": "c-jinshu-083-jiangyou:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與其他陳留江氏記載互校，按原稱繫三代。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

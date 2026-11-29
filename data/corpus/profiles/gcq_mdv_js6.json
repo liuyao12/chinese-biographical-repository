@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "毛德祖",
-    "之"
+    "之",
+    "德祖"
   ],
   "titles": [],
   "addresses": [],
@@ -55,10 +56,81 @@
       "chapter_id": "c-nanshi-033-pei-family",
       "source_id": "s-nanshi033-ws1554233",
       "work_title": "南史"
+    },
+    {
+      "number": 81,
+      "category": "",
+      "title": "晉書卷八十一·毛德祖",
+      "paragraph_id": "c-jinshu-081-maodezu:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "德祖，璩宗人也。父祖並沒於賊中。德祖兄弟五人，相攜南渡，皆有武幹，荊州刺史劉道規以德祖為建武將軍、始平太守，又徙涪陵太守。盧循之役，道規又以為參軍，伐徐道覆於始興。尋遭母憂。劉裕伐司馬休之，版補太尉參軍、",
+      "paragraph_ids": [
+        "c-jinshu-081-maodezu:p001",
+        "c-jinshu-081-maodezu:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-081-maodezu:p001:m0000",
+        "c-jinshu-081-maodezu:p002:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-081-maodezu:p001:m0000": "c-jinshu-081-maodezu:p001",
+        "c-jinshu-081-maodezu:p002:m0000": "c-jinshu-081-maodezu:p002"
+      },
+      "mention_id": "c-jinshu-081-maodezu:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-081-maodezu:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-081-maodezu:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-081-maodezu:p002:m0000",
+          "mention_ids": [
+            "c-jinshu-081-maodezu:p002:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "chapter_id": "c-jinshu-081-maodezu",
+      "source_id": "s-jinshu-081-maodezu-ws11237683",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-081-maodezu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-081",
+      "source_id": "s-jinshu-081-maodezu-ws11237683",
+      "source": {
+        "title": "晉書卷八十一·毛德祖",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11237683",
+        "revision_id": 11237683,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷八十一·毛德祖",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin081-roll/ws11237683.wikitext",
+        "raw_file_sha256": "3140ce59998afa4ece0b29670f21e783ad88578b06781c384eb4b767a2fce698",
+        "collation_witnesses": [
+          "source-evidence/jin081-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-nanshi-033-pei-family",
       "work_id": "w-nanshi",
@@ -127,8 +199,36 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin081-mao-yi",
+      "subject_person_id": "gcq_mdv_js6",
+      "object_person_id": "dae_hje_b78",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "德祖次弟嶷"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-maodezu",
+          "source_id": "s-jinshu-081-maodezu-ws11237683",
+          "paragraph_id": "c-jinshu-081-maodezu:p002",
+          "quote": "德祖次弟嶷，嶷弟辯，並有志節。嶷死于盧循之難，辯沒于魯宗之役，並奮不顧命，為世所歎。",
+          "subject_person_mention_id": "c-jinshu-081-maodezu:p002:m0000",
+          "object_person_mention_id": "c-jinshu-081-maodezu:p002:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱次弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "dae_hje_b78": "毛嶷",
     "gcq_mdv_js6": "毛德祖〔南史宋國洛陽使者〕"
   },
   "dates": [],
@@ -136,7 +236,34 @@
   "person_ids": [
     "gcq_mdv_js6"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin081-mao-yi",
+      "subject_person_id": "gcq_mdv_js6",
+      "object_person_id": "dae_hje_b78",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "德祖次弟嶷"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-081",
+          "chapter_id": "c-jinshu-081-maodezu",
+          "source_id": "s-jinshu-081-maodezu-ws11237683",
+          "paragraph_id": "c-jinshu-081-maodezu:p002",
+          "quote": "德祖次弟嶷，嶷弟辯，並有志節。嶷死于盧循之難，辯沒于魯宗之役，並奮不顧命，為世所歎。",
+          "subject_person_mention_id": "c-jinshu-081-maodezu:p002:m0000",
+          "object_person_mention_id": "c-jinshu-081-maodezu:p002:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱次弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],
