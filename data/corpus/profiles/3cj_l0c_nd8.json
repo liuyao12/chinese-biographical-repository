@@ -13,6 +13,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·梁孝王肜",
+      "paragraph_id": "c-jinshu-038-simarong:p007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王子翹自石氏歸國得立，是為聲王，官至散騎常侍。薨，無子，詔以武陵威王子㻱為翹嗣，曆永安太僕，與父晞俱廢徙新安。薨，太元中復國，子和立。薨，子珍之立。桓玄篡位，國臣孔璞奉珍之奔于壽陽，義熙初乃歸，累遷左衛將軍、太常卿。劉裕伐姚泓，請為諮議參軍，為裕所害。國除。",
+      "paragraph_ids": [
+        "c-jinshu-038-simarong:p007"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simarong:p007:m0093"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simarong:p007:m0093": "c-jinshu-038-simarong:p007"
+      },
+      "mention_id": "c-jinshu-038-simarong:p007:m0093",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simarong:p007:m0093",
+          "mention_ids": [
+            "c-jinshu-038-simarong:p007:m0093"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simarong",
+      "source_id": "s-jinshu-038-simarong-ws2444513",
+      "work_title": "晉書"
+    },
+    {
       "number": 64,
       "category": "",
       "title": "晉書卷六十四·司馬㻱",
@@ -96,6 +131,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-038-simarong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simarong-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·梁孝王肜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·梁孝王肜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-064-simapeng",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
@@ -149,6 +210,58 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin038-feng-xi",
+      "subject_person_id": "3cj_l0c_nd8",
+      "object_person_id": "dkn_ge4_286_AAAAAAAD",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "與父晞俱廢徙新安"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simarong",
+          "source_id": "s-jinshu-038-simarong-ws2444513",
+          "paragraph_id": "c-jinshu-038-simarong:p007",
+          "quote": "無子，以武陵王澹子禧為後，是為懷王，拜征虜將軍，與澹俱沒于石勒。元帝時，以西陽王羕子悝為肜嗣，早薨，是為殤王。至是懷王子翹自石氏歸國得立，是為聲王，官至散騎常侍。薨，無子，詔以武陵威王子㻱為翹嗣，曆永安太僕，與父晞俱廢徙新安。薨，太元中復國，子和立。薨，子珍之立。桓玄篡位，國臣孔璞奉珍之奔于壽陽，義熙初乃歸，累遷左衛將軍、太常卿。劉裕伐姚泓，請為諮議參軍，為裕所害。國除。",
+          "subject_person_mention_id": "c-jinshu-038-simarong:p007:m0093",
+          "object_person_mention_id": "c-jinshu-038-simarong:p007:m0106"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "㻱奉翹嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-he-feng",
+      "subject_person_id": "066_2n0_0po",
+      "object_person_id": "3cj_l0c_nd8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太元中復國，子和立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simarong",
+          "source_id": "s-jinshu-038-simarong-ws2444513",
+          "paragraph_id": "c-jinshu-038-simarong:p007",
+          "quote": "無子，以武陵王澹子禧為後，是為懷王，拜征虜將軍，與澹俱沒于石勒。元帝時，以西陽王羕子悝為肜嗣，早薨，是為殤王。至是懷王子翹自石氏歸國得立，是為聲王，官至散騎常侍。薨，無子，詔以武陵威王子㻱為翹嗣，曆永安太僕，與父晞俱廢徙新安。薨，太元中復國，子和立。薨，子珍之立。桓玄篡位，國臣孔璞奉珍之奔于壽陽，義熙初乃歸，累遷左衛將軍、太常卿。劉裕伐姚泓，請為諮議參軍，為裕所害。國除。",
+          "subject_person_mention_id": "c-jinshu-038-simarong:p007:m0122",
+          "object_person_mention_id": "c-jinshu-038-simarong:p007:m0093"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前敘㻱薨。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin064-he-father",
       "subject_person_id": "066_2n0_0po",
@@ -229,6 +342,58 @@
     "3cj_l0c_nd8"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin038-feng-xi",
+      "subject_person_id": "3cj_l0c_nd8",
+      "object_person_id": "dkn_ge4_286_AAAAAAAD",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "與父晞俱廢徙新安"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simarong",
+          "source_id": "s-jinshu-038-simarong-ws2444513",
+          "paragraph_id": "c-jinshu-038-simarong:p007",
+          "quote": "無子，以武陵王澹子禧為後，是為懷王，拜征虜將軍，與澹俱沒于石勒。元帝時，以西陽王羕子悝為肜嗣，早薨，是為殤王。至是懷王子翹自石氏歸國得立，是為聲王，官至散騎常侍。薨，無子，詔以武陵威王子㻱為翹嗣，曆永安太僕，與父晞俱廢徙新安。薨，太元中復國，子和立。薨，子珍之立。桓玄篡位，國臣孔璞奉珍之奔于壽陽，義熙初乃歸，累遷左衛將軍、太常卿。劉裕伐姚泓，請為諮議參軍，為裕所害。國除。",
+          "subject_person_mention_id": "c-jinshu-038-simarong:p007:m0093",
+          "object_person_mention_id": "c-jinshu-038-simarong:p007:m0106"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "㻱奉翹嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-he-feng",
+      "subject_person_id": "066_2n0_0po",
+      "object_person_id": "3cj_l0c_nd8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太元中復國，子和立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simarong",
+          "source_id": "s-jinshu-038-simarong-ws2444513",
+          "paragraph_id": "c-jinshu-038-simarong:p007",
+          "quote": "無子，以武陵王澹子禧為後，是為懷王，拜征虜將軍，與澹俱沒于石勒。元帝時，以西陽王羕子悝為肜嗣，早薨，是為殤王。至是懷王子翹自石氏歸國得立，是為聲王，官至散騎常侍。薨，無子，詔以武陵威王子㻱為翹嗣，曆永安太僕，與父晞俱廢徙新安。薨，太元中復國，子和立。薨，子珍之立。桓玄篡位，國臣孔璞奉珍之奔于壽陽，義熙初乃歸，累遷左衛將軍、太常卿。劉裕伐姚泓，請為諮議參軍，為裕所害。國除。",
+          "subject_person_mention_id": "c-jinshu-038-simarong:p007:m0122",
+          "object_person_mention_id": "c-jinshu-038-simarong:p007:m0093"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前敘㻱薨。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin064-he-father",
       "subject_person_id": "066_2n0_0po",

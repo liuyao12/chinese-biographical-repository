@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "4wn_3fa_lzf",
+  "canonical_person_id": "4wn_3fa_lzf",
+  "label": "王粹〔王暢子、尚潁川公主〕",
+  "identity_note": "王粹〔王暢子、尚潁川公主〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "粹"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 42,
+      "category": "",
+      "title": "晉書卷四十二·王濬",
+      "paragraph_id": "c-jinshu-042-wangjun:p024",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+      "paragraph_ids": [
+        "c-jinshu-042-wangjun:p024"
+      ],
+      "mention_ids": [
+        "c-jinshu-042-wangjun:p024:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-042-wangjun:p024:m0010": "c-jinshu-042-wangjun:p024"
+      },
+      "mention_id": "c-jinshu-042-wangjun:p024:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-042-wangjun:p024:m0010",
+          "mention_ids": [
+            "c-jinshu-042-wangjun:p024:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-042",
+      "chapter_id": "c-jinshu-042-wangjun",
+      "source_id": "s-jinshu-042-wangjun-ws2180524",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-042-wangjun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-042",
+      "source_id": "s-jinshu-042-wangjun-ws2180524",
+      "source": {
+        "title": "晉書卷四十二·王濬",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180524",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2180524",
+        "revision_id": 2180524,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十二·王濬",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin061-roll/external/j042-ws2180524.wikitext",
+        "raw_file_sha256": "9fb1077b863876cf1b51cc9be77972c5f5938e86a51e9dac46fa0f94071654d7",
+        "collation_witnesses": [
+          "source-evidence/jin042-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin042-cui-chang",
+      "subject_person_id": "4wn_3fa_lzf",
+      "object_person_id": "h8a_vwv_ppp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "暢子粹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0010",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生親原句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin042-cui-princess",
+      "subject_person_id": "4wn_3fa_lzf",
+      "object_person_id": "uf9_9w8_181",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "武帝詔粹尚潁川公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0010",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太康十年之詔，公主未載本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "4wn_3fa_lzf": "王粹〔王暢子、尚潁川公主〕",
+    "h8a_vwv_ppp": "王暢〔弘農湖人，散騎郎〕",
+    "uf9_9w8_181": "潁川公主"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "4wn_3fa_lzf"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin042-cui-chang",
+      "subject_person_id": "4wn_3fa_lzf",
+      "object_person_id": "h8a_vwv_ppp",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "暢子粹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0010",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生親原句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin042-cui-princess",
+      "subject_person_id": "4wn_3fa_lzf",
+      "object_person_id": "uf9_9w8_181",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "武帝詔粹尚潁川公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0010",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太康十年之詔，公主未載本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -13,6 +13,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·淮陵元王漼",
+      "paragraph_id": "c-jinshu-038-simacui:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "立武陵威王孫蘊為淮陵王，以奉元王之祀，位至散騎常侍。薨，無子，以臨川王寶子安之為嗣。宋受禪，國除。",
+      "paragraph_ids": [
+        "c-jinshu-038-simacui:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simacui:p001:m0140"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simacui:p001:m0140": "c-jinshu-038-simacui:p001"
+      },
+      "mention_id": "c-jinshu-038-simacui:p001:m0140",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simacui:p001:m0140",
+          "mention_ids": [
+            "c-jinshu-038-simacui:p001:m0140"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simacui",
+      "source_id": "s-jinshu-038-simacui-ws2444513",
+      "work_title": "晉書"
+    },
+    {
       "number": 64,
       "category": "",
       "title": "晉書卷六十四·司馬寶",
@@ -156,6 +191,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-038-simacui",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simacui-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·淮陵元王漼",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·淮陵元王漼",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-064-simabao",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
@@ -270,6 +331,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin038-anzhi-bao",
+      "subject_person_id": "rnj_0uo_zx8",
+      "object_person_id": "czx_7wv_kcl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "臨川王寶子安之為嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simacui",
+          "source_id": "s-jinshu-038-simacui-ws2444513",
+          "paragraph_id": "c-jinshu-038-simacui:p001",
+          "quote": "淮陵元王漼字思沖。初封廣陵公，食邑二千九百戶。曆左將軍、散騎常侍。趙王倫之篡也，三王起義，漼與左衛將軍王輿攻殺孫秀，因而廢倫。以功進封淮陵王，入為尚書，加侍中，轉宗正、光祿大夫。薨，子貞王融立。薨，無子，安帝時立武陵威王孫蘊為淮陵王，以奉元王之祀，位至散騎常侍。薨，無子，以臨川王寶子安之為嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-038-simacui:p001:m0142",
+          "object_person_mention_id": "c-jinshu-038-simacui:p001:m0140"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生支臨川，嗣封淮陵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin064-xiuzhi-father",
       "subject_person_id": "g9j_d5v_o6x",
       "object_person_id": "czx_7wv_kcl",
@@ -298,7 +385,8 @@
   ],
   "related_people": {
     "czx_7wv_kcl": "司馬寶",
-    "g9j_d5v_o6x": "司馬修之"
+    "g9j_d5v_o6x": "司馬修之",
+    "rnj_0uo_zx8": "司馬安之"
   },
   "dates": [],
   "name_components": [],
@@ -322,6 +410,32 @@
     "czx_7wv_kcl"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin038-anzhi-bao",
+      "subject_person_id": "rnj_0uo_zx8",
+      "object_person_id": "czx_7wv_kcl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "臨川王寶子安之為嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simacui",
+          "source_id": "s-jinshu-038-simacui-ws2444513",
+          "paragraph_id": "c-jinshu-038-simacui:p001",
+          "quote": "淮陵元王漼字思沖。初封廣陵公，食邑二千九百戶。曆左將軍、散騎常侍。趙王倫之篡也，三王起義，漼與左衛將軍王輿攻殺孫秀，因而廢倫。以功進封淮陵王，入為尚書，加侍中，轉宗正、光祿大夫。薨，子貞王融立。薨，無子，安帝時立武陵威王孫蘊為淮陵王，以奉元王之祀，位至散騎常侍。薨，無子，以臨川王寶子安之為嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-038-simacui:p001:m0142",
+          "object_person_mention_id": "c-jinshu-038-simacui:p001:m0140"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生支臨川，嗣封淮陵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin064-xiuzhi-father",
       "subject_person_id": "g9j_d5v_o6x",

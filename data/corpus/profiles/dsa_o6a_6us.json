@@ -6,7 +6,9 @@
   "identity_note": "李憙，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "李憙"
+    "李憙",
+    "季和",
+    "憙"
   ],
   "titles": [],
   "addresses": [],
@@ -80,6 +82,80 @@
       "chapter_id": "c-jinshu-035-peixiu",
       "source_id": "s-jinshu-035-peixiu-ws2506399",
       "work_title": "晉書"
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "晉書卷四十一·李憙",
+      "paragraph_id": "c-jinshu-041-lixi:p001",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "李憙，字季和，上黨銅鞮人也。父牷，漢大鴻臚。憙少有高行，博學研精，與北海管甯以賢良征，不行。累辟三府，不就。宣帝復辟憙為太傅屬，固辭疾，郡縣扶輿上道，時憙母疾篤，乃竊逾泫氏城而徒還，遂遭母喪，論者嘉其志節",
+      "paragraph_ids": [
+        "c-jinshu-041-lixi:p001",
+        "c-jinshu-041-lixi:p003",
+        "c-jinshu-041-lixi:p005",
+        "c-jinshu-041-lixi:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-041-lixi:p001:m0000",
+        "c-jinshu-041-lixi:p001:m0004",
+        "c-jinshu-041-lixi:p003:m0013",
+        "c-jinshu-041-lixi:p005:m0009",
+        "c-jinshu-041-lixi:p006:m0089"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-041-lixi:p001:m0000": "c-jinshu-041-lixi:p001",
+        "c-jinshu-041-lixi:p001:m0004": "c-jinshu-041-lixi:p001",
+        "c-jinshu-041-lixi:p003:m0013": "c-jinshu-041-lixi:p003",
+        "c-jinshu-041-lixi:p005:m0009": "c-jinshu-041-lixi:p005",
+        "c-jinshu-041-lixi:p006:m0089": "c-jinshu-041-lixi:p006"
+      },
+      "mention_id": "c-jinshu-041-lixi:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p001:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p003:m0013",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p003:m0013"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p005:m0009",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p005:m0009"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p006:m0089",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p006:m0089"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "chapter_id": "c-jinshu-041-lixi",
+      "source_id": "s-jinshu-041-lixi-ws1394380",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -135,11 +211,119 @@
           "source-evidence/jin035-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-041-lixi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "source_id": "s-jinshu-041-lixi-ws1394380",
+      "source": {
+        "title": "晉書卷四十一·李憙",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "revision_id": 1394380,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十一·李憙",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/liang027-complete/external/jin041-ws1394380.wikitext",
+        "raw_file_sha256": "0230dea8669f537b6f8d112f841a943abf6b150734a19572e31bb5462db01742",
+        "collation_witnesses": [
+          "source-evidence/jin041-roll/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin041-xi-quan",
+      "subject_person_id": "dsa_o6a_6us",
+      "object_person_id": "q7l_zec_c0q",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父牷，漢大鴻臚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p001",
+          "quote": "李憙，字季和，上黨銅鞮人也。父牷，漢大鴻臚。憙少有高行，博學研精，與北海管甯以賢良征，不行。累辟三府，不就。宣帝復辟憙為太傅屬，固辭疾，郡縣扶輿上道，時憙母疾篤，乃竊逾泫氏城而徒還，遂遭母喪，論者嘉其志節。後為并州別駕，時驍騎將軍秦朗過并州，州將畢軌敬焉。令乘車至閣。憙固諫以為不可，軌不得已從之。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-lixi:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "殿本數位及四庫作佺。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin041-xi-mother",
+      "subject_person_id": "dsa_o6a_6us",
+      "object_person_id": "m1q_aqd_qtd",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "時憙母疾篤"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p001",
+          "quote": "李憙，字季和，上黨銅鞮人也。父牷，漢大鴻臚。憙少有高行，博學研精，與北海管甯以賢良征，不行。累辟三府，不就。宣帝復辟憙為太傅屬，固辭疾，郡縣扶輿上道，時憙母疾篤，乃竊逾泫氏城而徒還，遂遭母喪，論者嘉其志節。後為并州別駕，時驍騎將軍秦朗過并州，州將畢軌敬焉。令乘車至閣。憙固諫以為不可，軌不得已從之。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-lixi:p001:m0076"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只稱母，未有姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin041-zan-xi",
+      "subject_person_id": "hrb_h84_w56",
+      "object_person_id": "dsa_o6a_6us",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子贊嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p006",
+          "quote": "初，憙為僕射時，涼州虜寇邊，憙唱義遣軍討之。朝士謂出兵不易，虜未足為患，竟不從之。後虜果大縱逸，涼州覆沒，朝廷深悔焉。以憙清素貧儉，賜絹百匹。及齊王攸出鎮，憙上疏諫爭，辭甚懇切。憙自曆仕，雖清非異眾，而家無儲積，親舊故人乃至分衣共食，未嘗私以王官。及卒，追贈太保，諡曰成。子贊嗣。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p006:m0137",
+          "object_person_mention_id": "c-jinshu-041-lixi:p006:m0089"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段追諡成後接兒子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "dsa_o6a_6us": "李憙"
+    "dsa_o6a_6us": "李憙",
+    "hrb_h84_w56": "李贊",
+    "m1q_aqd_qtd": "李憙母〔未名〕",
+    "q7l_zec_c0q": "李牷"
   },
   "dates": [],
   "name_components": [],
@@ -162,7 +346,86 @@
   "person_ids": [
     "dsa_o6a_6us"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin041-xi-quan",
+      "subject_person_id": "dsa_o6a_6us",
+      "object_person_id": "q7l_zec_c0q",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父牷，漢大鴻臚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p001",
+          "quote": "李憙，字季和，上黨銅鞮人也。父牷，漢大鴻臚。憙少有高行，博學研精，與北海管甯以賢良征，不行。累辟三府，不就。宣帝復辟憙為太傅屬，固辭疾，郡縣扶輿上道，時憙母疾篤，乃竊逾泫氏城而徒還，遂遭母喪，論者嘉其志節。後為并州別駕，時驍騎將軍秦朗過并州，州將畢軌敬焉。令乘車至閣。憙固諫以為不可，軌不得已從之。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-lixi:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "殿本數位及四庫作佺。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin041-xi-mother",
+      "subject_person_id": "dsa_o6a_6us",
+      "object_person_id": "m1q_aqd_qtd",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "時憙母疾篤"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p001",
+          "quote": "李憙，字季和，上黨銅鞮人也。父牷，漢大鴻臚。憙少有高行，博學研精，與北海管甯以賢良征，不行。累辟三府，不就。宣帝復辟憙為太傅屬，固辭疾，郡縣扶輿上道，時憙母疾篤，乃竊逾泫氏城而徒還，遂遭母喪，論者嘉其志節。後為并州別駕，時驍騎將軍秦朗過并州，州將畢軌敬焉。令乘車至閣。憙固諫以為不可，軌不得已從之。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-lixi:p001:m0076"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只稱母，未有姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin041-zan-xi",
+      "subject_person_id": "hrb_h84_w56",
+      "object_person_id": "dsa_o6a_6us",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子贊嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-lixi",
+          "source_id": "s-jinshu-041-lixi-ws1394380",
+          "paragraph_id": "c-jinshu-041-lixi:p006",
+          "quote": "初，憙為僕射時，涼州虜寇邊，憙唱義遣軍討之。朝士謂出兵不易，虜未足為患，竟不從之。後虜果大縱逸，涼州覆沒，朝廷深悔焉。以憙清素貧儉，賜絹百匹。及齊王攸出鎮，憙上疏諫爭，辭甚懇切。憙自曆仕，雖清非異眾，而家無儲積，親舊故人乃至分衣共食，未嘗私以王官。及卒，追贈太保，諡曰成。子贊嗣。",
+          "subject_person_mention_id": "c-jinshu-041-lixi:p006:m0137",
+          "object_person_mention_id": "c-jinshu-041-lixi:p006:m0089"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段追諡成後接兒子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

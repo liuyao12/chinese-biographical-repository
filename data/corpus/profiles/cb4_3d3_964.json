@@ -45,6 +45,41 @@
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "source_id": "s-jinshu-039-wangxun-feng",
       "work_title": "晉書"
+    },
+    {
+      "number": 40,
+      "category": "",
+      "title": "晉書卷四十·賈充",
+      "paragraph_id": "c-jinshu-040-jiachong:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "轉中護軍，高貴鄕公之攻相府也，充率眾距戰於南闕。軍將敗，騎督成倅弟太子舍人濟謂充曰：「今日之事如何？」充曰：「公等養汝，正擬今日，復何疑！」濟於是抽戈犯蹕。及常道鄕公即位，進封安陽鄕侯，增邑千二百戸，統城外諸軍，加散騎常侍。",
+      "paragraph_ids": [
+        "c-jinshu-040-jiachong:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-040-jiachong:p003:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-040-jiachong:p003:m0030": "c-jinshu-040-jiachong:p003"
+      },
+      "mention_id": "c-jinshu-040-jiachong:p003:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-040-jiachong:p003:m0030",
+          "mention_ids": [
+            "c-jinshu-040-jiachong:p003:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "chapter_id": "c-jinshu-040-jiachong",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -11904,12 +11939,69 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-040-jiachong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
+      "source": {
+        "title": "晉書卷四十·賈充",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "revision_id": 2606035,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十·賈充",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin040-ws2606035.wikitext",
+        "raw_file_sha256": "38ac429b64e7699696e334186968b077a2f66657c1ffcf597d58eca9d220f080",
+        "collation_witnesses": [
+          "source-evidence/jin040-roll/volume-reading.json"
+        ]
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin040-ji-cui",
+      "subject_person_id": "40c_36t_8sy",
+      "object_person_id": "cb4_3d3_964",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "騎督成倅弟太子舍人濟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-jiachong",
+          "source_id": "s-jinshu-040-jiachong-ws2606035",
+          "paragraph_id": "c-jinshu-040-jiachong:p003",
+          "quote": "轉中護軍，高貴鄕公之攻相府也，充率眾距戰於南闕。軍將敗，騎督成倅弟太子舍人濟謂充曰：「今日之事如何？」充曰：「公等養汝，正擬今日，復何疑！」濟於是抽戈犯蹕。及常道鄕公即位，進封安陽鄕侯，增邑千二百戸，統城外諸軍，加散騎常侍。",
+          "subject_person_mention_id": "c-jinshu-040-jiachong:p003:m0037",
+          "object_person_mention_id": "c-jinshu-040-jiachong:p003:m0030"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "倅為兄，濟任太子舍人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "40c_36t_8sy": "成濟",
     "cb4_3d3_964": "成倅"
   },
   "dates": [],
@@ -11917,7 +12009,34 @@
   "person_ids": [
     "cb4_3d3_964"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin040-ji-cui",
+      "subject_person_id": "40c_36t_8sy",
+      "object_person_id": "cb4_3d3_964",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "騎督成倅弟太子舍人濟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-jiachong",
+          "source_id": "s-jinshu-040-jiachong-ws2606035",
+          "paragraph_id": "c-jinshu-040-jiachong:p003",
+          "quote": "轉中護軍，高貴鄕公之攻相府也，充率眾距戰於南闕。軍將敗，騎督成倅弟太子舍人濟謂充曰：「今日之事如何？」充曰：「公等養汝，正擬今日，復何疑！」濟於是抽戈犯蹕。及常道鄕公即位，進封安陽鄕侯，增邑千二百戸，統城外諸軍，加散騎常侍。",
+          "subject_person_mention_id": "c-jinshu-040-jiachong:p003:m0037",
+          "object_person_mention_id": "c-jinshu-040-jiachong:p003:m0030"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "倅為兄，濟任太子舍人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

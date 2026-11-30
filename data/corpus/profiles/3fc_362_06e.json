@@ -8,7 +8,8 @@
   "names": [
     "和嶠",
     "嶠",
-    "和長輿"
+    "和長輿",
+    "長輿"
   ],
   "titles": [
     {
@@ -467,6 +468,85 @@
       "book_id": "b-jinshu-044",
       "chapter_id": "c-jinshu-044-huaqiao",
       "source_id": "s-jinshu-044-huaqiao",
+      "work_title": "晉書"
+    },
+    {
+      "number": 45,
+      "category": "",
+      "title": "晉書卷四十五·和嶠",
+      "paragraph_id": "c-jinshu-045-heqiao:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "和嶠，字長輿，汝南西平人也。祖洽，魏尚書令。父逌，魏吏部尚書。嶠少有風格，慕舅夏侯玄之為人，厚自崇重。有盛名于世，朝野許其能風俗，理人倫。襲父爵上蔡伯，起家太子舍人。累遷潁川太守，為政清簡，甚得百姓歡心。",
+      "paragraph_ids": [
+        "c-jinshu-045-heqiao:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-045-heqiao:p001:m0000",
+        "c-jinshu-045-heqiao:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-045-heqiao:p001:m0000": "c-jinshu-045-heqiao:p001",
+        "c-jinshu-045-heqiao:p001:m0004": "c-jinshu-045-heqiao:p001"
+      },
+      "mention_id": "c-jinshu-045-heqiao:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-045-heqiao:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-045-heqiao:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-045-heqiao:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-045-heqiao:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "chapter_id": "c-jinshu-045-heqiao",
+      "source_id": "s-jinshu-045-heqiao-ws2595687",
+      "work_title": "晉書"
+    },
+    {
+      "number": 45,
+      "category": "",
+      "title": "晉書卷四十五·任愷",
+      "paragraph_id": "c-jinshu-045-renkai:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "充既為帝所遇，欲專名勢，而庾純、張華、溫顒、向秀、和嶠之徒皆與愷善，楊珧、王恂、華廙等充所親敬，於是朋黨紛然。帝知之，召充、愷宴於式乾殿，而謂充等曰：「朝廷宜一，大臣當和。」充、愷各拜謝而罷。既而充、愷等以帝已知之而不責，結怨愈深，外相崇重，內甚不平。或",
+      "paragraph_ids": [
+        "c-jinshu-045-renkai:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-045-renkai:p003:m0025"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-045-renkai:p003:m0025": "c-jinshu-045-renkai:p003"
+      },
+      "mention_id": "c-jinshu-045-renkai:p003:m0025",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-045-renkai:p003:m0025",
+          "mention_ids": [
+            "c-jinshu-045-renkai:p003:m0025"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "chapter_id": "c-jinshu-045-renkai",
+      "source_id": "s-jinshu-045-renkai-ws2595687",
       "work_title": "晉書"
     },
     {
@@ -12522,7 +12602,10 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12910,7 +12993,10 @@
           ]
         },
         "rights": "古代原文及維基文庫數位轉錄；保留來源歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "collation_witnesses": [
+          "source-evidence/jin042-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12967,6 +13053,58 @@
         "raw_file_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
         "collation_witnesses": [
           "source-evidence/jin044-huaqiao/reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-045-heqiao",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "source_id": "s-jinshu-045-heqiao-ws2595687",
+      "source": {
+        "title": "晉書卷四十五·和嶠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "revision_id": 2595687,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十五·和嶠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/jin045-ws2595687.wikitext",
+        "raw_file_sha256": "caa053b497649ca478661493e4ff1b87fbe3432e480af71f0d0033f6e64693b0",
+        "collation_witnesses": [
+          "source-evidence/jin045-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-045-renkai",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "source_id": "s-jinshu-045-renkai-ws2595687",
+      "source": {
+        "title": "晉書卷四十五·任愷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "revision_id": 2595687,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十五·任愷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/jin045-ws2595687.wikitext",
+        "raw_file_sha256": "caa053b497649ca478661493e4ff1b87fbe3432e480af71f0d0033f6e64693b0",
+        "collation_witnesses": [
+          "source-evidence/jin045-roll/volume-reading.json"
         ]
       }
     },
@@ -16810,16 +16948,124 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin045-qiao-qia",
+      "subject_person_id": "3fc_362_06e",
+      "object_person_id": "wga_viq_i2c",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖洽，魏尚書令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-045",
+          "chapter_id": "c-jinshu-045-heqiao",
+          "source_id": "s-jinshu-045-heqiao-ws2595687",
+          "paragraph_id": "c-jinshu-045-heqiao:p001",
+          "quote": "和嶠，字長輿，汝南西平人也。祖洽，魏尚書令。父逌，魏吏部尚書。嶠少有風格，慕舅夏侯玄之為人，厚自崇重。有盛名于世，朝野許其能風俗，理人倫。襲父爵上蔡伯，起家太子舍人。累遷潁川太守，為政清簡，甚得百姓歡心。太傅從事中郎庾敳見而歎曰：「嶠森森如千丈松，雖磥砢有節目，施之大廈，有棟樑之用。」賈充亦重之，稱于武帝，入為給事黃門侍郎，遷中書令，帝深器遇之。舊監令共車入朝，時荀勖為監，嶠鄙勖為人，以意氣加之，每同乘，高抗專車而坐。乃使監令異車，自嶠始也。",
+          "subject_person_mention_id": "c-jinshu-045-heqiao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-045-heqiao:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖與父分句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin045-qiao-you",
+      "subject_person_id": "3fc_362_06e",
+      "object_person_id": "sis_8v7_v92",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父逌，魏吏部尚書"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-045",
+          "chapter_id": "c-jinshu-045-heqiao",
+          "source_id": "s-jinshu-045-heqiao-ws2595687",
+          "paragraph_id": "c-jinshu-045-heqiao:p001",
+          "quote": "和嶠，字長輿，汝南西平人也。祖洽，魏尚書令。父逌，魏吏部尚書。嶠少有風格，慕舅夏侯玄之為人，厚自崇重。有盛名于世，朝野許其能風俗，理人倫。襲父爵上蔡伯，起家太子舍人。累遷潁川太守，為政清簡，甚得百姓歡心。太傅從事中郎庾敳見而歎曰：「嶠森森如千丈松，雖磥砢有節目，施之大廈，有棟樑之用。」賈充亦重之，稱于武帝，入為給事黃門侍郎，遷中書令，帝深器遇之。舊監令共車入朝，時荀勖為監，嶠鄙勖為人，以意氣加之，每同乘，高抗專車而坐。乃使監令異車，自嶠始也。",
+          "subject_person_mention_id": "c-jinshu-045-heqiao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-045-heqiao:p001:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "和逌亦為山濤傳的尚書和逌。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "3fc_362_06e": "和嶠"
+    "3fc_362_06e": "和嶠",
+    "sis_8v7_v92": "和逌〔尚書，山濤友〕",
+    "wga_viq_i2c": "和洽"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "3fc_362_06e"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin045-qiao-qia",
+      "subject_person_id": "3fc_362_06e",
+      "object_person_id": "wga_viq_i2c",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖洽，魏尚書令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-045",
+          "chapter_id": "c-jinshu-045-heqiao",
+          "source_id": "s-jinshu-045-heqiao-ws2595687",
+          "paragraph_id": "c-jinshu-045-heqiao:p001",
+          "quote": "和嶠，字長輿，汝南西平人也。祖洽，魏尚書令。父逌，魏吏部尚書。嶠少有風格，慕舅夏侯玄之為人，厚自崇重。有盛名于世，朝野許其能風俗，理人倫。襲父爵上蔡伯，起家太子舍人。累遷潁川太守，為政清簡，甚得百姓歡心。太傅從事中郎庾敳見而歎曰：「嶠森森如千丈松，雖磥砢有節目，施之大廈，有棟樑之用。」賈充亦重之，稱于武帝，入為給事黃門侍郎，遷中書令，帝深器遇之。舊監令共車入朝，時荀勖為監，嶠鄙勖為人，以意氣加之，每同乘，高抗專車而坐。乃使監令異車，自嶠始也。",
+          "subject_person_mention_id": "c-jinshu-045-heqiao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-045-heqiao:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖與父分句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin045-qiao-you",
+      "subject_person_id": "3fc_362_06e",
+      "object_person_id": "sis_8v7_v92",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父逌，魏吏部尚書"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-045",
+          "chapter_id": "c-jinshu-045-heqiao",
+          "source_id": "s-jinshu-045-heqiao-ws2595687",
+          "paragraph_id": "c-jinshu-045-heqiao:p001",
+          "quote": "和嶠，字長輿，汝南西平人也。祖洽，魏尚書令。父逌，魏吏部尚書。嶠少有風格，慕舅夏侯玄之為人，厚自崇重。有盛名于世，朝野許其能風俗，理人倫。襲父爵上蔡伯，起家太子舍人。累遷潁川太守，為政清簡，甚得百姓歡心。太傅從事中郎庾敳見而歎曰：「嶠森森如千丈松，雖磥砢有節目，施之大廈，有棟樑之用。」賈充亦重之，稱于武帝，入為給事黃門侍郎，遷中書令，帝深器遇之。舊監令共車入朝，時荀勖為監，嶠鄙勖為人，以意氣加之，每同乘，高抗專車而坐。乃使監令異車，自嶠始也。",
+          "subject_person_mention_id": "c-jinshu-045-heqiao:p001:m0000",
+          "object_person_mention_id": "c-jinshu-045-heqiao:p001:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "和逌亦為山濤傳的尚書和逌。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

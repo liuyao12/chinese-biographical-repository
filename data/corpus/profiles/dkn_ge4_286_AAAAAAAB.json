@@ -942,6 +942,50 @@
       "work_title": "晉書"
     },
     {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·琅邪恭王覲",
+      "paragraph_id": "c-jinshu-038-simajin:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，拜冗從僕射。太熙元年薨，時年三十五。子睿立，是為元帝。中興初，以皇子裒為琅邪王，奉恭王祀。裒早薨，更以皇子煥為琅邪王。其日薨，復以皇子昱為琅邪王。咸和之初，既徙封會稽，成帝又以康帝為琅邪王，康帝即位，封成帝長子哀帝為琅邪王。哀帝即位，以廢帝為琅邪王。廢帝即位，以會稽王攝",
+      "paragraph_ids": [
+        "c-jinshu-038-simajin:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simajin:p001:m0039",
+        "c-jinshu-038-simajin:p001:m0050"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simajin:p001:m0039": "c-jinshu-038-simajin:p001",
+        "c-jinshu-038-simajin:p001:m0050": "c-jinshu-038-simajin:p001"
+      },
+      "mention_id": "c-jinshu-038-simajin:p001:m0039",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simajin:p001:m0039",
+          "mention_ids": [
+            "c-jinshu-038-simajin:p001:m0039"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simajin:p001:m0050",
+          "mention_ids": [
+            "c-jinshu-038-simajin:p001:m0050"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simajin",
+      "source_id": "s-jinshu-038-simajin-ws2444513",
+      "work_title": "晉書"
+    },
+    {
       "number": 64,
       "category": "",
       "title": "晉書卷六十四·司馬道子",
@@ -1320,6 +1364,32 @@
             }
           ]
         }
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-038-simajin",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simajin-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·琅邪恭王覲",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·琅邪恭王覲",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -2600,6 +2670,22 @@
       "model": null,
       "note": "裒字道成依本傳；姓司馬為帝室分姓，不把孝字作本名或把琅邪當出生地，未反推生年。",
       "zi": "道成"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-038-simajin:textual_variant1-50",
+      "kind": "textual_variant",
+      "person_id": "dkn_ge4_286_AAAAAAAB",
+      "source_quote": "裒早薨，更以皇子煥為琅邪王",
+      "reading": "正文從裒接煥；卷六十四裒子哀王安國立、未逾年薨。",
+      "note": "正文從裒接煥；卷六十四裒子哀王安國立、未逾年薨。",
+      "paragraph_id": "c-jinshu-038-simajin:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 63,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-038-simajin",
+      "source_id": "s-jinshu-038-simajin-ws2444513"
     }
   ],
   "person_ids": [

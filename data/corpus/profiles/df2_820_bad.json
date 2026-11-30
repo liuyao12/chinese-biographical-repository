@@ -6,7 +6,9 @@
   "identity_note": "限固定晉書039荀勖完整單元之具名/稱號；無明載不補本名、母、生卒及官爵年。名字同字不合併；嗣不當生父。",
   "review": "ai_provisional",
   "names": [
-    "李重"
+    "李重",
+    "茂曾",
+    "重"
   ],
   "titles": [],
   "addresses": [],
@@ -44,6 +46,70 @@
       "book_id": "b-jinshu-039",
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "source_id": "s-jinshu-039-wangxun-feng",
+      "work_title": "晉書"
+    },
+    {
+      "number": 46,
+      "category": "",
+      "title": "晉書卷四十六·李重",
+      "paragraph_id": "c-jinshu-046-lizhong:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "李重字茂曾，江夏鐘武人也。父景，秦州刺史、都亭定侯。重少好學，有文辭；早孤，與群弟居，以友愛著稱。弱冠為本國中正，遜讓不行。後為始平王文學，上疏陳九品曰：",
+      "paragraph_ids": [
+        "c-jinshu-046-lizhong:p001",
+        "c-jinshu-046-lizhong:p005",
+        "c-jinshu-046-lizhong:p009"
+      ],
+      "mention_ids": [
+        "c-jinshu-046-lizhong:p001:m0000",
+        "c-jinshu-046-lizhong:p001:m0003",
+        "c-jinshu-046-lizhong:p005:m0045",
+        "c-jinshu-046-lizhong:p009:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-046-lizhong:p001:m0000": "c-jinshu-046-lizhong:p001",
+        "c-jinshu-046-lizhong:p001:m0003": "c-jinshu-046-lizhong:p001",
+        "c-jinshu-046-lizhong:p005:m0045": "c-jinshu-046-lizhong:p005",
+        "c-jinshu-046-lizhong:p009:m0000": "c-jinshu-046-lizhong:p009"
+      },
+      "mention_id": "c-jinshu-046-lizhong:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-046-lizhong:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-046-lizhong:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-046-lizhong:p001:m0003",
+          "mention_ids": [
+            "c-jinshu-046-lizhong:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-046-lizhong:p005:m0045",
+          "mention_ids": [
+            "c-jinshu-046-lizhong:p005:m0045"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-046-lizhong:p009:m0000",
+          "mention_ids": [
+            "c-jinshu-046-lizhong:p009:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-046",
+      "chapter_id": "c-jinshu-046-lizhong",
+      "source_id": "s-jinshu-046-lizhong-ws1515516",
       "work_title": "晉書"
     }
   ],
@@ -11904,20 +11970,157 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-046-lizhong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-046",
+      "source_id": "s-jinshu-046-lizhong-ws1515516",
+      "source": {
+        "title": "晉書卷四十六·李重",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1515516",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1515516",
+        "revision_id": 1515516,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十六·李重",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin046-roll/received-ws1515516.wikitext",
+        "raw_file_sha256": "3e0f02cf0b1c83c46e6ed392b3d173dfc2bca50efb20adc881d35314e37f747e",
+        "collation_witnesses": [
+          "source-evidence/jin046-roll/volume-reading.json"
+        ]
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin046-zhong-jing",
+      "subject_person_id": "df2_820_bad",
+      "object_person_id": "k5z_n8y_f2e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父景，秦州刺史、都亭定侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-046",
+          "chapter_id": "c-jinshu-046-lizhong",
+          "source_id": "s-jinshu-046-lizhong-ws1515516",
+          "paragraph_id": "c-jinshu-046-lizhong:p001",
+          "quote": "李重字茂曾，江夏鐘武人也。父景，秦州刺史、都亭定侯。重少好學，有文辭；早孤，與群弟居，以友愛著稱。弱冠為本國中正，遜讓不行。後為始平王文學，上疏陳九品曰：",
+          "subject_person_mention_id": "c-jinshu-046-lizhong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-046-lizhong:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名始見本段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin046-yi-zhong",
+      "subject_person_id": "rh2_vsj_qfc",
+      "object_person_id": "df2_820_bad",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟嶷亡，表去官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-046",
+          "chapter_id": "c-jinshu-046-lizhong",
+          "source_id": "s-jinshu-046-lizhong-ws1515516",
+          "paragraph_id": "c-jinshu-046-lizhong:p009",
+          "quote": "重與李毅同為吏部郎，時王戎為尚書，重以清尚見稱，毅淹通有智識，雖二人操異，然俱處要職，戎以識會待之，各得其所。毅字茂彥，舊史闕其行事。于時內官重，外官輕，兼階級繁多，重議之，見《百官志》。又上疏曰：「凡山林避寵之士，雖違世背時，出處殊軌，而先王許之者，嘉其服膺高義也。昔先帝患風流之弊，而思反純樸，乃諮詢朝眾，搜求隱逸。咸寧二年，始以太子中庶子征安定皇甫謐，四年又以博士征南安朱沖，太康元年，復以太子庶子征沖，雖皆以病疾不至，而朝野悅服。陛下遠邁先帝禮賢之旨，臣訪沖州邑，言其雖年近耋耋，而志氣克壯，耽道窮藪，老而彌新，操尚貞純，所居成化，誠山棲耆德，足以表世篤俗者也。臣以為宜垂聖恩，及其未沒，顯加優命。」時朝廷政亂，竟不能從。出為行討虜護軍、平陽太守，崇德化，修學校，表篤行，拔賢能，清簡無欲，正身率下，在職三年，彈黜四縣。弟嶷亡，表去官。",
+          "subject_person_mention_id": "c-jinshu-046-lizhong:p009:m0365",
+          "object_person_mention_id": "c-jinshu-046-lizhong:p009:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "弟嶷語在李重續文，前段李毅字茂彥。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "df2_820_bad": "李重"
+    "df2_820_bad": "李重",
+    "k5z_n8y_f2e": "李景",
+    "rh2_vsj_qfc": "李嶷"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "df2_820_bad"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin046-zhong-jing",
+      "subject_person_id": "df2_820_bad",
+      "object_person_id": "k5z_n8y_f2e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父景，秦州刺史、都亭定侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-046",
+          "chapter_id": "c-jinshu-046-lizhong",
+          "source_id": "s-jinshu-046-lizhong-ws1515516",
+          "paragraph_id": "c-jinshu-046-lizhong:p001",
+          "quote": "李重字茂曾，江夏鐘武人也。父景，秦州刺史、都亭定侯。重少好學，有文辭；早孤，與群弟居，以友愛著稱。弱冠為本國中正，遜讓不行。後為始平王文學，上疏陳九品曰：",
+          "subject_person_mention_id": "c-jinshu-046-lizhong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-046-lizhong:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名始見本段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin046-yi-zhong",
+      "subject_person_id": "rh2_vsj_qfc",
+      "object_person_id": "df2_820_bad",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟嶷亡，表去官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-046",
+          "chapter_id": "c-jinshu-046-lizhong",
+          "source_id": "s-jinshu-046-lizhong-ws1515516",
+          "paragraph_id": "c-jinshu-046-lizhong:p009",
+          "quote": "重與李毅同為吏部郎，時王戎為尚書，重以清尚見稱，毅淹通有智識，雖二人操異，然俱處要職，戎以識會待之，各得其所。毅字茂彥，舊史闕其行事。于時內官重，外官輕，兼階級繁多，重議之，見《百官志》。又上疏曰：「凡山林避寵之士，雖違世背時，出處殊軌，而先王許之者，嘉其服膺高義也。昔先帝患風流之弊，而思反純樸，乃諮詢朝眾，搜求隱逸。咸寧二年，始以太子中庶子征安定皇甫謐，四年又以博士征南安朱沖，太康元年，復以太子庶子征沖，雖皆以病疾不至，而朝野悅服。陛下遠邁先帝禮賢之旨，臣訪沖州邑，言其雖年近耋耋，而志氣克壯，耽道窮藪，老而彌新，操尚貞純，所居成化，誠山棲耆德，足以表世篤俗者也。臣以為宜垂聖恩，及其未沒，顯加優命。」時朝廷政亂，竟不能從。出為行討虜護軍、平陽太守，崇德化，修學校，表篤行，拔賢能，清簡無欲，正身率下，在職三年，彈黜四縣。弟嶷亡，表去官。",
+          "subject_person_mention_id": "c-jinshu-046-lizhong:p009:m0365",
+          "object_person_mention_id": "c-jinshu-046-lizhong:p009:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "弟嶷語在李重續文，前段李毅字茂彥。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -17,6 +17,8 @@ class WangRoots033(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.people = {p['label']: p['id'] for p in read('registry/persons.json')['persons']}
+        # These identities refer to the people in this chapter.
+        cls.people.update({'王祥': '7r6_k52_qji_AA', '王基': '7r6_k52_qji_ABB'})
         cls.chapter = read('corpus/jinshu/033.json')
         cls.assertions = read('corpus/jinshu/033-assertions.json')['assertions']
         cls.paragraphs = {p['id']: (cls.chapter['id'], p) for p in cls.chapter['paragraphs']}

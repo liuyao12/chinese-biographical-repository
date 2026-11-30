@@ -6,7 +6,8 @@
   "identity_note": "固定WS2108782卷039完整敘事原字辨識；未載父母/出生/字名構件不補。身份/異文與族根接合提案分層；字母不表排行。",
   "review": "ai_provisional",
   "names": [
-    "高柔"
+    "高柔",
+    "柔"
   ],
   "titles": [
     {
@@ -128,6 +129,41 @@
       "book_id": "b-jinshu-039",
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "source_id": "s-jinshu-039-wangxun-feng",
+      "work_title": "晉書"
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "晉書卷四十一·高光",
+      "paragraph_id": "c-jinshu-041-gaoguang:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "高光，字宣茂，陳留圉城人，魏太尉柔之子也。光少習家業，明練刑理。初以太子舍人累遷尚書郎，出為幽州刺史、潁州太守。是時武帝置黃沙獄，以典詔囚。以光曆世明法，用為黃沙御史，秩與中丞同，遷廷尉。元康中，拜尚書，典三公曹。時趙王倫篡逆，光於其",
+      "paragraph_ids": [
+        "c-jinshu-041-gaoguang:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-041-gaoguang:p001:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-041-gaoguang:p001:m0016": "c-jinshu-041-gaoguang:p001"
+      },
+      "mention_id": "c-jinshu-041-gaoguang:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-041-gaoguang:p001:m0016",
+          "mention_ids": [
+            "c-jinshu-041-gaoguang:p001:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "chapter_id": "c-jinshu-041-gaoguang",
+      "source_id": "s-jinshu-041-gaoguang-ws1394380",
       "work_title": "晉書"
     }
   ],
@@ -12014,20 +12050,104 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-041-gaoguang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "source_id": "s-jinshu-041-gaoguang-ws1394380",
+      "source": {
+        "title": "晉書卷四十一·高光",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "revision_id": 1394380,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十一·高光",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/liang027-complete/external/jin041-ws1394380.wikitext",
+        "raw_file_sha256": "0230dea8669f537b6f8d112f841a943abf6b150734a19572e31bb5462db01742",
+        "collation_witnesses": [
+          "source-evidence/jin041-roll/volume-reading.json"
+        ]
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin041-guang-rou",
+      "subject_person_id": "hcc_kzw_8zm",
+      "object_person_id": "51f_732_063",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "魏太尉柔之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-gaoguang",
+          "source_id": "s-jinshu-041-gaoguang-ws1394380",
+          "paragraph_id": "c-jinshu-041-gaoguang:p001",
+          "quote": "高光，字宣茂，陳留圉城人，魏太尉柔之子也。光少習家業，明練刑理。初以太子舍人累遷尚書郎，出為幽州刺史、潁州太守。是時武帝置黃沙獄，以典詔囚。以光曆世明法，用為黃沙御史，秩與中丞同，遷廷尉。元康中，拜尚書，典三公曹。時趙王倫篡逆，光於其際，守道全貞。及倫賜死，齊王冏輔政，復以光為廷尉，遷尚書，加奉車都尉。後從駕討成都王穎有勳，封延陵縣公，邑千八百戶。于時朝廷咸推光明于用法，故頻典理官。惠帝為張方所逼，幸長安，朝臣奔散，莫有從者，光獨侍帝而西。遷尚書左僕射，加散騎常侍。光兄誕為上官巳等所用，曆徐、雍二州刺史。誕性任放無倫次，而決烈過人，與光異操。常謂光小節，恆輕侮之，光事誕愈謹。帝既還洛陽，時太弟新立，重選傅訓，以光為少傅，加光祿大夫，常侍如故。及懷帝即位，加光祿大夫金章紫綬，與傅祗並見推崇。尋為尚書令，本官如故。以疾卒，贈司空、侍中。屬京洛傾覆，竟未加諡。",
+          "subject_person_mention_id": "c-jinshu-041-gaoguang:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-gaoguang:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏志高柔字文惠，郡縣相合。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "51f_732_063": "高柔"
+    "51f_732_063": "高柔",
+    "hcc_kzw_8zm": "高光"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "51f_732_063"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin041-guang-rou",
+      "subject_person_id": "hcc_kzw_8zm",
+      "object_person_id": "51f_732_063",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "魏太尉柔之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-041",
+          "chapter_id": "c-jinshu-041-gaoguang",
+          "source_id": "s-jinshu-041-gaoguang-ws1394380",
+          "paragraph_id": "c-jinshu-041-gaoguang:p001",
+          "quote": "高光，字宣茂，陳留圉城人，魏太尉柔之子也。光少習家業，明練刑理。初以太子舍人累遷尚書郎，出為幽州刺史、潁州太守。是時武帝置黃沙獄，以典詔囚。以光曆世明法，用為黃沙御史，秩與中丞同，遷廷尉。元康中，拜尚書，典三公曹。時趙王倫篡逆，光於其際，守道全貞。及倫賜死，齊王冏輔政，復以光為廷尉，遷尚書，加奉車都尉。後從駕討成都王穎有勳，封延陵縣公，邑千八百戶。于時朝廷咸推光明于用法，故頻典理官。惠帝為張方所逼，幸長安，朝臣奔散，莫有從者，光獨侍帝而西。遷尚書左僕射，加散騎常侍。光兄誕為上官巳等所用，曆徐、雍二州刺史。誕性任放無倫次，而決烈過人，與光異操。常謂光小節，恆輕侮之，光事誕愈謹。帝既還洛陽，時太弟新立，重選傅訓，以光為少傅，加光祿大夫，常侍如故。及懷帝即位，加光祿大夫金章紫綬，與傅祗並見推崇。尋為尚書令，本官如故。以疾卒，贈司空、侍中。屬京洛傾覆，竟未加諡。",
+          "subject_person_mention_id": "c-jinshu-041-gaoguang:p001:m0000",
+          "object_person_mention_id": "c-jinshu-041-gaoguang:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏志高柔字文惠，郡縣相合。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [
     {

@@ -6,7 +6,8 @@
   "identity_note": "固定卷十九楊脩單元內辨識；書信、引古與當事人物分域。未知父母、配偶、出生及年齡皆未補；不憑楊姓接遠祖。",
   "review": "ai_provisional",
   "names": [
-    "賈逵"
+    "賈逵",
+    "逵"
   ],
   "titles": [],
   "addresses": [],
@@ -151,6 +152,41 @@
       "book_id": "b-jinshu-039",
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "source_id": "s-jinshu-039-wangxun-feng",
+      "work_title": "晉書"
+    },
+    {
+      "number": 40,
+      "category": "",
+      "title": "晉書卷四十·賈充",
+      "paragraph_id": "c-jinshu-040-jiachong:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "賈充，字公閭，平陽襄陵人也。父逵，魏豫州刺史、陽里亭侯。逵晩始生充，言後當有充閭之慶，故以爲名字焉。充少孤，居喪以孝聞。襲父爵爲侯。拜尚書郎，典定科令，兼度支考課。辯章節度，事皆施用。累遷黃門侍郎、汲郡典農中郎將。參大將軍軍事，從景",
+      "paragraph_ids": [
+        "c-jinshu-040-jiachong:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-040-jiachong:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-040-jiachong:p001:m0015": "c-jinshu-040-jiachong:p001"
+      },
+      "mention_id": "c-jinshu-040-jiachong:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-040-jiachong:p001:m0015",
+          "mention_ids": [
+            "c-jinshu-040-jiachong:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "chapter_id": "c-jinshu-040-jiachong",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
       "work_title": "晉書"
     }
   ],
@@ -12011,7 +12047,36 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-040-jiachong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
+      "source": {
+        "title": "晉書卷四十·賈充",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "revision_id": 2606035,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十·賈充",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin040-ws2606035.wikitext",
+        "raw_file_sha256": "38ac429b64e7699696e334186968b077a2f66657c1ffcf597d58eca9d220f080",
+        "collation_witnesses": [
+          "source-evidence/jin040-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12477,9 +12542,37 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin040-chong-kui",
+      "subject_person_id": "c27_590_7e3",
+      "object_person_id": "47f_f5a_441",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父逵，魏豫州刺史、陽里亭侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-jiachong",
+          "source_id": "s-jinshu-040-jiachong-ws2606035",
+          "paragraph_id": "c-jinshu-040-jiachong:p001",
+          "quote": "賈充，字公閭，平陽襄陵人也。父逵，魏豫州刺史、陽里亭侯。逵晩始生充，言後當有充閭之慶，故以爲名字焉。充少孤，居喪以孝聞。襲父爵爲侯。拜尚書郎，典定科令，兼度支考課。辯章節度，事皆施用。累遷黃門侍郎、汲郡典農中郎將。參大將軍軍事，從景帝討毌丘儉、文欽於樂嘉。帝疾篤，還許昌，留充監諸軍事，以勞增邑三百五十戸。",
+          "subject_person_mention_id": "c-jinshu-040-jiachong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-040-jiachong:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳首明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "47f_f5a_441": "賈逵"
+    "47f_f5a_441": "賈逵",
+    "c27_590_7e3": "賈充"
   },
   "dates": [],
   "name_components": [
@@ -12504,7 +12597,34 @@
   "person_ids": [
     "47f_f5a_441"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin040-chong-kui",
+      "subject_person_id": "c27_590_7e3",
+      "object_person_id": "47f_f5a_441",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父逵，魏豫州刺史、陽里亭侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-jiachong",
+          "source_id": "s-jinshu-040-jiachong-ws2606035",
+          "paragraph_id": "c-jinshu-040-jiachong:p001",
+          "quote": "賈充，字公閭，平陽襄陵人也。父逵，魏豫州刺史、陽里亭侯。逵晩始生充，言後當有充閭之慶，故以爲名字焉。充少孤，居喪以孝聞。襲父爵爲侯。拜尚書郎，典定科令，兼度支考課。辯章節度，事皆施用。累遷黃門侍郎、汲郡典農中郎將。參大將軍軍事，從景帝討毌丘儉、文欽於樂嘉。帝疾篤，還許昌，留充監諸軍事，以勞增邑三百五十戸。",
+          "subject_person_mention_id": "c-jinshu-040-jiachong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-040-jiachong:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳首明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

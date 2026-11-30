@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "賈午",
-    "午"
+    "午",
+    "母賈午"
   ],
   "titles": [],
   "addresses": [],
@@ -74,6 +75,61 @@
       "book_id": "b-jinshu-031",
       "chapter_id": "c-jinshu-031-jiananfeng",
       "source_id": "s-jinshu-031-jiananfeng-ws2479706",
+      "work_title": "晉書"
+    },
+    {
+      "number": 40,
+      "category": "",
+      "title": "晉書卷四十·韓謐",
+      "paragraph_id": "c-jinshu-040-hanmi:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後",
+      "paragraph_ids": [
+        "c-jinshu-040-hanmi:p001",
+        "c-jinshu-040-hanmi:p005",
+        "c-jinshu-040-hanmi:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-040-hanmi:p001:m0005",
+        "c-jinshu-040-hanmi:p005:m0166",
+        "c-jinshu-040-hanmi:p006:m0311"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-040-hanmi:p001:m0005": "c-jinshu-040-hanmi:p001",
+        "c-jinshu-040-hanmi:p005:m0166": "c-jinshu-040-hanmi:p005",
+        "c-jinshu-040-hanmi:p006:m0311": "c-jinshu-040-hanmi:p006"
+      },
+      "mention_id": "c-jinshu-040-hanmi:p001:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-040-hanmi:p001:m0005",
+          "mention_ids": [
+            "c-jinshu-040-hanmi:p001:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-040-hanmi:p005:m0166",
+          "mention_ids": [
+            "c-jinshu-040-hanmi:p005:m0166"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-040-hanmi:p006:m0311",
+          "mention_ids": [
+            "c-jinshu-040-hanmi:p006:m0311"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "chapter_id": "c-jinshu-040-hanmi",
+      "source_id": "s-jinshu-040-hanmi-ws2606035",
       "work_title": "晉書"
     },
     {
@@ -176,6 +232,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-040-hanmi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "source_id": "s-jinshu-040-hanmi-ws2606035",
+      "source": {
+        "title": "晉書卷四十·韓謐",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "revision_id": 2606035,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十·韓謐",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin040-ws2606035.wikitext",
+        "raw_file_sha256": "38ac429b64e7699696e334186968b077a2f66657c1ffcf597d58eca9d220f080",
+        "collation_witnesses": [
+          "source-evidence/jin040-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
@@ -256,6 +338,84 @@
       "human_reviewed": false
     },
     {
+      "id": "a-jin040-mi-wu",
+      "subject_person_id": "ga3_phu_mfa",
+      "object_person_id": "6rq_mk4_du1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母賈午，充少女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "郭槐之女的末事合後文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin040-wu-chong",
+      "subject_person_id": "6rq_mk4_du1",
+      "object_person_id": "c27_590_7e3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "母賈午，充少女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0005",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "少女用原稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin040-wu-shou",
+      "subject_person_id": "6rq_mk4_du1",
+      "object_person_id": "wwi_1cy_1ui",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "充秘之，遂以女妻壽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0005",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上文賈午與韓壽具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin053-volume-han-spouse",
       "subject_person_id": "wwi_1cy_1ui",
       "object_person_id": "6rq_mk4_du1",
@@ -284,6 +444,8 @@
   ],
   "related_people": {
     "6rq_mk4_du1": "賈午〔韓壽妻〕",
+    "c27_590_7e3": "賈充",
+    "ga3_phu_mfa": "賈謐",
     "lte_cz8_3pj": "賈南風〔惠賈皇后〕",
     "wwi_1cy_1ui": "韓壽〔字德真〕"
   },
@@ -315,6 +477,84 @@
       ],
       "status": "source_attested",
       "interpretation_note": "年十二、大太子年差明記於本段，午為妹。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin040-mi-wu",
+      "subject_person_id": "ga3_phu_mfa",
+      "object_person_id": "6rq_mk4_du1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母賈午，充少女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "郭槐之女的末事合後文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin040-wu-chong",
+      "subject_person_id": "6rq_mk4_du1",
+      "object_person_id": "c27_590_7e3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "母賈午，充少女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0005",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "少女用原稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin040-wu-shou",
+      "subject_person_id": "6rq_mk4_du1",
+      "object_person_id": "wwi_1cy_1ui",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "充秘之，遂以女妻壽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-040",
+          "chapter_id": "c-jinshu-040-hanmi",
+          "source_id": "s-jinshu-040-hanmi-ws2606035",
+          "paragraph_id": "c-jinshu-040-hanmi:p001",
+          "quote": "謐字長深。母賈午，充少女也。父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫。美姿貌，善容止，賈充辟爲司空掾。充每宴賓僚，其女輒於青鏁中窺之，見壽而悅焉。問其左右識此人不，有一婢説壽姓字，云是故主人。女大感想，發於寤寐。婢後往壽家，具説女意，並言其女光麗豔逸，端美絶倫。壽聞而心動，便令爲通殷勤。婢以白女，女遂潛修音好，厚相贈結，呼壽夕入。壽勁捷過人，逾垣而至，家中莫知，惟充覺其女悅暢異於常日。時西域有貢奇香，一著人則經月不歇，帝甚貴之，惟以賜充及大司馬陳騫。其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥，稱之於充。自是充意知女與壽通，而其門閣嚴峻，不知所由得入。乃夜中陽驚，託言有盜，因使循牆以觀其變。左右白曰：「無餘異，惟東北角如狐狸行處。」充乃考問女之左右，具以狀對。充秘之，遂以女妻壽。壽官至散騎常侍、河南尹。元康初卒，贈驃騎將軍。",
+          "subject_person_mention_id": "c-jinshu-040-hanmi:p001:m0005",
+          "object_person_mention_id": "c-jinshu-040-hanmi:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上文賈午與韓壽具名。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

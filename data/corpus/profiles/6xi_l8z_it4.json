@@ -8,7 +8,8 @@
   "names": [
     "睦",
     "高陽王睦",
-    "子友"
+    "子友",
+    "中山王睦"
   ],
   "titles": [],
   "addresses": [],
@@ -65,6 +66,41 @@
       "book_id": "b-jinshu-037",
       "chapter_id": "c-jinshu-037-simamu",
       "source_id": "s-jinshu-037-simamu-ws2630018",
+      "work_title": "晉書"
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "晉書卷四十一·李憙",
+      "paragraph_id": "c-jinshu-041-lixi:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "憙上言：「故立進令劉友、前尚書山濤、中山王睦、故尚書僕射武陔各占官三更稻田，請免濤、睦等官。陔已亡，請貶諡。」詔曰：「法者，天下取正，不避親貴，然後行耳，吾豈將枉縱其間哉！然案此事皆是友所作，侵剝百姓，以繆惑朝士。奸吏乃敢作此，其考竟友以懲邪佞",
+      "paragraph_ids": [
+        "c-jinshu-041-lixi:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-041-lixi:p004:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-041-lixi:p004:m0018": "c-jinshu-041-lixi:p004"
+      },
+      "mention_id": "c-jinshu-041-lixi:p004:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-041-lixi:p004:m0018",
+          "mention_ids": [
+            "c-jinshu-041-lixi:p004:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "chapter_id": "c-jinshu-041-lixi",
+      "source_id": "s-jinshu-041-lixi-ws1394380",
       "work_title": "晉書"
     },
     {
@@ -128,6 +164,32 @@
         "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
         "collation_witnesses": [
           "source-evidence/jin037-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-041-lixi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-041",
+      "source_id": "s-jinshu-041-lixi-ws1394380",
+      "source": {
+        "title": "晉書卷四十一·李憙",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1394380",
+        "revision_id": 1394380,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十一·李憙",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/liang027-complete/external/jin041-ws1394380.wikitext",
+        "raw_file_sha256": "0230dea8669f537b6f8d112f841a943abf6b150734a19572e31bb5462db01742",
+        "collation_witnesses": [
+          "source-evidence/jin041-roll/volume-reading.json"
         ]
       }
     },
@@ -246,6 +308,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-041-lixi:identity4-18",
+      "kind": "identity",
+      "person_id": "6xi_l8z_it4",
+      "source_quote": "中山王睦",
+      "reading": "卷三十七由中山王後改高陽，沿既有識別。",
+      "note": "卷三十七由中山王後改高陽，沿既有識別。",
+      "paragraph_id": "c-jinshu-041-lixi:p004",
+      "start_codepoint": 18,
+      "end_codepoint": 22,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-041-lixi",
+      "source_id": "s-jinshu-041-lixi-ws1394380"
+    }
+  ],
   "person_ids": [
     "6xi_l8z_it4"
   ],
