@@ -2707,7 +2707,7 @@
       "sha256": "aca7d279e2bec7461700ae2bfe9504272af2da8a5a13a4567635eeb30e4ec8cd",
       "heading_survey": "complete",
       "heading_locator_scheme": "wikisource_equals_lines",
-      "embedded_account_survey": "partial",
+      "embedded_account_survey": "complete",
       "excluded_sections": [
         {
           "heading": "【論】",
@@ -2720,14 +2720,8 @@
           "reason": "卷末史論與校案。"
         }
       ],
-      "pending_boundaries": [
-        {
-          "person": "褚霽",
-          "first_line": 54,
-          "last_line": 54,
-          "note": "賁子霽在還封語中出現。此行末的「淵弟澄」為下一題承接。"
-        }
-      ]
+      "pending_boundaries": [],
+      "source_review_path": "source-evidence/nanqishu023-chu/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-027",
@@ -2750,7 +2744,8 @@
           "reason": "數位底本校記。"
         }
       ],
-      "boundary_evidence": "source-evidence/nanqi027-nan016-volume-surveys/qi-boundaries.json"
+      "boundary_evidence": "source-evidence/nanqi027-nan016-volume-surveys/qi-boundaries.json",
+      "source_review_path": "source-evidence/nanqishu027-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-032",
@@ -2782,7 +2777,7 @@
       "sha256": "92145d58d9a7c1453e31e7b0808e65506f29beee0b965519bd5b91b44abddbc9",
       "heading_survey": "complete",
       "heading_locator_scheme": "wikisource_equals_lines",
-      "embedded_account_survey": "partial",
+      "embedded_account_survey": "complete",
       "excluded_sections": [
         {
           "heading": "【評贊】",
@@ -2823,7 +2818,9 @@
             "c-nanqishu-036-xiechaozong-wyd:p018"
           ]
         }
-      ]
+      ],
+      "pending_boundaries": [],
+      "source_review_path": "source-evidence/nanqishu036-liu/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-040",
@@ -4587,7 +4584,7 @@
       "sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
       "heading_survey": "complete",
       "heading_locator_scheme": "wikisource_equals_lines",
-      "embedded_account_survey": "partial",
+      "embedded_account_survey": "complete",
       "excluded_sections": [
         {
           "heading": "史評",
@@ -4595,14 +4592,8 @@
           "reason": "卷末論贊或數位注釋。"
         }
       ],
-      "pending_boundaries": [
-        {
-          "person": "褚恬之、褚寂之等",
-          "first_line": 121,
-          "last_line": 121,
-          "note": "叔度續傳末列爵嗣、諸子與婚配，待分附敘。"
-        }
-      ]
+      "pending_boundaries": [],
+      "source_review_path": "source-evidence/songshu052-roll/volume-reading.json"
     },
     {
       "book_id": "b-songshu-060",
@@ -4768,14 +4759,16 @@
       "sha256": "877822cd4d2b9c8c0fbad998fe4edabb3050c9588eb3336bf3f59bc1df7bba77",
       "heading_locator_scheme": "wikisource_equals_lines",
       "heading_survey": "complete",
-      "embedded_account_survey": "partial",
+      "embedded_account_survey": "complete",
       "excluded_sections": [
         {
           "heading": "史評",
           "heading_line": 56,
           "reason": "史臣共評，另保正文，未列人物本傳。"
         }
-      ]
+      ],
+      "pending_boundaries": [],
+      "source_review_path": "source-evidence/songshu076-roll/volume-reading.json"
     },
     {
       "book_id": "b-songshu-080",
@@ -116835,88 +116828,152 @@
       ]
     },
     {
-      "book_id": "b-nanqishu-023",
       "title": "褚淵",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "chapter_path": "corpus/nanqishu/023-chuyuan.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-023-chuyuan:p001",
+        "c-nanqishu-023-chuyuan:p002",
+        "c-nanqishu-023-chuyuan:p003",
+        "c-nanqishu-023-chuyuan:p004",
+        "c-nanqishu-023-chuyuan:p005",
+        "c-nanqishu-023-chuyuan:p006",
+        "c-nanqishu-023-chuyuan:p007",
+        "c-nanqishu-023-chuyuan:p008",
+        "c-nanqishu-023-chuyuan:p009",
+        "c-nanqishu-023-chuyuan:p010",
+        "c-nanqishu-023-chuyuan:p011",
+        "c-nanqishu-023-chuyuan:p012",
+        "c-nanqishu-023-chuyuan:p013",
+        "c-nanqishu-023-chuyuan:p014",
+        "c-nanqishu-023-chuyuan:p015",
+        "c-nanqishu-023-chuyuan:p016",
+        "c-nanqishu-023-chuyuan:p017",
+        "c-nanqishu-023-chuyuan:p018",
+        "c-nanqishu-023-chuyuan:p019",
+        "c-nanqishu-023-chuyuan:p020"
+      ],
+      "item_review_path": "source-evidence/nanqishu023-chu/volume-reading.json",
       "first_line": 12,
       "last_line": 50,
       "start_codepoint": 0,
       "end_codepoint": 304,
       "opening": "　　褚淵字彥回，河南陽翟",
       "closing": "蹔啓，宜贈南康郡公夫人。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "unit_kind": "headed_account",
       "heading_line": 11,
       "heading_raw": "== 褚淵 =="
     },
     {
-      "book_id": "b-nanqishu-023",
       "title": "褚賁",
-      "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "chapter_path": "corpus/nanqishu/023-chuyuan.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-023-chuyuan:p021"
+      ],
+      "item_review_path": "source-evidence/nanqishu023-chu/volume-reading.json",
       "first_line": 52,
       "last_line": 52,
       "start_codepoint": 0,
       "end_codepoint": 177,
       "opening": "　　長子賁，字蔚先。解褐",
       "closing": "，詔賜錢三萬，布五十匹。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚淵"
     },
     {
-      "book_id": "b-nanqishu-023",
       "title": "褚蓁",
-      "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "chapter_path": "corpus/nanqishu/023-chuyuan.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-023-chuyuan:p022"
+      ],
+      "item_review_path": "source-evidence/nanqishu023-chu/volume-reading.json",
       "first_line": 54,
       "last_line": 54,
       "start_codepoint": 0,
       "end_codepoint": 84,
       "opening": "　　蓁字茂緒。永明中，解",
       "closing": "元年，卒，贈太常，謚穆。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚淵",
+      "paragraph_slices": {
+        "c-nanqishu-023-chuyuan:p022": [
+          {
+            "start": 0,
+            "end": 82
+          }
+        ]
+      }
     },
     {
-      "book_id": "b-nanqishu-023",
       "title": "褚澄",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-chucheng",
+      "chapter_path": "corpus/nanqishu/023-chucheng.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-023-chucheng:p001"
+      ],
+      "item_review_path": "source-evidence/nanqishu023-chu/volume-reading.json",
       "first_line": 57,
       "last_line": 57,
       "start_codepoint": 0,
       "end_codepoint": 242,
       "opening": "　　澄字彥道。初，湛之尚",
       "closing": "}}，追贈金紫光祿大夫。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "unit_kind": "headed_account",
       "heading_line": 56,
       "heading_raw": "=== 淵弟 澄 ==="
     },
     {
-      "book_id": "b-nanqishu-023",
       "title": "徐嗣",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-xusi",
+      "chapter_path": "corpus/nanqishu/023-xusi.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-023-xusi:p001"
+      ],
+      "item_review_path": "source-evidence/nanqishu023-chu/volume-reading.json",
       "first_line": 60,
       "last_line": 60,
       "start_codepoint": 0,
       "end_codepoint": 248,
       "opening": "　　時東陽徐嗣，醫術妙。",
       "closing": "也。事驗甚多，過於澄矣。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "unit_kind": "headed_account",
       "heading_line": 59,
       "heading_raw": "=== 徐嗣 ==="
     },
@@ -116981,11 +117038,11 @@
       "book_id": "b-nanqishu-027",
       "title": "劉懷珍",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanqishu-027-liuhuaizhen",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 11,
       "last_line": 39,
       "start_codepoint": 2,
@@ -116994,17 +117051,36 @@
       "closing": "雍州刺史，諡曰敬侯。",
       "heading_line": 10,
       "heading_raw": "==劉懷珍==",
-      "source_layout": "wikisource_mixed_indented_prose"
+      "source_layout": "wikisource_mixed_indented_prose",
+      "chapter_path": "corpus/nanqishu/027-liuhuaizhen.json",
+      "paragraph_ids": [
+        "c-nanqishu-027-liuhuaizhen:p001",
+        "c-nanqishu-027-liuhuaizhen:p002",
+        "c-nanqishu-027-liuhuaizhen:p003",
+        "c-nanqishu-027-liuhuaizhen:p004",
+        "c-nanqishu-027-liuhuaizhen:p005",
+        "c-nanqishu-027-liuhuaizhen:p006",
+        "c-nanqishu-027-liuhuaizhen:p007",
+        "c-nanqishu-027-liuhuaizhen:p008",
+        "c-nanqishu-027-liuhuaizhen:p009",
+        "c-nanqishu-027-liuhuaizhen:p010",
+        "c-nanqishu-027-liuhuaizhen:p011",
+        "c-nanqishu-027-liuhuaizhen:p012",
+        "c-nanqishu-027-liuhuaizhen:p013",
+        "c-nanqishu-027-liuhuaizhen:p014",
+        "c-nanqishu-027-liuhuaizhen:p015"
+      ],
+      "item_review_path": "source-evidence/nanqishu027-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-027",
       "title": "劉靈哲",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanqishu-027-liulingzhe",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 41,
       "last_line": 47,
       "start_codepoint": 2,
@@ -117013,17 +117089,25 @@
       "closing": "}}，卒，年四十九。",
       "parent_heading": "劉懷珍",
       "scope_note": "子靈哲字文明起，至隆昌元年卒年四十九。第45行敘靈哲嫡母與兄子之事。",
-      "source_layout": "wikisource_mixed_indented_prose"
+      "source_layout": "wikisource_mixed_indented_prose",
+      "chapter_path": "corpus/nanqishu/027-liulingzhe.json",
+      "paragraph_ids": [
+        "c-nanqishu-027-liulingzhe:p001",
+        "c-nanqishu-027-liulingzhe:p002",
+        "c-nanqishu-027-liulingzhe:p003",
+        "c-nanqishu-027-liulingzhe:p004"
+      ],
+      "item_review_path": "source-evidence/nanqishu027-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-027",
       "title": "李安民",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanqishu-027-lianmin",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 50,
       "last_line": 60,
       "start_codepoint": 2,
@@ -117051,7 +117135,26 @@
           "closing": "守如故。諡曰肅侯。」"
         }
       ],
-      "source_layout": "wikisource_mixed_indented_prose"
+      "source_layout": "wikisource_mixed_indented_prose",
+      "chapter_path": "corpus/nanqishu/027-lianmin.json",
+      "paragraph_ids": [
+        "c-nanqishu-027-lianmin:p001",
+        "c-nanqishu-027-lianmin:p002",
+        "c-nanqishu-027-lianmin:p003",
+        "c-nanqishu-027-lianmin:p004",
+        "c-nanqishu-027-lianmin:p005",
+        "c-nanqishu-027-lianmin:p006",
+        "c-nanqishu-027-lianmin:p007",
+        "c-nanqishu-027-lianmin:p008",
+        "c-nanqishu-027-lianmin:p009",
+        "c-nanqishu-027-lianmin:p010",
+        "c-nanqishu-027-lianmin:p011",
+        "c-nanqishu-027-lianmin:p012",
+        "c-nanqishu-027-lianmin:p013",
+        "c-nanqishu-027-lianmin:p014",
+        "c-nanqishu-027-lianmin:p015"
+      ],
+      "item_review_path": "source-evidence/nanqishu027-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanqishu-027",
@@ -117786,22 +117889,125 @@
       "scope_note": "第46行「明年，超宗門生王永」至「原。永先於獄自盡。」。原題內的獨立附敘。"
     },
     {
-      "book_id": "b-nanqishu-036",
       "title": "劉祥",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 50,
-      "start_codepoint": 0,
-      "last_line": 96,
-      "end_codepoint": 116,
-      "opening": "　　劉祥字顯徵，東莞莒人",
-      "closing": "。爲有司所奏，事寢不出。",
+      "book_id": "b-nanqishu-036",
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "chapter_path": "corpus/nanqishu/036-liuxiang.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-036-liuxiang:p001",
+        "c-nanqishu-036-liuxiang:p002",
+        "c-nanqishu-036-liuxiang:p003",
+        "c-nanqishu-036-liuxiang:p004",
+        "c-nanqishu-036-liuxiang:p005",
+        "c-nanqishu-036-liuxiang:p006",
+        "c-nanqishu-036-liuxiang:p007",
+        "c-nanqishu-036-liuxiang:p008",
+        "c-nanqishu-036-liuxiang:p009",
+        "c-nanqishu-036-liuxiang:p010",
+        "c-nanqishu-036-liuxiang:p011",
+        "c-nanqishu-036-liuxiang:p012",
+        "c-nanqishu-036-liuxiang:p013",
+        "c-nanqishu-036-liuxiang:p014",
+        "c-nanqishu-036-liuxiang:p015",
+        "c-nanqishu-036-liuxiang:p016",
+        "c-nanqishu-036-liuxiang:p017",
+        "c-nanqishu-036-liuxiang:p018",
+        "c-nanqishu-036-liuxiang:p019",
+        "c-nanqishu-036-liuxiang:p020",
+        "c-nanqishu-036-liuxiang:p021",
+        "c-nanqishu-036-liuxiang:p022",
+        "c-nanqishu-036-liuxiang:p023"
+      ],
+      "item_review_path": "source-evidence/nanqishu036-liu/volume-reading.json",
+      "first_line": 50,
+      "last_line": 54,
+      "start_codepoint": 0,
+      "end_codepoint": 159,
+      "opening": "　　劉祥字顯徵，東莞莒人",
+      "closing": "議，臨川王驃騎從事中郎。",
+      "unit_kind": "headed_account",
       "heading_line": 48,
-      "heading_raw": "==劉祥=="
+      "heading_raw": "==劉祥==",
+      "continuation_spans": [
+        {
+          "first_line": 56,
+          "last_line": 94,
+          "start_codepoint": 12,
+          "end_codepoint": 26,
+          "opening": "祥就整妻求還資，事聞朝廷",
+          "closing": "酒，少時病卒，年三十九。"
+        }
+      ],
+      "paragraph_slices": {
+        "c-nanqishu-036-liuxiang:p004": [
+          {
+            "start": 10,
+            "end": 94
+          }
+        ]
+      }
+    },
+    {
+      "title": "劉整",
+      "book_id": "b-nanqishu-036",
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "chapter_path": "corpus/nanqishu/036-liuxiang.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-036-liuxiang:p004"
+      ],
+      "item_review_path": "source-evidence/nanqishu036-liu/volume-reading.json",
+      "first_line": 56,
+      "last_line": 56,
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "opening": "　　祥兄整爲廣州，卒官，",
+      "closing": "　　祥兄整爲廣州，卒官，",
+      "unit_kind": "embedded_account",
+      "parent_heading": "劉祥",
+      "paragraph_slices": {
+        "c-nanqishu-036-liuxiang:p004": [
+          {
+            "start": 0,
+            "end": 10
+          }
+        ]
+      }
+    },
+    {
+      "title": "劉彪",
+      "book_id": "b-nanqishu-036",
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "chapter_path": "corpus/nanqishu/036-liuxiang.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_mixed_indented_prose",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-nanqishu-036-liuxiang:p024"
+      ],
+      "item_review_path": "source-evidence/nanqishu036-liu/volume-reading.json",
+      "first_line": 96,
+      "last_line": 96,
+      "start_codepoint": 0,
+      "end_codepoint": 116,
+      "opening": "　　祥從祖兄彪，祥曾祖穆",
+      "closing": "。爲有司所奏，事寢不出。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "劉祥"
     },
     {
       "book_id": "b-nanqishu-040",
@@ -133355,11 +133561,11 @@
       "book_id": "b-nanshi-016",
       "title": "王鎭惡",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-wangzhene",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 15,
       "last_line": 37,
       "start_codepoint": 0,
@@ -133367,17 +133573,43 @@
       "opening": "王鎭惡，北海劇人也。",
       "closing": "封龍陽縣侯，諡曰壯。",
       "heading_line": 13,
-      "heading_raw": "==王鎭惡=="
+      "heading_raw": "==王鎭惡==",
+      "chapter_path": "corpus/nanshi/016-wangzhene.json",
+      "paragraph_ids": [
+        "c-nanshi-016-wangzhene:p001",
+        "c-nanshi-016-wangzhene:p002",
+        "c-nanshi-016-wangzhene:p003",
+        "c-nanshi-016-wangzhene:p004",
+        "c-nanshi-016-wangzhene:p005",
+        "c-nanshi-016-wangzhene:p006",
+        "c-nanshi-016-wangzhene:p007",
+        "c-nanshi-016-wangzhene:p008",
+        "c-nanshi-016-wangzhene:p009",
+        "c-nanshi-016-wangzhene:p010",
+        "c-nanshi-016-wangzhene:p011",
+        "c-nanshi-016-wangzhene:p012"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-wangzhene:p012": [
+          {
+            "start": 0,
+            "end": 260
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "王叡",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-wangzhene",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 37,
       "last_line": 37,
       "start_codepoint": 276,
@@ -133385,17 +133617,32 @@
       "opening": "傳國至曾孫叡，齊受禪",
       "closing": "孫叡，齊受禪，國除。",
       "parent_heading": "王鎭惡",
-      "scope_note": "獨立爵系尾記，名曾孫叡，至齊受禪國除。"
+      "scope_note": "獨立爵系尾記，名曾孫叡，至齊受禪國除。",
+      "chapter_path": "corpus/nanshi/016-wangzhene.json",
+      "paragraph_ids": [
+        "c-nanshi-016-wangzhene:p012"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-wangzhene:p012": [
+          {
+            "start": 260,
+            "end": 274
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "朱齡石",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhulingshi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 41,
       "last_line": 41,
       "start_codepoint": 0,
@@ -133414,17 +133661,36 @@
           "opening": "齡石少好武，不事崖檢",
           "closing": "至孫，齊受禪，國除。"
         }
-      ]
+      ],
+      "chapter_path": "corpus/nanshi/016-zhulingshi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p001",
+        "c-nanshi-016-zhulingshi:p002",
+        "c-nanshi-016-zhulingshi:p003",
+        "c-nanshi-016-zhulingshi:p004",
+        "c-nanshi-016-zhulingshi:p005"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhulingshi:p001": [
+          {
+            "start": 0,
+            "end": 17
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "朱憲、朱斌",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhulingshi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 41,
       "last_line": 41,
       "start_codepoint": 17,
@@ -133432,17 +133698,32 @@
       "opening": "伯父憲及斌-{並}-",
       "closing": "温，-{並}-殺之，",
       "parent_heading": "朱齡石",
-      "scope_note": "兩位伯父同任袁眞將佐並被殺，共一敘，原文接逗號。"
+      "scope_note": "兩位伯父同任袁眞將佐並被殺，共一敘，原文接逗號。",
+      "chapter_path": "corpus/nanshi/016-zhulingshi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p001"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhulingshi:p001": [
+          {
+            "start": 17,
+            "end": 53
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "朱綽",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhulingshi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 41,
       "last_line": 41,
       "start_codepoint": 65,
@@ -133450,17 +133731,32 @@
       "opening": "齡石父綽逃歸温。壽陽",
       "closing": "}-薨，綽歐血而死。",
       "parent_heading": "朱齡石",
-      "scope_note": "由綽逃歸桓温至桓沖薨而綽嘔血死。"
+      "scope_note": "由綽逃歸桓温至桓沖薨而綽嘔血死。",
+      "chapter_path": "corpus/nanshi/016-zhulingshi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p001"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhulingshi:p001": [
+          {
+            "start": 53,
+            "end": 121
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "朱超石",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhulingshi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 51,
       "last_line": 55,
       "start_codepoint": 0,
@@ -133468,17 +133764,26 @@
       "opening": "齡石弟超石，亦果鋭。",
       "closing": "倶沒赫連勃勃，見殺。",
       "parent_heading": "朱齡石",
-      "scope_note": "齡石弟超石另起，至兄弟同沒；卷端入目。"
+      "scope_note": "齡石弟超石另起，至兄弟同沒；卷端入目。",
+      "chapter_path": "corpus/nanshi/016-zhulingshi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p006",
+        "c-nanshi-016-zhulingshi:p007",
+        "c-nanshi-016-zhulingshi:p008"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanshi-016",
       "title": "毛修之",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-maoxiuzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 59,
       "last_line": 71,
       "start_codepoint": 0,
@@ -133486,17 +133791,30 @@
       "opening": "毛修之字敬文，滎陽陽",
       "closing": "身遂死-{于}-魏。",
       "heading_line": 57,
-      "heading_raw": "==毛修之=="
+      "heading_raw": "==毛修之==",
+      "chapter_path": "corpus/nanshi/016-maoxiuzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-maoxiuzhi:p001",
+        "c-nanshi-016-maoxiuzhi:p002",
+        "c-nanshi-016-maoxiuzhi:p003",
+        "c-nanshi-016-maoxiuzhi:p004",
+        "c-nanshi-016-maoxiuzhi:p005",
+        "c-nanshi-016-maoxiuzhi:p006",
+        "c-nanshi-016-maoxiuzhi:p007"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanshi-016",
       "title": "毛惠素",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-maoxiuzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 73,
       "last_line": 75,
       "start_codepoint": 0,
@@ -133504,17 +133822,25 @@
       "opening": "孫惠素，仕齊爲少府卿",
       "closing": "-知無罪，甚悔恨之。",
       "parent_heading": "毛修之",
-      "scope_note": "本段換敘孫惠素為少府卿及後來被誅，卷端入目。"
+      "scope_note": "本段換敘孫惠素為少府卿及後來被誅，卷端入目。",
+      "chapter_path": "corpus/nanshi/016-maoxiuzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-maoxiuzhi:p008",
+        "c-nanshi-016-maoxiuzhi:p009"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanshi-016",
       "title": "傅弘之",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-fuhongzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 79,
       "last_line": 83,
       "start_codepoint": 0,
@@ -133522,17 +133848,26 @@
       "opening": "傅弘之字仲度，北地泥",
       "closing": "弘之，弘之叫駡見殺。",
       "heading_line": 77,
-      "heading_raw": "==傅弘之=="
+      "heading_raw": "==傅弘之==",
+      "chapter_path": "corpus/nanshi/016-fuhongzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-fuhongzhi:p001",
+        "c-nanshi-016-fuhongzhi:p002",
+        "c-nanshi-016-fuhongzhi:p003"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanshi-016",
       "title": "朱修之",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhuxiuzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 87,
       "last_line": 93,
       "start_codepoint": 0,
@@ -133558,17 +133893,49 @@
           "opening": "修之-{後}-拜左戸",
           "closing": "給扶侍。卒，諡貞侯。"
         }
-      ]
+      ],
+      "chapter_path": "corpus/nanshi/016-zhuxiuzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhuxiuzhi:p001",
+        "c-nanshi-016-zhuxiuzhi:p002",
+        "c-nanshi-016-zhuxiuzhi:p003",
+        "c-nanshi-016-zhuxiuzhi:p004",
+        "c-nanshi-016-zhuxiuzhi:p005",
+        "c-nanshi-016-zhuxiuzhi:p006",
+        "c-nanshi-016-zhuxiuzhi:p007",
+        "c-nanshi-016-zhuxiuzhi:p008"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhuxiuzhi:p004": [
+          {
+            "start": 0,
+            "end": 67
+          },
+          {
+            "start": 89,
+            "end": 152
+          }
+        ],
+        "c-nanshi-016-zhuxiuzhi:p007": [
+          {
+            "start": 0,
+            "end": 146
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "徐卓",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhuxiuzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 93,
       "last_line": 93,
       "start_codepoint": 71,
@@ -133576,17 +133943,32 @@
       "opening": "又有徐卓者亦沒魏，-",
       "closing": "{發}-，事泄見誅。",
       "parent_heading": "朱修之",
-      "scope_note": "敘沒魏、欲率南人起事、事泄見誅，以下回敘修之及邢懷明。"
+      "scope_note": "敘沒魏、欲率南人起事、事泄見誅，以下回敘修之及邢懷明。",
+      "chapter_path": "corpus/nanshi/016-zhuxiuzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhuxiuzhi:p004"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhuxiuzhi:p004": [
+          {
+            "start": 67,
+            "end": 89
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "庾彦達",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-zhuxiuzhi",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 99,
       "last_line": 99,
       "start_codepoint": 158,
@@ -133594,17 +133976,32 @@
       "opening": "先是，新野庾彦達爲益",
       "closing": "中分秩祿，西土稱焉。",
       "parent_heading": "朱修之",
-      "scope_note": "所引前事為庾氏攜姊、中分秩祿，時人稱之，下一段回敘朱修之。"
+      "scope_note": "所引前事為庾氏攜姊、中分秩祿，時人稱之，下一段回敘朱修之。",
+      "chapter_path": "corpus/nanshi/016-zhuxiuzhi.json",
+      "paragraph_ids": [
+        "c-nanshi-016-zhuxiuzhi:p007"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-nanshi-016-zhuxiuzhi:p007": [
+          {
+            "start": 146,
+            "end": 180
+          }
+        ]
+      }
     },
     {
       "book_id": "b-nanshi-016",
       "title": "王玄謨",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-nanshi-016-wangxuanmo",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "first_line": 105,
       "last_line": 127,
       "start_codepoint": 0,
@@ -133612,7 +134009,25 @@
       "opening": "王玄謨字彦德，太原祁",
       "closing": "年八十二，諡曰莊公。",
       "heading_line": 103,
-      "heading_raw": "==王玄謨=="
+      "heading_raw": "==王玄謨==",
+      "chapter_path": "corpus/nanshi/016-wangxuanmo.json",
+      "paragraph_ids": [
+        "c-nanshi-016-wangxuanmo:p001",
+        "c-nanshi-016-wangxuanmo:p002",
+        "c-nanshi-016-wangxuanmo:p003",
+        "c-nanshi-016-wangxuanmo:p004",
+        "c-nanshi-016-wangxuanmo:p005",
+        "c-nanshi-016-wangxuanmo:p006",
+        "c-nanshi-016-wangxuanmo:p007",
+        "c-nanshi-016-wangxuanmo:p008",
+        "c-nanshi-016-wangxuanmo:p009",
+        "c-nanshi-016-wangxuanmo:p010",
+        "c-nanshi-016-wangxuanmo:p011",
+        "c-nanshi-016-wangxuanmo:p012"
+      ],
+      "mixed_chapter": true,
+      "source_layout": "wikisource_nested_character_conversion",
+      "item_review_path": "source-evidence/nanshi016-roll/volume-reading.json"
     },
     {
       "book_id": "b-nanshi-016",
@@ -162696,22 +163111,32 @@
       "item_review_path": "source-evidence/song050-complete/zhang-xinye-reading.json"
     },
     {
-      "book_id": "b-songshu-052",
       "title": "庾悅",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 10,
-      "heading_raw": "== 庾悅 ==",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuyue",
+      "chapter_path": "corpus/songshu/052-yuyue.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuyue:p001",
+        "c-songshu-052-yuyue:p002",
+        "c-songshu-052-yuyue:p003",
+        "c-songshu-052-yuyue:p004"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 11,
       "last_line": 17,
       "start_codepoint": 0,
       "end_codepoint": 918,
       "opening": "庾悅字仲豫，潁川𨻳陵人也",
       "closing": "之功，追封新陽縣五等男。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "headed_account",
+      "heading_line": 10,
+      "heading_raw": "== 庾悅 =="
     },
     {
       "book_id": "b-songshu-052",
@@ -162982,125 +163407,422 @@
       }
     },
     {
-      "book_id": "b-songshu-052",
       "title": "袁湛",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 61,
-      "heading_raw": "== 袁湛 ==",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanzhan",
+      "chapter_path": "corpus/songshu/052-yuanzhan.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuanzhan:p001",
+        "c-songshu-052-yuanzhan:p002",
+        "c-songshu-052-yuanzhan:p003",
+        "c-songshu-052-yuanzhan:p004",
+        "c-songshu-052-yuanzhan:p005",
+        "c-songshu-052-yuanzhan:p006"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 62,
       "last_line": 72,
       "start_codepoint": 0,
       "end_codepoint": 8,
       "opening": "袁湛字士深，陳郡陽夏人也",
       "closing": "子淳，淳子桓卒。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "headed_account",
+      "heading_line": 61,
+      "heading_raw": "== 袁湛 =="
     },
     {
-      "book_id": "b-songshu-052",
       "title": "袁豹",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanbao",
+      "chapter_path": "corpus/songshu/052-yuanbao.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuanbao:p001",
+        "c-songshu-052-yuanbao:p002",
+        "c-songshu-052-yuanbao:p003",
+        "c-songshu-052-yuanbao:p004",
+        "c-songshu-052-yuanbao:p005",
+        "c-songshu-052-yuanbao:p006",
+        "c-songshu-052-yuanbao:p007",
+        "c-songshu-052-yuanbao:p008",
+        "c-songshu-052-yuanbao:p009",
+        "c-songshu-052-yuanbao:p010",
+        "c-songshu-052-yuanbao:p011",
+        "c-songshu-052-yuanbao:p012",
+        "c-songshu-052-yuanbao:p014"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 75,
+      "last_line": 97,
+      "start_codepoint": 0,
+      "end_codepoint": 31,
+      "opening": "湛弟豹字士蔚，亦為謝安所",
+      "closing": "之謀，追封南昌縣五等子。",
       "unit_kind": "headed_account",
-      "chapter_id": null,
       "heading_line": 74,
       "heading_raw": "=== 弟 豹 ===",
-      "first_line": 75,
-      "last_line": 101,
-      "start_codepoint": 0,
-      "end_codepoint": 50,
-      "opening": "湛弟豹字士蔚，亦為謝安所",
-      "closing": "並別有傳」。</ref>",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "continuation_spans": [
+        {
+          "first_line": 101,
+          "last_line": 101,
+          "start_codepoint": 12,
+          "end_codepoint": 50,
+          "opening": "濯弟淑，濯子粲，並有別傳",
+          "closing": "並別有傳」。</ref>"
+        }
+      ],
+      "paragraph_slices": {
+        "c-songshu-052-yuanbao:p014": [
+          {
+            "start": 12,
+            "end": 25
+          }
+        ]
+      }
     },
     {
+      "title": "袁洵",
       "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanbao",
+      "chapter_path": "corpus/songshu/052-yuanbao.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuanbao:p013"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 99,
+      "last_line": 99,
+      "start_codepoint": 0,
+      "end_codepoint": 123,
+      "opening": "子洵，元嘉中，歷顯官，廬",
+      "closing": "曰貞子。長子顗，別有傳。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "袁豹",
+      "paragraph_slices": {
+        "c-songshu-052-yuanbao:p013": [
+          {
+            "start": 0,
+            "end": 123
+          }
+        ]
+      }
+    },
+    {
+      "title": "袁覬",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanbao",
+      "chapter_path": "corpus/songshu/052-yuanbao.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuanbao:p013"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 99,
+      "last_line": 99,
+      "start_codepoint": 123,
+      "end_codepoint": 156,
+      "opening": "少子覬，好學善屬文，有清",
+      "closing": "事中郎、武陵內史，蚤卒。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "袁豹",
+      "paragraph_slices": {
+        "c-songshu-052-yuanbao:p013": [
+          {
+            "start": 123,
+            "end": 156
+          }
+        ]
+      }
+    },
+    {
+      "title": "袁濯",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanbao",
+      "chapter_path": "corpus/songshu/052-yuanbao.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-yuanbao:p014"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 101,
+      "last_line": 101,
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "opening": "洵弟濯，揚州秀才，蚤卒。",
+      "closing": "洵弟濯，揚州秀才，蚤卒。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "袁豹",
+      "paragraph_slices": {
+        "c-songshu-052-yuanbao:p014": [
+          {
+            "start": 0,
+            "end": 12
+          }
+        ]
+      }
+    },
+    {
       "title": "褚叔度",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 103,
-      "heading_raw": "== 褚叔度 ==",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chushudu",
+      "chapter_path": "corpus/songshu/052-chushudu.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chushudu:p001",
+        "c-songshu-052-chushudu:p002",
+        "c-songshu-052-chushudu:p003"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 104,
       "last_line": 104,
       "start_codepoint": 0,
       "end_codepoint": 36,
       "opening": "褚叔度，河南陽翟人也。曾",
       "closing": "監。父爽，金紫光祿大夫。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "unit_kind": "headed_account",
+      "heading_line": 103,
+      "heading_raw": "== 褚叔度 ==",
       "continuation_spans": [
         {
-          "heading_line": 116,
-          "heading_raw": "=== 叔度 ===",
           "first_line": 117,
-          "last_line": 121,
+          "last_line": 119,
           "start_codepoint": 0,
-          "end_codepoint": 76,
+          "end_codepoint": 371,
           "opening": "叔度名與高祖同，故以字行",
-          "closing": "公主，太宰參軍，亦早卒。"
+          "closing": "平二年，卒，時年四十四。",
+          "heading_line": 116,
+          "heading_raw": "=== 叔度 ==="
         }
       ],
-      "scope_note": "第103行主題先記父祖，兄秀之、弟淡之附傳之後，第116行再題叔度，續敘本人仕履與子孫。兩段合為同一主傳。"
+      "scope_note": "第103行題後載父祖，第116行再題叔度，續敘其人仕履。"
     },
     {
-      "book_id": "b-songshu-052",
       "title": "褚秀之",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 106,
-      "heading_raw": "=== 兄 秀之 ===",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chuxiuzhi",
+      "chapter_path": "corpus/songshu/052-chuxiuzhi.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chuxiuzhi:p001"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 107,
       "last_line": 107,
       "start_codepoint": 0,
       "end_codepoint": 108,
       "opening": "長兄秀之，字長倩，歷大司",
       "closing": "嘉元年卒官，時年四十七。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "headed_account",
+      "heading_line": 106,
+      "heading_raw": "=== 兄 秀之 ==="
     },
     {
-      "book_id": "b-songshu-052",
       "title": "褚淡之",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 109,
-      "heading_raw": "=== 弟 淡之 ===",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chudanzhi",
+      "chapter_path": "corpus/songshu/052-chudanzhi.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chudanzhi:p001",
+        "c-songshu-052-chudanzhi:p002",
+        "c-songshu-052-chudanzhi:p003"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 110,
       "last_line": 114,
       "start_codepoint": 0,
       "end_codepoint": 444,
       "opening": "秀之弟淡之，字仲源，亦歷",
       "closing": "，時年四十五。諡曰質子。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "headed_account",
+      "heading_line": 109,
+      "heading_raw": "=== 弟 淡之 ==="
     },
     {
+      "title": "褚恬之",
       "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chushudu",
+      "chapter_path": "corpus/songshu/052-chushudu.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chushudu:p004"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 121,
+      "last_line": 121,
+      "start_codepoint": 0,
+      "end_codepoint": 35,
+      "opening": "子恬之嗣，官至南琅邪太守",
+      "closing": "，子瑄嗣。齊受禪，國除。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚叔度",
+      "paragraph_slices": {
+        "c-songshu-052-chushudu:p004": [
+          {
+            "start": 0,
+            "end": 35
+          }
+        ]
+      }
+    },
+    {
+      "title": "褚寂之",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chushudu",
+      "chapter_path": "corpus/songshu/052-chushudu.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chushudu:p004"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 121,
+      "last_line": 121,
+      "start_codepoint": 35,
+      "end_codepoint": 51,
+      "opening": "叔度第二子寂之，著作佐郎",
+      "closing": "子寂之，著作佐郎，早卒。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚叔度",
+      "paragraph_slices": {
+        "c-songshu-052-chushudu:p004": [
+          {
+            "start": 35,
+            "end": 51
+          }
+        ]
+      }
+    },
+    {
+      "title": "褚曖",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chushudu",
+      "chapter_path": "corpus/songshu/052-chushudu.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chushudu:p004"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 121,
+      "last_line": 121,
+      "start_codepoint": 51,
+      "end_codepoint": 76,
+      "opening": "子曖，尚太祖第六女琅邪貞",
+      "closing": "公主，太宰參軍，亦早卒。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚叔度",
+      "paragraph_slices": {
+        "c-songshu-052-chushudu:p004": [
+          {
+            "start": 51,
+            "end": 76
+          }
+        ]
+      }
+    },
+    {
       "title": "褚湛之",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "heading_line": 123,
-      "heading_raw": "=== 秀之子 湛之 ===",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chuzhanzhi",
+      "chapter_path": "corpus/songshu/052-chuzhanzhi.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chuzhanzhi:p001"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
       "first_line": 124,
+      "last_line": 124,
+      "start_codepoint": 0,
+      "end_codepoint": 388,
+      "opening": "秀之弟湛之字休玄，尚高祖",
+      "closing": "，左僕射如故。諡曰敬侯。",
+      "unit_kind": "headed_account",
+      "heading_line": 123,
+      "heading_raw": "=== 秀之子 湛之 ==="
+    },
+    {
+      "title": "褚淵",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chuzhanzhi",
+      "chapter_path": "corpus/songshu/052-chuzhanzhi.json",
+      "mixed_chapter": true,
+      "source_layout": "wikisource_unindented_quote",
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-052-chuzhanzhi:p002"
+      ],
+      "item_review_path": "source-evidence/songshu052-roll/volume-reading.json",
+      "first_line": 126,
       "last_line": 126,
       "start_codepoint": 0,
       "end_codepoint": 27,
-      "opening": "秀之弟湛之字休玄，尚高祖",
+      "opening": "子淵庶生，宣公主以淵有才",
       "closing": "嫡嗣。淵，昇明末為司空。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "unit_kind": "embedded_account",
+      "parent_heading": "褚湛之"
     },
     {
       "book_id": "b-songshu-060",
@@ -164039,36 +164761,256 @@
       "title": "朱脩之",
       "first_line": 10,
       "start_codepoint": 0,
-      "last_line": 20,
-      "end_codepoint": 106,
-      "opening": "朱脩之字恭祖，義陽平",
-      "closing": "亦略之。</ref>",
+      "last_line": 14,
+      "end_codepoint": 123,
+      "opening": "朱脩之字恭祖，義陽平氏人",
+      "closing": "脩之與同沒人邢懷明並從。",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-songshu-076-zhuxiuzhi-complete",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "heading_line": 9,
-      "heading_raw": "==朱脩之=="
+      "heading_raw": "==朱脩之==",
+      "continuation_spans": [
+        {
+          "first_line": 14,
+          "last_line": 18,
+          "start_codepoint": 142,
+          "end_codepoint": 147,
+          "opening": "脩之、懷明懼奔馮弘，弘不",
+          "closing": "乃貧家好食。」致飽而去。"
+        },
+        {
+          "first_line": 20,
+          "last_line": 20,
+          "start_codepoint": 0,
+          "end_codepoint": 106,
+          "opening": "脩之後墜車折脚，辭尚書，",
+          "closing": "」此亦略之。</ref>"
+        }
+      ],
+      "chapter_path": "corpus/songshu/076-zhuxiuzhi-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zhuxiuzhi-complete:p001",
+        "c-songshu-076-zhuxiuzhi-complete:p002",
+        "c-songshu-076-zhuxiuzhi-complete:p003",
+        "c-songshu-076-zhuxiuzhi-complete:p004",
+        "c-songshu-076-zhuxiuzhi-complete:p005",
+        "c-songshu-076-zhuxiuzhi-complete:p006"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zhuxiuzhi-complete:p003": [
+          {
+            "start": 0,
+            "end": 81
+          },
+          {
+            "start": 100,
+            "end": 227
+          }
+        ],
+        "c-songshu-076-zhuxiuzhi-complete:p005": [
+          {
+            "start": 0,
+            "end": 147
+          }
+        ]
+      }
+    },
+    {
+      "book_id": "b-songshu-076",
+      "title": "徐卓",
+      "unit_kind": "embedded_account",
+      "parent_heading": "朱脩之",
+      "chapter_id": "c-songshu-076-zhuxiuzhi-complete",
+      "entry_checked": true,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "first_line": 14,
+      "last_line": 14,
+      "start_codepoint": 123,
+      "end_codepoint": 142,
+      "opening": "又有徐卓者，復欲率南人竊",
+      "closing": "欲率南人竊發，事泄被誅。",
+      "chapter_path": "corpus/songshu/076-zhuxiuzhi-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zhuxiuzhi-complete:p003"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zhuxiuzhi-complete:p003": [
+          {
+            "start": 81,
+            "end": 100
+          }
+        ]
+      }
+    },
+    {
+      "book_id": "b-songshu-076",
+      "title": "庾彥達",
+      "unit_kind": "embedded_account",
+      "parent_heading": "朱脩之",
+      "chapter_id": "c-songshu-076-zhuxiuzhi-complete",
+      "entry_checked": true,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "first_line": 18,
+      "last_line": 18,
+      "start_codepoint": 147,
+      "end_codepoint": 181,
+      "opening": "先是，新野庾彥達為益州刺",
+      "closing": "之半以供贍之，西土稱焉。",
+      "chapter_path": "corpus/songshu/076-zhuxiuzhi-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zhuxiuzhi-complete:p005"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zhuxiuzhi-complete:p005": [
+          {
+            "start": 147,
+            "end": 181
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-076",
       "title": "宗慤",
       "first_line": 23,
       "start_codepoint": 0,
-      "last_line": 33,
-      "end_codepoint": 204,
-      "opening": "宗慤字元幹，南陽人也",
-      "closing": "，詔以慤配食孝武廟。",
+      "last_line": 25,
+      "end_codepoint": 23,
+      "opening": "宗慤字元幹，南陽人也。叔",
+      "closing": "南兗州刺史，慤隨鎮廣陵。",
       "unit_kind": "headed_account",
-      "chapter_id": null,
+      "chapter_id": "c-songshu-076-zongque-complete",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
       "heading_line": 22,
-      "heading_raw": "==宗慤=="
+      "heading_raw": "==宗慤==",
+      "continuation_spans": [
+        {
+          "first_line": 27,
+          "last_line": 31,
+          "start_codepoint": 0,
+          "end_codepoint": 66,
+          "opening": "元嘉二十二年，伐林邑，慤",
+          "closing": "豫州刺史，監五州諸軍事。"
+        },
+        {
+          "first_line": 33,
+          "last_line": 33,
+          "start_codepoint": 0,
+          "end_codepoint": 204,
+          "opening": "大明三年，竟陵王誕據廣陵",
+          "closing": "二年，詔以慤配食孝武廟。"
+        }
+      ],
+      "chapter_path": "corpus/songshu/076-zongque-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p001",
+        "c-songshu-076-zongque-complete:p002",
+        "c-songshu-076-zongque-complete:p003",
+        "c-songshu-076-zongque-complete:p004",
+        "c-songshu-076-zongque-complete:p005",
+        "c-songshu-076-zongque-complete:p006"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zongque-complete:p002": [
+          {
+            "start": 0,
+            "end": 23
+          }
+        ],
+        "c-songshu-076-zongque-complete:p005": [
+          {
+            "start": 0,
+            "end": 66
+          }
+        ],
+        "c-songshu-076-zongque-complete:p006": [
+          {
+            "start": 0,
+            "end": 204
+          }
+        ]
+      }
+    },
+    {
+      "book_id": "b-songshu-076",
+      "title": "宗綺",
+      "unit_kind": "embedded_account",
+      "parent_heading": "宗慤",
+      "chapter_id": "c-songshu-076-zongque-complete",
+      "entry_checked": true,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "first_line": 25,
+      "last_line": 25,
+      "start_codepoint": 23,
+      "end_codepoint": 170,
+      "opening": "時從兄綺為征北府主簿，綺",
+      "closing": "約宋書原文。</ref>",
+      "chapter_path": "corpus/songshu/076-zongque-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p002"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zongque-complete:p002": [
+          {
+            "start": 23,
+            "end": 63
+          }
+        ]
+      }
+    },
+    {
+      "book_id": "b-songshu-076",
+      "title": "庾業",
+      "unit_kind": "embedded_account",
+      "parent_heading": "宗慤",
+      "chapter_id": "c-songshu-076-zongque-complete",
+      "entry_checked": true,
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "first_line": 31,
+      "last_line": 31,
+      "start_codepoint": 66,
+      "end_codepoint": 146,
+      "opening": "先是，鄉人庾業，家甚富豪",
+      "closing": "待之甚厚，不以前事為嫌。",
+      "chapter_path": "corpus/songshu/076-zongque-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p005"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zongque-complete:p005": [
+          {
+            "start": 66,
+            "end": 146
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-076",
@@ -164080,12 +165022,26 @@
       "opening": "子羅雲，卒，",
       "closing": "子羅雲，卒，",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-songshu-076-zongque-complete",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
-      "parent_heading": "宗慤"
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "parent_heading": "宗慤",
+      "chapter_path": "corpus/songshu/076-zongque-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p006"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zongque-complete:p006": [
+          {
+            "start": 204,
+            "end": 210
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-076",
@@ -164097,12 +165053,26 @@
       "opening": "子元寶嗣。",
       "closing": "子元寶嗣。",
       "unit_kind": "embedded_account",
-      "chapter_id": null,
+      "chapter_id": "c-songshu-076-zongque-complete",
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
-      "parent_heading": "宗羅雲"
+      "full_text": true,
+      "first_pass": true,
+      "item_reviewed": true,
+      "parent_heading": "宗羅雲",
+      "chapter_path": "corpus/songshu/076-zongque-complete.json",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p006"
+      ],
+      "mixed_chapter": true,
+      "item_review_path": "source-evidence/songshu076-roll/volume-reading.json",
+      "paragraph_slices": {
+        "c-songshu-076-zongque-complete:p006": [
+          {
+            "start": 210,
+            "end": 215
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-076",

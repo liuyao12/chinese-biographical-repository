@@ -100,6 +100,8 @@ def source_paragraphs(lines, layout=None):
             result.append(received_text(line))
         assert not inside_quote
         return result
+    if layout == 'wikisource_nested_character_conversion':
+        return [received_text(received_text(line)) for line in lines]
     if layout is None:
         return [received_text(line) for line in lines]
     if layout == 'jin096_split_issued_zhongyan':

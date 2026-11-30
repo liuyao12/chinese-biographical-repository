@@ -380,6 +380,41 @@
       "work_title": "宋書"
     },
     {
+      "number": 52,
+      "category": "",
+      "title": "宋書卷五十二·袁湛",
+      "paragraph_id": "c-songshu-052-yuanzhan:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "初，陳郡謝重，王胡之外孫，於諸舅禮敬多闕。重子絢，湛之甥也，嘗於公座陵湛，湛正色謂曰：「汝便是兩世無渭陽之情。」絢有愧色。",
+      "paragraph_ids": [
+        "c-songshu-052-yuanzhan:p004"
+      ],
+      "mention_ids": [
+        "c-songshu-052-yuanzhan:p004:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-052-yuanzhan:p004:m0004": "c-songshu-052-yuanzhan:p004"
+      },
+      "mention_id": "c-songshu-052-yuanzhan:p004:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-052-yuanzhan:p004:m0004",
+          "mention_ids": [
+            "c-songshu-052-yuanzhan:p004:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuanzhan",
+      "source_id": "s-songshu-052-yuanzhan-ws2190655",
+      "work_title": "宋書"
+    },
+    {
       "number": 64,
       "category": "",
       "title": "晉書卷六十四·司馬道子",
@@ -1436,6 +1471,33 @@
         "raw_file_sha256": "9ca7cb37e05e0ebcc400fb220a1f3970ddc2c0f948483f04b71ea93847a69898",
         "section_locator": "列傳第四 謝晦"
       }
+    },
+    {
+      "chapter_id": "c-songshu-052-yuanzhan",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "source_id": "s-songshu-052-yuanzhan-ws2190655",
+      "source": {
+        "title": "宋書卷五十二·袁湛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "revision_id": 2190655,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷五十二·袁湛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu052-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -1785,6 +1847,61 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-xuan-zhong",
+      "subject_person_id": "aa6_83c_juy_AAAB",
+      "object_person_id": "aa6_83c_juy_AAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "重子絢，湛之甥也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuanzhan",
+          "source_id": "s-songshu-052-yuanzhan-ws2190655",
+          "paragraph_id": "c-songshu-052-yuanzhan:p004",
+          "quote": "初，陳郡謝重，王胡之外孫，於諸舅禮敬多闕。重子絢，湛之甥也，嘗於公座陵湛，湛正色謂曰：「汝便是兩世無渭陽之情。」絢有愧色。",
+          "subject_person_mention_id": "c-songshu-052-yuanzhan:p004:m0023",
+          "object_person_mention_id": "c-songshu-052-yuanzhan:p004:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "句中重即陳郡謝重。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song052-zhong-wang",
+      "subject_person_id": "aa6_83c_juy_AAA",
+      "object_person_id": "7r6_k52_qji_ABDAB",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "外孫",
+        "lineage": "maternal",
+        "generation_difference": -2,
+        "mother_person_id": null
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuanzhan",
+          "source_id": "s-songshu-052-yuanzhan-ws2190655",
+          "paragraph_id": "c-songshu-052-yuanzhan:p004",
+          "quote": "初，陳郡謝重，王胡之外孫，於諸舅禮敬多闕。重子絢，湛之甥也，嘗於公座陵湛，湛正色謂曰：「汝便是兩世無渭陽之情。」絢有愧色。",
+          "subject_person_mention_id": "c-songshu-052-yuanzhan:p004:m0004",
+          "object_person_mention_id": "c-songshu-052-yuanzhan:p004:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "斷為完整人名王胡之，謝重為外孫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -1861,6 +1978,22 @@
           "image_verified": false
         }
       ]
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-052-yuanzhan:kinship4-7",
+      "kind": "kinship",
+      "person_id": "aa6_83c_juy_AAA",
+      "source_quote": "王胡之外孫",
+      "reading": "「王胡之」為完整姓名，勿補其母。",
+      "note": "「王胡之」為完整姓名，勿補其母。",
+      "paragraph_id": "c-songshu-052-yuanzhan:p004",
+      "start_codepoint": 7,
+      "end_codepoint": 12,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-052-yuanzhan",
+      "source_id": "s-songshu-052-yuanzhan-ws2190655"
     }
   ],
   "person_references": [
@@ -2260,6 +2393,61 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-xuan-zhong",
+      "subject_person_id": "aa6_83c_juy_AAAB",
+      "object_person_id": "aa6_83c_juy_AAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "重子絢，湛之甥也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuanzhan",
+          "source_id": "s-songshu-052-yuanzhan-ws2190655",
+          "paragraph_id": "c-songshu-052-yuanzhan:p004",
+          "quote": "初，陳郡謝重，王胡之外孫，於諸舅禮敬多闕。重子絢，湛之甥也，嘗於公座陵湛，湛正色謂曰：「汝便是兩世無渭陽之情。」絢有愧色。",
+          "subject_person_mention_id": "c-songshu-052-yuanzhan:p004:m0023",
+          "object_person_mention_id": "c-songshu-052-yuanzhan:p004:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "句中重即陳郡謝重。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song052-zhong-wang",
+      "subject_person_id": "aa6_83c_juy_AAA",
+      "object_person_id": "7r6_k52_qji_ABDAB",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "外孫",
+        "lineage": "maternal",
+        "generation_difference": -2,
+        "mother_person_id": null
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuanzhan",
+          "source_id": "s-songshu-052-yuanzhan-ws2190655",
+          "paragraph_id": "c-songshu-052-yuanzhan:p004",
+          "quote": "初，陳郡謝重，王胡之外孫，於諸舅禮敬多闕。重子絢，湛之甥也，嘗於公座陵湛，湛正色謂曰：「汝便是兩世無渭陽之情。」絢有愧色。",
+          "subject_person_mention_id": "c-songshu-052-yuanzhan:p004:m0004",
+          "object_person_mention_id": "c-songshu-052-yuanzhan:p004:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "斷為完整人名王胡之，謝重為外孫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

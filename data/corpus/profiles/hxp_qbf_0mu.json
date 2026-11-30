@@ -6,7 +6,8 @@
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
-    "劉休賓"
+    "劉休賓",
+    "休賓"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,50 @@
       "chapter_id": "c-weishu-weishou-024-cuidaogu",
       "source_id": "s-weishu-weishou-024-cuidaogu-ws2021236",
       "work_title": "魏書（魏收）"
+    },
+    {
+      "number": 27,
+      "category": "",
+      "title": "南齊書卷二十七·劉懷珍",
+      "paragraph_id": "c-nanqishu-027-liuhuaizhen:p008",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "侵齊，圍歷城、梁鄒二城，游騎至東陽，擾動百姓。冀州刺史崔道固、兖州刺史劉休賓告急。休賓，懷珍從弟也。朝廷以懷珍為使持節、都督徐兖二州軍事、輔國將軍、平胡中郎將、徐州刺史，封艾縣侯，邑四百戶，督水步四十餘軍赴救。二城旣沒，乃止。",
+      "paragraph_ids": [
+        "c-nanqishu-027-liuhuaizhen:p008"
+      ],
+      "mention_ids": [
+        "c-nanqishu-027-liuhuaizhen:p008:m0040",
+        "c-nanqishu-027-liuhuaizhen:p008:m0046"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-027-liuhuaizhen:p008:m0040": "c-nanqishu-027-liuhuaizhen:p008",
+        "c-nanqishu-027-liuhuaizhen:p008:m0046": "c-nanqishu-027-liuhuaizhen:p008"
+      },
+      "mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0040",
+          "mention_ids": [
+            "c-nanqishu-027-liuhuaizhen:p008:m0040"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0046",
+          "mention_ids": [
+            "c-nanqishu-027-liuhuaizhen:p008:m0046"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-027",
+      "chapter_id": "c-nanqishu-027-liuhuaizhen",
+      "source_id": "s-nanqishu-027-liuhuaizhen-ws1508012",
+      "work_title": "南齊書"
     },
     {
       "number": 44,
@@ -114,6 +159,33 @@
       }
     },
     {
+      "chapter_id": "c-nanqishu-027-liuhuaizhen",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-027",
+      "source_id": "s-nanqishu-027-liuhuaizhen-ws1508012",
+      "source": {
+        "title": "南齊書卷二十七·劉懷珍",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
+        "revision_id": 1508012,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南齊書卷二十七·劉懷珍",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
+        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanqishu027-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-weishu-weishou-024-cuidaogu",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-024",
@@ -143,16 +215,71 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-qi027-huaizhen-xiubin",
+      "subject_person_id": "w3a_mm0_hw1_*A",
+      "object_person_id": "hxp_qbf_0mu",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "休賓，懷珍從弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-027",
+          "chapter_id": "c-nanqishu-027-liuhuaizhen",
+          "source_id": "s-nanqishu-027-liuhuaizhen-ws1508012",
+          "paragraph_id": "c-nanqishu-027-liuhuaizhen:p008",
+          "quote": "其秋，虜遂侵齊，圍歷城、梁鄒二城，游騎至東陽，擾動百姓。冀州刺史崔道固、兖州刺史劉休賓告急。休賓，懷珍從弟也。朝廷以懷珍為使持節、都督徐兖二州軍事、輔國將軍、平胡中郎將、徐州刺史，封艾縣侯，邑四百戶，督水步四十餘軍赴救。二城旣沒，乃止。",
+          "subject_person_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0049",
+          "object_person_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏書另具休賓祖昶、父奉伯，親稱以本句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "hxp_qbf_0mu": "劉休賓"
+    "hxp_qbf_0mu": "劉休賓",
+    "w3a_mm0_hw1_*A": "劉懷珍（字道玉）"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "hxp_qbf_0mu"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-qi027-huaizhen-xiubin",
+      "subject_person_id": "w3a_mm0_hw1_*A",
+      "object_person_id": "hxp_qbf_0mu",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "休賓，懷珍從弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-027",
+          "chapter_id": "c-nanqishu-027-liuhuaizhen",
+          "source_id": "s-nanqishu-027-liuhuaizhen-ws1508012",
+          "paragraph_id": "c-nanqishu-027-liuhuaizhen:p008",
+          "quote": "其秋，虜遂侵齊，圍歷城、梁鄒二城，游騎至東陽，擾動百姓。冀州刺史崔道固、兖州刺史劉休賓告急。休賓，懷珍從弟也。朝廷以懷珍為使持節、都督徐兖二州軍事、輔國將軍、平胡中郎將、徐州刺史，封艾縣侯，邑四百戶，督水步四十餘軍赴救。二城旣沒，乃止。",
+          "subject_person_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0049",
+          "object_person_mention_id": "c-nanqishu-027-liuhuaizhen:p008:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏書另具休賓祖昶、父奉伯，親稱以本句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

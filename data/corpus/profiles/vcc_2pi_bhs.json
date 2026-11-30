@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 36,
+      "category": "",
+      "title": "南齊書卷三十六·劉祥",
+      "paragraph_id": "c-nanqishu-036-liuxiang:p024",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "祥從祖兄彪，祥曾祖穆之正胤。建元初，降封南康縣公，虎賁中郎將。永明元年，坐廟墓不脩削爵。後爲羽林監。九年，又坐與亡弟母楊別居，不相料理，楊死不殯葬，崇聖寺尼慧首剃頭爲尼，以五百錢爲買棺材，以泥洹轝送葬劉墓。爲有",
+      "paragraph_ids": [
+        "c-nanqishu-036-liuxiang:p024"
+      ],
+      "mention_ids": [
+        "c-nanqishu-036-liuxiang:p024:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-036-liuxiang:p024:m0004": "c-nanqishu-036-liuxiang:p024"
+      },
+      "mention_id": "c-nanqishu-036-liuxiang:p024:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-036-liuxiang:p024:m0004",
+          "mention_ids": [
+            "c-nanqishu-036-liuxiang:p024:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-036",
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+      "work_title": "南齊書"
+    },
+    {
       "number": 42,
       "category": "",
       "title": "宋書卷四十二·劉穆之",
@@ -50,6 +85,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-036",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+      "source": {
+        "title": "南齊書卷三十六·劉祥",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1492438",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1492438",
+        "revision_id": 1492438,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南齊書卷三十六·劉祥",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanqishu/nanqishu036-ws1492438.wikitext",
+        "raw_file_sha256": "92145d58d9a7c1453e31e7b0808e65506f29beee0b965519bd5b91b44abddbc9",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanqishu036-liu/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-042-liumuzhi-roll",
       "work_id": "w-songshu",
       "book_id": "b-songshu-042",
@@ -77,6 +139,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-qi036liu-xiang-biao",
+      "subject_person_id": "iw1_epz_siu",
+      "object_person_id": "vcc_2pi_bhs",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "祥從祖兄彪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-036",
+          "chapter_id": "c-nanqishu-036-liuxiang",
+          "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+          "paragraph_id": "c-nanqishu-036-liuxiang:p024",
+          "quote": "祥從祖兄彪，祥曾祖穆之正胤。建元初，降封南康縣公，虎賁中郎將。永明元年，坐廟墓不脩削爵。後爲羽林監。九年，又坐與亡弟母楊別居，不相料理，楊死不殯葬，崇聖寺尼慧首剃頭爲尼，以五百錢爲買棺材，以泥洹轝送葬劉墓。爲有司所奏，事寢不出。",
+          "subject_person_mention_id": "c-nanqishu-036-liuxiang:p024:m0000",
+          "object_person_mention_id": "c-nanqishu-036-liuxiang:p024:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依從祖兄原稱；南史及宋書分別列父祖，兩支同系劉穆之。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song042-biao-rong",
       "subject_person_id": "vcc_2pi_bhs",
@@ -106,14 +194,71 @@
   ],
   "related_people": {
     "g7i_zzn_6x7": "劉肜",
+    "iw1_epz_siu": "劉祥",
     "vcc_2pi_bhs": "劉彪〔劉邕子、南康侯〕"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanqishu-036-liuxiang:textual_variant24-14",
+      "kind": "textual_variant",
+      "person_id": "vcc_2pi_bhs",
+      "source_quote": "建元初，降封南康縣公，虎賁中郎將",
+      "reading": "南史及宋書家系段作縣侯。齊書與影頁作公。",
+      "note": "南史及宋書家系段作縣侯。齊書與影頁作公。",
+      "paragraph_id": "c-nanqishu-036-liuxiang:p024",
+      "start_codepoint": 14,
+      "end_codepoint": 30,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438"
+    },
+    {
+      "id": "c-nanqishu-036-liuxiang:chronology24-31",
+      "kind": "chronology",
+      "person_id": "vcc_2pi_bhs",
+      "source_quote": "永明元年，坐廟墓不脩削爵",
+      "reading": "削爵後為羽林監，九年再被奏。",
+      "note": "削爵後為羽林監，九年再被奏。",
+      "paragraph_id": "c-nanqishu-036-liuxiang:p024",
+      "start_codepoint": 31,
+      "end_codepoint": 43,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438"
+    }
+  ],
   "person_ids": [
     "vcc_2pi_bhs"
   ],
   "preferred_relations": [
+    {
+      "id": "a-qi036liu-xiang-biao",
+      "subject_person_id": "iw1_epz_siu",
+      "object_person_id": "vcc_2pi_bhs",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "祥從祖兄彪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-036",
+          "chapter_id": "c-nanqishu-036-liuxiang",
+          "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+          "paragraph_id": "c-nanqishu-036-liuxiang:p024",
+          "quote": "祥從祖兄彪，祥曾祖穆之正胤。建元初，降封南康縣公，虎賁中郎將。永明元年，坐廟墓不脩削爵。後爲羽林監。九年，又坐與亡弟母楊別居，不相料理，楊死不殯葬，崇聖寺尼慧首剃頭爲尼，以五百錢爲買棺材，以泥洹轝送葬劉墓。爲有司所奏，事寢不出。",
+          "subject_person_mention_id": "c-nanqishu-036-liuxiang:p024:m0000",
+          "object_person_mention_id": "c-nanqishu-036-liuxiang:p024:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依從祖兄原稱；南史及宋書分別列父祖，兩支同系劉穆之。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song042-biao-rong",
       "subject_person_id": "vcc_2pi_bhs",

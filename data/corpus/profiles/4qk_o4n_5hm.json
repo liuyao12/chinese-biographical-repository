@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "姚係祖",
-    "係祖"
+    "係祖",
+    "姚系祖",
+    "系祖"
   ],
   "titles": [
     {
@@ -61,6 +63,50 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 16,
+      "category": "",
+      "title": "南史卷十六·朱齡石",
+      "paragraph_id": "c-nanshi-016-zhulingshi:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "恩，不容以兵刃相向，乞在軍後。帝義而許之。以爲鎭軍參軍，遷武康令。縣人姚系祖專爲劫，郡縣畏不能討，齡石至縣，偽與厚，召爲參軍。系祖恃強，乃出應召。齡石斬之，掩其家，悉殺其兄弟，由是一部得淸。後領中兵。齡石有武幹，又練吏職，帝甚親委之。平盧循有功，爲西陽太守。",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-016-zhulingshi:p002:m0142",
+        "c-nanshi-016-zhulingshi:p002:m0170"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-016-zhulingshi:p002:m0142": "c-nanshi-016-zhulingshi:p002",
+        "c-nanshi-016-zhulingshi:p002:m0170": "c-nanshi-016-zhulingshi:p002"
+      },
+      "mention_id": "c-nanshi-016-zhulingshi:p002:m0142",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-016-zhulingshi:p002:m0142",
+          "mention_ids": [
+            "c-nanshi-016-zhulingshi:p002:m0142"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-016-zhulingshi:p002:m0170",
+          "mention_ids": [
+            "c-nanshi-016-zhulingshi:p002:m0170"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-016",
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381",
+      "work_title": "南史"
+    },
     {
       "number": 48,
       "category": "",
@@ -136,6 +182,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-016",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381",
+      "source": {
+        "title": "南史卷十六·朱齡石",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
+        "revision_id": 1963381,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷十六·朱齡石",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
+        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3",
+        "transcription_layout": "wikisource_nested_character_conversion",
+        "collation_witnesses": [
+          "source-evidence/nanshi016-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-048-zhulingshi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-048",
@@ -165,6 +238,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-016-zhulingshi:textual_variant2-140",
+      "kind": "textual_variant",
+      "person_id": "4qk_o4n_5hm",
+      "source_quote": "縣人姚系祖",
+      "reading": "武康、召為參軍與宋書姚係祖相應。",
+      "note": "武康、召為參軍與宋書姚係祖相應。",
+      "paragraph_id": "c-nanshi-016-zhulingshi:p002",
+      "start_codepoint": 140,
+      "end_codepoint": 145,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381"
+    }
+  ],
   "person_references": [
     {
       "id": "c-songshu-048-zhulingshi:p005:r0054",
