@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "id": "nqu_wv3_eqc",
+  "canonical_person_id": "nqu_wv3_eqc",
+  "label": "陳植〔陳輿子，字弘先〕",
+  "identity_note": "陳植〔陳輿子，字弘先〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "植",
+    "弘先"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 35,
+      "category": "",
+      "title": "晉書卷三十五·陳輿",
+      "paragraph_id": "c-jinshu-035-chenyu:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "司農、侍中。坐與叔父不睦，出為河內太守。輿雖無檢正，而有力致。尋卒，子植字弘先嗣，官至散騎常侍。卒，子粹嗣，永嘉中遇害，孝武帝以騫玄孫襲爵。卒，弟子浩之嗣。宋受禪，國除。",
+      "paragraph_ids": [
+        "c-jinshu-035-chenyu:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-035-chenyu:p001:m0063",
+        "c-jinshu-035-chenyu:p001:m0065"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-035-chenyu:p001:m0063": "c-jinshu-035-chenyu:p001",
+        "c-jinshu-035-chenyu:p001:m0065": "c-jinshu-035-chenyu:p001"
+      },
+      "mention_id": "c-jinshu-035-chenyu:p001:m0063",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-035-chenyu:p001:m0063",
+          "mention_ids": [
+            "c-jinshu-035-chenyu:p001:m0063"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-035-chenyu:p001:m0065",
+          "mention_ids": [
+            "c-jinshu-035-chenyu:p001:m0065"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "chapter_id": "c-jinshu-035-chenyu",
+      "source_id": "s-jinshu-035-chenyu-ws2506399",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-035-chenyu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "source_id": "s-jinshu-035-chenyu-ws2506399",
+      "source": {
+        "title": "晉書卷三十五·陳輿",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2506399",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2506399",
+        "revision_id": 2506399,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十五·陳輿",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/jin035-ws2506399.wikitext",
+        "raw_file_sha256": "b27aa9fc386b5f40990822d615febffcb8b8cd6df3fe6f74585274ff733c12be",
+        "collation_witnesses": [
+          "source-evidence/jin035-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin035-chenzhi-father",
+      "subject_person_id": "nqu_wv3_eqc",
+      "object_person_id": "9bq_493_ws8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尋卒，子植字弘先嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-chenyu",
+          "source_id": "s-jinshu-035-chenyu-ws2506399",
+          "paragraph_id": "c-jinshu-035-chenyu:p001",
+          "quote": "輿字顯初，拜散騎侍郎、洛陽令，遷黃門侍郎，厲將校左軍、大司農、侍中。坐與叔父不睦，出為河內太守。輿雖無檢正，而有力致。尋卒，子植字弘先嗣，官至散騎常侍。卒，子粹嗣，永嘉中遇害，孝武帝以騫玄孫襲爵。卒，弟子浩之嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-035-chenyu:p001:m0063",
+          "object_person_mention_id": "c-jinshu-035-chenyu:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "輿子植。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin035-chencui-father",
+      "subject_person_id": "3dk_mcd_7x9",
+      "object_person_id": "nqu_wv3_eqc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子植字弘先嗣，官至散騎常侍。卒，子粹嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-chenyu",
+          "source_id": "s-jinshu-035-chenyu-ws2506399",
+          "paragraph_id": "c-jinshu-035-chenyu:p001",
+          "quote": "輿字顯初，拜散騎侍郎、洛陽令，遷黃門侍郎，厲將校左軍、大司農、侍中。坐與叔父不睦，出為河內太守。輿雖無檢正，而有力致。尋卒，子植字弘先嗣，官至散騎常侍。卒，子粹嗣，永嘉中遇害，孝武帝以騫玄孫襲爵。卒，弟子浩之嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-035-chenyu:p001:m0079",
+          "object_person_mention_id": "c-jinshu-035-chenyu:p001:m0063"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前卒之主語接陳植。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "3dk_mcd_7x9": "陳粹〔陳植子〕",
+    "9bq_493_ws8": "陳輿〔陳騫子，字顯初〕",
+    "nqu_wv3_eqc": "陳植〔陳輿子，字弘先〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "nqu_wv3_eqc"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin035-chenzhi-father",
+      "subject_person_id": "nqu_wv3_eqc",
+      "object_person_id": "9bq_493_ws8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尋卒，子植字弘先嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-chenyu",
+          "source_id": "s-jinshu-035-chenyu-ws2506399",
+          "paragraph_id": "c-jinshu-035-chenyu:p001",
+          "quote": "輿字顯初，拜散騎侍郎、洛陽令，遷黃門侍郎，厲將校左軍、大司農、侍中。坐與叔父不睦，出為河內太守。輿雖無檢正，而有力致。尋卒，子植字弘先嗣，官至散騎常侍。卒，子粹嗣，永嘉中遇害，孝武帝以騫玄孫襲爵。卒，弟子浩之嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-035-chenyu:p001:m0063",
+          "object_person_mention_id": "c-jinshu-035-chenyu:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "輿子植。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin035-chencui-father",
+      "subject_person_id": "3dk_mcd_7x9",
+      "object_person_id": "nqu_wv3_eqc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子植字弘先嗣，官至散騎常侍。卒，子粹嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "chapter_id": "c-jinshu-035-chenyu",
+          "source_id": "s-jinshu-035-chenyu-ws2506399",
+          "paragraph_id": "c-jinshu-035-chenyu:p001",
+          "quote": "輿字顯初，拜散騎侍郎、洛陽令，遷黃門侍郎，厲將校左軍、大司農、侍中。坐與叔父不睦，出為河內太守。輿雖無檢正，而有力致。尋卒，子植字弘先嗣，官至散騎常侍。卒，子粹嗣，永嘉中遇害，孝武帝以騫玄孫襲爵。卒，弟子浩之嗣。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-035-chenyu:p001:m0079",
+          "object_person_mention_id": "c-jinshu-035-chenyu:p001:m0063"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前卒之主語接陳植。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

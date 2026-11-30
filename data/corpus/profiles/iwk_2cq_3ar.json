@@ -7,11 +7,56 @@
   "review": "ai_provisional",
   "names": [
     "莊",
-    "府君"
+    "府君",
+    "仲容"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "晉書卷三十一·元夏侯太妃",
+      "paragraph_id": "c-jinshu-031-xiahouguangji:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "元夏侯太妃名光姬，沛國譙人也。祖威，兗州刺史。父莊，字仲容，淮南太守、清明亭侯。",
+      "paragraph_ids": [
+        "c-jinshu-031-xiahouguangji:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-031-xiahouguangji:p001:m0024",
+        "c-jinshu-031-xiahouguangji:p001:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-031-xiahouguangji:p001:m0024": "c-jinshu-031-xiahouguangji:p001",
+        "c-jinshu-031-xiahouguangji:p001:m0027": "c-jinshu-031-xiahouguangji:p001"
+      },
+      "mention_id": "c-jinshu-031-xiahouguangji:p001:m0024",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-031-xiahouguangji:p001:m0024",
+          "mention_ids": [
+            "c-jinshu-031-xiahouguangji:p001:m0024"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-031-xiahouguangji:p001:m0027",
+          "mention_ids": [
+            "c-jinshu-031-xiahouguangji:p001:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "chapter_id": "c-jinshu-031-xiahouguangji",
+      "source_id": "s-jinshu-031-xiahouguangji-ws2479706",
+      "work_title": "晉書"
+    },
     {
       "number": 55,
       "category": "",
@@ -61,6 +106,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-031-xiahouguangji",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "source_id": "s-jinshu-031-xiahouguangji-ws2479706",
+      "source": {
+        "title": "晉書卷三十一·元夏侯太妃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "revision_id": 2479706,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十一·元夏侯太妃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/jinshu/031-jia-ws2479706.wikitext",
+        "raw_file_sha256": "fce325e2f752536c45c0b03e3fb7ead1f6808bc797adc186cfa32af8173b21b5",
+        "collation_witnesses": [
+          "source-evidence/jin031-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-055-xiahou-zhan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
@@ -89,6 +160,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin031-xiahou-father",
+      "subject_person_id": "hve_usw_uzi",
+      "object_person_id": "iwk_2cq_3ar",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父莊，字仲容，淮南太守、清明亭侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-xiahouguangji",
+          "source_id": "s-jinshu-031-xiahouguangji-ws2479706",
+          "paragraph_id": "c-jinshu-031-xiahouguangji:p001",
+          "quote": "元夏侯太妃名光姬，沛國譙人也。祖威，兗州刺史。父莊，字仲容，淮南太守、清明亭侯。",
+          "subject_person_mention_id": "c-jinshu-031-xiahouguangji:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-xiahouguangji:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與夏侯湛家傳父名及官合。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin055-volume-zhan-father",
       "subject_person_id": "r5i_988_cxa",
       "object_person_id": "iwk_2cq_3ar",
@@ -116,6 +213,7 @@
     }
   ],
   "related_people": {
+    "hve_usw_uzi": "夏侯光姬",
     "iwk_2cq_3ar": "夏侯莊〔夏侯湛父、淮南太守〕",
     "r5i_988_cxa": "夏侯湛"
   },
@@ -125,6 +223,32 @@
     "iwk_2cq_3ar"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin031-xiahou-father",
+      "subject_person_id": "hve_usw_uzi",
+      "object_person_id": "iwk_2cq_3ar",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父莊，字仲容，淮南太守、清明亭侯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-xiahouguangji",
+          "source_id": "s-jinshu-031-xiahouguangji-ws2479706",
+          "paragraph_id": "c-jinshu-031-xiahouguangji:p001",
+          "quote": "元夏侯太妃名光姬，沛國譙人也。祖威，兗州刺史。父莊，字仲容，淮南太守、清明亭侯。",
+          "subject_person_mention_id": "c-jinshu-031-xiahouguangji:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-xiahouguangji:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與夏侯湛家傳父名及官合。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin055-volume-zhan-father",
       "subject_person_id": "r5i_988_cxa",

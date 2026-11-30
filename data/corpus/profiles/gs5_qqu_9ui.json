@@ -476,6 +476,41 @@
       "work_title": "梁書"
     },
     {
+      "number": 34,
+      "category": "",
+      "title": "晉書卷三十四·羊祜",
+      "paragraph_id": "c-jinshu-034-yanghu:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "二千石，至祜九世，並以清德聞。祖續，仕漢南陽太守。父道，上党太守。祜，蔡邕外孫，景獻皇后同產弟。祜年十二喪父，孝思過禮，事叔父耽甚謹。嘗游汶水之濱，遇父老謂之曰：「孺子有好相，年未六十，必建大功於天下。」既而去，莫知所在。及長，博學能屬文，身長七尺三寸，美鬚眉，善談論。郡將",
+      "paragraph_ids": [
+        "c-jinshu-034-yanghu:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-034-yanghu:p001:m0051"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-034-yanghu:p001:m0051": "c-jinshu-034-yanghu:p001"
+      },
+      "mention_id": "c-jinshu-034-yanghu:p001:m0051",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-034-yanghu:p001:m0051",
+          "mention_ids": [
+            "c-jinshu-034-yanghu:p001:m0051"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-034",
+      "chapter_id": "c-jinshu-034-yanghu",
+      "source_id": "s-jinshu-034-yanghu-ws2567662",
+      "work_title": "晉書"
+    },
+    {
       "number": 52,
       "category": "",
       "title": "顧雍傳",
@@ -840,6 +875,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-034-yanghu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-034",
+      "source_id": "s-jinshu-034-yanghu-ws2567662",
+      "source": {
+        "title": "晉書卷三十四·羊祜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567662",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2567662",
+        "revision_id": 2567662,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十四·羊祜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/sanguozhi058-lukang/external/jin034-ws2567662.wikitext",
+        "raw_file_sha256": "0dc292f7743a95456ac8fa2977ba82bcaa35e1dd9cebe32fb2ecfab2f21f7a71",
+        "collation_witnesses": [
+          "source-evidence/jin034-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-062-zuna",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-062",
@@ -1116,6 +1177,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin034-cai-grandfather",
+      "subject_person_id": "cys_s5z_uqq",
+      "object_person_id": "gs5_qqu_9ui",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祜，蔡邕外孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-034",
+          "chapter_id": "c-jinshu-034-yanghu",
+          "source_id": "s-jinshu-034-yanghu-ws2567662",
+          "paragraph_id": "c-jinshu-034-yanghu:p001",
+          "quote": "羊祜，字叔子，泰山南城人也。世吏二千石，至祜九世，並以清德聞。祖續，仕漢南陽太守。父道，上党太守。祜，蔡邕外孫，景獻皇后同產弟。祜年十二喪父，孝思過禮，事叔父耽甚謹。嘗游汶水之濱，遇父老謂之曰：「孺子有好相，年未六十，必建大功於天下。」既而去，莫知所在。及長，博學能屬文，身長七尺三寸，美鬚眉，善談論。郡將夏侯威異之，以兄霸之子妻之。舉上計吏，州四辟從事、秀才，五府交命，皆不就。太原郭奕見之曰：「此今日之顏子也。」與王沈俱被曹爽辟。沈勸就征，祜曰：「委質事人，復何容易。」及爽敗，沈以故吏免，因謂祜曰：「常識卿前語。」祜曰：「此非始慮所及。」其先識不伐如此。",
+          "subject_person_mention_id": "c-jinshu-034-yanghu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-034-yanghu:p001:m0051"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "外祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-wu052-gy-cai",
       "subject_person_id": "syc_ik6_bq5_**A",
       "object_person_id": "gs5_qqu_9ui",
@@ -1144,6 +1231,7 @@
     }
   ],
   "related_people": {
+    "cys_s5z_uqq": "羊祜",
     "gs5_qqu_9ui": "蔡邕〔宋書碑銘引古〕",
     "syc_ik6_bq5_**A": "顧雍"
   },
@@ -1230,6 +1318,32 @@
     "gs5_qqu_9ui"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin034-cai-grandfather",
+      "subject_person_id": "cys_s5z_uqq",
+      "object_person_id": "gs5_qqu_9ui",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祜，蔡邕外孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-034",
+          "chapter_id": "c-jinshu-034-yanghu",
+          "source_id": "s-jinshu-034-yanghu-ws2567662",
+          "paragraph_id": "c-jinshu-034-yanghu:p001",
+          "quote": "羊祜，字叔子，泰山南城人也。世吏二千石，至祜九世，並以清德聞。祖續，仕漢南陽太守。父道，上党太守。祜，蔡邕外孫，景獻皇后同產弟。祜年十二喪父，孝思過禮，事叔父耽甚謹。嘗游汶水之濱，遇父老謂之曰：「孺子有好相，年未六十，必建大功於天下。」既而去，莫知所在。及長，博學能屬文，身長七尺三寸，美鬚眉，善談論。郡將夏侯威異之，以兄霸之子妻之。舉上計吏，州四辟從事、秀才，五府交命，皆不就。太原郭奕見之曰：「此今日之顏子也。」與王沈俱被曹爽辟。沈勸就征，祜曰：「委質事人，復何容易。」及爽敗，沈以故吏免，因謂祜曰：「常識卿前語。」祜曰：「此非始慮所及。」其先識不伐如此。",
+          "subject_person_mention_id": "c-jinshu-034-yanghu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-034-yanghu:p001:m0051"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "外祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-wu052-gy-cai",
       "subject_person_id": "syc_ik6_bq5_**A",

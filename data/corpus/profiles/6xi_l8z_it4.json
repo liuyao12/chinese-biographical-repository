@@ -6,11 +6,67 @@
   "identity_note": "司馬睦〔高陽王、司馬彪父〕，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "睦"
+    "睦",
+    "高陽王睦",
+    "子友"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 37,
+      "category": "",
+      "title": "晉書卷三十七·高陽王睦",
+      "paragraph_id": "c-jinshu-037-simamu:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "高陽王睦，字子友，譙王遜之弟也。魏安平亭侯，曆侍御史。武帝受禪，封中山王，邑五千二百戶。睦自表乞依六蓼祀皋陶，鄫杞祀相立廟。事下太常，依禮典平議。博士祭酒劉憙等議：「《禮記·王制》，諸侯五廟，二昭二穆，與太祖",
+      "paragraph_ids": [
+        "c-jinshu-037-simamu:p001",
+        "c-jinshu-037-simamu:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-037-simamu:p001:m0000",
+        "c-jinshu-037-simamu:p001:m0006",
+        "c-jinshu-037-simamu:p003:m0023"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-037-simamu:p001:m0000": "c-jinshu-037-simamu:p001",
+        "c-jinshu-037-simamu:p001:m0006": "c-jinshu-037-simamu:p001",
+        "c-jinshu-037-simamu:p003:m0023": "c-jinshu-037-simamu:p003"
+      },
+      "mention_id": "c-jinshu-037-simamu:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-037-simamu:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-037-simamu:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simamu:p001:m0006",
+          "mention_ids": [
+            "c-jinshu-037-simamu:p001:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simamu:p003:m0023",
+          "mention_ids": [
+            "c-jinshu-037-simamu:p003:m0023"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "chapter_id": "c-jinshu-037-simamu",
+      "source_id": "s-jinshu-037-simamu-ws2630018",
+      "work_title": "晉書"
+    },
     {
       "number": 82,
       "category": "",
@@ -50,6 +106,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-037-simamu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "source_id": "s-jinshu-037-simamu-ws2630018",
+      "source": {
+        "title": "晉書卷三十七·高陽王睦",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "revision_id": 2630018,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十七·高陽王睦",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin098-wangdun-main/external/j37-ws2630018.wikitext",
+        "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
+        "collation_witnesses": [
+          "source-evidence/jin037-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-082-simabiao",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-082",
@@ -77,6 +159,58 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin037-mu-xun",
+      "subject_person_id": "6xi_l8z_it4",
+      "object_person_id": "6qy_vzr_1b7",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "譙王遜之弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simamu",
+          "source_id": "s-jinshu-037-simamu-ws2630018",
+          "paragraph_id": "c-jinshu-037-simamu:p001",
+          "quote": "高陽王睦，字子友，譙王遜之弟也。魏安平亭侯，曆侍御史。武帝受禪，封中山王，邑五千二百戶。睦自表乞依六蓼祀皋陶，鄫杞祀相立廟。事下太常，依禮典平議。博士祭酒劉憙等議：「《禮記·王制》，諸侯五廟，二昭二穆，與太祖而五。是則立始祖之廟，謂嫡統承重，一人得立耳。假令支弟並為諸侯，始封之君不得立廟也。今睦非為正統，若立祖廟，中山不得並也。後世中山乃得為睦立廟，為後世子孫之始祖耳。」詔曰：「禮文不明，此制度大事，宜令詳審，可下禮官博議，乃處當之。」",
+          "subject_person_mention_id": "c-jinshu-037-simamu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simamu:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高陽支的兄弟關係。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin037-yi-mu",
+      "subject_person_id": "wdf_dg3_69d",
+      "object_person_id": "6xi_l8z_it4",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "世子蔚早卒，孫毅立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simamu",
+          "source_id": "s-jinshu-037-simamu-ws2630018",
+          "paragraph_id": "c-jinshu-037-simamu:p003",
+          "quote": "及吳平，太康初詔復爵。有司奏封江陽王，帝曰：「睦退靜思愆，改修其德，今有爵土，不但以赦。江陽險遠，其以高陽郡封之。」乃封為高陽王。元康元年，為宗正。薨於位，世子蔚早卒，孫毅立。拜散騎侍郎，永嘉中沒于石勒。隆安元年，詔以譙敬王恬次子恢之子文深繼毅後。立五年，薨，無嗣，復以高密王純之子法蓮繼之。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-037-simamu:p003:m0085",
+          "object_person_mention_id": "c-jinshu-037-simamu:p003:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "不從這一處斷定毅父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin082-sima-mu",
       "subject_person_id": "0ac_8a3_8a3",
@@ -106,7 +240,9 @@
   ],
   "related_people": {
     "0ac_8a3_8a3": "司馬彪",
-    "6xi_l8z_it4": "司馬睦〔高陽王、司馬彪父〕"
+    "6qy_vzr_1b7": "司馬遜〔譙剛王〕",
+    "6xi_l8z_it4": "司馬睦〔高陽王、司馬彪父〕",
+    "wdf_dg3_69d": "司馬毅〔高陽王睦孫〕"
   },
   "dates": [],
   "name_components": [],
@@ -114,6 +250,58 @@
     "6xi_l8z_it4"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin037-mu-xun",
+      "subject_person_id": "6xi_l8z_it4",
+      "object_person_id": "6qy_vzr_1b7",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "譙王遜之弟也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simamu",
+          "source_id": "s-jinshu-037-simamu-ws2630018",
+          "paragraph_id": "c-jinshu-037-simamu:p001",
+          "quote": "高陽王睦，字子友，譙王遜之弟也。魏安平亭侯，曆侍御史。武帝受禪，封中山王，邑五千二百戶。睦自表乞依六蓼祀皋陶，鄫杞祀相立廟。事下太常，依禮典平議。博士祭酒劉憙等議：「《禮記·王制》，諸侯五廟，二昭二穆，與太祖而五。是則立始祖之廟，謂嫡統承重，一人得立耳。假令支弟並為諸侯，始封之君不得立廟也。今睦非為正統，若立祖廟，中山不得並也。後世中山乃得為睦立廟，為後世子孫之始祖耳。」詔曰：「禮文不明，此制度大事，宜令詳審，可下禮官博議，乃處當之。」",
+          "subject_person_mention_id": "c-jinshu-037-simamu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simamu:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高陽支的兄弟關係。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin037-yi-mu",
+      "subject_person_id": "wdf_dg3_69d",
+      "object_person_id": "6xi_l8z_it4",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "世子蔚早卒，孫毅立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simamu",
+          "source_id": "s-jinshu-037-simamu-ws2630018",
+          "paragraph_id": "c-jinshu-037-simamu:p003",
+          "quote": "及吳平，太康初詔復爵。有司奏封江陽王，帝曰：「睦退靜思愆，改修其德，今有爵土，不但以赦。江陽險遠，其以高陽郡封之。」乃封為高陽王。元康元年，為宗正。薨於位，世子蔚早卒，孫毅立。拜散騎侍郎，永嘉中沒于石勒。隆安元年，詔以譙敬王恬次子恢之子文深繼毅後。立五年，薨，無嗣，復以高密王純之子法蓮繼之。宋受禪，國除。",
+          "subject_person_mention_id": "c-jinshu-037-simamu:p003:m0085",
+          "object_person_mention_id": "c-jinshu-037-simamu:p003:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "不從這一處斷定毅父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin082-sima-mu",
       "subject_person_id": "0ac_8a3_8a3",

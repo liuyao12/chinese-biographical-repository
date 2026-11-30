@@ -6,11 +6,57 @@
   "identity_note": "司馬無忌，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "無忌"
+    "無忌",
+    "烈王無忌",
+    "公壽"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 37,
+      "category": "",
+      "title": "晉書卷三十七·譙烈王無忌",
+      "paragraph_id": "c-jinshu-037-simawuji:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "烈王無忌字公壽，承之難，以年小獲免。咸和中，拜散騎侍郎，累遷屯騎校尉、中書、黃門侍郎。江州刺史褚裒當之鎮，無忌及丹陽尹桓景等餞於版橋。時王暠子丹陽丞耆之在坐，無忌志欲復仇，拔刀將手刃之，裒、景命左右救捍獲免。",
+      "paragraph_ids": [
+        "c-jinshu-037-simawuji:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-037-simawuji:p001:m0000",
+        "c-jinshu-037-simawuji:p001:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-037-simawuji:p001:m0000": "c-jinshu-037-simawuji:p001",
+        "c-jinshu-037-simawuji:p001:m0005": "c-jinshu-037-simawuji:p001"
+      },
+      "mention_id": "c-jinshu-037-simawuji:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-037-simawuji:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-037-simawuji:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-037-simawuji:p001:m0005",
+          "mention_ids": [
+            "c-jinshu-037-simawuji:p001:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "chapter_id": "c-jinshu-037-simawuji",
+      "source_id": "s-jinshu-037-simawuji-ws2630018",
+      "work_title": "晉書"
+    },
     {
       "number": 73,
       "category": "",
@@ -50,6 +96,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-037-simawuji",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-037",
+      "source_id": "s-jinshu-037-simawuji-ws2630018",
+      "source": {
+        "title": "晉書卷三十七·譙烈王無忌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2630018",
+        "revision_id": 2630018,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十七·譙烈王無忌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin098-wangdun-main/external/j37-ws2630018.wikitext",
+        "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
+        "collation_witnesses": [
+          "source-evidence/jin037-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-073-yuyi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-073",
@@ -76,16 +148,87 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin037-wuji-cheng",
+      "subject_person_id": "r8n_438_crf",
+      "object_person_id": "upd_apd_zqr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "承之難，以年小獲免"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simawuji",
+          "source_id": "s-jinshu-037-simawuji-ws2630018",
+          "paragraph_id": "c-jinshu-037-simawuji:p001",
+          "quote": "烈王無忌字公壽，承之難，以年小獲免。咸和中，拜散騎侍郎，累遷屯騎校尉、中書、黃門侍郎。江州刺史褚裒當之鎮，無忌及丹陽尹桓景等餞於版橋。時王暠子丹陽丞耆之在坐，無忌志欲復仇，拔刀將手刃之，裒、景命左右救捍獲免。御史中丞車灌奏無忌欲專殺人，付廷尉科罪。成帝詔曰：「王敦作亂，閔王遇禍，尋事原情，今王何責。然公私憲制，亦巳有斷，王當以體國為大，豈可尋繹由來，以亂朝憲。主者其申明法令，自今已往，有犯必誅。」於是聽以贖論。",
+          "subject_person_mention_id": "c-jinshu-037-simawuji:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simawuji:p001:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "題標承子且前段明記「子無忌立」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "r8n_438_crf": "司馬無忌"
+    "r8n_438_crf": "司馬無忌",
+    "upd_apd_zqr": "譙王承"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-037-simawuji:chronology1-8",
+      "kind": "chronology",
+      "person_id": "r8n_438_crf",
+      "source_quote": "承之難，以年小獲免",
+      "reading": "本段記其因年小免難，無歲數。",
+      "note": "本段記其因年小免難，無歲數。",
+      "paragraph_id": "c-jinshu-037-simawuji:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-037-simawuji",
+      "source_id": "s-jinshu-037-simawuji-ws2630018"
+    }
+  ],
   "person_ids": [
     "r8n_438_crf"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin037-wuji-cheng",
+      "subject_person_id": "r8n_438_crf",
+      "object_person_id": "upd_apd_zqr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "承之難，以年小獲免"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-037",
+          "chapter_id": "c-jinshu-037-simawuji",
+          "source_id": "s-jinshu-037-simawuji-ws2630018",
+          "paragraph_id": "c-jinshu-037-simawuji:p001",
+          "quote": "烈王無忌字公壽，承之難，以年小獲免。咸和中，拜散騎侍郎，累遷屯騎校尉、中書、黃門侍郎。江州刺史褚裒當之鎮，無忌及丹陽尹桓景等餞於版橋。時王暠子丹陽丞耆之在坐，無忌志欲復仇，拔刀將手刃之，裒、景命左右救捍獲免。御史中丞車灌奏無忌欲專殺人，付廷尉科罪。成帝詔曰：「王敦作亂，閔王遇禍，尋事原情，今王何責。然公私憲制，亦巳有斷，王當以體國為大，豈可尋繹由來，以亂朝憲。主者其申明法令，自今已往，有犯必誅。」於是聽以贖論。",
+          "subject_person_mention_id": "c-jinshu-037-simawuji:p001:m0000",
+          "object_person_mention_id": "c-jinshu-037-simawuji:p001:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "題標承子且前段明記「子無忌立」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

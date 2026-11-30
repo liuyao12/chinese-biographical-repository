@@ -17,13 +17,41 @@
 
 [第1頁](README.md) · [第2頁](families-002.md) · [第3頁](families-003.md)
 
+<details><summary><code>zan_qcc_jy5</code> 陳文公（田世家候選）（2 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 陳文公 | [《史記・田敬仲完世家》][1734] | [JSON](zan_qcc_jy5.json) |
+| `A` | 陳厲公他 | [《史記・田敬仲完世家》][1734] | [JSON](zan_qcc_jy5_A.json) |
+
+</details>
+
+<details><summary><code>zba_hzr_ebw</code> 馬援（2 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 馬援 | [《三國志・徐胡二王傳》][1555] | [JSON](zba_hzr_ebw.json) |
+| `A` | 漢明德馬皇后（伏波將軍馬援小女） | [《後漢書・皇后紀》][117] | [JSON](zba_hzr_ebw_A.json) |
+
+</details>
+
+<details><summary><code>zf4_z2k_9s8</code> 章道蓋（齊廣平太守）（3 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 章道蓋（齊廣平太守） | [《陳書・列傳第五: 黃法抃 淳于量 章昭達》][40] | [JSON](zf4_z2k_9s8.json) |
+| `A` | 章法尚（梁揚州議曹從事） | [《陳書・列傳第五: 黃法抃 淳于量 章昭達》][40] | [JSON](zf4_z2k_9s8_A.json) |
+| `AA` | 章昭達（字伯通） | [《陳書・列傳第五: 黃法抃 淳于量 章昭達》][40] | [JSON](zf4_z2k_9s8_AA.json) |
+
+</details>
+
 <details><summary><code>zk0_g6b_nbq</code> 伍奢（楚篇候選）（3 名）</summary>
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 伍奢 | [《史記・楚世家》][1653] | [JSON](zk0_g6b_nbq.json) |
-| `A` | 伍尚 | [《史記・楚世家》][1653] | [JSON](zk0_g6b_nbq_A.json) |
-| `B` | 伍胥 | [《史記・楚世家》][1653] | [JSON](zk0_g6b_nbq_B.json) |
+| `根` | 伍奢 | [《史記・楚世家》][1728] | [JSON](zk0_g6b_nbq.json) |
+| `A` | 伍尚 | [《史記・楚世家》][1728] | [JSON](zk0_g6b_nbq_A.json) |
+| `B` | 伍胥 | [《史記・楚世家》][1728] | [JSON](zk0_g6b_nbq_B.json) |
 
 </details>
 
@@ -31,8 +59,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 先軫（重耳五士） | [《史記・晉世家》][1652] | [JSON](zql_k3t_8ro.json) |
-| `A` | 先縠（右行將） | [《史記・晉世家》][1652] | [JSON](zql_k3t_8ro_A.json) |
+| `根` | 先軫（重耳五士） | [《史記・晉世家》][1727] | [JSON](zql_k3t_8ro.json) |
+| `A` | 先縠（右行將） | [《史記・晉世家》][1727] | [JSON](zql_k3t_8ro_A.json) |
 
 </details>
 
@@ -40,9 +68,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 張負 | [《史記・陳丞相世家》][1669] | [JSON](zrx_2ip_d1p.json) |
-| `*A` | 張氏女 | [《史記・陳丞相世家》][1669] | [JSON](zrx_2ip_d1p_%2AA.json) |
-| `A` | 張仲 | [《史記・陳丞相世家》][1669] | [JSON](zrx_2ip_d1p_A.json) |
+| `根` | 張負 | [《史記・陳丞相世家》][1744] | [JSON](zrx_2ip_d1p.json) |
+| `*A` | 張氏女 | [《史記・陳丞相世家》][1744] | [JSON](zrx_2ip_d1p_%2AA.json) |
+| `A` | 張仲 | [《史記・陳丞相世家》][1744] | [JSON](zrx_2ip_d1p_A.json) |
 
 </details>
 
@@ -50,9 +78,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 孟懷玉 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1881] | [JSON](zuf_v5v_18s.json) |
-| `A` | 孟元（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1879]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1886] | [JSON](zuf_v5v_18s_A.json) |
-| `B` | 孟慧熙（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1879] | [JSON](zuf_v5v_18s_B.json) |
+| `根` | 孟懷玉 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1956] | [JSON](zuf_v5v_18s.json) |
+| `A` | 孟元（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1954]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1961] | [JSON](zuf_v5v_18s_A.json) |
+| `B` | 孟慧熙（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1954] | [JSON](zuf_v5v_18s_B.json) |
 
 </details>
 
@@ -60,8 +88,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 齊宣公 | [《史記・田敬仲完世家》][1659] | [JSON](zwr_jel_e3l.json) |
-| `A` | 康公貸 | [《史記・田敬仲完世家》][1659] | [JSON](zwr_jel_e3l_A.json) |
+| `根` | 齊宣公 | [《史記・田敬仲完世家》][1734] | [JSON](zwr_jel_e3l.json) |
+| `A` | 康公貸 | [《史記・田敬仲完世家》][1734] | [JSON](zwr_jel_e3l_A.json) |
 
 </details>
 
@@ -69,8 +97,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 宇文述（宇文化及父） | [《隋書・列傳第50 序言 宇文化及 王充》][2076] | [JSON](zyu_yrx_2pz.json) |
-| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][29]、[《隋書・列傳第50 序言 宇文化及 王充》][2076] | [JSON](zyu_yrx_2pz_A.json) |
+| `根` | 宇文述（宇文化及父） | [《隋書・列傳第50 序言 宇文化及 王充》][2151] | [JSON](zyu_yrx_2pz.json) |
+| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][29]、[《隋書・列傳第50 序言 宇文化及 王充》][2151] | [JSON](zyu_yrx_2pz_A.json) |
 
 </details>
 
@@ -78,24 +106,27 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 夏侯詳（字叔業，夏侯亶父） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][924] | [JSON](zz1_0tr_xni.json) |
-| `A` | 夏侯亶（字世龍，夏侯詳長子） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][924] | [JSON](zz1_0tr_xni_A.json) |
-| `AA` | 夏侯誼（夏侯亶子，襲豐城公） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][924] | [JSON](zz1_0tr_xni_AA.json) |
-| `AB` | 夏侯損（夏侯誼弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][924] | [JSON](zz1_0tr_xni_AB.json) |
-| `B` | 夏侯夔（字季龍，夏侯亶弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][925] | [JSON](zz1_0tr_xni_B.json) |
-| `BA` | 夏侯撰（夏侯夔子，太僕卿） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][925] | [JSON](zz1_0tr_xni_BA.json) |
-| `BB` | 夏侯譒（夏侯撰弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][925] | [JSON](zz1_0tr_xni_BB.json) |
+| `根` | 夏侯詳（字叔業，夏侯亶父） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][999] | [JSON](zz1_0tr_xni.json) |
+| `A` | 夏侯亶（字世龍，夏侯詳長子） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][999] | [JSON](zz1_0tr_xni_A.json) |
+| `AA` | 夏侯誼（夏侯亶子，襲豐城公） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][999] | [JSON](zz1_0tr_xni_AA.json) |
+| `AB` | 夏侯損（夏侯誼弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][999] | [JSON](zz1_0tr_xni_AB.json) |
+| `B` | 夏侯夔（字季龍，夏侯亶弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][1000] | [JSON](zz1_0tr_xni_B.json) |
+| `BA` | 夏侯撰（夏侯夔子，太僕卿） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][1000] | [JSON](zz1_0tr_xni_BA.json) |
+| `BB` | 夏侯譒（夏侯撰弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][1000] | [JSON](zz1_0tr_xni_BB.json) |
 
 </details>
 
 [29]: https://zh.wikisource.org/w/index.php?oldid=2015446
-[924]: https://zh.wikisource.org/w/index.php?oldid=1511902
-[925]: https://zh.wikisource.org/w/index.php?oldid=1511902
-[1652]: https://zh.wikisource.org/w/index.php?title=史記/卷039&oldid=2588534
-[1653]: https://zh.wikisource.org/w/index.php?title=史記/卷040&oldid=8736796
-[1659]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
-[1669]: https://zh.wikisource.org/w/index.php?title=史記/卷056&oldid=1961615
-[1879]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[1881]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[1886]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[2076]: https://zh.wikisource.org/w/index.php?oldid=2180348
+[40]: https://zh.wikisource.org/w/index.php?oldid=1488472
+[117]: https://zh.wikisource.org/w/index.php?oldid=8737760
+[999]: https://zh.wikisource.org/w/index.php?oldid=1511902
+[1000]: https://zh.wikisource.org/w/index.php?oldid=1511902
+[1555]: https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_027.txt
+[1727]: https://zh.wikisource.org/w/index.php?title=史記/卷039&oldid=2588534
+[1728]: https://zh.wikisource.org/w/index.php?title=史記/卷040&oldid=8736796
+[1734]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
+[1744]: https://zh.wikisource.org/w/index.php?title=史記/卷056&oldid=1961615
+[1954]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[1956]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[1961]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[2151]: https://zh.wikisource.org/w/index.php?oldid=2180348

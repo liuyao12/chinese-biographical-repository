@@ -6,7 +6,8 @@
   "identity_note": "本固定卷010單元及獨立大阪1670接口內辨識；正文與裴注、引古、書信及作者分域。未補本傳之外出生、母親、任職年代；異名疑讀另留未決。",
   "review": "ai_provisional",
   "names": [
-    "杜畿"
+    "杜畿",
+    "畿"
   ],
   "titles": [],
   "addresses": [],
@@ -47,6 +48,41 @@
       "work_title": "三國志"
     },
     {
+      "number": 34,
+      "category": "",
+      "title": "晉書卷三十四·杜預",
+      "paragraph_id": "c-jinshu-034-duyu:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "杜預，字元凱，京兆杜陵人也。祖畿，魏尚書僕射。父恕，幽州刺史。預博學多通，明於興廢之道，常言：「德不可以企及，立功立言可庶幾也。」初，其父與宣帝不相能，遂以幽死，故預久不得調。文帝嗣立，預尚帝妹高陸公主，起家拜尚書郎，襲祖爵豐樂亭侯",
+      "paragraph_ids": [
+        "c-jinshu-034-duyu:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-034-duyu:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-034-duyu:p001:m0015": "c-jinshu-034-duyu:p001"
+      },
+      "mention_id": "c-jinshu-034-duyu:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-034-duyu:p001:m0015",
+          "mention_ids": [
+            "c-jinshu-034-duyu:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-034",
+      "chapter_id": "c-jinshu-034-duyu",
+      "source_id": "s-jinshu-034-duyu-ws2567662",
+      "work_title": "晉書"
+    },
+    {
       "number": 85,
       "category": "",
       "title": "《宋書》卷八十五謝莊完整本傳（編輯選錄題）",
@@ -84,6 +120,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-034-duyu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-034",
+      "source_id": "s-jinshu-034-duyu-ws2567662",
+      "source": {
+        "title": "晉書卷三十四·杜預",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567662",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2567662",
+        "revision_id": 2567662,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十四·杜預",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/sanguozhi058-lukang/external/jin034-ws2567662.wikitext",
+        "raw_file_sha256": "0dc292f7743a95456ac8fa2977ba82bcaa35e1dd9cebe32fb2ecfab2f21f7a71",
+        "collation_witnesses": [
+          "source-evidence/jin034-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-010-xunyu-xunyou-jiaxu",
       "work_id": "w-sanguozhi",
@@ -5797,9 +5859,37 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin034-du-grandfather",
+      "subject_person_id": "yh6_z1j_fsd",
+      "object_person_id": "56f_8f7_e9f",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖畿，魏尚書僕射"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-034",
+          "chapter_id": "c-jinshu-034-duyu",
+          "source_id": "s-jinshu-034-duyu-ws2567662",
+          "paragraph_id": "c-jinshu-034-duyu:p001",
+          "quote": "杜預，字元凱，京兆杜陵人也。祖畿，魏尚書僕射。父恕，幽州刺史。預博學多通，明於興廢之道，常言：「德不可以企及，立功立言可庶幾也。」初，其父與宣帝不相能，遂以幽死，故預久不得調。文帝嗣立，預尚帝妹高陸公主，起家拜尚書郎，襲祖爵豐樂亭侯。在職四年，轉參相府軍事。鐘會伐蜀，以預為鎮西長史。及會反，僚佐並遇害，唯預以智獲免，增邑千一百五十戶。",
+          "subject_person_mention_id": "c-jinshu-034-duyu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-034-duyu:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "曹魏杜畿。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "56f_8f7_e9f": "杜畿"
+    "56f_8f7_e9f": "杜畿",
+    "yh6_z1j_fsd": "杜預"
   },
   "dates": [],
   "name_components": [
@@ -5832,7 +5922,34 @@
   "person_ids": [
     "56f_8f7_e9f"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin034-du-grandfather",
+      "subject_person_id": "yh6_z1j_fsd",
+      "object_person_id": "56f_8f7_e9f",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖畿，魏尚書僕射"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-034",
+          "chapter_id": "c-jinshu-034-duyu",
+          "source_id": "s-jinshu-034-duyu-ws2567662",
+          "paragraph_id": "c-jinshu-034-duyu:p001",
+          "quote": "杜預，字元凱，京兆杜陵人也。祖畿，魏尚書僕射。父恕，幽州刺史。預博學多通，明於興廢之道，常言：「德不可以企及，立功立言可庶幾也。」初，其父與宣帝不相能，遂以幽死，故預久不得調。文帝嗣立，預尚帝妹高陸公主，起家拜尚書郎，襲祖爵豐樂亭侯。在職四年，轉參相府軍事。鐘會伐蜀，以預為鎮西長史。及會反，僚佐並遇害，唯預以智獲免，增邑千一百五十戶。",
+          "subject_person_mention_id": "c-jinshu-034-duyu:p001:m0000",
+          "object_person_mention_id": "c-jinshu-034-duyu:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "曹魏杜畿。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

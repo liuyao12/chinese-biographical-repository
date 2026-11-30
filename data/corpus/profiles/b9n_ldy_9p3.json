@@ -13,6 +13,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 31,
+      "category": "",
+      "title": "晉書卷三十一·惠羊皇后",
+      "paragraph_id": "c-jinshu-031-yangxianrong:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "容，泰山南城人。祖瑾，父玄之，並見外戚傳。賈后既廢，孫秀議立后。后外祖孫旂與秀合族，又諸子自結於秀，故以太安元年立為皇后。將入宮，衣中有火。",
+      "paragraph_ids": [
+        "c-jinshu-031-yangxianrong:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-031-yangxianrong:p001:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-031-yangxianrong:p001:m0041": "c-jinshu-031-yangxianrong:p001"
+      },
+      "mention_id": "c-jinshu-031-yangxianrong:p001:m0041",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-031-yangxianrong:p001:m0041",
+          "mention_ids": [
+            "c-jinshu-031-yangxianrong:p001:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "chapter_id": "c-jinshu-031-yangxianrong",
+      "source_id": "s-jinshu-031-yangxianrong-ws2479706",
+      "work_title": "晉書"
+    },
+    {
       "number": 59,
       "category": "",
       "title": "晉書卷五十九·司馬倫",
@@ -140,6 +175,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-031-yangxianrong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-031",
+      "source_id": "s-jinshu-031-yangxianrong-ws2479706",
+      "source": {
+        "title": "晉書卷三十一·惠羊皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2479706",
+        "revision_id": 2479706,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十一·惠羊皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/jinshu/031-jia-ws2479706.wikitext",
+        "raw_file_sha256": "fce325e2f752536c45c0b03e3fb7ead1f6808bc797adc186cfa32af8173b21b5",
+        "collation_witnesses": [
+          "source-evidence/jin031-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-059-prince-lun",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-059",
@@ -193,6 +254,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jin031-sun-grandfather",
+      "subject_person_id": "zyv_z7m_5o6",
+      "object_person_id": "b9n_ldy_9p3",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "后外祖孫旂與秀合族"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-yangxianrong",
+          "source_id": "s-jinshu-031-yangxianrong-ws2479706",
+          "paragraph_id": "c-jinshu-031-yangxianrong:p001",
+          "quote": "惠羊皇后諱獻容，泰山南城人。祖瑾，父玄之，並見外戚傳。賈后既廢，孫秀議立后。后外祖孫旂與秀合族，又諸子自結於秀，故以太安元年立為皇后。將入宮，衣中有火。",
+          "subject_person_mention_id": "c-jinshu-031-yangxianrong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-yangxianrong:p001:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "外祖孫旂；「合族」保留其表述。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin060-sunqi-father",
       "subject_person_id": "b9n_ldy_9p3",
@@ -276,7 +363,8 @@
     "b9n_ldy_9p3": "孫旂",
     "muy_lgq_eek": "孫曆",
     "y83_fx5_nct": "孫弼〔趙王倫黨、宣化闥被斬〕",
-    "zcb_736_4vz": "孫回"
+    "zcb_736_4vz": "孫回",
+    "zyv_z7m_5o6": "羊獻容"
   },
   "dates": [],
   "name_components": [],
@@ -314,6 +402,32 @@
     "b9n_ldy_9p3"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin031-sun-grandfather",
+      "subject_person_id": "zyv_z7m_5o6",
+      "object_person_id": "b9n_ldy_9p3",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "后外祖孫旂與秀合族"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-031",
+          "chapter_id": "c-jinshu-031-yangxianrong",
+          "source_id": "s-jinshu-031-yangxianrong-ws2479706",
+          "paragraph_id": "c-jinshu-031-yangxianrong:p001",
+          "quote": "惠羊皇后諱獻容，泰山南城人。祖瑾，父玄之，並見外戚傳。賈后既廢，孫秀議立后。后外祖孫旂與秀合族，又諸子自結於秀，故以太安元年立為皇后。將入宮，衣中有火。",
+          "subject_person_mention_id": "c-jinshu-031-yangxianrong:p001:m0000",
+          "object_person_mention_id": "c-jinshu-031-yangxianrong:p001:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "外祖孫旂；「合族」保留其表述。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin060-sunqi-father",
       "subject_person_id": "b9n_ldy_9p3",
