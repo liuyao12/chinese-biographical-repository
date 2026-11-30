@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "傅玄",
-    "傳玄"
+    "傳玄",
+    "玄"
   ],
   "titles": [],
   "addresses": [],
@@ -80,6 +81,61 @@
       "book_id": "b-jinshu-034",
       "chapter_id": "c-jinshu-034-yanghu",
       "source_id": "s-jinshu-034-yanghu-ws2567662",
+      "work_title": "晉書"
+    },
+    {
+      "number": 47,
+      "category": "",
+      "title": "晉書卷四十七·傅玄",
+      "paragraph_id": "c-jinshu-047-fuxuan:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "傅玄，字休奕，北地泥陽人也。祖燮，漢漢陽太守。父幹，魏扶風太守。玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短。郡上計吏再舉孝廉，太尉辟，皆不就。州舉秀才，除郎中，與東海繆施俱以時譽選入著作，撰集",
+      "paragraph_ids": [
+        "c-jinshu-047-fuxuan:p001",
+        "c-jinshu-047-fuxuan:p017",
+        "c-jinshu-047-fuxuan:p018"
+      ],
+      "mention_ids": [
+        "c-jinshu-047-fuxuan:p001:m0000",
+        "c-jinshu-047-fuxuan:p017:m0114",
+        "c-jinshu-047-fuxuan:p018:m0091"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-047-fuxuan:p001:m0000": "c-jinshu-047-fuxuan:p001",
+        "c-jinshu-047-fuxuan:p017:m0114": "c-jinshu-047-fuxuan:p017",
+        "c-jinshu-047-fuxuan:p018:m0091": "c-jinshu-047-fuxuan:p018"
+      },
+      "mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-047-fuxuan:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuxuan:p017:m0114",
+          "mention_ids": [
+            "c-jinshu-047-fuxuan:p017:m0114"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuxuan:p018:m0091",
+          "mention_ids": [
+            "c-jinshu-047-fuxuan:p018:m0091"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "chapter_id": "c-jinshu-047-fuxuan",
+      "source_id": "s-jinshu-047-fuxuan-ws2401898",
       "work_title": "晉書"
     },
     {
@@ -278,6 +334,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-047-fuxuan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "source_id": "s-jinshu-047-fuxuan-ws2401898",
+      "source": {
+        "title": "晉書卷四十七·傅玄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "revision_id": 2401898,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十七·傅玄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin047-roll/received-ws2401898.wikitext",
+        "raw_file_sha256": "993940783c7b9ac654e287dac0d9871f82e218f2ca2371898080a72c74ed0833",
+        "collation_witnesses": [
+          "source-evidence/jin047-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-055-appraisal",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
@@ -382,13 +464,123 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin047-xuan-gan",
+      "subject_person_id": "15f_jtn_btr",
+      "object_person_id": "sov_jkg_f4r",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父幹，魏扶風太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p001",
+          "quote": "傅玄，字休奕，北地泥陽人也。祖燮，漢漢陽太守。父幹，魏扶風太守。玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短。郡上計吏再舉孝廉，太尉辟，皆不就。州舉秀才，除郎中，與東海繆施俱以時譽選入著作，撰集《魏書》。後參安東、衛軍軍事，轉溫令，再遷弘農太守，領典農校尉。所居稱職，數上書陳便宜，多所匡正。五等建，封鶉觚男。武帝為晉王，以玄為散騎常侍。及受禪，進爵為子，加附馬都尉。",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "通行本、四庫作幹，武英殿數位作韓，原圖待核。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-xie",
+      "subject_person_id": "15f_jtn_btr",
+      "object_person_id": "ba1_vod_xj4",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖燮，漢漢陽太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p001",
+          "quote": "傅玄，字休奕，北地泥陽人也。祖燮，漢漢陽太守。父幹，魏扶風太守。玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短。郡上計吏再舉孝廉，太尉辟，皆不就。州舉秀才，除郎中，與東海繆施俱以時譽選入著作，撰集《魏書》。後參安東、衛軍軍事，轉溫令，再遷弘農太守，領典農校尉。所居稱職，數上書陳便宜，多所匡正。五等建，封鶉觚男。武帝為晉王，以玄為散騎常侍。及受禪，進爵為子，加附馬都尉。",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖氏世次與官稱明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xian-xuan",
+      "subject_person_id": "2rh_opu_xtn",
+      "object_person_id": "15f_jtn_btr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "玄初作內篇成，子咸以示司空王沈"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p018",
+          "quote": "玄少時避難於河內，專心誦學，後雖顯貴，而著述不廢。撰論經國九流及三史故事，評斷得失，各為區例，名為《傅子》，為內、外、中篇，凡有四部、六錄，合百四十首，數十萬言，並文集百餘卷行於世。玄初作內篇成，子咸以示司空王沈。沈與玄書曰：「省足下所著書，言富理濟，經綸政體，存重儒教，足以塞楊、墨之流遁，齊孫、孟于往代。每開卷，未嘗不歎息也。『不見賈生，自以過之，乃今不及』，信矣！」",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p018:m0099",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p018:m0091"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "內篇初成，玄之子咸以示王沈；末段載清泉侯承嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "15f_jtn_btr": "傅玄〔鄉里所稱司隸校尉，延譽張載〕"
+    "15f_jtn_btr": "傅玄〔鄉里所稱司隸校尉，延譽張載〕",
+    "2rh_opu_xtn": "傅咸〔司隸〕",
+    "ba1_vod_xj4": "傅燮",
+    "sov_jkg_f4r": "傅幹"
   },
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-jinshu-047-fuxuan:kinship1-14",
+      "kind": "kinship",
+      "person_id": "15f_jtn_btr",
+      "source_quote": "祖燮，漢漢陽太守。父幹，魏扶風太守",
+      "reading": "武英殿數位正文作韓，四庫及通行作幹。殿本原圖待核。",
+      "note": "武英殿數位正文作韓，四庫及通行作幹。殿本原圖待核。",
+      "paragraph_id": "c-jinshu-047-fuxuan:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 31,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-047-fuxuan",
+      "source_id": "s-jinshu-047-fuxuan-ws2401898"
+    },
+    {
+      "id": "c-jinshu-047-fuxuan:textual_variant10-4",
+      "kind": "textual_variant",
+      "person_id": "15f_jtn_btr",
+      "source_quote": "耕夫務多種而耕不熟",
+      "reading": "通行本固定資料字元 U+E789，殿本數位正文作「暵」。底本字元與殿本讀法均保存。",
+      "note": "通行本固定資料字元 U+E789，殿本數位正文作「暵」。底本字元與殿本讀法均保存。",
+      "paragraph_id": "c-jinshu-047-fuxuan:p010",
+      "start_codepoint": 4,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-047-fuxuan",
+      "source_id": "s-jinshu-047-fuxuan-ws2401898"
+    },
     {
       "id": "c-jinshu-096-yanxian:textual_variant1-77",
       "kind": "textual_variant",
@@ -407,7 +599,86 @@
   "person_ids": [
     "15f_jtn_btr"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin047-xuan-gan",
+      "subject_person_id": "15f_jtn_btr",
+      "object_person_id": "sov_jkg_f4r",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父幹，魏扶風太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p001",
+          "quote": "傅玄，字休奕，北地泥陽人也。祖燮，漢漢陽太守。父幹，魏扶風太守。玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短。郡上計吏再舉孝廉，太尉辟，皆不就。州舉秀才，除郎中，與東海繆施俱以時譽選入著作，撰集《魏書》。後參安東、衛軍軍事，轉溫令，再遷弘農太守，領典農校尉。所居稱職，數上書陳便宜，多所匡正。五等建，封鶉觚男。武帝為晉王，以玄為散騎常侍。及受禪，進爵為子，加附馬都尉。",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "通行本、四庫作幹，武英殿數位作韓，原圖待核。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-xie",
+      "subject_person_id": "15f_jtn_btr",
+      "object_person_id": "ba1_vod_xj4",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖燮，漢漢陽太守"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p001",
+          "quote": "傅玄，字休奕，北地泥陽人也。祖燮，漢漢陽太守。父幹，魏扶風太守。玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短。郡上計吏再舉孝廉，太尉辟，皆不就。州舉秀才，除郎中，與東海繆施俱以時譽選入著作，撰集《魏書》。後參安東、衛軍軍事，轉溫令，再遷弘農太守，領典農校尉。所居稱職，數上書陳便宜，多所匡正。五等建，封鶉觚男。武帝為晉王，以玄為散騎常侍。及受禪，進爵為子，加附馬都尉。",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖氏世次與官稱明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xian-xuan",
+      "subject_person_id": "2rh_opu_xtn",
+      "object_person_id": "15f_jtn_btr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "玄初作內篇成，子咸以示司空王沈"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuxuan",
+          "source_id": "s-jinshu-047-fuxuan-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuxuan:p018",
+          "quote": "玄少時避難於河內，專心誦學，後雖顯貴，而著述不廢。撰論經國九流及三史故事，評斷得失，各為區例，名為《傅子》，為內、外、中篇，凡有四部、六錄，合百四十首，數十萬言，並文集百餘卷行於世。玄初作內篇成，子咸以示司空王沈。沈與玄書曰：「省足下所著書，言富理濟，經綸政體，存重儒教，足以塞楊、墨之流遁，齊孫、孟于往代。每開卷，未嘗不歎息也。『不見賈生，自以過之，乃今不及』，信矣！」",
+          "subject_person_mention_id": "c-jinshu-047-fuxuan:p018:m0099",
+          "object_person_mention_id": "c-jinshu-047-fuxuan:p018:m0091"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "內篇初成，玄之子咸以示王沈；末段載清泉侯承嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

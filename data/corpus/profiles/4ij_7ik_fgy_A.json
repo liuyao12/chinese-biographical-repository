@@ -2365,6 +2365,51 @@
       "work_title": "晉書"
     },
     {
+      "number": 49,
+      "category": "",
+      "title": "晉書卷四十九·謝鯤",
+      "paragraph_id": "c-jinshu-049-xiekun:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "：「端委廟堂，使百僚準則，鯤不如亮。一丘一壑，自謂過之。」温嶠嘗謂鯤子尚曰：「尊大君豈惟識量淹遠，至於神鑒沈深，雖諸葛瑾之喩孫權不過也。」",
+      "paragraph_ids": [
+        "c-jinshu-049-xiekun:p004",
+        "c-jinshu-049-xiekun:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-049-xiekun:p004:m0073",
+        "c-jinshu-049-xiekun:p006:m0256"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-049-xiekun:p004:m0073": "c-jinshu-049-xiekun:p004",
+        "c-jinshu-049-xiekun:p006:m0256": "c-jinshu-049-xiekun:p006"
+      },
+      "mention_id": "c-jinshu-049-xiekun:p004:m0073",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-049-xiekun:p004:m0073",
+          "mention_ids": [
+            "c-jinshu-049-xiekun:p004:m0073"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-049-xiekun:p006:m0256",
+          "mention_ids": [
+            "c-jinshu-049-xiekun:p006:m0256"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-049",
+      "chapter_id": "c-jinshu-049-xiekun",
+      "source_id": "s-jinshu-049-xiekun-ws2199702",
+      "work_title": "晉書"
+    },
+    {
       "number": 73,
       "category": "",
       "title": "晉書卷七十三·庾翼",
@@ -3138,6 +3183,32 @@
         "raw_file_sha256": "bd8c83b4af6103dd70fc16a72fd25d06aac33d8b06a37d93aa6ddeb8dfb10ac0",
         "collation_witnesses": [
           "source-evidence/jin036-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-049-xiekun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-049",
+      "source_id": "s-jinshu-049-xiekun-ws2199702",
+      "source": {
+        "title": "晉書卷四十九·謝鯤",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199702",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2199702",
+        "revision_id": 2199702,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十九·謝鯤",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin080-wang-xizhi/external/ruan-ws2199702.wikitext",
+        "raw_file_sha256": "41b584495b4ef0ae3f8439289c1c2856b188f2b26668e3ecd51aa80032d04572",
+        "collation_witnesses": [
+          "source-evidence/jin049-roll/volume-reading.json"
         ]
       }
     },
@@ -4402,6 +4473,32 @@
   ],
   "relations": [
     {
+      "id": "a-jin049-shang-kun",
+      "subject_person_id": "4ij_7ik_fgy_A",
+      "object_person_id": "4ij_7ik_fgy",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "温嶠嘗謂鯤子尚曰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-049",
+          "chapter_id": "c-jinshu-049-xiekun",
+          "source_id": "s-jinshu-049-xiekun-ws2199702",
+          "paragraph_id": "c-jinshu-049-xiekun:p004",
+          "quote": "嘗使至都，明帝在東宮見之，甚相親重。問曰：「論者以君方庾亮，自謂何如？」答曰：「端委廟堂，使百僚準則，鯤不如亮。一丘一壑，自謂過之。」温嶠嘗謂鯤子尚曰：「尊大君豈惟識量淹遠，至於神鑒沈深，雖諸葛瑾之喩孫權不過也。」",
+          "subject_person_mention_id": "c-jinshu-049-xiekun:p004:m0073",
+          "object_person_mention_id": "c-jinshu-049-xiekun:p004:m0071"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "温嶠對謝尚說尊大君，所指謝鯤。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jinshu079-xie-002",
       "subject_person_id": "aa6_83c_juy_B",
       "predicate": "agnatic_cousin",
@@ -5146,6 +5243,32 @@
     "4ij_7ik_fgy_A"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin049-shang-kun",
+      "subject_person_id": "4ij_7ik_fgy_A",
+      "object_person_id": "4ij_7ik_fgy",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "温嶠嘗謂鯤子尚曰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-049",
+          "chapter_id": "c-jinshu-049-xiekun",
+          "source_id": "s-jinshu-049-xiekun-ws2199702",
+          "paragraph_id": "c-jinshu-049-xiekun:p004",
+          "quote": "嘗使至都，明帝在東宮見之，甚相親重。問曰：「論者以君方庾亮，自謂何如？」答曰：「端委廟堂，使百僚準則，鯤不如亮。一丘一壑，自謂過之。」温嶠嘗謂鯤子尚曰：「尊大君豈惟識量淹遠，至於神鑒沈深，雖諸葛瑾之喩孫權不過也。」",
+          "subject_person_mention_id": "c-jinshu-049-xiekun:p004:m0073",
+          "object_person_mention_id": "c-jinshu-049-xiekun:p004:m0071"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "温嶠對謝尚說尊大君，所指謝鯤。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jinshu079-xie-002",
       "subject_person_id": "aa6_83c_juy_B",
