@@ -6,11 +6,76 @@
   "identity_note": "傅宣，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "傅宣"
+    "傅宣",
+    "宣"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 47,
+      "category": "",
+      "title": "晉書卷四十七·傅祗",
+      "paragraph_id": "c-jinshu-047-fuzhi:p005",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "中書，復議處祗罪，會赦得原。後以禪文草本非祗所撰，於是詔復光祿大夫。子宣，尚弘農公主。",
+      "paragraph_ids": [
+        "c-jinshu-047-fuzhi:p005",
+        "c-jinshu-047-fuzhi:p007",
+        "c-jinshu-047-fuzhi:p008"
+      ],
+      "mention_ids": [
+        "c-jinshu-047-fuzhi:p005:m0136",
+        "c-jinshu-047-fuzhi:p007:m0066",
+        "c-jinshu-047-fuzhi:p007:m0133",
+        "c-jinshu-047-fuzhi:p008:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-047-fuzhi:p005:m0136": "c-jinshu-047-fuzhi:p005",
+        "c-jinshu-047-fuzhi:p007:m0066": "c-jinshu-047-fuzhi:p007",
+        "c-jinshu-047-fuzhi:p007:m0133": "c-jinshu-047-fuzhi:p007",
+        "c-jinshu-047-fuzhi:p008:m0000": "c-jinshu-047-fuzhi:p008"
+      },
+      "mention_id": "c-jinshu-047-fuzhi:p005:m0136",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p005:m0136",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p005:m0136"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p007:m0066",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p007:m0066"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p007:m0133",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p007:m0133"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p008:m0000",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p008:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898",
+      "work_title": "晉書"
+    },
     {
       "number": 61,
       "category": "",
@@ -85,6 +150,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898",
+      "source": {
+        "title": "晉書卷四十七·傅祗",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "revision_id": 2401898,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十七·傅祗",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin047-roll/received-ws2401898.wikitext",
+        "raw_file_sha256": "993940783c7b9ac654e287dac0d9871f82e218f2ca2371898080a72c74ed0833",
+        "collation_witnesses": [
+          "source-evidence/jin047-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-061-gouxi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-061",
@@ -137,16 +228,193 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin047-xuan-princess",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "4l8_kjp_kb9",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "子宣，尚弘農公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p005",
+          "quote": "倫篡，又為右光祿、開府，加侍中。惠帝還宮，祗以經受偽職請退，不許。初，倫之篡也，孫秀與義陽王威等十餘人預撰儀式禪文。及倫敗，齊王冏收侍中劉逵、常侍騶捷、杜育、黃門郎陸機、右丞周導、王尊等付廷尉。以禪文出中書，復議處祗罪，會赦得原。後以禪文草本非祗所撰，於是詔復光祿大夫。子宣，尚弘農公主。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p005:m0136",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p005:m0139"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱弘農公主，未具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-zhi",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅祗力疾敕厲二子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-chang-xuan",
+      "subject_person_id": "258_ae3_26e",
+      "object_person_id": "pm8_i2p_dnv",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "宣弟暢行河陰令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0094",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅暢是宣弟，行河陰令以等傅宣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "258_ae3_26e": "傅暢",
+    "4l8_kjp_kb9": "弘農公主〔傅宣妻〕",
+    "6x2_7cd_tw2": "傅祗",
     "pm8_i2p_dnv": "傅宣"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-047-fuzhi:identity8-93",
+      "kind": "identity",
+      "person_id": "pm8_i2p_dnv",
+      "source_quote": "懷帝即位，轉吏部郎，又為御史中丞",
+      "reading": "卷六十二劉輿傳所劾出於御史中丞傅宣，同名同職；卷四十五東海王右長史先留獨立。",
+      "note": "卷六十二劉輿傳所劾出於御史中丞傅宣，同名同職；卷四十五東海王右長史先留獨立。",
+      "paragraph_id": "c-jinshu-047-fuzhi:p008",
+      "start_codepoint": 93,
+      "end_codepoint": 109,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898"
+    }
+  ],
   "person_ids": [
     "pm8_i2p_dnv"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin047-xuan-princess",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "4l8_kjp_kb9",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "子宣，尚弘農公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p005",
+          "quote": "倫篡，又為右光祿、開府，加侍中。惠帝還宮，祗以經受偽職請退，不許。初，倫之篡也，孫秀與義陽王威等十餘人預撰儀式禪文。及倫敗，齊王冏收侍中劉逵、常侍騶捷、杜育、黃門郎陸機、右丞周導、王尊等付廷尉。以禪文出中書，復議處祗罪，會赦得原。後以禪文草本非祗所撰，於是詔復光祿大夫。子宣，尚弘農公主。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p005:m0136",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p005:m0139"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱弘農公主，未具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-zhi",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅祗力疾敕厲二子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-chang-xuan",
+      "subject_person_id": "258_ae3_26e",
+      "object_person_id": "pm8_i2p_dnv",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "宣弟暢行河陰令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0094",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅暢是宣弟，行河陰令以等傅宣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

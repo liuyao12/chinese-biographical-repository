@@ -129,6 +129,15 @@ def source_paragraphs(lines, layout=None):
             [line.replace('{{校|司|嗣}}', '司') for line in lines],
             'jinshu064_received_text',
         )
+    if layout == 'jinshu049_received_text':
+        return [received_text(received_text(line.removeprefix(':').strip(' 　')))
+                for line in lines]
+    if layout == 'jinshu051_received_text':
+        return [
+            received_text(line.replace('{{校|司|嗣}}', '司').replace('{{quote|', ''))
+            .replace('。」}}', '。」').replace('。}}其後', '。其後').replace('！}}而竟', '！而竟')
+            for line in lines
+        ]
     if layout == 'jinshu056_received_text':
         return [received_text(line.removeprefix('{{quote|').removesuffix('}}').strip(' 　'))
                 for line in lines]

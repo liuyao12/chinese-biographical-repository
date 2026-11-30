@@ -137,6 +137,61 @@
       "work_title": "三國志"
     },
     {
+      "number": 51,
+      "category": "",
+      "title": "晉書卷五十一·皇甫謐",
+      "paragraph_id": "c-jinshu-051-huangfu-mi:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "皇甫謐，字士安，幼名靜，安定朝那人，漢太尉嵩之曾孫也。出司叔父，徙居新安。年二十，不好學，遊蕩無度，或以為癡。嘗得瓜果，輒進所司叔母任氏。任氏曰：「《孝經》云：『三牲之養，猶為不孝。』汝今年餘二十，目不存教",
+      "paragraph_ids": [
+        "c-jinshu-051-huangfu-mi:p001",
+        "c-jinshu-051-huangfu-mi:p013",
+        "c-jinshu-051-huangfu-mi:p016"
+      ],
+      "mention_ids": [
+        "c-jinshu-051-huangfu-mi:p001:m0000",
+        "c-jinshu-051-huangfu-mi:p013:m0594",
+        "c-jinshu-051-huangfu-mi:p016:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-051-huangfu-mi:p001:m0000": "c-jinshu-051-huangfu-mi:p001",
+        "c-jinshu-051-huangfu-mi:p013:m0594": "c-jinshu-051-huangfu-mi:p013",
+        "c-jinshu-051-huangfu-mi:p016:m0011": "c-jinshu-051-huangfu-mi:p016"
+      },
+      "mention_id": "c-jinshu-051-huangfu-mi:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-051-huangfu-mi:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-051-huangfu-mi:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-051-huangfu-mi:p013:m0594",
+          "mention_ids": [
+            "c-jinshu-051-huangfu-mi:p013:m0594"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-051-huangfu-mi:p016:m0011",
+          "mention_ids": [
+            "c-jinshu-051-huangfu-mi:p016:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-051",
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591",
+      "work_title": "晉書"
+    },
+    {
       "number": 62,
       "category": "",
       "title": "荀韓鍾陳列傳第五十二",
@@ -414,6 +469,32 @@
           "partial_file": false
         },
         "numbering_note": "通行卷六十二、列傳第五十二；此固定WYG數位見證題卷九十二，檔名KR2a0009_092.txt，兩者分存，不改原檔。"
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-051",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591",
+      "source": {
+        "title": "晉書卷五十一·皇甫謐",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=7904591",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=7904591",
+        "revision_id": 7904591,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷五十一·皇甫謐",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/song092-wangxinzhi/external/ws7904591.wikitext",
+        "raw_file_sha256": "653a7d6f80a35aa08842f52a230663b6ba5ede52b8df668f06133bac6360b420",
+        "collation_witnesses": [
+          "source-evidence/jin051-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -4377,7 +4458,34 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin051-mi-song",
+      "subject_person_id": "bf3_a71_80b",
+      "object_person_id": "ztq_qeu_ep8",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "漢太尉嵩之曾孫也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-051",
+          "chapter_id": "c-jinshu-051-huangfu-mi",
+          "source_id": "s-jinshu-051-huangfu-mi-ws7904591",
+          "paragraph_id": "c-jinshu-051-huangfu-mi:p001",
+          "quote": "皇甫謐，字士安，幼名靜，安定朝那人，漢太尉嵩之曾孫也。出司叔父，徙居新安。年二十，不好學，遊蕩無度，或以為癡。嘗得瓜果，輒進所司叔母任氏。任氏曰：「《孝經》云：『三牲之養，猶為不孝。』汝今年餘二十，目不存教，心不入道，無以慰我。」因歎曰：「昔孟母三徙以成仁，曾父烹豕以存教，豈我居不卜鄰，教有所闕，何爾魯鈍之甚也！修身篤學，自汝得之，于我何有！」因對之流涕。謐乃感激，就鄉人席坦受書，勤力不怠。居貧，躬自稼穡，帶經而農，遂博綜典籍百家之言。沈靜寡欲，始有高尚之志，以著述為務，自號玄晏先生。著《禮樂》、《聖真》之論。後得風痹疾，猶手不輟卷。",
+          "subject_person_mention_id": "c-jinshu-051-huangfu-mi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-051-huangfu-mi:p001:m0021"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明稱曾孫，未補中間父祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
     "8er_b8z_4sn": "皇甫商〔穎書所斥者〕",
     "9w6_xk6_u69": "皇甫希之",
@@ -4390,10 +4498,95 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-051-huangfu-mi:textual_variant1-27",
+      "kind": "textual_variant",
+      "person_id": "bf3_a71_80b",
+      "source_quote": "出司叔父，徙居新安",
+      "reading": "通行固定原字司、校嗣，殿本數位及四庫作後。所後叔父未具名。",
+      "note": "通行固定原字司、校嗣，殿本數位及四庫作後。所後叔父未具名。",
+      "paragraph_id": "c-jinshu-051-huangfu-mi:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591"
+    },
+    {
+      "id": "c-jinshu-051-huangfu-mi:source_review2-56",
+      "kind": "source_review",
+      "person_id": "bf3_a71_80b",
+      "source_quote": "作《玄守論》以答之",
+      "reading": "卷內自我申明出處，保留原論起首和引文。",
+      "note": "卷內自我申明出處，保留原論起首和引文。",
+      "paragraph_id": "c-jinshu-051-huangfu-mi:p002",
+      "start_codepoint": 56,
+      "end_codepoint": 65,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591"
+    },
+    {
+      "id": "c-jinshu-051-huangfu-mi:source_review7-33",
+      "kind": "source_review",
+      "person_id": "bf3_a71_80b",
+      "source_quote": "謐為《釋勸論》以通志焉",
+      "reading": "相國晉王辟與五等事見其論，按底本引文。",
+      "note": "相國晉王辟與五等事見其論，按底本引文。",
+      "paragraph_id": "c-jinshu-051-huangfu-mi:p007",
+      "start_codepoint": 33,
+      "end_codepoint": 44,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591"
+    },
+    {
+      "id": "c-jinshu-051-huangfu-mi:chronology16-30",
+      "kind": "chronology",
+      "person_id": "bf3_a71_80b",
+      "source_quote": "其以謐為太子中庶子",
+      "reading": "正文咸甯初下詔，後記固辭及議郎、著作郎之徵。",
+      "note": "正文咸甯初下詔，後記固辭及議郎、著作郎之徵。",
+      "paragraph_id": "c-jinshu-051-huangfu-mi:p016",
+      "start_codepoint": 30,
+      "end_codepoint": 39,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-051-huangfu-mi",
+      "source_id": "s-jinshu-051-huangfu-mi-ws7904591"
+    }
+  ],
   "person_ids": [
     "bf3_a71_80b"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin051-mi-song",
+      "subject_person_id": "bf3_a71_80b",
+      "object_person_id": "ztq_qeu_ep8",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "漢太尉嵩之曾孫也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-051",
+          "chapter_id": "c-jinshu-051-huangfu-mi",
+          "source_id": "s-jinshu-051-huangfu-mi-ws7904591",
+          "paragraph_id": "c-jinshu-051-huangfu-mi:p001",
+          "quote": "皇甫謐，字士安，幼名靜，安定朝那人，漢太尉嵩之曾孫也。出司叔父，徙居新安。年二十，不好學，遊蕩無度，或以為癡。嘗得瓜果，輒進所司叔母任氏。任氏曰：「《孝經》云：『三牲之養，猶為不孝。』汝今年餘二十，目不存教，心不入道，無以慰我。」因歎曰：「昔孟母三徙以成仁，曾父烹豕以存教，豈我居不卜鄰，教有所闕，何爾魯鈍之甚也！修身篤學，自汝得之，于我何有！」因對之流涕。謐乃感激，就鄉人席坦受書，勤力不怠。居貧，躬自稼穡，帶經而農，遂博綜典籍百家之言。沈靜寡欲，始有高尚之志，以著述為務，自號玄晏先生。著《禮樂》、《聖真》之論。後得風痹疾，猶手不輟卷。",
+          "subject_person_mention_id": "c-jinshu-051-huangfu-mi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-051-huangfu-mi:p001:m0021"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明稱曾孫，未補中間父祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

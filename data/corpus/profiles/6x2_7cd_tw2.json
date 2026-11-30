@@ -263,6 +263,61 @@
       "work_title": "晉書"
     },
     {
+      "number": 47,
+      "category": "",
+      "title": "晉書卷四十七·傅祗",
+      "paragraph_id": "c-jinshu-047-fuzhi:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "祗字子莊。父嘏，魏太常。祗性至孝，早知名，以才識明練稱。武帝始建東宮，起家太子舍人，累遷散騎黃門郎，賜爵關內侯，食邑三百戶。母憂去職。及葬母，詔給太常五等吉凶導從。其後諸卿夫人葬給導從，自此始也。服終，",
+      "paragraph_ids": [
+        "c-jinshu-047-fuzhi:p001",
+        "c-jinshu-047-fuzhi:p005",
+        "c-jinshu-047-fuzhi:p007"
+      ],
+      "mention_ids": [
+        "c-jinshu-047-fuzhi:p001:m0000",
+        "c-jinshu-047-fuzhi:p005:m0107",
+        "c-jinshu-047-fuzhi:p007:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-047-fuzhi:p001:m0000": "c-jinshu-047-fuzhi:p001",
+        "c-jinshu-047-fuzhi:p005:m0107": "c-jinshu-047-fuzhi:p005",
+        "c-jinshu-047-fuzhi:p007:m0041": "c-jinshu-047-fuzhi:p007"
+      },
+      "mention_id": "c-jinshu-047-fuzhi:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p005:m0107",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p005:m0107"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-047-fuzhi:p007:m0041",
+          "mention_ids": [
+            "c-jinshu-047-fuzhi:p007:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898",
+      "work_title": "晉書"
+    },
+    {
       "number": 48,
       "category": "",
       "title": "傅弘之父系原句",
@@ -619,6 +674,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-047",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898",
+      "source": {
+        "title": "晉書卷四十七·傅祗",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2401898",
+        "revision_id": 2401898,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十七·傅祗",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin047-roll/received-ws2401898.wikitext",
+        "raw_file_sha256": "993940783c7b9ac654e287dac0d9871f82e218f2ca2371898080a72c74ed0833",
+        "collation_witnesses": [
+          "source-evidence/jin047-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
@@ -848,6 +929,84 @@
   ],
   "relations": [
     {
+      "id": "a-jin047-zhi-gu",
+      "subject_person_id": "6x2_7cd_tw2",
+      "object_person_id": "653_8ef_1fd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父嘏，魏太常"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p001",
+          "quote": "祗字子莊。父嘏，魏太常。祗性至孝，早知名，以才識明練稱。武帝始建東宮，起家太子舍人，累遷散騎黃門郎，賜爵關內侯，食邑三百戶。母憂去職。及葬母，詔給太常五等吉凶導從。其後諸卿夫人葬給導從，自此始也。服終，為滎陽太守。自魏黃初大水之後，河濟泛溢，鄧艾嘗著《濟河論》，開石門而通之，至是復浸壞。祗乃造沈萊堰，至今兗、豫無水患，百姓為立碑頌焉。尋表兼廷尉，遷常侍、左軍將軍。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏太常傅嘏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-zhi",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅祗力疾敕厲二子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-chang-zhi",
+      "subject_person_id": "258_ae3_26e",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0094",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《宋書》弘之傳世次及傅暢祕書丞可互證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-jin060-fu-cousins",
       "subject_person_id": "6x2_7cd_tw2",
       "object_person_id": "2rh_opu_xtn",
@@ -875,15 +1034,112 @@
     }
   ],
   "related_people": {
+    "258_ae3_26e": "傅暢",
     "2rh_opu_xtn": "傅咸〔司隸〕",
-    "6x2_7cd_tw2": "傅祗"
+    "653_8ef_1fd": "傅嘏",
+    "6x2_7cd_tw2": "傅祗",
+    "pm8_i2p_dnv": "傅宣"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-047-fuzhi:source_review7-34",
+      "kind": "source_review",
+      "person_id": "6x2_7cd_tw2",
+      "source_quote": "遂共建行台，推祗為盟主",
+      "reading": "本傳傅祗盟津行臺；懷帝紀荀籓另移檄奉琅邪王為盟主。",
+      "note": "本傳傅祗盟津行臺；懷帝紀荀籓另移檄奉琅邪王為盟主。",
+      "paragraph_id": "c-jinshu-047-fuzhi:p007",
+      "start_codepoint": 34,
+      "end_codepoint": 45,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-047-fuzhi",
+      "source_id": "s-jinshu-047-fuzhi-ws2401898"
+    }
+  ],
   "person_ids": [
     "6x2_7cd_tw2"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jin047-zhi-gu",
+      "subject_person_id": "6x2_7cd_tw2",
+      "object_person_id": "653_8ef_1fd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父嘏，魏太常"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p001",
+          "quote": "祗字子莊。父嘏，魏太常。祗性至孝，早知名，以才識明練稱。武帝始建東宮，起家太子舍人，累遷散騎黃門郎，賜爵關內侯，食邑三百戶。母憂去職。及葬母，詔給太常五等吉凶導從。其後諸卿夫人葬給導從，自此始也。服終，為滎陽太守。自魏黃初大水之後，河濟泛溢，鄧艾嘗著《濟河論》，開石門而通之，至是復浸壞。祗乃造沈萊堰，至今兗、豫無水患，百姓為立碑頌焉。尋表兼廷尉，遷常侍、左軍將軍。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p001:m0000",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "魏太常傅嘏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-xuan-zhi",
+      "subject_person_id": "pm8_i2p_dnv",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0066",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傅祗力疾敕厲二子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin047-chang-zhi",
+      "subject_person_id": "258_ae3_26e",
+      "object_person_id": "6x2_7cd_tw2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其二子宣、暢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-047",
+          "chapter_id": "c-jinshu-047-fuzhi",
+          "source_id": "s-jinshu-047-fuzhi-ws2401898",
+          "paragraph_id": "c-jinshu-047-fuzhi:p007",
+          "quote": "大將軍苟晞表請遷都，使祗出詣河陰，修理舟楫，為水行之備。及洛陽陷沒，遂共建行台，推祗為盟主，以司徒、持節、大都督諸軍事傳檄四方。遣子宣將公主與尚書令和郁赴告方伯征義兵，祗自屯盟津小城，宣弟暢行河陰令，以待宣。祗以暴疾薨，時年六十九。祗自以義誠不終，力疾手筆敕厲其二子宣、暢，辭旨深切，覽者莫不感激慷慨。祗著文章駁論十餘萬言。",
+          "subject_person_mention_id": "c-jinshu-047-fuzhi:p007:m0094",
+          "object_person_mention_id": "c-jinshu-047-fuzhi:p007:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《宋書》弘之傳世次及傅暢祕書丞可互證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-jin060-fu-cousins",
       "subject_person_id": "6x2_7cd_tw2",
