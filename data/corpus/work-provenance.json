@@ -588,6 +588,36 @@
       "locator": "各分葉及外影雜湊詳columns-and-editions.json。",
       "access_scope": "自讀公開分葉圖像。未檢原石實物或原磚。",
       "human_reviewed": false
+    },
+    "r-inscription-guyuan-m3-brick": {
+      "title": "戴雙受墓磚",
+      "url": "https://www.nxkg.org.cn/xueshuyanjiu/885.html",
+      "access_scope": "發掘者網刊文字；去排版行隔與標點，簡體轉繁體，保留槃、雙。",
+      "human_reviewed": false
+    },
+    "r-inscription-guyuan-m3-cover": {
+      "title": "戴□福母塚蓋磚",
+      "url": "https://www.nxkg.org.cn/xueshuyanjiu/885.html",
+      "access_scope": "兩處方框依網刊，合讀重排版段以移除插入圖注；簡體轉繁體。蓋磚與誌磚分錄。",
+      "human_reviewed": false
+    },
+    "r-inscription-xianshu-m5-deed": {
+      "title": "羅道訓買地券",
+      "url": "https://www.dpm.org.cn/Uploads/File/2022/09/21/u632a7a5dee86a.pdf#page=2",
+      "access_scope": "依淡雅所列全券轉繁體，去現代標點、行隔及括補「時」，原磚未核。",
+      "human_reviewed": false
+    },
+    "r-inscription-dengcun-shangguan": {
+      "title": "上官氏墓誌",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=12727875",
+      "access_scope": "維基文庫固定版貢獻者錄文，保留字形、標點及篇內分段；展開原紀年與副題模板，去介面標籤。所收為誌身。",
+      "human_reviewed": false
+    },
+    "r-inscription-liangjiazhuang-coffin": {
+      "title": "李靜訓石棺題刻",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=2529&c=View&m=home",
+      "access_scope": "據西安碑林博物館藏品說明所錄四字，開字轉繁體；此為棺上刻字。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -964,6 +994,51 @@
       ],
       "qualification": "館藏表所列原物。今以其分葉轉影校讀，照片取得日不作刻製日。",
       "image_verified": true
+    },
+    "ed-inscription-guyuan-m3-brick": {
+      "id": "ed-inscription-guyuan-m3-brick",
+      "work_id": "w-inscription-guyuan-m3-brick",
+      "title": "戴雙受墓磚",
+      "extent": "complete",
+      "reference_ids": [
+        "r-inscription-guyuan-m3-brick"
+      ]
+    },
+    "ed-inscription-guyuan-m3-cover": {
+      "id": "ed-inscription-guyuan-m3-cover",
+      "work_id": "w-inscription-guyuan-m3-cover",
+      "title": "戴□福母塚蓋磚",
+      "extent": "complete",
+      "reference_ids": [
+        "r-inscription-guyuan-m3-cover"
+      ]
+    },
+    "ed-inscription-xianshu-m5-deed": {
+      "id": "ed-inscription-xianshu-m5-deed",
+      "work_id": "w-inscription-xianshu-m5-deed",
+      "title": "羅道訓買地券",
+      "extent": "complete",
+      "reference_ids": [
+        "r-inscription-xianshu-m5-deed"
+      ]
+    },
+    "ed-inscription-dengcun-shangguan": {
+      "id": "ed-inscription-dengcun-shangguan",
+      "work_id": "w-inscription-dengcun-shangguan",
+      "title": "上官氏墓誌",
+      "extent": "complete",
+      "reference_ids": [
+        "r-inscription-dengcun-shangguan"
+      ]
+    },
+    "ed-inscription-liangjiazhuang-coffin": {
+      "id": "ed-inscription-liangjiazhuang-coffin",
+      "work_id": "w-inscription-liangjiazhuang-coffin",
+      "title": "李靜訓石棺題刻",
+      "extent": "complete",
+      "reference_ids": [
+        "r-inscription-liangjiazhuang-coffin"
+      ]
     }
   },
   "works": {
@@ -204550,6 +204625,161 @@
         ]
       },
       "human_reviewed": false
+    },
+    "w-inscription-guyuan-m3-brick": {
+      "work_id": "w-inscription-guyuan-m3-brick",
+      "title": "戴雙受墓磚",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "place_as_reported": "M3:1 誌磚，圖一四",
+            "reference_ids": [
+              "r-inscription-guyuan-m3-brick"
+            ],
+            "qualification": "固原南郊北魏墓發掘簡報"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-inscription-guyuan-m3-cover": {
+      "work_id": "w-inscription-guyuan-m3-cover",
+      "title": "戴□福母塚蓋磚",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "place_as_reported": "M3:1 蓋磚，圖一四",
+            "reference_ids": [
+              "r-inscription-guyuan-m3-cover"
+            ],
+            "qualification": "固原南郊北魏墓發掘簡報"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-inscription-xianshu-m5-deed": {
+      "work_id": "w-inscription-xianshu-m5-deed",
+      "title": "羅道訓買地券",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "place_as_reported": "M5 墓道封門前",
+            "reference_ids": [
+              "r-inscription-xianshu-m5-deed"
+            ],
+            "qualification": "南京淳化咸墅南朝羅氏家族墓地發掘簡報"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-inscription-dengcun-shangguan": {
+      "work_id": "w-inscription-dengcun-shangguan",
+      "title": "上官氏墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "place_as_reported": "甬道出土誌石",
+            "reference_ids": [
+              "r-inscription-dengcun-shangguan"
+            ],
+            "qualification": "唐昭容上官氏墓考古發掘報告"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-inscription-liangjiazhuang-coffin": {
+      "work_id": "w-inscription-liangjiazhuang-coffin",
+      "title": "李靜訓石棺題刻",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "place_as_reported": "西安梁家莊，石棺背面中間瓦脊",
+            "reference_ids": [
+              "r-inscription-liangjiazhuang-coffin"
+            ],
+            "qualification": "西安西郊隋李靜訓墓發掘簡報"
+          }
+        ]
+      },
+      "human_reviewed": false
     }
   },
   "text_bases": {
@@ -219505,6 +219735,61 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "數位來源的修訂號另存於正文 source；不能作成書或古本年代。"
+    },
+    "s-inscription-guyuan-m3-brick": {
+      "source_id": "s-inscription-guyuan-m3-brick",
+      "work_id": "w-inscription-guyuan-m3-brick",
+      "status": "documented",
+      "edition_id": "ed-inscription-guyuan-m3-brick",
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-inscription-guyuan-m3-brick"
+      ],
+      "note": "發掘者網刊文字；去排版行隔與標點，簡體轉繁體，保留槃、雙。"
+    },
+    "s-inscription-guyuan-m3-cover": {
+      "source_id": "s-inscription-guyuan-m3-cover",
+      "work_id": "w-inscription-guyuan-m3-cover",
+      "status": "documented",
+      "edition_id": "ed-inscription-guyuan-m3-cover",
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-inscription-guyuan-m3-cover"
+      ],
+      "note": "兩處方框依網刊，合讀重排版段以移除插入圖注；簡體轉繁體。蓋磚與誌磚分錄。"
+    },
+    "s-inscription-xianshu-m5-deed": {
+      "source_id": "s-inscription-xianshu-m5-deed",
+      "work_id": "w-inscription-xianshu-m5-deed",
+      "status": "documented",
+      "edition_id": "ed-inscription-xianshu-m5-deed",
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-inscription-xianshu-m5-deed"
+      ],
+      "note": "依淡雅所列全券轉繁體，去現代標點、行隔及括補「時」，原磚未核。"
+    },
+    "s-inscription-dengcun-shangguan": {
+      "source_id": "s-inscription-dengcun-shangguan",
+      "work_id": "w-inscription-dengcun-shangguan",
+      "status": "documented",
+      "edition_id": "ed-inscription-dengcun-shangguan",
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-inscription-dengcun-shangguan"
+      ],
+      "note": "維基文庫固定版貢獻者錄文，保留字形、標點及篇內分段；展開原紀年與副題模板，去介面標籤。所收為誌身。"
+    },
+    "s-inscription-liangjiazhuang-coffin": {
+      "source_id": "s-inscription-liangjiazhuang-coffin",
+      "work_id": "w-inscription-liangjiazhuang-coffin",
+      "status": "documented",
+      "edition_id": "ed-inscription-liangjiazhuang-coffin",
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-inscription-liangjiazhuang-coffin"
+      ],
+      "note": "據西安碑林博物館藏品說明所錄四字，開字轉繁體；此為棺上刻字。"
     }
   }
 }

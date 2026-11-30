@@ -156,6 +156,12 @@ def run(check=False, root=None):
     # Include working book links in the first HTTP response, using the same
     # manifest, discovery groups and translations as the published reader.
     site = ROOT if root is None else Path(root)
+    if (site / 'source-evidence/excavated-inscriptions/inventory.json').exists():
+        try:
+            from .excavation_inventory import inventory_page
+        except ImportError:
+            from excavation_inventory import inventory_page
+        generated[site / 'inscriptions.html'] = inventory_page(site)
     home = site / 'index.html'
     if home.exists():
         import subprocess
