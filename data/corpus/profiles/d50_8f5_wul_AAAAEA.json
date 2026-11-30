@@ -170,6 +170,41 @@
       "chapter_id": "c-liangshu-033-zhangshuai-forebears",
       "source_id": "s-liangshu-033-zhangshuai-forebears-ws1514481",
       "work_title": "梁書"
+    },
+    {
+      "number": 33,
+      "category": "",
+      "title": "梁書卷三十三·張率",
+      "paragraph_id": "c-liangshu-033-zhangshuai-roll:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "張率字士簡，吳郡吳人。祖永，宋右光祿大夫。父瑰，齊世顯貴，歸老鄉邑，天監初，授右光祿，加給事中。",
+      "paragraph_ids": [
+        "c-liangshu-033-zhangshuai-roll:p001"
+      ],
+      "mention_ids": [
+        "c-liangshu-033-zhangshuai-roll:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-033-zhangshuai-roll:p001:m0022": "c-liangshu-033-zhangshuai-roll:p001"
+      },
+      "mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0022",
+          "mention_ids": [
+            "c-liangshu-033-zhangshuai-roll:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-033",
+      "chapter_id": "c-liangshu-033-zhangshuai-roll",
+      "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481",
+      "work_title": "梁書"
     }
   ],
   "table_occurrences": [],
@@ -199,6 +234,33 @@
           "character_conversion": {},
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-liangshu-033-zhangshuai-roll",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-033",
+      "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481",
+      "source": {
+        "title": "梁書卷三十三·張率",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514481",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1514481",
+        "revision_id": 1514481,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "梁書卷三十三·張率",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wangzhi-family/external/liang033-ws1514481.wikitext",
+        "raw_file_sha256": "a9b1993fd0027d649219782c71e5bcb1c74e2b8049d907308b609b089543eb0b",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/liangshu033-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -305,6 +367,32 @@
       "model": null
     },
     {
+      "id": "a-liang033-shuai-gui",
+      "subject_person_id": "d50_8f5_wul_AAAAEAA",
+      "object_person_id": "d50_8f5_wul_AAAAEA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父瑰，齊世顯貴"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-033",
+          "chapter_id": "c-liangshu-033-zhangshuai-roll",
+          "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481",
+          "paragraph_id": "c-liangshu-033-zhangshuai-roll:p001",
+          "quote": "張率字士簡，吳郡吳人。祖永，宋右光祿大夫。父瑰，齊世顯貴，歸老鄉邑，天監初，授右光祿，加給事中。",
+          "subject_person_mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0000",
+          "object_person_mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名通行作瑰，四庫作瓌。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nan023-wangxi-gui-father",
       "subject_person_id": "d50_8f5_wul_AAAAEA",
       "object_person_id": "d50_8f5_wul_AAAAE",
@@ -358,6 +446,20 @@
   ],
   "source_reading_cases": [
     {
+      "id": "c-liangshu-033-zhangshuai-roll:textual_variant1-21",
+      "kind": "textual_variant",
+      "person_id": "d50_8f5_wul_AAAAEA",
+      "source_quote": "父瑰，齊世顯貴",
+      "reading": "四庫作瓌，親屬行次同。",
+      "note": "四庫作瓌，親屬行次同。",
+      "paragraph_id": "c-liangshu-033-zhangshuai-roll:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 28,
+      "human_reviewed": false,
+      "chapter_id": "c-liangshu-033-zhangshuai-roll",
+      "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481"
+    },
+    {
       "id": "c-nanqishu-032-zhangshu:paternal_collateral1-0",
       "kind": "paternal_collateral",
       "person_id": "d50_8f5_wul_AAAAEA",
@@ -407,6 +509,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-liang033-shuai-gui",
+      "subject_person_id": "d50_8f5_wul_AAAAEAA",
+      "object_person_id": "d50_8f5_wul_AAAAEA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父瑰，齊世顯貴"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-033",
+          "chapter_id": "c-liangshu-033-zhangshuai-roll",
+          "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481",
+          "paragraph_id": "c-liangshu-033-zhangshuai-roll:p001",
+          "quote": "張率字士簡，吳郡吳人。祖永，宋右光祿大夫。父瑰，齊世顯貴，歸老鄉邑，天監初，授右光祿，加給事中。",
+          "subject_person_mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0000",
+          "object_person_mention_id": "c-liangshu-033-zhangshuai-roll:p001:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名通行作瑰，四庫作瓌。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-nan023-wangxi-gui-father",

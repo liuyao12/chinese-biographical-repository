@@ -259,6 +259,50 @@
       "work_title": "梁書"
     },
     {
+      "number": 21,
+      "category": "",
+      "title": "梁書卷二十一·柳偃",
+      "paragraph_id": "c-liangshu-021-liuyan-roll:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "少子偃，字彥遊。年十二引見。詔問讀何書，對曰《尚書》。又曰：「有何美句？」對曰：「德惟善政，政在養民。」衆咸異之。詔尚長城公主，拜駙馬都尉，都亭侯，太子舍人，洗馬，廬陵、鄱陽內史。大寶元年，卒。",
+      "paragraph_ids": [
+        "c-liangshu-021-liuyan-roll:p001"
+      ],
+      "mention_ids": [
+        "c-liangshu-021-liuyan-roll:p001:m0002",
+        "c-liangshu-021-liuyan-roll:p001:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-021-liuyan-roll:p001:m0002": "c-liangshu-021-liuyan-roll:p001",
+        "c-liangshu-021-liuyan-roll:p001:m0005": "c-liangshu-021-liuyan-roll:p001"
+      },
+      "mention_id": "c-liangshu-021-liuyan-roll:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-021-liuyan-roll:p001:m0002",
+          "mention_ids": [
+            "c-liangshu-021-liuyan-roll:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-liangshu-021-liuyan-roll:p001:m0005",
+          "mention_ids": [
+            "c-liangshu-021-liuyan-roll:p001:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-021",
+      "chapter_id": "c-liangshu-021-liuyan-roll",
+      "source_id": "s-liangshu-021-liuyan-roll-ws1544250",
+      "work_title": "梁書"
+    },
+    {
       "number": 38,
       "category": "",
       "title": "柳惲、柳偃、兩公主與柳盼的親屬",
@@ -424,6 +468,33 @@
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         },
         "section_locator": "柳偃卒年"
+      }
+    },
+    {
+      "chapter_id": "c-liangshu-021-liuyan-roll",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-021",
+      "source_id": "s-liangshu-021-liuyan-roll-ws1544250",
+      "source": {
+        "title": "梁書卷二十一·柳偃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1544250",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1544250",
+        "revision_id": 1544250,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "梁書卷二十一·柳偃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wangzhi-family/external/liang021-ws1544250.wikitext",
+        "raw_file_sha256": "d547d5b8e194f36e62b748cdfb6f18366378bb372ffb8d5b82e721ca2ccb3fab",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/liangshu021-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -628,6 +699,32 @@
       "model": null
     },
     {
+      "id": "a-liang021-yan-princess",
+      "subject_person_id": "5jc_z9b_i2n_AAAAAA",
+      "object_person_id": "fo7_f8v_rmf_I",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "詔尚長城公主，拜駙馬都尉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-021",
+          "chapter_id": "c-liangshu-021-liuyan-roll",
+          "source_id": "s-liangshu-021-liuyan-roll-ws1544250",
+          "paragraph_id": "c-liangshu-021-liuyan-roll:p001",
+          "quote": "少子偃，字彥遊。年十二引見。詔問讀何書，對曰《尚書》。又曰：「有何美句？」對曰：「德惟善政，政在養民。」衆咸異之。詔尚長城公主，拜駙馬都尉，都亭侯，太子舍人，洗馬，廬陵、鄱陽內史。大寶元年，卒。",
+          "subject_person_mention_id": "c-liangshu-021-liuyan-roll:p001:m0002",
+          "object_person_mention_id": "c-liangshu-021-liuyan-roll:p001:m0059"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "尚主明文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nan012-liujingyan-m-father",
       "subject_person_id": "5jc_z9b_i2n_AAAAAAA",
       "object_person_id": "5jc_z9b_i2n_AAAAAA",
@@ -772,6 +869,36 @@
       "source_id": "s-nanshi-038-liujingyan-liujia-ws1569807"
     }
   ],
+  "source_reading_cases": [
+    {
+      "id": "c-liangshu-021-liuyan-roll:kinship1-0",
+      "kind": "kinship",
+      "person_id": "5jc_z9b_i2n_AAAAAA",
+      "source_quote": "少子偃，字彥遊。年十二引見",
+      "reading": "少子承柳惲。十二歲見引見句，尚主另記。",
+      "note": "少子承柳惲。十二歲見引見句，尚主另記。",
+      "paragraph_id": "c-liangshu-021-liuyan-roll:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-liangshu-021-liuyan-roll",
+      "source_id": "s-liangshu-021-liuyan-roll-ws1544250"
+    },
+    {
+      "id": "c-liangshu-021-liuyan-roll:textual_variant1-41",
+      "kind": "textual_variant",
+      "person_id": "5jc_z9b_i2n_AAAAAA",
+      "source_quote": "德惟善政，政在養民",
+      "reading": "南史作養人。",
+      "note": "南史作養人。",
+      "paragraph_id": "c-liangshu-021-liuyan-roll:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 50,
+      "human_reviewed": false,
+      "chapter_id": "c-liangshu-021-liuyan-roll",
+      "source_id": "s-liangshu-021-liuyan-roll-ws1544250"
+    }
+  ],
   "person_ids": [
     "5jc_z9b_i2n_AAAAAA"
   ],
@@ -907,6 +1034,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-liang021-yan-princess",
+      "subject_person_id": "5jc_z9b_i2n_AAAAAA",
+      "object_person_id": "fo7_f8v_rmf_I",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "詔尚長城公主，拜駙馬都尉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-021",
+          "chapter_id": "c-liangshu-021-liuyan-roll",
+          "source_id": "s-liangshu-021-liuyan-roll-ws1544250",
+          "paragraph_id": "c-liangshu-021-liuyan-roll:p001",
+          "quote": "少子偃，字彥遊。年十二引見。詔問讀何書，對曰《尚書》。又曰：「有何美句？」對曰：「德惟善政，政在養民。」衆咸異之。詔尚長城公主，拜駙馬都尉，都亭侯，太子舍人，洗馬，廬陵、鄱陽內史。大寶元年，卒。",
+          "subject_person_mention_id": "c-liangshu-021-liuyan-roll:p001:m0002",
+          "object_person_mention_id": "c-liangshu-021-liuyan-roll:p001:m0059"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "尚主明文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-nan012-liujingyan-m-father",
