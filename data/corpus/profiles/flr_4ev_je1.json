@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 11,
+      "category": "",
+      "title": "南史卷十一·文章皇太后胡道安",
+      "paragraph_id": "c-nanshi-011-hu-daoan:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "文章胡太后諱道安，淮南人也。義熙初，武帝所納。文帝生五年，被譴賜死，葬丹徒。武帝踐阼，追贈婕妤。文帝即位，有司奏上尊號曰：「章皇太后」，陵曰：「熙寧」，立廟建鄴。",
+      "paragraph_ids": [
+        "c-nanshi-011-hu-daoan:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-011-hu-daoan:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-011-hu-daoan:p001:m0006": "c-nanshi-011-hu-daoan:p001"
+      },
+      "mention_id": "c-nanshi-011-hu-daoan:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-011-hu-daoan:p001:m0006",
+          "mention_ids": [
+            "c-nanshi-011-hu-daoan:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-011",
+      "chapter_id": "c-nanshi-011-hu-daoan",
+      "source_id": "s-nanshi-011-hu-daoan-ws2288359",
+      "work_title": "南史"
+    },
+    {
       "number": 41,
       "category": "",
       "title": "宋書卷四十一·武帝胡婕妤",
@@ -49,6 +84,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-011-hu-daoan",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-011",
+      "source_id": "s-nanshi-011-hu-daoan-ws2288359",
+      "source": {
+        "title": "南史卷十一·文章皇太后胡道安",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2288359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2288359",
+        "revision_id": 2288359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷十一·文章皇太后胡道安",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/nan011-ws2288359.wikitext",
+        "raw_file_sha256": "056a4790420554786f40b92b14255aeec0a0eb168722bfeda19ad5f78f6363d4",
+        "collation_witnesses": [
+          "source-evidence/nanshi011-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-041-hu-daoan",
       "work_id": "w-songshu",
@@ -111,6 +172,34 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-011-hu-daoan:chronology1-23",
+      "kind": "chronology",
+      "person_id": "flr_4ev_je1",
+      "source_quote": "文帝生五年，被譴賜死",
+      "reading": "南史連書文帝生五年，宋書在義熙初敘後書五年；保留原句。",
+      "note": "南史連書文帝生五年，宋書在義熙初敘後書五年；保留原句。",
+      "paragraph_id": "c-nanshi-011-hu-daoan:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 33,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-011-hu-daoan",
+      "source_id": "s-nanshi-011-hu-daoan-ws2288359"
+    },
+    {
+      "id": "c-nanshi-011-hu-daoan:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "flr_4ev_je1",
+      "source_quote": "文章胡太后諱道安",
+      "reading": "通行道安，乾隆刊南史同乾隆刊宋書用道女。",
+      "note": "通行道安，乾隆刊南史同乾隆刊宋書用道女。",
+      "paragraph_id": "c-nanshi-011-hu-daoan:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-011-hu-daoan",
+      "source_id": "s-nanshi-011-hu-daoan-ws2288359"
+    },
     {
       "id": "c-songshu-041-hu-daoan:textual_variant1-0",
       "kind": "textual_variant",

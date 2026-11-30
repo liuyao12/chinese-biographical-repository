@@ -48,6 +48,59 @@
       "work_title": "南史"
     },
     {
+      "number": 50,
+      "category": "",
+      "title": "梁書卷五十·劉峻",
+      "paragraph_id": "c-liangshu-050-liujun-roll:p006",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "近代有沛國劉瓛、瓛弟璡，並一時之秀士也。瓛則關西孔子，通涉《六經》，循循善誘，服膺儒行。璡則志烈秋霜，心貞昆玉，亭亭高竦，不雜風塵。皆毓德於衡門，並馳聲於天地。而官有微于侍郎，位不登於執戟，相繼徂落，宗祀無饗。因斯",
+      "paragraph_ids": [
+        "c-liangshu-050-liujun-roll:p006"
+      ],
+      "mention_ids": [
+        "c-liangshu-050-liujun-roll:p006:m0005",
+        "c-liangshu-050-liujun-roll:p006:m0008",
+        "c-liangshu-050-liujun-roll:p006:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-050-liujun-roll:p006:m0005": "c-liangshu-050-liujun-roll:p006",
+        "c-liangshu-050-liujun-roll:p006:m0008": "c-liangshu-050-liujun-roll:p006",
+        "c-liangshu-050-liujun-roll:p006:m0020": "c-liangshu-050-liujun-roll:p006"
+      },
+      "mention_id": "c-liangshu-050-liujun-roll:p006:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-050-liujun-roll:p006:m0005",
+          "mention_ids": [
+            "c-liangshu-050-liujun-roll:p006:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-liangshu-050-liujun-roll:p006:m0008",
+          "mention_ids": [
+            "c-liangshu-050-liujun-roll:p006:m0008"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-liangshu-050-liujun-roll:p006:m0020",
+          "mention_ids": [
+            "c-liangshu-050-liujun-roll:p006:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-050",
+      "chapter_id": "c-liangshu-050-liujun-roll",
+      "source_id": "s-liangshu-050-liujun-roll-ws1514482",
+      "work_title": "梁書"
+    },
+    {
       "number": 54,
       "category": "",
       "title": "南齊書卷五十四·褚伯玉、顧歡等高逸列傳",
@@ -149,6 +202,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-liangshu-050-liujun-roll",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-050",
+      "source_id": "s-liangshu-050-liujun-roll-ws1514482",
+      "source": {
+        "title": "梁書卷五十·劉峻",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514482",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1514482",
+        "revision_id": 1514482,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "梁書卷五十·劉峻",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/liang050-ws1514482.wikitext",
+        "raw_file_sha256": "46f17adb85a40252096bb10bb6b90ba40178ae6da293368629eded0273320cf8",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/liangshu050-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-054",
@@ -230,16 +310,87 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-liang050-jin-huan",
+      "subject_person_id": "0ma_bmm_xha",
+      "object_person_id": "u3v_bez_ebk",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "沛國劉瓛、瓛弟璡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-050",
+          "chapter_id": "c-liangshu-050-liujun-roll",
+          "source_id": "s-liangshu-050-liujun-roll-ws1514482",
+          "paragraph_id": "c-liangshu-050-liujun-roll:p006",
+          "quote": "近代有沛國劉瓛、瓛弟璡，並一時之秀士也。瓛則關西孔子，通涉《六經》，循循善誘，服膺儒行。璡則志烈秋霜，心貞昆玉，亭亭高竦，不雜風塵。皆毓德於衡門，並馳聲於天地。而官有微于侍郎，位不登於執戟，相繼徂落，宗祀無饗。因斯兩賢，以言古則：昔之玉質金相，英髦秀達，皆擯斥於當年，韞奇才而莫用，候草木以共凋，與麋鹿而同死。膏塗平原，骨填川谷，湮滅而無聞者，豈可勝道哉！此則宰衡之與皂隸，容、彭之與殤子，猗頓之與黔婁，陽文之與敦洽，咸得之於自然，不假道於才智。故曰「死生有命，富貴在天」，其斯之謂矣。然命體周流，變化非一，或先號後笑，或始吉終凶，或不召自來，或因人以濟。交錯紛糾，循環倚伏。非可以一理徵，非可以一途驗。而其道密微，寂寥忽慌，無形可以見，無聲可以聞。必御物以效靈，亦憑人而成象，譬天王之冕旒，任百官以司職。而惑者睹湯、武之龍躍，謂龕亂在神功；聞孔、墨之挺生，謂英睿擅奇響；視彭、韓之豹變，謂鷙猛致人爵；見張、桓之朱紱，謂明經拾青紫。豈知有力者運之而趨乎？故言而非命，有六蔽焉。余請陳其梗概：",
+          "subject_person_mention_id": "c-liangshu-050-liujun-roll:p006:m0010",
+          "object_person_mention_id": "c-liangshu-050-liujun-roll:p006:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此證見劉峻辨命論，兩人的品行與位次也出同篇。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "0ma_bmm_xha": "劉璡（沛郡）",
     "u3v_bez_ebk": "劉瓛"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-liangshu-050-liujun-roll:source_review6-0",
+      "kind": "source_review",
+      "person_id": "u3v_bez_ebk",
+      "source_quote": "近代有沛國劉瓛、瓛弟璡",
+      "reading": "本段是辨命論以近人作例，官位及行履照錄原段。",
+      "note": "本段是辨命論以近人作例，官位及行履照錄原段。",
+      "paragraph_id": "c-liangshu-050-liujun-roll:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false,
+      "chapter_id": "c-liangshu-050-liujun-roll",
+      "source_id": "s-liangshu-050-liujun-roll-ws1514482"
+    }
+  ],
   "person_ids": [
     "u3v_bez_ebk"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-liang050-jin-huan",
+      "subject_person_id": "0ma_bmm_xha",
+      "object_person_id": "u3v_bez_ebk",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "沛國劉瓛、瓛弟璡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-050",
+          "chapter_id": "c-liangshu-050-liujun-roll",
+          "source_id": "s-liangshu-050-liujun-roll-ws1514482",
+          "paragraph_id": "c-liangshu-050-liujun-roll:p006",
+          "quote": "近代有沛國劉瓛、瓛弟璡，並一時之秀士也。瓛則關西孔子，通涉《六經》，循循善誘，服膺儒行。璡則志烈秋霜，心貞昆玉，亭亭高竦，不雜風塵。皆毓德於衡門，並馳聲於天地。而官有微于侍郎，位不登於執戟，相繼徂落，宗祀無饗。因斯兩賢，以言古則：昔之玉質金相，英髦秀達，皆擯斥於當年，韞奇才而莫用，候草木以共凋，與麋鹿而同死。膏塗平原，骨填川谷，湮滅而無聞者，豈可勝道哉！此則宰衡之與皂隸，容、彭之與殤子，猗頓之與黔婁，陽文之與敦洽，咸得之於自然，不假道於才智。故曰「死生有命，富貴在天」，其斯之謂矣。然命體周流，變化非一，或先號後笑，或始吉終凶，或不召自來，或因人以濟。交錯紛糾，循環倚伏。非可以一理徵，非可以一途驗。而其道密微，寂寥忽慌，無形可以見，無聲可以聞。必御物以效靈，亦憑人而成象，譬天王之冕旒，任百官以司職。而惑者睹湯、武之龍躍，謂龕亂在神功；聞孔、墨之挺生，謂英睿擅奇響；視彭、韓之豹變，謂鷙猛致人爵；見張、桓之朱紱，謂明經拾青紫。豈知有力者運之而趨乎？故言而非命，有六蔽焉。余請陳其梗概：",
+          "subject_person_mention_id": "c-liangshu-050-liujun-roll:p006:m0010",
+          "object_person_mention_id": "c-liangshu-050-liujun-roll:p006:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此證見劉峻辨命論，兩人的品行與位次也出同篇。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

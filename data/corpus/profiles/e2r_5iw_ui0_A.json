@@ -193,6 +193,41 @@
       "work_title": "梁書"
     },
     {
+      "number": 33,
+      "category": "",
+      "title": "梁書卷三十三·劉孝綽",
+      "paragraph_id": "c-liangshu-033-liuxiaochuo-roll:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉孝綽字孝綽，彭城人，本名冉。祖勔，宋司空忠昭公。父繪，齊大司馬霸府從事中郎。",
+      "paragraph_ids": [
+        "c-liangshu-033-liuxiaochuo-roll:p001"
+      ],
+      "mention_ids": [
+        "c-liangshu-033-liuxiaochuo-roll:p001:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-033-liuxiaochuo-roll:p001:m0016": "c-liangshu-033-liuxiaochuo-roll:p001"
+      },
+      "mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0016",
+          "mention_ids": [
+            "c-liangshu-033-liuxiaochuo-roll:p001:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-033",
+      "chapter_id": "c-liangshu-033-liuxiaochuo-roll",
+      "source_id": "s-liangshu-033-liuxiaochuo-roll-ws1514481",
+      "work_title": "梁書"
+    },
+    {
       "number": 41,
       "category": "",
       "title": "南齊書卷四十一·張融與《海賦》",
@@ -494,6 +529,33 @@
       }
     },
     {
+      "chapter_id": "c-liangshu-033-liuxiaochuo-roll",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-033",
+      "source_id": "s-liangshu-033-liuxiaochuo-roll-ws1514481",
+      "source": {
+        "title": "梁書卷三十三·劉孝綽",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514481",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1514481",
+        "revision_id": 1514481,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "梁書卷三十三·劉孝綽",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wangzhi-family/external/liang033-ws1514481.wikitext",
+        "raw_file_sha256": "a9b1993fd0027d649219782c71e5bcb1c74e2b8049d907308b609b089543eb0b",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/liangshu033-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanqishu-041-zhangrong-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-041",
@@ -684,6 +746,32 @@
       "human_reviewed": false
     },
     {
+      "id": "a-liang033-xiaochuo-mian",
+      "subject_person_id": "di1_zqb_t0f",
+      "object_person_id": "e2r_5iw_ui0_A",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖勔，宋司空忠昭公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-033",
+          "chapter_id": "c-liangshu-033-liuxiaochuo-roll",
+          "source_id": "s-liangshu-033-liuxiaochuo-roll-ws1514481",
+          "paragraph_id": "c-liangshu-033-liuxiaochuo-roll:p001",
+          "quote": "劉孝綽字孝綽，彭城人，本名冉。祖勔，宋司空忠昭公。父繪，齊大司馬霸府從事中郎。",
+          "subject_person_mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0000",
+          "object_person_mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖及所載宋官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-qi048-liuhui-father",
       "subject_person_id": "e2r_5iw_ui0_AA",
       "object_person_id": "e2r_5iw_ui0_A",
@@ -767,6 +855,7 @@
   ],
   "related_people": {
     "77k_fav_cfn": "劉懷義",
+    "di1_zqb_t0f": "劉孝綽",
     "e2r_5iw_ui0": "劉穎之",
     "e2r_5iw_ui0_A": "劉勔",
     "e2r_5iw_ui0_AA": "劉繪（字士章）"
@@ -832,6 +921,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "孝綽父繪及祖勔，齊48另證父勉異字。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-liang033-xiaochuo-mian",
+      "subject_person_id": "di1_zqb_t0f",
+      "object_person_id": "e2r_5iw_ui0_A",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖勔，宋司空忠昭公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-033",
+          "chapter_id": "c-liangshu-033-liuxiaochuo-roll",
+          "source_id": "s-liangshu-033-liuxiaochuo-roll-ws1514481",
+          "paragraph_id": "c-liangshu-033-liuxiaochuo-roll:p001",
+          "quote": "劉孝綽字孝綽，彭城人，本名冉。祖勔，宋司空忠昭公。父繪，齊大司馬霸府從事中郎。",
+          "subject_person_mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0000",
+          "object_person_mention_id": "c-liangshu-033-liuxiaochuo-roll:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖及所載宋官。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

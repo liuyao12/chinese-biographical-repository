@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "bmd_sn1_up7",
+  "canonical_person_id": "bmd_sn1_up7",
+  "label": "劉氏〔劉穆之女、蔡祐妻〕",
+  "identity_note": "劉氏〔劉穆之女、蔡祐妻〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 42,
+      "category": "",
+      "title": "宋書卷四十二·劉穆之",
+      "paragraph_id": "c-songshu-042-liumuzhi-roll:p017",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "穆之女適濟陽蔡祐，年老貧窮。世祖以祐子平南參軍孫為始安太守。",
+      "paragraph_ids": [
+        "c-songshu-042-liumuzhi-roll:p017"
+      ],
+      "mention_ids": [
+        "c-songshu-042-liumuzhi-roll:p017:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-042-liumuzhi-roll:p017:m0002": "c-songshu-042-liumuzhi-roll:p017"
+      },
+      "mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+          "mention_ids": [
+            "c-songshu-042-liumuzhi-roll:p017:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-042",
+      "chapter_id": "c-songshu-042-liumuzhi-roll",
+      "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-042-liumuzhi-roll",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-042",
+      "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+      "source": {
+        "title": "宋書卷四十二·劉穆之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1478172",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1478172",
+        "revision_id": 1478172,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十二·劉穆之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/calendar-context/songshu042-fixed1478172.wikitext",
+        "raw_file_sha256": "c3e4fb2a07e04deb2d70c1406dfd1b67901db932b4126278c715e3c9b07fb440",
+        "collation_witnesses": [
+          "source-evidence/song042-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song042-liu-muzhi",
+      "subject_person_id": "bmd_sn1_up7",
+      "object_person_id": "255_233_b52",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "穆之女適濟陽蔡祐"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-042",
+          "chapter_id": "c-songshu-042-liumuzhi-roll",
+          "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+          "paragraph_id": "c-songshu-042-liumuzhi-roll:p017",
+          "quote": "穆之女適濟陽蔡祐，年老貧窮。世祖以祐子平南參軍孫為始安太守。",
+          "subject_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+          "object_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本書未載女名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song042-liu-caiyou",
+      "subject_person_id": "bmd_sn1_up7",
+      "object_person_id": "ocm_yl0_93g",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "穆之女適濟陽蔡祐"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-042",
+          "chapter_id": "c-songshu-042-liumuzhi-roll",
+          "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+          "paragraph_id": "c-songshu-042-liumuzhi-roll:p017",
+          "quote": "穆之女適濟陽蔡祐，年老貧窮。世祖以祐子平南參軍孫為始安太守。",
+          "subject_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+          "object_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明載適。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "255_233_b52": "劉穆之",
+    "bmd_sn1_up7": "劉氏〔劉穆之女、蔡祐妻〕",
+    "ocm_yl0_93g": "蔡祐"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "bmd_sn1_up7"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song042-liu-muzhi",
+      "subject_person_id": "bmd_sn1_up7",
+      "object_person_id": "255_233_b52",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "穆之女適濟陽蔡祐"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-042",
+          "chapter_id": "c-songshu-042-liumuzhi-roll",
+          "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+          "paragraph_id": "c-songshu-042-liumuzhi-roll:p017",
+          "quote": "穆之女適濟陽蔡祐，年老貧窮。世祖以祐子平南參軍孫為始安太守。",
+          "subject_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+          "object_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本書未載女名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song042-liu-caiyou",
+      "subject_person_id": "bmd_sn1_up7",
+      "object_person_id": "ocm_yl0_93g",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "穆之女適濟陽蔡祐"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-042",
+          "chapter_id": "c-songshu-042-liumuzhi-roll",
+          "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
+          "paragraph_id": "c-songshu-042-liumuzhi-roll:p017",
+          "quote": "穆之女適濟陽蔡祐，年老貧窮。世祖以祐子平南參軍孫為始安太守。",
+          "subject_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0002",
+          "object_person_mention_id": "c-songshu-042-liumuzhi-roll:p017:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明載適。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

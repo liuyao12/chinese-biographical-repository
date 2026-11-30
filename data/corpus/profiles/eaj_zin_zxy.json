@@ -63,6 +63,68 @@
     {
       "number": 14,
       "category": "",
+      "title": "陳書卷十四·陳曇朗",
+      "paragraph_id": "c-chenshu-014-chentanlang-roll:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "南康愍王曇朗，高祖母弟忠壯王休先之子也。休先少倜儻有大志，梁簡文之在東宮，深被知遇。太清中既納侯景，有事北方，乃使休先召募得千餘人，授文德主帥，頃之卒。高祖之有天下也，每稱休先曰：「此弟若存，河洛不足定也。」梁敬帝即位，追贈侍中、使",
+      "paragraph_ids": [
+        "c-chenshu-014-chentanlang-roll:p001"
+      ],
+      "mention_ids": [
+        "c-chenshu-014-chentanlang-roll:p001:m0014",
+        "c-chenshu-014-chentanlang-roll:p001:m0020",
+        "c-chenshu-014-chentanlang-roll:p001:m0057",
+        "c-chenshu-014-chentanlang-roll:p001:m0086"
+      ],
+      "mention_paragraph_ids": {
+        "c-chenshu-014-chentanlang-roll:p001:m0014": "c-chenshu-014-chentanlang-roll:p001",
+        "c-chenshu-014-chentanlang-roll:p001:m0020": "c-chenshu-014-chentanlang-roll:p001",
+        "c-chenshu-014-chentanlang-roll:p001:m0057": "c-chenshu-014-chentanlang-roll:p001",
+        "c-chenshu-014-chentanlang-roll:p001:m0086": "c-chenshu-014-chentanlang-roll:p001"
+      },
+      "mention_id": "c-chenshu-014-chentanlang-roll:p001:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0014",
+          "mention_ids": [
+            "c-chenshu-014-chentanlang-roll:p001:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0020",
+          "mention_ids": [
+            "c-chenshu-014-chentanlang-roll:p001:m0020"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0057",
+          "mention_ids": [
+            "c-chenshu-014-chentanlang-roll:p001:m0057"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0086",
+          "mention_ids": [
+            "c-chenshu-014-chentanlang-roll:p001:m0086"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-014",
+      "chapter_id": "c-chenshu-014-chentanlang-roll",
+      "source_id": "s-chenshu-014-chentanlang-roll-ws2262003",
+      "work_title": "陳書"
+    },
+    {
+      "number": 14,
+      "category": "",
       "title": "陳方慶與父祖",
       "paragraph_id": "c-chenshu-014-fangqing-family-context:p001",
       "count": 1,
@@ -134,6 +196,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-chenshu-014-chentanlang-roll",
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-014",
+      "source_id": "s-chenshu-014-chentanlang-roll-ws2262003",
+      "source": {
+        "title": "陳書卷十四·陳曇朗",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2262003",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2262003",
+        "revision_id": 2262003,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "陳書卷十四·陳曇朗",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi024-wangmeng/ws2262003.wikitext",
+        "raw_file_sha256": "36011b66ee6b2c9e8b091e4492b9afc591ecbaad4467993fc59dd2e30b630e19",
+        "transcription_layout": "wikisource_private_use_glyphs",
+        "collation_witnesses": [
+          "source-evidence/chenshu014-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-chenshu-014-fangqing-family-context",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-014",
@@ -192,6 +281,32 @@
   ],
   "relations": [
     {
+      "id": "a-chen014-tanlang-xiuxian",
+      "subject_person_id": "eaj_zin_zxy_A",
+      "object_person_id": "eaj_zin_zxy",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "南康愍王曇朗，高祖母弟忠壯王休先之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-014",
+          "chapter_id": "c-chenshu-014-chentanlang-roll",
+          "source_id": "s-chenshu-014-chentanlang-roll-ws2262003",
+          "paragraph_id": "c-chenshu-014-chentanlang-roll:p001",
+          "quote": "南康愍王曇朗，高祖母弟忠壯王休先之子也。休先少倜儻有大志，梁簡文之在東宮，深被知遇。太清中既納侯景，有事北方，乃使休先召募得千餘人，授文德主帥，頃之卒。高祖之有天下也，每稱休先曰：「此弟若存，河洛不足定也。」梁敬帝即位，追贈侍中、使持節、驃騎將軍、南徐州刺史，封武康縣公，邑一千戶。高祖受禪，追贈侍中、車騎大將軍、司徒，封南康郡王，邑二千戶，諡曰忠壯。",
+          "subject_person_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0004",
+          "object_person_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "休先為曇朗父，又為武帝同母弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nanshi024-wangmeng-tanlang",
       "subject_person_id": "eaj_zin_zxy_A",
       "object_person_id": "eaj_zin_zxy",
@@ -232,10 +347,52 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-chenshu-014-chentanlang-roll:chronology1-104",
+      "kind": "chronology",
+      "person_id": "eaj_zin_zxy",
+      "source_quote": "梁敬帝即位，追贈侍中",
+      "reading": "梁敬帝即位後首贈，高祖受禪再贈。",
+      "note": "梁敬帝即位後首贈，高祖受禪再贈。",
+      "paragraph_id": "c-chenshu-014-chentanlang-roll:p001",
+      "start_codepoint": 104,
+      "end_codepoint": 114,
+      "human_reviewed": false,
+      "chapter_id": "c-chenshu-014-chentanlang-roll",
+      "source_id": "s-chenshu-014-chentanlang-roll-ws2262003"
+    }
+  ],
   "person_ids": [
     "eaj_zin_zxy"
   ],
   "preferred_relations": [
+    {
+      "id": "a-chen014-tanlang-xiuxian",
+      "subject_person_id": "eaj_zin_zxy_A",
+      "object_person_id": "eaj_zin_zxy",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "南康愍王曇朗，高祖母弟忠壯王休先之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-014",
+          "chapter_id": "c-chenshu-014-chentanlang-roll",
+          "source_id": "s-chenshu-014-chentanlang-roll-ws2262003",
+          "paragraph_id": "c-chenshu-014-chentanlang-roll:p001",
+          "quote": "南康愍王曇朗，高祖母弟忠壯王休先之子也。休先少倜儻有大志，梁簡文之在東宮，深被知遇。太清中既納侯景，有事北方，乃使休先召募得千餘人，授文德主帥，頃之卒。高祖之有天下也，每稱休先曰：「此弟若存，河洛不足定也。」梁敬帝即位，追贈侍中、使持節、驃騎將軍、南徐州刺史，封武康縣公，邑一千戶。高祖受禪，追贈侍中、車騎大將軍、司徒，封南康郡王，邑二千戶，諡曰忠壯。",
+          "subject_person_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0004",
+          "object_person_mention_id": "c-chenshu-014-chentanlang-roll:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "休先為曇朗父，又為武帝同母弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nanshi024-wangmeng-tanlang",
       "subject_person_id": "eaj_zin_zxy_A",
