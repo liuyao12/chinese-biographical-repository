@@ -146,6 +146,41 @@
       "work_title": "南史"
     },
     {
+      "number": 41,
+      "category": "",
+      "title": "宋書卷四十一·武敬臧皇后",
+      "paragraph_id": "c-songshu-041-zang-aiqin:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "宋初追贈儁金紫光祿大夫，妻高密叔孫氏封遷陵永平鄉君。儁子燾，燾弟熹，熹子質，自有傳。",
+      "paragraph_ids": [
+        "c-songshu-041-zang-aiqin:p003"
+      ],
+      "mention_ids": [
+        "c-songshu-041-zang-aiqin:p003:m0032"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-zang-aiqin:p003:m0032": "c-songshu-041-zang-aiqin:p003"
+      },
+      "mention_id": "c-songshu-041-zang-aiqin:p003:m0032",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-zang-aiqin:p003:m0032",
+          "mention_ids": [
+            "c-songshu-041-zang-aiqin:p003:m0032"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+      "work_title": "宋書"
+    },
+    {
       "number": 48,
       "category": "",
       "title": "朱齡石",
@@ -280,6 +315,32 @@
       }
     },
     {
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+      "source": {
+        "title": "宋書卷四十一·武敬臧皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "revision_id": 2634831,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十一·武敬臧皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
+        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
+        "collation_witnesses": [
+          "source-evidence/song041-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-048-zhulingshi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-048",
@@ -355,6 +416,58 @@
       "human_reviewed": false
     },
     {
+      "id": "a-song041-xi-tao",
+      "subject_person_id": "0zd_9uz_t7m_AB",
+      "object_person_id": "iuj_hc7_ar5",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "燾弟熹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p003",
+          "quote": "宋初追贈儁金紫光祿大夫，妻高密叔孫氏封遷陵永平鄉君。儁子燾，燾弟熹，熹子質，自有傳。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0032",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0028"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原為弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-zhi-xi",
+      "subject_person_id": "0zd_9uz_t7m_ABA",
+      "object_person_id": "0zd_9uz_t7m_AB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "熹子質"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p003",
+          "quote": "宋初追贈儁金紫光祿大夫，妻高密叔孫氏封遷陵永平鄉君。儁子燾，燾弟熹，熹子質，自有傳。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0036",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "另見宋書卷七十四。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-xuanmo-zangzhi-father",
       "subject_person_id": "0zd_9uz_t7m_ABA",
       "object_person_id": "0zd_9uz_t7m_AB",
@@ -420,7 +533,8 @@
     "0zd_9uz_t7m_A": "臧儁",
     "0zd_9uz_t7m_AB": "臧熹（字義和）",
     "0zd_9uz_t7m_ABA": "臧質（字含文）",
-    "fx3_a98_dj5": "臧夀（卷71原字）"
+    "fx3_a98_dj5": "臧夀（卷71原字）",
+    "iuj_hc7_ar5": "臧燾"
   },
   "dates": [],
   "name_components": [],
@@ -470,6 +584,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "父雋具名。已刊臧儁保存宋書字形。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-xi-tao",
+      "subject_person_id": "0zd_9uz_t7m_AB",
+      "object_person_id": "iuj_hc7_ar5",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "燾弟熹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p003",
+          "quote": "宋初追贈儁金紫光祿大夫，妻高密叔孫氏封遷陵永平鄉君。儁子燾，燾弟熹，熹子質，自有傳。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0032",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0028"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原為弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-zhi-xi",
+      "subject_person_id": "0zd_9uz_t7m_ABA",
+      "object_person_id": "0zd_9uz_t7m_AB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "熹子質"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p003",
+          "quote": "宋初追贈儁金紫光祿大夫，妻高密叔孫氏封遷陵永平鄉君。儁子燾，燾弟熹，熹子質，自有傳。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0036",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p003:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "另見宋書卷七十四。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

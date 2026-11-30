@@ -83,6 +83,41 @@
       "work_title": "南史"
     },
     {
+      "number": 41,
+      "category": "",
+      "title": "宋書卷四十一·武敬臧皇后",
+      "paragraph_id": "c-songshu-041-zang-aiqin:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武敬臧皇后諱愛親，東莞人也。祖汪字山甫，尚書郎。父儁字宣乂，郡功曹。",
+      "paragraph_ids": [
+        "c-songshu-041-zang-aiqin:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-041-zang-aiqin:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-zang-aiqin:p001:m0006": "c-songshu-041-zang-aiqin:p001"
+      },
+      "mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+          "mention_ids": [
+            "c-songshu-041-zang-aiqin:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+      "work_title": "宋書"
+    },
+    {
       "number": 64,
       "category": "",
       "title": "裴松之完整本傳（卷六十四選錄）",
@@ -212,6 +247,32 @@
             }
           ]
         }
+      }
+    },
+    {
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+      "source": {
+        "title": "宋書卷四十一·武敬臧皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "revision_id": 2634831,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十一·武敬臧皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
+        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
+        "collation_witnesses": [
+          "source-evidence/song041-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -349,6 +410,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song041-aiqin-wang",
+      "subject_person_id": "5cm_eyx_pno",
+      "object_person_id": "0zd_9uz_t7m",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖汪字山甫，尚書郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p001",
+          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪字山甫，尚書郎。父儁字宣乂，郡功曹。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原見墓系上代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-aiqin-jun",
+      "subject_person_id": "5cm_eyx_pno",
+      "object_person_id": "0zd_9uz_t7m_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父儁字宣乂，郡功曹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p001",
+          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪字山甫，尚書郎。父儁字宣乂，郡功曹。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0025"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名、字與官依此卷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -464,6 +577,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song041-aiqin-wang",
+      "subject_person_id": "5cm_eyx_pno",
+      "object_person_id": "0zd_9uz_t7m",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖汪字山甫，尚書郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p001",
+          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪字山甫，尚書郎。父儁字宣乂，郡功曹。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原見墓系上代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-aiqin-jun",
+      "subject_person_id": "5cm_eyx_pno",
+      "object_person_id": "0zd_9uz_t7m_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父儁字宣乂，郡功曹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zang-aiqin",
+          "source_id": "s-songshu-041-zang-aiqin-ws2634831",
+          "paragraph_id": "c-songshu-041-zang-aiqin:p001",
+          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪字山甫，尚書郎。父儁字宣乂，郡功曹。",
+          "subject_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-zang-aiqin:p001:m0025"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名、字與官依此卷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {
