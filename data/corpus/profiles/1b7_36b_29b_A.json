@@ -639,6 +639,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 33,
+      "category": "",
+      "title": "南史卷三十三·徐廣",
+      "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "徐豁字萬同，廣兄子也。父邈，晉太子前衛率。豁宋永初初，為尚書左丞、山陰令，精練法理，為時所推。元嘉初，為始興太守，表陳三事。文帝嘉之，賜絹二百匹，穀一千斛。徙廣州刺史，未拜卒。",
+      "paragraph_ids": [
+        "c-nanshi-033-xuguang-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-033-xuguang-complete:p008:m0000",
+        "c-nanshi-033-xuguang-complete:p008:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-033-xuguang-complete:p008:m0000": "c-nanshi-033-xuguang-complete:p008",
+        "c-nanshi-033-xuguang-complete:p008:m0021": "c-nanshi-033-xuguang-complete:p008"
+      },
+      "mention_id": "c-nanshi-033-xuguang-complete:p008:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-033-xuguang-complete:p008:m0000",
+          "mention_ids": [
+            "c-nanshi-033-xuguang-complete:p008:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-033-xuguang-complete:p008:m0021",
+          "mention_ids": [
+            "c-nanshi-033-xuguang-complete:p008:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "chapter_id": "c-nanshi-033-xuguang-complete",
+      "source_id": "s-nanshi-033-xuguang-complete-ws1554233",
+      "work_title": "南史"
+    },
+    {
       "number": 91,
       "category": "",
       "title": "晉書卷九十一·徐邈",
@@ -813,6 +857,32 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-033-xuguang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "source_id": "s-nanshi-033-xuguang-complete-ws1554233",
+      "source": {
+        "title": "南史卷三十三·徐廣",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "revision_id": 1554233,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十三·徐廣",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/wikisource-1554233-raw.wikitext",
+        "raw_file_sha256": "03f36d2b463faf43738af65819a8afae18d17df2da3a2b6e7a824a322b14dc86",
+        "collation_witnesses": [
+          "source-evidence/nanshi033-xun-xu/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-092-xuhuo",
       "work_id": "w-songshu",
       "book_id": "b-songshu-092",
@@ -885,6 +955,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按豁弟之稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan033xx-huo-father",
+      "subject_person_id": "1b7_36b_29b_A",
+      "object_person_id": "1b7_36b_29b",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邈，晉太子前衛率"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-xuguang-complete",
+          "source_id": "s-nanshi-033-xuguang-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+          "quote": "徐豁字萬同，廣兄子也。父邈，晉太子前衛率。豁宋永初初，為尚書左丞、山陰令，精練法理，為時所推。元嘉初，為始興太守，表陳三事。文帝嘉之，賜絹二百匹，穀一千斛。徙廣州刺史，未拜卒。",
+          "subject_person_mention_id": "c-nanshi-033-xuguang-complete:p008:m0000",
+          "object_person_mention_id": "c-nanshi-033-xuguang-complete:p008:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐豁父徐邈，宋書稱左衛率，晉書徐邈傳稱前衛率。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -963,6 +1059,48 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-033-xuguang-complete:kinship8-0",
+      "kind": "kinship",
+      "person_id": "1b7_36b_29b_A",
+      "source_quote": "徐豁字萬同，廣兄子也",
+      "reading": "徐豁父徐邈，徐廣是徐豁叔父。《晉書》徐邈傳另明邈長子豁、邈弟廣。",
+      "note": "徐豁父徐邈，徐廣是徐豁叔父。《晉書》徐邈傳另明邈長子豁、邈弟廣。",
+      "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-033-xuguang-complete",
+      "source_id": "s-nanshi-033-xuguang-complete-ws1554233"
+    },
+    {
+      "id": "c-nanshi-033-xuguang-complete:chronology8-21",
+      "kind": "chronology",
+      "person_id": "1b7_36b_29b_A",
+      "source_quote": "豁宋永初初，為尚書左丞、山陰令",
+      "reading": "固定南史及宋書作永初，武英殿、四庫作永嘉。元嘉初始興另外起句。",
+      "note": "固定南史及宋書作永初，武英殿、四庫作永嘉。元嘉初始興另外起句。",
+      "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+      "start_codepoint": 21,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-033-xuguang-complete",
+      "source_id": "s-nanshi-033-xuguang-complete-ws1554233"
+    },
+    {
+      "id": "c-nanshi-033-xuguang-complete:chronology8-78",
+      "kind": "chronology",
+      "person_id": "1b7_36b_29b_A",
+      "source_quote": "徙廣州刺史，未拜卒",
+      "reading": "宋書傳繫五年並報五十一，文帝紀元嘉五年夏四月戊午記任命；未拜是本傳實況。",
+      "note": "宋書傳繫五年並報五十一，文帝紀元嘉五年夏四月戊午記任命；未拜是本傳實況。",
+      "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+      "start_codepoint": 78,
+      "end_codepoint": 87,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-033-xuguang-complete",
+      "source_id": "s-nanshi-033-xuguang-complete-ws1554233"
+    },
     {
       "id": "c-songshu-092-xuhuo:received_sentence1-0",
       "kind": "received_sentence",
@@ -1690,6 +1828,32 @@
       "human_reviewed": false
     },
     {
+      "id": "a-nan033xx-huo-father",
+      "subject_person_id": "1b7_36b_29b_A",
+      "object_person_id": "1b7_36b_29b",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邈，晉太子前衛率"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-xuguang-complete",
+          "source_id": "s-nanshi-033-xuguang-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+          "quote": "徐豁字萬同，廣兄子也。父邈，晉太子前衛率。豁宋永初初，為尚書左丞、山陰令，精練法理，為時所推。元嘉初，為始興太守，表陳三事。文帝嘉之，賜絹二百匹，穀一千斛。徙廣州刺史，未拜卒。",
+          "subject_person_mention_id": "c-nanshi-033-xuguang-complete:p008:m0000",
+          "object_person_mention_id": "c-nanshi-033-xuguang-complete:p008:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐豁父徐邈，宋書稱左衛率，晉書徐邈傳稱前衛率。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song092-xuhuo-miao",
       "subject_person_id": "1b7_36b_29b_A",
       "object_person_id": "1b7_36b_29b",
@@ -1793,6 +1957,35 @@
     }
   ],
   "life_events": [
+    {
+      "id": "le-nan033xx-huo-death",
+      "person_id": "1b7_36b_29b_A",
+      "event_type": "death",
+      "source_term": "未拜卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+        "start": 84,
+        "end": 87,
+        "surface": "未拜卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-xuguang-complete",
+          "source_id": "s-nanshi-033-xuguang-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-xuguang-complete:p008",
+          "quote": "徐豁字萬同，廣兄子也。父邈，晉太子前衛率。豁宋永初初，為尚書左丞、山陰令，精練法理，為時所推。元嘉初，為始興太守，表陳三事。文帝嘉之，賜絹二百匹，穀一千斛。徙廣州刺史，未拜卒。",
+          "person_mention_id": "c-nanshi-033-xuguang-complete:p008:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "le-songshu-092-xuhuo-death",
       "person_id": "1b7_36b_29b_A",

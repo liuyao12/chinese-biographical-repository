@@ -45,6 +45,50 @@
       "chapter_id": "c-nanqishu-044-xuxiaosi-complete",
       "source_id": "s-nanqishu-044-xuxiaosi-complete-ws1507959",
       "work_title": "南齊書"
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "宋書卷七十一·徐湛之",
+      "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+      "paragraph_ids": [
+        "c-songshu-071-xuzhanzhi-complete:p011"
+      ],
+      "mention_ids": [
+        "c-songshu-071-xuzhanzhi-complete:p011:m0003",
+        "c-songshu-071-xuzhanzhi-complete:p011:m0038"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-071-xuzhanzhi-complete:p011:m0003": "c-songshu-071-xuzhanzhi-complete:p011",
+        "c-songshu-071-xuzhanzhi-complete:p011:m0038": "c-songshu-071-xuzhanzhi-complete:p011"
+      },
+      "mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003",
+          "mention_ids": [
+            "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0038",
+          "mention_ids": [
+            "c-songshu-071-xuzhanzhi-complete:p011:m0038"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+      "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +116,33 @@
         "raw_file_sha256": "e1f2e1b345f48e7f4b7f28e521e550b3dc1af7d9a88656753b9da994711bb257",
         "collation_witnesses": [
           "source-evidence/nanqi044-roll/xu-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+      "source": {
+        "title": "宋書卷七十一·徐湛之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "revision_id": 2485515,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷七十一·徐湛之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/song071-ws2485515.wikitext",
+        "raw_file_sha256": "271e5293fbe7a8cd22a724319792d4fd87887c8e245cf84ca64daf6595528d57",
+        "transcription_layout": "song071_xu_memorial",
+        "collation_witnesses": [
+          "source-evidence/songshu071-xu-jiang/volume-reading.json"
         ]
       }
     }
@@ -103,10 +174,79 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song071-xiaosi-father",
+      "subject_person_id": "tvq_5nw_rqn",
+      "object_person_id": "55a_u1m_otk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "聿之子孝嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+          "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0041",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐聿之之子，紹枝江封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song071-yu-father",
+      "subject_person_id": "55a_u1m_otk",
+      "object_person_id": "spx_gk1_rrr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "三子：聿之、謙之，為元凶所殺。恒之嗣侯"
+      },
+      "status": "source_attested",
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-songshu-071-xuzhanzhi-complete:p010",
+          "c-songshu-071-xuzhanzhi-complete:p011"
+        ],
+        "rationale": "徐湛之卒、詔恤之後緊承三子，聿之與謙之事合述，恒之以下另有襲爵。"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p010",
+          "quote": "上每有疾，湛之輒入侍醫藥。二凶巫蠱事發，上欲廢劭，賜濬死。而世祖不見寵，故累出外蕃，不得停京輦。南平王鑠、建平王宏並為上所愛，而鑠妃即湛妹，勸上立之。元嘉末，徵鑠自壽陽入朝，既至，又失旨，欲立宏，嫌其非次，是以議久不決。與湛之屏人共言論，或連日累夕。每夜常使湛之自秉燭，繞壁檢行，慮有竊聽者。劭入弒之旦，其夕，上與湛之屏人語，至曉猶未滅燭。湛之驚起趣北戶，未及開，見害。時年四十四。世祖即位，追贈司空，加散騎常侍，本官如故，諡曰忠烈公。又詔曰：「徐湛之、江湛、王僧綽門戶荼酷，遺孤流寓，言念既往，感痛兼深。可令歸居本宅，厚加恤賜。」於是三家長給廩。",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p010:m0224"
+        },
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+          "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+        }
+      ],
+      "interpretation_note": "徐湛之卒、詔恤之後緊承三子，聿之與謙之事合述，恒之以下另有襲爵。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "55a_u1m_otk": "徐聿之（徐孝嗣父）",
+    "spx_gk1_rrr": "徐湛之",
     "tvq_5nw_rqn": "徐孝嗣"
   },
   "dates": [],
@@ -141,10 +281,108 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song071-xiaosi-father",
+      "subject_person_id": "tvq_5nw_rqn",
+      "object_person_id": "55a_u1m_otk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "聿之子孝嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+          "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0041",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐聿之之子，紹枝江封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song071-yu-father",
+      "subject_person_id": "55a_u1m_otk",
+      "object_person_id": "spx_gk1_rrr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "三子：聿之、謙之，為元凶所殺。恒之嗣侯"
+      },
+      "status": "source_attested",
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-songshu-071-xuzhanzhi-complete:p010",
+          "c-songshu-071-xuzhanzhi-complete:p011"
+        ],
+        "rationale": "徐湛之卒、詔恤之後緊承三子，聿之與謙之事合述，恒之以下另有襲爵。"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p010",
+          "quote": "上每有疾，湛之輒入侍醫藥。二凶巫蠱事發，上欲廢劭，賜濬死。而世祖不見寵，故累出外蕃，不得停京輦。南平王鑠、建平王宏並為上所愛，而鑠妃即湛妹，勸上立之。元嘉末，徵鑠自壽陽入朝，既至，又失旨，欲立宏，嫌其非次，是以議久不決。與湛之屏人共言論，或連日累夕。每夜常使湛之自秉燭，繞壁檢行，慮有竊聽者。劭入弒之旦，其夕，上與湛之屏人語，至曉猶未滅燭。湛之驚起趣北戶，未及開，見害。時年四十四。世祖即位，追贈司空，加散騎常侍，本官如故，諡曰忠烈公。又詔曰：「徐湛之、江湛、王僧綽門戶荼酷，遺孤流寓，言念既往，感痛兼深。可令歸居本宅，厚加恤賜。」於是三家長給廩。",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p010:m0224"
+        },
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+          "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+        }
+      ],
+      "interpretation_note": "徐湛之卒、詔恤之後緊承三子，聿之與謙之事合述，恒之以下另有襲爵。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-song071-yu-death",
+      "person_id": "55a_u1m_otk",
+      "event_type": "death",
+      "source_term": "所殺",
+      "source_anchor": {
+        "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+        "start": 12,
+        "end": 14,
+        "surface": "所殺"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p011",
+          "quote": "三子：聿之、謙之，為元凶所殺。恒之嗣侯，尚太祖第十五女南陽公主，蚤卒，無子。聿之子孝嗣紹封，齊受禪，國除。",
+          "person_mention_id": "c-songshu-071-xuzhanzhi-complete:p011:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

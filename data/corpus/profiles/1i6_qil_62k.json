@@ -152,6 +152,50 @@
       "chapter_id": "c-songshu-042-liumuzhi-roll",
       "source_id": "s-songshu-042-liumuzhi-roll-ws1478172",
       "work_title": "宋書"
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "宋書卷七十一·徐湛之",
+      "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p005",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "悉以後車載之。太祖嫌其侈縱，每以為言。時安成公何勗，无忌之子也，臨汝公孟靈休，昶之子也，並各奢豪，與湛之共以肴膳、器服、車馬相尚。京邑為之語曰：「安成食，臨汝飾。」湛之二事之美，兼於何、孟。勗官至侍中，追諡荒公。靈休善彈棊，官至祕書監。",
+      "paragraph_ids": [
+        "c-songshu-071-xuzhanzhi-complete:p005"
+      ],
+      "mention_ids": [
+        "c-songshu-071-xuzhanzhi-complete:p005:m0116",
+        "c-songshu-071-xuzhanzhi-complete:p005:m0187"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-071-xuzhanzhi-complete:p005:m0116": "c-songshu-071-xuzhanzhi-complete:p005",
+        "c-songshu-071-xuzhanzhi-complete:p005:m0187": "c-songshu-071-xuzhanzhi-complete:p005"
+      },
+      "mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0116",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0116",
+          "mention_ids": [
+            "c-songshu-071-xuzhanzhi-complete:p005:m0116"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0187",
+          "mention_ids": [
+            "c-songshu-071-xuzhanzhi-complete:p005:m0187"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+      "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -295,18 +339,116 @@
           "source-evidence/song042-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+      "source": {
+        "title": "宋書卷七十一·徐湛之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "revision_id": 2485515,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷七十一·徐湛之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/song071-ws2485515.wikitext",
+        "raw_file_sha256": "271e5293fbe7a8cd22a724319792d4fd87887c8e245cf84ca64daf6595528d57",
+        "transcription_layout": "song071_xu_memorial",
+        "collation_witnesses": [
+          "source-evidence/songshu071-xu-jiang/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-song071-meng-father",
+      "subject_person_id": "1i6_qil_62k",
+      "object_person_id": "70y_je5_bm0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孟靈休，昶之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p005",
+          "quote": "湛之善於尺牘，音辭流暢。貴戚豪家，產業甚厚。室宇園池，貴遊莫及。伎樂之妙，冠絕一時。門生千餘人，皆三吳富人之子，姿質端妍，衣服鮮麗。每出入行遊，塗巷盈滿，泥雨日，悉以後車載之。太祖嫌其侈縱，每以為言。時安成公何勗，无忌之子也，臨汝公孟靈休，昶之子也，並各奢豪，與湛之共以肴膳、器服、車馬相尚。京邑為之語曰：「安成食，臨汝飾。」湛之二事之美，兼於何、孟。勗官至侍中，追諡荒公。靈休善彈棊，官至祕書監。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0116",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0120"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與南史及卷四十二同稱父昶。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "1i6_qil_62k": "孟靈休（平昌人）"
+    "1i6_qil_62k": "孟靈休（平昌人）",
+    "70y_je5_bm0": "孟昶"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-071-xuzhanzhi-complete:identity5-187",
+      "kind": "identity",
+      "person_id": "1i6_qil_62k",
+      "source_quote": "靈休善彈棊，官至祕書監",
+      "reading": "臨汝公孟靈休；官職、技能同見南史。",
+      "note": "臨汝公孟靈休；官職、技能同見南史。",
+      "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p005",
+      "start_codepoint": 187,
+      "end_codepoint": 198,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+      "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515"
+    }
+  ],
   "person_ids": [
     "1i6_qil_62k"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-song071-meng-father",
+      "subject_person_id": "1i6_qil_62k",
+      "object_person_id": "70y_je5_bm0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孟靈休，昶之子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-xuzhanzhi-complete",
+          "source_id": "s-songshu-071-xuzhanzhi-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-xuzhanzhi-complete:p005",
+          "quote": "湛之善於尺牘，音辭流暢。貴戚豪家，產業甚厚。室宇園池，貴遊莫及。伎樂之妙，冠絕一時。門生千餘人，皆三吳富人之子，姿質端妍，衣服鮮麗。每出入行遊，塗巷盈滿，泥雨日，悉以後車載之。太祖嫌其侈縱，每以為言。時安成公何勗，无忌之子也，臨汝公孟靈休，昶之子也，並各奢豪，與湛之共以肴膳、器服、車馬相尚。京邑為之語曰：「安成食，臨汝飾。」湛之二事之美，兼於何、孟。勗官至侍中，追諡荒公。靈休善彈棊，官至祕書監。",
+          "subject_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0116",
+          "object_person_mention_id": "c-songshu-071-xuzhanzhi-complete:p005:m0120"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與南史及卷四十二同稱父昶。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

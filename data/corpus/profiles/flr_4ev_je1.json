@@ -6,7 +6,8 @@
   "identity_note": "胡道安，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "道安"
+    "道安",
+    "章太后"
   ],
   "titles": [],
   "addresses": [],
@@ -80,6 +81,41 @@
       "chapter_id": "c-songshu-041-hu-daoan",
       "source_id": "s-songshu-041-hu-daoan-ws2634831",
       "work_title": "宋書"
+    },
+    {
+      "number": 63,
+      "category": "",
+      "title": "宋書卷六十三·殷景仁",
+      "paragraph_id": "c-songshu-063-yinjingren-complete:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "太祖所生章太后早亡，上奉太后所生蘇氏甚謹。六年，蘇氏卒，車駕親往臨哭，下詔曰：「朕夙罹偏罰，情事兼常，每思有以光隆懿戚，少申罔極之懷。而禮文遺逸，取正無所，監之前代，用否又殊，故惟疑累年，在心未遂。蘇夫人奄至傾殂，",
+      "paragraph_ids": [
+        "c-songshu-063-yinjingren-complete:p005"
+      ],
+      "mention_ids": [
+        "c-songshu-063-yinjingren-complete:p005:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-063-yinjingren-complete:p005:m0004": "c-songshu-063-yinjingren-complete:p005"
+      },
+      "mention_id": "c-songshu-063-yinjingren-complete:p005:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-063-yinjingren-complete:p005:m0004",
+          "mention_ids": [
+            "c-songshu-063-yinjingren-complete:p005:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-063",
+      "chapter_id": "c-songshu-063-yinjingren-complete",
+      "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -135,6 +171,32 @@
           "source-evidence/song041-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-songshu-063-yinjingren-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-063",
+      "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+      "source": {
+        "title": "宋書卷六十三·殷景仁",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118589",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2118589",
+        "revision_id": 2118589,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十三·殷景仁",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/calendar-context/songshu063-fixed2118589.wikitext",
+        "raw_file_sha256": "6eb0151b62e732d5d4ab564a92b9dc62fe7f2f765b66436f8560c963a014c223",
+        "collation_witnesses": [
+          "source-evidence/songshu063-yin-shen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -163,10 +225,63 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song063-daoan-mother",
+      "subject_person_id": "flr_4ev_je1",
+      "object_person_id": "8lg_t7o_oxm",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太后所生蘇氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p005",
+          "quote": "太祖所生章太后早亡，上奉太后所生蘇氏甚謹。六年，蘇氏卒，車駕親往臨哭，下詔曰：「朕夙罹偏罰，情事兼常，每思有以光隆懿戚，少申罔極之懷。而禮文遺逸，取正無所，監之前代，用否又殊，故惟疑累年，在心未遂。蘇夫人奄至傾殂，情禮莫寄，追思遠恨，與事而深。日月有期，將卜窀穸，便欲粗依春秋以貴之義，式遵二漢推恩之典。但動藉史筆，傳之後昆，稱心而行，或容未允。可時共詳論，以求其中。執筆永懷，益增感塞。」景仁議曰：「至德之感，靈啟厥祥，文母俔天，實熙皇祚。主上聿遵先典，號極徽崇，以貴之義，禮盡於此。蘇夫人階緣戚屬，情以事深，寒泉之思，實感聖懷，明詔爰發，詢求厥中。謹尋漢氏推恩加爵，于時承秦之弊，儒術蔑如，自君作故，罔或前典，懼非盛明所宜軌蹈。晉監二代，朝政之所因，君舉必書，哲王之所慎。體至公者，懸爵賞於無私，奉天統者，每屈情以申制。所以作孚萬國，貽則後昆。臣豫蒙博逮，謹露庸短。」上從之。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0004",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝之母章太后的所生母。按本書后妃傳，章太后即胡婕妤。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song063-wen-mother",
+      "subject_person_id": "3bh_k4m_fg4",
+      "object_person_id": "flr_4ev_je1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太祖所生章太后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p005",
+          "quote": "太祖所生章太后早亡，上奉太后所生蘇氏甚謹。六年，蘇氏卒，車駕親往臨哭，下詔曰：「朕夙罹偏罰，情事兼常，每思有以光隆懿戚，少申罔極之懷。而禮文遺逸，取正無所，監之前代，用否又殊，故惟疑累年，在心未遂。蘇夫人奄至傾殂，情禮莫寄，追思遠恨，與事而深。日月有期，將卜窀穸，便欲粗依春秋以貴之義，式遵二漢推恩之典。但動藉史筆，傳之後昆，稱心而行，或容未允。可時共詳論，以求其中。執筆永懷，益增感塞。」景仁議曰：「至德之感，靈啟厥祥，文母俔天，實熙皇祚。主上聿遵先典，號極徽崇，以貴之義，禮盡於此。蘇夫人階緣戚屬，情以事深，寒泉之思，實感聖懷，明詔爰發，詢求厥中。謹尋漢氏推恩加爵，于時承秦之弊，儒術蔑如，自君作故，罔或前典，懼非盛明所宜軌蹈。晉監二代，朝政之所因，君舉必書，哲王之所慎。體至公者，懸爵賞於無私，奉天統者，每屈情以申制。所以作孚萬國，貽則後昆。臣豫蒙博逮，謹露庸短。」上從之。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0000",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本書后妃傳胡道安生文帝及追號相應。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "3bh_k4m_fg4": "宋太祖義隆",
+    "8lg_t7o_oxm": "蘇夫人（宋文帝外祖母）",
     "flr_4ev_je1": "胡道安"
   },
   "dates": [],
@@ -241,6 +356,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "文帝生母胡氏；道安、道女兩讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song063-daoan-mother",
+      "subject_person_id": "flr_4ev_je1",
+      "object_person_id": "8lg_t7o_oxm",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太后所生蘇氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p005",
+          "quote": "太祖所生章太后早亡，上奉太后所生蘇氏甚謹。六年，蘇氏卒，車駕親往臨哭，下詔曰：「朕夙罹偏罰，情事兼常，每思有以光隆懿戚，少申罔極之懷。而禮文遺逸，取正無所，監之前代，用否又殊，故惟疑累年，在心未遂。蘇夫人奄至傾殂，情禮莫寄，追思遠恨，與事而深。日月有期，將卜窀穸，便欲粗依春秋以貴之義，式遵二漢推恩之典。但動藉史筆，傳之後昆，稱心而行，或容未允。可時共詳論，以求其中。執筆永懷，益增感塞。」景仁議曰：「至德之感，靈啟厥祥，文母俔天，實熙皇祚。主上聿遵先典，號極徽崇，以貴之義，禮盡於此。蘇夫人階緣戚屬，情以事深，寒泉之思，實感聖懷，明詔爰發，詢求厥中。謹尋漢氏推恩加爵，于時承秦之弊，儒術蔑如，自君作故，罔或前典，懼非盛明所宜軌蹈。晉監二代，朝政之所因，君舉必書，哲王之所慎。體至公者，懸爵賞於無私，奉天統者，每屈情以申制。所以作孚萬國，貽則後昆。臣豫蒙博逮，謹露庸短。」上從之。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0004",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝之母章太后的所生母。按本書后妃傳，章太后即胡婕妤。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song063-wen-mother",
+      "subject_person_id": "3bh_k4m_fg4",
+      "object_person_id": "flr_4ev_je1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太祖所生章太后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p005",
+          "quote": "太祖所生章太后早亡，上奉太后所生蘇氏甚謹。六年，蘇氏卒，車駕親往臨哭，下詔曰：「朕夙罹偏罰，情事兼常，每思有以光隆懿戚，少申罔極之懷。而禮文遺逸，取正無所，監之前代，用否又殊，故惟疑累年，在心未遂。蘇夫人奄至傾殂，情禮莫寄，追思遠恨，與事而深。日月有期，將卜窀穸，便欲粗依春秋以貴之義，式遵二漢推恩之典。但動藉史筆，傳之後昆，稱心而行，或容未允。可時共詳論，以求其中。執筆永懷，益增感塞。」景仁議曰：「至德之感，靈啟厥祥，文母俔天，實熙皇祚。主上聿遵先典，號極徽崇，以貴之義，禮盡於此。蘇夫人階緣戚屬，情以事深，寒泉之思，實感聖懷，明詔爰發，詢求厥中。謹尋漢氏推恩加爵，于時承秦之弊，儒術蔑如，自君作故，罔或前典，懼非盛明所宜軌蹈。晉監二代，朝政之所因，君舉必書，哲王之所慎。體至公者，懸爵賞於無私，奉天統者，每屈情以申制。所以作孚萬國，貽則後昆。臣豫蒙博逮，謹露庸短。」上從之。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0000",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p005:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本書后妃傳胡道安生文帝及追號相應。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

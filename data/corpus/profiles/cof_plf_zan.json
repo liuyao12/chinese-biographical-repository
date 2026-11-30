@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "cof_plf_zan",
+  "canonical_person_id": "cof_plf_zan",
+  "label": "陳載（陳準弟，國子助教）",
+  "identity_note": "陳載（陳準弟，國子助教），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "陳載"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 60,
+      "category": "",
+      "title": "宋書卷六十·范泰",
+      "paragraph_id": "c-songshu-060-fantai-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "昔中朝助教，亦用二品。潁川陳載已辟太保掾，而國子取為助教，即太尉准之弟。所貴在於得才，無繫於定品。教學不明，奬厲不著，今有職閑而學優者，可以本官領之，門地二品，宜以朝請領助教，既可以甄其名品，斯亦敦學之一隅。其二品才堪，自依舊從事",
+      "paragraph_ids": [
+        "c-songshu-060-fantai-complete:p006"
+      ],
+      "mention_ids": [
+        "c-songshu-060-fantai-complete:p006:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-060-fantai-complete:p006:m0013": "c-songshu-060-fantai-complete:p006"
+      },
+      "mention_id": "c-songshu-060-fantai-complete:p006:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-060-fantai-complete:p006:m0013",
+          "mention_ids": [
+            "c-songshu-060-fantai-complete:p006:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-060",
+      "chapter_id": "c-songshu-060-fantai-complete",
+      "source_id": "s-songshu-060-fantai-complete-ws1996694",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-060-fantai-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-060",
+      "source_id": "s-songshu-060-fantai-complete-ws1996694",
+      "source": {
+        "title": "宋書卷六十·范泰",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1996694",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1996694",
+        "revision_id": 1996694,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十·范泰",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/songshu/songshu060-ws1996694.wikitext",
+        "raw_file_sha256": "a9b03405240b25c24c2fa2b999e921483d7c1d78a3ed6f1eb1807a289bf02a97",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/songshu060-fan-xun/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song060-zai-zhun",
+      "subject_person_id": "cof_plf_zan",
+      "object_person_id": "np9_zbv_br5",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "太尉准之弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-060",
+          "chapter_id": "c-songshu-060-fantai-complete",
+          "source_id": "s-songshu-060-fantai-complete-ws1996694",
+          "paragraph_id": "c-songshu-060-fantai-complete:p006",
+          "quote": "昔中朝助教，亦用二品。潁川陳載已辟太保掾，而國子取為助教，即太尉准之弟。所貴在於得才，無繫於定品。教學不明，奬厲不著，今有職閑而學優者，可以本官領之，門地二品，宜以朝請領助教，既可以甄其名品，斯亦敦學之一隅。其二品才堪，自依舊從事。",
+          "subject_person_mention_id": "c-songshu-060-fantai-complete:p006:m0013",
+          "object_person_mention_id": "c-songshu-060-fantai-complete:p006:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "范泰舉朝廷助教舊例，陳載為陳準弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "cof_plf_zan": "陳載（陳準弟，國子助教）",
+    "np9_zbv_br5": "陳準"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-060-fantai-complete:source_review6-11",
+      "kind": "source_review",
+      "person_id": "cof_plf_zan",
+      "source_quote": "潁川陳載已辟太保掾，而國子取為助教",
+      "reading": "陳載在范泰上表的晉中朝例內。",
+      "note": "陳載在范泰上表的晉中朝例內。",
+      "paragraph_id": "c-songshu-060-fantai-complete:p006",
+      "start_codepoint": 11,
+      "end_codepoint": 28,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-060-fantai-complete",
+      "source_id": "s-songshu-060-fantai-complete-ws1996694"
+    }
+  ],
+  "person_ids": [
+    "cof_plf_zan"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song060-zai-zhun",
+      "subject_person_id": "cof_plf_zan",
+      "object_person_id": "np9_zbv_br5",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "太尉准之弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-060",
+          "chapter_id": "c-songshu-060-fantai-complete",
+          "source_id": "s-songshu-060-fantai-complete-ws1996694",
+          "paragraph_id": "c-songshu-060-fantai-complete:p006",
+          "quote": "昔中朝助教，亦用二品。潁川陳載已辟太保掾，而國子取為助教，即太尉准之弟。所貴在於得才，無繫於定品。教學不明，奬厲不著，今有職閑而學優者，可以本官領之，門地二品，宜以朝請領助教，既可以甄其名品，斯亦敦學之一隅。其二品才堪，自依舊從事。",
+          "subject_person_mention_id": "c-songshu-060-fantai-complete:p006:m0013",
+          "object_person_mention_id": "c-songshu-060-fantai-complete:p006:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "范泰舉朝廷助教舊例，陳載為陳準弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

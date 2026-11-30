@@ -94,6 +94,51 @@
       "chapter_id": "c-nanqishu-043-jiangxiao-complete",
       "source_id": "s-nanqishu-043-jiangxiao-complete-ws2400356",
       "work_title": "南齊書"
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "宋書卷七十一·江湛",
+      "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "在此。」兵士即殺舍吏，乃得湛。湛據窗受害，意色不撓。時年四十六。湛五子恁、恕、憼、愻、法壽，皆見殺。初，湛家數見怪異，未敗少日，所眠牀忽有數升血。世祖即位，追贈左光祿大夫、開府儀同三司，加散騎常侍，本官如故，諡曰忠簡公。",
+      "paragraph_ids": [
+        "c-songshu-071-jiangzhan-complete:p004",
+        "c-songshu-071-jiangzhan-complete:p005"
+      ],
+      "mention_ids": [
+        "c-songshu-071-jiangzhan-complete:p004:m0082",
+        "c-songshu-071-jiangzhan-complete:p005:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-071-jiangzhan-complete:p004:m0082": "c-songshu-071-jiangzhan-complete:p004",
+        "c-songshu-071-jiangzhan-complete:p005:m0002": "c-songshu-071-jiangzhan-complete:p005"
+      },
+      "mention_id": "c-songshu-071-jiangzhan-complete:p004:m0082",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0082",
+          "mention_ids": [
+            "c-songshu-071-jiangzhan-complete:p004:m0082"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-071-jiangzhan-complete:p005:m0002",
+          "mention_ids": [
+            "c-songshu-071-jiangzhan-complete:p005:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "chapter_id": "c-songshu-071-jiangzhan-complete",
+      "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -121,6 +166,33 @@
         "raw_file_sha256": "7a65e9b58b508ef0dbc64a4a650c99c30dcd94f8f13ea9a23d171f539174baed",
         "collation_witnesses": [
           "source-evidence/nanqi043-roll/jiang-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-songshu-071-jiangzhan-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-071",
+      "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+      "source": {
+        "title": "宋書卷七十一·江湛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2485515",
+        "revision_id": 2485515,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷七十一·江湛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/song071-ws2485515.wikitext",
+        "raw_file_sha256": "271e5293fbe7a8cd22a724319792d4fd87887c8e245cf84ca64daf6595528d57",
+        "transcription_layout": "song071_xu_memorial",
+        "collation_witnesses": [
+          "source-evidence/songshu071-xu-jiang/volume-reading.json"
         ]
       }
     }
@@ -152,14 +224,98 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song071-ren-father",
+      "subject_person_id": "1f8_p3a_fbi",
+      "object_person_id": "o1i_tao_gu1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "湛五子恁、恕、憼、愻、法壽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-jiangzhan-complete",
+          "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+          "quote": "上將廢劭，使湛具詔草。劭之入弒也，湛直上省，聞叫譟之聲，乃匿傍小屋中。劭遣收之，舍吏紿云：「不在此。」兵士即殺舍吏，乃得湛。湛據窗受害，意色不撓。時年四十六。湛五子恁、恕、憼、愻、法壽，皆見殺。初，湛家數見怪異，未敗少日，所眠牀忽有數升血。世祖即位，追贈左光祿大夫、開府儀同三司，加散騎常侍，本官如故，諡曰忠簡公。",
+          "subject_person_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0082",
+          "object_person_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "江湛五子事件，江恁另有婚事官稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song071-ren-spouse",
+      "subject_person_id": "1f8_p3a_fbi",
+      "object_person_id": "g4e_kxc_smi",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太祖第九女淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-jiangzhan-complete",
+          "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-jiangzhan-complete:p005",
+          "quote": "長子恁，尚太祖第九女淮陽長公主，為著作佐郎。",
+          "subject_person_mention_id": "c-songshu-071-jiangzhan-complete:p005:m0002",
+          "object_person_mention_id": "c-songshu-071-jiangzhan-complete:p005:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "淮陽長公主嫁江恁，另見南齊江斆傳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "1f8_p3a_fbi": "江恁（江斆父，著作郎）",
+    "g4e_kxc_smi": "淮陽公主（宋文帝女，江斆母）",
+    "o1i_tao_gu1": "江湛",
     "s2k_e90_mxi": "江斅〔天子四友〕"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-071-jiangzhan-complete:kinship4-79",
+      "kind": "kinship",
+      "person_id": "1f8_p3a_fbi",
+      "source_quote": "湛五子恁、恕、憼、愻、法壽，皆見殺",
+      "reading": "五子合敘，恁另立下文官婚附目。",
+      "note": "五子合敘，恁另立下文官婚附目。",
+      "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+      "start_codepoint": 79,
+      "end_codepoint": 96,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-071-jiangzhan-complete",
+      "source_id": "s-songshu-071-jiangzhan-complete-ws2485515"
+    },
+    {
+      "id": "c-songshu-071-jiangzhan-complete:kinship5-0",
+      "kind": "kinship",
+      "person_id": "1f8_p3a_fbi",
+      "source_quote": "長子恁，尚太祖第九女淮陽長公主，為著作佐郎",
+      "reading": "長子及文帝第九女皆明稱，官著作佐郎。",
+      "note": "長子及文帝第九女皆明稱，官著作佐郎。",
+      "paragraph_id": "c-songshu-071-jiangzhan-complete:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 21,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-071-jiangzhan-complete",
+      "source_id": "s-songshu-071-jiangzhan-complete-ws2485515"
+    }
+  ],
   "person_ids": [
     "1f8_p3a_fbi"
   ],
@@ -190,10 +346,92 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song071-ren-father",
+      "subject_person_id": "1f8_p3a_fbi",
+      "object_person_id": "o1i_tao_gu1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "湛五子恁、恕、憼、愻、法壽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-jiangzhan-complete",
+          "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+          "quote": "上將廢劭，使湛具詔草。劭之入弒也，湛直上省，聞叫譟之聲，乃匿傍小屋中。劭遣收之，舍吏紿云：「不在此。」兵士即殺舍吏，乃得湛。湛據窗受害，意色不撓。時年四十六。湛五子恁、恕、憼、愻、法壽，皆見殺。初，湛家數見怪異，未敗少日，所眠牀忽有數升血。世祖即位，追贈左光祿大夫、開府儀同三司，加散騎常侍，本官如故，諡曰忠簡公。",
+          "subject_person_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0082",
+          "object_person_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "江湛五子事件，江恁另有婚事官稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song071-ren-spouse",
+      "subject_person_id": "1f8_p3a_fbi",
+      "object_person_id": "g4e_kxc_smi",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太祖第九女淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-jiangzhan-complete",
+          "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-jiangzhan-complete:p005",
+          "quote": "長子恁，尚太祖第九女淮陽長公主，為著作佐郎。",
+          "subject_person_mention_id": "c-songshu-071-jiangzhan-complete:p005:m0002",
+          "object_person_mention_id": "c-songshu-071-jiangzhan-complete:p005:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "淮陽長公主嫁江恁，另見南齊江斆傳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-song071-ren-death",
+      "person_id": "1f8_p3a_fbi",
+      "event_type": "death",
+      "source_term": "見殺",
+      "source_anchor": {
+        "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+        "start": 94,
+        "end": 96,
+        "surface": "見殺"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-071",
+          "chapter_id": "c-songshu-071-jiangzhan-complete",
+          "source_id": "s-songshu-071-jiangzhan-complete-ws2485515",
+          "paragraph_id": "c-songshu-071-jiangzhan-complete:p004",
+          "quote": "上將廢劭，使湛具詔草。劭之入弒也，湛直上省，聞叫譟之聲，乃匿傍小屋中。劭遣收之，舍吏紿云：「不在此。」兵士即殺舍吏，乃得湛。湛據窗受害，意色不撓。時年四十六。湛五子恁、恕、憼、愻、法壽，皆見殺。初，湛家數見怪異，未敗少日，所眠牀忽有數升血。世祖即位，追贈左光祿大夫、開府儀同三司，加散騎常侍，本官如故，諡曰忠簡公。",
+          "person_mention_id": "c-songshu-071-jiangzhan-complete:p004:m0082"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

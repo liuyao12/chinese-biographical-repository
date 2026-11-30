@@ -697,6 +697,50 @@
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
       "work_title": "南齊書"
+    },
+    {
+      "number": 61,
+      "category": "",
+      "title": "宋書卷六十一·劉義真",
+      "paragraph_id": "c-songshu-061-yizhen-complete:p017",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "。為輔國將軍、南高平臨淮二郡太守，並未拜，為太宗所殺。三年，更以桂陽王休範第二子德嗣紹。為建威將軍、淮陵南彭城二郡太守。後廢帝元徽二年，與休範俱伏誅。國復絕。三年，復以臨澧忠侯襲第三子暠字淵華繼紹。為給事中。順帝昇明元年，薨，諡曰元王。又無子，國除。",
+      "paragraph_ids": [
+        "c-songshu-061-yizhen-complete:p017"
+      ],
+      "mention_ids": [
+        "c-songshu-061-yizhen-complete:p017:m0129",
+        "c-songshu-061-yizhen-complete:p017:m0163"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-061-yizhen-complete:p017:m0129": "c-songshu-061-yizhen-complete:p017",
+        "c-songshu-061-yizhen-complete:p017:m0163": "c-songshu-061-yizhen-complete:p017"
+      },
+      "mention_id": "c-songshu-061-yizhen-complete:p017:m0129",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-061-yizhen-complete:p017:m0129",
+          "mention_ids": [
+            "c-songshu-061-yizhen-complete:p017:m0129"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-061-yizhen-complete:p017:m0163",
+          "mention_ids": [
+            "c-songshu-061-yizhen-complete:p017:m0163"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "chapter_id": "c-songshu-061-yizhen-complete",
+      "source_id": "s-songshu-061-yizhen-complete-ws2410188",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -1608,6 +1652,33 @@
         "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
         "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
       }
+    },
+    {
+      "chapter_id": "c-songshu-061-yizhen-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "source_id": "s-songshu-061-yizhen-complete-ws2410188",
+      "source": {
+        "title": "宋書卷六十一·劉義真",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "revision_id": 2410188,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十一·劉義真",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song061-ws2410188.wikitext",
+        "raw_file_sha256": "d2374db261b938ebb1b51a2d273f89790bdb3909780b184f806208213c27bbe1",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu061-yizhen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -1636,11 +1707,38 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song061-de-father",
+      "subject_person_id": "uno_ub2_y7d",
+      "object_person_id": "fjv_3dz_w0m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桂陽王休範第二子德"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yizhen-complete",
+          "source_id": "s-songshu-061-yizhen-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yizhen-complete:p017",
+          "quote": "無子，南平王鑠第三子敬先為嗣。本名敬秀，既出繼而紹妃褚秀之孫女，故改焉。景和二年，為前廢帝所害。追贈中書侍郎，諡曰恭王。無子，太宗泰始元年，以世祖第二十一子晉熙王子輿字孝文為紹嗣，封廬陵王。為輔國將軍、南高平臨淮二郡太守，並未拜，為太宗所殺。三年，更以桂陽王休範第二子德嗣紹。為建威將軍、淮陵南彭城二郡太守。後廢帝元徽二年，與休範俱伏誅。國復絕。三年，復以臨澧忠侯襲第三子暠字淵華繼紹。為給事中。順帝昇明元年，薨，諡曰元王。又無子，國除。",
+          "subject_person_mention_id": "c-songshu-061-yizhen-complete:p017:m0134",
+          "object_person_mention_id": "c-songshu-061-yizhen-complete:p017:m0129"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兼有後文俱伏誅與原父同見。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "70w_jj6_ef1": "蕭氏（蕭惠基姊，桂陽王休範妃）",
-    "fjv_3dz_w0m": "桂陽王休範"
+    "fjv_3dz_w0m": "桂陽王休範",
+    "uno_ub2_y7d": "劉德（桂陽王休範第二子）"
   },
   "dates": [],
   "name_components": [],
@@ -1763,6 +1861,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "桂陽王休範妃為惠基姊。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song061-de-father",
+      "subject_person_id": "uno_ub2_y7d",
+      "object_person_id": "fjv_3dz_w0m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桂陽王休範第二子德"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yizhen-complete",
+          "source_id": "s-songshu-061-yizhen-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yizhen-complete:p017",
+          "quote": "無子，南平王鑠第三子敬先為嗣。本名敬秀，既出繼而紹妃褚秀之孫女，故改焉。景和二年，為前廢帝所害。追贈中書侍郎，諡曰恭王。無子，太宗泰始元年，以世祖第二十一子晉熙王子輿字孝文為紹嗣，封廬陵王。為輔國將軍、南高平臨淮二郡太守，並未拜，為太宗所殺。三年，更以桂陽王休範第二子德嗣紹。為建威將軍、淮陵南彭城二郡太守。後廢帝元徽二年，與休範俱伏誅。國復絕。三年，復以臨澧忠侯襲第三子暠字淵華繼紹。為給事中。順帝昇明元年，薨，諡曰元王。又無子，國除。",
+          "subject_person_mention_id": "c-songshu-061-yizhen-complete:p017:m0134",
+          "object_person_mention_id": "c-songshu-061-yizhen-complete:p017:m0129"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兼有後文俱伏誅與原父同見。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

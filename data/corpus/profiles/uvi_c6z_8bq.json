@@ -6,7 +6,8 @@
   "identity_note": "劉韞，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "劉韞"
+    "劉韞",
+    "韞"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,50 @@
       "chapter_id": "c-nanqishu-027-lianmin",
       "source_id": "s-nanqishu-027-lianmin-ws1508012",
       "work_title": "南齊書"
+    },
+    {
+      "number": 61,
+      "category": "",
+      "title": "宋書卷六十一·劉義恭",
+      "paragraph_id": "c-songshu-061-yigong-complete:p042",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "刺史。孝建元年，以宗室祗長子歆繼封。祗伏誅，歆還本。泰始三年，更以宗室韞第二子銑繼封。為祕書郎，與韞俱死。順帝昇明二年，復以宗室琨子績繼封。三年，薨。會齊受禪，國除。",
+      "paragraph_ids": [
+        "c-songshu-061-yigong-complete:p042"
+      ],
+      "mention_ids": [
+        "c-songshu-061-yigong-complete:p042:m0097",
+        "c-songshu-061-yigong-complete:p042:m0111"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-061-yigong-complete:p042:m0097": "c-songshu-061-yigong-complete:p042",
+        "c-songshu-061-yigong-complete:p042:m0111": "c-songshu-061-yigong-complete:p042"
+      },
+      "mention_id": "c-songshu-061-yigong-complete:p042:m0097",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-061-yigong-complete:p042:m0097",
+          "mention_ids": [
+            "c-songshu-061-yigong-complete:p042:m0097"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-061-yigong-complete:p042:m0111",
+          "mention_ids": [
+            "c-songshu-061-yigong-complete:p042:m0111"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "chapter_id": "c-songshu-061-yigong-complete",
+      "source_id": "s-songshu-061-yigong-complete-ws2410188",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -75,18 +120,100 @@
           "source-evidence/nanqishu027-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-songshu-061-yigong-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "source_id": "s-songshu-061-yigong-complete-ws2410188",
+      "source": {
+        "title": "宋書卷六十一·劉義恭",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "revision_id": 2410188,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十一·劉義恭",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song061-ws2410188.wikitext",
+        "raw_file_sha256": "d2374db261b938ebb1b51a2d273f89790bdb3909780b184f806208213c27bbe1",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu061-yigong-yiji/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-song061-xian-father",
+      "subject_person_id": "z9f_0r0_24r",
+      "object_person_id": "uvi_c6z_8bq",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宗室韞第二子銑"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yigong-complete",
+          "source_id": "s-songshu-061-yigong-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yigong-complete:p042",
+          "quote": "義恭長子朗字元明，出繼少帝，封南豐縣王，食邑千戶。為湘州刺史、持節、侍中，領射聲校尉。為元凶所殺。世祖即位，追贈前將軍、江州刺史。孝建元年，以宗室祗長子歆繼封。祗伏誅，歆還本。泰始三年，更以宗室韞第二子銑繼封。為祕書郎，與韞俱死。順帝昇明二年，復以宗室琨子績繼封。三年，薨。會齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-061-yigong-complete:p042:m0101",
+          "object_person_mention_id": "c-songshu-061-yigong-complete:p042:m0097"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉銑後與父一同遇害。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "uvi_c6z_8bq": "劉韞"
+    "uvi_c6z_8bq": "劉韞",
+    "z9f_0r0_24r": "劉銑（劉韞第二子，南豐王）"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "uvi_c6z_8bq"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-song061-xian-father",
+      "subject_person_id": "z9f_0r0_24r",
+      "object_person_id": "uvi_c6z_8bq",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宗室韞第二子銑"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yigong-complete",
+          "source_id": "s-songshu-061-yigong-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yigong-complete:p042",
+          "quote": "義恭長子朗字元明，出繼少帝，封南豐縣王，食邑千戶。為湘州刺史、持節、侍中，領射聲校尉。為元凶所殺。世祖即位，追贈前將軍、江州刺史。孝建元年，以宗室祗長子歆繼封。祗伏誅，歆還本。泰始三年，更以宗室韞第二子銑繼封。為祕書郎，與韞俱死。順帝昇明二年，復以宗室琨子績繼封。三年，薨。會齊受禪，國除。",
+          "subject_person_mention_id": "c-songshu-061-yigong-complete:p042:m0101",
+          "object_person_mention_id": "c-songshu-061-yigong-complete:p042:m0097"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉銑後與父一同遇害。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],
