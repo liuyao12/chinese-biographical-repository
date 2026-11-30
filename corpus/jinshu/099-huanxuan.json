@@ -27,17 +27,20 @@
     "raw_file_sha256": "710aeeace35e122a76ad7762035418cef8310c25020749273023c1b6a3af98d4",
     "raw_path": "sources/jinshu/wikisource-2644703-raw.wikitext",
     "accessed_on": "2026-10-20",
-    "text_scope": "partial_chapter",
+    "text_scope": "complete_biography_unit",
     "review_status": "text_checked",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collation_witnesses": [
+      "source-evidence/jin099-roll/volume-reading.json"
+    ]
   },
   "annotation": {
-    "status": "in_progress",
+    "status": "reviewed",
     "scope": "full_selected_biography_contextual_person_pass",
     "human_reviewed": false,
     "model": null,
     "reviewer": "Codex（AI代理）",
-    "completion_note": "完整選定單元逐人初讀；親屬依來源斷言與未決記錄分存，生卒／官爵等逐項補錄；未圖校，不代表全卷或全書已完成。",
+    "completion_note": "完整題傳按固定卷文逐段覆核，沿用既有段碼與提及，未解身份逐條列於卷證據。",
     "age_assertions": [
       {
         "id": "age-jin099-huanxuan-death",
@@ -538,7 +541,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p002",
@@ -635,7 +639,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p003",
@@ -1170,7 +1175,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p004",
@@ -1393,7 +1399,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p005",
@@ -1411,7 +1418,8 @@
           1049
         ]
       },
-      "mentions": []
+      "mentions": [],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p006",
@@ -2144,7 +2152,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p007",
@@ -2718,7 +2727,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p008",
@@ -3013,7 +3023,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p009",
@@ -3597,13 +3608,10 @@
           "start": 182,
           "end": 184,
           "surface": "楊廣",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；現庫379淮南太守楊廣與本傳楊佺期兄尚需原傳官歷接合，非按同名直接合併。",
-          "candidate_person_ids": [
-            "30f_010_724"
-          ]
+          "kind": "person",
+          "person_id": "lgk_p2n_cod",
+          "status": "contextual_provisional",
+          "interpretation_note": "《晉書》卷八十四佺期傳具兄廣、零口同戰及同死。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p009:m0185",
@@ -3640,13 +3648,10 @@
           "start": 203,
           "end": 204,
           "surface": "廣",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；現庫379淮南太守楊廣與本傳楊佺期兄尚需原傳官歷接合，非按同名直接合併。",
-          "candidate_person_ids": [
-            "30f_010_724"
-          ]
+          "kind": "person",
+          "person_id": "lgk_p2n_cod",
+          "status": "contextual_provisional",
+          "interpretation_note": "承本段南蠻校尉楊廣。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p009:m0221",
@@ -3723,13 +3728,10 @@
           "start": 300,
           "end": 302,
           "surface": "楊廣",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；現庫379淮南太守楊廣與本傳楊佺期兄尚需原傳官歷接合，非按同名直接合併。",
-          "candidate_person_ids": [
-            "30f_010_724"
-          ]
+          "kind": "person",
+          "person_id": "lgk_p2n_cod",
+          "status": "contextual_provisional",
+          "interpretation_note": "《晉書》卷八十四佺期傳具兄廣、零口同戰及同死。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p009:m0313",
@@ -3761,7 +3763,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p010",
@@ -4077,7 +4080,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "上文執偉為質"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p011",
@@ -4340,13 +4344,10 @@
           "start": 65,
           "end": 66,
           "surface": "廣",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；現庫379淮南太守楊廣與本傳楊佺期兄尚需原傳官歷接合，非按同名直接合併。",
-          "candidate_person_ids": [
-            "30f_010_724"
-          ]
+          "kind": "person",
+          "person_id": "lgk_p2n_cod",
+          "status": "contextual_provisional",
+          "interpretation_note": "承本段佺期兄廣，共擊桓玄及被殺。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p011:m0068",
@@ -4443,13 +4444,10 @@
           "start": 120,
           "end": 121,
           "surface": "廣",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；現庫379淮南太守楊廣與本傳楊佺期兄尚需原傳官歷接合，非按同名直接合併。",
-          "candidate_person_ids": [
-            "30f_010_724"
-          ]
+          "kind": "person",
+          "person_id": "lgk_p2n_cod",
+          "status": "contextual_provisional",
+          "interpretation_note": "承本段佺期兄廣，共擊桓玄及被殺。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p011:m0127",
@@ -4511,7 +4509,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p012",
@@ -5018,7 +5017,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p013",
@@ -5760,7 +5760,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p014",
@@ -6554,7 +6555,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p015",
@@ -6755,7 +6757,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p016",
@@ -7557,7 +7560,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p017",
@@ -8342,7 +8346,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p018",
@@ -8783,7 +8788,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p019",
@@ -9225,7 +9231,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p020",
@@ -9456,7 +9463,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p021",
@@ -11368,7 +11376,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p022",
@@ -11597,7 +11606,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p023",
@@ -12179,7 +12189,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p024",
@@ -12606,7 +12617,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p025",
@@ -13399,7 +13411,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p026",
@@ -13566,7 +13579,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p027",
@@ -13725,7 +13739,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p028",
@@ -14119,7 +14134,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "玄謂群黨"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p029",
@@ -14591,7 +14607,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p030",
@@ -15185,7 +15202,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p031",
@@ -15832,7 +15850,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p032",
@@ -16341,7 +16360,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p033",
@@ -16531,7 +16551,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p034",
@@ -16674,7 +16695,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p035",
@@ -17095,13 +17117,10 @@
           "start": 83,
           "end": 86,
           "surface": "張暢之",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；江夏相攻何澹之與宋047同事件；和403輔國張暢同人未證，不併少微張暢。",
-          "candidate_person_ids": [
-            "q7q_j3y_nhj"
-          ]
+          "kind": "person",
+          "person_id": "adl_wec_ik4",
+          "status": "contextual_provisional",
+          "interpretation_note": "《宋書》卷四十七同具江夏相，偕劉懷肅攻何澹之於西塞。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p035:m0091",
@@ -17248,13 +17267,10 @@
           "start": 209,
           "end": 212,
           "surface": "桓山客",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "平行宋047異名候選，未自動併既有仙客ID",
-          "candidate_person_ids": [
-            "jxk_yz0_g8j"
-          ]
+          "kind": "person",
+          "person_id": "jxk_yz0_g8j",
+          "status": "contextual_provisional",
+          "interpretation_note": "守偃月壘、與馮該孟山圖同守及生擒同，宋書作桓仙客。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p035:m0217",
@@ -17311,13 +17327,10 @@
           "start": 273,
           "end": 275,
           "surface": "山客",
-          "kind": "unresolved",
-          "person_id": null,
-          "status": "unresolved",
-          "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。；同段全稱桓山客與省稱山客保持一致；平行宋047仙客同事件候選，未升格同人，亦不另造fresh。",
-          "candidate_person_ids": [
-            "jxk_yz0_g8j"
-          ]
+          "kind": "person",
+          "person_id": "jxk_yz0_g8j",
+          "status": "contextual_provisional",
+          "interpretation_note": "同段承守偃月壘被擒的桓山客。"
         },
         {
           "id": "c-jinshu-099-huanxuan:p035:m0276",
@@ -17389,7 +17402,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p036",
@@ -18162,7 +18176,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     },
     {
       "id": "c-jinshu-099-huanxuan:p037",
@@ -18453,7 +18468,8 @@
           "status": "contextual_provisional",
           "interpretation_note": "依完整單元、引語範圍及平行來源作AI暫定辨識，未圖校。"
         }
-      ]
+      ],
+      "annotation_status": "reviewed"
     }
   ],
   "text_sha256": "ef8c7566049dd14e7df7d0edd58b615fca00eb382391667a1f420836a09bbeef"

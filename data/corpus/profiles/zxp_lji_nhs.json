@@ -6,7 +6,9 @@
   "identity_note": "郭文，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "郭文舉"
+    "郭文舉",
+    "郭文",
+    "文舉"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,50 @@
       "chapter_id": "c-jinshu-072-gehong",
       "source_id": "s-jinshu-072-gehong-ws2595548",
       "work_title": "晉書"
+    },
+    {
+      "number": 94,
+      "category": "",
+      "title": "晉書卷九十四·郭文",
+      "paragraph_id": "c-jinshu-094-guowen:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "郭文，字文舉，河內軹人也。少愛山水，尚嘉遁。年三十，每游山林，彌旬忘反。父母終，服畢，不娶，辭家遊名山，歷華陰之崖，以觀石室之石函。洛陽陷，乃步擔入吳興余杭大辟山中窮谷無人之地，倚木於樹，苫覆其上而居焉，",
+      "paragraph_ids": [
+        "c-jinshu-094-guowen:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-094-guowen:p001:m0000",
+        "c-jinshu-094-guowen:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-094-guowen:p001:m0000": "c-jinshu-094-guowen:p001",
+        "c-jinshu-094-guowen:p001:m0004": "c-jinshu-094-guowen:p001"
+      },
+      "mention_id": "c-jinshu-094-guowen:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-094-guowen:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-094-guowen:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-094-guowen:p001:m0004",
+          "mention_ids": [
+            "c-jinshu-094-guowen:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-094",
+      "chapter_id": "c-jinshu-094-guowen",
+      "source_id": "s-jinshu-094-guowen-ws5854886",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +120,32 @@
           "source-evidence/jin072-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-jinshu-094-guowen",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-094",
+      "source_id": "s-jinshu-094-guowen-ws5854886",
+      "source": {
+        "title": "晉書卷九十四·郭文",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=5854886",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=5854886",
+        "revision_id": 5854886,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十四·郭文",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin094-roll/ws5854886.wikitext",
+        "raw_file_sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+        "collation_witnesses": [
+          "source-evidence/jin094-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -82,6 +154,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-094-guowen:source_review1-324",
+      "kind": "source_review",
+      "person_id": "zxp_lji_nhs",
+      "source_quote": "余杭令顧颺與葛洪共造之",
+      "reading": "葛洪、郭文同事參卷七十二，已有人物記錄。",
+      "note": "葛洪、郭文同事參卷七十二，已有人物記錄。",
+      "paragraph_id": "c-jinshu-094-guowen:p001",
+      "start_codepoint": 324,
+      "end_codepoint": 335,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-094-guowen",
+      "source_id": "s-jinshu-094-guowen-ws5854886"
+    }
+  ],
   "person_ids": [
     "zxp_lji_nhs"
   ],

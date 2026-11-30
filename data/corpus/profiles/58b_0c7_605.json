@@ -9,7 +9,8 @@
     "干寳",
     "干寶",
     "干宝",
-    "寶"
+    "寶",
+    "于寶"
   ],
   "titles": [],
   "addresses": [],
@@ -493,6 +494,41 @@
       "chapter_id": "c-jinshu-082-ganbao",
       "source_id": "s-jinshu-082-ganbao-ws1777407",
       "work_title": "晉書"
+    },
+    {
+      "number": 95,
+      "category": "",
+      "title": "晉書卷九十五·韓友",
+      "paragraph_id": "c-jinshu-095-hanyou:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "友卜占神效甚多，而消殃轉禍，無不皆驗。于寶問其故，友曰：「筮封用五行相生殺，如案方投藥治病，以冷熱相救。其差與不差，不可必也。」友以元康六年舉賢良，元帝渡江，以為廣武將軍，永嘉末卒。",
+      "paragraph_ids": [
+        "c-jinshu-095-hanyou:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-095-hanyou:p004:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-095-hanyou:p004:m0019": "c-jinshu-095-hanyou:p004"
+      },
+      "mention_id": "c-jinshu-095-hanyou:p004:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-095-hanyou:p004:m0019",
+          "mention_ids": [
+            "c-jinshu-095-hanyou:p004:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "chapter_id": "c-jinshu-095-hanyou",
+      "source_id": "s-jinshu-095-hanyou-ws2812436",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
@@ -624,6 +660,32 @@
         "raw_file_sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
         "collation_witnesses": [
           "source-evidence/jin082-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-095-hanyou",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-095",
+      "source_id": "s-jinshu-095-hanyou-ws2812436",
+      "source": {
+        "title": "晉書卷九十五·韓友",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2812436",
+        "revision_id": 2812436,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷九十五·韓友",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin095-roll/ws2812436.wikitext",
+        "raw_file_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd",
+        "collation_witnesses": [
+          "source-evidence/jin095-roll/volume-reading.json"
         ]
       }
     },
