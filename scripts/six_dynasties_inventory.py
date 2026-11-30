@@ -138,6 +138,11 @@ def source_paragraphs(lines, layout=None):
             .replace('。」}}', '。」').replace('。}}其後', '。其後').replace('！}}而竟', '！而竟')
             for line in lines
         ]
+    if layout == 'songshu041_received_text':
+        return [
+            received_text(line.removeprefix(':').strip(' 　')).replace('{{*|妃音怡。}}', '')
+            for line in lines
+        ]
     if layout == 'jinshu056_received_text':
         return [received_text(line.removeprefix('{{quote|').removesuffix('}}').strip(' 　'))
                 for line in lines]

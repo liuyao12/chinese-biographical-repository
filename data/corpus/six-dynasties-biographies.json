@@ -4416,7 +4416,7 @@
       "sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
       "heading_survey": "complete",
       "heading_locator_scheme": "wikisource_equals_lines",
-      "embedded_account_survey": "partial",
+      "embedded_account_survey": "complete",
       "excluded_sections": [
         {
           "heading": "序",
@@ -4439,20 +4439,7 @@
           "reason": "數位校勘記。"
         }
       ],
-      "pending_boundaries": [
-        {
-          "person": "路瓊之、休之、茂之",
-          "first_line": 222,
-          "last_line": 232,
-          "note": "受封及仕歷穿插路太后事，含不連續文字。"
-        },
-        {
-          "person": "陳佛念",
-          "first_line": 285,
-          "last_line": 285,
-          "note": "陳氏父兄仕履並見，先核佛念獨敘受賄及被賜死的分段。"
-        }
-      ],
+      "pending_boundaries": [],
       "text_witness_units": [
         {
           "title": "順帝謝皇后",
@@ -4464,7 +4451,8 @@
             "c-songshu-041-xiefanjing-wyd:p001"
           ]
         }
-      ]
+      ],
+      "source_review_path": "source-evidence/song041-roll/volume-reading.json"
     },
     {
       "book_id": "b-songshu-042",
@@ -156517,113 +156505,337 @@
       ]
     },
     {
-      "book_id": "b-songshu-041",
       "title": "孝穆趙皇后",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zhao-anzong-full",
+      "chapter_path": "corpus/songshu/041-zhao-anzong-full.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-zhao-anzong-full:p001",
+        "c-songshu-041-zhao-anzong-full:p002",
+        "c-songshu-041-zhao-anzong-full:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
       "first_line": 155,
+      "last_line": 155,
       "start_codepoint": 0,
-      "last_line": 159,
-      "end_codepoint": 297,
-      "opening": "孝穆趙皇后諱安宗，下邳僮人",
-      "closing": "46#趙倫之|自有傳]]。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "end_codepoint": 38,
+      "opening": "孝穆趙皇后諱安宗，下邳僮",
+      "closing": "。父裔字彥冑，平原太守。",
+      "unit_kind": "headed_account",
       "heading_line": 154,
-      "heading_raw": "===孝穆趙皇后==="
+      "heading_raw": "===孝穆趙皇后===",
+      "continuation_spans": [
+        {
+          "first_line": 157,
+          "last_line": 157,
+          "start_codepoint": 0,
+          "end_codepoint": 98,
+          "opening": "后以晉穆帝{{YL|升平",
+          "closing": "宋初追崇號諡，陵曰興寧。"
+        },
+        {
+          "first_line": 159,
+          "last_line": 159,
+          "start_codepoint": 0,
+          "end_codepoint": 227,
+          "opening": "{{YL|永初二年}}，",
+          "closing": "。」於是追封裔臨賀縣侯。"
+        }
+      ],
+      "paragraph_slices": {
+        "c-songshu-041-zhao-anzong-full:p003": [
+          {
+            "start": 0,
+            "end": 220
+          }
+        ]
+      }
     },
     {
+      "title": "趙宣之、趙襲之與趙祖憐",
       "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zhao-anzong-full",
+      "chapter_path": "corpus/songshu/041-zhao-anzong-full.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-zhao-anzong-full:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 159,
+      "last_line": 159,
+      "start_codepoint": 227,
+      "end_codepoint": 297,
+      "opening": "裔長子宣之，仕至江乘令。",
+      "closing": "6#趙倫之|自有傳]]。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "孝穆趙皇后",
+      "paragraph_slices": {
+        "c-songshu-041-zhao-anzong-full:p003": [
+          {
+            "start": 220,
+            "end": 275
+          }
+        ]
+      }
+    },
+    {
       "title": "孝懿蕭皇后",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "chapter_path": "corpus/songshu/041-xiao-wenshou.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-xiao-wenshou:p001",
+        "c-songshu-041-xiao-wenshou:p002",
+        "c-songshu-041-xiao-wenshou:p003",
+        "c-songshu-041-xiao-wenshou:p004"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
       "first_line": 162,
+      "last_line": 162,
       "start_codepoint": 0,
-      "last_line": 170,
-      "end_codepoint": 65,
-      "opening": "孝懿蕭皇后諱文壽，蘭陵蘭陵",
-      "closing": "78#蕭思話|思話傳]]。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "end_codepoint": 36,
+      "opening": "孝懿蕭皇后諱文壽，蘭陵蘭",
+      "closing": "史。父卓字子略，洮陽令。",
+      "unit_kind": "headed_account",
       "heading_line": 161,
-      "heading_raw": "===孝懿蕭皇后==="
+      "heading_raw": "===孝懿蕭皇后===",
+      "continuation_spans": [
+        {
+          "first_line": 164,
+          "last_line": 164,
+          "start_codepoint": 0,
+          "end_codepoint": 293,
+          "opening": "孝穆后殂，孝皇帝娉后為繼",
+          "closing": "f>故有司奏猶稱太妃也。"
+        },
+        {
+          "first_line": 166,
+          "last_line": 166,
+          "start_codepoint": 0,
+          "end_codepoint": 36,
+          "opening": "上以恭孝為行，奉太后素謹",
+          "closing": "旦入朝太后，未嘗失時刻。"
+        },
+        {
+          "first_line": 168,
+          "last_line": 168,
+          "start_codepoint": 0,
+          "end_codepoint": 172,
+          "opening": "少帝即位，加崇曰太皇太后",
+          "closing": "葬。至是故稱后遺旨施行。"
+        }
+      ]
     },
     {
+      "title": "蕭卓、蕭源之",
       "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "chapter_path": "corpus/songshu/041-xiao-wenshou.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-xiao-wenshou:p005"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 170,
+      "last_line": 170,
+      "start_codepoint": 0,
+      "end_codepoint": 65,
+      "opening": "卓初與趙裔俱贈金紫光祿大",
+      "closing": "8#蕭思話|思話傳]]。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "孝懿蕭皇后"
+    },
+    {
       "title": "武敬臧皇后",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "chapter_path": "corpus/songshu/041-zang-aiqin.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-zang-aiqin:p001",
+        "c-songshu-041-zang-aiqin:p002"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
       "first_line": 173,
+      "last_line": 173,
       "start_codepoint": 0,
-      "last_line": 177,
-      "end_codepoint": 143,
-      "opening": "武敬臧皇后諱愛親，東莞人也",
-      "closing": "卷74#臧質|自有傳]]。",
-      "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "end_codepoint": 34,
+      "opening": "武敬臧皇后諱愛親，東莞人",
+      "closing": "郎。父儁字宣乂，郡功曹。",
+      "unit_kind": "headed_account",
       "heading_line": 172,
-      "heading_raw": "===武敬臧皇后==="
+      "heading_raw": "===武敬臧皇后===",
+      "continuation_spans": [
+        {
+          "first_line": 175,
+          "last_line": 175,
+          "start_codepoint": 0,
+          "end_codepoint": 124,
+          "opening": "后適高祖，生會稽宣長公主",
+          "closing": "法駕，迎梓宮祔葬初寧陵。"
+        }
+      ]
     },
     {
+      "title": "臧儁、臧燾與臧熹",
       "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zang-aiqin",
+      "chapter_path": "corpus/songshu/041-zang-aiqin.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-zang-aiqin:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 177,
+      "last_line": 177,
+      "start_codepoint": 0,
+      "end_codepoint": 143,
+      "opening": "宋初追贈儁金紫光祿大夫，",
+      "closing": "74#臧質|自有傳]]。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "武敬臧皇后"
+    },
+    {
       "title": "武帝張夫人",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 180,
-      "start_codepoint": 0,
-      "last_line": 180,
-      "end_codepoint": 211,
-      "opening": "武帝張夫人諱闕，不知何郡縣",
-      "closing": "，拜營陽王太妃。三年，薨。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zhang-que",
+      "chapter_path": "corpus/songshu/041-zhang-que.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-zhang-que:p001"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 180,
+      "last_line": 180,
+      "start_codepoint": 0,
+      "end_codepoint": 211,
+      "opening": "武帝張夫人諱闕，不知何郡",
+      "closing": "拜營陽王太妃。三年，薨。",
+      "unit_kind": "headed_account",
       "heading_line": 179,
-      "heading_raw": "===武帝張夫人===",
-      "title_note": "正文諱闕，原未載張夫人名。"
+      "heading_raw": "===武帝張夫人==="
     },
     {
-      "book_id": "b-songshu-041",
       "title": "少帝司馬皇后",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 183,
-      "start_codepoint": 0,
-      "last_line": 183,
-      "end_codepoint": 222,
-      "opening": "少帝司馬皇后諱茂英，<re",
-      "closing": "七，疑有誤。」</ref>",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "chapter_path": "corpus/songshu/041-sima-maoying.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-sima-maoying:p001"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 183,
+      "last_line": 183,
+      "start_codepoint": 0,
+      "end_codepoint": 222,
+      "opening": "少帝司馬皇后諱茂英，<r",
+      "closing": "，疑有誤。」</ref>",
+      "unit_kind": "headed_account",
       "heading_line": 182,
       "heading_raw": "===少帝司馬皇后==="
     },
     {
-      "book_id": "b-songshu-041",
       "title": "武帝胡婕妤",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 186,
-      "start_codepoint": 0,
-      "last_line": 190,
-      "end_codepoint": 13,
-      "opening": "武帝胡婕妤諱道安，<ref",
-      "closing": "太后兄子元慶，位至奉朝請。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-hu-daoan",
+      "chapter_path": "corpus/songshu/041-hu-daoan.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-hu-daoan:p001",
+        "c-songshu-041-hu-daoan:p002"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 186,
+      "last_line": 186,
+      "start_codepoint": 0,
+      "end_codepoint": 110,
+      "opening": "武帝胡婕妤諱道安，<re",
+      "closing": "徒。高祖踐阼，追贈婕妤。",
+      "unit_kind": "headed_account",
       "heading_line": 185,
-      "heading_raw": "===武帝胡婕妤==="
+      "heading_raw": "===武帝胡婕妤===",
+      "continuation_spans": [
+        {
+          "first_line": 188,
+          "last_line": 188,
+          "start_codepoint": 0,
+          "end_codepoint": 128,
+          "opening": "太祖即位，有司奏曰：「臣",
+          "closing": "陵曰熙寧。」立廟於京師。"
+        }
+      ]
+    },
+    {
+      "title": "胡元慶",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-hu-daoan",
+      "chapter_path": "corpus/songshu/041-hu-daoan.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-hu-daoan:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 190,
+      "last_line": 190,
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "opening": "太后兄子元慶，位至奉朝請",
+      "closing": "后兄子元慶，位至奉朝請。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "武帝胡婕妤"
     },
     {
       "book_id": "b-songshu-041",
@@ -156695,6 +156907,58 @@
         "c-songshu-041-luhuinan:p008"
       ],
       "mixed_chapter": true
+    },
+    {
+      "title": "路瓊之、路休之、路茂之",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-luhuinan",
+      "chapter_path": "corpus/songshu/041-luhuinan.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-luhuinan:p003",
+        "c-songshu-041-luhuinan:p004",
+        "c-songshu-041-luhuinan:p008"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 222,
+      "last_line": 222,
+      "start_codepoint": 37,
+      "end_codepoint": 162,
+      "opening": "{{YL|大明四年}}，",
+      "closing": "，居處服器，與帝子相侔。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "文帝路淑媛",
+      "continuation_spans": [
+        {
+          "first_line": 224,
+          "last_line": 224,
+          "start_codepoint": 0,
+          "end_codepoint": 101,
+          "opening": "瓊之宅與太常王僧達並門。",
+          "closing": "公子，豈可以此事加罪。」"
+        },
+        {
+          "first_line": 232,
+          "last_line": 232,
+          "start_codepoint": 0,
+          "end_codepoint": 267,
+          "opening": "瓊之為衡陽內史，先后卒。",
+          "closing": "因此陷休之等，宥其諸子。"
+        }
+      ],
+      "paragraph_slices": {
+        "c-songshu-041-luhuinan:p003": [
+          {
+            "start": 30,
+            "end": 148
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-041",
@@ -156832,20 +157096,57 @@
       "mixed_chapter": true
     },
     {
-      "book_id": "b-songshu-041",
       "title": "江斅讓婚表",
-      "unit_kind": "embedded_account",
-      "chapter_id": null,
-      "first_line": 245,
-      "start_codepoint": 0,
-      "last_line": 251,
-      "end_codepoint": 336,
-      "opening": "宋世諸主，莫不嚴妒，太宗每",
-      "closing": "，便當刊膚剪髮，投山竄海。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-jiangxiao-marriage",
+      "chapter_path": "corpus/songshu/041-jiangxiao-marriage.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-jiangxiao-marriage:p001",
+        "c-songshu-041-jiangxiao-marriage:p002",
+        "c-songshu-041-jiangxiao-marriage:p003",
+        "c-songshu-041-jiangxiao-marriage:p004"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 245,
+      "last_line": 245,
+      "start_codepoint": 0,
+      "end_codepoint": 67,
+      "opening": "宋世諸主，莫不嚴妒，太宗",
+      "closing": "乃使人為斅作表讓婚，曰：",
+      "unit_kind": "embedded_account",
+      "parent_heading": "孝武文穆王皇后",
+      "continuation_spans": [
+        {
+          "first_line": 247,
+          "last_line": 247,
+          "start_codepoint": 0,
+          "end_codepoint": 320,
+          "opening": ":伏承詔旨，當以臨汝公主",
+          "closing": "幸，仰緣聖貸，冒陳愚實。"
+        },
+        {
+          "first_line": 249,
+          "last_line": 249,
+          "start_codepoint": 0,
+          "end_codepoint": 766,
+          "opening": ":自晉氏以來，配尚王姬者",
+          "closing": "絕。傷理害義，難以具聞。"
+        },
+        {
+          "first_line": 251,
+          "last_line": 251,
+          "start_codepoint": 0,
+          "end_codepoint": 336,
+          "opening": ":夫螽斯之德，實致克昌；",
+          "closing": "便當刊膚剪髮，投山竄海。"
+        }
+      ]
     },
     {
       "book_id": "b-songshu-041",
@@ -157303,48 +157604,80 @@
       "mixed_chapter": true
     },
     {
-      "book_id": "b-songshu-041",
       "title": "文帝沈婕妤",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 267,
-      "start_codepoint": 0,
-      "last_line": 267,
-      "end_codepoint": 226,
-      "opening": "文帝沈婕妤諱容姬，<ref",
-      "closing": "，諡曰宣太后，陵號曰崇寧。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-shen-rongji",
+      "chapter_path": "corpus/songshu/041-shen-rongji.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-shen-rongji:p001",
+        "c-songshu-041-shen-rongji:p002"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 267,
+      "last_line": 267,
+      "start_codepoint": 0,
+      "end_codepoint": 226,
+      "opening": "文帝沈婕妤諱容姬，<re",
+      "closing": "諡曰宣太后，陵號曰崇寧。",
+      "unit_kind": "headed_account",
+      "heading_line": 266,
+      "heading_raw": "===文帝沈婕妤===",
       "continuation_spans": [
         {
           "first_line": 269,
-          "start_codepoint": 38,
           "last_line": 269,
+          "start_codepoint": 38,
           "end_codepoint": 57,
-          "opening": "又追贈太后父散騎常侍，母王",
-          "closing": "散騎常侍，母王氏成樂鄉君。"
+          "opening": "又追贈太后父散騎常侍，母",
+          "closing": "騎常侍，母王氏成樂鄉君。"
         }
       ],
-      "heading_line": 266,
-      "heading_raw": "===文帝沈婕妤==="
+      "paragraph_slices": {
+        "c-songshu-041-shen-rongji:p002": [
+          {
+            "start": 31,
+            "end": 50
+          }
+        ]
+      }
     },
     {
-      "book_id": "b-songshu-041",
       "title": "沈道慶",
-      "unit_kind": "embedded_account",
-      "chapter_id": null,
-      "first_line": 269,
-      "start_codepoint": 0,
-      "last_line": 269,
-      "end_codepoint": 38,
-      "opening": "以太后弟道慶為給事中。{{",
-      "closing": "贈通直散騎常侍，賜爵縣侯。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-shen-rongji",
+      "chapter_path": "corpus/songshu/041-shen-rongji.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-shen-rongji:p002"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 269,
+      "last_line": 269,
+      "start_codepoint": 0,
+      "end_codepoint": 38,
+      "opening": "以太后弟道慶為給事中。{",
+      "closing": "通直散騎常侍，賜爵縣侯。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "文帝沈婕妤",
+      "paragraph_slices": {
+        "c-songshu-041-shen-rongji:p002": [
+          {
+            "start": 0,
+            "end": 31
+          }
+        ]
+      }
     },
     {
       "book_id": "b-songshu-041",
@@ -157391,56 +157724,163 @@
       "mixed_chapter": true
     },
     {
-      "book_id": "b-songshu-041",
       "title": "明帝陳貴妃",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 281,
-      "start_codepoint": 0,
-      "last_line": 285,
-      "end_codepoint": 54,
-      "opening": "明帝陳貴妃諱妙登，丹陽建康",
-      "closing": "，侵亂朝政。昇明初，賜死。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-chen-miaodeng",
+      "chapter_path": "corpus/songshu/041-chen-miaodeng.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-chen-miaodeng:p001",
+        "c-songshu-041-chen-miaodeng:p002",
+        "c-songshu-041-chen-miaodeng:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 281,
+      "last_line": 281,
+      "start_codepoint": 0,
+      "end_codepoint": 229,
+      "opening": "明帝陳貴妃諱妙登，丹陽建",
+      "closing": "自稱李將軍，或自謂李統。",
+      "unit_kind": "headed_account",
       "heading_line": 280,
-      "heading_raw": "===明帝陳貴妃==="
+      "heading_raw": "===明帝陳貴妃===",
+      "continuation_spans": [
+        {
+          "first_line": 283,
+          "last_line": 283,
+          "start_codepoint": 0,
+          "end_codepoint": 297,
+          "opening": "太宗即位，拜貴妃，禮秩同",
+          "closing": "昇明初，降為蒼梧王太妃。"
+        },
+        {
+          "first_line": 285,
+          "last_line": 285,
+          "start_codepoint": 0,
+          "end_codepoint": 12,
+          "opening": "伯父照宗，中書通事舍人。",
+          "closing": "伯父照宗，中書通事舍人。"
+        },
+        {
+          "first_line": 285,
+          "last_line": 285,
+          "start_codepoint": 21,
+          "end_codepoint": 35,
+          "opening": "兄敬元，通直郎，南魯郡太",
+          "closing": "元，通直郎，南魯郡太守。"
+        }
+      ],
+      "paragraph_slices": {
+        "c-songshu-041-chen-miaodeng:p003": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 21,
+            "end": 35
+          }
+        ]
+      }
     },
     {
+      "title": "陳佛念",
       "book_id": "b-songshu-041",
-      "title": "後廢帝江皇后",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 288,
-      "start_codepoint": 0,
-      "last_line": 288,
-      "end_codepoint": 172,
-      "opening": "後廢帝江皇后諱簡珪，濟陽考",
-      "closing": "59#江智淵|自有傳]]。",
+      "chapter_id": "c-songshu-041-chen-miaodeng",
+      "chapter_path": "corpus/songshu/041-chen-miaodeng.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-chen-miaodeng:p003"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 285,
+      "last_line": 285,
+      "start_codepoint": 12,
+      "end_codepoint": 21,
+      "opening": "叔佛念，步兵校尉。",
+      "closing": "叔佛念，步兵校尉。",
+      "unit_kind": "embedded_account",
+      "parent_heading": "明帝陳貴妃",
+      "continuation_spans": [
+        {
+          "first_line": 285,
+          "last_line": 285,
+          "start_codepoint": 35,
+          "end_codepoint": 54,
+          "opening": "佛念大通貨賄，侵亂朝政。",
+          "closing": "侵亂朝政。昇明初，賜死。"
+        }
+      ],
+      "paragraph_slices": {
+        "c-songshu-041-chen-miaodeng:p003": [
+          {
+            "start": 12,
+            "end": 21
+          },
+          {
+            "start": 35,
+            "end": 54
+          }
+        ]
+      }
+    },
+    {
+      "title": "後廢帝江皇后",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-jiang-jiangui",
+      "chapter_path": "corpus/songshu/041-jiang-jiangui.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
+      "entry_checked": true,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-jiang-jiangui:p001"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 288,
+      "last_line": 288,
+      "start_codepoint": 0,
+      "end_codepoint": 172,
+      "opening": "後廢帝江皇后諱簡珪，濟陽",
+      "closing": "9#江智淵|自有傳]]。",
+      "unit_kind": "headed_account",
       "heading_line": 287,
       "heading_raw": "===後廢帝江皇后==="
     },
     {
-      "book_id": "b-songshu-041",
       "title": "明帝陳昭華",
-      "unit_kind": "headed_account",
-      "chapter_id": null,
-      "first_line": 291,
-      "start_codepoint": 0,
-      "last_line": 291,
-      "end_codepoint": 117,
-      "opening": "明帝陳昭華諱法容，丹陽建康",
-      "closing": "。順帝禪位，去皇太妃之號。",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-chen-farong",
+      "chapter_path": "corpus/songshu/041-chen-farong.json",
+      "mixed_chapter": true,
+      "full_text": true,
+      "first_pass": true,
       "entry_checked": true,
-      "full_text": false,
-      "first_pass": false,
-      "item_reviewed": false,
+      "item_reviewed": true,
+      "paragraph_ids": [
+        "c-songshu-041-chen-farong:p001"
+      ],
+      "source_layout": "songshu041_received_text",
+      "item_review_path": "source-evidence/song041-roll/volume-reading.json",
+      "first_line": 291,
+      "last_line": 291,
+      "start_codepoint": 0,
+      "end_codepoint": 117,
+      "opening": "明帝陳昭華諱法容，丹陽建",
+      "closing": "順帝禪位，去皇太妃之號。",
+      "unit_kind": "headed_account",
       "heading_line": 290,
       "heading_raw": "===明帝陳昭華==="
     },

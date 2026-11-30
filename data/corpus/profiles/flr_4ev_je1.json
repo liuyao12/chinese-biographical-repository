@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "flr_4ev_je1",
+  "canonical_person_id": "flr_4ev_je1",
+  "label": "胡道安",
+  "identity_note": "胡道安，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "道安"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 41,
+      "category": "",
+      "title": "宋書卷四十一·武帝胡婕妤",
+      "paragraph_id": "c-songshu-041-hu-daoan:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武帝胡婕妤諱道安，淮南人。義熙初，為高祖所納，生文帝。五年，被譴賜死，時年四十二。葬丹徒。高祖踐阼，追贈婕妤。",
+      "paragraph_ids": [
+        "c-songshu-041-hu-daoan:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-041-hu-daoan:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-hu-daoan:p001:m0006": "c-songshu-041-hu-daoan:p001"
+      },
+      "mention_id": "c-songshu-041-hu-daoan:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-hu-daoan:p001:m0006",
+          "mention_ids": [
+            "c-songshu-041-hu-daoan:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-hu-daoan",
+      "source_id": "s-songshu-041-hu-daoan-ws2634831",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-041-hu-daoan",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-hu-daoan-ws2634831",
+      "source": {
+        "title": "宋書卷四十一·武帝胡婕妤",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "revision_id": 2634831,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十一·武帝胡婕妤",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
+        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
+        "collation_witnesses": [
+          "source-evidence/song041-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song041-yilong-daoan",
+      "subject_person_id": "3bh_k4m_fg4",
+      "object_person_id": "flr_4ev_je1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "為高祖所納，生文帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-hu-daoan",
+          "source_id": "s-songshu-041-hu-daoan-ws2634831",
+          "paragraph_id": "c-songshu-041-hu-daoan:p001",
+          "quote": "武帝胡婕妤諱道安，淮南人。義熙初，為高祖所納，生文帝。五年，被譴賜死，時年四十二。葬丹徒。高祖踐阼，追贈婕妤。",
+          "subject_person_mention_id": "c-songshu-041-hu-daoan:p001:m0024",
+          "object_person_mention_id": "c-songshu-041-hu-daoan:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝生母胡氏；道安、道女兩讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "3bh_k4m_fg4": "宋太祖義隆",
+    "flr_4ev_je1": "胡道安"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-041-hu-daoan:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "flr_4ev_je1",
+      "source_quote": "武帝胡婕妤諱道安",
+      "reading": "通行據南史、御覽改，四庫與所閱乾隆四年刊影像作道女。",
+      "note": "通行據南史、御覽改，四庫與所閱乾隆四年刊影像作道女。",
+      "paragraph_id": "c-songshu-041-hu-daoan:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-hu-daoan",
+      "source_id": "s-songshu-041-hu-daoan-ws2634831"
+    }
+  ],
+  "person_ids": [
+    "flr_4ev_je1"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song041-yilong-daoan",
+      "subject_person_id": "3bh_k4m_fg4",
+      "object_person_id": "flr_4ev_je1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "為高祖所納，生文帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-hu-daoan",
+          "source_id": "s-songshu-041-hu-daoan-ws2634831",
+          "paragraph_id": "c-songshu-041-hu-daoan:p001",
+          "quote": "武帝胡婕妤諱道安，淮南人。義熙初，為高祖所納，生文帝。五年，被譴賜死，時年四十二。葬丹徒。高祖踐阼，追贈婕妤。",
+          "subject_person_mention_id": "c-songshu-041-hu-daoan:p001:m0024",
+          "object_person_mention_id": "c-songshu-041-hu-daoan:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝生母胡氏；道安、道女兩讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

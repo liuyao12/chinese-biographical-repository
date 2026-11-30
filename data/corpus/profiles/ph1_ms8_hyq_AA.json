@@ -14,7 +14,8 @@
     "宋王太后",
     "太后",
     "太皇太后",
-    "蕭太后"
+    "蕭太后",
+    "文壽"
   ],
   "titles": [
     {
@@ -879,6 +880,51 @@
       "work_title": "宋書"
     },
     {
+      "number": 41,
+      "category": "",
+      "title": "宋書卷四十一·孝懿蕭皇后",
+      "paragraph_id": "c-songshu-041-xiao-wenshou:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孝懿蕭皇后諱文壽，蘭陵蘭陵人也。祖亮字保祚，侍御史。父卓字子略，洮陽令。",
+      "paragraph_ids": [
+        "c-songshu-041-xiao-wenshou:p001",
+        "c-songshu-041-xiao-wenshou:p004"
+      ],
+      "mention_ids": [
+        "c-songshu-041-xiao-wenshou:p001:m0006",
+        "c-songshu-041-xiao-wenshou:p004:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-xiao-wenshou:p001:m0006": "c-songshu-041-xiao-wenshou:p001",
+        "c-songshu-041-xiao-wenshou:p004:m0008": "c-songshu-041-xiao-wenshou:p004"
+      },
+      "mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+          "mention_ids": [
+            "c-songshu-041-xiao-wenshou:p001:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-041-xiao-wenshou:p004:m0008",
+          "mention_ids": [
+            "c-songshu-041-xiao-wenshou:p004:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+      "work_title": "宋書"
+    },
+    {
       "number": 52,
       "category": "",
       "title": "南齊書卷五十二·丘靈鞠、檀超、卞彬、丘巨源",
@@ -967,6 +1013,32 @@
         "rights": "古代正文，固定數位見證；保留提供者歸屬。",
         "accessed_on": "2026-10-20",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+      "source": {
+        "title": "宋書卷四十一·孝懿蕭皇后",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "revision_id": 2634831,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十一·孝懿蕭皇后",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
+        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
+        "collation_witnesses": [
+          "source-evidence/song041-roll/volume-reading.json"
+        ]
       }
     }
   ],
@@ -1104,6 +1176,58 @@
       "human_reviewed": false,
       "reviewer": "Codex（AI代理）",
       "model": null
+    },
+    {
+      "id": "a-song041-wenshou-liang",
+      "subject_person_id": "ph1_ms8_hyq_AA",
+      "object_person_id": "ph1_ms8_hyq",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖亮字保祚，侍御史"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-xiao-wenshou",
+          "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+          "paragraph_id": "c-songshu-041-xiao-wenshou:p001",
+          "quote": "孝懿蕭皇后諱文壽，蘭陵蘭陵人也。祖亮字保祚，侍御史。父卓字子略，洮陽令。",
+          "subject_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖父官稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-wenshou-zhuo",
+      "subject_person_id": "ph1_ms8_hyq_AA",
+      "object_person_id": "ph1_ms8_hyq_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父卓字子略，洮陽令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-xiao-wenshou",
+          "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+          "paragraph_id": "c-songshu-041-xiao-wenshou:p001",
+          "quote": "孝懿蕭皇后諱文壽，蘭陵蘭陵人也。祖亮字保祚，侍御史。父卓字子略，洮陽令。",
+          "subject_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父字及洮陽令。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -1778,6 +1902,50 @@
       "model": null
     }
   ],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-041-xiao-wenshou:kinship2-0",
+      "kind": "kinship",
+      "person_id": "ph1_ms8_hyq_AA",
+      "source_quote": "孝穆后殂，孝皇帝娉后為繼室",
+      "reading": "繼室身份承前趙后，隨後明載所生道憐、道規。",
+      "note": "繼室身份承前趙后，隨後明載所生道憐、道規。",
+      "paragraph_id": "c-songshu-041-xiao-wenshou:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "source_id": "s-songshu-041-xiao-wenshou-ws2634831"
+    },
+    {
+      "id": "c-songshu-041-xiao-wenshou:source_review2-195",
+      "kind": "source_review",
+      "person_id": "ph1_ms8_hyq_AA",
+      "source_quote": "臣等請上宋王太后號皇太后",
+      "reading": "通行本按冊府元龜訂正，原校注載各本「臣等參受宋王太后號」。",
+      "note": "通行本按冊府元龜訂正，原校注載各本「臣等參受宋王太后號」。",
+      "paragraph_id": "c-songshu-041-xiao-wenshou:p002",
+      "start_codepoint": 195,
+      "end_codepoint": 207,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "source_id": "s-songshu-041-xiao-wenshou-ws2634831"
+    },
+    {
+      "id": "c-songshu-041-xiao-wenshou:source_review4-106",
+      "kind": "source_review",
+      "person_id": "ph1_ms8_hyq_AA",
+      "source_quote": "乃開別壙，與興寧陵合墳",
+      "reading": "遺令兼記別壙與合墳，沿原次序。",
+      "note": "遺令兼記別壙與合墳，沿原次序。",
+      "paragraph_id": "c-songshu-041-xiao-wenshou:p004",
+      "start_codepoint": 106,
+      "end_codepoint": 117,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-xiao-wenshou",
+      "source_id": "s-songshu-041-xiao-wenshou-ws2634831"
+    }
+  ],
   "person_ids": [
     "ph1_ms8_hyq_AA"
   ],
@@ -1915,6 +2083,58 @@
       "human_reviewed": false,
       "reviewer": "Codex（AI代理）",
       "model": null
+    },
+    {
+      "id": "a-song041-wenshou-liang",
+      "subject_person_id": "ph1_ms8_hyq_AA",
+      "object_person_id": "ph1_ms8_hyq",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖亮字保祚，侍御史"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-xiao-wenshou",
+          "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+          "paragraph_id": "c-songshu-041-xiao-wenshou:p001",
+          "quote": "孝懿蕭皇后諱文壽，蘭陵蘭陵人也。祖亮字保祚，侍御史。父卓字子略，洮陽令。",
+          "subject_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖父官稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-wenshou-zhuo",
+      "subject_person_id": "ph1_ms8_hyq_AA",
+      "object_person_id": "ph1_ms8_hyq_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父卓字子略，洮陽令"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-xiao-wenshou",
+          "source_id": "s-songshu-041-xiao-wenshou-ws2634831",
+          "paragraph_id": "c-songshu-041-xiao-wenshou:p001",
+          "quote": "孝懿蕭皇后諱文壽，蘭陵蘭陵人也。祖亮字保祚，侍御史。父卓字子略，洮陽令。",
+          "subject_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0006",
+          "object_person_mention_id": "c-songshu-041-xiao-wenshou:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父字及洮陽令。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

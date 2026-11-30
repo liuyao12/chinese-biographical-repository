@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "id": "rsi_ppt_qv1",
+  "canonical_person_id": "rsi_ppt_qv1",
+  "label": "張氏〔宋武帝夫人，名闕〕",
+  "identity_note": "張氏〔宋武帝夫人，名闕〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "張夫人"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 41,
+      "category": "",
+      "title": "宋書卷四十一·武帝張夫人",
+      "paragraph_id": "c-songshu-041-zhang-que:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武帝張夫人諱闕，不知何郡縣人也。義熙初，得幸高祖，生少帝，又生義興恭長公主惠媛。永初元年，拜為夫人。少帝即位，有司奏曰：「臣聞嚴親敬始，所因者本，克孝之道，由中被外。伏惟夫人德並坤元，徽音光劭，發祥兆慶，誕啟聖",
+      "paragraph_ids": [
+        "c-songshu-041-zhang-que:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-041-zhang-que:p001:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-zhang-que:p001:m0002": "c-songshu-041-zhang-que:p001"
+      },
+      "mention_id": "c-songshu-041-zhang-que:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-zhang-que:p001:m0002",
+          "mention_ids": [
+            "c-songshu-041-zhang-que:p001:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-zhang-que",
+      "source_id": "s-songshu-041-zhang-que-ws2634831",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-041-zhang-que",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-zhang-que-ws2634831",
+      "source": {
+        "title": "宋書卷四十一·武帝張夫人",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
+        "revision_id": 2634831,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷四十一·武帝張夫人",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
+        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
+        "collation_witnesses": [
+          "source-evidence/song041-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song041-yifu-que",
+      "subject_person_id": "0ab_f5d_337",
+      "object_person_id": "rsi_ppt_qv1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生少帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zhang-que",
+          "source_id": "s-songshu-041-zhang-que-ws2634831",
+          "paragraph_id": "c-songshu-041-zhang-que:p001",
+          "quote": "武帝張夫人諱闕，不知何郡縣人也。義熙初，得幸高祖，生少帝，又生義興恭長公主惠媛。永初元年，拜為夫人。少帝即位，有司奏曰：「臣聞嚴親敬始，所因者本，克孝之道，由中被外。伏惟夫人德並坤元，徽音光劭，發祥兆慶，誕啟聖明。宜崇極徽號，允備盛則。從春秋母以子貴之義，遵漢、晉推愛之典，謹上尊號為皇太后，宮曰永樂。」少帝既廢，太后還璽紱，隨居吳縣。太祖元嘉元年，拜營陽王太妃。三年，薨。",
+          "subject_person_mention_id": "c-songshu-041-zhang-que:p001:m0026",
+          "object_person_mention_id": "c-songshu-041-zhang-que:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生母為張夫人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-huiyuan-que",
+      "subject_person_id": "5i0_gbv_zz6",
+      "object_person_id": "rsi_ppt_qv1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "又生義興恭長公主惠媛"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zhang-que",
+          "source_id": "s-songshu-041-zhang-que-ws2634831",
+          "paragraph_id": "c-songshu-041-zhang-que:p001",
+          "quote": "武帝張夫人諱闕，不知何郡縣人也。義熙初，得幸高祖，生少帝，又生義興恭長公主惠媛。永初元年，拜為夫人。少帝即位，有司奏曰：「臣聞嚴親敬始，所因者本，克孝之道，由中被外。伏惟夫人德並坤元，徽音光劭，發祥兆慶，誕啟聖明。宜崇極徽號，允備盛則。從春秋母以子貴之義，遵漢、晉推愛之典，謹上尊號為皇太后，宮曰永樂。」少帝既廢，太后還璽紱，隨居吳縣。太祖元嘉元年，拜營陽王太妃。三年，薨。",
+          "subject_person_mention_id": "c-songshu-041-zhang-que:p001:m0037",
+          "object_person_mention_id": "c-songshu-041-zhang-que:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "義興恭長公主係張夫人所出。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "0ab_f5d_337": "宋少帝義符",
+    "5i0_gbv_zz6": "劉惠媛〔義興恭長公主〕",
+    "rsi_ppt_qv1": "張氏〔宋武帝夫人，名闕〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-041-zhang-que:identity1-0",
+      "kind": "identity",
+      "person_id": "rsi_ppt_qv1",
+      "source_quote": "武帝張夫人諱闕",
+      "reading": "兩書同記諱闕，闕表示原史未記所諱。人物引用以張夫人為原詞。",
+      "note": "兩書同記諱闕，闕表示原史未記所諱。人物引用以張夫人為原詞。",
+      "paragraph_id": "c-songshu-041-zhang-que:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-zhang-que",
+      "source_id": "s-songshu-041-zhang-que-ws2634831"
+    },
+    {
+      "id": "c-songshu-041-zhang-que:chronology1-152",
+      "kind": "chronology",
+      "person_id": "rsi_ppt_qv1",
+      "source_quote": "少帝既廢，太后還璽紱，隨居吳縣",
+      "reading": "太后還璽、營陽王太妃與其薨依次。",
+      "note": "太后還璽、營陽王太妃與其薨依次。",
+      "paragraph_id": "c-songshu-041-zhang-que:p001",
+      "start_codepoint": 152,
+      "end_codepoint": 167,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-041-zhang-que",
+      "source_id": "s-songshu-041-zhang-que-ws2634831"
+    }
+  ],
+  "person_ids": [
+    "rsi_ppt_qv1"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song041-yifu-que",
+      "subject_person_id": "0ab_f5d_337",
+      "object_person_id": "rsi_ppt_qv1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生少帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zhang-que",
+          "source_id": "s-songshu-041-zhang-que-ws2634831",
+          "paragraph_id": "c-songshu-041-zhang-que:p001",
+          "quote": "武帝張夫人諱闕，不知何郡縣人也。義熙初，得幸高祖，生少帝，又生義興恭長公主惠媛。永初元年，拜為夫人。少帝即位，有司奏曰：「臣聞嚴親敬始，所因者本，克孝之道，由中被外。伏惟夫人德並坤元，徽音光劭，發祥兆慶，誕啟聖明。宜崇極徽號，允備盛則。從春秋母以子貴之義，遵漢、晉推愛之典，謹上尊號為皇太后，宮曰永樂。」少帝既廢，太后還璽紱，隨居吳縣。太祖元嘉元年，拜營陽王太妃。三年，薨。",
+          "subject_person_mention_id": "c-songshu-041-zhang-que:p001:m0026",
+          "object_person_mention_id": "c-songshu-041-zhang-que:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生母為張夫人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song041-huiyuan-que",
+      "subject_person_id": "5i0_gbv_zz6",
+      "object_person_id": "rsi_ppt_qv1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "又生義興恭長公主惠媛"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "chapter_id": "c-songshu-041-zhang-que",
+          "source_id": "s-songshu-041-zhang-que-ws2634831",
+          "paragraph_id": "c-songshu-041-zhang-que:p001",
+          "quote": "武帝張夫人諱闕，不知何郡縣人也。義熙初，得幸高祖，生少帝，又生義興恭長公主惠媛。永初元年，拜為夫人。少帝即位，有司奏曰：「臣聞嚴親敬始，所因者本，克孝之道，由中被外。伏惟夫人德並坤元，徽音光劭，發祥兆慶，誕啟聖明。宜崇極徽號，允備盛則。從春秋母以子貴之義，遵漢、晉推愛之典，謹上尊號為皇太后，宮曰永樂。」少帝既廢，太后還璽紱，隨居吳縣。太祖元嘉元年，拜營陽王太妃。三年，薨。",
+          "subject_person_mention_id": "c-songshu-041-zhang-que:p001:m0037",
+          "object_person_mention_id": "c-songshu-041-zhang-que:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "義興恭長公主係張夫人所出。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
