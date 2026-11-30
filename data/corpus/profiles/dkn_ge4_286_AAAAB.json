@@ -9,7 +9,9 @@
     "幹",
     "安陽侯榦",
     "榦",
-    "安陽"
+    "安陽",
+    "平原王榦",
+    "子良"
   ],
   "titles": [
     {
@@ -63,6 +65,70 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·平原王榦",
+      "paragraph_id": "c-jinshu-038-simagan:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "平原王榦，字子良。少以公子魏時封安陽亭侯，稍遷撫軍中郎將，進爵平陽鄉侯。五等建，改封定陶伯。武帝踐阼，封平原王，邑萬一千三百戶，給鼓吹、駙馬二匹，加侍中之服。咸甯初，遣諸王之國，幹有篤疾，性理不恆，而頗清虛靜",
+      "paragraph_ids": [
+        "c-jinshu-038-simagan:p001",
+        "c-jinshu-038-simagan:p002",
+        "c-jinshu-038-simagan:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simagan:p001:m0000",
+        "c-jinshu-038-simagan:p001:m0006",
+        "c-jinshu-038-simagan:p002:m0000",
+        "c-jinshu-038-simagan:p004:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simagan:p001:m0000": "c-jinshu-038-simagan:p001",
+        "c-jinshu-038-simagan:p001:m0006": "c-jinshu-038-simagan:p001",
+        "c-jinshu-038-simagan:p002:m0000": "c-jinshu-038-simagan:p002",
+        "c-jinshu-038-simagan:p004:m0015": "c-jinshu-038-simagan:p004"
+      },
+      "mention_id": "c-jinshu-038-simagan:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simagan:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-038-simagan:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simagan:p001:m0006",
+          "mention_ids": [
+            "c-jinshu-038-simagan:p001:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simagan:p002:m0000",
+          "mention_ids": [
+            "c-jinshu-038-simagan:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simagan:p004:m0015",
+          "mention_ids": [
+            "c-jinshu-038-simagan:p004:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simagan",
+      "source_id": "s-jinshu-038-simagan-ws2444513",
+      "work_title": "晉書"
+    },
     {
       "number": 38,
       "category": "",
@@ -255,6 +321,32 @@
             }
           ]
         }
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-038-simagan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simagan-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·平原王榦",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·平原王榦",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12112,7 +12204,10 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
       }
     }
   ],
@@ -12169,12 +12264,66 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-guang-gan",
+      "subject_person_id": "oxk_0ta_exh",
+      "object_person_id": "dkn_ge4_286_AAAAB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有二子，世子廣早卒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simagan",
+          "source_id": "s-jinshu-038-simagan-ws2444513",
+          "paragraph_id": "c-jinshu-038-simagan:p004",
+          "quote": "東海王越興義，至洛陽，往視幹，幹閉門不通。越駐車良久，幹乃使人謝遣，而自於門間窺之。當時莫能測其意，或謂之有疾，或以為晦跡焉。永嘉五年薨，時年八十。會劉聰寇洛，不遑贈諡，有二子，世子廣早卒，次子永以太熙中封安德縣公，散騎常侍，皆為善士。遇難，合門堙滅。",
+          "subject_person_mention_id": "c-jinshu-038-simagan:p004:m0091",
+          "object_person_mention_id": "c-jinshu-038-simagan:p004:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段榦作幹；廣為世子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-yong-gan",
+      "subject_person_id": "dks_4p4_we5",
+      "object_person_id": "dkn_ge4_286_AAAAB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子永以太熙中封安德縣公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simagan",
+          "source_id": "s-jinshu-038-simagan-ws2444513",
+          "paragraph_id": "c-jinshu-038-simagan:p004",
+          "quote": "東海王越興義，至洛陽，往視幹，幹閉門不通。越駐車良久，幹乃使人謝遣，而自於門間窺之。當時莫能測其意，或謂之有疾，或以為晦跡焉。永嘉五年薨，時年八十。會劉聰寇洛，不遑贈諡，有二子，世子廣早卒，次子永以太熙中封安德縣公，散騎常侍，皆為善士。遇難，合門堙滅。",
+          "subject_person_mention_id": "c-jinshu-038-simagan:p004:m0097",
+          "object_person_mention_id": "c-jinshu-038-simagan:p004:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段只稱封爵太熙中。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "6qs_pjl_ub1": "穆張皇后",
     "dkn_ge4_286_AAAA": "司馬懿",
-    "dkn_ge4_286_AAAAB": "司馬幹"
+    "dkn_ge4_286_AAAAB": "司馬幹",
+    "dks_4p4_we5": "司馬永",
+    "oxk_0ta_exh": "司馬廣"
   },
   "dates": [],
   "name_components": [
@@ -12194,6 +12343,22 @@
       "human_reviewed": false,
       "model": null,
       "note": "姓名與原稱分開記錄；司馬姓據已核帝室父系暫分，女性姓據原稱，不補本名。傳中含諡號的敘事稱號不等同生前授號，未記任期不補。"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-038-simagan:chronology4-63",
+      "kind": "chronology",
+      "person_id": "dkn_ge4_286_AAAAB",
+      "source_quote": "永嘉五年薨，時年八十",
+      "reading": "永嘉之亂後不及贈諡，二子另有原句。",
+      "note": "永嘉之亂後不及贈諡，二子另有原句。",
+      "paragraph_id": "c-jinshu-038-simagan:p004",
+      "start_codepoint": 63,
+      "end_codepoint": 73,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-038-simagan",
+      "source_id": "s-jinshu-038-simagan-ws2444513"
     }
   ],
   "person_ids": [
@@ -12252,6 +12417,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-guang-gan",
+      "subject_person_id": "oxk_0ta_exh",
+      "object_person_id": "dkn_ge4_286_AAAAB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有二子，世子廣早卒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simagan",
+          "source_id": "s-jinshu-038-simagan-ws2444513",
+          "paragraph_id": "c-jinshu-038-simagan:p004",
+          "quote": "東海王越興義，至洛陽，往視幹，幹閉門不通。越駐車良久，幹乃使人謝遣，而自於門間窺之。當時莫能測其意，或謂之有疾，或以為晦跡焉。永嘉五年薨，時年八十。會劉聰寇洛，不遑贈諡，有二子，世子廣早卒，次子永以太熙中封安德縣公，散騎常侍，皆為善士。遇難，合門堙滅。",
+          "subject_person_mention_id": "c-jinshu-038-simagan:p004:m0091",
+          "object_person_mention_id": "c-jinshu-038-simagan:p004:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段榦作幹；廣為世子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-yong-gan",
+      "subject_person_id": "dks_4p4_we5",
+      "object_person_id": "dkn_ge4_286_AAAAB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子永以太熙中封安德縣公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simagan",
+          "source_id": "s-jinshu-038-simagan-ws2444513",
+          "paragraph_id": "c-jinshu-038-simagan:p004",
+          "quote": "東海王越興義，至洛陽，往視幹，幹閉門不通。越駐車良久，幹乃使人謝遣，而自於門間窺之。當時莫能測其意，或謂之有疾，或以為晦跡焉。永嘉五年薨，時年八十。會劉聰寇洛，不遑贈諡，有二子，世子廣早卒，次子永以太熙中封安德縣公，散騎常侍，皆為善士。遇難，合門堙滅。",
+          "subject_person_mention_id": "c-jinshu-038-simagan:p004:m0097",
+          "object_person_mention_id": "c-jinshu-038-simagan:p004:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段只稱封爵太熙中。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

@@ -61,6 +61,51 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 40,
+      "category": "",
+      "title": "晉書卷四十·賈充",
+      "paragraph_id": "c-jinshu-040-jiachong:p008",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "任職，褒貶在已，頗好進士，每有所薦達，必終始經緯之，是以士多歸焉。帝舅王恂嘗毀充，而充更進恂。或有背充以要權貴者，充皆陽以素意待之。而充無公方之操，不能正身率下，專以諂媚取容。",
+      "paragraph_ids": [
+        "c-jinshu-040-jiachong:p008",
+        "c-jinshu-040-jiachong:p013"
+      ],
+      "mention_ids": [
+        "c-jinshu-040-jiachong:p008:m0090",
+        "c-jinshu-040-jiachong:p013:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-040-jiachong:p008:m0090": "c-jinshu-040-jiachong:p008",
+        "c-jinshu-040-jiachong:p013:m0003": "c-jinshu-040-jiachong:p013"
+      },
+      "mention_id": "c-jinshu-040-jiachong:p008:m0090",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-040-jiachong:p008:m0090",
+          "mention_ids": [
+            "c-jinshu-040-jiachong:p008:m0090"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-040-jiachong:p013:m0003",
+          "mention_ids": [
+            "c-jinshu-040-jiachong:p013:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "chapter_id": "c-jinshu-040-jiachong",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
+      "work_title": "晉書"
+    },
+    {
       "number": 42,
       "category": "",
       "title": "王渾、王濟完整敘事單元",
@@ -129,10 +174,71 @@
       "chapter_id": "c-jinshu-043-shanjian",
       "source_id": "s-jinshu-043-shanjian",
       "work_title": "晉書"
+    },
+    {
+      "number": 45,
+      "category": "",
+      "title": "晉書卷四十五·任愷",
+      "paragraph_id": "c-jinshu-045-renkai:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "為帝所遇，欲專名勢，而庾純、張華、溫顒、向秀、和嶠之徒皆與愷善，楊珧、王恂、華廙等充所親敬，於是朋黨紛然。帝知之，召充、愷宴於式乾殿，而謂充等曰：「朝廷宜一，大臣當和。」充、愷各拜謝而罷。既而充、愷等以帝已知之而不責，結怨愈深，外相崇重，內甚不平。或為充謀曰：「愷總門下樞要",
+      "paragraph_ids": [
+        "c-jinshu-045-renkai:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-045-renkai:p003:m0037"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-045-renkai:p003:m0037": "c-jinshu-045-renkai:p003"
+      },
+      "mention_id": "c-jinshu-045-renkai:p003:m0037",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-045-renkai:p003:m0037",
+          "mention_ids": [
+            "c-jinshu-045-renkai:p003:m0037"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "chapter_id": "c-jinshu-045-renkai",
+      "source_id": "s-jinshu-045-renkai-ws2595687",
+      "work_title": "晉書"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jinshu-040-jiachong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-040",
+      "source_id": "s-jinshu-040-jiachong-ws2606035",
+      "source": {
+        "title": "晉書卷四十·賈充",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2606035",
+        "revision_id": 2606035,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十·賈充",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin040-ws2606035.wikitext",
+        "raw_file_sha256": "38ac429b64e7699696e334186968b077a2f66657c1ffcf597d58eca9d220f080",
+        "collation_witnesses": [
+          "source-evidence/jin040-roll/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-jinshu-042-taiyuan-wang",
       "work_id": "w-jinshu",
@@ -518,7 +624,10 @@
           ]
         },
         "rights": "古代原文及維基文庫數位轉錄；保留來源歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "collation_witnesses": [
+          "source-evidence/jin042-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -546,6 +655,32 @@
         "collation_witnesses": [
           "source-evidence/jin043-shanxia/reading.json",
           "source-evidence/jin043-shanjian/reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-045-renkai",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-045",
+      "source_id": "s-jinshu-045-renkai-ws2595687",
+      "source": {
+        "title": "晉書卷四十五·任愷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2595687",
+        "revision_id": 2595687,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十五·任愷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/witnesses/jin045-ws2595687.wikitext",
+        "raw_file_sha256": "caa053b497649ca478661493e4ff1b87fbe3432e480af71f0d0033f6e64693b0",
+        "collation_witnesses": [
+          "source-evidence/jin045-roll/volume-reading.json"
         ]
       }
     }

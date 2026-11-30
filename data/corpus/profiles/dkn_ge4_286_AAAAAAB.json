@@ -15,6 +15,41 @@
     {
       "number": 38,
       "category": "",
+      "title": "晉書卷三十八·東安王繇",
+      "paragraph_id": "c-jinshu-038-simayou:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "繇遭母喪在鄴，勸穎解兵而降。及王師敗績，穎怨繇，乃害之。後立琅邪王覲子長樂亭侯渾為東安王，以奉繇祀。尋薨，國除。",
+      "paragraph_ids": [
+        "c-jinshu-038-simayou:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simayou:p002:m0125"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simayou:p002:m0125": "c-jinshu-038-simayou:p002"
+      },
+      "mention_id": "c-jinshu-038-simayou:p002:m0125",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simayou:p002:m0125",
+          "mention_ids": [
+            "c-jinshu-038-simayou:p002:m0125"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simayou",
+      "source_id": "s-jinshu-038-simayou-ws2444513",
+      "work_title": "晉書"
+    },
+    {
+      "number": 38,
+      "category": "",
       "title": "宗室傳（覲、睿、渾父子選段）",
       "paragraph_id": "c-jinshu-038-langye-near-family:p002",
       "count": 1,
@@ -206,6 +241,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-038-simayou",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simayou-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·東安王繇",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·東安王繇",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-064-simahuan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
@@ -317,6 +378,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-hun-jin",
+      "subject_person_id": "dkn_ge4_286_AAAAAAB",
+      "object_person_id": "dkn_ge4_286_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "後立琅邪王覲子長樂亭侯渾為東安王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simayou",
+          "source_id": "s-jinshu-038-simayou-ws2444513",
+          "paragraph_id": "c-jinshu-038-simayou:p002",
+          "quote": "繇兄澹屢構繇于汝南王亮，亮不納。至是以繇專行誅賞，澹因隙譖之，亮惑其說，遂免繇官，以公就第，坐有悖言，廢徙帶方。永康初，征繇，復封，拜宗正卿，遷尚書，轉左僕射。惠帝之討成都王穎，時繇遭母喪在鄴，勸穎解兵而降。及王師敗績，穎怨繇，乃害之。後立琅邪王覲子長樂亭侯渾為東安王，以奉繇祀。尋薨，國除。",
+          "subject_person_mention_id": "c-jinshu-038-simayou:p002:m0125",
+          "object_person_mention_id": "c-jinshu-038-simayou:p002:m0120"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "舊章原錨點照錄，奉東安繇嗣和本生分列。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-jinshu064-pou-ritual-successor-hun",
@@ -563,6 +650,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-hun-jin",
+      "subject_person_id": "dkn_ge4_286_AAAAAAB",
+      "object_person_id": "dkn_ge4_286_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "後立琅邪王覲子長樂亭侯渾為東安王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simayou",
+          "source_id": "s-jinshu-038-simayou-ws2444513",
+          "paragraph_id": "c-jinshu-038-simayou:p002",
+          "quote": "繇兄澹屢構繇于汝南王亮，亮不納。至是以繇專行誅賞，澹因隙譖之，亮惑其說，遂免繇官，以公就第，坐有悖言，廢徙帶方。永康初，征繇，復封，拜宗正卿，遷尚書，轉左僕射。惠帝之討成都王穎，時繇遭母喪在鄴，勸穎解兵而降。及王師敗績，穎怨繇，乃害之。後立琅邪王覲子長樂亭侯渾為東安王，以奉繇祀。尋薨，國除。",
+          "subject_person_mention_id": "c-jinshu-038-simayou:p002:m0125",
+          "object_person_mention_id": "c-jinshu-038-simayou:p002:m0120"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "舊章原錨點照錄，奉東安繇嗣和本生分列。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-jinshu064-pou-ritual-successor-hun",

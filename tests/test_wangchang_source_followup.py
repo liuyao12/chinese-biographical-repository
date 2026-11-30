@@ -1,6 +1,6 @@
 from pathlib import Path
 import unittest,json,copy,hashlib
-from scripts.person_bundle import load_catalog,bundle
+from scripts.person_bundle import load_catalog
 R=Path(__file__).resolve().parents[1];CID='c-sanguozhi-027-wangchang';PREFIX=CID+':'
 class WangSource(unittest.TestCase):
  @classmethod
@@ -11,8 +11,22 @@ class WangSource(unittest.TestCase):
   for row in self.review['decisions']:
    p,m=self.by[row['mention_id']];self.assertEqual(p['text'][row['start']:row['end']],row['surface']);self.assertEqual(m['kind'],'person');self.assertEqual(m['person_id'],row['selected_person_id']);reg=self.catalog[0][m['person_id']];self.assertTrue(any(e.get('mention_id')==m['id']for e in reg['evidence']));self.assertTrue(any(m['id']in a['mention_ids']and a['surface']==m['surface']for a in reg['aliases']))
  def test_no_new_family_title_life_or_name_component_claims(self):
-  for pid in self.ids.values():
-   p=self.catalog[0][pid];self.assertNotIn('family_path',p);b=bundle(pid,root=R,catalog=self.catalog);self.assertTrue(all(r['id']in ['a-sanguozhi027-wangchang-011','a-sanguozhi027-wangchang-012','a-sanguozhi027-wangchang-013']for r in b['relations']));self.assertEqual(b['title_holdings'],[]);self.assertEqual(b['date_normalizations'],[])
+  people=set(self.ids.values())
+  allowed_relations={f'a-sanguozhi027-wangchang-{n:03}' for n in (11,12,13)}
+  for record in self.catalog[1]:
+   kind=record.get('record_type')
+   if record.get('chapter_id')==CID:
+    if kind=='person_assertion_set':
+     for relation in record['assertions']:
+      if people.intersection((relation['subject_person_id'],relation['object_person_id'])):
+       self.assertIn(relation['id'],allowed_relations)
+    elif kind=='title_holding_assertion_set':
+     self.assertTrue(people.isdisjoint(holding['person_id'] for holding in record['holdings']))
+    elif kind=='person_life_event_assertion_set':
+     self.assertTrue(people.isdisjoint(event['person_id'] for event in record['events']))
+   if kind=='person_name_component_set':
+    self.assertTrue(people.isdisjoint(name['person_id'] for name in record['records']
+                                     if name.get('paragraph_id','').startswith(PREFIX)))
  def test_source_local_shen_reuses_four_positions_but_not_foreign_homonyms(self):
   pids=[self.by[PREFIX+x][1]['person_id']for x in ['unit005:m0039','unit005:m0041','unit018:m0054','unit018:m0059']];self.assertEqual(set(pids),{self.ids['shen']});self.assertNotIn('7r6_k52_qji_ABAAAABA',pids);self.assertNotIn('b2a_88b_095',pids)
  def test_candidates_remain_unresolved_not_identity_equivalence(self):

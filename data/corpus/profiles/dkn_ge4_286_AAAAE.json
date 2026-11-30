@@ -9,7 +9,9 @@
     "駿",
     "扶風王駿",
     "王駿",
-    "汝陰王"
+    "汝陰王",
+    "扶風武王駿",
+    "子臧"
   ],
   "titles": [
     {
@@ -188,6 +190,70 @@
       "book_id": "b-jinshu-033",
       "chapter_id": "c-jinshu-033-sunshuo",
       "source_id": "s-jinshu-033-sunshuo-ws2650519",
+      "work_title": "晉書"
+    },
+    {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·扶風武王駿",
+      "paragraph_id": "c-jinshu-038-simajun:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "扶風武王駿，字子臧。幼聰惠，年五六歲能書疏，諷誦經籍，見者奇之。及長，清貞守道，宗室之中最為俊望，魏景初中，封平陽亭侯。齊王芳立，駿年八歲，為散騎常侍侍講焉。尋遷步兵、屯騎校尉，常侍如故。進爵鄉侯，出為平南將軍",
+      "paragraph_ids": [
+        "c-jinshu-038-simajun:p001",
+        "c-jinshu-038-simajun:p002",
+        "c-jinshu-038-simajun:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simajun:p001:m0000",
+        "c-jinshu-038-simajun:p001:m0007",
+        "c-jinshu-038-simajun:p002:m0031",
+        "c-jinshu-038-simajun:p005:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simajun:p001:m0000": "c-jinshu-038-simajun:p001",
+        "c-jinshu-038-simajun:p001:m0007": "c-jinshu-038-simajun:p001",
+        "c-jinshu-038-simajun:p002:m0031": "c-jinshu-038-simajun:p002",
+        "c-jinshu-038-simajun:p005:m0000": "c-jinshu-038-simajun:p005"
+      },
+      "mention_id": "c-jinshu-038-simajun:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simajun:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-038-simajun:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simajun:p001:m0007",
+          "mention_ids": [
+            "c-jinshu-038-simajun:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simajun:p002:m0031",
+          "mention_ids": [
+            "c-jinshu-038-simajun:p002:m0031"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simajun:p005:m0000",
+          "mention_ids": [
+            "c-jinshu-038-simajun:p005:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simajun",
+      "source_id": "s-jinshu-038-simajun-ws2444513",
       "work_title": "晉書"
     },
     {
@@ -503,6 +569,32 @@
             }
           ]
         }
+      }
+    },
+    {
+      "chapter_id": "c-jinshu-038-simajun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simajun-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·扶風武王駿",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·扶風武王駿",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12360,7 +12452,10 @@
         },
         "response_sha256": "6024484babc384e46d119f771afcfcc00dda04e96dfd57c6e2e220bfc11ca63f",
         "wikitext_sha256": "93fdc36293b084a3693b073808ba92095e730973f8e4c5b2b4dd19fb1e9cea4c",
-        "edition": "維基文庫數位轉錄，底本影像未核"
+        "edition": "維基文庫數位轉錄，底本影像未核",
+        "collation_witnesses": [
+          "source-evidence/jin039-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12748,7 +12843,10 @@
           ]
         },
         "rights": "古代原文及維基文庫數位轉錄；保留來源歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "collation_witnesses": [
+          "source-evidence/jin042-roll/volume-reading.json"
+        ]
       }
     },
     {
@@ -12857,11 +12955,91 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-jun-mother",
+      "subject_person_id": "dkn_ge4_286_AAAAE",
+      "object_person_id": "q6k_jro_wvy",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "駿有孝行，母伏太妃隨兄亮在官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0000",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首與本傳俱見。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-chang-jun",
+      "subject_person_id": "fqc_xwt_cm4",
+      "object_person_id": "dkn_ge4_286_AAAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有子十人，暢、歆最知名"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0138",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳記未列其餘八人姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-xin-jun",
+      "subject_person_id": "d13_re7_5i6",
+      "object_person_id": "dkn_ge4_286_AAAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有子十人，暢、歆最知名"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0140",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同父；歆母別見本傳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "d13_re7_5i6": "司馬歆",
     "dkn_ge4_286_AAAA": "司馬懿",
     "dkn_ge4_286_AAAAE": "司馬駿",
+    "fqc_xwt_cm4": "司馬暢",
     "q6k_jro_wvy": "伏夫人"
   },
   "dates": [],
@@ -12940,6 +13118,84 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jin038-jun-mother",
+      "subject_person_id": "dkn_ge4_286_AAAAE",
+      "object_person_id": "q6k_jro_wvy",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "駿有孝行，母伏太妃隨兄亮在官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0000",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首與本傳俱見。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-chang-jun",
+      "subject_person_id": "fqc_xwt_cm4",
+      "object_person_id": "dkn_ge4_286_AAAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有子十人，暢、歆最知名"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0138",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳記未列其餘八人姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin038-xin-jun",
+      "subject_person_id": "d13_re7_5i6",
+      "object_person_id": "dkn_ge4_286_AAAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有子十人，暢、歆最知名"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simajun",
+          "source_id": "s-jinshu-038-simajun-ws2444513",
+          "paragraph_id": "c-jinshu-038-simajun:p005",
+          "quote": "駿有孝行，母伏太妃隨兄亮在官，駿常涕泣思慕，若聞有疾，輒憂懼不食，或時委官定省。少好學，能著論，與荀顗論仁孝先後，文有可稱。及齊王攸出鎮，駿表諫懇切，以帝不從，遂發病薨。追贈大司馬，加侍中、假黃鉞。西土聞其薨也，泣者盈路，百姓為之樹碑，長老見碑無不下拜，其遺愛如此。有子十人，暢、歆最知名。",
+          "subject_person_mention_id": "c-jinshu-038-simajun:p005:m0140",
+          "object_person_mention_id": "c-jinshu-038-simajun:p005:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同父；歆母別見本傳。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

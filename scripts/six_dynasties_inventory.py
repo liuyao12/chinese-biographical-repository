@@ -124,6 +124,11 @@ def source_paragraphs(lines, layout=None):
     if layout == 'jinshu054_received_text':
         return [received_text(line.removeprefix('{{quote|').removeprefix('　　').removesuffix('}}'))
                 for line in lines]
+    if layout == 'jinshu045_received_text':
+        return source_paragraphs(
+            [line.replace('{{校|司|嗣}}', '司') for line in lines],
+            'jinshu064_received_text',
+        )
     if layout == 'jinshu056_received_text':
         return [received_text(line.removeprefix('{{quote|').removesuffix('}}').strip(' 　'))
                 for line in lines]

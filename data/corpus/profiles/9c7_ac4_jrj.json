@@ -6,11 +6,65 @@
   "identity_note": "王元姬，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "文明皇后"
+    "文明皇后",
+    "太后"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·齊獻王攸",
+      "paragraph_id": "c-jinshu-038-simayou-qi:p006",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，慮攸不安，為武帝敘漢淮南王、魏陳思故事而泣。臨崩，執攸手以授帝。先是太后有疾，既瘳，帝與攸奉觴上壽，攸以太后前疾危篤，因歔欷流涕，帝有愧焉。攸嘗侍帝疾，恆有憂戚之容，時人以此稱歎之。及太后臨崩，亦流涕謂帝曰：「桃符性急，而汝為兄不慈，我若遂不起，恐必不能相容。以是屬汝，勿",
+      "paragraph_ids": [
+        "c-jinshu-038-simayou-qi:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simayou-qi:p006:m0098",
+        "c-jinshu-038-simayou-qi:p006:m0116",
+        "c-jinshu-038-simayou-qi:p006:m0156"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simayou-qi:p006:m0098": "c-jinshu-038-simayou-qi:p006",
+        "c-jinshu-038-simayou-qi:p006:m0116": "c-jinshu-038-simayou-qi:p006",
+        "c-jinshu-038-simayou-qi:p006:m0156": "c-jinshu-038-simayou-qi:p006"
+      },
+      "mention_id": "c-jinshu-038-simayou-qi:p006:m0098",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simayou-qi:p006:m0098",
+          "mention_ids": [
+            "c-jinshu-038-simayou-qi:p006:m0098"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simayou-qi:p006:m0116",
+          "mention_ids": [
+            "c-jinshu-038-simayou-qi:p006:m0116"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simayou-qi:p006:m0156",
+          "mention_ids": [
+            "c-jinshu-038-simayou-qi:p006:m0156"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simayou-qi",
+      "source_id": "s-jinshu-038-simayou-qi-ws2444513",
+      "work_title": "晉書"
+    },
     {
       "number": 83,
       "category": "",
@@ -50,6 +104,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-038-simayou-qi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simayou-qi-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·齊獻王攸",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·齊獻王攸",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-083-jiangyou",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-083",
@@ -76,16 +156,71 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jin038-you-mother",
+      "subject_person_id": "cac_ca2_008",
+      "object_person_id": "9c7_ac4_jrj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "桃符性急，而汝為兄不慈"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simayou-qi",
+          "source_id": "s-jinshu-038-simayou-qi-ws2444513",
+          "paragraph_id": "c-jinshu-038-simayou-qi:p006",
+          "quote": "咸寧二年，代賈充為司空，侍中、太傅如故。初，攸特為文帝所寵愛，每見攸，輒撫床呼其小字曰「此桃符座也」，幾為太子者數矣。及帝寢疾，慮攸不安，為武帝敘漢淮南王、魏陳思故事而泣。臨崩，執攸手以授帝。先是太后有疾，既瘳，帝與攸奉觴上壽，攸以太后前疾危篤，因歔欷流涕，帝有愧焉。攸嘗侍帝疾，恆有憂戚之容，時人以此稱歎之。及太后臨崩，亦流涕謂帝曰：「桃符性急，而汝為兄不慈，我若遂不起，恐必不能相容。以是屬汝，勿忘我言。」",
+          "subject_person_mention_id": "c-jinshu-038-simayou-qi:p006:m0033",
+          "object_person_mention_id": "c-jinshu-038-simayou-qi:p006:m0098"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首文帝九男原段稱文明王皇后生武帝、攸，合卷三十一。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "9c7_ac4_jrj": "王元姬"
+    "9c7_ac4_jrj": "王元姬",
+    "cac_ca2_008": "司馬攸"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "9c7_ac4_jrj"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jin038-you-mother",
+      "subject_person_id": "cac_ca2_008",
+      "object_person_id": "9c7_ac4_jrj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "桃符性急，而汝為兄不慈"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-038",
+          "chapter_id": "c-jinshu-038-simayou-qi",
+          "source_id": "s-jinshu-038-simayou-qi-ws2444513",
+          "paragraph_id": "c-jinshu-038-simayou-qi:p006",
+          "quote": "咸寧二年，代賈充為司空，侍中、太傅如故。初，攸特為文帝所寵愛，每見攸，輒撫床呼其小字曰「此桃符座也」，幾為太子者數矣。及帝寢疾，慮攸不安，為武帝敘漢淮南王、魏陳思故事而泣。臨崩，執攸手以授帝。先是太后有疾，既瘳，帝與攸奉觴上壽，攸以太后前疾危篤，因歔欷流涕，帝有愧焉。攸嘗侍帝疾，恆有憂戚之容，時人以此稱歎之。及太后臨崩，亦流涕謂帝曰：「桃符性急，而汝為兄不慈，我若遂不起，恐必不能相容。以是屬汝，勿忘我言。」",
+          "subject_person_mention_id": "c-jinshu-038-simayou-qi:p006:m0033",
+          "object_person_mention_id": "c-jinshu-038-simayou-qi:p006:m0098"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首文帝九男原段稱文明王皇后生武帝、攸，合卷三十一。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

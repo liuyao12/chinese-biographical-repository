@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "id": "dod_638_pft",
+  "canonical_person_id": "dod_638_pft",
+  "label": "王矩〔弘農湖人，王濬子〕",
+  "identity_note": "王矩〔弘農湖人，王濬子〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "矩"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 42,
+      "category": "",
+      "title": "晉書卷四十二·王濬",
+      "paragraph_id": "c-jinshu-042-wangjun:p023",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，諡曰武。葬柏谷山，大營塋域，葬垣周四十五里，面別開一門，松柏茂盛。子矩嗣。",
+      "paragraph_ids": [
+        "c-jinshu-042-wangjun:p023",
+        "c-jinshu-042-wangjun:p024"
+      ],
+      "mention_ids": [
+        "c-jinshu-042-wangjun:p023:m0127",
+        "c-jinshu-042-wangjun:p024:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-042-wangjun:p023:m0127": "c-jinshu-042-wangjun:p023",
+        "c-jinshu-042-wangjun:p024:m0000": "c-jinshu-042-wangjun:p024"
+      },
+      "mention_id": "c-jinshu-042-wangjun:p023:m0127",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-042-wangjun:p023:m0127",
+          "mention_ids": [
+            "c-jinshu-042-wangjun:p023:m0127"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-042-wangjun:p024:m0000",
+          "mention_ids": [
+            "c-jinshu-042-wangjun:p024:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-042",
+      "chapter_id": "c-jinshu-042-wangjun",
+      "source_id": "s-jinshu-042-wangjun-ws2180524",
+      "work_title": "晉書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-042-wangjun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-042",
+      "source_id": "s-jinshu-042-wangjun-ws2180524",
+      "source": {
+        "title": "晉書卷四十二·王濬",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180524",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2180524",
+        "revision_id": 2180524,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷四十二·王濬",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin061-roll/external/j042-ws2180524.wikitext",
+        "raw_file_sha256": "9fb1077b863876cf1b51cc9be77972c5f5938e86a51e9dac46fa0f94071654d7",
+        "collation_witnesses": [
+          "source-evidence/jin042-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin042-ju-jun",
+      "subject_person_id": "dod_638_pft",
+      "object_person_id": "36c_6b6_4b3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子矩嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p023",
+          "quote": "濬平吳之後，以勳高位重，不復素業自居，乃玉食錦服，縱奢侈以自逸。其有辟引，多是蜀人，示不遺故舊也。後又轉濬撫軍大將軍、開府儀同三司，加特進，散騎常侍、後軍將軍如故。太康六年卒，時年八十，諡曰武。葬柏谷山，大營塋域，葬垣周四十五里，面別開一門，松柏茂盛。子矩嗣。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p023:m0127",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p023:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王濬卒後矩嗣，與同名王矩分條。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin042-chang-ju",
+      "subject_person_id": "h8a_vwv_ppp",
+      "object_person_id": "dod_638_pft",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "矩弟暢，散騎郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0002",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱弟，兼官散騎郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "36c_6b6_4b3": "王濬",
+    "dod_638_pft": "王矩〔弘農湖人，王濬子〕",
+    "h8a_vwv_ppp": "王暢〔弘農湖人，散騎郎〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "dod_638_pft"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin042-ju-jun",
+      "subject_person_id": "dod_638_pft",
+      "object_person_id": "36c_6b6_4b3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子矩嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p023",
+          "quote": "濬平吳之後，以勳高位重，不復素業自居，乃玉食錦服，縱奢侈以自逸。其有辟引，多是蜀人，示不遺故舊也。後又轉濬撫軍大將軍、開府儀同三司，加特進，散騎常侍、後軍將軍如故。太康六年卒，時年八十，諡曰武。葬柏谷山，大營塋域，葬垣周四十五里，面別開一門，松柏茂盛。子矩嗣。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p023:m0127",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p023:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王濬卒後矩嗣，與同名王矩分條。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin042-chang-ju",
+      "subject_person_id": "h8a_vwv_ppp",
+      "object_person_id": "dod_638_pft",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "矩弟暢，散騎郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-042",
+          "chapter_id": "c-jinshu-042-wangjun",
+          "source_id": "s-jinshu-042-wangjun-ws2180524",
+          "paragraph_id": "c-jinshu-042-wangjun:p024",
+          "quote": "矩弟暢，散騎郎。暢子粹，太康十年，武帝詔粹尚潁川公主，仕至魏郡太守。",
+          "subject_person_mention_id": "c-jinshu-042-wangjun:p024:m0002",
+          "object_person_mention_id": "c-jinshu-042-wangjun:p024:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原稱弟，兼官散騎郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

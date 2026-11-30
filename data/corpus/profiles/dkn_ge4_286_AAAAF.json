@@ -9,7 +9,9 @@
     "肜",
     "梁",
     "梁王肜",
-    "梁王"
+    "梁王",
+    "梁孝王肜",
+    "子徽"
   ],
   "titles": [
     {
@@ -214,6 +216,50 @@
       "book_id": "b-jinshu-036",
       "chapter_id": "c-jinshu-036-zhanghua",
       "source_id": "s-jinshu-036-zhanghua-ws2108231",
+      "work_title": "晉書"
+    },
+    {
+      "number": 38,
+      "category": "",
+      "title": "晉書卷三十八·梁孝王肜",
+      "paragraph_id": "c-jinshu-038-simarong:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "梁孝王肜，字子徽，清修恭慎，無他才能，以公子封平樂亭侯。及五等建，改封開平子。武帝踐阼，封梁王，邑五千三百五十八戶。及之國，遷北中郎將，督鄴城守事。",
+      "paragraph_ids": [
+        "c-jinshu-038-simarong:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-038-simarong:p001:m0000",
+        "c-jinshu-038-simarong:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-038-simarong:p001:m0000": "c-jinshu-038-simarong:p001",
+        "c-jinshu-038-simarong:p001:m0006": "c-jinshu-038-simarong:p001"
+      },
+      "mention_id": "c-jinshu-038-simarong:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-038-simarong:p001:m0000",
+          "mention_ids": [
+            "c-jinshu-038-simarong:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-038-simarong:p001:m0006",
+          "mention_ids": [
+            "c-jinshu-038-simarong:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "chapter_id": "c-jinshu-038-simarong",
+      "source_id": "s-jinshu-038-simarong-ws2444513",
       "work_title": "晉書"
     },
     {
@@ -834,6 +880,32 @@
       }
     },
     {
+      "chapter_id": "c-jinshu-038-simarong",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-038",
+      "source_id": "s-jinshu-038-simarong-ws2444513",
+      "source": {
+        "title": "晉書卷三十八·梁孝王肜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2444513",
+        "revision_id": 2444513,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "晉書卷三十八·梁孝王肜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/jin038-roll/received-ws2444513.wikitext",
+        "raw_file_sha256": "0ccab16e0c18edff6af7aa242c765c728b3f3e64ab3487a528513843281c2bb3",
+        "collation_witnesses": [
+          "source-evidence/jin038-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-jinshu-043-wangyan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
@@ -1187,6 +1259,22 @@
       "human_reviewed": false,
       "model": null,
       "note": "姓名與原稱分開記錄；司馬姓據已核帝室父系暫分，女性姓據原稱，不補本名。傳中含諡號的敘事稱號不等同生前授號，未記任期不補。"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-038-simarong:chronology5-121",
+      "kind": "chronology",
+      "person_id": "dkn_ge4_286_AAAAF",
+      "source_quote": "倫滅，詔以肜為太宰",
+      "reading": "與倫輔政、篡位時所授官的次序分列。",
+      "note": "與倫輔政、篡位時所授官的次序分列。",
+      "paragraph_id": "c-jinshu-038-simarong:p005",
+      "start_codepoint": 121,
+      "end_codepoint": 130,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-038-simarong",
+      "source_id": "s-jinshu-038-simarong-ws2444513"
     }
   ],
   "person_ids": [
