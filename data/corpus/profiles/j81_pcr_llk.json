@@ -168,6 +168,41 @@
       "work_title": "晉書"
     },
     {
+      "number": 49,
+      "category": "",
+      "title": "梁書卷四十九·鍾嶸",
+      "paragraph_id": "c-liangshu-049-zhongrong-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "鍾嶸字仲偉，潁川長社人，晉侍中雅七世孫也。父蹈，齊中軍參軍。",
+      "paragraph_ids": [
+        "c-liangshu-049-zhongrong-complete:p001"
+      ],
+      "mention_ids": [
+        "c-liangshu-049-zhongrong-complete:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-049-zhongrong-complete:p001:m0015": "c-liangshu-049-zhongrong-complete:p001"
+      },
+      "mention_id": "c-liangshu-049-zhongrong-complete:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-049-zhongrong-complete:p001:m0015",
+          "mention_ids": [
+            "c-liangshu-049-zhongrong-complete:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-049",
+      "chapter_id": "c-liangshu-049-zhongrong-complete",
+      "source_id": "s-liangshu-049-zhongrong-complete-ws1500650",
+      "work_title": "梁書"
+    },
+    {
       "number": 59,
       "category": "",
       "title": "晉書卷五十九·司馬宗",
@@ -831,6 +866,33 @@
           "source-evidence/jin078-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-liangshu-049-zhongrong-complete",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-049",
+      "source_id": "s-liangshu-049-zhongrong-complete-ws1500650",
+      "source": {
+        "title": "梁書卷四十九·鍾嶸",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1500650",
+        "revision_id": 1500650,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "梁書卷四十九·鍾嶸",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+        "raw_file_sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/liangshu049-zhong-zhou/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -859,9 +921,41 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-liang049zz-rong-ya",
+      "subject_person_id": "h1m_ql2_slz",
+      "object_person_id": "j81_pcr_llk",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "晉侍中雅七世孫也",
+        "ancestry_precision": "reported_generation",
+        "reported_generation_number": 7,
+        "source_number": "七",
+        "generation_distance": null,
+        "adopted_for_family_tree": false
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-049",
+          "chapter_id": "c-liangshu-049-zhongrong-complete",
+          "source_id": "s-liangshu-049-zhongrong-complete-ws1500650",
+          "paragraph_id": "c-liangshu-049-zhongrong-complete:p001",
+          "quote": "鍾嶸字仲偉，潁川長社人，晉侍中雅七世孫也。父蹈，齊中軍參軍。",
+          "subject_person_mention_id": "c-liangshu-049-zhongrong-complete:p001:m0000",
+          "object_person_mention_id": "c-liangshu-049-zhongrong-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳稱七世，未列各代；晉書成帝紀見侍中鍾雅。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "h1m_ql2_slz": "鍾嶸（字仲偉，撰《詩評》）",
     "j81_pcr_llk": "鍾雅〔本紀來源局部〕",
     "m2s_dhe_1kk": "鍾曅"
   },
@@ -893,6 +987,37 @@
       ],
       "status": "source_attested",
       "interpretation_note": "卷七十鍾曅早終。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-liang049zz-rong-ya",
+      "subject_person_id": "h1m_ql2_slz",
+      "object_person_id": "j81_pcr_llk",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "晉侍中雅七世孫也",
+        "ancestry_precision": "reported_generation",
+        "reported_generation_number": 7,
+        "source_number": "七",
+        "generation_distance": null,
+        "adopted_for_family_tree": false
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-049",
+          "chapter_id": "c-liangshu-049-zhongrong-complete",
+          "source_id": "s-liangshu-049-zhongrong-complete-ws1500650",
+          "paragraph_id": "c-liangshu-049-zhongrong-complete:p001",
+          "quote": "鍾嶸字仲偉，潁川長社人，晉侍中雅七世孫也。父蹈，齊中軍參軍。",
+          "subject_person_mention_id": "c-liangshu-049-zhongrong-complete:p001:m0000",
+          "object_person_mention_id": "c-liangshu-049-zhongrong-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳稱七世，未列各代；晉書成帝紀見侍中鍾雅。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

@@ -112,8 +112,18 @@ def source_paragraphs(lines, layout=None):
     if layout == 'nanshi033_xi_shao':
         return [received_text(line.replace("'''高平郗紹'''", '高平郗紹'))
                 for line in lines]
+    if layout == 'wikisource_inline_bold':
+        return [received_text(re.sub(r"'''([^']+)'''", r'\1', line))
+                for line in lines]
     if layout == 'wikisource_nested_character_conversion':
         return [received_text(received_text(line)) for line in lines]
+    if layout == 'songshu064_markup':
+        try:
+            from scripts.songshu064_projection import project_line
+        except ImportError:
+            from songshu064_projection import project_line
+        projected = [project_line(line)[0] for line in lines]
+        return [text for text in projected if text.strip()]
     if layout is None:
         return [received_text(line) for line in lines]
     if layout == 'jin096_split_issued_zhongyan':
