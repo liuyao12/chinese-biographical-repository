@@ -37,6 +37,10 @@ def rubbing_excerpt_errors(chapter, work, book):
 
 def errors(chapter,root,works,books):
  source=chapter.get('source',{});w=source.get('transcription_witness')
+ if isinstance(w,dict) and w.get('kind')=='excavation_inventory_transcription':
+  try: from .excavation_inventory import witness_errors
+  except ImportError: from excavation_inventory import witness_errors
+  return witness_errors(chapter, root)
  if isinstance(w,dict) and w.get('kind')=='published_epitaph_plate_columns':
   try:from .xiangshan_m9_epitaphs import plate_source_errors
   except ImportError:from xiangshan_m9_epitaphs import plate_source_errors
