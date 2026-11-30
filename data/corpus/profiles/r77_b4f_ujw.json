@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "朱牧",
-    "朱林"
+    "朱林",
+    "朱枚"
   ],
   "titles": [
     {
@@ -157,6 +158,50 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 16,
+      "category": "",
+      "title": "南史卷十六·朱齡石",
+      "paragraph_id": "c-nanshi-016-zhulingshi:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "乃開。諸軍雖進，未知處分，至白帝發書，曰：「衆軍悉從外水取成都；臧熹、朱枚于中水取廣漢；使羸弱乘髙艦十餘，由内水向黃武。」譙縱果備内水，使其大將譙道福戍涪城，遣其秦州刺史侯暉、僕射譙詵等屯彭模，夾水爲城。十年六月，齡石至彭模。七月，齡石率劉鍾、蒯恩等於北城斬侯暉、譙詵。朱枚",
+      "paragraph_ids": [
+        "c-nanshi-016-zhulingshi:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-016-zhulingshi:p003:m0176",
+        "c-nanshi-016-zhulingshi:p003:m0276"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-016-zhulingshi:p003:m0176": "c-nanshi-016-zhulingshi:p003",
+        "c-nanshi-016-zhulingshi:p003:m0276": "c-nanshi-016-zhulingshi:p003"
+      },
+      "mention_id": "c-nanshi-016-zhulingshi:p003:m0176",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-016-zhulingshi:p003:m0176",
+          "mention_ids": [
+            "c-nanshi-016-zhulingshi:p003:m0176"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-016-zhulingshi:p003:m0276",
+          "mention_ids": [
+            "c-nanshi-016-zhulingshi:p003:m0276"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-016",
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381",
+      "work_title": "南史"
+    },
     {
       "number": 25,
       "category": "",
@@ -320,6 +365,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-016",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381",
+      "source": {
+        "title": "南史卷十六·朱齡石",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
+        "revision_id": 1963381,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷十六·朱齡石",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
+        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3",
+        "transcription_layout": "wikisource_nested_character_conversion",
+        "collation_witnesses": [
+          "source-evidence/nanshi016-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-025-wangyi",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-025",
@@ -430,6 +502,20 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-016-zhulingshi:textual_variant3-276",
+      "kind": "textual_variant",
+      "person_id": "r77_b4f_ujw",
+      "source_quote": "朱枚至廣漢，復破譙道福別軍",
+      "reading": "宋書作朱林，同一行將、地點及所遇敵將。",
+      "note": "宋書作朱林，同一行將、地點及所遇敵將。",
+      "paragraph_id": "c-nanshi-016-zhulingshi:p003",
+      "start_codepoint": 276,
+      "end_codepoint": 289,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-016-zhulingshi",
+      "source_id": "s-nanshi-016-zhulingshi-ws1963381"
+    },
     {
       "id": "c-songshu-046-wangyi-ws:l31s3-r77_b4f_ujw",
       "paragraph_id": "c-songshu-046-wangyi-ws:p006",

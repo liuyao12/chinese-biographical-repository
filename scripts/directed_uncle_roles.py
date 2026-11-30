@@ -193,7 +193,47 @@ def _direction(p, subjects, objects, term):
     return False
 
 
+def _resumed_subject_follows_uncle(assertion, paragraphs, binding):
+    evidence = assertion.get('evidence', [])
+    if assertion.get('predicate') != 'paternal_uncle' or len(evidence) != 1:
+        return False
+    current = evidence[0]
+    hit = paragraphs.get(current.get('paragraph_id'))
+    prior = paragraphs.get(binding.get('previous_paragraph_id'))
+    if not hit or not prior or hit[0] != prior[0] or hit[0] != current.get('chapter_id'):
+        return False
+    paragraph, previous = hit[1], prior[1]
+    text = paragraph['text']
+    position = paragraph['source_position']
+    previous_position = previous['source_position']
+    if (position.get('first_line') != previous_position.get('last_line', 0) + 2
+            or position.get('revision_id') != previous_position.get('revision_id')
+            or current.get('quote') != text):
+        return False
+    subject = assertion.get('subject_person_id')
+    relative = assertion.get('object_person_id')
+    prior_marks = _mentions(previous, subject)
+    if subject == relative or not prior_marks or prior_marks[0]['start'] != 0:
+        return False
+    children = _mentions(paragraph, subject)
+    uncles = _mentions(paragraph, relative)
+    for uncle in uncles:
+        role = '叔父' + uncle['surface']
+        if (uncle['id'] == current.get('object_person_mention_id')
+                and uncle['start'] == len('後隨叔父')
+                and assertion['qualifiers'].get('source_term') == role
+                and text[:uncle['end'] + 3] == '後隨' + role + '歸晉，'
+                and any(m['id'] == current.get('subject_person_mention_id')
+                        and m['surface'] in prior_marks[0]['surface']
+                        and m['start'] > uncle['end'] for m in children)):
+            return True
+    return False
+
+
 def paternal_uncle_direction_valid(assertion, paragraphs):
+    binding = assertion.get('qualifiers', {}).get('source_clause_binding', {})
+    if binding.get('kind') == 'resumed_subject_follows_uncle':
+        return _resumed_subject_follows_uncle(assertion, paragraphs, binding)
     if assertion.get('id') == 'a-liang027-yinggong-uncle':
         try:
             from scripts.chenshu023_shenjunli import named

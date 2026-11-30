@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "18o_oop_oae",
+  "canonical_person_id": "18o_oop_oae",
+  "label": "劉靈哲生母（未名）",
+  "identity_note": "劉靈哲生母（未名），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "所生母"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 27,
+      "category": "",
+      "title": "南齊書卷二十七·劉靈哲",
+      "paragraph_id": "c-nanqishu-027-liulingzhe:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "靈哲所生母嘗病，靈哲躬自祈禱，夢見黃衣老公曰：「可取南山竹笋食之，疾立可愈。」靈哲驚覺，如言而疾瘳。",
+      "paragraph_ids": [
+        "c-nanqishu-027-liulingzhe:p002"
+      ],
+      "mention_ids": [
+        "c-nanqishu-027-liulingzhe:p002:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-027-liulingzhe:p002:m0002": "c-nanqishu-027-liulingzhe:p002"
+      },
+      "mention_id": "c-nanqishu-027-liulingzhe:p002:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-027-liulingzhe:p002:m0002",
+          "mention_ids": [
+            "c-nanqishu-027-liulingzhe:p002:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-027",
+      "chapter_id": "c-nanqishu-027-liulingzhe",
+      "source_id": "s-nanqishu-027-liulingzhe-ws1508012",
+      "work_title": "南齊書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-027-liulingzhe",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-027",
+      "source_id": "s-nanqishu-027-liulingzhe-ws1508012",
+      "source": {
+        "title": "南齊書卷二十七·劉靈哲",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
+        "revision_id": 1508012,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南齊書卷二十七·劉靈哲",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
+        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanqishu027-roll/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi027-lingzhe-biological-mother",
+      "subject_person_id": "g88_d3o_ezp",
+      "object_person_id": "18o_oop_oae",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "靈哲所生母嘗病"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-027",
+          "chapter_id": "c-nanqishu-027-liulingzhe",
+          "source_id": "s-nanqishu-027-liulingzhe-ws1508012",
+          "paragraph_id": "c-nanqishu-027-liulingzhe:p002",
+          "quote": "靈哲所生母嘗病，靈哲躬自祈禱，夢見黃衣老公曰：「可取南山竹笋食之，疾立可愈。」靈哲驚覺，如言而疾瘳。",
+          "subject_person_mention_id": "c-nanqishu-027-liulingzhe:p002:m0000",
+          "object_person_mention_id": "c-nanqishu-027-liulingzhe:p002:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生母未名，嫡母崔氏見下一段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "18o_oop_oae": "劉靈哲生母（未名）",
+    "g88_d3o_ezp": "劉靈哲"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanqishu-027-liulingzhe:textual_variant2-24",
+      "kind": "textual_variant",
+      "person_id": "18o_oop_oae",
+      "source_quote": "可取南山竹笋食之，疾立可愈",
+      "reading": "本傳作南山竹笋，南史記枕間所得藥似竹根。",
+      "note": "本傳作南山竹笋，南史記枕間所得藥似竹根。",
+      "paragraph_id": "c-nanqishu-027-liulingzhe:p002",
+      "start_codepoint": 24,
+      "end_codepoint": 37,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-027-liulingzhe",
+      "source_id": "s-nanqishu-027-liulingzhe-ws1508012"
+    }
+  ],
+  "person_ids": [
+    "18o_oop_oae"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi027-lingzhe-biological-mother",
+      "subject_person_id": "g88_d3o_ezp",
+      "object_person_id": "18o_oop_oae",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "靈哲所生母嘗病"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-027",
+          "chapter_id": "c-nanqishu-027-liulingzhe",
+          "source_id": "s-nanqishu-027-liulingzhe-ws1508012",
+          "paragraph_id": "c-nanqishu-027-liulingzhe:p002",
+          "quote": "靈哲所生母嘗病，靈哲躬自祈禱，夢見黃衣老公曰：「可取南山竹笋食之，疾立可愈。」靈哲驚覺，如言而疾瘳。",
+          "subject_person_mention_id": "c-nanqishu-027-liulingzhe:p002:m0000",
+          "object_person_mention_id": "c-nanqishu-027-liulingzhe:p002:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生母未名，嫡母崔氏見下一段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

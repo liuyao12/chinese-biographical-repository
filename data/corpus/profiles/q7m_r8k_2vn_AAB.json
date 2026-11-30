@@ -105,6 +105,41 @@
       "work_title": "南史"
     },
     {
+      "number": 36,
+      "category": "",
+      "title": "南齊書卷三十六·劉祥",
+      "paragraph_id": "c-nanqishu-036-liuxiang:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，卒官，祥就整妻求還資，事聞朝廷。於朝士多所貶忽。王奐爲僕射，祥與奐子融同載，行至中堂，見路人驅驢，祥曰：「驢！汝好爲之，如汝人才，皆已令僕。」著《連珠》十五首以寄其懷。辭曰：",
+      "paragraph_ids": [
+        "c-nanqishu-036-liuxiang:p004"
+      ],
+      "mention_ids": [
+        "c-nanqishu-036-liuxiang:p004:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-036-liuxiang:p004:m0041": "c-nanqishu-036-liuxiang:p004"
+      },
+      "mention_id": "c-nanqishu-036-liuxiang:p004:m0041",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-036-liuxiang:p004:m0041",
+          "mention_ids": [
+            "c-nanqishu-036-liuxiang:p004:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-036",
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+      "work_title": "南齊書"
+    },
+    {
       "number": 49,
       "category": "",
       "title": "彪排行、奐卒年、長沙妃受詔",
@@ -151,6 +186,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-036",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+      "source": {
+        "title": "南齊書卷三十六·劉祥",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1492438",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1492438",
+        "revision_id": 1492438,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南齊書卷三十六·劉祥",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanqishu/nanqishu036-ws1492438.wikitext",
+        "raw_file_sha256": "92145d58d9a7c1453e31e7b0808e65506f29beee0b965519bd5b91b44abddbc9",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanqishu036-liu/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-nanqishu-049-wanghuan-final-family",
       "work_id": "w-nanqishu",
@@ -238,6 +300,32 @@
   ],
   "relations": [
     {
+      "id": "a-qi036liu-rong-huan",
+      "subject_person_id": "q7m_r8k_2vn_AAB",
+      "object_person_id": "q7m_r8k_2vn_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "祥與奐子融同載"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-036",
+          "chapter_id": "c-nanqishu-036-liuxiang",
+          "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+          "paragraph_id": "c-nanqishu-036-liuxiang:p004",
+          "quote": "祥兄整爲廣州，卒官，祥就整妻求還資，事聞朝廷。於朝士多所貶忽。王奐爲僕射，祥與奐子融同載，行至中堂，見路人驅驢，祥曰：「驢！汝好爲之，如汝人才，皆已令僕。」著《連珠》十五首以寄其懷。辭曰：",
+          "subject_person_mention_id": "c-nanqishu-036-liuxiang:p004:m0041",
+          "object_person_mention_id": "c-nanqishu-036-liuxiang:p004:m0031"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段先記王奐任僕射，王奐之子為這一王融。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nan023-wanghuan-rong-father",
       "subject_person_id": "q7m_r8k_2vn_AAB",
       "object_person_id": "q7m_r8k_2vn_AA",
@@ -316,10 +404,52 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanqishu-036-liuxiang:identity4-37",
+      "kind": "identity",
+      "person_id": "q7m_r8k_2vn_AAB",
+      "source_quote": "祥與奐子融同載",
+      "reading": "奐子為王奐長子融，有父名銜接。",
+      "note": "奐子為王奐長子融，有父名銜接。",
+      "paragraph_id": "c-nanqishu-036-liuxiang:p004",
+      "start_codepoint": 37,
+      "end_codepoint": 44,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-036-liuxiang",
+      "source_id": "s-nanqishu-036-liuxiang-ws1492438"
+    }
+  ],
   "person_ids": [
     "q7m_r8k_2vn_AAB"
   ],
   "preferred_relations": [
+    {
+      "id": "a-qi036liu-rong-huan",
+      "subject_person_id": "q7m_r8k_2vn_AAB",
+      "object_person_id": "q7m_r8k_2vn_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "祥與奐子融同載"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-036",
+          "chapter_id": "c-nanqishu-036-liuxiang",
+          "source_id": "s-nanqishu-036-liuxiang-ws1492438",
+          "paragraph_id": "c-nanqishu-036-liuxiang:p004",
+          "quote": "祥兄整爲廣州，卒官，祥就整妻求還資，事聞朝廷。於朝士多所貶忽。王奐爲僕射，祥與奐子融同載，行至中堂，見路人驅驢，祥曰：「驢！汝好爲之，如汝人才，皆已令僕。」著《連珠》十五首以寄其懷。辭曰：",
+          "subject_person_mention_id": "c-nanqishu-036-liuxiang:p004:m0041",
+          "object_person_mention_id": "c-nanqishu-036-liuxiang:p004:m0031"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段先記王奐任僕射，王奐之子為這一王融。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nan023-wanghuan-rong-father",
       "subject_person_id": "q7m_r8k_2vn_AAB",

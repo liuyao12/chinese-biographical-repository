@@ -164,6 +164,68 @@
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
       "work_title": "南齊書"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "宋書卷七十六·宗慤",
+      "paragraph_id": "c-songshu-076-zongque-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "宗慤字元幹，南陽人也。叔父炳，高尚不仕。慤年少時，炳問其志，慤曰：「願乘長風破萬里浪。」炳曰：「汝不富貴，即破我家矣。」兄泌娶妻，始入門，夜被劫，慤年十四，挺身拒賊，賊十餘人皆披散，不得入室。時天下無事，士人並以文義為業，炳素高",
+      "paragraph_ids": [
+        "c-songshu-076-zongque-complete:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-076-zongque-complete:p001:m0013",
+        "c-songshu-076-zongque-complete:p001:m0025",
+        "c-songshu-076-zongque-complete:p001:m0044",
+        "c-songshu-076-zongque-complete:p001:m0111"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-076-zongque-complete:p001:m0013": "c-songshu-076-zongque-complete:p001",
+        "c-songshu-076-zongque-complete:p001:m0025": "c-songshu-076-zongque-complete:p001",
+        "c-songshu-076-zongque-complete:p001:m0044": "c-songshu-076-zongque-complete:p001",
+        "c-songshu-076-zongque-complete:p001:m0111": "c-songshu-076-zongque-complete:p001"
+      },
+      "mention_id": "c-songshu-076-zongque-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-076-zongque-complete:p001:m0013",
+          "mention_ids": [
+            "c-songshu-076-zongque-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-076-zongque-complete:p001:m0025",
+          "mention_ids": [
+            "c-songshu-076-zongque-complete:p001:m0025"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-076-zongque-complete:p001:m0044",
+          "mention_ids": [
+            "c-songshu-076-zongque-complete:p001:m0044"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-076-zongque-complete:p001:m0111",
+          "mention_ids": [
+            "c-songshu-076-zongque-complete:p001:m0111"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-076",
+      "chapter_id": "c-songshu-076-zongque-complete",
+      "source_id": "s-songshu-076-zongque-complete-ws1997726",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -180,7 +242,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1762878",
         "revision_id": 1762878,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -244,6 +306,32 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "rights": "古籍原文；固定Kanripo數位見證"
       }
+    },
+    {
+      "chapter_id": "c-songshu-076-zongque-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-076",
+      "source_id": "s-songshu-076-zongque-complete-ws1997726",
+      "source": {
+        "title": "宋書卷七十六·宗慤",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1997726",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1997726",
+        "revision_id": 1997726,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷七十六·宗慤",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/songshu/song076-ws1997726.wikitext",
+        "raw_file_sha256": "877822cd4d2b9c8c0fbad998fe4edabb3050c9588eb3336bf3f59bc1df7bba77",
+        "collation_witnesses": [
+          "source-evidence/songshu076-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -273,14 +361,57 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song076-zong-bing",
+      "subject_person_id": "af1_11d_057",
+      "object_person_id": "nwk_pqi_g48",
+      "predicate": "paternal_uncle",
+      "qualifiers": {
+        "source_term": "叔父炳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-076",
+          "chapter_id": "c-songshu-076-zongque-complete",
+          "source_id": "s-songshu-076-zongque-complete-ws1997726",
+          "paragraph_id": "c-songshu-076-zongque-complete:p001",
+          "quote": "宗慤字元幹，南陽人也。叔父炳，高尚不仕。慤年少時，炳問其志，慤曰：「願乘長風破萬里浪。」炳曰：「汝不富貴，即破我家矣。」兄泌娶妻，始入門，夜被劫，慤年十四，挺身拒賊，賊十餘人皆披散，不得入室。時天下無事，士人並以文義為業，炳素高節，諸子羣從皆好學，而慤獨任氣好武，故不為鄉曲所稱。",
+          "subject_person_mention_id": "c-songshu-076-zongque-complete:p001:m0000",
+          "object_person_mention_id": "c-songshu-076-zongque-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書具名炳，南史稱少文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "af1_11d_057": "宗慤",
     "nwk_pqi_g48": "宗炳〔字少文〕",
     "ou7_kzk_fb6": "宗測（字敬微）"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-076-zongque-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "nwk_pqi_g48",
+      "source_quote": "叔父炳，高尚不仕",
+      "reading": "南史叔父作少文，與宗炳本傳字少文合。",
+      "note": "南史叔父作少文，與宗炳本傳字少文合。",
+      "paragraph_id": "c-songshu-076-zongque-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 19,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-076-zongque-complete",
+      "source_id": "s-songshu-076-zongque-complete-ws1997726"
+    }
+  ],
   "person_references": [
     {
       "id": "c-songshu-046-zhangfu-complete:p001:r0125",
@@ -325,6 +456,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "後文又稱祖炳及舊宅。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song076-zong-bing",
+      "subject_person_id": "af1_11d_057",
+      "object_person_id": "nwk_pqi_g48",
+      "predicate": "paternal_uncle",
+      "qualifiers": {
+        "source_term": "叔父炳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-076",
+          "chapter_id": "c-songshu-076-zongque-complete",
+          "source_id": "s-songshu-076-zongque-complete-ws1997726",
+          "paragraph_id": "c-songshu-076-zongque-complete:p001",
+          "quote": "宗慤字元幹，南陽人也。叔父炳，高尚不仕。慤年少時，炳問其志，慤曰：「願乘長風破萬里浪。」炳曰：「汝不富貴，即破我家矣。」兄泌娶妻，始入門，夜被劫，慤年十四，挺身拒賊，賊十餘人皆披散，不得入室。時天下無事，士人並以文義為業，炳素高節，諸子羣從皆好學，而慤獨任氣好武，故不為鄉曲所稱。",
+          "subject_person_mention_id": "c-songshu-076-zongque-complete:p001:m0000",
+          "object_person_mention_id": "c-songshu-076-zongque-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書具名炳，南史稱少文。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

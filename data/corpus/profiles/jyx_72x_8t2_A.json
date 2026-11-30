@@ -169,6 +169,51 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 23,
+      "category": "",
+      "title": "南齊書卷二十三·褚淵",
+      "paragraph_id": "c-nanqishu-023-chuyuan:p021",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "兵校尉長史，左民尚書，散騎常侍，祕書監，不拜。六年，上表稱疾，讓封與弟蓁，世以爲賁恨淵失節於宋室，故不復仕。永明七年卒，詔賜錢三萬，布五十匹。",
+      "paragraph_ids": [
+        "c-nanqishu-023-chuyuan:p021",
+        "c-nanqishu-023-chuyuan:p022"
+      ],
+      "mention_ids": [
+        "c-nanqishu-023-chuyuan:p021:m0139",
+        "c-nanqishu-023-chuyuan:p022:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-023-chuyuan:p021:m0139": "c-nanqishu-023-chuyuan:p021",
+        "c-nanqishu-023-chuyuan:p022:m0000": "c-nanqishu-023-chuyuan:p022"
+      },
+      "mention_id": "c-nanqishu-023-chuyuan:p021:m0139",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-023-chuyuan:p021:m0139",
+          "mention_ids": [
+            "c-nanqishu-023-chuyuan:p021:m0139"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanqishu-023-chuyuan:p022:m0000",
+          "mention_ids": [
+            "c-nanqishu-023-chuyuan:p022:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-023",
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "source_id": "s-nanqishu-023-chuyuan-ws1545488",
+      "work_title": "南齊書"
+    },
+    {
       "number": 40,
       "category": "",
       "title": "南康王子琳",
@@ -306,6 +351,33 @@
       }
     },
     {
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-023",
+      "source_id": "s-nanqishu-023-chuyuan-ws1545488",
+      "source": {
+        "title": "南齊書卷二十三·褚淵",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545488",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1545488",
+        "revision_id": 1545488,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南齊書卷二十三·褚淵",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi022-wang/nanqi023-ws1545488.wikitext",
+        "raw_file_sha256": "aca7d279e2bec7461700ae2bfe9504272af2da8a5a13a4567635eeb30e4ec8cd",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanqishu023-chu/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanqishu-040-zilin",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
@@ -417,15 +489,72 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-qi023chu-ben-zhen",
+      "subject_person_id": "tpm_npz_vqb",
+      "object_person_id": "jyx_72x_8t2_A",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "讓封與弟蓁"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-023",
+          "chapter_id": "c-nanqishu-023-chuyuan",
+          "source_id": "s-nanqishu-023-chuyuan-ws1545488",
+          "paragraph_id": "c-nanqishu-023-chuyuan:p021",
+          "quote": "長子賁，字蔚先。解褐祕書郎。昇明中，爲太祖太尉從事中郎，司徒右長史，太傅戶曹屬，黃門郎，領羽林監，齊世子中庶子，領翊軍校尉。建元初，仍爲宮官，歷侍中。淵薨，服闋，見世祖，賁流涕不自勝，上甚嘉之，以爲侍中，領步兵校尉長史，左民尚書，散騎常侍，祕書監，不拜。六年，上表稱疾，讓封與弟蓁，世以爲賁恨淵失節於宋室，故不復仕。永明七年卒，詔賜錢三萬，布五十匹。",
+          "subject_person_mention_id": "c-nanqishu-023-chuyuan:p021:m0002",
+          "object_person_mention_id": "c-nanqishu-023-chuyuan:p021:m0139"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "辭封與弟，後傳記轉還予侄霽。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "jyx_72x_8t2": "褚淵",
     "jyx_72x_8t2_A": "褚蓁",
-    "jyx_72x_8t2_AA": "褚向（字景政）"
+    "jyx_72x_8t2_AA": "褚向（字景政）",
+    "tpm_npz_vqb": "褚賁"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanqishu-023-chuyuan:textual_variant22-23",
+      "kind": "textual_variant",
+      "person_id": "jyx_72x_8t2_A",
+      "source_quote": "八年，改封巴東郡侯",
+      "reading": "承永明，南史作巴東郡公。",
+      "note": "承永明，南史作巴東郡公。",
+      "paragraph_id": "c-nanqishu-023-chuyuan:p022",
+      "start_codepoint": 23,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "source_id": "s-nanqishu-023-chuyuan-ws1545488"
+    },
+    {
+      "id": "c-nanqishu-023-chuyuan:textual_variant22-48",
+      "kind": "textual_variant",
+      "person_id": "jyx_72x_8t2_A",
+      "source_quote": "建武末，爲太子詹事，度支尚書，領軍將軍",
+      "reading": "末官南史作領前軍將軍。",
+      "note": "末官南史作領前軍將軍。",
+      "paragraph_id": "c-nanqishu-023-chuyuan:p022",
+      "start_codepoint": 48,
+      "end_codepoint": 67,
+      "human_reviewed": false,
+      "chapter_id": "c-nanqishu-023-chuyuan",
+      "source_id": "s-nanqishu-023-chuyuan-ws1545488"
+    }
+  ],
   "person_ids": [
     "jyx_72x_8t2_A"
   ],
@@ -483,10 +612,66 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-qi023chu-ben-zhen",
+      "subject_person_id": "tpm_npz_vqb",
+      "object_person_id": "jyx_72x_8t2_A",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "讓封與弟蓁"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-023",
+          "chapter_id": "c-nanqishu-023-chuyuan",
+          "source_id": "s-nanqishu-023-chuyuan-ws1545488",
+          "paragraph_id": "c-nanqishu-023-chuyuan:p021",
+          "quote": "長子賁，字蔚先。解褐祕書郎。昇明中，爲太祖太尉從事中郎，司徒右長史，太傅戶曹屬，黃門郎，領羽林監，齊世子中庶子，領翊軍校尉。建元初，仍爲宮官，歷侍中。淵薨，服闋，見世祖，賁流涕不自勝，上甚嘉之，以爲侍中，領步兵校尉長史，左民尚書，散騎常侍，祕書監，不拜。六年，上表稱疾，讓封與弟蓁，世以爲賁恨淵失節於宋室，故不復仕。永明七年卒，詔賜錢三萬，布五十匹。",
+          "subject_person_mention_id": "c-nanqishu-023-chuyuan:p021:m0002",
+          "object_person_mention_id": "c-nanqishu-023-chuyuan:p021:m0139"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "辭封與弟，後傳記轉還予侄霽。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-qi023chu-zhen-death",
+      "person_id": "jyx_72x_8t2_A",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanqishu-023-chuyuan:p022",
+        "start": 73,
+        "end": 74,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-023",
+          "chapter_id": "c-nanqishu-023-chuyuan",
+          "source_id": "s-nanqishu-023-chuyuan-ws1545488",
+          "paragraph_id": "c-nanqishu-023-chuyuan:p022",
+          "quote": "蓁字茂緒。永明中，解褐爲員外郎，出爲義興太守。八年，改封巴東郡侯。明年，表讓封還賁子霽，詔許之。建武末，爲太子詹事，度支尚書，領軍將軍。永元元年，卒，贈太常，謚穆。淵弟澄。",
+          "person_mention_id": "c-nanqishu-023-chuyuan:p022:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

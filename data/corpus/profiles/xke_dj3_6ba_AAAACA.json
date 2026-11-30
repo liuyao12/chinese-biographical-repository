@@ -129,6 +129,41 @@
       "chapter_id": "c-songshu-052-chuai-family-clauses",
       "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
       "work_title": "宋書"
+    },
+    {
+      "number": 52,
+      "category": "",
+      "title": "宋書卷五十二·褚叔度",
+      "paragraph_id": "c-songshu-052-chushudu:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除。叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
+      "paragraph_ids": [
+        "c-songshu-052-chushudu:p004"
+      ],
+      "mention_ids": [
+        "c-songshu-052-chushudu:p004:m0040"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-052-chushudu:p004:m0040": "c-songshu-052-chushudu:p004"
+      },
+      "mention_id": "c-songshu-052-chushudu:p004:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-052-chushudu:p004:m0040",
+          "mention_ids": [
+            "c-songshu-052-chushudu:p004:m0040"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-chushudu",
+      "source_id": "s-songshu-052-chushudu-ws2190655",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -185,6 +220,33 @@
           "character_conversion": {},
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-songshu-052-chushudu",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "source_id": "s-songshu-052-chushudu-ws2190655",
+      "source": {
+        "title": "宋書卷五十二·褚叔度",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "revision_id": 2190655,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷五十二·褚叔度",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu052-roll/volume-reading.json"
+        ]
       }
     }
   ],
@@ -280,6 +342,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-jizhi-shudu",
+      "subject_person_id": "xke_dj3_6ba_AAAACA",
+      "object_person_id": "xke_dj3_6ba_AAAAC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "叔度第二子寂之，著作佐郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-chushudu",
+          "source_id": "s-songshu-052-chushudu-ws2190655",
+          "paragraph_id": "c-songshu-052-chushudu:p004",
+          "quote": "子恬之嗣，官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除。叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
+          "subject_person_mention_id": "c-songshu-052-chushudu:p004:m0040",
+          "object_person_mention_id": "c-songshu-052-chushudu:p004:m0035"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "第二子原句，附其官和早卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song052-ai-jizhi",
+      "subject_person_id": "xke_dj3_6ba_AAAACAA",
+      "object_person_id": "xke_dj3_6ba_AAAACA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子曖，尚太祖第六女琅邪貞長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-chushudu",
+          "source_id": "s-songshu-052-chushudu-ws2190655",
+          "paragraph_id": "c-songshu-052-chushudu:p004",
+          "quote": "子恬之嗣，官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除。叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
+          "subject_person_mention_id": "c-songshu-052-chushudu:p004:m0052",
+          "object_person_mention_id": "c-songshu-052-chushudu:p004:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以前句寂之為此子所承，《南史》明文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -384,6 +498,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-jizhi-shudu",
+      "subject_person_id": "xke_dj3_6ba_AAAACA",
+      "object_person_id": "xke_dj3_6ba_AAAAC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "叔度第二子寂之，著作佐郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-chushudu",
+          "source_id": "s-songshu-052-chushudu-ws2190655",
+          "paragraph_id": "c-songshu-052-chushudu:p004",
+          "quote": "子恬之嗣，官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除。叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
+          "subject_person_mention_id": "c-songshu-052-chushudu:p004:m0040",
+          "object_person_mention_id": "c-songshu-052-chushudu:p004:m0035"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "第二子原句，附其官和早卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song052-ai-jizhi",
+      "subject_person_id": "xke_dj3_6ba_AAAACAA",
+      "object_person_id": "xke_dj3_6ba_AAAACA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子曖，尚太祖第六女琅邪貞長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-chushudu",
+          "source_id": "s-songshu-052-chushudu-ws2190655",
+          "paragraph_id": "c-songshu-052-chushudu:p004",
+          "quote": "子恬之嗣，官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除。叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
+          "subject_person_mention_id": "c-songshu-052-chushudu:p004:m0052",
+          "object_person_mention_id": "c-songshu-052-chushudu:p004:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以前句寂之為此子所承，《南史》明文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

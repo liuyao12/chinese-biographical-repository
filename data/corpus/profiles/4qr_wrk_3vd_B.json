@@ -3146,6 +3146,41 @@
       "work_title": "晉書"
     },
     {
+      "number": 52,
+      "category": "",
+      "title": "宋書卷五十二·庾悅",
+      "paragraph_id": "c-songshu-052-yuyue:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "庾悅字仲豫，潁川𨻳陵人也。曾祖亮，晉太尉。祖羲，吳國內史。父准，西中郎將、豫州刺史。",
+      "paragraph_ids": [
+        "c-songshu-052-yuyue:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-052-yuyue:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-052-yuyue:p001:m0015": "c-songshu-052-yuyue:p001"
+      },
+      "mention_id": "c-songshu-052-yuyue:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-052-yuyue:p001:m0015",
+          "mention_ids": [
+            "c-songshu-052-yuyue:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "chapter_id": "c-songshu-052-yuyue",
+      "source_id": "s-songshu-052-yuyue-ws2190655",
+      "work_title": "宋書"
+    },
+    {
       "number": 56,
       "category": "",
       "title": "晉書卷五十六·江惇",
@@ -23313,6 +23348,33 @@
         "raw_path": "source-evidence/jin065-wang-children/external/shangshi-ws1500514.wikitext",
         "raw_file_sha256": "5387e1875e74b258a6e5641aeb0c2eea9e6d8877fc7b071113afe4b3264b2efb"
       }
+    },
+    {
+      "chapter_id": "c-songshu-052-yuyue",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-052",
+      "source_id": "s-songshu-052-yuyue-ws2190655",
+      "source": {
+        "title": "宋書卷五十二·庾悅",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
+        "revision_id": 2190655,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷五十二·庾悅",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu052-roll/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -23920,6 +23982,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-yue-liang",
+      "subject_person_id": "4qr_wrk_3vd_BBAA",
+      "object_person_id": "4qr_wrk_3vd_B",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖亮，晉太尉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuyue",
+          "source_id": "s-songshu-052-yuyue-ws2190655",
+          "paragraph_id": "c-songshu-052-yuyue:p001",
+          "quote": "庾悅字仲豫，潁川𨻳陵人也。曾祖亮，晉太尉。祖羲，吳國內史。父准，西中郎將、豫州刺史。",
+          "subject_person_mention_id": "c-songshu-052-yuyue:p001:m0000",
+          "object_person_mention_id": "c-songshu-052-yuyue:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳首曾祖，晉太尉。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -23928,6 +24016,7 @@
     "4qr_wrk_3vd_B": "庾亮",
     "4qr_wrk_3vd_BA": "庾彬",
     "4qr_wrk_3vd_BB": "庾羲",
+    "4qr_wrk_3vd_BBAA": "庾悅",
     "4qr_wrk_3vd_BBB": "庾楷",
     "4qr_wrk_3vd_BC": "庾龢",
     "4qr_wrk_3vd_C": "庾懌",
@@ -24815,6 +24904,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-song052-yue-liang",
+      "subject_person_id": "4qr_wrk_3vd_BBAA",
+      "object_person_id": "4qr_wrk_3vd_B",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖亮，晉太尉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-052",
+          "chapter_id": "c-songshu-052-yuyue",
+          "source_id": "s-songshu-052-yuyue-ws2190655",
+          "paragraph_id": "c-songshu-052-yuyue:p001",
+          "quote": "庾悅字仲豫，潁川𨻳陵人也。曾祖亮，晉太尉。祖羲，吳國內史。父准，西中郎將、豫州刺史。",
+          "subject_person_mention_id": "c-songshu-052-yuyue:p001:m0000",
+          "object_person_mention_id": "c-songshu-052-yuyue:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳首曾祖，晉太尉。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

@@ -48,7 +48,7 @@ def reported_ancestry_valid(assertion, paragraphs, parse_number):
     return (re.fullmatch(r'字[^，。；「」]{1,5}，[^，。；「」]{1,16}人也。',text[head['end']:a]) is not None
             and text[a:ancestor['start']] == role
             and q.get('source_term') == role + ancestor['surface']
-            and re.match(r'，[^。；「」]+，其自敍云爾。',text[ancestor['end']:]) is not None)
+            and re.match(r'，[^。；「」]+[，。]其自[敍序]云爾。',text[ancestor['end']:]) is not None)
 
 
 def elder_uncle_valid(assertion, paragraphs):
