@@ -83,6 +83,59 @@
       "work_title": "南史"
     },
     {
+      "number": 27,
+      "category": "",
+      "title": "南史卷二十七·殷景仁、殷道矜、殷恒",
+      "paragraph_id": "c-nanshi-027-yinjingren-complete:p008",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子道矜，幼而不慧，位太中大夫。道矜子恒，明帝時，位侍中、度支尚書。屬父疾積久，為有司所奏。詔曰：「道矜生便有病，更無橫疾；恒因愚習惰，久妨清序，可除散騎常侍。」",
+      "paragraph_ids": [
+        "c-nanshi-027-yinjingren-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-027-yinjingren-complete:p008:m0001",
+        "c-nanshi-027-yinjingren-complete:p008:m0015",
+        "c-nanshi-027-yinjingren-complete:p008:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-027-yinjingren-complete:p008:m0001": "c-nanshi-027-yinjingren-complete:p008",
+        "c-nanshi-027-yinjingren-complete:p008:m0015": "c-nanshi-027-yinjingren-complete:p008",
+        "c-nanshi-027-yinjingren-complete:p008:m0049": "c-nanshi-027-yinjingren-complete:p008"
+      },
+      "mention_id": "c-nanshi-027-yinjingren-complete:p008:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0001",
+          "mention_ids": [
+            "c-nanshi-027-yinjingren-complete:p008:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0015",
+          "mention_ids": [
+            "c-nanshi-027-yinjingren-complete:p008:m0015"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0049",
+          "mention_ids": [
+            "c-nanshi-027-yinjingren-complete:p008:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "chapter_id": "c-nanshi-027-yinjingren-complete",
+      "source_id": "s-nanshi-027-yinjingren-complete-ws1611067",
+      "work_title": "南史"
+    },
+    {
       "number": 49,
       "category": "",
       "title": "殷恒",
@@ -258,6 +311,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-027-yinjingren-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "source_id": "s-nanshi-027-yinjingren-complete-ws1611067",
+      "source": {
+        "title": "南史卷二十七·殷景仁、殷道矜、殷恒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "revision_id": 1611067,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十七·殷景仁、殷道矜、殷恒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/songshu063-yin-shen/external/nan027-ws1611067.wikitext",
+        "raw_file_sha256": "c423effa01474d9f22277078fcf38c82e163a1c6fa16da159d1e41228ffa00c6",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi027-yin-jingren/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-063-yinjingren-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-063",
@@ -308,6 +388,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "明父殷道矜。宋書六十三及南史二十七兩書別明「道矜子恒」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027yinjingren-heng-father",
+      "subject_person_id": "gtj_19g_u2l_A",
+      "object_person_id": "gtj_19g_u2l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道矜子恒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-yinjingren-complete",
+          "source_id": "s-nanshi-027-yinjingren-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-yinjingren-complete:p008",
+          "quote": "子道矜，幼而不慧，位太中大夫。道矜子恒，明帝時，位侍中、度支尚書。屬父疾積久，為有司所奏。詔曰：「道矜生便有病，更無橫疾；恒因愚習惰，久妨清序，可除散騎常侍。」",
+          "subject_person_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0018",
+          "object_person_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "殷恒父為殷道矜。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -390,6 +496,20 @@
   "name_components": [],
   "source_reading_cases": [
     {
+      "id": "c-nanshi-027-yinjingren-complete:source_review8-0",
+      "kind": "source_review",
+      "person_id": "gtj_19g_u2l",
+      "source_quote": "子道矜，幼而不慧，位太中大夫",
+      "reading": "承殷景仁，殷道矜少況及官銜自成短敘。另有其子殷恒。",
+      "note": "承殷景仁，殷道矜少況及官銜自成短敘。另有其子殷恒。",
+      "paragraph_id": "c-nanshi-027-yinjingren-complete:p008",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-027-yinjingren-complete",
+      "source_id": "s-nanshi-027-yinjingren-complete-ws1611067"
+    },
+    {
       "id": "c-songshu-063-yinjingren-complete:kinship10-0",
       "kind": "kinship",
       "person_id": "gtj_19g_u2l",
@@ -463,6 +583,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "明父殷道矜。宋書六十三及南史二十七兩書別明「道矜子恒」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027yinjingren-heng-father",
+      "subject_person_id": "gtj_19g_u2l_A",
+      "object_person_id": "gtj_19g_u2l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道矜子恒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-yinjingren-complete",
+          "source_id": "s-nanshi-027-yinjingren-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-yinjingren-complete:p008",
+          "quote": "子道矜，幼而不慧，位太中大夫。道矜子恒，明帝時，位侍中、度支尚書。屬父疾積久，為有司所奏。詔曰：「道矜生便有病，更無橫疾；恒因愚習惰，久妨清序，可除散騎常侍。」",
+          "subject_person_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0018",
+          "object_person_mention_id": "c-nanshi-027-yinjingren-complete:p008:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "殷恒父為殷道矜。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

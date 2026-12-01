@@ -11,7 +11,8 @@
     "禇氏",
     "褚氏",
     "褚后",
-    "東昏皇后"
+    "東昏皇后",
+    "女"
   ],
   "titles": [
     {
@@ -779,6 +780,41 @@
       "work_title": "南齊書"
     },
     {
+      "number": 28,
+      "category": "",
+      "title": "南史卷二十八·褚澄",
+      "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "為御史中丞袁彖所奏，免官禁錮，見原。遷侍中，領右軍將軍，以勤謹見知。澄女為東昏皇后。永元元年卒，追贈金紫光祿大夫。",
+      "paragraph_ids": [
+        "c-nanshi-028-chucheng-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-028-chucheng-complete:p003:m0090"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-028-chucheng-complete:p003:m0090": "c-nanshi-028-chucheng-complete:p003"
+      },
+      "mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+          "mention_ids": [
+            "c-nanshi-028-chucheng-complete:p003:m0090"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "chapter_id": "c-nanshi-028-chucheng-complete",
+      "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+      "work_title": "南史"
+    },
+    {
       "number": 140,
       "category": "",
       "title": "建武二年十一月納褚氏為太子妃",
@@ -1041,6 +1077,33 @@
           "character_conversion": {},
           "extraction_note": "依原欄自右至左轉寫。短傳另起一欄，字旁原圈點未收入正文。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-028-chucheng-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+      "source": {
+        "title": "南史卷二十八·褚澄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "revision_id": 1511857,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十八·褚澄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi028-chu-cheng/volume-reading.json"
+        ]
       }
     },
     {
@@ -1338,6 +1401,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan028chucheng-empress-father",
+      "subject_person_id": "6fs_tis_zoa_AA",
+      "object_person_id": "6fs_tis_zoa_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "澄女為東昏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chucheng-complete",
+          "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+          "quote": "彥回薨，澄以錢一萬一千就招提寺贖高帝所賜彥回白貂坐褥，壞作裘及纓，又贖彥回介幘犀導及彥回常所乘黃牛。永明元年，為御史中丞袁彖所奏，免官禁錮，見原。遷侍中，領右軍將軍，以勤謹見知。澄女為東昏皇后。永元元年卒，追贈金紫光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+          "object_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0089"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東昏皇后為澄女，南史卷十一及南齊書具名褚令璩。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chucheng-empress-marriage",
+      "subject_person_id": "6fs_tis_zoa_AA",
+      "object_person_id": "w4m_9tw_147_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "澄女為東昏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chucheng-complete",
+          "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+          "quote": "彥回薨，澄以錢一萬一千就招提寺贖高帝所賜彥回白貂坐褥，壞作裘及纓，又贖彥回介幘犀導及彥回常所乘黃牛。永明元年，為御史中丞袁彖所奏，免官禁錮，見原。遷侍中，領右軍將軍，以勤謹見知。澄女為東昏皇后。永元元年卒，追贈金紫光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+          "object_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0092"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東昏指蕭寶卷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-zizhitongjian-140-chulingqu-marriage-1",
@@ -2158,6 +2273,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-011-chulingqu",
       "source_id": "s-nanshi-011-chulingqu-ws2288359"
+    },
+    {
+      "id": "c-nanshi-028-chucheng-complete:identity3-89",
+      "kind": "identity",
+      "person_id": "6fs_tis_zoa_AA",
+      "source_quote": "澄女為東昏皇后",
+      "reading": "南史卷十一及齊書卷二十名令璩，稱太常澄女。此處本事僅以明父女，后另有傳。",
+      "note": "南史卷十一及齊書卷二十名令璩，稱太常澄女。此處本事僅以明父女，后另有傳。",
+      "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+      "start_codepoint": 89,
+      "end_codepoint": 96,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-028-chucheng-complete",
+      "source_id": "s-nanshi-028-chucheng-complete-ws1511857"
     }
   ],
   "person_references": [
@@ -2553,6 +2682,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan028chucheng-empress-father",
+      "subject_person_id": "6fs_tis_zoa_AA",
+      "object_person_id": "6fs_tis_zoa_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "澄女為東昏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chucheng-complete",
+          "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+          "quote": "彥回薨，澄以錢一萬一千就招提寺贖高帝所賜彥回白貂坐褥，壞作裘及纓，又贖彥回介幘犀導及彥回常所乘黃牛。永明元年，為御史中丞袁彖所奏，免官禁錮，見原。遷侍中，領右軍將軍，以勤謹見知。澄女為東昏皇后。永元元年卒，追贈金紫光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+          "object_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0089"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東昏皇后為澄女，南史卷十一及南齊書具名褚令璩。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chucheng-empress-marriage",
+      "subject_person_id": "6fs_tis_zoa_AA",
+      "object_person_id": "w4m_9tw_147_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "澄女為東昏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chucheng-complete",
+          "source_id": "s-nanshi-028-chucheng-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chucheng-complete:p003",
+          "quote": "彥回薨，澄以錢一萬一千就招提寺贖高帝所賜彥回白貂坐褥，壞作裘及纓，又贖彥回介幘犀導及彥回常所乘黃牛。永明元年，為御史中丞袁彖所奏，免官禁錮，見原。遷侍中，領右軍將軍，以勤謹見知。澄女為東昏皇后。永元元年卒，追贈金紫光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0090",
+          "object_person_mention_id": "c-nanshi-028-chucheng-complete:p003:m0092"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東昏指蕭寶卷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-zizhitongjian-140-chulingqu-marriage-1",

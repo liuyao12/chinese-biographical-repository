@@ -134,6 +134,13 @@ def source_paragraphs(lines, layout=None):
     if layout == 'wikisource_private_use_glyphs':
         lines = [re.sub(r'\{\{PUA\|([\ue000-\uf8ff])\}\}', r'\1', line) for line in lines]
         return source_paragraphs(lines, 'wikisource_mixed_indented_prose')
+    if layout == 'nanshi026_received_text':
+        era_tooltip = re.compile(r'\{\{YL\|([^|{}]+)\|[^|{}]+\}\}')
+        highlighted_text = re.compile(r'\{\{(?:red|blue)\|([^{}]+)\}\}')
+        return source_paragraphs(
+            [highlighted_text.sub(r'\1', era_tooltip.sub(r'\1', line)) for line in lines],
+            'wikisource_mixed_indented_prose',
+        )
     if layout == 'wikisource_mixed_indented_prose':
         return [received_text(line.removeprefix(':').removeprefix('　　')) for line in lines]
     if layout == 'jinshu053_received_text':

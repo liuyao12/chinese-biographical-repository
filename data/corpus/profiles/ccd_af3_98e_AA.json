@@ -5,10 +5,58 @@
   "label": "劉景素女（建平王女）",
   "identity_note": "景素被誅後廢為庶人，由王思遠資送出嫁，未記名或配偶姓名。",
   "review": "ai_provisional",
-  "names": [],
+  "names": [
+    "一女",
+    "此女"
+  ],
   "titles": [],
   "addresses": [],
-  "occurrences": [],
+  "occurrences": [
+    {
+      "number": 28,
+      "category": "",
+      "title": "南史卷二十八·褚球",
+      "paragraph_id": "c-nanshi-028-chuqiu-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "繢子球字仲寶，少孤貧，篤志好學，有才思。宋建平王景素，元徽中誅滅，唯有一女存，故吏何昌寓、王思遠聞球清立，以此女妻之。",
+      "paragraph_ids": [
+        "c-nanshi-028-chuqiu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-028-chuqiu-complete:p001:m0035",
+        "c-nanshi-028-chuqiu-complete:p001:m0054"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-028-chuqiu-complete:p001:m0035": "c-nanshi-028-chuqiu-complete:p001",
+        "c-nanshi-028-chuqiu-complete:p001:m0054": "c-nanshi-028-chuqiu-complete:p001"
+      },
+      "mention_id": "c-nanshi-028-chuqiu-complete:p001:m0035",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0035",
+          "mention_ids": [
+            "c-nanshi-028-chuqiu-complete:p001:m0035"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0054",
+          "mention_ids": [
+            "c-nanshi-028-chuqiu-complete:p001:m0054"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "chapter_id": "c-nanshi-028-chuqiu-complete",
+      "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+      "work_title": "南史"
+    }
+  ],
   "table_occurrences": [],
   "sources": [
     {
@@ -145,6 +193,33 @@
         },
         "section_locator": "晏從父弟 思遠"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-028-chuqiu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+      "source": {
+        "title": "南史卷二十八·褚球",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "revision_id": 1511857,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十八·褚球",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi028-chu-qiu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -203,9 +278,62 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan028chuqiu-daughter-father",
+      "subject_person_id": "ccd_af3_98e_AA",
+      "object_person_id": "ccd_af3_98e_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋建平王景素，元徽中誅滅，唯有一女存"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuqiu-complete",
+          "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuqiu-complete:p001",
+          "quote": "繢子球字仲寶，少孤貧，篤志好學，有才思。宋建平王景素，元徽中誅滅，唯有一女存，故吏何昌寓、王思遠聞球清立，以此女妻之。",
+          "subject_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0035",
+          "object_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "一女承宋建平王劉景素。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuqiu-qiu-wife",
+      "subject_person_id": "9p6_e4q_e5y",
+      "object_person_id": "ccd_af3_98e_AA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王思遠聞球清立，以此女妻之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuqiu-complete",
+          "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuqiu-complete:p001",
+          "quote": "繢子球字仲寶，少孤貧，篤志好學，有才思。宋建平王景素，元徽中誅滅，唯有一女存，故吏何昌寓、王思遠聞球清立，以此女妻之。",
+          "subject_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0049",
+          "object_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0054"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "故吏以宋建平王劉景素女妻褚球。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "9p6_e4q_e5y": "褚球（字仲寶）",
     "ccd_af3_98e_A": "劉景素（宋建平王，劉宏子）",
     "ccd_af3_98e_AA": "劉景素女（建平王女）"
   },
@@ -302,6 +430,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan028chuqiu-daughter-father",
+      "subject_person_id": "ccd_af3_98e_AA",
+      "object_person_id": "ccd_af3_98e_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋建平王景素，元徽中誅滅，唯有一女存"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuqiu-complete",
+          "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuqiu-complete:p001",
+          "quote": "繢子球字仲寶，少孤貧，篤志好學，有才思。宋建平王景素，元徽中誅滅，唯有一女存，故吏何昌寓、王思遠聞球清立，以此女妻之。",
+          "subject_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0035",
+          "object_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "一女承宋建平王劉景素。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuqiu-qiu-wife",
+      "subject_person_id": "9p6_e4q_e5y",
+      "object_person_id": "ccd_af3_98e_AA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王思遠聞球清立，以此女妻之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuqiu-complete",
+          "source_id": "s-nanshi-028-chuqiu-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuqiu-complete:p001",
+          "quote": "繢子球字仲寶，少孤貧，篤志好學，有才思。宋建平王景素，元徽中誅滅，唯有一女存，故吏何昌寓、王思遠聞球清立，以此女妻之。",
+          "subject_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0049",
+          "object_person_mention_id": "c-nanshi-028-chuqiu-complete:p001:m0054"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "故吏以宋建平王劉景素女妻褚球。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

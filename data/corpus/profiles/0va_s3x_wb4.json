@@ -10,7 +10,8 @@
     "昭明太子",
     "德施",
     "皇太子",
-    "昭明太子統"
+    "昭明太子統",
+    "昭明"
   ],
   "titles": [],
   "addresses": [],
@@ -217,6 +218,50 @@
       "book_id": "b-nanshi-022",
       "chapter_id": "c-nanshi-022-wangyun-family",
       "source_id": "s-nanshi-022-wangyun-family-ws1477957",
+      "work_title": "南史"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁昂",
+      "paragraph_id": "c-nanshi-026-yuanang-complete:p018",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "昂在朝謇諤，世號宗臣。昭明太子薨，立晉安王綱為皇太子，昂獨表言宜立昭明長息歡為皇太孫。雖不見用，擅聲朝野。自是告老乞骸骨，不幹時務。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanang-complete:p018"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanang-complete:p018:m0011",
+        "c-nanshi-026-yuanang-complete:p018:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanang-complete:p018:m0011": "c-nanshi-026-yuanang-complete:p018",
+        "c-nanshi-026-yuanang-complete:p018:m0033": "c-nanshi-026-yuanang-complete:p018"
+      },
+      "mention_id": "c-nanshi-026-yuanang-complete:p018:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanang-complete:p018:m0011",
+          "mention_ids": [
+            "c-nanshi-026-yuanang-complete:p018:m0011"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanang-complete:p018:m0033",
+          "mention_ids": [
+            "c-nanshi-026-yuanang-complete:p018:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanang-complete",
+      "source_id": "s-nanshi-026-yuanang-complete-ws1477359",
       "work_title": "南史"
     },
     {
@@ -1444,6 +1489,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-026-yuanang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanang-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁昂",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁昂",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-ang/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-053-dinglingguang-sons",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-053",
@@ -1657,6 +1729,32 @@
       "model": null
     },
     {
+      "id": "a-nan026ang-huan-tong",
+      "subject_person_id": "yqs_lxt_73d",
+      "object_person_id": "0va_s3x_wb4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "立昭明長息歡為皇太孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanang-complete",
+          "source_id": "s-nanshi-026-yuanang-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanang-complete:p018",
+          "quote": "昂在朝謇諤，世號宗臣。昭明太子薨，立晉安王綱為皇太子，昂獨表言宜立昭明長息歡為皇太孫。雖不見用，擅聲朝野。自是告老乞骸骨，不幹時務。",
+          "subject_person_mention_id": "c-nanshi-026-yuanang-complete:p018:m0037",
+          "object_person_mention_id": "c-nanshi-026-yuanang-complete:p018:m0033"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "昭明太子長子蕭歡，原文記袁昂請立，朝廷未採用。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-liang007-dinglingguang-s-mother-統",
       "subject_person_id": "0va_s3x_wb4",
       "object_person_id": "2zn_kvj_dmy_A",
@@ -1739,7 +1837,8 @@
     "0va_s3x_wb4_B": "蕭詧（字理孫，梁昭明太子統第三子）",
     "2zn_kvj_dmy_A": "丁令光（梁穆太后）",
     "fo7_f8v_rmf": "梁武帝衍",
-    "sjk_oz2_3e2": "蔡氏（昭明太子妃，別居金華宮）"
+    "sjk_oz2_3e2": "蔡氏（昭明太子妃，別居金華宮）",
+    "yqs_lxt_73d": "蕭歡"
   },
   "dates": [],
   "name_components": [
@@ -2540,6 +2639,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan026ang-huan-tong",
+      "subject_person_id": "yqs_lxt_73d",
+      "object_person_id": "0va_s3x_wb4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "立昭明長息歡為皇太孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanang-complete",
+          "source_id": "s-nanshi-026-yuanang-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanang-complete:p018",
+          "quote": "昂在朝謇諤，世號宗臣。昭明太子薨，立晉安王綱為皇太子，昂獨表言宜立昭明長息歡為皇太孫。雖不見用，擅聲朝野。自是告老乞骸骨，不幹時務。",
+          "subject_person_mention_id": "c-nanshi-026-yuanang-complete:p018:m0037",
+          "object_person_mention_id": "c-nanshi-026-yuanang-complete:p018:m0033"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "昭明太子長子蕭歡，原文記袁昂請立，朝廷未採用。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-liang007-dinglingguang-s-mother-統",

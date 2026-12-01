@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "fwf_tsr_grr",
+  "canonical_person_id": "fwf_tsr_grr",
+  "label": "袁植（袁淳子，袁湛孫）",
+  "identity_note": "袁植（袁淳子，袁湛孫），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "植"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁湛",
+      "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子淳，淳子植，並早卒。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanzhan-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanzhan-complete:p004:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanzhan-complete:p004:m0005": "c-nanshi-026-yuanzhan-complete:p004"
+      },
+      "mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0005",
+          "mention_ids": [
+            "c-nanshi-026-yuanzhan-complete:p004:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanzhan-complete",
+      "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-026-yuanzhan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁湛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁湛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-origin/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan026yuan-zhi-chun",
+      "subject_person_id": "fwf_tsr_grr",
+      "object_person_id": "xi5_zro_whc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "淳子植"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanzhan-complete",
+          "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+          "quote": "子淳，淳子植，並早卒。",
+          "subject_person_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0005",
+          "object_person_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史所繫父子；宋書所見袁桓按原名另留。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "fwf_tsr_grr": "袁植（袁淳子，袁湛孫）",
+    "xi5_zro_whc": "袁淳（袁湛子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanzhan-complete:textual_variant4-0",
+      "kind": "textual_variant",
+      "person_id": "fwf_tsr_grr",
+      "source_quote": "子淳，淳子植，並早卒",
+      "reading": "南史合敘淳與植，宋書淳子桓，後者未同定。",
+      "note": "南史合敘淳與植，宋書淳子桓，後者未同定。",
+      "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanzhan-complete",
+      "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359"
+    }
+  ],
+  "person_ids": [
+    "fwf_tsr_grr"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan026yuan-zhi-chun",
+      "subject_person_id": "fwf_tsr_grr",
+      "object_person_id": "xi5_zro_whc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "淳子植"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanzhan-complete",
+          "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+          "quote": "子淳，淳子植，並早卒。",
+          "subject_person_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0005",
+          "object_person_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史所繫父子；宋書所見袁桓按原名另留。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-nan026yuan-zhi-death",
+      "person_id": "fwf_tsr_grr",
+      "event_type": "death",
+      "source_term": "早卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+        "start": 8,
+        "end": 10,
+        "surface": "早卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanzhan-complete",
+          "source_id": "s-nanshi-026-yuanzhan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanzhan-complete:p004",
+          "quote": "子淳，淳子植，並早卒。",
+          "person_mention_id": "c-nanshi-026-yuanzhan-complete:p004:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "id": "ifs_pw4_olb",
+  "canonical_person_id": "ifs_pw4_olb",
+  "label": "袁戩（袁顗子）",
+  "identity_note": "袁戩（袁顗子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "戩"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁顗附袁洵、袁戩",
+      "paragraph_id": "c-nanshi-026-yuanyi-complete:p004",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "驛還江陵，道由襄陽。顗反意已定，而糧仗未足，欲且奉表於明帝。顗子秘書丞戩曰：「一奉表疏，便為彼臣，以臣伐君，於義不可。」顗從之。顗詐云被太皇太后令，使其起兵。便建牙馳檄，奉勸晉安王子勳即大位，與琬書使勿解甲。子勳即位，進顗號安北將軍，加尚書左僕射。顗本無將略，在軍中未嘗戎",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanyi-complete:p004",
+        "c-nanshi-026-yuanyi-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanyi-complete:p004:m0070",
+        "c-nanshi-026-yuanyi-complete:p006:m0002",
+        "c-nanshi-026-yuanyi-complete:p006:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanyi-complete:p004:m0070": "c-nanshi-026-yuanyi-complete:p004",
+        "c-nanshi-026-yuanyi-complete:p006:m0002": "c-nanshi-026-yuanyi-complete:p006",
+        "c-nanshi-026-yuanyi-complete:p006:m0006": "c-nanshi-026-yuanyi-complete:p006"
+      },
+      "mention_id": "c-nanshi-026-yuanyi-complete:p004:m0070",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanyi-complete:p004:m0070",
+          "mention_ids": [
+            "c-nanshi-026-yuanyi-complete:p004:m0070"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0002",
+          "mention_ids": [
+            "c-nanshi-026-yuanyi-complete:p006:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0006",
+          "mention_ids": [
+            "c-nanshi-026-yuanyi-complete:p006:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanyi-complete",
+      "source_id": "s-nanshi-026-yuanyi-complete-ws1477359",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-026-yuanyi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanyi-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁顗附袁洵、袁戩",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁顗附袁洵、袁戩",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-yi/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan026yi-yi-jian",
+      "subject_person_id": "ifs_pw4_olb",
+      "object_person_id": "xxh_xtr_3f9_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "顗子戩、昂"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanyi-complete",
+          "source_id": "s-nanshi-026-yuanyi-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanyi-complete:p006",
+          "quote": "顗子戩、昂。戩為黃門侍郎，戍盆城。尋陽敗，伏誅。",
+          "subject_person_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0002",
+          "object_person_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "袁戩另有任官、戍守及死事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "ifs_pw4_olb": "袁戩（袁顗子）",
+    "xxh_xtr_3f9_AA": "袁顗"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanyi-complete:kinship4-65",
+      "kind": "kinship",
+      "person_id": "ifs_pw4_olb",
+      "source_quote": "顗子秘書丞戩曰",
+      "reading": "袁顗子袁戩，作此語時祕書丞；後附傳另載黃門侍郎。",
+      "note": "袁顗子袁戩，作此語時祕書丞；後附傳另載黃門侍郎。",
+      "paragraph_id": "c-nanshi-026-yuanyi-complete:p004",
+      "start_codepoint": 65,
+      "end_codepoint": 72,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanyi-complete",
+      "source_id": "s-nanshi-026-yuanyi-complete-ws1477359"
+    },
+    {
+      "id": "c-nanshi-026-yuanyi-complete:chronology6-6",
+      "kind": "chronology",
+      "person_id": "ifs_pw4_olb",
+      "source_quote": "戩為黃門侍郎，戍盆城。尋陽敗，伏誅",
+      "reading": "袁戩獨立事蹟。宋書明言此官出子勳一方，加輔國將軍，尋陽敗後棄城走而伏誅。",
+      "note": "袁戩獨立事蹟。宋書明言此官出子勳一方，加輔國將軍，尋陽敗後棄城走而伏誅。",
+      "paragraph_id": "c-nanshi-026-yuanyi-complete:p006",
+      "start_codepoint": 6,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanyi-complete",
+      "source_id": "s-nanshi-026-yuanyi-complete-ws1477359"
+    }
+  ],
+  "person_ids": [
+    "ifs_pw4_olb"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan026yi-yi-jian",
+      "subject_person_id": "ifs_pw4_olb",
+      "object_person_id": "xxh_xtr_3f9_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "顗子戩、昂"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanyi-complete",
+          "source_id": "s-nanshi-026-yuanyi-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanyi-complete:p006",
+          "quote": "顗子戩、昂。戩為黃門侍郎，戍盆城。尋陽敗，伏誅。",
+          "subject_person_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0002",
+          "object_person_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "袁戩另有任官、戍守及死事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-nan026yi-jian-death",
+      "person_id": "ifs_pw4_olb",
+      "event_type": "death",
+      "source_term": "伏誅",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-026-yuanyi-complete:p006",
+        "start": 21,
+        "end": 23,
+        "surface": "伏誅"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanyi-complete",
+          "source_id": "s-nanshi-026-yuanyi-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanyi-complete:p006",
+          "quote": "顗子戩、昂。戩為黃門侍郎，戍盆城。尋陽敗，伏誅。",
+          "person_mention_id": "c-nanshi-026-yuanyi-complete:p006:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

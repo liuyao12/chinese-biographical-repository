@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "楚玉",
-    "山陰公主"
+    "山陰公主",
+    "公主"
   ],
   "titles": [
     {
@@ -129,6 +130,59 @@
       "book_id": "b-nanshi-011",
       "chapter_id": "c-nanshi-011-wangxianyuan",
       "source_id": "s-nanshi-011-wangxianyuan-ws2288359",
+      "work_title": "南史"
+    },
+    {
+      "number": 28,
+      "category": "",
+      "title": "南史卷二十八·褚彥回",
+      "paragraph_id": "c-nanshi-028-chuyanhui-complete:p003",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "景和中，山陰公主淫恣，窺見彥回悅之，以白帝。帝召彥回西上合宿十日，公主夜就之，備見逼迫，彥回整身而立，從夕至曉，不為移志。公主謂曰：「君須髯如戟，何無丈夫意？「彥回曰：「回雖不敏，何敢首為亂階。」",
+      "paragraph_ids": [
+        "c-nanshi-028-chuyanhui-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-028-chuyanhui-complete:p003:m0004",
+        "c-nanshi-028-chuyanhui-complete:p003:m0033",
+        "c-nanshi-028-chuyanhui-complete:p003:m0061"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-028-chuyanhui-complete:p003:m0004": "c-nanshi-028-chuyanhui-complete:p003",
+        "c-nanshi-028-chuyanhui-complete:p003:m0033": "c-nanshi-028-chuyanhui-complete:p003",
+        "c-nanshi-028-chuyanhui-complete:p003:m0061": "c-nanshi-028-chuyanhui-complete:p003"
+      },
+      "mention_id": "c-nanshi-028-chuyanhui-complete:p003:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-028-chuyanhui-complete:p003:m0004",
+          "mention_ids": [
+            "c-nanshi-028-chuyanhui-complete:p003:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-028-chuyanhui-complete:p003:m0033",
+          "mention_ids": [
+            "c-nanshi-028-chuyanhui-complete:p003:m0033"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-028-chuyanhui-complete:p003:m0061",
+          "mention_ids": [
+            "c-nanshi-028-chuyanhui-complete:p003:m0061"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "chapter_id": "c-nanshi-028-chuyanhui-complete",
+      "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
       "work_title": "南史"
     },
     {
@@ -304,6 +358,33 @@
           "character_conversion": {},
           "extraction_note": "依原欄自右至左轉寫。短傳另起一欄，字旁原圈點未收入正文。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-028-chuyanhui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+      "source": {
+        "title": "南史卷二十八·褚彥回",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "revision_id": 1511857,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十八·褚彥回",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi028-chu-yanhui/volume-reading.json"
+        ]
       }
     },
     {

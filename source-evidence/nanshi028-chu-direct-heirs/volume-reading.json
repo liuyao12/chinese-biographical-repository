@@ -1,0 +1,363 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+      "title": "宋書卷五十二褚叔度",
+      "revision": 2190655,
+      "sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655"
+    },
+    {
+      "path": "source-evidence/songshu052-roll/external/siku-ws757723.wikitext",
+      "title": "宋書卷五十二四庫全書本",
+      "revision": 757723,
+      "sha256": "cfb21d6f47ba8b735c841c23b9391d4bddccc6bb9a92860a8864259ba44a0fe4",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=757723"
+    },
+    {
+      "path": "source-evidence/nanshi028-chu-origin/external/siku-ws754389.wikitext",
+      "title": "南史卷二十八四庫全書本",
+      "revision": 754389,
+      "sha256": "c728148d6418a8faa75ea1346b195aa4265f0bc28ceddc3cf462094f972bcd3b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754389"
+    }
+  ],
+  "print_readings": [
+    {
+      "image_number": 63,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4033823/canvas/C100847966600",
+      "half": "左",
+      "received_line": 37,
+      "raster_size": [
+        1420,
+        1087
+      ],
+      "crop_box": [
+        144,
+        201,
+        242,
+        953
+      ],
+      "local_crop_filename": "naju-63-inheritance.jpg",
+      "crop_sha256": "6f0cab3e90a1d3e84fb0de96c5b657798c005c7007b8b0b07f788d1e41ec7003",
+      "image_sha256": "334c914959d6f3684f785022985f3e4c1adcc3997af7f4b37f0de97605752bb6",
+      "source_url": "https://www.digital.archives.go.jp/api/content/item/da12/C100847966600/iiif/M2015091410140215237_0063.jp2/full/1420,/0/default.jpg",
+      "quote": "子恬之嗣恬之弟寂之著作佐郎早卒",
+      "reading": "承嗣、兄弟與寂之官，跨欄。"
+    },
+    {
+      "image_number": 63,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4033823/canvas/C100847966600",
+      "half": "左",
+      "received_line": 41,
+      "raster_size": [
+        1420,
+        1087
+      ],
+      "crop_box": [
+        145,
+        201,
+        192,
+        952
+      ],
+      "local_crop_filename": "naju-63-ai-marriage.jpg",
+      "crop_sha256": "5d1a406ec8772f73482c0cc65207cbc94b6e2390e908b24b6cae7fa6bd8026b6",
+      "image_sha256": "334c914959d6f3684f785022985f3e4c1adcc3997af7f4b37f0de97605752bb6",
+      "source_url": "https://www.digital.archives.go.jp/api/content/item/da12/C100847966600/iiif/M2015091410140215237_0063.jp2/full/1420,/0/default.jpg",
+      "quote": "寂之子曖尚宋文帝第六女琅邪眞長公主",
+      "reading": "妻為文帝第六女，作眞。"
+    },
+    {
+      "image_number": 64,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4033823/canvas/C100847966700",
+      "half": "右",
+      "received_line": 45,
+      "raster_size": [
+        1420,
+        1087
+      ],
+      "crop_box": [
+        1201,
+        199,
+        1255,
+        951
+      ],
+      "local_crop_filename": "naju-64-hui.jpg",
+      "crop_sha256": "a4cbe057c884a3ae92b593a8212f8d14d4fe8aee6507f92747f92c1afa95ff18",
+      "image_sha256": "3a302abccb5c9f8faaac4bd8083f49be448b63a5ba1afa7a2347f15218c33ede",
+      "source_url": "https://www.digital.archives.go.jp/api/content/item/da12/C100847966700/iiif/M2015091410140215237_0064.jp2/full/1420,/0/default.jpg",
+      "quote": "太宰參軍亦早卒曖子繢位太子舍人亦尚宋公主繢子球字仲",
+      "reading": "跨界列前父之官卒與繢，後及球。"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "褚寂之",
+      "raw_spans": [
+        {
+          "first_line": 37,
+          "last_line": 37,
+          "start_codepoint": 0,
+          "end_codepoint": 19,
+          "opening": "子恬之嗣。恬之弟寂之，著",
+          "closing": "弟寂之，著作佐郎，早卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-028-chujizhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "褚曖",
+      "raw_spans": [
+        {
+          "first_line": 41,
+          "last_line": 41,
+          "start_codepoint": 0,
+          "end_codepoint": 28,
+          "opening": "寂之子曖尚宋文帝第六女琅",
+          "closing": "主，位太宰參軍，亦早卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-028-chuai-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "褚繢",
+      "raw_spans": [
+        {
+          "first_line": 45,
+          "last_line": 45,
+          "start_codepoint": 0,
+          "end_codepoint": 15,
+          "opening": "曖子繢位太子舍人，亦尚宋",
+          "closing": "位太子舍人，亦尚宋公主。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-028-chuhui-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "xke_dj3_6ba_AAAACA",
+      "reading": "宋書列叔度第二子，官著作佐郎而早卒。兩書本段無卒年。",
+      "received_line": 37,
+      "paragraph_id": "c-nanshi-028-chujizhi-complete:p001",
+      "quote": "恬之弟寂之，著作佐郎，早卒",
+      "start_codepoint": 5,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "xke_dj3_6ba_AAAACAA",
+      "reading": "婚配、任太宰參軍與早卒在同段，無繫年。",
+      "received_line": 41,
+      "paragraph_id": "c-nanshi-028-chuai-complete:p001",
+      "quote": "位太宰參軍，亦早卒",
+      "start_codepoint": 18,
+      "end_codepoint": 27
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-028-chujizhi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "c9l_iwg_sne",
+      "source_quote": "子恬之嗣",
+      "reading": "承上褚裕之，恬之嗣爵。南史此句是篇間承嗣交代，宋書另詳南琅邪太守及後嗣。",
+      "note": "承上褚裕之，恬之嗣爵。南史此句是篇間承嗣交代，宋書另詳南琅邪太守及後嗣。",
+      "paragraph_id": "c-nanshi-028-chujizhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-028-chujizhi-complete:chronology1-5",
+      "kind": "chronology",
+      "person_id": "xke_dj3_6ba_AAAACA",
+      "source_quote": "恬之弟寂之，著作佐郎，早卒",
+      "reading": "宋書列叔度第二子，官著作佐郎而早卒。兩書本段無卒年。",
+      "note": "宋書列叔度第二子，官著作佐郎而早卒。兩書本段無卒年。",
+      "paragraph_id": "c-nanshi-028-chujizhi-complete:p001",
+      "start_codepoint": 5,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-028-chuai-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "xke_dj3_6ba_AAAACAA",
+      "source_quote": "寂之子曖尚宋文帝第六女琅邪貞長公主",
+      "reading": "固定南史及固定宋書作曖，四庫宋書作授。南史四庫及刻本的公主作真。兩書同文帝第六女。",
+      "note": "固定南史及固定宋書作曖，四庫宋書作授。南史四庫及刻本的公主作真。兩書同文帝第六女。",
+      "paragraph_id": "c-nanshi-028-chuai-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-028-chuai-complete:chronology1-18",
+      "kind": "chronology",
+      "person_id": "xke_dj3_6ba_AAAACAA",
+      "source_quote": "位太宰參軍，亦早卒",
+      "reading": "婚配、任太宰參軍與早卒在同段，無繫年。",
+      "note": "婚配、任太宰參軍與早卒在同段，無繫年。",
+      "paragraph_id": "c-nanshi-028-chuai-complete:p001",
+      "start_codepoint": 18,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-028-chuhui-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "h5w_089_6g4",
+      "source_quote": "曖子繢位太子舍人，亦尚宋公主",
+      "reading": "褚繢是褚曖子，任太子舍人。宋公主為褚繢妻，兩個婚配句各按當事人。",
+      "note": "褚繢是褚曖子，任太子舍人。宋公主為褚繢妻，兩個婚配句各按當事人。",
+      "paragraph_id": "c-nanshi-028-chuhui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "褚恬之嗣承褚裕之原段。褚寂之以著作佐郎、早卒與下列曖、繢親屬句逐項立目。",
+    "琅邪貞長公主是褚曖妻、宋文帝第六女，宋書四庫的授及南史四庫、刻本的真隨原句保留。",
+    "褚繢妻於本傳只作宋公主。第47行原題重寫繢，正文另起繢子球，其事待下一批覆核。"
+  ],
+  "volume_scope": {
+    "revision": 1511857,
+    "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+    "sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+    "previous_review": "source-evidence/nanshi028-chu-danzhi/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 35,
+        "last_line": 45,
+        "note": "三個續題。第37行起子恬之嗣一句交代承嗣，下即寂之的官卒。"
+      }
+    ]
+  },
+  "quotation_readings": [],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+      "revision": 2190655,
+      "sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+      "line": 121,
+      "reading": "恬之官及後嗣，南史僅錄起句。",
+      "quote": "子恬之嗣，官至南琅邪太守。恬之卒，子昭嗣。昭卒，子瑄嗣。齊受禪，國除",
+      "start_codepoint": 0,
+      "end_codepoint": 34
+    },
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+      "revision": 2190655,
+      "sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+      "line": 121,
+      "reading": "寂之排行及官卒。",
+      "quote": "叔度第二子寂之，著作佐郎，早卒",
+      "start_codepoint": 35,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
+      "revision": 2190655,
+      "sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
+      "line": 121,
+      "reading": "曖、主封號及官卒。",
+      "quote": "子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒",
+      "start_codepoint": 51,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/songshu052-roll/external/siku-ws757723.wikitext",
+      "revision": 757723,
+      "sha256": "cfb21d6f47ba8b735c841c23b9391d4bddccc6bb9a92860a8864259ba44a0fe4",
+      "line": 15,
+      "reading": "寂之排行及官卒。",
+      "quote": "叔度第二子寂之著作佐郎早卒",
+      "start_codepoint": 3655,
+      "end_codepoint": 3668
+    },
+    {
+      "path": "source-evidence/songshu052-roll/external/siku-ws757723.wikitext",
+      "revision": 757723,
+      "sha256": "cfb21d6f47ba8b735c841c23b9391d4bddccc6bb9a92860a8864259ba44a0fe4",
+      "line": 15,
+      "reading": "四庫宋書作授。",
+      "quote": "子授尚太祖第六女琅邪貞長公主太宰參軍亦早卒",
+      "start_codepoint": 3668,
+      "end_codepoint": 3689
+    },
+    {
+      "path": "source-evidence/nanshi028-chu-origin/external/siku-ws754389.wikitext",
+      "revision": 754389,
+      "sha256": "c728148d6418a8faa75ea1346b195aa4265f0bc28ceddc3cf462094f972bcd3b",
+      "line": 13,
+      "reading": "承嗣與寂之短敘。",
+      "quote": "子恬之嗣恬之弟寂之著作佐郎早卒",
+      "start_codepoint": 815,
+      "end_codepoint": 830
+    },
+    {
+      "path": "source-evidence/nanshi028-chu-origin/external/siku-ws754389.wikitext",
+      "revision": 754389,
+      "sha256": "c728148d6418a8faa75ea1346b195aa4265f0bc28ceddc3cf462094f972bcd3b",
+      "line": 13,
+      "reading": "四庫南史作真。",
+      "quote": "寂之子曖尚宋文帝第六女琅邪真長公主位太宰參軍亦早卒",
+      "start_codepoint": 830,
+      "end_codepoint": 855
+    },
+    {
+      "path": "source-evidence/nanshi028-chu-origin/external/siku-ws754389.wikitext",
+      "revision": 754389,
+      "sha256": "c728148d6418a8faa75ea1346b195aa4265f0bc28ceddc3cf462094f972bcd3b",
+      "line": 13,
+      "reading": "褚繢及銜接褚球。",
+      "quote": "曖子繢位太子舍人亦尚宋公主繢子球字仲寳",
+      "start_codepoint": 855,
+      "end_codepoint": 874
+    }
+  ],
+  "image_witness": {
+    "edition": "日本國立公文書館藏《南史》五，請求番號２８０－００７８-0005",
+    "catalog_url": "https://www.digital.archives.go.jp/item/4033823",
+    "manifest_url": "https://www.digital.archives.go.jp/api/iiif/4033823/manifest.json",
+    "manifest_sha256": "12e3eb3231c3b0578ad4dd02d3f2e78848aa52ab01145aa27a55eb1927e654a8",
+    "reviewed_canvases": [
+      {
+        "number": 63,
+        "label": "C100847966600",
+        "canvas": "https://www.digital.archives.go.jp/api/iiif/4033823/canvas/C100847966600",
+        "url": "https://www.digital.archives.go.jp/api/content/item/da12/C100847966600/iiif/M2015091410140215237_0063.jp2/full/1420,/0/default.jpg",
+        "sha256": "334c914959d6f3684f785022985f3e4c1adcc3997af7f4b37f0de97605752bb6",
+        "size": [
+          1420,
+          1087
+        ]
+      },
+      {
+        "number": 64,
+        "label": "C100847966700",
+        "canvas": "https://www.digital.archives.go.jp/api/iiif/4033823/canvas/C100847966700",
+        "url": "https://www.digital.archives.go.jp/api/content/item/da12/C100847966700/iiif/M2015091410140215237_0064.jp2/full/1420,/0/default.jpg",
+        "sha256": "3a302abccb5c9f8faaac4bd8083f49be448b63a5ba1afa7a2347f15218c33ede",
+        "size": [
+          1420,
+          1087
+        ]
+      }
+    ]
+  }
+}

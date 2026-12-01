@@ -8,7 +8,8 @@
   "names": [
     "範",
     "鄱陽嗣王範",
-    "鄱陽王範"
+    "鄱陽王範",
+    "范"
   ],
   "titles": [
     {
@@ -154,6 +155,50 @@
       "chapter_id": "c-liangshu-022-xiaofan-si",
       "source_id": "s-liangshu-022-xiaofan-si-ws1513347",
       "work_title": "梁書"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁敬、袁泌",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "板泌為東宮領直，令往吳中，召募士卒。及景圍台城，泌率所領赴援。城陷，依鄱陽嗣王範。范卒，泌降景。景平，王僧辯表泌為富春太守，兼丹陽尹。貞陽侯明僭位，以為侍中，使于齊。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0058",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0064"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0058": "c-nanshi-026-yuanjing-yuanmi-complete:p004",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0064": "c-nanshi-026-yuanjing-yuanmi-complete:p004"
+      },
+      "mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0058",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0058",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0058"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0064",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0064"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "work_title": "南史"
     },
     {
       "number": 28,
@@ -409,6 +454,33 @@
         "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
         "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁敬、袁泌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁敬、袁泌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-jing-pei/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -474,6 +546,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanjing-yuanmi-complete:textual_variant4-54",
+      "kind": "textual_variant",
+      "person_id": "qvt_eq1_lcf_AAB",
+      "source_quote": "城陷，依鄱陽嗣王範。范卒，泌降景",
+      "reading": "固定同段範、范。四庫及陳書通作範，官號鄱陽嗣王。",
+      "note": "固定同段範、范。四庫及陳書通作範，官號鄱陽嗣王。",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004",
+      "start_codepoint": 54,
+      "end_codepoint": 70,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359"
+    }
+  ],
   "person_references": [
     {
       "id": "c-liangshu-043-weican:p003:r0025",

@@ -56,6 +56,51 @@
       "chapter_id": "c-nanqishu-023-chuyuan",
       "source_id": "s-nanqishu-023-chuyuan-ws1545488",
       "work_title": "南齊書"
+    },
+    {
+      "number": 28,
+      "category": "",
+      "title": "南史卷二十八·褚彥回",
+      "paragraph_id": "c-nanshi-028-chuyanhui-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "尚宋文帝女南郡獻公主，拜駙馬都尉，除著作佐郎，累遷秘書丞。湛之卒，彥回悉推財與弟澄，唯取書數千卷。湛之有兩廚寶物，在彥回所生郭氏間，嫡母吳郡主求之，郭欲不與，彥回曰：「但令彥回在，何患無物。」猶不許，彥回流涕固請，乃從之",
+      "paragraph_ids": [
+        "c-nanshi-028-chuyanhui-complete:p002",
+        "c-nanshi-028-chuyanhui-complete:p025"
+      ],
+      "mention_ids": [
+        "c-nanshi-028-chuyanhui-complete:p002:m0005",
+        "c-nanshi-028-chuyanhui-complete:p025:m0236"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-028-chuyanhui-complete:p002:m0005": "c-nanshi-028-chuyanhui-complete:p002",
+        "c-nanshi-028-chuyanhui-complete:p025:m0236": "c-nanshi-028-chuyanhui-complete:p025"
+      },
+      "mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005",
+          "mention_ids": [
+            "c-nanshi-028-chuyanhui-complete:p002:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-028-chuyanhui-complete:p025:m0236",
+          "mention_ids": [
+            "c-nanshi-028-chuyanhui-complete:p025:m0236"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "chapter_id": "c-nanshi-028-chuyanhui-complete",
+      "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -86,6 +131,33 @@
           "source-evidence/nanqishu023-chu/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-028-chuyanhui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+      "source": {
+        "title": "南史卷二十八·褚彥回",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "revision_id": 1511857,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十八·褚彥回",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi028-chu-yanhui/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -114,9 +186,88 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-yanhui-marriage",
+      "subject_person_id": "jyx_72x_8t2",
+      "object_person_id": "dwi_h09_d3x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚宋文帝女南郡獻公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p002",
+          "quote": "尚宋文帝女南郡獻公主，拜駙馬都尉，除著作佐郎，累遷秘書丞。湛之卒，彥回悉推財與弟澄，唯取書數千卷。湛之有兩廚寶物，在彥回所生郭氏間，嫡母吳郡主求之，郭欲不與，彥回曰：「但令彥回在，何患無物。」猶不許，彥回流涕固請，乃從之。襲爵都鄉侯，歷位尚書吏部郎。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0033",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承前主語，褚彥回尚南郡獻公主。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-princess-father",
+      "subject_person_id": "dwi_h09_d3x",
+      "object_person_id": "3bh_k4m_fg4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋文帝女南郡獻公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p002",
+          "quote": "尚宋文帝女南郡獻公主，拜駙馬都尉，除著作佐郎，累遷秘書丞。湛之卒，彥回悉推財與弟澄，唯取書數千卷。湛之有兩廚寶物，在彥回所生郭氏間，嫡母吳郡主求之，郭欲不與，彥回曰：「但令彥回在，何患無物。」猶不許，彥回流涕固請，乃從之。襲爵都鄉侯，歷位尚書吏部郎。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南郡獻公主為宋文帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-yanhui-wife-posthumous",
+      "subject_person_id": "jyx_72x_8t2",
+      "object_person_id": "dwi_h09_d3x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "彥回妻宋故巴西主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p025",
+          "quote": "時司空掾屬以彥回未拜，疑應為吏敬以不？王儉議：「依禮，婦在塗，聞夫家喪，改服而入。今掾屬雖未服勤，而吏節稟於天朝，宜申禮敬。」司徒府史又以彥回既解職，而未恭後授，府應上服以不？儉又議：「依中朝士孫德祖從樂陵遷為陳留，未入境，卒，樂陵郡吏依見君之禮，陳留迎吏依'聚女有吉日，齎衰吊'。司徒府宜依居官制服。」又詔贈太宰，侍中、錄尚書、公如故，增班劍為六十人，葬送禮悉依宋太保王弘故事，諡曰文簡。先是庶姓三公，車需車未有定格，王儉議官品第一，皆加幢絡，自彥回始也。又詔彥回妻宋故巴西主埏隧暫啟，宜贈南康郡公夫人。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p025:m0231",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p025:m0236"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "巴西主為詔中所稱，與本篇前稱南郡獻公主及王儉碑餘姚同繫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "3bh_k4m_fg4": "宋太祖義隆",
     "dwi_h09_d3x": "宋南郡獻公主（褚淵妻）",
     "jyx_72x_8t2": "褚淵"
   },
@@ -136,6 +287,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-023-chuyuan",
       "source_id": "s-nanqishu-023-chuyuan-ws1545488"
+    },
+    {
+      "id": "c-nanshi-028-chuyanhui-complete:identity25-231",
+      "kind": "identity",
+      "person_id": "dwi_h09_d3x",
+      "source_quote": "彥回妻宋故巴西主埏隧暫啟",
+      "reading": "本傳首南郡獻，詔稱故巴西，碑稱餘姚。改封次序依錢氏校說，日期無據。",
+      "note": "本傳首南郡獻，詔稱故巴西，碑稱餘姚。改封次序依錢氏校說，日期無據。",
+      "paragraph_id": "c-nanshi-028-chuyanhui-complete:p025",
+      "start_codepoint": 231,
+      "end_codepoint": 243,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-028-chuyanhui-complete",
+      "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857"
     }
   ],
   "person_ids": [
@@ -164,6 +329,84 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本段據宋文帝女；王儉碑與本傳末詔的稱號另錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-yanhui-marriage",
+      "subject_person_id": "jyx_72x_8t2",
+      "object_person_id": "dwi_h09_d3x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚宋文帝女南郡獻公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p002",
+          "quote": "尚宋文帝女南郡獻公主，拜駙馬都尉，除著作佐郎，累遷秘書丞。湛之卒，彥回悉推財與弟澄，唯取書數千卷。湛之有兩廚寶物，在彥回所生郭氏間，嫡母吳郡主求之，郭欲不與，彥回曰：「但令彥回在，何患無物。」猶不許，彥回流涕固請，乃從之。襲爵都鄉侯，歷位尚書吏部郎。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0033",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承前主語，褚彥回尚南郡獻公主。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-princess-father",
+      "subject_person_id": "dwi_h09_d3x",
+      "object_person_id": "3bh_k4m_fg4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋文帝女南郡獻公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p002",
+          "quote": "尚宋文帝女南郡獻公主，拜駙馬都尉，除著作佐郎，累遷秘書丞。湛之卒，彥回悉推財與弟澄，唯取書數千卷。湛之有兩廚寶物，在彥回所生郭氏間，嫡母吳郡主求之，郭欲不與，彥回曰：「但令彥回在，何患無物。」猶不許，彥回流涕固請，乃從之。襲爵都鄉侯，歷位尚書吏部郎。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0005",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p002:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南郡獻公主為宋文帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan028chuyanhui-yanhui-wife-posthumous",
+      "subject_person_id": "jyx_72x_8t2",
+      "object_person_id": "dwi_h09_d3x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "彥回妻宋故巴西主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-028",
+          "chapter_id": "c-nanshi-028-chuyanhui-complete",
+          "source_id": "s-nanshi-028-chuyanhui-complete-ws1511857",
+          "paragraph_id": "c-nanshi-028-chuyanhui-complete:p025",
+          "quote": "時司空掾屬以彥回未拜，疑應為吏敬以不？王儉議：「依禮，婦在塗，聞夫家喪，改服而入。今掾屬雖未服勤，而吏節稟於天朝，宜申禮敬。」司徒府史又以彥回既解職，而未恭後授，府應上服以不？儉又議：「依中朝士孫德祖從樂陵遷為陳留，未入境，卒，樂陵郡吏依見君之禮，陳留迎吏依'聚女有吉日，齎衰吊'。司徒府宜依居官制服。」又詔贈太宰，侍中、錄尚書、公如故，增班劍為六十人，葬送禮悉依宋太保王弘故事，諡曰文簡。先是庶姓三公，車需車未有定格，王儉議官品第一，皆加幢絡，自彥回始也。又詔彥回妻宋故巴西主埏隧暫啟，宜贈南康郡公夫人。",
+          "subject_person_mention_id": "c-nanshi-028-chuyanhui-complete:p025:m0231",
+          "object_person_mention_id": "c-nanshi-028-chuyanhui-complete:p025:m0236"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "巴西主為詔中所稱，與本篇前稱南郡獻公主及王儉碑餘姚同繫。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "胤",
-    "承業"
+    "承業",
+    "太子",
+    "皇太子"
   ],
   "titles": [],
   "addresses": [],
@@ -115,6 +117,68 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-shenwuhua",
       "source_id": "s-nanshi-012-shenwuhua-ws2060595",
+      "work_title": "南史"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁憲及袁承家附敘",
+      "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "以功封建安縣伯，領太子中庶子。尋除侍中、太子詹事。及太子加元服，行釋奠禮，憲表請解職，不許，尋給扶二人。皇太子頗不率典訓，憲手錶陳諫十條，皆援引古今，言辭切直。太子雖外示容納，心無悛改。後主欲立寵姬張貴妃子始安王為嗣，嘗從容言之，吏部尚書蔡征順旨稱讚，憲厲",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanxian-complete:p010"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanxian-complete:p010:m0026",
+        "c-nanshi-026-yuanxian-complete:p010:m0052",
+        "c-nanshi-026-yuanxian-complete:p010:m0134",
+        "c-nanshi-026-yuanxian-complete:p010:m0163"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanxian-complete:p010:m0026": "c-nanshi-026-yuanxian-complete:p010",
+        "c-nanshi-026-yuanxian-complete:p010:m0052": "c-nanshi-026-yuanxian-complete:p010",
+        "c-nanshi-026-yuanxian-complete:p010:m0134": "c-nanshi-026-yuanxian-complete:p010",
+        "c-nanshi-026-yuanxian-complete:p010:m0163": "c-nanshi-026-yuanxian-complete:p010"
+      },
+      "mention_id": "c-nanshi-026-yuanxian-complete:p010:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0026",
+          "mention_ids": [
+            "c-nanshi-026-yuanxian-complete:p010:m0026"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0052",
+          "mention_ids": [
+            "c-nanshi-026-yuanxian-complete:p010:m0052"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0134",
+          "mention_ids": [
+            "c-nanshi-026-yuanxian-complete:p010:m0134"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0163",
+          "mention_ids": [
+            "c-nanshi-026-yuanxian-complete:p010:m0163"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
       "work_title": "南史"
     },
     {
@@ -322,6 +386,33 @@
           ]
         },
         "section_locator": "後主沈皇后、其母會稽穆公主"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁憲及袁承家附敘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁憲及袁承家附敘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-xian/volume-reading.json"
+        ]
       }
     }
   ],
@@ -655,6 +746,36 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-028",
       "source_id": "s-chenshu-028-shenwuhua-yin-ws2581394"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanxian-complete:chronology10-25",
+      "kind": "chronology",
+      "person_id": "icd_mkz_d9n_AB",
+      "source_quote": "及太子加元服，行釋奠禮",
+      "reading": "南史未別具年。陳書袁憲傳列至德元、二年，原校引後主紀分繫至德二年七月壬午、三年十二月辛丑。",
+      "note": "南史未別具年。陳書袁憲傳列至德元、二年，原校引後主紀分繫至德二年七月壬午、三年十二月辛丑。",
+      "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+      "start_codepoint": 25,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359"
+    },
+    {
+      "id": "c-nanshi-026-yuanxian-complete:chronology10-158",
+      "kind": "chronology",
+      "person_id": "icd_mkz_d9n_AB",
+      "source_quote": "然是夏竟廢太子為吳興王",
+      "reading": "後主紀具禎明二年六月庚子廢胤而立深，同月辛丑授袁憲尚書僕射。",
+      "note": "後主紀具禎明二年六月庚子廢胤而立深，同月辛丑授袁憲尚書僕射。",
+      "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+      "start_codepoint": 158,
+      "end_codepoint": 169,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359"
     }
   ],
   "person_ids": [

@@ -55,6 +55,51 @@
       "chapter_id": "c-chenshu-017-yuanshu-complete",
       "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
       "work_title": "陳書"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁樞及永嗣公主、錢岊附敘",
+      "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "樞博學，明悉舊章。初，陳武帝長女永嗣公主，先適陳留太守錢蕆，生子岊，主及岊並卒于梁時。武帝受命，唯主追封。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanshu-adjudication-complete:p004",
+        "c-nanshi-026-yuanshu-adjudication-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027",
+        "c-nanshi-026-yuanshu-adjudication-complete:p005:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+        "c-nanshi-026-yuanshu-adjudication-complete:p005:m0010": "c-nanshi-026-yuanshu-adjudication-complete:p005"
+      },
+      "mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027",
+          "mention_ids": [
+            "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p005:m0010",
+          "mention_ids": [
+            "c-nanshi-026-yuanshu-adjudication-complete:p005:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+      "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -80,6 +125,33 @@
         "text_scope": "complete_biography_unit",
         "raw_path": "sources/chenshu/chenshu017-ws1544244.wikitext",
         "raw_file_sha256": "8d95f1fe792049025076c024e18aec87f8fd42ac2d05afea063555680e852328"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁樞及永嗣公主、錢岊附敘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁樞及永嗣公主、錢岊附敘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-shu-adjudication/volume-reading.json"
+        ]
       }
     }
   ],
@@ -136,6 +208,58 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanshu-princess-spouse",
+      "subject_person_id": "3eu_ixs_h1w_A",
+      "object_person_id": "2xr_pu0_m3d",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "永嗣公主，先適陳留太守錢蕆"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+          "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+          "quote": "樞博學，明悉舊章。初，陳武帝長女永嗣公主，先適陳留太守錢蕆，生子岊，主及岊並卒于梁時。武帝受命，唯主追封。",
+          "subject_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0016",
+          "object_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "先適錢蕆，錢蕆官陳留太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanshu-jie-father",
+      "subject_person_id": "2xr_pu0_m3d_A",
+      "object_person_id": "2xr_pu0_m3d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "先適陳留太守錢蕆，生子岊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+          "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+          "quote": "樞博學，明悉舊章。初，陳武帝長女永嗣公主，先適陳留太守錢蕆，生子岊，主及岊並卒于梁時。武帝受命，唯主追封。",
+          "subject_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0032",
+          "object_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父錢蕆；葬議兩人各有擬贈。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -145,6 +269,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanshu-adjudication-complete:textual_variant4-21",
+      "kind": "textual_variant",
+      "person_id": "2xr_pu0_m3d",
+      "source_quote": "先適陳留太守錢蕆，生子岊",
+      "reading": "固定、陳書及四庫校訂作蕆，館藏與文獻通考作藏。陳書有岊字校記。",
+      "note": "固定、陳書及四庫校訂作蕆，館藏與文獻通考作藏。陳書有岊字校記。",
+      "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+      "start_codepoint": 21,
+      "end_codepoint": 33,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+      "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359"
+    },
+    {
+      "id": "c-nanshi-026-yuanshu-adjudication-complete:source_review5-5",
+      "kind": "source_review",
+      "person_id": "2xr_pu0_m3d",
+      "source_quote": "尚書請議加蕆駙馬都尉，並贈岊官",
+      "reading": "先有請議，陳書具尚書主客，蕆與岊為兩個擬議對象。",
+      "note": "先有請議，陳書具尚書主客，蕆與岊為兩個擬議對象。",
+      "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p005",
+      "start_codepoint": 5,
+      "end_codepoint": 20,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+      "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359"
+    }
+  ],
   "person_ids": [
     "2xr_pu0_m3d"
   ],
@@ -198,6 +352,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "先適錢蕆、生子岊為同句相承。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanshu-princess-spouse",
+      "subject_person_id": "3eu_ixs_h1w_A",
+      "object_person_id": "2xr_pu0_m3d",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "永嗣公主，先適陳留太守錢蕆"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+          "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+          "quote": "樞博學，明悉舊章。初，陳武帝長女永嗣公主，先適陳留太守錢蕆，生子岊，主及岊並卒于梁時。武帝受命，唯主追封。",
+          "subject_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0016",
+          "object_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "先適錢蕆，錢蕆官陳留太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanshu-jie-father",
+      "subject_person_id": "2xr_pu0_m3d_A",
+      "object_person_id": "2xr_pu0_m3d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "先適陳留太守錢蕆，生子岊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanshu-adjudication-complete",
+          "source_id": "s-nanshi-026-yuanshu-adjudication-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanshu-adjudication-complete:p004",
+          "quote": "樞博學，明悉舊章。初，陳武帝長女永嗣公主，先適陳留太守錢蕆，生子岊，主及岊並卒于梁時。武帝受命，唯主追封。",
+          "subject_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0032",
+          "object_person_mention_id": "c-nanshi-026-yuanshu-adjudication-complete:p004:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父錢蕆；葬議兩人各有擬贈。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

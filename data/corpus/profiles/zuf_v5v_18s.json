@@ -878,6 +878,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁豹",
+      "paragraph_id": "c-nanshi-026-yuanbao-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "博聞，善談雅俗。每商較古今，兼以誦詠，聽者忘疲。為御史中丞時，鄱陽縣侯孟懷玉上母檀拜國太夫人，有司奏許。豹以婦人從夫爵，懷玉父大司農綽見居列卿，妻不宜從子。奏免尚書右僕射劉柳等官，詔並贖論。後為丹陽尹，太尉長史，義熙九年，卒官。以參伐蜀謀，追封南昌縣五等子。子淑。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanbao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanbao-complete:p001:m0044",
+        "c-nanshi-026-yuanbao-complete:p001:m0069"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanbao-complete:p001:m0044": "c-nanshi-026-yuanbao-complete:p001",
+        "c-nanshi-026-yuanbao-complete:p001:m0069": "c-nanshi-026-yuanbao-complete:p001"
+      },
+      "mention_id": "c-nanshi-026-yuanbao-complete:p001:m0044",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0044",
+          "mention_ids": [
+            "c-nanshi-026-yuanbao-complete:p001:m0044"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0069",
+          "mention_ids": [
+            "c-nanshi-026-yuanbao-complete:p001:m0069"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanbao-complete",
+      "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+      "work_title": "南史"
+    },
+    {
       "number": 47,
       "category": "",
       "title": "孟氏父祖、弟兄與子嗣原詞",
@@ -1325,6 +1369,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-026-yuanbao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁豹",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁豹",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-origin/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-047-meng-family-passages",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
@@ -1468,6 +1539,58 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan026yuan-huaiyu-chuo",
+      "subject_person_id": "zuf_v5v_18s",
+      "object_person_id": "3ut_u0d_j6w_*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "懷玉父大司農綽見居列卿"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanbao-complete",
+          "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanbao-complete:p001",
+          "quote": "湛弟豹字士蔚，好學博聞，善談雅俗。每商較古今，兼以誦詠，聽者忘疲。為御史中丞時，鄱陽縣侯孟懷玉上母檀拜國太夫人，有司奏許。豹以婦人從夫爵，懷玉父大司農綽見居列卿，妻不宜從子。奏免尚書右僕射劉柳等官，詔並贖論。後為丹陽尹，太尉長史，義熙九年，卒官。以參伐蜀謀，追封南昌縣五等子。子淑。",
+          "subject_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0069",
+          "object_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0075"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父在世為列卿，袁豹奏議的事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuan-huaiyu-tan",
+      "subject_person_id": "zuf_v5v_18s",
+      "object_person_id": "y34_go4_9qc",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "孟懷玉上母檀拜國太夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanbao-complete",
+          "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanbao-complete:p001",
+          "quote": "湛弟豹字士蔚，好學博聞，善談雅俗。每商較古今，兼以誦詠，聽者忘疲。為御史中丞時，鄱陽縣侯孟懷玉上母檀拜國太夫人，有司奏許。豹以婦人從夫爵，懷玉父大司農綽見居列卿，妻不宜從子。奏免尚書右僕射劉柳等官，詔並贖論。後為丹陽尹，太尉長史，義熙九年，卒官。以參伐蜀謀，追封南昌縣五等子。子淑。",
+          "subject_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0044",
+          "object_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0049"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "名號爭議中的母檀氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song047-huaiyu-heng",
       "subject_person_id": "zuf_v5v_18s",
@@ -2300,6 +2423,58 @@
     "zuf_v5v_18s"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan026yuan-huaiyu-chuo",
+      "subject_person_id": "zuf_v5v_18s",
+      "object_person_id": "3ut_u0d_j6w_*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "懷玉父大司農綽見居列卿"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanbao-complete",
+          "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanbao-complete:p001",
+          "quote": "湛弟豹字士蔚，好學博聞，善談雅俗。每商較古今，兼以誦詠，聽者忘疲。為御史中丞時，鄱陽縣侯孟懷玉上母檀拜國太夫人，有司奏許。豹以婦人從夫爵，懷玉父大司農綽見居列卿，妻不宜從子。奏免尚書右僕射劉柳等官，詔並贖論。後為丹陽尹，太尉長史，義熙九年，卒官。以參伐蜀謀，追封南昌縣五等子。子淑。",
+          "subject_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0069",
+          "object_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0075"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父在世為列卿，袁豹奏議的事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuan-huaiyu-tan",
+      "subject_person_id": "zuf_v5v_18s",
+      "object_person_id": "y34_go4_9qc",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "孟懷玉上母檀拜國太夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanbao-complete",
+          "source_id": "s-nanshi-026-yuanbao-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanbao-complete:p001",
+          "quote": "湛弟豹字士蔚，好學博聞，善談雅俗。每商較古今，兼以誦詠，聽者忘疲。為御史中丞時，鄱陽縣侯孟懷玉上母檀拜國太夫人，有司奏許。豹以婦人從夫爵，懷玉父大司農綽見居列卿，妻不宜從子。奏免尚書右僕射劉柳等官，詔並贖論。後為丹陽尹，太尉長史，義熙九年，卒官。以參伐蜀謀，追封南昌縣五等子。子淑。",
+          "subject_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0044",
+          "object_person_mention_id": "c-nanshi-026-yuanbao-complete:p001:m0049"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "名號爭議中的母檀氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song047-huaiyu-heng",
       "subject_person_id": "zuf_v5v_18s",

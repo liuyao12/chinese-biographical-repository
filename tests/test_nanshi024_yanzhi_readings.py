@@ -20,9 +20,21 @@ class NanshiYanzhiReadings(unittest.TestCase):
         inventory = load('data/corpus/six-dynasties-biographies.json')
         book = 'b-nanshi-024'
         survey, = [s for s in inventory['volume_surveys'] if s['book_id'] == book]
-        boundary = load(survey['source_review_path'])
+        review = load(survey['source_review_path'])
         raw = (ROOT / survey['raw_path']).read_bytes()
-        self.assertEqual(hashlib.sha256(raw).hexdigest(), boundary['sha256'])
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), review['sha256'])
+        self.assertEqual(survey['revision'], review['revision'])
+        boundary = review
+        if 'prior_boundary_review' in review:
+            self.assertEqual(review['volume_id'], book)
+            self.assertEqual(review['raw_path'], survey['raw_path'])
+            prior = review['prior_boundary_review']
+            receipt = (ROOT / prior['path']).read_bytes()
+            self.assertEqual(hashlib.sha256(receipt).hexdigest(), prior['sha256'])
+            boundary = json.loads(receipt)
+            self.assertEqual(boundary['sha256'], review['sha256'])
+            self.assertEqual(boundary['revision'], review['revision'])
+            self.assertEqual(boundary['excluded_commentary']['quote'], review['excluded_section']['quote'])
         lines = raw.decode().splitlines()
         first = lines.index('=王裕之=') + 1
         end = lines.index('=論=')

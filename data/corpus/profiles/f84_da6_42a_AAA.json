@@ -12,6 +12,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 27,
+      "category": "",
+      "title": "南史卷二十七·孔靈運、孔琇之家",
+      "paragraph_id": "c-nanshi-027-kongxiuzhi-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "靈符弟靈運位著作郎。靈運子琇之。",
+      "paragraph_ids": [
+        "c-nanshi-027-kongxiuzhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-027-kongxiuzhi-complete:p001:m0003",
+        "c-nanshi-027-kongxiuzhi-complete:p001:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-027-kongxiuzhi-complete:p001:m0003": "c-nanshi-027-kongxiuzhi-complete:p001",
+        "c-nanshi-027-kongxiuzhi-complete:p001:m0010": "c-nanshi-027-kongxiuzhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-027-kongxiuzhi-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0010",
+          "mention_ids": [
+            "c-nanshi-027-kongxiuzhi-complete:p001:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+      "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+      "work_title": "南史"
+    },
+    {
       "number": 53,
       "category": "",
       "title": "孔琇之祖與父",
@@ -119,7 +163,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1501803",
         "revision_id": 1501803,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -130,6 +174,33 @@
         "raw_file_sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
         "collation_witnesses": [
           "source-evidence/nanqi053-roll/local-officials-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+      "source": {
+        "title": "南史卷二十七·孔靈運、孔琇之家",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "revision_id": 1611067,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十七·孔靈運、孔琇之家",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/songshu063-yin-shen/external/nan027-ws1611067.wikitext",
+        "raw_file_sha256": "c423effa01474d9f22277078fcf38c82e163a1c6fa16da159d1e41228ffa00c6",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi027-kong-xiuzhi/volume-reading.json"
         ]
       }
     }
@@ -215,9 +286,62 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan027kongxiuzhi-lingyun-lingfu",
+      "subject_person_id": "f84_da6_42a_AAA",
+      "object_person_id": "0bt_pow_xc0",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "靈符弟靈運位著作郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+          "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-kongxiuzhi-complete:p001",
+          "quote": "靈符弟靈運位著作郎。靈運子琇之。",
+          "subject_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原載孔靈運為孔靈符弟，位著作郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027kongxiuzhi-xiuzhi-father",
+      "subject_person_id": "f84_da6_42a_AAAA",
+      "object_person_id": "f84_da6_42a_AAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靈運子琇之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+          "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-kongxiuzhi-complete:p001",
+          "quote": "靈符弟靈運位著作郎。靈運子琇之。",
+          "subject_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0013",
+          "object_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孔琇之父孔靈運，《南齊書》同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "0bt_pow_xc0": "孔靈符（孔靖子、宋會稽太守）",
     "f84_da6_42a_AA": "孔靖（字季恭，晉書作靜）",
     "f84_da6_42a_AAA": "孔靈運（孔琇之父）",
     "f84_da6_42a_AAAA": "孔琇之（會稽山陰人，孔靈運子）"
@@ -305,6 +429,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "父著作郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027kongxiuzhi-lingyun-lingfu",
+      "subject_person_id": "f84_da6_42a_AAA",
+      "object_person_id": "0bt_pow_xc0",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "靈符弟靈運位著作郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+          "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-kongxiuzhi-complete:p001",
+          "quote": "靈符弟靈運位著作郎。靈運子琇之。",
+          "subject_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原載孔靈運為孔靈符弟，位著作郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027kongxiuzhi-xiuzhi-father",
+      "subject_person_id": "f84_da6_42a_AAAA",
+      "object_person_id": "f84_da6_42a_AAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靈運子琇之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-kongxiuzhi-complete",
+          "source_id": "s-nanshi-027-kongxiuzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-kongxiuzhi-complete:p001",
+          "quote": "靈符弟靈運位著作郎。靈運子琇之。",
+          "subject_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0013",
+          "object_person_mention_id": "c-nanshi-027-kongxiuzhi-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孔琇之父孔靈運，《南齊書》同。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

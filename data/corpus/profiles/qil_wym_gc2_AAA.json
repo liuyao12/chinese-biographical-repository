@@ -81,6 +81,60 @@
       "chapter_id": "c-chenshu-017-yuanjing-complete",
       "source_id": "s-chenshu-017-yuanjing-complete-ws1544244",
       "work_title": "陳書"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁敬、袁泌",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子中舍人。魏克江陵，流寓嶺表。陳武帝受禪，敬在廣州依歐陽頠。頠卒，其子紇據州，將有異志，敬累諫不從。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0010",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060": "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0010": "c-nanshi-026-yuanjing-yuanmi-complete:p002",
+        "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0012": "c-nanshi-026-yuanjing-yuanmi-complete:p002"
+      },
+      "mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0010",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0010"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0012",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p002:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -106,6 +160,33 @@
         "text_scope": "complete_biography_unit",
         "raw_path": "sources/chenshu/chenshu017-ws1544244.wikitext",
         "raw_file_sha256": "8d95f1fe792049025076c024e18aec87f8fd42ac2d05afea063555680e852328"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁敬、袁泌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁敬、袁泌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-jing-pei/volume-reading.json"
+        ]
       }
     }
   ],
@@ -136,6 +217,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanjingmi-ge-wei",
+      "subject_person_id": "qil_wym_gc2_AAA",
+      "object_person_id": "qil_wym_gc2_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "頠卒，其子紇據州"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+          "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+          "quote": "敬字子恭，純素有風格。幼便篤學，老而無倦。仕梁位太子中舍人。魏克江陵，流寓嶺表。陳武帝受禪，敬在廣州依歐陽頠。頠卒，其子紇據州，將有異志，敬累諫不從。",
+          "subject_person_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060",
+          "object_person_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0055"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "頠卒後，子紇據州。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -144,6 +251,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanjing-yuanmi-complete:kinship1-55",
+      "kind": "kinship",
+      "person_id": "qil_wym_gc2_AAA",
+      "source_quote": "頠卒，其子紇據州，將有異志，敬累諫不從",
+      "reading": "頠、紇父子。進諫者為袁敬，旁證兩傳相同。",
+      "note": "頠、紇父子。進諫者為袁敬，旁證兩傳相同。",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+      "start_codepoint": 55,
+      "end_codepoint": 74,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359"
+    }
+  ],
   "person_ids": [
     "qil_wym_gc2_AAA"
   ],
@@ -171,6 +294,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "及頠卒，其子紇據州。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026yuanjingmi-ge-wei",
+      "subject_person_id": "qil_wym_gc2_AAA",
+      "object_person_id": "qil_wym_gc2_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "頠卒，其子紇據州"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+          "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001",
+          "quote": "敬字子恭，純素有風格。幼便篤學，老而無倦。仕梁位太子中舍人。魏克江陵，流寓嶺表。陳武帝受禪，敬在廣州依歐陽頠。頠卒，其子紇據州，將有異志，敬累諫不從。",
+          "subject_person_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0060",
+          "object_person_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p001:m0055"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "頠卒後，子紇據州。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

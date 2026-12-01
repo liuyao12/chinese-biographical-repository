@@ -84,6 +84,50 @@
       "work_title": "南史"
     },
     {
+      "number": 27,
+      "category": "",
+      "title": "南史卷二十七·殷淳及諸附傳",
+      "paragraph_id": "c-nanshi-027-yinchun-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子孚有父風。嘗與侍中何勖共食，孚羹盡，勖云：「益殷蓴羹。」勖司空無忌子也，孚徐輟箸曰：「何無忌諱。」孚位吏部郎，為順帝撫軍長史。",
+      "paragraph_ids": [
+        "c-nanshi-027-yinchun-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-027-yinchun-complete:p003:m0032",
+        "c-nanshi-027-yinchun-complete:p003:m0044"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-027-yinchun-complete:p003:m0032": "c-nanshi-027-yinchun-complete:p003",
+        "c-nanshi-027-yinchun-complete:p003:m0044": "c-nanshi-027-yinchun-complete:p003"
+      },
+      "mention_id": "c-nanshi-027-yinchun-complete:p003:m0032",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-027-yinchun-complete:p003:m0032",
+          "mention_ids": [
+            "c-nanshi-027-yinchun-complete:p003:m0032"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-027-yinchun-complete:p003:m0044",
+          "mention_ids": [
+            "c-nanshi-027-yinchun-complete:p003:m0044"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "chapter_id": "c-nanshi-027-yinchun-complete",
+      "source_id": "s-nanshi-027-yinchun-complete-ws1611067",
+      "work_title": "南史"
+    },
+    {
       "number": 42,
       "category": "",
       "title": "宋書卷四十二·劉穆之",
@@ -1538,6 +1582,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-027-yinchun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "source_id": "s-nanshi-027-yinchun-complete-ws1611067",
+      "source": {
+        "title": "南史卷二十七·殷淳及諸附傳",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "revision_id": 1611067,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十七·殷淳及諸附傳",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/songshu063-yin-shen/external/nan027-ws1611067.wikitext",
+        "raw_file_sha256": "c423effa01474d9f22277078fcf38c82e163a1c6fa16da159d1e41228ffa00c6",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi027-yin-chun/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-042-liumuzhi-roll",
       "work_id": "w-songshu",
       "book_id": "b-songshu-042",
@@ -1898,6 +1969,32 @@
       "human_reviewed": false
     },
     {
+      "id": "a-nan027yinchun-xu-father",
+      "subject_person_id": "7bc_4f0_9f2",
+      "object_person_id": "c9y_5dx_n1p",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "勖司空無忌子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-yinchun-complete",
+          "source_id": "s-nanshi-027-yinchun-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-yinchun-complete:p003",
+          "quote": "子孚有父風。嘗與侍中何勖共食，孚羹盡，勖云：「益殷蓴羹。」勖司空無忌子也，孚徐輟箸曰：「何無忌諱。」孚位吏部郎，為順帝撫軍長史。",
+          "subject_person_mention_id": "c-nanshi-027-yinchun-complete:p003:m0029",
+          "object_person_mention_id": "c-nanshi-027-yinchun-complete:p003:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "何勖父為司空何無忌。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song071-he-father",
       "subject_person_id": "7bc_4f0_9f2",
       "object_person_id": "c9y_5dx_n1p",
@@ -1990,6 +2087,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "接何無忌卒後贈諡。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027yinchun-xu-father",
+      "subject_person_id": "7bc_4f0_9f2",
+      "object_person_id": "c9y_5dx_n1p",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "勖司空無忌子也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-yinchun-complete",
+          "source_id": "s-nanshi-027-yinchun-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-yinchun-complete:p003",
+          "quote": "子孚有父風。嘗與侍中何勖共食，孚羹盡，勖云：「益殷蓴羹。」勖司空無忌子也，孚徐輟箸曰：「何無忌諱。」孚位吏部郎，為順帝撫軍長史。",
+          "subject_person_mention_id": "c-nanshi-027-yinchun-complete:p003:m0029",
+          "object_person_mention_id": "c-nanshi-027-yinchun-complete:p003:m0032"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "何勖父為司空何無忌。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
