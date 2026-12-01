@@ -143,6 +143,24 @@ def source_paragraphs(lines, layout=None):
         )
     if layout == 'wikisource_mixed_indented_prose':
         return [received_text(line.removeprefix(':').removeprefix('　　')) for line in lines]
+    if layout == 'nanshi045_siku':
+        return [received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2593}}', '𤣥')
+                              .replace('{{SKchar|2596}}', '𦙍').replace('{{SKchar|2959}}', '弦')
+                              .replace('{{SKchar|3158}}', '鬱')) for line in lines]
+    if layout == 'nanshi044_siku':
+        return [received_text(line.replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|2596}}', '𦙍')
+                              .replace('cq=214', '')) for line in lines]
+    if layout == 'nanshi043_siku':
+        return [received_text(line.replace('{{SKchar|3847}}', '餙')
+                             .replace('{{SKchar|3500}}', '絃')
+                             .replace('{{SKchar|2728}}', '段').replace('{{SKchar|2592}}', '𢎞')
+                             .replace('{{SKchar|2596}}', '𦙍').replace('{{SKchar|3787}}', '鉉'))
+                for line in lines]
+    if layout == 'nanshi041_siku':
+        return [received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2593}}', '𤣥')
+            .replace('{{SKchar|2959}}', '弦').replace('{{SKchar|3509}}', '𬗟').replace('{{SKchar|3787}}', '鉉')
+            .replace('{{SKchar|2592}}', '𢎞').replace('{{SKchar|2025}}', '𤚎'))
+            for line in lines]
     if layout == 'nanshi040_siku':
         return [
             received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2592}}', '𢎞')

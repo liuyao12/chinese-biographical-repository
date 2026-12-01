@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "子夏",
-    "雲廣"
+    "雲廣",
+    "南郡王子夏"
   ],
   "titles": [
     {
@@ -229,6 +230,59 @@
       "work_title": "南齊書"
     },
     {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·蕭子夏",
+      "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　南郡王子夏字雲廣武帝第二十三子也上春秋髙子夏最幼寵愛過諸子初武帝夢金翅鳥下殿庭搏食小龍無數乃飛上天及明帝初其夢方驗永泰元年子夏誅年七歳",
+      "paragraph_ids": [
+        "c-nanshi-044-xiao-zixia-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-xiao-zixia-complete:p001:m0002",
+        "c-nanshi-044-xiao-zixia-complete:p001:m0022",
+        "c-nanshi-044-xiao-zixia-complete:p001:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-xiao-zixia-complete:p001:m0002": "c-nanshi-044-xiao-zixia-complete:p001",
+        "c-nanshi-044-xiao-zixia-complete:p001:m0022": "c-nanshi-044-xiao-zixia-complete:p001",
+        "c-nanshi-044-xiao-zixia-complete:p001:m0063": "c-nanshi-044-xiao-zixia-complete:p001"
+      },
+      "mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zixia-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0022",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zixia-complete:p001:m0022"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0063",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zixia-complete:p001:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+      "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404",
+      "work_title": "南史"
+    },
+    {
       "number": 141,
       "category": "",
       "title": "胡三省釋司徒及通鑑十王次第",
@@ -418,6 +472,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·蕭子夏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·蕭子夏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-zijian-zixia/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-zizhitongjian-141-lastprinces-huren",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-141",
@@ -589,6 +670,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044jixia-夏-father",
+      "subject_person_id": "kix_r92_2ed_P",
+      "object_person_id": "kix_r92_2ed",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第二十三子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+          "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+          "quote": "　　南郡王子夏字雲廣武帝第二十三子也上春秋髙子夏最幼寵愛過諸子初武帝夢金翅鳥下殿庭搏食小龍無數乃飛上天及明帝初其夢方驗永泰元年子夏誅年七歳",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊武帝之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -613,6 +720,36 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
       "source_id": "s-nanqishu-040-zixia-ws2272748"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-xiao-zixia-complete:identity1-2",
+      "kind": "identity",
+      "person_id": "kix_r92_2ed_P",
+      "source_quote": "南郡王子夏字雲廣武帝第二十三子也",
+      "reading": "齊武帝第二十三子，最幼，母何充華在卷首兩書同。",
+      "note": "齊武帝第二十三子，最幼，母何充華在卷首兩書同。",
+      "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 18,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+      "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404"
+    },
+    {
+      "id": "c-nanshi-044-xiao-zixia-complete:chronology1-59",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_P",
+      "source_quote": "永泰元年子夏誅年七歳",
+      "reading": "永泰元年（498）正月丁未，齊書明帝紀列名。年七歲，與先前夢及受寵事件分記。",
+      "note": "永泰元年（498）正月丁未，齊書明帝紀列名。年七歲，與先前夢及受寵事件分記。",
+      "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 69,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+      "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404"
     }
   ],
   "person_references": [
@@ -778,6 +915,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044jixia-夏-father",
+      "subject_person_id": "kix_r92_2ed_P",
+      "object_person_id": "kix_r92_2ed",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第二十三子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+          "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+          "quote": "　　南郡王子夏字雲廣武帝第二十三子也上春秋髙子夏最幼寵愛過諸子初武帝夢金翅鳥下殿庭搏食小龍無數乃飛上天及明帝初其夢方驗永泰元年子夏誅年七歳",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊武帝之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [
@@ -876,6 +1039,35 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "le-nan044jixia-夏-death",
+      "person_id": "kix_r92_2ed_P",
+      "event_type": "death",
+      "source_term": "誅",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+        "start": 65,
+        "end": 66,
+        "surface": "誅"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zixia-complete",
+          "source_id": "s-nanshi-044-xiao-zixia-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zixia-complete:p001",
+          "quote": "　　南郡王子夏字雲廣武帝第二十三子也上春秋髙子夏最幼寵愛過諸子初武帝夢金翅鳥下殿庭搏食小龍無數乃飛上天及明帝初其夢方驗永泰元年子夏誅年七歳",
+          "person_mention_id": "c-nanshi-044-xiao-zixia-complete:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "life_event_date_decisions": [],

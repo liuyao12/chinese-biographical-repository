@@ -8,7 +8,8 @@
   "names": [
     "恆",
     "巨山",
-    "衛恆"
+    "衛恆",
+    "衞恒"
   ],
   "titles": [],
   "addresses": [],
@@ -166,6 +167,41 @@
       "work_title": "晉書"
     },
     {
+      "number": 42,
+      "category": "",
+      "title": "南史卷四十二·蕭特",
+      "paragraph_id": "c-nanshi-042-xiaote-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子特字世達，早知名，亦善草隸，時人比之衞恒、衞瓘。武帝嘗使特書，及奏，帝曰：「子敬之跡不及逸少，蕭特之書遂逼于父。」",
+      "paragraph_ids": [
+        "c-nanshi-042-xiaote-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-042-xiaote-complete:p001:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-042-xiaote-complete:p001:m0019": "c-nanshi-042-xiaote-complete:p001"
+      },
+      "mention_id": "c-nanshi-042-xiaote-complete:p001:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-042-xiaote-complete:p001:m0019",
+          "mention_ids": [
+            "c-nanshi-042-xiaote-complete:p001:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-042",
+      "chapter_id": "c-nanshi-042-xiaote-complete",
+      "source_id": "s-nanshi-042-xiaote-complete-ws1570320",
+      "work_title": "南史"
+    },
+    {
       "number": 51,
       "category": "",
       "title": "晉書卷五十一·王接",
@@ -304,6 +340,33 @@
         "raw_file_sha256": "653a7d6f80a35aa08842f52a230663b6ba5ede52b8df668f06133bac6360b420",
         "collation_witnesses": [
           "source-evidence/jin051-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-042-xiaote-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-042",
+      "source_id": "s-nanshi-042-xiaote-complete-ws1570320",
+      "source": {
+        "title": "南史卷四十二·蕭特",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1570320",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1570320",
+        "revision_id": 1570320,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十二·蕭特",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi042-ws1570320.wikitext",
+        "raw_file_sha256": "0ff1be1de8393ac2dee1b4b5f0c7531549aa265cf6e6c12e0192e1756f345fbc",
+        "transcription_layout": "wikisource_inline_bold",
+        "collation_witnesses": [
+          "source-evidence/nanshi042-xiaoziyun/volume-reading.json"
         ]
       }
     }

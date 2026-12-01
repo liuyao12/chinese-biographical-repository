@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "mb0_9gg_xei",
+  "canonical_person_id": "mb0_9gg_xei",
+  "label": "懷氏（王敬則妻，尋陽國夫人）",
+  "identity_note": "懷氏（王敬則妻，尋陽國夫人），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "懷氏"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 45,
+      "category": "",
+      "title": "南史卷四十五·王敬則",
+      "paragraph_id": "c-nanshi-045-wang-jingze-complete:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "齊建元元年出為都督南兖州刺史封尋陽郡公加敬則妻懷氏爵為尋陽國夫人二年魏軍攻淮泗敬則恐委鎭還都百姓皆驚散奔走上以其功臣不問以為都官尚書遷吳興太守郡舊多剽掠有十數歳小兒於路取遺物敬則殺之以狥自此路不拾遺郡無劫盜又錄得一偷召其親屬於前鞭之令偷身長掃街路久之",
+      "paragraph_ids": [
+        "c-nanshi-045-wang-jingze-complete:p009"
+      ],
+      "mention_ids": [
+        "c-nanshi-045-wang-jingze-complete:p009:m0023"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-045-wang-jingze-complete:p009:m0023": "c-nanshi-045-wang-jingze-complete:p009"
+      },
+      "mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0023",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0023",
+          "mention_ids": [
+            "c-nanshi-045-wang-jingze-complete:p009:m0023"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-045",
+      "chapter_id": "c-nanshi-045-wang-jingze-complete",
+      "source_id": "s-nanshi-045-wang-jingze-complete-ws754405",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-045-wang-jingze-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-045",
+      "source_id": "s-nanshi-045-wang-jingze-complete-ws754405",
+      "source": {
+        "title": "南史卷四十五·王敬則",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754405",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754405",
+        "revision_id": 754405,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十五·王敬則",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi045-wang-jingze/external/nan045-siku-ws754405.wikitext",
+        "raw_file_sha256": "45c2e445999df60a7140f3e351b3baba9f3b04cb140fd9674d1360a0ae912de8",
+        "transcription_layout": "nanshi045_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi045-wang-jingze/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan045wangjingze-wang-spouse",
+      "subject_person_id": "7a0_95e_c4a",
+      "object_person_id": "mb0_9gg_xei",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-045",
+          "chapter_id": "c-nanshi-045-wang-jingze-complete",
+          "source_id": "s-nanshi-045-wang-jingze-complete-ws754405",
+          "paragraph_id": "c-nanshi-045-wang-jingze-complete:p009",
+          "quote": "齊建元元年出為都督南兖州刺史封尋陽郡公加敬則妻懷氏爵為尋陽國夫人二年魏軍攻淮泗敬則恐委鎭還都百姓皆驚散奔走上以其功臣不問以為都官尚書遷吳興太守郡舊多剽掠有十數歳小兒於路取遺物敬則殺之以狥自此路不拾遺郡無劫盜又錄得一偷召其親屬於前鞭之令偷身長掃街路久之乃令偷舉舊偷自代諸偷恐為所識皆逃走境内以清仍入烏程從市過見屠肉枅歎曰吳興昔無此枅是我少時在此所作也召故人飲酒説平生不以屑也遷護軍以家為府",
+          "subject_person_mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0020",
+          "object_person_mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以加爵原句定配偶。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "7a0_95e_c4a": "王敬則",
+    "mb0_9gg_xei": "懷氏（王敬則妻，尋陽國夫人）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-045-wang-jingze-complete:source_review9-19",
+      "kind": "source_review",
+      "person_id": "mb0_9gg_xei",
+      "source_quote": "加敬則妻懷氏爵為尋陽國夫人",
+      "reading": "妻懷氏封國夫人。與下文未名母所贈國太夫人分錄。",
+      "note": "妻懷氏封國夫人。與下文未名母所贈國太夫人分錄。",
+      "paragraph_id": "c-nanshi-045-wang-jingze-complete:p009",
+      "start_codepoint": 19,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-045-wang-jingze-complete",
+      "source_id": "s-nanshi-045-wang-jingze-complete-ws754405"
+    }
+  ],
+  "person_ids": [
+    "mb0_9gg_xei"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan045wangjingze-wang-spouse",
+      "subject_person_id": "7a0_95e_c4a",
+      "object_person_id": "mb0_9gg_xei",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-045",
+          "chapter_id": "c-nanshi-045-wang-jingze-complete",
+          "source_id": "s-nanshi-045-wang-jingze-complete-ws754405",
+          "paragraph_id": "c-nanshi-045-wang-jingze-complete:p009",
+          "quote": "齊建元元年出為都督南兖州刺史封尋陽郡公加敬則妻懷氏爵為尋陽國夫人二年魏軍攻淮泗敬則恐委鎭還都百姓皆驚散奔走上以其功臣不問以為都官尚書遷吳興太守郡舊多剽掠有十數歳小兒於路取遺物敬則殺之以狥自此路不拾遺郡無劫盜又錄得一偷召其親屬於前鞭之令偷身長掃街路久之乃令偷舉舊偷自代諸偷恐為所識皆逃走境内以清仍入烏程從市過見屠肉枅歎曰吳興昔無此枅是我少時在此所作也召故人飲酒説平生不以屑也遷護軍以家為府",
+          "subject_person_mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0020",
+          "object_person_mention_id": "c-nanshi-045-wang-jingze-complete:p009:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以加爵原句定配偶。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

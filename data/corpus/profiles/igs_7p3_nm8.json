@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 41,
+      "category": "",
+      "title": "南史卷四十一·蕭翼宗",
+      "paragraph_id": "c-nanshi-041-xiaoyizong-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "坦之從兄翼宗為海陵郡將發坦之謂文濟曰從兄海陵宅故應無他文濟曰海陵宅在何處坦之告之",
+      "paragraph_ids": [
+        "c-nanshi-041-xiaoyizong-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-041-xiaoyizong-complete:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-041-xiaoyizong-complete:p001:m0004": "c-nanshi-041-xiaoyizong-complete:p001"
+      },
+      "mention_id": "c-nanshi-041-xiaoyizong-complete:p001:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaoyizong-complete:p001:m0004",
+          "mention_ids": [
+            "c-nanshi-041-xiaoyizong-complete:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "chapter_id": "c-nanshi-041-xiaoyizong-complete",
+      "source_id": "s-nanshi-041-xiaoyizong-complete-ws754402",
+      "work_title": "南史"
+    },
+    {
       "number": 42,
       "category": "",
       "title": "南齊書卷四十二·蕭坦之、蕭賞與蕭翼宗",
@@ -74,6 +109,33 @@
           "source-evidence/nanqi042-roll/tanzhi-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-041-xiaoyizong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "source_id": "s-nanshi-041-xiaoyizong-complete-ws754402",
+      "source": {
+        "title": "南史卷四十一·蕭翼宗",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "revision_id": 754402,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十一·蕭翼宗",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-siku-ws754402.wikitext",
+        "raw_file_sha256": "8b767ddda292b28bf9cf8fe12dc0d38d1047841385384b7e7c645c2e7260e720",
+        "transcription_layout": "nanshi041_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi041-xiaotanzhi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -82,6 +144,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-041-xiaoyizong-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "igs_7p3_nm8",
+      "source_quote": "坦之從兄翼宗為海陵郡將發",
+      "reading": "翼宗為從兄。海陵郡指遣任，通鑑明作太守；與海陵王昭文不同。",
+      "note": "翼宗為從兄。海陵郡指遣任，通鑑明作太守；與海陵王昭文不同。",
+      "paragraph_id": "c-nanshi-041-xiaoyizong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-041-xiaoyizong-complete",
+      "source_id": "s-nanshi-041-xiaoyizong-complete-ws754402"
+    },
+    {
+      "id": "c-nanshi-041-xiaoyizong-complete:source_review2-11",
+      "kind": "source_review",
+      "person_id": "igs_7p3_nm8",
+      "source_quote": "檢家赤貧唯有質錢帖子數百還以啓帝原其死",
+      "reading": "有質錢帖子而獲貸死。齊書、通鑑另記繫尚方。",
+      "note": "有質錢帖子而獲貸死。齊書、通鑑另記繫尚方。",
+      "paragraph_id": "c-nanshi-041-xiaoyizong-complete:p002",
+      "start_codepoint": 11,
+      "end_codepoint": 30,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-041-xiaoyizong-complete",
+      "source_id": "s-nanshi-041-xiaoyizong-complete-ws754402"
+    }
+  ],
   "person_ids": [
     "igs_7p3_nm8"
   ],

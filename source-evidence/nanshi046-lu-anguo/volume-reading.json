@@ -1,0 +1,542 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "title": "南史四庫全書本卷四十六·呂安國傳",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754406"
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "title": "南齊書卷二十九·呂安國傳",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2378849"
+    },
+    {
+      "path": "source-evidence/nanqishu023-chu/external/qi003-ws2312008.wikitext",
+      "title": "南齊書卷三·武帝紀",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2312008"
+    },
+    {
+      "path": "source-evidence/liang015-xiefei-reading/external/song010-fixed.wikitext",
+      "title": "宋書卷十·順帝紀",
+      "revision": 2312005,
+      "sha256": "a480369ee03a0a587c7ff2ca0d63cfddf14d3a9aed3a0cfd679e9d64c3b06b54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2312005"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 67,
+      "half": "左",
+      "received_line": 87,
+      "quote": "呂安國，廣陵人也。",
+      "reading": "篇首、劉勔、鍾武、湘州、建元元年及文授語。",
+      "pdf_sha256": "ed82277c62046a8b80bc651d215bec537465069aac0802b876b3f6c242d5cf2b",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NLC892-411999017142-12435_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC252%E5%86%8A.pdf#page=67",
+      "crop_box": [
+        52,
+        228,
+        438,
+        1099
+      ],
+      "raster_size": [
+        1300,
+        1182
+      ],
+      "raster_sha256": "2693578296ea3a6adc8c779dea2f1921556dfa0a7e17ba00ba16412442b064a6",
+      "crop_sha256": "86b94fbbd4a9ab179715f94511fef5c2f9be056a324628fbb1faae4017a8c3a5",
+      "local_crop_filename": "pdf-67-lu-anguo-main.jpg"
+    },
+    {
+      "pdf_page": 68,
+      "half": "右",
+      "received_line": 89,
+      "quote": "永明八年卒，諡肅侯。",
+      "reading": "金紫光祿、給扶、卒及諡。接周山圖。",
+      "pdf_sha256": "ed82277c62046a8b80bc651d215bec537465069aac0802b876b3f6c242d5cf2b",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NLC892-411999017142-12435_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC252%E5%86%8A.pdf#page=68",
+      "crop_box": [
+        1093,
+        229,
+        1242,
+        1090
+      ],
+      "raster_size": [
+        1300,
+        1182
+      ],
+      "raster_sha256": "61e5b7942b6f0e0e5e537faedcc9e27f05a34e944c15cf28eaf36cb1d2cfbc03",
+      "crop_sha256": "96319e2bca557e796bac83f7bf2f1d4fda57c849fb90a40a93aafd8db891d596",
+      "local_crop_filename": "pdf-68-culminating-appointments-and-death.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "呂安國",
+      "raw_spans": [
+        {
+          "first_line": 87,
+          "last_line": 87,
+          "start_codepoint": 0,
+          "end_codepoint": 126,
+          "opening": "呂安國，廣陵人也。宋大明",
+          "closing": "遷光祿大夫，加散騎常侍。"
+        },
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 0,
+          "end_codepoint": 94,
+          "opening": "安國欣有文授，謂其子曰：",
+          "closing": "扶。永明八年卒，諡肅侯。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-046-lu-anguo-complete:p001",
+        "c-nanshi-046-lu-anguo-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "jcu_s8j_l86",
+      "reading": "466 為軍副征殷琰。齊書敘先封彭澤未拜、明年改鍾武（467），南史只取改封後名，並不明寫實封與戰同年。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "quote": "泰始二年，爲勉軍副，征殷琰，以功封鍾武縣男。",
+      "start_codepoint": 32,
+      "end_codepoint": 54
+    },
+    {
+      "person_id": "jcu_s8j_l86",
+      "reading": "累遷兗州；湘州任因 477 沈攸之反，宋書順帝紀昇明元年十二月己巳具紀任命。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "quote": "累遷兗州刺史。及沈攸之事起，齊高帝以安國爲湘州刺史。",
+      "start_codepoint": 54,
+      "end_codepoint": 80
+    },
+    {
+      "person_id": "jcu_s8j_l86",
+      "reading": "479 進爵及轉官；湘鄉為後來改封。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "quote": "建元元年，進爵爲侯，轉右衛將軍，加給事中。後改封湘鄉侯。",
+      "start_codepoint": 80,
+      "end_codepoint": 108
+    },
+    {
+      "person_id": "jcu_s8j_l86",
+      "reading": "齊書云都官領太子左率，永明六年（488）遷領軍，本紀秋七月乙巳。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "quote": "曆都官尚書，太子左率，領軍將軍。",
+      "start_codepoint": 36,
+      "end_codepoint": 52
+    },
+    {
+      "person_id": "jcu_s8j_l86",
+      "reading": "490，兩史同年、同諡。齊書報齡六十四與諸項追贈。四庫考證以侯校監本俟。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "quote": "永明八年卒，諡肅侯。",
+      "start_codepoint": 84,
+      "end_codepoint": 94
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "呂安國，廣陵人也。",
+      "reading": "南史略作廣陵，齊書稱廣陵廣陵。",
+      "note": "南史略作廣陵，齊書稱廣陵廣陵。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:textual_variant1-9",
+      "kind": "textual_variant",
+      "person_id": "e2r_5iw_ui0_A",
+      "source_quote": "宋大明末，以將領見任，隱重有幹局，爲劉勉所稱。",
+      "reading": "武英殿、四庫用勔，通行南史與本次齊書轉錄用勉，按軍役同人。",
+      "note": "武英殿、四庫用勔，通行南史與本次齊書轉錄用勉，按軍役同人。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:chronology1-32",
+      "kind": "chronology",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "泰始二年，爲勉軍副，征殷琰，以功封鍾武縣男。",
+      "reading": "466 為軍副征殷琰。齊書敘先封彭澤未拜、明年改鍾武（467），南史只取改封後名，並不明寫實封與戰同年。",
+      "note": "466 為軍副征殷琰。齊書敘先封彭澤未拜、明年改鍾武（467），南史只取改封後名，並不明寫實封與戰同年。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:chronology1-54",
+      "kind": "chronology",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "累遷兗州刺史。及沈攸之事起，齊高帝以安國爲湘州刺史。",
+      "reading": "累遷兗州；湘州任因 477 沈攸之反，宋書順帝紀昇明元年十二月己巳具紀任命。",
+      "note": "累遷兗州；湘州任因 477 沈攸之反，宋書順帝紀昇明元年十二月己巳具紀任命。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 54,
+      "end_codepoint": 80,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:chronology1-80",
+      "kind": "chronology",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "建元元年，進爵爲侯，轉右衛將軍，加給事中。後改封湘鄉侯。",
+      "reading": "479 進爵及轉官；湘鄉為後來改封。",
+      "note": "479 進爵及轉官；湘鄉為後來改封。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 80,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:source_review1-108",
+      "kind": "source_review",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "武帝即位，累遷光祿大夫，加散騎常侍。",
+      "reading": "齊武帝立後累遷，齊書先有建元四年三月丁卯司州、永明二年南兗及湘州。",
+      "note": "齊武帝立後累遷，齊書先有建元四年三月丁卯司州、永明二年南兗及湘州。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p001",
+      "start_codepoint": 108,
+      "end_codepoint": 126,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "安國欣有文授，謂其子曰",
+      "reading": "袴褶、單衣與朱衣屬父囑子，子姓名未見。",
+      "note": "袴褶、單衣與朱衣屬父囑子，子姓名未見。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:chronology2-36",
+      "kind": "chronology",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "曆都官尚書，太子左率，領軍將軍。",
+      "reading": "齊書云都官領太子左率，永明六年（488）遷領軍，本紀秋七月乙巳。",
+      "note": "齊書云都官領太子左率，永明六年（488）遷領軍，本紀秋七月乙巳。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "start_codepoint": 36,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:source_review2-67",
+      "kind": "source_review",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "尋遷散騎常侍、金紫光祿大夫，給扶。",
+      "reading": "南史並載晚年給扶，齊書又列兗州中正及武帝與茹法亮語。",
+      "note": "南史並載晚年給扶，齊書又列兗州中正及武帝與茹法亮語。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "start_codepoint": 67,
+      "end_codepoint": 84,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-046-lu-anguo-complete:chronology2-84",
+      "kind": "chronology",
+      "person_id": "jcu_s8j_l86",
+      "source_quote": "永明八年卒，諡肅侯。",
+      "reading": "490，兩史同年、同諡。齊書報齡六十四與諸項追贈。四庫考證以侯校監本俟。",
+      "note": "490，兩史同年、同諡。齊書報齡六十四與諸項追贈。四庫考證以侯校監本俟。",
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "start_codepoint": 84,
+      "end_codepoint": 94,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "南史未收齊書卷二十九的全景文附傳；呂安國子此段只出受話角色。",
+    "宋、齊各段異年、彭澤未拜及後改封、後追贈保持不同任授情境。"
+  ],
+  "volume_scope": {
+    "revision": 1748881,
+    "raw_path": "sources/nanshi/nanshi046-ws1748881.wikitext",
+    "sha256": "91fd37788316bd586949064c49a72b07eb587f52328cb440e8ac7357e94cb48f",
+    "previous_review": "source-evidence/nanshi046-cao-wu/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 87,
+        "last_line": 87,
+        "start_codepoint": 0,
+        "end_codepoint": 126
+      },
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 0,
+        "end_codepoint": 94
+      }
+    ]
+  },
+  "quotation_readings": [
+    {
+      "title": "勉子作文官",
+      "speaker": "呂安國",
+      "recipient": "呂安國未名之子",
+      "fragments": [
+        {
+          "received_line": 89,
+          "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+          "quote": "汝後勿袴褶驅使，單衣猶恨不稱，當爲朱衣官也。",
+          "start_codepoint": 13,
+          "end_codepoint": 35
+        }
+      ]
+    }
+  ],
+  "source_only_readings": [
+    {
+      "reading": "其子無名，未以「朱衣官」語另立已任官或身份。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-046-lu-anguo-complete:p002",
+      "quote": "謂其子曰",
+      "start_codepoint": 7,
+      "end_codepoint": 11
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 17,
+      "reading": "篇首。",
+      "quote": "呂安國廣陵人也",
+      "start_codepoint": 2,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 17,
+      "reading": "四庫勔。",
+      "quote": "為劉勔所稱",
+      "start_codepoint": 23,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 17,
+      "reading": "原文以最後封號概括。",
+      "quote": "泰始二年}}為勔軍副征殷琰以功封鍾武縣男",
+      "start_codepoint": 33,
+      "end_codepoint": 53
+    },
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 17,
+      "reading": "勉子衣服稱謂。",
+      "quote": "汝後勿袴褶驅使單衣猶恨不稱當為朱衣官也",
+      "start_codepoint": 131,
+      "end_codepoint": 150
+    },
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 17,
+      "reading": "卒及諡。",
+      "quote": "永明八年}}卒諡肅侯",
+      "start_codepoint": 195,
+      "end_codepoint": 205
+    },
+    {
+      "path": "source-evidence/nanshi046-li-anren/external/nan046-siku-ws754406.wikitext",
+      "revision": 754406,
+      "sha256": "a9fbf88a1e98171b5249c14807d9bd2fa4a11292788638bec90b437894b4d6d3",
+      "line": 27,
+      "reading": "四庫考證。",
+      "quote": "侯監本訛俟今改正",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 13,
+      "reading": "籍貫敘法。",
+      "quote": "呂安國，廣陵廣陵人也",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 13,
+      "reading": "爵改封至明年。",
+      "quote": "封彭澤縣男，未拜，明年，改封鍾武縣",
+      "start_codepoint": 153,
+      "end_codepoint": 170
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 13,
+      "reading": "南史只說累遷。",
+      "quote": "輔師將軍、兖州刺史",
+      "start_codepoint": 318,
+      "end_codepoint": 327
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 15,
+      "reading": "湘州。",
+      "quote": "沈攸之事起，太祖以安國爲湘州刺史",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 17,
+      "reading": "後改爵邑。",
+      "quote": "改封湘郷",
+      "start_codepoint": 104,
+      "end_codepoint": 108
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 19,
+      "reading": "父子未具子名。",
+      "quote": "安國欣有文授，謂其子曰",
+      "start_codepoint": 18,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 19,
+      "reading": "永明六年。",
+      "quote": "六年，遷領軍將軍",
+      "start_codepoint": 111,
+      "end_codepoint": 119
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 19,
+      "reading": "卒及報齡。",
+      "quote": "八年，卒，年六十四",
+      "start_codepoint": 238,
+      "end_codepoint": 247
+    },
+    {
+      "path": "source-evidence/nanqishu027-roll/external/qi029-ws2378849.wikitext",
+      "revision": 2378849,
+      "sha256": "aa8066c0637533c0fa4580492101ed2ef7f47da3ca146ab871cd96faffa30f32",
+      "line": 19,
+      "reading": "追贈。",
+      "quote": "贈使持節、鎮北將軍、南兖州刺史",
+      "start_codepoint": 248,
+      "end_codepoint": 263
+    },
+    {
+      "path": "source-evidence/nanqishu023-chu/external/qi003-ws2312008.wikitext",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "line": 19,
+      "reading": "建元四年三月。",
+      "quote": "丁卯，以右衞將軍呂安國為司州刺史",
+      "start_codepoint": 202,
+      "end_codepoint": 218
+    },
+    {
+      "path": "source-evidence/nanqishu023-chu/external/qi003-ws2312008.wikitext",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "line": 53,
+      "reading": "永明二年正月。",
+      "quote": "二年春正月乙亥，以司州刺史呂安國為南兖州刺史",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanqishu023-chu/external/qi003-ws2312008.wikitext",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "line": 55,
+      "reading": "永明二年三月乙亥。",
+      "quote": "平北將軍呂安國為湘州刺史",
+      "start_codepoint": 30,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/nanqishu023-chu/external/qi003-ws2312008.wikitext",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "line": 137,
+      "reading": "永明六年。",
+      "quote": "秋七月乙巳，都官尚書呂安國為領軍將軍",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/liang015-xiefei-reading/external/song010-fixed.wikitext",
+      "revision": 2312005,
+      "sha256": "a480369ee03a0a587c7ff2ca0d63cfddf14d3a9aed3a0cfd679e9d64c3b06b54",
+      "line": 17,
+      "reading": "昇明元年十二月己巳。",
+      "quote": "征虜將軍呂安國為湘州刺史",
+      "start_codepoint": 132,
+      "end_codepoint": 144
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第252冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NLC892-411999017142-12435_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC252%E5%86%8A.pdf",
+    "sha256": "ed82277c62046a8b80bc651d215bec537465069aac0802b876b3f6c242d5cf2b",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      67,
+      68
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124072998"
+  }
+}

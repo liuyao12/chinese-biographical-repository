@@ -6,7 +6,8 @@
   "identity_note": "蘇烈（石頭倉城守將），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "蘇烈"
+    "蘇烈",
+    "烈"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,50 @@
       "chapter_id": "c-nanshi-026-yuancan-complete",
       "source_id": "s-nanshi-026-yuancan-complete-ws1477359",
       "work_title": "南史"
+    },
+    {
+      "number": 46,
+      "category": "",
+      "title": "南史卷四十六·戴僧靜",
+      "paragraph_id": "c-nanshi-046-dai-sengjing-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "沈攸之事起，高帝入朝堂，遣僧靜將腹心先至石頭經略袁粲。時蘇烈據倉城門，僧靜射書與烈，夜縋入城。粲登城西南門，列燭火坐，台軍至射之，火乃滅。回登東門，其党孫曇瓘驍勇善戰，每蕩一合，輒大殺傷，官軍死者百餘人。軍主王天生殊死拒戰，故得相持。自亥至醜，有流星赤色照地墜",
+      "paragraph_ids": [
+        "c-nanshi-046-dai-sengjing-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-046-dai-sengjing-complete:p003:m0028",
+        "c-nanshi-046-dai-sengjing-complete:p003:m0040"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-046-dai-sengjing-complete:p003:m0028": "c-nanshi-046-dai-sengjing-complete:p003",
+        "c-nanshi-046-dai-sengjing-complete:p003:m0040": "c-nanshi-046-dai-sengjing-complete:p003"
+      },
+      "mention_id": "c-nanshi-046-dai-sengjing-complete:p003:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-046-dai-sengjing-complete:p003:m0028",
+          "mention_ids": [
+            "c-nanshi-046-dai-sengjing-complete:p003:m0028"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-046-dai-sengjing-complete:p003:m0040",
+          "mention_ids": [
+            "c-nanshi-046-dai-sengjing-complete:p003:m0040"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-046",
+      "chapter_id": "c-nanshi-046-dai-sengjing-complete",
+      "source_id": "s-nanshi-046-dai-sengjing-complete-ws1748881",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -75,6 +120,33 @@
           "source-evidence/nanshi026-yuan-can/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-046-dai-sengjing-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-046",
+      "source_id": "s-nanshi-046-dai-sengjing-complete-ws1748881",
+      "source": {
+        "title": "南史卷四十六·戴僧靜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748881",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748881",
+        "revision_id": 1748881,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十六·戴僧靜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi046-ws1748881.wikitext",
+        "raw_file_sha256": "91fd37788316bd586949064c49a72b07eb587f52328cb440e8ac7357e94cb48f",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi046-dai-sengjing/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -83,6 +155,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-046-dai-sengjing-complete:source_review3-27",
+      "kind": "source_review",
+      "person_id": "das_tzj_32v",
+      "source_quote": "時蘇烈據倉城門，僧靜射書與烈，夜縋入城。",
+      "reading": "蘇烈把倉城門，兩人共同布置，與後文僧靜攻倉門相接。",
+      "note": "蘇烈把倉城門，兩人共同布置，與後文僧靜攻倉門相接。",
+      "paragraph_id": "c-nanshi-046-dai-sengjing-complete:p003",
+      "start_codepoint": 27,
+      "end_codepoint": 47,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-046-dai-sengjing-complete",
+      "source_id": "s-nanshi-046-dai-sengjing-complete-ws1748881"
+    }
+  ],
   "person_ids": [
     "das_tzj_32v"
   ],

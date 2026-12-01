@@ -8,7 +8,8 @@
   "names": [
     "子岳",
     "雲嶠",
-    "子嶽"
+    "子嶽",
+    "臨賀王子岳"
   ],
   "titles": [
     {
@@ -301,6 +302,69 @@
       "work_title": "南史"
     },
     {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·蕭子岳",
+      "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　臨賀王子岳字雲嶠武帝第十六子也明帝誅武帝諸子唯子岳及弟六人在後時呼為七王朔望入朝上還後宮輒歎息曰我及司徒諸兒子皆不長髙武子孫日長大",
+      "paragraph_ids": [
+        "c-nanshi-044-xiao-ziyue-complete:p001",
+        "c-nanshi-044-xiao-ziyue-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-xiao-ziyue-complete:p001:m0002",
+        "c-nanshi-044-xiao-ziyue-complete:p001:m0025",
+        "c-nanshi-044-xiao-ziyue-complete:p002:m0014",
+        "c-nanshi-044-xiao-ziyue-complete:p002:m0052"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-xiao-ziyue-complete:p001:m0002": "c-nanshi-044-xiao-ziyue-complete:p001",
+        "c-nanshi-044-xiao-ziyue-complete:p001:m0025": "c-nanshi-044-xiao-ziyue-complete:p001",
+        "c-nanshi-044-xiao-ziyue-complete:p002:m0014": "c-nanshi-044-xiao-ziyue-complete:p002",
+        "c-nanshi-044-xiao-ziyue-complete:p002:m0052": "c-nanshi-044-xiao-ziyue-complete:p002"
+      },
+      "mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-044-xiao-ziyue-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0025",
+          "mention_ids": [
+            "c-nanshi-044-xiao-ziyue-complete:p001:m0025"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-ziyue-complete:p002:m0014",
+          "mention_ids": [
+            "c-nanshi-044-xiao-ziyue-complete:p002:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-ziyue-complete:p002:m0052",
+          "mention_ids": [
+            "c-nanshi-044-xiao-ziyue-complete:p002:m0052"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404",
+      "work_title": "南史"
+    },
+    {
       "number": 141,
       "category": "",
       "title": "胡三省釋司徒及通鑑十王次第",
@@ -518,6 +582,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·蕭子岳",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·蕭子岳",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-yue-wen-jun/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-zizhitongjian-141-lastprinces-huren",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-141",
@@ -689,6 +780,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044yuewenjun-岳-father",
+      "subject_person_id": "kix_r92_2ed_L",
+      "object_person_id": "kix_r92_2ed",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第十六子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+          "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p001",
+          "quote": "　　臨賀王子岳字雲嶠武帝第十六子也明帝誅武帝諸子唯子岳及弟六人在後時呼為七王朔望入朝上還後宮輒歎息曰我及司徒諸兒子皆不長髙武子孫日長大",
+          "subject_person_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父齊武帝。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -713,6 +830,64 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
       "source_id": "s-nanqishu-040-ziyue-ws2272748"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-xiao-ziyue-complete:identity1-2",
+      "kind": "identity",
+      "person_id": "kix_r92_2ed_L",
+      "source_quote": "臨賀王子岳字雲嶠武帝第十六子也",
+      "reading": "武帝第十六子，卷首明江淑儀生。四庫考證嶠監本誤喬並從閣本改。齊書武帝紀永明七年（489）三月甲寅封臨賀王。",
+      "note": "武帝第十六子，卷首明江淑儀生。四庫考證嶠監本誤喬並從閣本改。齊書武帝紀永明七年（489）三月甲寅封臨賀王。",
+      "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404"
+    },
+    {
+      "id": "c-nanshi-044-xiao-ziyue-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "kix_r92_2ed_L",
+      "source_quote": "明帝誅武帝諸子唯子岳及弟六人在後時呼為七王",
+      "reading": "七王是末存武帝七子。永泰正月同日十王另包括高帝子蕭鉉及文惠太子二子昭秀、昭粲。武帝七子含另卷永陽王子珉。",
+      "note": "七王是末存武帝七子。永泰正月同日十王另包括高帝子蕭鉉及文惠太子二子昭秀、昭粲。武帝七子含另卷永陽王子珉。",
+      "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 38,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404"
+    },
+    {
+      "id": "c-nanshi-044-xiao-ziyue-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_L",
+      "source_quote": "永泰元年上疾甚絶而復蘇於是誅子岳等",
+      "reading": "永泰元年（498），齊書明帝紀正月丁未同列十王。通行子嶽；四庫、殿、齊書子岳。",
+      "note": "永泰元年（498），齊書明帝紀正月丁未同列十王。通行子嶽；四庫、殿、齊書子岳。",
+      "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404"
+    },
+    {
+      "id": "c-nanshi-044-xiao-ziyue-complete:chronology2-52",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_L",
+      "source_quote": "子岳死時年十四",
+      "reading": "本傳十四歲，同齊書報齡。",
+      "note": "本傳十四歲，同齊書報齡。",
+      "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p002",
+      "start_codepoint": 52,
+      "end_codepoint": 59,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+      "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404"
     }
   ],
   "person_references": [
@@ -878,6 +1053,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044yuewenjun-岳-father",
+      "subject_person_id": "kix_r92_2ed_L",
+      "object_person_id": "kix_r92_2ed",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第十六子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+          "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p001",
+          "quote": "　　臨賀王子岳字雲嶠武帝第十六子也明帝誅武帝諸子唯子岳及弟六人在後時呼為七王朔望入朝上還後宮輒歎息曰我及司徒諸兒子皆不長髙武子孫日長大",
+          "subject_person_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-ziyue-complete:p001:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父齊武帝。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [
@@ -976,6 +1177,35 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "le-nan044yuewenjun-ziyue-death",
+      "person_id": "kix_r92_2ed_L",
+      "event_type": "death",
+      "source_term": "死",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p002",
+        "start": 54,
+        "end": 55,
+        "surface": "死"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-ziyue-complete",
+          "source_id": "s-nanshi-044-xiao-ziyue-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-ziyue-complete:p002",
+          "quote": "永泰元年上疾甚絶而復蘇於是誅子岳等延興建武中凡三誅諸王每一行事明帝輒先燒香嗚咽涕泣衆以此輒知其夜當殺戮也子岳死時年十四",
+          "person_mention_id": "c-nanshi-044-xiao-ziyue-complete:p002:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "life_event_date_decisions": [],

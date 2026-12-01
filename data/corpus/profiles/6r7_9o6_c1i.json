@@ -8,7 +8,8 @@
   "names": [
     "田橫",
     "橫",
-    "齊王"
+    "齊王",
+    "田横"
   ],
   "titles": [
     {
@@ -319,6 +320,41 @@
       "chapter_id": "c-shiji-008-gaozu",
       "source_id": "s-shiji-008-gaozu",
       "work_title": "史記"
+    },
+    {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·陸超之",
+      "paragraph_id": "c-nanshi-044-lu-chaozhi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "知子懋既敗于琳之勸其逃亡荅曰人皆有死此不足懼吾若逃亡非唯孤晉安之眷亦恐田横客笑人𤣥邈等以其義欲囚將還都而超之亦端坐待命",
+      "paragraph_ids": [
+        "c-nanshi-044-lu-chaozhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-lu-chaozhi-complete:p001:m0048"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-lu-chaozhi-complete:p001:m0048": "c-nanshi-044-lu-chaozhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-044-lu-chaozhi-complete:p001:m0048",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-lu-chaozhi-complete:p001:m0048",
+          "mention_ids": [
+            "c-nanshi-044-lu-chaozhi-complete:p001:m0048"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-lu-chaozhi-complete",
+      "source_id": "s-nanshi-044-lu-chaozhi-complete-ws754404",
+      "work_title": "南史"
     },
     {
       "number": 94,
@@ -705,6 +741,33 @@
   ],
   "sources": [
     {
+      "chapter_id": "c-nanshi-044-lu-chaozhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-lu-chaozhi-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·陸超之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·陸超之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-dong-lu/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-shiji-007-xiangyu",
       "work_id": "w-shiji",
       "book_id": "b-shiji-007",
@@ -932,6 +995,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-lu-chaozhi-complete:source_review1-35",
+      "kind": "source_review",
+      "person_id": "6r7_9o6_c1i",
+      "source_quote": "吾若逃亡非唯孤晉安之眷亦恐田横客笑人",
+      "reading": "陸以秦漢間田橫客作典故，史記載二客及海中五百人於田橫身後殉從。",
+      "note": "陸以秦漢間田橫客作典故，史記載二客及海中五百人於田橫身後殉從。",
+      "paragraph_id": "c-nanshi-044-lu-chaozhi-complete:p001",
+      "start_codepoint": 35,
+      "end_codepoint": 53,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-lu-chaozhi-complete",
+      "source_id": "s-nanshi-044-lu-chaozhi-complete-ws754404"
+    }
+  ],
   "person_ids": [
     "6r7_9o6_c1i"
   ],
