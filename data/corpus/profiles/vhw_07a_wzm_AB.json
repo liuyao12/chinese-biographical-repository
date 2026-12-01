@@ -159,6 +159,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 33,
+      "category": "",
+      "title": "南史卷三十三·范曄",
+      "paragraph_id": "c-nanshi-033-fanye-complete:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "志，文史星算，無不兼善，為員外散騎侍郎，不為時知，久不得調。初，熙先父默之為廣州刺史，以贓貨下廷尉，大將軍彭城王義康保持之，故免。及義康被黜，熙先密懷報效，以曄意志不滿，欲引之，無因進說。曄甥謝綜雅為曄所知，熙先藉嶺南遺財，家甚富足，乃傾身事綜。始與綜諸弟共博，故為拙行，以",
+      "paragraph_ids": [
+        "c-nanshi-033-fanye-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-033-fanye-complete:p005:m0048"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-033-fanye-complete:p005:m0048": "c-nanshi-033-fanye-complete:p005"
+      },
+      "mention_id": "c-nanshi-033-fanye-complete:p005:m0048",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-033-fanye-complete:p005:m0048",
+          "mention_ids": [
+            "c-nanshi-033-fanye-complete:p005:m0048"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "chapter_id": "c-nanshi-033-fanye-complete",
+      "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+      "work_title": "南史"
+    },
+    {
       "number": 42,
       "category": "",
       "title": "王弘完整傳主單元（含子弟附傳）",
@@ -320,6 +355,32 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-033-fanye-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+      "source": {
+        "title": "南史卷三十三·范曄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "revision_id": 1554233,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十三·范曄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/wikisource-1554233-raw.wikitext",
+        "raw_file_sha256": "03f36d2b463faf43738af65819a8afae18d17df2da3a2b6e7a824a322b14dc86",
+        "collation_witnesses": [
+          "source-evidence/nanshi033-fan/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-042-wanghong",
       "work_id": "w-songshu",
@@ -977,6 +1038,32 @@
   ],
   "relations": [
     {
+      "id": "a-nan033-kong-father",
+      "subject_person_id": "vhw_07a_wzm_ABA",
+      "object_person_id": "vhw_07a_wzm_AB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "熙先父默之為廣州刺史"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-fanye-complete",
+          "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-fanye-complete:p005",
+          "quote": "初，魯國孔熙先博學有從橫才志，文史星算，無不兼善，為員外散騎侍郎，不為時知，久不得調。初，熙先父默之為廣州刺史，以贓貨下廷尉，大將軍彭城王義康保持之，故免。及義康被黜，熙先密懷報效，以曄意志不滿，欲引之，無因進說。曄甥謝綜雅為曄所知，熙先藉嶺南遺財，家甚富足，乃傾身事綜。始與綜諸弟共博，故為拙行，以物輸之，情意稍款。綜乃引熙先與曄戲，熙先故為不敵，前後輸曄物甚多。曄既利其財寶，又愛其文藝，遂與申莫逆之好。熙先始以微言動曄，曄不回。曄素有閨庭論議，朝野所知，故門胄雖華，而國家不與姻，以此激之曰：「丈人若謂朝廷相待厚者，何故不與丈人婚，為是門戶不得邪？人作犬豕相遇，而丈人欲為之死，不亦惑乎。」曄默然不答，其意乃定。",
+          "subject_person_mention_id": "c-nanshi-033-fanye-complete:p005:m0045",
+          "object_person_mention_id": "c-nanshi-033-fanye-complete:p005:m0048"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孔默之為孔熙先父，官廣州刺史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-songshu093-mozhi-brother",
       "subject_person_id": "vhw_07a_wzm_AB",
       "predicate": "brother",
@@ -1088,6 +1175,32 @@
     "vhw_07a_wzm_AB"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan033-kong-father",
+      "subject_person_id": "vhw_07a_wzm_ABA",
+      "object_person_id": "vhw_07a_wzm_AB",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "熙先父默之為廣州刺史"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-fanye-complete",
+          "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-fanye-complete:p005",
+          "quote": "初，魯國孔熙先博學有從橫才志，文史星算，無不兼善，為員外散騎侍郎，不為時知，久不得調。初，熙先父默之為廣州刺史，以贓貨下廷尉，大將軍彭城王義康保持之，故免。及義康被黜，熙先密懷報效，以曄意志不滿，欲引之，無因進說。曄甥謝綜雅為曄所知，熙先藉嶺南遺財，家甚富足，乃傾身事綜。始與綜諸弟共博，故為拙行，以物輸之，情意稍款。綜乃引熙先與曄戲，熙先故為不敵，前後輸曄物甚多。曄既利其財寶，又愛其文藝，遂與申莫逆之好。熙先始以微言動曄，曄不回。曄素有閨庭論議，朝野所知，故門胄雖華，而國家不與姻，以此激之曰：「丈人若謂朝廷相待厚者，何故不與丈人婚，為是門戶不得邪？人作犬豕相遇，而丈人欲為之死，不亦惑乎。」曄默然不答，其意乃定。",
+          "subject_person_mention_id": "c-nanshi-033-fanye-complete:p005:m0045",
+          "object_person_mention_id": "c-nanshi-033-fanye-complete:p005:m0048"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孔默之為孔熙先父，官廣州刺史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-songshu093-mozhi-brother",
       "subject_person_id": "vhw_07a_wzm_AB",

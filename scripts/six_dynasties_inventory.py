@@ -100,6 +100,18 @@ def source_paragraphs(lines, layout=None):
             result.append(received_text(line))
         assert not inside_quote
         return result
+    if layout == 'song071_xu_memorial':
+        projected = []
+        for line in lines:
+            if line.startswith('{{quote|'):
+                memorial, closing, response = line.removeprefix('{{quote|').partition('|}}')
+                assert closing and response == '上優詔不許。' and memorial.count('<br>') == 1
+                line = memorial.replace('<br>', '') + response
+            projected.append(received_text(line))
+        return projected
+    if layout == 'nanshi033_xi_shao':
+        return [received_text(line.replace("'''高平郗紹'''", '高平郗紹'))
+                for line in lines]
     if layout == 'wikisource_nested_character_conversion':
         return [received_text(received_text(line)) for line in lines]
     if layout is None:

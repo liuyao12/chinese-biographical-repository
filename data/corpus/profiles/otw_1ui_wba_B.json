@@ -61,6 +61,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 33,
+      "category": "",
+      "title": "南史卷三十三·范曄",
+      "paragraph_id": "c-nanshi-033-fanye-complete:p011",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "熙先乞療得損，因成周旋。熙先以耀膽幹，因告逆謀，耀許為內應。豫章胡藩子遵世與法靜甚款，亦密相酬和。法靜尼南上，熙先遣婢采藻隨之，付以箋書，陳說圖讖。法靜還，義康餉熙先銅匕銅鑷袍段棋奩等物。熙先慮事泄，酖采藻殺之。",
+      "paragraph_ids": [
+        "c-nanshi-033-fanye-complete:p011"
+      ],
+      "mention_ids": [
+        "c-nanshi-033-fanye-complete:p011:m0071"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-033-fanye-complete:p011:m0071": "c-nanshi-033-fanye-complete:p011"
+      },
+      "mention_id": "c-nanshi-033-fanye-complete:p011:m0071",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-033-fanye-complete:p011:m0071",
+          "mention_ids": [
+            "c-nanshi-033-fanye-complete:p011:m0071"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "chapter_id": "c-nanshi-033-fanye-complete",
+      "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+      "work_title": "南史"
+    },
+    {
       "number": 50,
       "category": "",
       "title": "胡藩子孫及爵系",
@@ -134,6 +169,32 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-033-fanye-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-033",
+      "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+      "source": {
+        "title": "南史卷三十三·范曄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554233",
+        "revision_id": 1554233,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十三·范曄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/wikisource-1554233-raw.wikitext",
+        "raw_file_sha256": "03f36d2b463faf43738af65819a8afae18d17df2da3a2b6e7a824a322b14dc86",
+        "collation_witnesses": [
+          "source-evidence/nanshi033-fan/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-050-hu-fan-household",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
@@ -182,6 +243,32 @@
   ],
   "relations": [
     {
+      "id": "a-nan033-hu-father",
+      "subject_person_id": "otw_1ui_wba_B",
+      "object_person_id": "otw_1ui_wba",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "豫章胡藩子遵世"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-fanye-complete",
+          "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-fanye-complete:p011",
+          "quote": "熙先善療病兼能診脈，法靜尼妹夫許耀領隊在台，宿衛殿省，嘗有疾，因法靜尼就熙先乞療得損，因成周旋。熙先以耀膽幹，因告逆謀，耀許為內應。豫章胡藩子遵世與法靜甚款，亦密相酬和。法靜尼南上，熙先遣婢采藻隨之，付以箋書，陳說圖讖。法靜還，義康餉熙先銅匕銅鑷袍段棋奩等物。熙先慮事泄，酖采藻殺之。",
+          "subject_person_mention_id": "c-nanshi-033-fanye-complete:p011:m0071",
+          "object_person_mention_id": "c-nanshi-033-fanye-complete:p011:m0068"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "胡藩另傳繫遵世為第十四子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song050-zunshi-fan",
       "subject_person_id": "otw_1ui_wba_B",
       "object_person_id": "otw_1ui_wba",
@@ -216,6 +303,20 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-033-fanye-complete:textual_variant11-66",
+      "kind": "textual_variant",
+      "person_id": "otw_1ui_wba_B",
+      "source_quote": "豫章胡藩子遵世與法靜甚款",
+      "reading": "武英殿、固定南史作法靜，宋書范曄傳作法略。宋書胡藩傳另有其父、官及受誅。兩者在本段均為具名者。",
+      "note": "武英殿、固定南史作法靜，宋書范曄傳作法略。宋書胡藩傳另有其父、官及受誅。兩者在本段均為具名者。",
+      "paragraph_id": "c-nanshi-033-fanye-complete:p011",
+      "start_codepoint": 66,
+      "end_codepoint": 78,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-033-fanye-complete",
+      "source_id": "s-nanshi-033-fanye-complete-ws1554233"
+    },
     {
       "id": "c-songshu-050-huzunshi:received_sentence1-0",
       "kind": "received_sentence",
@@ -301,6 +402,32 @@
     "otw_1ui_wba_B"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan033-hu-father",
+      "subject_person_id": "otw_1ui_wba_B",
+      "object_person_id": "otw_1ui_wba",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "豫章胡藩子遵世"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-033",
+          "chapter_id": "c-nanshi-033-fanye-complete",
+          "source_id": "s-nanshi-033-fanye-complete-ws1554233",
+          "paragraph_id": "c-nanshi-033-fanye-complete:p011",
+          "quote": "熙先善療病兼能診脈，法靜尼妹夫許耀領隊在台，宿衛殿省，嘗有疾，因法靜尼就熙先乞療得損，因成周旋。熙先以耀膽幹，因告逆謀，耀許為內應。豫章胡藩子遵世與法靜甚款，亦密相酬和。法靜尼南上，熙先遣婢采藻隨之，付以箋書，陳說圖讖。法靜還，義康餉熙先銅匕銅鑷袍段棋奩等物。熙先慮事泄，酖采藻殺之。",
+          "subject_person_mention_id": "c-nanshi-033-fanye-complete:p011:m0071",
+          "object_person_mention_id": "c-nanshi-033-fanye-complete:p011:m0068"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "胡藩另傳繫遵世為第十四子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song050-zunshi-fan",
       "subject_person_id": "otw_1ui_wba_B",

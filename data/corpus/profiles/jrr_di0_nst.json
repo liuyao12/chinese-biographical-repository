@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "jrr_di0_nst",
+  "canonical_person_id": "jrr_di0_nst",
+  "label": "劉元胤（江夏王義恭子）",
+  "identity_note": "劉元胤（江夏王義恭子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "元胤"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 61,
+      "category": "",
+      "title": "宋書卷六十一·劉義恭",
+      "paragraph_id": "c-songshu-061-yigong-complete:p044",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "興平悼侯。坦、元諒、元粹並追贈散騎侍郎。元粹弟元仁、元方、元旒、元淑、元胤與朗等凡十二人，並為元凶所殺。",
+      "paragraph_ids": [
+        "c-songshu-061-yigong-complete:p044",
+        "c-songshu-061-yigong-complete:p045"
+      ],
+      "mention_ids": [
+        "c-songshu-061-yigong-complete:p044:m0095",
+        "c-songshu-061-yigong-complete:p045:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-061-yigong-complete:p044:m0095": "c-songshu-061-yigong-complete:p044",
+        "c-songshu-061-yigong-complete:p045:m0000": "c-songshu-061-yigong-complete:p045"
+      },
+      "mention_id": "c-songshu-061-yigong-complete:p044:m0095",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-061-yigong-complete:p044:m0095",
+          "mention_ids": [
+            "c-songshu-061-yigong-complete:p044:m0095"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-061-yigong-complete:p045:m0000",
+          "mention_ids": [
+            "c-songshu-061-yigong-complete:p045:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "chapter_id": "c-songshu-061-yigong-complete",
+      "source_id": "s-songshu-061-yigong-complete-ws2410188",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-061-yigong-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-061",
+      "source_id": "s-songshu-061-yigong-complete-ws2410188",
+      "source": {
+        "title": "宋書卷六十一·劉義恭",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2410188",
+        "revision_id": 2410188,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十一·劉義恭",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi019-xie-branches/song061-ws2410188.wikitext",
+        "raw_file_sha256": "d2374db261b938ebb1b51a2d273f89790bdb3909780b184f806208213c27bbe1",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/songshu061-yigong-yiji/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song061-boqin-yuanyin",
+      "subject_person_id": "c1p_bdf_6lm",
+      "object_person_id": "jrr_di0_nst",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "元胤弟伯禽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yigong-complete",
+          "source_id": "s-songshu-061-yigong-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yigong-complete:p045",
+          "quote": "元胤弟伯禽，孝建三年生。義恭諸子既遇害，為朝廷所哀，至是世祖名之曰伯禽，以擬魯公伯禽，周公旦之子也。官至輔國將軍、湘州刺史。又為前廢帝所殺。諡曰哀世子。又追贈江夏王，改諡曰愍。",
+          "subject_person_mention_id": "c-songshu-061-yigong-complete:p045:m0003",
+          "object_person_mention_id": "c-songshu-061-yigong-complete:p045:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宗室伯禽與所比古魯公伯禽列在不同語層。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "c1p_bdf_6lm": "劉伯禽（江夏愍王）",
+    "jrr_di0_nst": "劉元胤（江夏王義恭子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-061-yigong-complete:kinship44-80",
+      "kind": "kinship",
+      "person_id": "jrr_di0_nst",
+      "source_quote": "元粹弟元仁、元方、元旒、元淑、元胤與朗等凡十二人",
+      "reading": "具名弟輩及十二人總數原文照存，未載單列者的封號。",
+      "note": "具名弟輩及十二人總數原文照存，未載單列者的封號。",
+      "paragraph_id": "c-songshu-061-yigong-complete:p044",
+      "start_codepoint": 80,
+      "end_codepoint": 104,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-061-yigong-complete",
+      "source_id": "s-songshu-061-yigong-complete-ws2410188"
+    }
+  ],
+  "person_ids": [
+    "jrr_di0_nst"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song061-boqin-yuanyin",
+      "subject_person_id": "c1p_bdf_6lm",
+      "object_person_id": "jrr_di0_nst",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "元胤弟伯禽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-061",
+          "chapter_id": "c-songshu-061-yigong-complete",
+          "source_id": "s-songshu-061-yigong-complete-ws2410188",
+          "paragraph_id": "c-songshu-061-yigong-complete:p045",
+          "quote": "元胤弟伯禽，孝建三年生。義恭諸子既遇害，為朝廷所哀，至是世祖名之曰伯禽，以擬魯公伯禽，周公旦之子也。官至輔國將軍、湘州刺史。又為前廢帝所殺。諡曰哀世子。又追贈江夏王，改諡曰愍。",
+          "subject_person_mention_id": "c-songshu-061-yigong-complete:p045:m0003",
+          "object_person_mention_id": "c-songshu-061-yigong-complete:p045:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宗室伯禽與所比古魯公伯禽列在不同語層。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -286,6 +286,41 @@
       "work_title": "南齊書"
     },
     {
+      "number": 63,
+      "category": "",
+      "title": "宋書卷六十三·殷景仁",
+      "paragraph_id": "c-songshu-063-yinjingren-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "殷景仁，陳郡長平人也。曾祖融，晉太常。祖茂，散騎常侍、特進、左光祿大夫。父道裕，蚤亡。",
+      "paragraph_ids": [
+        "c-songshu-063-yinjingren-complete:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-063-yinjingren-complete:p001:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-063-yinjingren-complete:p001:m0013": "c-songshu-063-yinjingren-complete:p001"
+      },
+      "mention_id": "c-songshu-063-yinjingren-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-063-yinjingren-complete:p001:m0013",
+          "mention_ids": [
+            "c-songshu-063-yinjingren-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-063",
+      "chapter_id": "c-songshu-063-yinjingren-complete",
+      "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+      "work_title": "宋書"
+    },
+    {
       "number": 66,
       "category": "",
       "title": "晉書卷六十六·陶侃",
@@ -1118,6 +1153,32 @@
         "raw_path": "source-evidence/nan023-wangqiu/ws2261984.wikitext",
         "raw_file_sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa"
       }
+    },
+    {
+      "chapter_id": "c-songshu-063-yinjingren-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-063",
+      "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+      "source": {
+        "title": "宋書卷六十三·殷景仁",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118589",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2118589",
+        "revision_id": 2118589,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-22",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十三·殷景仁",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/calendar-context/songshu063-fixed2118589.wikitext",
+        "raw_file_sha256": "6eb0151b62e732d5d4ab564a92b9dc62fe7f2f765b66436f8560c963a014c223",
+        "collation_witnesses": [
+          "source-evidence/songshu063-yin-shen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -1204,10 +1265,37 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-song063-jingren-rong",
+      "subject_person_id": "740_57f_3ec",
+      "object_person_id": "ali_hbb_4bn",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖融"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p001",
+          "quote": "殷景仁，陳郡長平人也。曾祖融，晉太常。祖茂，散騎常侍、特進、左光祿大夫。父道裕，蚤亡。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p001:m0000",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "晉太常殷融為景仁曾祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "0f4_bf0_876": "殷仲堪",
+    "740_57f_3ec": "殷景仁",
     "ali_hbb_4bn": "殷融",
     "djo_u3b_i9w_A": "殷浩",
     "e6x_hrh_3cf": "殷顗"
@@ -1341,6 +1429,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "與卷八十三殷顗本傳對讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song063-jingren-rong",
+      "subject_person_id": "740_57f_3ec",
+      "object_person_id": "ali_hbb_4bn",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖融"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-063",
+          "chapter_id": "c-songshu-063-yinjingren-complete",
+          "source_id": "s-songshu-063-yinjingren-complete-ws2118589",
+          "paragraph_id": "c-songshu-063-yinjingren-complete:p001",
+          "quote": "殷景仁，陳郡長平人也。曾祖融，晉太常。祖茂，散騎常侍、特進、左光祿大夫。父道裕，蚤亡。",
+          "subject_person_mention_id": "c-songshu-063-yinjingren-complete:p001:m0000",
+          "object_person_mention_id": "c-songshu-063-yinjingren-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "晉太常殷融為景仁曾祖。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
