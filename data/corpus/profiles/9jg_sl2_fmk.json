@@ -6,11 +6,57 @@
   "identity_note": "劉珽，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "珽"
+    "珽",
+    "琁之"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 49,
+      "category": "",
+      "title": "南史卷四十九·劉峻",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "峻字孝標，本名法武，懷珍從父弟也。父琁之，仕宋爲始興内史。",
+      "paragraph_ids": [
+        "c-nanshi-049-liu-jun-complete:p001",
+        "c-nanshi-049-liu-jun-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-049-liu-jun-complete:p001:m0018",
+        "c-nanshi-049-liu-jun-complete:p002:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-049-liu-jun-complete:p001:m0018": "c-nanshi-049-liu-jun-complete:p001",
+        "c-nanshi-049-liu-jun-complete:p002:m0005": "c-nanshi-049-liu-jun-complete:p002"
+      },
+      "mention_id": "c-nanshi-049-liu-jun-complete:p001:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p001:m0018",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p001:m0018"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0005",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p002:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+      "work_title": "南史"
+    },
     {
       "number": 50,
       "category": "",
@@ -75,6 +121,33 @@
           "source-evidence/liangshu050-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+      "source": {
+        "title": "南史卷四十九·劉峻",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "revision_id": 12945115,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十九·劉峻",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi049-ws12945115.wikitext",
+        "raw_file_sha256": "52f1063ba9553040066fe6c2b40bfc941910c7dec969487a0c8da587296ec116",
+        "transcription_layout": "jinshu062_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi049-liu-jun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -103,6 +176,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan049liujun-liujun-father",
+      "subject_person_id": "39h_re1_x8i",
+      "object_person_id": "9jg_sl2_fmk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-liu-jun-complete",
+          "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-liu-jun-complete:p001",
+          "quote": "峻字孝標，本名法武，懷珍從父弟也。父琁之，仕宋爲始興内史。",
+          "subject_person_mention_id": "c-nanshi-049-liu-jun-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-049-liu-jun-complete:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史琁之、梁書珽，同見始興內史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -111,6 +210,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-049-liu-jun-complete:textual_variant1-17",
+      "kind": "textual_variant",
+      "person_id": "9jg_sl2_fmk",
+      "source_quote": "父琁之，仕宋爲始興内史",
+      "reading": "南史琁之，梁書珽。兩傳皆為峻父，任宋始興內史。",
+      "note": "南史琁之，梁書珽。兩傳皆為峻父，任宋始興內史。",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 28,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115"
+    },
+    {
+      "id": "c-nanshi-049-liu-jun-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "9jg_sl2_fmk",
+      "source_quote": "峻生期月而琁之卒",
+      "reading": "期月繫兒齡。南史明記父卒，無可獨定之絕對年。",
+      "note": "期月繫兒齡。南史明記父卒，無可獨定之絕對年。",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115"
+    }
+  ],
   "person_ids": [
     "9jg_sl2_fmk"
   ],
@@ -140,10 +269,66 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan049liujun-liujun-father",
+      "subject_person_id": "39h_re1_x8i",
+      "object_person_id": "9jg_sl2_fmk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-liu-jun-complete",
+          "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-liu-jun-complete:p001",
+          "quote": "峻字孝標，本名法武，懷珍從父弟也。父琁之，仕宋爲始興内史。",
+          "subject_person_mention_id": "c-nanshi-049-liu-jun-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-049-liu-jun-complete:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史琁之、梁書珽，同見始興內史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan049liujun-liuting-death",
+      "person_id": "9jg_sl2_fmk",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+        "start": 7,
+        "end": 8,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-liu-jun-complete",
+          "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+          "quote": "峻生期月而琁之卒，其母許氏攜峻及其兄法鳳還鄕里。宋泰始初，魏克靑州，峻時年八歳，爲人所略爲奴至中山。中山富人劉寶湣峻，以束帛贖之，教以書學。魏人聞其江南有戚屬，更徙之代都。居貧不自立，與母並出家爲尼僧，既而還俗。峻好學，寄人廡下，自課讀書，常燎麻炬，從夕達旦。時或昏睡，爇其鬚髮，及覺復讀，其精力如此。時魏孝文選盡物望，江南人士才學之徒，咸見申擢，峻兄弟不蒙選拔。",
+          "person_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

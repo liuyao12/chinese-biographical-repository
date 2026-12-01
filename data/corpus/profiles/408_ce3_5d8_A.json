@@ -10,7 +10,8 @@
     "仲達",
     "文季",
     "阿父",
-    "沈率"
+    "沈率",
+    "文委"
   ],
   "titles": [
     {
@@ -1726,6 +1727,50 @@
       "work_title": "南齊書"
     },
     {
+      "number": 47,
+      "category": "",
+      "title": "南史卷四十七·崔祖思",
+      "paragraph_id": "c-nanshi-047-cui-zusi-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "髙帝既為齊王置酒為樂羮膾既至祖思曰此味故為南北所推侍中沈文季曰羮膾吳食非祖思所解祖思曰炰鼈膾鯉似非句吳之詩文委曰千里蓴羮豈關魯衛帝甚悦曰蓴羮故應還沈",
+      "paragraph_ids": [
+        "c-nanshi-047-cui-zusi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-cui-zusi-complete:p004:m0027",
+        "c-nanshi-047-cui-zusi-complete:p004:m0053"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-cui-zusi-complete:p004:m0027": "c-nanshi-047-cui-zusi-complete:p004",
+        "c-nanshi-047-cui-zusi-complete:p004:m0053": "c-nanshi-047-cui-zusi-complete:p004"
+      },
+      "mention_id": "c-nanshi-047-cui-zusi-complete:p004:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-cui-zusi-complete:p004:m0027",
+          "mention_ids": [
+            "c-nanshi-047-cui-zusi-complete:p004:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-047-cui-zusi-complete:p004:m0053",
+          "mention_ids": [
+            "c-nanshi-047-cui-zusi-complete:p004:m0053"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-cui-zusi-complete",
+      "source_id": "s-nanshi-047-cui-zusi-complete-ws754407",
+      "work_title": "南史"
+    },
+    {
       "number": 57,
       "category": "",
       "title": "南齊書卷五十七·北魏（原題魏虜）",
@@ -2185,6 +2230,33 @@
         "raw_file_sha256": "0ff1be1de8393ac2dee1b4b5f0c7531549aa265cf6e6c12e0192e1756f345fbc",
         "collation_witnesses": [
           "source-evidence/nanshi042-xiaoyi/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-047-cui-zusi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-cui-zusi-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·崔祖思",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·崔祖思",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-cui-zusi/volume-reading.json"
         ]
       }
     }
@@ -2797,6 +2869,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-042-xiaoyi-complete",
       "source_id": "s-nanshi-042-xiaoyi-complete-ws1570320"
+    },
+    {
+      "id": "c-nanshi-047-cui-zusi-complete:textual_variant4-53",
+      "kind": "textual_variant",
+      "person_id": "408_ce3_5d8_A",
+      "source_quote": "文委曰千里蓴羮豈關魯衛",
+      "reading": "上文明標沈文季，殿與通行接語仍文季；四庫作文委。",
+      "note": "上文明標沈文季，殿與通行接語仍文季；四庫作文委。",
+      "paragraph_id": "c-nanshi-047-cui-zusi-complete:p004",
+      "start_codepoint": 53,
+      "end_codepoint": 64,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-cui-zusi-complete",
+      "source_id": "s-nanshi-047-cui-zusi-complete-ws754407"
     }
   ],
   "person_ids": [

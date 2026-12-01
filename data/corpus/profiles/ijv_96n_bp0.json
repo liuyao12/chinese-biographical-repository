@@ -6,7 +6,9 @@
   "identity_note": "劉㲄（沛國，湘東王府掌書記），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "劉㲄"
+    "劉㲄",
+    "㲄",
+    "仲寶"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,50 @@
       "chapter_id": "c-nanshi-034-zhouhongzhi-complete",
       "source_id": "s-nanshi-034-zhouhongzhi-complete-ws754396",
       "work_title": "南史"
+    },
+    {
+      "number": 50,
+      "category": "",
+      "title": "南史卷五十·劉㲄",
+      "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "顯從弟㲄字仲寶。形貌短小，儒雅博洽，善辭翰，隨湘東王在蕃十餘年，寵寄甚深。當時文檄皆其所爲。位吏部尚書、國子祭酒。魏克江陵，入長安。",
+      "paragraph_ids": [
+        "c-nanshi-050-liu-que-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-050-liu-que-complete:p001:m0003",
+        "c-nanshi-050-liu-que-complete:p001:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-050-liu-que-complete:p001:m0003": "c-nanshi-050-liu-que-complete:p001",
+        "c-nanshi-050-liu-que-complete:p001:m0005": "c-nanshi-050-liu-que-complete:p001"
+      },
+      "mention_id": "c-nanshi-050-liu-que-complete:p001:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-050-liu-que-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-050-liu-que-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-050-liu-que-complete:p001:m0005",
+          "mention_ids": [
+            "c-nanshi-050-liu-que-complete:p001:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-050",
+      "chapter_id": "c-nanshi-050-liu-que-complete",
+      "source_id": "s-nanshi-050-liu-que-complete-ws1748892",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -75,18 +121,144 @@
           "source-evidence/nanshi034-zhou-hongzhi/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-050-liu-que-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-050",
+      "source_id": "s-nanshi-050-liu-que-complete-ws1748892",
+      "source": {
+        "title": "南史卷五十·劉㲄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748892",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748892",
+        "revision_id": 1748892,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十·劉㲄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi050-ws1748892.wikitext",
+        "raw_file_sha256": "a794fe14a9c06b63e524443f12be21c182116489be39cd391a8c0779b335af6b",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi050-liu-xian/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan050liuxian-liuque-elder-cousin",
+      "subject_person_id": "ijv_96n_bp0",
+      "object_person_id": "mcd_vna_05k",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "顯從弟㲄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-050",
+          "chapter_id": "c-nanshi-050-liu-que-complete",
+          "source_id": "s-nanshi-050-liu-que-complete-ws1748892",
+          "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+          "quote": "顯從弟㲄字仲寶。形貌短小，儒雅博洽，善辭翰，隨湘東王在蕃十餘年，寵寄甚深。當時文檄皆其所爲。位吏部尚書、國子祭酒。魏克江陵，入長安。",
+          "subject_person_mention_id": "c-nanshi-050-liu-que-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-050-liu-que-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段明稱顯從弟，未具世系。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "ijv_96n_bp0": "劉㲄（沛國，湘東王府掌書記）"
+    "ijv_96n_bp0": "劉㲄（沛國，湘東王府掌書記）",
+    "mcd_vna_05k": "劉顯"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-050-liu-que-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "ijv_96n_bp0",
+      "source_quote": "顯從弟㲄字仲寶",
+      "reading": "從弟劉㲄。四庫同。南史卷三十四另見沛國劉㲄掌湘東王府書記。",
+      "note": "從弟劉㲄。四庫同。南史卷三十四另見沛國劉㲄掌湘東王府書記。",
+      "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-050-liu-que-complete",
+      "source_id": "s-nanshi-050-liu-que-complete-ws1748892"
+    },
+    {
+      "id": "c-nanshi-050-liu-que-complete:chronology1-22",
+      "kind": "chronology",
+      "person_id": "ijv_96n_bp0",
+      "source_quote": "隨湘東王在蕃十餘年",
+      "reading": "湘東王蕭繹。十餘年為約數。",
+      "note": "湘東王蕭繹。十餘年為約數。",
+      "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 31,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-050-liu-que-complete",
+      "source_id": "s-nanshi-050-liu-que-complete-ws1748892"
+    },
+    {
+      "id": "c-nanshi-050-liu-que-complete:chronology1-57",
+      "kind": "chronology",
+      "person_id": "ijv_96n_bp0",
+      "source_quote": "魏克江陵，入長安",
+      "reading": "西魏克江陵在554年，傳至入長安止，未載卒年。",
+      "note": "西魏克江陵在554年，傳至入長安止，未載卒年。",
+      "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+      "start_codepoint": 57,
+      "end_codepoint": 65,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-050-liu-que-complete",
+      "source_id": "s-nanshi-050-liu-que-complete-ws1748892"
+    }
+  ],
   "person_ids": [
     "ijv_96n_bp0"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan050liuxian-liuque-elder-cousin",
+      "subject_person_id": "ijv_96n_bp0",
+      "object_person_id": "mcd_vna_05k",
+      "predicate": "agnatic_cousin",
+      "qualifiers": {
+        "source_term": "顯從弟㲄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-050",
+          "chapter_id": "c-nanshi-050-liu-que-complete",
+          "source_id": "s-nanshi-050-liu-que-complete-ws1748892",
+          "paragraph_id": "c-nanshi-050-liu-que-complete:p001",
+          "quote": "顯從弟㲄字仲寶。形貌短小，儒雅博洽，善辭翰，隨湘東王在蕃十餘年，寵寄甚深。當時文檄皆其所爲。位吏部尚書、國子祭酒。魏克江陵，入長安。",
+          "subject_person_mention_id": "c-nanshi-050-liu-que-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-050-liu-que-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段明稱顯從弟，未具世系。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

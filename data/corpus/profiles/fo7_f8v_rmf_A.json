@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "玉姚",
-    "永興公主"
+    "永興公主",
+    "永興主",
+    "永興"
   ],
   "titles": [
     {
@@ -248,6 +250,50 @@
       "chapter_id": "c-liangshu-027-yinjun-complete",
       "source_id": "s-liangshu-027-yinjun-complete-ws1511478",
       "work_title": "梁書"
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "南史卷五十一·蕭宏",
+      "paragraph_id": "c-nanshi-051-xiao-hong-complete:p015",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "宏又與帝女永興主私通，因是遂謀弑逆，許事捷以爲皇后。帝嘗爲三日齋，諸主並豫，永興乃使二僮衣以婢服。僮踰閾失屨，合帥疑之，密言于丁貴嬪，欲上言懼或不信，乃使宮帥圖之。帥令内輿人八人，纏以純綿，立於幕下。齋坐散，主果請間",
+      "paragraph_ids": [
+        "c-nanshi-051-xiao-hong-complete:p015"
+      ],
+      "mention_ids": [
+        "c-nanshi-051-xiao-hong-complete:p015:m0005",
+        "c-nanshi-051-xiao-hong-complete:p015:m0038"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-051-xiao-hong-complete:p015:m0005": "c-nanshi-051-xiao-hong-complete:p015",
+        "c-nanshi-051-xiao-hong-complete:p015:m0038": "c-nanshi-051-xiao-hong-complete:p015"
+      },
+      "mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0005",
+          "mention_ids": [
+            "c-nanshi-051-xiao-hong-complete:p015:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0038",
+          "mention_ids": [
+            "c-nanshi-051-xiao-hong-complete:p015:m0038"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -439,6 +485,33 @@
           "character_conversion": {},
           "extraction_note": "正文移除維基單字不轉換標記的界符，保留范、爲、尙等原字符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+      "source": {
+        "title": "南史卷五十一·蕭宏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "revision_id": 2027179,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十一·蕭宏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi051-ws2027179.wikitext",
+        "raw_file_sha256": "1f7bd52c971f0f6872485c635a9dc1c11debee9397aa234a886a362be3cb4d0e",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi051-xiao-hong/volume-reading.json"
+        ]
       }
     }
   ],
@@ -768,6 +841,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan051xiaohong-yongxing-father",
+      "subject_person_id": "fo7_f8v_rmf_A",
+      "object_person_id": "fo7_f8v_rmf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "帝女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-051",
+          "chapter_id": "c-nanshi-051-xiao-hong-complete",
+          "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+          "paragraph_id": "c-nanshi-051-xiao-hong-complete:p015",
+          "quote": "宏又與帝女永興主私通，因是遂謀弑逆，許事捷以爲皇后。帝嘗爲三日齋，諸主並豫，永興乃使二僮衣以婢服。僮踰閾失屨，合帥疑之，密言于丁貴嬪，欲上言懼或不信，乃使宮帥圖之。帥令内輿人八人，纏以純綿，立於幕下。齋坐散，主果請間，帝許之。主升階，而僮先趣帝后。八人抱而擒之，帝驚墜於扆。搜僮得刀，辭爲宏所使。帝秘之，殺二僮於内，以漆車載主出。主恚死，帝竟不臨之。",
+          "subject_person_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0005",
+          "object_person_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本段明稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -807,6 +906,22 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-xihui-ws2060595"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-051-xiao-hong-complete:source_review15-0",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf_A",
+      "source_quote": "宏又與帝女永興主私通，因是遂謀弑逆",
+      "reading": "按南史敘述記指控。梁書德皇后傳明永興公主名玉姚，臨川王本傳未列此案。",
+      "note": "按南史敘述記指控。梁書德皇后傳明永興公主名玉姚，臨川王本傳未列此案。",
+      "paragraph_id": "c-nanshi-051-xiao-hong-complete:p015",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179"
     }
   ],
   "person_references": [
@@ -1212,6 +1327,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "親屬原句中姓名及官爵、帝號各有本段的實際字位；稱謂另有明名來源。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan051xiaohong-yongxing-father",
+      "subject_person_id": "fo7_f8v_rmf_A",
+      "object_person_id": "fo7_f8v_rmf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "帝女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-051",
+          "chapter_id": "c-nanshi-051-xiao-hong-complete",
+          "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+          "paragraph_id": "c-nanshi-051-xiao-hong-complete:p015",
+          "quote": "宏又與帝女永興主私通，因是遂謀弑逆，許事捷以爲皇后。帝嘗爲三日齋，諸主並豫，永興乃使二僮衣以婢服。僮踰閾失屨，合帥疑之，密言于丁貴嬪，欲上言懼或不信，乃使宮帥圖之。帥令内輿人八人，纏以純綿，立於幕下。齋坐散，主果請間，帝許之。主升階，而僮先趣帝后。八人抱而擒之，帝驚墜於扆。搜僮得刀，辭爲宏所使。帝秘之，殺二僮於内，以漆車載主出。主恚死，帝竟不臨之。",
+          "subject_person_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0005",
+          "object_person_mention_id": "c-nanshi-051-xiao-hong-complete:p015:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本段明稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

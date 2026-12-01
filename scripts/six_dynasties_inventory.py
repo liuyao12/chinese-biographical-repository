@@ -32,6 +32,15 @@ def source_paragraphs(lines, layout=None):
     lines = [line for line in lines if line.strip()]
     if layout in EARLY_WU_SLICE_LAYOUTS:
         return lines
+    if layout == 'nanshi052_textual_notes_projection':
+        taboo, sound = '{{SKchar|2592}}', '{{SK notes|徙我反}}'
+        assert sum(line.count(taboo) for line in lines) == 1
+        assert sum(line.count(sound) for line in lines) == 1
+        return [received_text(line.replace(taboo, '弘').replace(sound, '徙我反')) for line in lines]
+    if layout == 'nanshi052_dan_pronunciation_note':
+        note = '{{*|徙我反}}'
+        assert sum(line.count(note) for line in lines) == 1
+        return [received_text(line.replace(note, '')) for line in lines]
     if layout == 'qi040_ziliang_annotated_jianyuan':
         year = '{{YL|建元二年|480年}}'
         assert sum(line.count(year) for line in lines) == 1
@@ -143,6 +152,24 @@ def source_paragraphs(lines, layout=None):
         )
     if layout == 'wikisource_mixed_indented_prose':
         return [received_text(line.removeprefix(':').removeprefix('　　')) for line in lines]
+    if layout == 'nanshi047_siku':
+        return [received_text(line.replace('{{SKchar|2592}}', '𢎞')
+                              .replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|2596}}', '𦙍')
+                              .replace('{{SKchar|2011}}', '𡙇').replace('{{SKchar|3180}}', '泓'))
+                for line in lines]
+    if layout == 'nanshi050_siku_closing_notes':
+        return [received_text(line.replace('{{SKchar|1304}}', '𣟶')) for line in lines]
+    if layout == 'nanshi049_siku_closing_notes':
+        return [received_text(line.replace('{{SKchar|2593}}', '𤣥')
+                              .replace('{{SKchar|1218}}', '𣒅')
+                              .replace('{{SK anchor|文集十五卷○一本無此五字}}', '文集十五卷○一本無此五字'))
+                for line in lines]
+    if layout == 'nanshi048_siku':
+        return [received_text(line.replace('{{SKchar|2592}}', '𢎞')
+                              .replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|3509}}', '𬗟')
+                              .replace('{{SKchar|3039}}', '哲').replace('{{SKchar|2959}}', '弦')
+                              .replace('{{SKchar|1000}}', '𡚁'))
+                for line in lines]
     if layout == 'nanshi045_siku':
         return [received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2593}}', '𤣥')
                               .replace('{{SKchar|2596}}', '𦙍').replace('{{SKchar|2959}}', '弦')

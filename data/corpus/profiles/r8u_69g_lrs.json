@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "r8u_69g_lrs",
+  "canonical_person_id": "r8u_69g_lrs",
+  "label": "王氏（南齊劉休妻）",
+  "identity_note": "王氏（南齊劉休妻），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "王氏"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 47,
+      "category": "",
+      "title": "南史卷四十七·劉休",
+      "paragraph_id": "c-nanshi-047-liu-xiu-complete:p004",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "以善棊見親婦妬傷其靣帝曰我為卿斷之何如彥遠率爾從旨其夕遂賜藥殺其妻休妻王氏亦妬帝聞之賜休妾敕與王氏二十杖令休於宅後開小店使王氏親賣皁荚掃箒以此辱之其見親如此",
+      "paragraph_ids": [
+        "c-nanshi-047-liu-xiu-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-liu-xiu-complete:p004:m0047",
+        "c-nanshi-047-liu-xiu-complete:p004:m0059",
+        "c-nanshi-047-liu-xiu-complete:p004:m0073"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-liu-xiu-complete:p004:m0047": "c-nanshi-047-liu-xiu-complete:p004",
+        "c-nanshi-047-liu-xiu-complete:p004:m0059": "c-nanshi-047-liu-xiu-complete:p004",
+        "c-nanshi-047-liu-xiu-complete:p004:m0073": "c-nanshi-047-liu-xiu-complete:p004"
+      },
+      "mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0047",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0047",
+          "mention_ids": [
+            "c-nanshi-047-liu-xiu-complete:p004:m0047"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0059",
+          "mention_ids": [
+            "c-nanshi-047-liu-xiu-complete:p004:m0059"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0073",
+          "mention_ids": [
+            "c-nanshi-047-liu-xiu-complete:p004:m0073"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-liu-xiu-complete",
+      "source_id": "s-nanshi-047-liu-xiu-complete-ws754407",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-047-liu-xiu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-liu-xiu-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·劉休",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·劉休",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-liu-xiu/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan047liuxiu-wang-spouse",
+      "subject_person_id": "r8u_69g_lrs",
+      "object_person_id": "afz_dxd_kbo",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-liu-xiu-complete",
+          "source_id": "s-nanshi-047-liu-xiu-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-liu-xiu-complete:p004",
+          "quote": "帝憎婦人妬尚書右丞勞彥遠以善棊見親婦妬傷其靣帝曰我為卿斷之何如彥遠率爾從旨其夕遂賜藥殺其妻休妻王氏亦妬帝聞之賜休妾敕與王氏二十杖令休於宅後開小店使王氏親賣皁荚掃箒以此辱之其見親如此",
+          "subject_person_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0047",
+          "object_person_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0045"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "固定正文「休妻王氏」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "afz_dxd_kbo": "劉休（字弘明，沛郡相人）",
+    "r8u_69g_lrs": "王氏（南齊劉休妻）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-047-liu-xiu-complete:source_review4-45",
+      "kind": "source_review",
+      "person_id": "r8u_69g_lrs",
+      "source_quote": "休妻王氏亦妬帝聞之賜休妾敕與王氏二十杖",
+      "reading": "王氏是劉休妻。妾與彥遠妻姓名都未具；給劉休妾與敕杖王氏依通行、齊書標點讀。",
+      "note": "王氏是劉休妻。妾與彥遠妻姓名都未具；給劉休妾與敕杖王氏依通行、齊書標點讀。",
+      "paragraph_id": "c-nanshi-047-liu-xiu-complete:p004",
+      "start_codepoint": 45,
+      "end_codepoint": 64,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-liu-xiu-complete",
+      "source_id": "s-nanshi-047-liu-xiu-complete-ws754407"
+    }
+  ],
+  "person_ids": [
+    "r8u_69g_lrs"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan047liuxiu-wang-spouse",
+      "subject_person_id": "r8u_69g_lrs",
+      "object_person_id": "afz_dxd_kbo",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-liu-xiu-complete",
+          "source_id": "s-nanshi-047-liu-xiu-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-liu-xiu-complete:p004",
+          "quote": "帝憎婦人妬尚書右丞勞彥遠以善棊見親婦妬傷其靣帝曰我為卿斷之何如彥遠率爾從旨其夕遂賜藥殺其妻休妻王氏亦妬帝聞之賜休妾敕與王氏二十杖令休於宅後開小店使王氏親賣皁荚掃箒以此辱之其見親如此",
+          "subject_person_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0047",
+          "object_person_mention_id": "c-nanshi-047-liu-xiu-complete:p004:m0045"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "固定正文「休妻王氏」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

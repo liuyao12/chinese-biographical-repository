@@ -6,7 +6,8 @@
   "identity_note": "陸纘（陸倕第四子），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "纘"
+    "纘",
+    "纉"
   ],
   "titles": [
     {
@@ -146,6 +147,41 @@
     {
       "number": 48,
       "category": "",
+      "title": "南史卷四十八·陸纘",
+      "paragraph_id": "c-nanshi-048-lu-zuan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子纉早慧七歲通經為童子郞卒",
+      "paragraph_ids": [
+        "c-nanshi-048-lu-zuan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-048-lu-zuan-complete:p001:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-048-lu-zuan-complete:p001:m0001": "c-nanshi-048-lu-zuan-complete:p001"
+      },
+      "mention_id": "c-nanshi-048-lu-zuan-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-048-lu-zuan-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-048-lu-zuan-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "chapter_id": "c-nanshi-048-lu-zuan-complete",
+      "source_id": "s-nanshi-048-lu-zuan-complete-ws613755",
+      "work_title": "南史"
+    },
+    {
+      "number": 48,
+      "category": "",
       "title": "南史卷四十八·陸倕子纘及緬",
       "paragraph_id": "c-nanshi-048-luchui-sons:p001",
       "count": 1,
@@ -202,6 +238,33 @@
         "text_scope": "complete_biography_unit",
         "raw_path": "source-evidence/nanshi019-xietiao/liangshu027-ws1511478.wikitext",
         "raw_file_sha256": "fcb730ce00423c60dc63e01c4a6d43ecd45cf2669df595850e0abb2339acfb5f"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-048-lu-zuan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "source_id": "s-nanshi-048-lu-zuan-complete-ws613755",
+      "source": {
+        "title": "南史卷四十八·陸纘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "revision_id": 613755,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十八·陸纘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi048-lu-cheng/external/siku-ws613755.wikitext",
+        "raw_file_sha256": "82603946711ee4083c02bd20a08c628d5873a9d170f165a87eb0221864aa4314",
+        "transcription_layout": "nanshi048_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi048-lu-chui/volume-reading.json"
+        ]
       }
     },
     {
@@ -277,6 +340,20 @@
       "human_reviewed": false,
       "chapter_id": "c-liangshu-027-luchui-complete",
       "source_id": "s-liangshu-027-luchui-complete-ws1511478"
+    },
+    {
+      "id": "c-nanshi-048-lu-zuan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "war_qdw_fs5_A",
+      "source_quote": "子纉早慧七歲通經為童子郞卒",
+      "reading": "七歲是通經之年。梁書作第四子纘、十歲通經、童子奉車郎；兩傳均無卒齡。",
+      "note": "七歲是通經之年。梁書作第四子纘、十歲通經、童子奉車郎；兩傳均無卒齡。",
+      "paragraph_id": "c-nanshi-048-lu-zuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-048-lu-zuan-complete",
+      "source_id": "s-nanshi-048-lu-zuan-complete-ws613755"
     }
   ],
   "person_ids": [
@@ -334,6 +411,35 @@
           "paragraph_id": "c-liangshu-027-luchui-complete:p007",
           "quote": "第四子纘，早慧，十歲通經，爲童子奉車郎，卒。",
           "person_mention_id": "c-liangshu-027-luchui-complete:p007:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "le-nan048luchui-zuan-death",
+      "person_id": "war_qdw_fs5_A",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-048-lu-zuan-complete:p001",
+        "start": 12,
+        "end": 13,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-048",
+          "chapter_id": "c-nanshi-048-lu-zuan-complete",
+          "source_id": "s-nanshi-048-lu-zuan-complete-ws613755",
+          "paragraph_id": "c-nanshi-048-lu-zuan-complete:p001",
+          "quote": "子纉早慧七歲通經為童子郞卒",
+          "person_mention_id": "c-nanshi-048-lu-zuan-complete:p001:m0001"
         }
       ],
       "status": "source_attested",

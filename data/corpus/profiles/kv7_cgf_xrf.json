@@ -321,6 +321,41 @@
       "chapter_id": "c-nanqishu-051-pei-cui-zhang-complete",
       "source_id": "s-nanqishu-051-pei-cui-zhang-complete-ws1504716",
       "work_title": "南齊書"
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "南史卷五十一·蕭懿",
+      "paragraph_id": "c-nanshi-051-xiao-yi-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，受其厚爵，髙而無人，必生後悔。」長史徐曜甫亦苦勸，並不從。慧景遣其子覺來拒，懿撃大破之，乘勝而進，慧景衆潰，追斬之。授尚書令、都督征討水陸諸軍事。",
+      "paragraph_ids": [
+        "c-nanshi-051-xiao-yi-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-051-xiao-yi-complete:p003:m0141"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-051-xiao-yi-complete:p003:m0141": "c-nanshi-051-xiao-yi-complete:p003"
+      },
+      "mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0141",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0141",
+          "mention_ids": [
+            "c-nanshi-051-xiao-yi-complete:p003:m0141"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "chapter_id": "c-nanshi-051-xiao-yi-complete",
+      "source_id": "s-nanshi-051-xiao-yi-complete-ws2027179",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -431,6 +466,33 @@
           "source-evidence/nanshi045-cui-huijing/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-051-xiao-yi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "source_id": "s-nanshi-051-xiao-yi-complete-ws2027179",
+      "source": {
+        "title": "南史卷五十一·蕭懿",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "revision_id": 2027179,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十一·蕭懿",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi051-ws2027179.wikitext",
+        "raw_file_sha256": "1f7bd52c971f0f6872485c635a9dc1c11debee9397aa234a886a362be3cb4d0e",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi051-xiao-yi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -483,6 +545,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原文作覺弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan051xiaoyi-jue-father",
+      "subject_person_id": "kv7_cgf_xrf",
+      "object_person_id": "tvq_7my_nqh",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-051",
+          "chapter_id": "c-nanshi-051-xiao-yi-complete",
+          "source_id": "s-nanshi-051-xiao-yi-complete-ws2027179",
+          "paragraph_id": "c-nanshi-051-xiao-yi-complete:p003",
+          "quote": "武帝馳遣虞安福下都説懿曰：「誅賊之後，則有不賞之功，當明君賢主，尚或難立；況於亂朝，何以自免。若賊滅之後，仍勒兵入宮，行伊、霍故事，此萬世一時。若不欲爾，便放表還暦陽，托以外拒爲事，則威振内外，誰敢不從。一朝放兵，受其厚爵，髙而無人，必生後悔。」長史徐曜甫亦苦勸，並不從。慧景遣其子覺來拒，懿撃大破之，乘勝而進，慧景衆潰，追斬之。授尚書令、都督征討水陸諸軍事。",
+          "subject_person_mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0141",
+          "object_person_mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0136"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據同段明稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -551,6 +639,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-045-cui-jue-complete",
       "source_id": "s-nanshi-045-cui-jue-complete-ws754405"
+    },
+    {
+      "id": "c-nanshi-051-xiao-yi-complete:source_review3-136",
+      "kind": "source_review",
+      "person_id": "kv7_cgf_xrf",
+      "source_quote": "慧景遣其子覺來拒",
+      "reading": "為崔慧景子，梁書同。",
+      "note": "為崔慧景子，梁書同。",
+      "paragraph_id": "c-nanshi-051-xiao-yi-complete:p003",
+      "start_codepoint": 136,
+      "end_codepoint": 144,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-051-xiao-yi-complete",
+      "source_id": "s-nanshi-051-xiao-yi-complete-ws2027179"
     }
   ],
   "person_ids": [
@@ -606,6 +708,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原文作覺弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan051xiaoyi-jue-father",
+      "subject_person_id": "kv7_cgf_xrf",
+      "object_person_id": "tvq_7my_nqh",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-051",
+          "chapter_id": "c-nanshi-051-xiao-yi-complete",
+          "source_id": "s-nanshi-051-xiao-yi-complete-ws2027179",
+          "paragraph_id": "c-nanshi-051-xiao-yi-complete:p003",
+          "quote": "武帝馳遣虞安福下都説懿曰：「誅賊之後，則有不賞之功，當明君賢主，尚或難立；況於亂朝，何以自免。若賊滅之後，仍勒兵入宮，行伊、霍故事，此萬世一時。若不欲爾，便放表還暦陽，托以外拒爲事，則威振内外，誰敢不從。一朝放兵，受其厚爵，髙而無人，必生後悔。」長史徐曜甫亦苦勸，並不從。慧景遣其子覺來拒，懿撃大破之，乘勝而進，慧景衆潰，追斬之。授尚書令、都督征討水陸諸軍事。",
+          "subject_person_mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0141",
+          "object_person_mention_id": "c-nanshi-051-xiao-yi-complete:p003:m0136"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據同段明稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

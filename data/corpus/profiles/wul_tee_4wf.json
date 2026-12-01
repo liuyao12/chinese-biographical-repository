@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "wul_tee_4wf",
+  "canonical_person_id": "wul_tee_4wf",
+  "label": "蘇端（蘇侃父）",
+  "identity_note": "蘇端（蘇侃父），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "父端"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 47,
+      "category": "",
+      "title": "南史卷四十七·蘇侃",
+      "paragraph_id": "c-nanshi-047-su-kan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　蘇侃字休烈武邑人也祖䕶本郡太守父端州中從事",
+      "paragraph_ids": [
+        "c-nanshi-047-su-kan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-su-kan-complete:p001:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-su-kan-complete:p001:m0017": "c-nanshi-047-su-kan-complete:p001"
+      },
+      "mention_id": "c-nanshi-047-su-kan-complete:p001:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-su-kan-complete:p001:m0017",
+          "mention_ids": [
+            "c-nanshi-047-su-kan-complete:p001:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-su-kan-complete",
+      "source_id": "s-nanshi-047-su-kan-complete-ws754407",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-047-su-kan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-su-kan-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·蘇侃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·蘇侃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-su-kan/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan047sukan-kan-father",
+      "subject_person_id": "tx6_as8_nf6",
+      "object_person_id": "wul_tee_4wf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-su-kan-complete",
+          "source_id": "s-nanshi-047-su-kan-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-su-kan-complete:p001",
+          "quote": "　　蘇侃字休烈武邑人也祖䕶本郡太守父端州中從事",
+          "subject_person_mention_id": "c-nanshi-047-su-kan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-047-su-kan-complete:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩史同見父端。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "tx6_as8_nf6": "蘇侃（字休烈，武邑人）",
+    "wul_tee_4wf": "蘇端（蘇侃父）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-047-su-kan-complete:textual_variant1-17",
+      "kind": "textual_variant",
+      "person_id": "wul_tee_4wf",
+      "source_quote": "父端州中從事",
+      "reading": "父端，南史三見證作州中從事，齊書州治中。",
+      "note": "父端，南史三見證作州中從事，齊書州治中。",
+      "paragraph_id": "c-nanshi-047-su-kan-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-su-kan-complete",
+      "source_id": "s-nanshi-047-su-kan-complete-ws754407"
+    }
+  ],
+  "person_ids": [
+    "wul_tee_4wf"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan047sukan-kan-father",
+      "subject_person_id": "tx6_as8_nf6",
+      "object_person_id": "wul_tee_4wf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-su-kan-complete",
+          "source_id": "s-nanshi-047-su-kan-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-su-kan-complete:p001",
+          "quote": "　　蘇侃字休烈武邑人也祖䕶本郡太守父端州中從事",
+          "subject_person_mention_id": "c-nanshi-047-su-kan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-047-su-kan-complete:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩史同見父端。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

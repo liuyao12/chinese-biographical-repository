@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "孝慶",
-    "劉孝慶"
+    "劉孝慶",
+    "法鳳",
+    "仲昌"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,79 @@
       "book_id": "b-nanshi-044",
       "chapter_id": "c-nanshi-044-xiaozhangmao-complete",
       "source_id": "s-nanshi-044-xiaozhangmao-complete-ws754404",
+      "work_title": "南史"
+    },
+    {
+      "number": 49,
+      "category": "",
+      "title": "南史卷四十九·劉峻",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "峻生期月而琁之卒，其母許氏攜峻及其兄法鳳還鄕里。宋泰始初，魏克靑州，峻時年八歳，爲人所略爲奴至中山。中山富人劉寶湣峻，以束帛贖之，教以書學。魏人聞其江南有戚屬，更徙之代都。居貧不自立，與母並出家爲尼僧，既而還俗。峻好學，寄人廡下，自課讀書，",
+      "paragraph_ids": [
+        "c-nanshi-049-liu-jun-complete:p002",
+        "c-nanshi-049-liu-jun-complete:p004",
+        "c-nanshi-049-liu-jun-complete:p009"
+      ],
+      "mention_ids": [
+        "c-nanshi-049-liu-jun-complete:p002:m0018",
+        "c-nanshi-049-liu-jun-complete:p004:m0022",
+        "c-nanshi-049-liu-jun-complete:p009:m0006",
+        "c-nanshi-049-liu-jun-complete:p009:m0014",
+        "c-nanshi-049-liu-jun-complete:p009:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-049-liu-jun-complete:p002:m0018": "c-nanshi-049-liu-jun-complete:p002",
+        "c-nanshi-049-liu-jun-complete:p004:m0022": "c-nanshi-049-liu-jun-complete:p004",
+        "c-nanshi-049-liu-jun-complete:p009:m0006": "c-nanshi-049-liu-jun-complete:p009",
+        "c-nanshi-049-liu-jun-complete:p009:m0014": "c-nanshi-049-liu-jun-complete:p009",
+        "c-nanshi-049-liu-jun-complete:p009:m0017": "c-nanshi-049-liu-jun-complete:p009"
+      },
+      "mention_id": "c-nanshi-049-liu-jun-complete:p002:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0018",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p002:m0018"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p004:m0022",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p004:m0022"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p009:m0006",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p009:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p009:m0014",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p009:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-049-liu-jun-complete:p009:m0017",
+          "mention_ids": [
+            "c-nanshi-049-liu-jun-complete:p009:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
       "work_title": "南史"
     },
     {
@@ -138,6 +213,33 @@
           "source-evidence/nanshi044-zhangmao/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+      "source": {
+        "title": "南史卷四十九·劉峻",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "revision_id": 12945115,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十九·劉峻",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi049-ws12945115.wikitext",
+        "raw_file_sha256": "52f1063ba9553040066fe6c2b40bfc941910c7dec969487a0c8da587296ec116",
+        "transcription_layout": "jinshu062_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi049-liu-jun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -166,6 +268,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan049liujun-liujun-elder-brother",
+      "subject_person_id": "39h_re1_x8i",
+      "object_person_id": "758_yzw_ywv",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-liu-jun-complete",
+          "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+          "quote": "峻生期月而琁之卒，其母許氏攜峻及其兄法鳳還鄕里。宋泰始初，魏克靑州，峻時年八歳，爲人所略爲奴至中山。中山富人劉寶湣峻，以束帛贖之，教以書學。魏人聞其江南有戚屬，更徙之代都。居貧不自立，與母並出家爲尼僧，既而還俗。峻好學，寄人廡下，自課讀書，常燎麻炬，從夕達旦。時或昏睡，爇其鬚髮，及覺復讀，其精力如此。時魏孝文選盡物望，江南人士才學之徒，咸見申擢，峻兄弟不蒙選拔。",
+          "subject_person_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0000",
+          "object_person_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史法鳳，後文改名孝慶。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -174,6 +302,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-049-liu-jun-complete:source_review4-20",
+      "kind": "source_review",
+      "person_id": "758_yzw_ywv",
+      "source_quote": "峻兄孝慶時爲靑州刺史",
+      "reading": "孝慶下文明即法鳳。此次省兄因私載禁物被免官。",
+      "note": "孝慶下文明即法鳳。此次省兄因私載禁物被免官。",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p004",
+      "start_codepoint": 20,
+      "end_codepoint": 30,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115"
+    },
+    {
+      "id": "c-nanshi-049-liu-jun-complete:identity9-5",
+      "kind": "identity",
+      "person_id": "758_yzw_ywv",
+      "source_quote": "兄法鳳自北歸，改名孝慶字仲昌",
+      "reading": "兩名與字同人。南史並記封餘幹男。",
+      "note": "兩名與字同人。南史並記封餘幹男。",
+      "paragraph_id": "c-nanshi-049-liu-jun-complete:p009",
+      "start_codepoint": 5,
+      "end_codepoint": 19,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-049-liu-jun-complete",
+      "source_id": "s-nanshi-049-liu-jun-complete-ws12945115"
+    }
+  ],
   "person_ids": [
     "758_yzw_ywv"
   ],
@@ -200,6 +358,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "探省與免官依下句。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan049liujun-liujun-elder-brother",
+      "subject_person_id": "39h_re1_x8i",
+      "object_person_id": "758_yzw_ywv",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-liu-jun-complete",
+          "source_id": "s-nanshi-049-liu-jun-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-liu-jun-complete:p002",
+          "quote": "峻生期月而琁之卒，其母許氏攜峻及其兄法鳳還鄕里。宋泰始初，魏克靑州，峻時年八歳，爲人所略爲奴至中山。中山富人劉寶湣峻，以束帛贖之，教以書學。魏人聞其江南有戚屬，更徙之代都。居貧不自立，與母並出家爲尼僧，既而還俗。峻好學，寄人廡下，自課讀書，常燎麻炬，從夕達旦。時或昏睡，爇其鬚髮，及覺復讀，其精力如此。時魏孝文選盡物望，江南人士才學之徒，咸見申擢，峻兄弟不蒙選拔。",
+          "subject_person_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0000",
+          "object_person_mention_id": "c-nanshi-049-liu-jun-complete:p002:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史法鳳，後文改名孝慶。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

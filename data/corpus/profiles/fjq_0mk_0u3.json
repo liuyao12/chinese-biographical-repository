@@ -55,6 +55,41 @@
       "chapter_id": "c-nanqishu-042-jiangshi-complete",
       "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
       "work_title": "南齊書"
+    },
+    {
+      "number": 47,
+      "category": "",
+      "title": "南史卷四十七·江廞",
+      "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "祀弟禧早卒有子廞字偉卿年十二聞收至謂家人曰伯既如此無心獨存赴井死",
+      "paragraph_ids": [
+        "c-nanshi-047-jiang-xin-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-jiang-xin-complete:p001:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-jiang-xin-complete:p001:m0007": "c-nanshi-047-jiang-xin-complete:p001"
+      },
+      "mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0007",
+          "mention_ids": [
+            "c-nanshi-047-jiang-xin-complete:p001:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-jiang-xin-complete",
+      "source_id": "s-nanshi-047-jiang-xin-complete-ws754407",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -82,6 +117,33 @@
         "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
         "collation_witnesses": [
           "source-evidence/nanqi042-roll/jiang-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-047-jiang-xin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-jiang-xin-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·江廞",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·江廞",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-jiang-shi/volume-reading.json"
         ]
       }
     }
@@ -113,6 +175,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan047jiangshi-xin-father",
+      "subject_person_id": "fjq_0mk_0u3",
+      "object_person_id": "8o8_o88_0l8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-jiang-xin-complete",
+          "source_id": "s-nanshi-047-jiang-xin-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+          "quote": "祀弟禧早卒有子廞字偉卿年十二聞收至謂家人曰伯既如此無心獨存赴井死",
+          "subject_person_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0007",
+          "object_person_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳親屬語。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -121,6 +209,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-047-jiang-xin-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "fjq_0mk_0u3",
+      "source_quote": "祀弟禧早卒有子廞字偉卿年十二",
+      "reading": "廞為禧子。以父句起其獨立年十二段；祀是禧兄，非廞父。",
+      "note": "廞為禧子。以父句起其獨立年十二段；祀是禧兄，非廞父。",
+      "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-jiang-xin-complete",
+      "source_id": "s-nanshi-047-jiang-xin-complete-ws754407"
+    },
+    {
+      "id": "c-nanshi-047-jiang-xin-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "fjq_0mk_0u3",
+      "source_quote": "謂家人曰伯既如此無心獨存赴井死",
+      "reading": "原語「伯」留稱，江祏、江祀同日被殺，這一句未具名所指。",
+      "note": "原語「伯」留稱，江祏、江祀同日被殺，這一句未具名所指。",
+      "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-jiang-xin-complete",
+      "source_id": "s-nanshi-047-jiang-xin-complete-ws754407"
+    }
+  ],
   "person_ids": [
     "fjq_0mk_0u3"
   ],
@@ -148,6 +266,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "有子承緊鄰江禧。南史同句，集成明稱弟禧子廞，後出撮述另記。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan047jiangshi-xin-father",
+      "subject_person_id": "fjq_0mk_0u3",
+      "object_person_id": "8o8_o88_0l8",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-jiang-xin-complete",
+          "source_id": "s-nanshi-047-jiang-xin-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+          "quote": "祀弟禧早卒有子廞字偉卿年十二聞收至謂家人曰伯既如此無心獨存赴井死",
+          "subject_person_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0007",
+          "object_person_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳親屬語。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -214,6 +358,35 @@
           "paragraph_id": "c-nanqishu-042-jiangshi-complete:p007",
           "quote": "　　祀字景昌，初爲南郡王國常侍，歷高祖驃騎東閤祭酒，祕書丞，晉安王鎮北長史，南東海太守，行府州事。治下有宣尼廟，久廢不脩，祀更開掃構立。祀弟禧，居喪早卒。有子廞，字偉卿，年十二，聞收至，謂家人曰：「伯旣如此，無心獨存。」赴井死。後帝於後堂騎馬致適，顧謂左右曰：「江祏若在，我當復能騎此不？」",
           "person_mention_id": "c-nanqishu-042-jiangshi-complete:p007:m0079"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "le-nan047jiangshi-xin-death",
+      "person_id": "fjq_0mk_0u3",
+      "event_type": "death",
+      "source_term": "赴井死",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+        "start": 29,
+        "end": 32,
+        "surface": "赴井死"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-047",
+          "chapter_id": "c-nanshi-047-jiang-xin-complete",
+          "source_id": "s-nanshi-047-jiang-xin-complete-ws754407",
+          "paragraph_id": "c-nanshi-047-jiang-xin-complete:p001",
+          "quote": "祀弟禧早卒有子廞字偉卿年十二聞收至謂家人曰伯既如此無心獨存赴井死",
+          "person_mention_id": "c-nanshi-047-jiang-xin-complete:p001:m0007"
         }
       ],
       "status": "source_attested",
