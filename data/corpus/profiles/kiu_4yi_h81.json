@@ -6,7 +6,8 @@
   "identity_note": "何倫，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "何倫"
+    "何倫",
+    "倫"
   ],
   "titles": [],
   "addresses": [],
@@ -109,6 +110,41 @@
       "chapter_id": "c-jinshu-061-gouxi",
       "source_id": "s-jinshu-061-gouxi-ws7903772",
       "work_title": "晉書"
+    },
+    {
+      "number": 64,
+      "category": "",
+      "title": "宋書卷六十四·何承天",
+      "paragraph_id": "c-songshu-064-hechengtian-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "何承天，東海郯人也。從祖倫，晉右衞將軍。承天五歳失父，母徐氏，廣之姊也，聰明博學，故承天幼漸訓議，儒史百家，莫不該覽。叔父肹爲益陽令，隨肹之官。",
+      "paragraph_ids": [
+        "c-songshu-064-hechengtian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-064-hechengtian-complete:p001:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-064-hechengtian-complete:p001:m0012": "c-songshu-064-hechengtian-complete:p001"
+      },
+      "mention_id": "c-songshu-064-hechengtian-complete:p001:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-064-hechengtian-complete:p001:m0012",
+          "mention_ids": [
+            "c-songshu-064-hechengtian-complete:p001:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-064",
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+      "work_title": "宋書"
     }
   ],
   "table_occurrences": [],
@@ -164,6 +200,32 @@
           "source-evidence/jin061-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-064",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+      "source": {
+        "title": "宋書卷六十四·何承天",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748217",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748217",
+        "revision_id": 1748217,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十四·何承天",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/songshu/wikisource-1748217-raw.wikitext",
+        "raw_file_sha256": "aeb7f890fb1a261a285786bd19844cbc090dc96e35d7ca61cf8ca1eadf66afb8",
+        "collation_witnesses": [
+          "source-evidence/songshu064-he/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -172,6 +234,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-064-hechengtian-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "kiu_4yi_h81",
+      "source_quote": "從祖倫，晉右衞將軍",
+      "reading": "以何承天為親稱視角。晉書記東海國上軍將軍何倫轉右衛；未據從祖二字補出連接人。",
+      "note": "以何承天為親稱視角。晉書記東海國上軍將軍何倫轉右衛；未據從祖二字補出連接人。",
+      "paragraph_id": "c-songshu-064-hechengtian-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 19,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217"
+    }
+  ],
   "person_ids": [
     "kiu_4yi_h81"
   ],

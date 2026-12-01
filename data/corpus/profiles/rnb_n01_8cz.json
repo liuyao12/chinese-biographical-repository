@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "rnb_n01_8cz",
+  "canonical_person_id": "rnb_n01_8cz",
+  "label": "熊氏（尹嘉母，未具名）",
+  "identity_note": "熊氏（尹嘉母，未具名），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "熊"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 64,
+      "category": "",
+      "title": "宋書卷六十四·何承天",
+      "paragraph_id": "c-songshu-064-hechengtian-complete:p004",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "謝晦鎮江陵，請爲南蠻長史。時有尹嘉者，家貧，母熊自以身貼錢，爲嘉償責。坐不孝當死。承天議曰：「被府宣令，普議尹嘉大辟事，稱法吏葛滕籤，母告子不孝，欲殺者許之。法云，謂違犯教令，敬恭有虧，父母欲殺，皆許之。其所告惟取信於所求而許之。謹尋事原心，嘉母辭",
+      "paragraph_ids": [
+        "c-songshu-064-hechengtian-complete:p004"
+      ],
+      "mention_ids": [
+        "c-songshu-064-hechengtian-complete:p004:m0023",
+        "c-songshu-064-hechengtian-complete:p004:m0142",
+        "c-songshu-064-hechengtian-complete:p004:m0149",
+        "c-songshu-064-hechengtian-complete:p004:m0320"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-064-hechengtian-complete:p004:m0023": "c-songshu-064-hechengtian-complete:p004",
+        "c-songshu-064-hechengtian-complete:p004:m0142": "c-songshu-064-hechengtian-complete:p004",
+        "c-songshu-064-hechengtian-complete:p004:m0149": "c-songshu-064-hechengtian-complete:p004",
+        "c-songshu-064-hechengtian-complete:p004:m0320": "c-songshu-064-hechengtian-complete:p004"
+      },
+      "mention_id": "c-songshu-064-hechengtian-complete:p004:m0023",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-064-hechengtian-complete:p004:m0023",
+          "mention_ids": [
+            "c-songshu-064-hechengtian-complete:p004:m0023"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-064-hechengtian-complete:p004:m0142",
+          "mention_ids": [
+            "c-songshu-064-hechengtian-complete:p004:m0142"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-064-hechengtian-complete:p004:m0149",
+          "mention_ids": [
+            "c-songshu-064-hechengtian-complete:p004:m0149"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-songshu-064-hechengtian-complete:p004:m0320",
+          "mention_ids": [
+            "c-songshu-064-hechengtian-complete:p004:m0320"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-064",
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+      "work_title": "宋書"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-064",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+      "source": {
+        "title": "宋書卷六十四·何承天",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748217",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748217",
+        "revision_id": 1748217,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "宋書卷六十四·何承天",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/songshu/wikisource-1748217-raw.wikitext",
+        "raw_file_sha256": "aeb7f890fb1a261a285786bd19844cbc090dc96e35d7ca61cf8ca1eadf66afb8",
+        "collation_witnesses": [
+          "source-evidence/songshu064-he/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song064h-yin-mother",
+      "subject_person_id": "lft_mpz_g9v",
+      "object_person_id": "rnb_n01_8cz",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "尹嘉者，家貧，母熊自以身貼錢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-064",
+          "chapter_id": "c-songshu-064-hechengtian-complete",
+          "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+          "paragraph_id": "c-songshu-064-hechengtian-complete:p004",
+          "quote": "謝晦鎮江陵，請爲南蠻長史。時有尹嘉者，家貧，母熊自以身貼錢，爲嘉償責。坐不孝當死。承天議曰：「被府宣令，普議尹嘉大辟事，稱法吏葛滕籤，母告子不孝，欲殺者許之。法云，謂違犯教令，敬恭有虧，父母欲殺，皆許之。其所告惟取信於所求而許之。謹尋事原心，嘉母辭自求質錢，爲子還責。嘉雖虧犯教義，而熊無請殺之辭。熊求所以生之而今殺之，非隨所求之謂。始以不孝爲劾，終於和賣結刑，倚旁兩端，母子俱罪，滕籤法文，爲非其條。嘉所存者大，理在難申，但明教爰發，矜其愚蔽。夫明德慎罰，文王所以恤下；議獄緩死，中孚所以垂化。言情則母爲子隱，語敬則禮所不及。今舍乞宥之評，依請殺之條，責敬恭之節，於饑寒之隸，誠非罰疑從輕，寧失有罪之謂也。愚以謂降嘉之死，以普春澤之恩；赦熊之愆，以明子隱之宜。則蒲亭雖陋，可比德於盛明；豚魚微物，不獨遺於今化。」事未判，值赦，並免。",
+          "subject_person_mention_id": "c-songshu-064-hechengtian-complete:p004:m0015",
+          "object_person_mention_id": "c-songshu-064-hechengtian-complete:p004:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母族姓熊，原文不具其名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "lft_mpz_g9v": "尹嘉（謝晦府不孝議案）",
+    "rnb_n01_8cz": "熊氏（尹嘉母，未具名）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-songshu-064-hechengtian-complete:kinship4-22",
+      "kind": "kinship",
+      "person_id": "rnb_n01_8cz",
+      "source_quote": "母熊自以身貼錢",
+      "reading": "熊姓見於處理尹嘉債案的本傳，末有母子同免。",
+      "note": "熊姓見於處理尹嘉債案的本傳，末有母子同免。",
+      "paragraph_id": "c-songshu-064-hechengtian-complete:p004",
+      "start_codepoint": 22,
+      "end_codepoint": 29,
+      "human_reviewed": false,
+      "chapter_id": "c-songshu-064-hechengtian-complete",
+      "source_id": "s-songshu-064-hechengtian-complete-ws1748217"
+    }
+  ],
+  "person_ids": [
+    "rnb_n01_8cz"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song064h-yin-mother",
+      "subject_person_id": "lft_mpz_g9v",
+      "object_person_id": "rnb_n01_8cz",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "尹嘉者，家貧，母熊自以身貼錢"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-064",
+          "chapter_id": "c-songshu-064-hechengtian-complete",
+          "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
+          "paragraph_id": "c-songshu-064-hechengtian-complete:p004",
+          "quote": "謝晦鎮江陵，請爲南蠻長史。時有尹嘉者，家貧，母熊自以身貼錢，爲嘉償責。坐不孝當死。承天議曰：「被府宣令，普議尹嘉大辟事，稱法吏葛滕籤，母告子不孝，欲殺者許之。法云，謂違犯教令，敬恭有虧，父母欲殺，皆許之。其所告惟取信於所求而許之。謹尋事原心，嘉母辭自求質錢，爲子還責。嘉雖虧犯教義，而熊無請殺之辭。熊求所以生之而今殺之，非隨所求之謂。始以不孝爲劾，終於和賣結刑，倚旁兩端，母子俱罪，滕籤法文，爲非其條。嘉所存者大，理在難申，但明教爰發，矜其愚蔽。夫明德慎罰，文王所以恤下；議獄緩死，中孚所以垂化。言情則母爲子隱，語敬則禮所不及。今舍乞宥之評，依請殺之條，責敬恭之節，於饑寒之隸，誠非罰疑從輕，寧失有罪之謂也。愚以謂降嘉之死，以普春澤之恩；赦熊之愆，以明子隱之宜。則蒲亭雖陋，可比德於盛明；豚魚微物，不獨遺於今化。」事未判，值赦，並免。",
+          "subject_person_mention_id": "c-songshu-064-hechengtian-complete:p004:m0015",
+          "object_person_mention_id": "c-songshu-064-hechengtian-complete:p004:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母族姓熊，原文不具其名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
