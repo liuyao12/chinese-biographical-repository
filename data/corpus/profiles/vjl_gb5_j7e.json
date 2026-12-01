@@ -6,7 +6,8 @@
   "identity_note": "蕭駿（梁南安侯），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "駿"
+    "駿",
+    "南安侯駿"
   ],
   "titles": [
     {
@@ -112,6 +113,41 @@
       "chapter_id": "c-liangshu-029-xiaolun-complete",
       "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
       "work_title": "梁書"
+    },
+    {
+      "number": 38,
+      "category": "",
+      "title": "南史卷三十八·柳仲禮",
+      "paragraph_id": "c-nanshi-038-liuzhongli-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "臨城公大連不協景嘗登朱雀樓與之語遺以金環是後開營不戰衆軍日固請皆悉拒焉南安侯駿謂曰城急如此都督不復處分如脱不守何靣以見天下義士仲禮無以應之",
+      "paragraph_ids": [
+        "c-nanshi-038-liuzhongli-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-038-liuzhongli-complete:p004:m0071"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-038-liuzhongli-complete:p004:m0071": "c-nanshi-038-liuzhongli-complete:p004"
+      },
+      "mention_id": "c-nanshi-038-liuzhongli-complete:p004:m0071",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-038-liuzhongli-complete:p004:m0071",
+          "mention_ids": [
+            "c-nanshi-038-liuzhongli-complete:p004:m0071"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "chapter_id": "c-nanshi-038-liuzhongli-complete",
+      "source_id": "s-nanshi-038-liuzhongli-complete-ws754400",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -138,6 +174,33 @@
         "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
         "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-038-liuzhongli-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "source_id": "s-nanshi-038-liuzhongli-complete-ws754400",
+      "source": {
+        "title": "南史卷三十八·柳仲禮",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754400",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754400",
+        "revision_id": 754400,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十八·柳仲禮",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi038-liuyuanjing/external/nan038-siku-ws754400.wikitext",
+        "raw_file_sha256": "d94863db77d61326ea11d92a115979d1c792a872056cf52914b078ec931ff01e",
+        "transcription_layout": "nanshi038_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi038-liujin/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -146,6 +209,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-038-liuzhongli-complete:textual_variant4-71",
+      "kind": "textual_variant",
+      "person_id": "vjl_gb5_j7e",
+      "source_quote": "南安侯駿謂曰",
+      "reading": "四庫、殿及通行南史稱南安侯，向仲禮語；通鑑安南侯駿向邵陵王綸語。",
+      "note": "四庫、殿及通行南史稱南安侯，向仲禮語；通鑑安南侯駿向邵陵王綸語。",
+      "paragraph_id": "c-nanshi-038-liuzhongli-complete:p004",
+      "start_codepoint": 71,
+      "end_codepoint": 77,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-038-liuzhongli-complete",
+      "source_id": "s-nanshi-038-liuzhongli-complete-ws754400"
+    }
+  ],
   "person_ids": [
     "vjl_gb5_j7e"
   ],

@@ -498,6 +498,41 @@
       "work_title": "南史"
     },
     {
+      "number": 36,
+      "category": "",
+      "title": "南史卷三十六·江智深",
+      "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "尚書吏部郎上每酣宴輒詆羣臣并使自相嘲訐以為歡笑智深素方退漸不㑹㫖上嘗使王僧朗戲其子景文智深正色曰恐不宜有此戲上怒曰江僧安癡人癡人自相惜智深伏席流涕由是恩寵大衰",
+      "paragraph_ids": [
+        "c-nanshi-036-jiangzhishen-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-036-jiangzhishen-complete:p006:m0040"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-036-jiangzhishen-complete:p006:m0040": "c-nanshi-036-jiangzhishen-complete:p006"
+      },
+      "mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0040",
+          "mention_ids": [
+            "c-nanshi-036-jiangzhishen-complete:p006:m0040"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+      "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+      "work_title": "南史"
+    },
+    {
       "number": 41,
       "category": "",
       "title": "明恭王皇后",
@@ -1081,6 +1116,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+      "source": {
+        "title": "南史卷三十六·江智深",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "revision_id": 754398,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十六·江智深",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi036-yangxin/external/nan036-siku-ws754398.wikitext",
+        "raw_file_sha256": "f7273025f441999da3be40f48a6f4f9a59bb29e863d06277e5059043e9183bc1",
+        "transcription_layout": "nanshi036_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi036-jiangzhishen/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-060-yinjun-yuansu-family",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-060",
@@ -1326,6 +1388,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan036jiangzhishen-father-of-wangjingwen",
+      "subject_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "王僧朗戲其子景文"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+          "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p006",
+          "quote": "遷驍騎將軍尚書吏部郎上每酣宴輒詆羣臣并使自相嘲訐以為歡笑智深素方退漸不㑹㫖上嘗使王僧朗戲其子景文智深正色曰恐不宜有此戲上怒曰江僧安癡人癡人自相惜智深伏席流涕由是恩寵大衰",
+          "subject_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0046",
+          "object_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景文即王彧，宋書本傳、建康實錄可互讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-qi049-wangdaughter-senglang",
@@ -1690,6 +1778,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan036jiangzhishen-father-of-wangjingwen",
+      "subject_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "王僧朗戲其子景文"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+          "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p006",
+          "quote": "遷驍騎將軍尚書吏部郎上每酣宴輒詆羣臣并使自相嘲訐以為歡笑智深素方退漸不㑹㫖上嘗使王僧朗戲其子景文智深正色曰恐不宜有此戲上怒曰江僧安癡人癡人自相惜智深伏席流涕由是恩寵大衰",
+          "subject_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0046",
+          "object_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景文即王彧，宋書本傳、建康實錄可互讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-qi049-wangdaughter-senglang",

@@ -6,11 +6,47 @@
   "identity_note": "《宋書》卷八十六劉勔傳明記祖懷義、始興太守。",
   "review": "ai_provisional",
   "names": [
-    "懷義"
+    "懷義",
+    "懐義"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉勔",
+      "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+      "paragraph_ids": [
+        "c-nanshi-039-liumian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liumian-complete:p001:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liumian-complete:p001:m0013": "c-nanshi-039-liumian-complete:p001"
+      },
+      "mention_id": "c-nanshi-039-liumian-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liumian-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-039-liumian-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liumian-complete",
+      "source_id": "s-nanshi-039-liumian-complete-ws613724",
+      "work_title": "南史"
+    },
     {
       "number": 86,
       "category": "",
@@ -50,6 +86,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-039-liumian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liumian-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉勔",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉勔",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liumian/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-086-liumian",
       "work_id": "w-songshu",
       "book_id": "b-songshu-086",
@@ -79,6 +142,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan039liumian-kin-懐義",
+      "subject_person_id": "e2r_5iw_ui0_A",
+      "object_person_id": "77k_fav_cfn",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖懐義"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liumian-complete",
+          "source_id": "s-nanshi-039-liumian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+          "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+          "subject_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖劉懷義，宋書明任始興太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-songshu-086-liumian-grandfather",
       "subject_person_id": "e2r_5iw_ui0_A",
@@ -117,6 +206,32 @@
     "77k_fav_cfn"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan039liumian-kin-懐義",
+      "subject_person_id": "e2r_5iw_ui0_A",
+      "object_person_id": "77k_fav_cfn",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖懐義"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liumian-complete",
+          "source_id": "s-nanshi-039-liumian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+          "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+          "subject_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖劉懷義，宋書明任始興太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-songshu-086-liumian-grandfather",
       "subject_person_id": "e2r_5iw_ui0_A",

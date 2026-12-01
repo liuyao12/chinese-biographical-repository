@@ -6,11 +6,85 @@
   "identity_note": "據此人本傳或親屬原句及早期對證沿用。",
   "review": "ai_provisional",
   "names": [
-    "劉遵"
+    "劉遵",
+    "遵",
+    "孝陵"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉遵",
+      "paragraph_id": "c-nanshi-039-liuzun-complete:p001",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "覽弟遵",
+      "paragraph_ids": [
+        "c-nanshi-039-liuzun-complete:p001",
+        "c-nanshi-039-liuzun-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liuzun-complete:p001:m0002",
+        "c-nanshi-039-liuzun-complete:p002:m0000",
+        "c-nanshi-039-liuzun-complete:p002:m0002",
+        "c-nanshi-039-liuzun-complete:p002:m0041",
+        "c-nanshi-039-liuzun-complete:p002:m0070"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liuzun-complete:p001:m0002": "c-nanshi-039-liuzun-complete:p001",
+        "c-nanshi-039-liuzun-complete:p002:m0000": "c-nanshi-039-liuzun-complete:p002",
+        "c-nanshi-039-liuzun-complete:p002:m0002": "c-nanshi-039-liuzun-complete:p002",
+        "c-nanshi-039-liuzun-complete:p002:m0041": "c-nanshi-039-liuzun-complete:p002",
+        "c-nanshi-039-liuzun-complete:p002:m0070": "c-nanshi-039-liuzun-complete:p002"
+      },
+      "mention_id": "c-nanshi-039-liuzun-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liuzun-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-039-liuzun-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuzun-complete:p002:m0000",
+          "mention_ids": [
+            "c-nanshi-039-liuzun-complete:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuzun-complete:p002:m0002",
+          "mention_ids": [
+            "c-nanshi-039-liuzun-complete:p002:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuzun-complete:p002:m0041",
+          "mention_ids": [
+            "c-nanshi-039-liuzun-complete:p002:m0041"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuzun-complete:p002:m0070",
+          "mention_ids": [
+            "c-nanshi-039-liuzun-complete:p002:m0070"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724",
+      "work_title": "南史"
+    },
     {
       "number": 49,
       "category": "",
@@ -104,14 +178,127 @@
           "extraction_note": "僅去不轉換標記的界符。"
         }
       }
+    },
+    {
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉遵",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉遵",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liuzunbao/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan039liuzunbao-kin-遵-覽",
+      "subject_person_id": "q3c_ti3_epq",
+      "object_person_id": "2y3_lej_ng1",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "覽弟遵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuzun-complete",
+          "source_id": "s-nanshi-039-liuzun-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuzun-complete:p001",
+          "quote": "覽弟遵",
+          "subject_person_mention_id": "c-nanshi-039-liuzun-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-039-liuzun-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承覽傳末，梁書有孺二弟覽、遵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "2y3_lej_ng1": "劉覽（字孝智，劉孺弟）",
     "q3c_ti3_epq": "劉遵（字孝陵）"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-039-liuzun-complete:identity2-0",
+      "kind": "identity",
+      "person_id": "q3c_ti3_epq",
+      "source_quote": "遵字孝陵",
+      "reading": "梁書同。",
+      "note": "梁書同。",
+      "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-039-liuzun-complete:chronology2-30",
+      "kind": "chronology",
+      "person_id": "q3c_ti3_epq",
+      "source_quote": "王立為皇太子仍除中庶子",
+      "reading": "梁書繫晉安王綱為太子於中大通二年。",
+      "note": "梁書繫晉安王綱為太子於中大通二年。",
+      "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+      "start_codepoint": 30,
+      "end_codepoint": 41,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-039-liuzun-complete:textual_variant2-45",
+      "kind": "textual_variant",
+      "person_id": "q3c_ti3_epq",
+      "source_quote": "及在東官以舊恩偏䝉寵遇",
+      "reading": "四庫東官，殿本與通行南史、梁書東宮。",
+      "note": "四庫東官，殿本與通行南史、梁書東宮。",
+      "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+      "start_codepoint": 45,
+      "end_codepoint": 56,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-039-liuzun-complete:chronology2-60",
+      "kind": "chronology",
+      "person_id": "q3c_ti3_epq",
+      "source_quote": "卒官皇太子深悼惜之",
+      "reading": "梁書繫大同元年，未載月日。",
+      "note": "梁書繫大同元年，未載月日。",
+      "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+      "start_codepoint": 60,
+      "end_codepoint": 69,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuzun-complete",
+      "source_id": "s-nanshi-039-liuzun-complete-ws613724"
+    }
+  ],
   "person_references": [
     {
       "start": 127,
@@ -132,9 +319,66 @@
   "person_ids": [
     "q3c_ti3_epq"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan039liuzunbao-kin-遵-覽",
+      "subject_person_id": "q3c_ti3_epq",
+      "object_person_id": "2y3_lej_ng1",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "覽弟遵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuzun-complete",
+          "source_id": "s-nanshi-039-liuzun-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuzun-complete:p001",
+          "quote": "覽弟遵",
+          "subject_person_mention_id": "c-nanshi-039-liuzun-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-039-liuzun-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承覽傳末，梁書有孺二弟覽、遵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan039liuzunbao-liuzun-death",
+      "person_id": "q3c_ti3_epq",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+        "start": 60,
+        "end": 61,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuzun-complete",
+          "source_id": "s-nanshi-039-liuzun-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuzun-complete:p002",
+          "quote": "遵字孝陵少清雅有學行工屬文為晉安王綱宣恵雲麾二府記室甚見賓禮王立為皇太子仍除中庶子遵自隨藩及在東官以舊恩偏䝉寵遇時輩莫及卒官皇太子深悼惜之與遵從兄陽羡令孝儀令曰",
+          "person_mention_id": "c-nanshi-039-liuzun-complete:p002:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

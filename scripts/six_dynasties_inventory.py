@@ -143,6 +143,59 @@ def source_paragraphs(lines, layout=None):
         )
     if layout == 'wikisource_mixed_indented_prose':
         return [received_text(line.removeprefix(':').removeprefix('　　')) for line in lines]
+    if layout == 'nanshi040_siku':
+        return [
+            received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|2596}}', '𦙍')
+                          .replace('{{SKchar|2784}}', '坳'))
+            for line in lines
+        ]
+    if layout == 'nanshi039_siku':
+        return [
+            received_text(line.replace('{{SKchar|1000}}', '𡚁').replace('{{SKchar|1215}}', '珊')
+                          .replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|2593}}', '𤣥')
+                          .replace('{{SKchar|2596}}', '𦙍').replace('{{SKchar|2917}}', '𢃄')
+                          .replace('{{SKchar|3156}}', '𣡡').replace('{{SKchar|3814}}', '𨼆'))
+            for line in lines
+        ]
+    if layout == 'nanshi038_siku':
+        return [
+            received_text(line.replace('{{SKchar|1357}}', '𤅢').replace('{{SKchar|2201}}', '𤓰')
+                          .replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|2596}}', '𦙍')
+                          .replace('{{SKchar|3105}}', '𣊻').replace('{{SKchar|3902}}', '圑')
+                          .replace('{{SKchar2|824}}', '簾'))
+            for line in lines
+        ]
+    if layout == 'nanshi037_siku':
+        return [
+            received_text(line.replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2026}}', '琵')
+                          .replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|2593}}', '𤣥').replace('{{?|⿰魚賞}}', '賞')
+                          .replace('cq=213', '').replace('{{SKchar|2707}}', '𠡠'))
+            for line in lines
+        ]
+    if layout == 'nanshi036_siku':
+        return [
+            received_text(line.replace('{{SKchar|1000}}', '𡚁').replace('{{SKchar|1357}}', '𤅢')
+                          .replace('{{SKchar|1452}}', '𨽻')
+                          .replace('{{SKchar|1593}}', '𦵏').replace('{{SKchar|2201}}', '𤓰')
+                          .replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|2593}}', '𤣥').replace('{{SKchar|2596}}', '𦙍'))
+            for line in lines
+        ]
+    if layout == 'nanshi035_siku':
+        return [
+            received_text(line.replace('{{SKchar|1593}}', '𦵏').replace('{{SKchar|2592}}', '𢎞')
+                          .replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|3755}}', '遽')
+                          .replace('{{SKchar|738}}', '𨻳').replace('{{SKchar|2593}}', '𤣥')
+                          .replace('{{SKchar|2596}}', '𦙍').replace('{{SKchar|2700}}', '劇')
+                          .replace('{{SKchar2|824}}', '簾').replace('{{SKchar|2684}}', '冢')
+                          .replace('{{SKchar|1298}}', '𣙜').replace('{{SKchar|1000}}', '𡚁')
+                          .replace('{{SKchar|2201}}', '𤓰'))
+            for line in lines
+        ]
     if layout == 'nanshi034_siku':
         return [
             received_text(line.replace('{{SKchar|1593}}', '𦵏').replace('{{SKchar|1000}}', '𡚁')

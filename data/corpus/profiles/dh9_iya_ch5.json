@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 36,
+      "category": "",
+      "title": "南史卷三十六·江湛",
+      "paragraph_id": "c-nanshi-036-jiangzhan-complete:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "五子恁恕憼愻法夀皆見殺",
+      "paragraph_ids": [
+        "c-nanshi-036-jiangzhan-complete:p009"
+      ],
+      "mention_ids": [
+        "c-nanshi-036-jiangzhan-complete:p009:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-036-jiangzhan-complete:p009:m0003": "c-nanshi-036-jiangzhan-complete:p009"
+      },
+      "mention_id": "c-nanshi-036-jiangzhan-complete:p009:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-036-jiangzhan-complete:p009:m0003",
+          "mention_ids": [
+            "c-nanshi-036-jiangzhan-complete:p009:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "chapter_id": "c-nanshi-036-jiangzhan-complete",
+      "source_id": "s-nanshi-036-jiangzhan-complete-ws754398",
+      "work_title": "南史"
+    },
+    {
       "number": 71,
       "category": "",
       "title": "宋書卷七十一·江湛",
@@ -49,6 +84,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-036-jiangzhan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "source_id": "s-nanshi-036-jiangzhan-complete-ws754398",
+      "source": {
+        "title": "南史卷三十六·江湛",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "revision_id": 754398,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十六·江湛",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi036-yangxin/external/nan036-siku-ws754398.wikitext",
+        "raw_file_sha256": "f7273025f441999da3be40f48a6f4f9a59bb29e863d06277e5059043e9183bc1",
+        "transcription_layout": "nanshi036_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi036-jiangzhan/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-071-jiangzhan-complete",
       "work_id": "w-songshu",
@@ -144,6 +206,35 @@
   ],
   "age_assertions": [],
   "life_events": [
+    {
+      "id": "le-nan036jiangzhan-jiang-child-death-dh9_iya_ch5",
+      "person_id": "dh9_iya_ch5",
+      "event_type": "death",
+      "source_term": "見殺",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-036-jiangzhan-complete:p009",
+        "start": 9,
+        "end": 11,
+        "surface": "見殺"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangzhan-complete",
+          "source_id": "s-nanshi-036-jiangzhan-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangzhan-complete:p009",
+          "quote": "五子恁恕憼愻法夀皆見殺",
+          "person_mention_id": "c-nanshi-036-jiangzhan-complete:p009:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "le-song071-shu-death",
       "person_id": "dh9_iya_ch5",

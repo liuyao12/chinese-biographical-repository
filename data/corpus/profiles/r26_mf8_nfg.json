@@ -12,6 +12,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 37,
+      "category": "",
+      "title": "南史卷三十七·沈昭光",
+      "paragraph_id": "c-nanshi-037-shenzhaoguang-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "昭略弟昭光聞收兵至家人勸逃去昭光不忍捨母入執母手悲泣遂見殺",
+      "paragraph_ids": [
+        "c-nanshi-037-shenzhaoguang-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-037-shenzhaoguang-complete:p001:m0019",
+        "c-nanshi-037-shenzhaoguang-complete:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-037-shenzhaoguang-complete:p001:m0019": "c-nanshi-037-shenzhaoguang-complete:p001",
+        "c-nanshi-037-shenzhaoguang-complete:p001:m0022": "c-nanshi-037-shenzhaoguang-complete:p001"
+      },
+      "mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0019",
+          "mention_ids": [
+            "c-nanshi-037-shenzhaoguang-complete:p001:m0019"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0022",
+          "mention_ids": [
+            "c-nanshi-037-shenzhaoguang-complete:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "chapter_id": "c-nanshi-037-shenzhaoguang-complete",
+      "source_id": "s-nanshi-037-shenzhaoguang-complete-ws2357838",
+      "work_title": "南史"
+    },
+    {
       "number": 44,
       "category": "",
       "title": "南齊書卷四十四·沈文季、唐宇之、蕭崇之、陳天福、沈昭略及昭光",
@@ -74,6 +118,33 @@
           "source-evidence/nanqi044-roll/shen-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-037-shenzhaoguang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "source_id": "s-nanshi-037-shenzhaoguang-complete-ws2357838",
+      "source": {
+        "title": "南史卷三十七·沈昭光",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "revision_id": 2357838,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十七·沈昭光",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi037-shenqingzhi/external/nan037-siku-ws2357838.wikitext",
+        "raw_file_sha256": "e21f8b7f3f4472599d512a52d1b8ac9058d9bf9bad5080cd9f174fda42c02d90",
+        "transcription_layout": "nanshi037_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi037-shensons/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -100,6 +171,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原句只明昭光所護之母。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan037shensons-kin-昭光-母",
+      "subject_person_id": "exe_6mm_87x",
+      "object_person_id": "r26_mf8_nfg",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "昭光不忍捨母"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-shenzhaoguang-complete",
+          "source_id": "s-nanshi-037-shenzhaoguang-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-shenzhaoguang-complete:p001",
+          "quote": "昭略弟昭光聞收兵至家人勸逃去昭光不忍捨母入執母手悲泣遂見殺",
+          "subject_person_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母名不詳。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -138,6 +235,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原句只明昭光所護之母。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan037shensons-kin-昭光-母",
+      "subject_person_id": "exe_6mm_87x",
+      "object_person_id": "r26_mf8_nfg",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "昭光不忍捨母"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-shenzhaoguang-complete",
+          "source_id": "s-nanshi-037-shenzhaoguang-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-shenzhaoguang-complete:p001",
+          "quote": "昭略弟昭光聞收兵至家人勸逃去昭光不忍捨母入執母手悲泣遂見殺",
+          "subject_person_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-037-shenzhaoguang-complete:p001:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母名不詳。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

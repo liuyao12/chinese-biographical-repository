@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "jnf_nsv_1zb",
+  "canonical_person_id": "jnf_nsv_1zb",
+  "label": "劉敬文（劉湛黨，父成）",
+  "identity_note": "劉敬文（劉湛黨，父成），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "劉敬文",
+    "敬文"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 35,
+      "category": "",
+      "title": "南史卷三十五·劉敬文",
+      "paragraph_id": "c-nanshi-035-liujingwen-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "湛黨劉敬文父成未悟其機詣景仁求郡",
+      "paragraph_ids": [
+        "c-nanshi-035-liujingwen-complete:p001",
+        "c-nanshi-035-liujingwen-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-035-liujingwen-complete:p001:m0002",
+        "c-nanshi-035-liujingwen-complete:p002:m0000",
+        "c-nanshi-035-liujingwen-complete:p002:m0017",
+        "c-nanshi-035-liujingwen-complete:p002:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-035-liujingwen-complete:p001:m0002": "c-nanshi-035-liujingwen-complete:p001",
+        "c-nanshi-035-liujingwen-complete:p002:m0000": "c-nanshi-035-liujingwen-complete:p002",
+        "c-nanshi-035-liujingwen-complete:p002:m0017": "c-nanshi-035-liujingwen-complete:p002",
+        "c-nanshi-035-liujingwen-complete:p002:m0033": "c-nanshi-035-liujingwen-complete:p002"
+      },
+      "mention_id": "c-nanshi-035-liujingwen-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-035-liujingwen-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-035-liujingwen-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-035-liujingwen-complete:p002:m0000",
+          "mention_ids": [
+            "c-nanshi-035-liujingwen-complete:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-035-liujingwen-complete:p002:m0017",
+          "mention_ids": [
+            "c-nanshi-035-liujingwen-complete:p002:m0017"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-035-liujingwen-complete:p002:m0033",
+          "mention_ids": [
+            "c-nanshi-035-liujingwen-complete:p002:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "chapter_id": "c-nanshi-035-liujingwen-complete",
+      "source_id": "s-nanshi-035-liujingwen-complete-ws754397",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-035-liujingwen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "source_id": "s-nanshi-035-liujingwen-complete-ws754397",
+      "source": {
+        "title": "南史卷三十五·劉敬文",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "revision_id": 754397,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十五·劉敬文",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi035-liuzhan/external/nan035-siku-ws754397.wikitext",
+        "raw_file_sha256": "2e2727f2b758a9721a82deadb57d3f74cc1389b74d41b81197132fda2c2321f1",
+        "transcription_layout": "nanshi035_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi035-liuzhan/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan035liuzhan-kin-敬文-father",
+      "subject_person_id": "jnf_nsv_1zb",
+      "object_person_id": "7he_jj6_64u",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "劉敬文父成"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-liujingwen-complete",
+          "source_id": "s-nanshi-035-liujingwen-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-liujingwen-complete:p001",
+          "quote": "湛黨劉敬文父成未悟其機詣景仁求郡",
+          "subject_person_mention_id": "c-nanshi-035-liujingwen-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-liujingwen-complete:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "求郡為父成，往謝劉湛為其子敬文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "7he_jj6_64u": "劉成（劉敬文父，詣殷景仁求郡）",
+    "jnf_nsv_1zb": "劉敬文（劉湛黨，父成）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-035-liujingwen-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "jnf_nsv_1zb",
+      "source_quote": "敬文遽謝湛曰",
+      "reading": "遽依殿本及宋書，四庫模板字形另存。",
+      "note": "遽依殿本及宋書，四庫模板字形另存。",
+      "paragraph_id": "c-nanshi-035-liujingwen-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-035-liujingwen-complete",
+      "source_id": "s-nanshi-035-liujingwen-complete-ws754397"
+    }
+  ],
+  "person_ids": [
+    "jnf_nsv_1zb"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan035liuzhan-kin-敬文-father",
+      "subject_person_id": "jnf_nsv_1zb",
+      "object_person_id": "7he_jj6_64u",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "劉敬文父成"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-liujingwen-complete",
+          "source_id": "s-nanshi-035-liujingwen-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-liujingwen-complete:p001",
+          "quote": "湛黨劉敬文父成未悟其機詣景仁求郡",
+          "subject_person_mention_id": "c-nanshi-035-liujingwen-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-liujingwen-complete:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "求郡為父成，往謝劉湛為其子敬文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

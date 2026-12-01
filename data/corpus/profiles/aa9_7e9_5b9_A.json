@@ -8,7 +8,8 @@
   "names": [
     "子",
     "軌",
-    "魯軌"
+    "魯軌",
+    "象齒"
   ],
   "titles": [],
   "addresses": [],
@@ -145,6 +146,89 @@
       "chapter_id": "c-weishu-weishou-038-wanghuilong",
       "source_id": "s-weishu-weishou-038-wanghuilong",
       "work_title": "魏書（魏收）"
+    },
+    {
+      "number": 40,
+      "category": "",
+      "title": "南史卷四十·魯軌",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p001",
+      "count": 6,
+      "raw_count": 6,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "父軌一名象齒便弓馬膂力絶人為竟陵太守隨父入姚氏",
+      "paragraph_ids": [
+        "c-nanshi-040-lugui-complete:p001",
+        "c-nanshi-040-lugui-complete:p002",
+        "c-nanshi-040-lugui-complete:p003",
+        "c-nanshi-040-lugui-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-040-lugui-complete:p001:m0001",
+        "c-nanshi-040-lugui-complete:p001:m0004",
+        "c-nanshi-040-lugui-complete:p002:m0006",
+        "c-nanshi-040-lugui-complete:p002:m0014",
+        "c-nanshi-040-lugui-complete:p003:m0005",
+        "c-nanshi-040-lugui-complete:p005:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-040-lugui-complete:p001:m0001": "c-nanshi-040-lugui-complete:p001",
+        "c-nanshi-040-lugui-complete:p001:m0004": "c-nanshi-040-lugui-complete:p001",
+        "c-nanshi-040-lugui-complete:p002:m0006": "c-nanshi-040-lugui-complete:p002",
+        "c-nanshi-040-lugui-complete:p002:m0014": "c-nanshi-040-lugui-complete:p002",
+        "c-nanshi-040-lugui-complete:p003:m0005": "c-nanshi-040-lugui-complete:p003",
+        "c-nanshi-040-lugui-complete:p005:m0001": "c-nanshi-040-lugui-complete:p005"
+      },
+      "mention_id": "c-nanshi-040-lugui-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p001:m0004",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p001:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p002:m0006",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p002:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p002:m0014",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p002:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p003:m0005",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p003:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-lugui-complete:p005:m0001",
+          "mention_ids": [
+            "c-nanshi-040-lugui-complete:p005:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401",
+      "work_title": "南史"
     },
     {
       "number": 49,
@@ -314,6 +398,33 @@
         "raw_file_sha256": "557274fb21e7041782d93622e5fc32d67cf56ed38d6f5a3994e238b60b9638d6",
         "collation_witnesses": [
           "source-evidence/jin037-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401",
+      "source": {
+        "title": "南史卷四十·魯軌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "revision_id": 754401,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十·魯軌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi040-luzongzhigui/external/nan040-siku-ws754401.wikitext",
+        "raw_file_sha256": "c52e9d8eb351fe1e2c201996d1f63679032e10a72e5777981b53f54586387cd8",
+        "transcription_layout": "nanshi040_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi040-luzongzhigui/volume-reading.json"
         ]
       }
     },
@@ -537,6 +648,106 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-040-lugui-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "父軌一名象齒",
+      "reading": "一名象齒，宋書亦載。",
+      "note": "一名象齒，宋書亦載。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:chronology1-13",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "為竟陵太守隨父入姚氏",
+      "reading": "即與司馬休之、宗之奔秦之事。魏書記軌初稱竟陵太守，入魏稱竟陵內史。",
+      "note": "即與司馬休之、宗之奔秦之事。魏書記軌初稱竟陵太守，入魏稱竟陵內史。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "及武帝定長安軌休之北奔魏",
+      "reading": "魏書太宗紀泰常二年秋，八月姚泓敗、九月癸酉來降。",
+      "note": "魏書太宗紀泰常二年秋，八月姚泓敗、九月癸酉來降。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:source_review2-12",
+      "kind": "source_review",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "魏以軌為荆州刺史襄陽公鎮長社",
+      "reading": "宋書並有寧南將軍。由北奔魏後任，與文帝後議的司州刺史分開。",
+      "note": "宋書並有寧南將軍。由北奔魏後任，與文帝後議的司州刺史分開。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p002",
+      "start_codepoint": 12,
+      "end_codepoint": 26,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:source_review3-19",
+      "kind": "source_review",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "以殺劉康祖徐湛之父不敢歸",
+      "reading": "父字承兩人。通鑑有魯軌在同年所殺劉虔之、與之戰而死徐逵之，分證劉康祖、徐湛之父。",
+      "note": "父字承兩人。通鑑有魯軌在同年所殺劉虔之、與之戰而死徐逵之，分證劉康祖、徐湛之父。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p003",
+      "start_codepoint": 19,
+      "end_codepoint": 31,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:source_review4-0",
+      "kind": "source_review",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "文帝累遣招納許以為司州刺史",
+      "reading": "許以為是招納時的允諾，正文另載其子後授司州。",
+      "note": "許以為是招納時的允諾，正文另載其子後授司州。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-lugui-complete:chronology5-0",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9_A",
+      "source_quote": "及軌死",
+      "reading": "南史接爽代官；宋書明繫元嘉二十六年。",
+      "note": "南史接爽代官；宋書明繫元嘉二十六年。",
+      "paragraph_id": "c-nanshi-040-lugui-complete:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 3,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-lugui-complete",
+      "source_id": "s-nanshi-040-lugui-complete-ws754401"
+    }
+  ],
   "person_ids": [
     "aa9_7e9_5b9_A"
   ],
@@ -636,7 +847,37 @@
     "human_reviewed": false
   },
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan040luzongzhigui-lugui-death",
+      "person_id": "aa9_7e9_5b9_A",
+      "event_type": "death",
+      "source_term": "死",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-040-lugui-complete:p005",
+        "start": 2,
+        "end": 3,
+        "surface": "死"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-040",
+          "chapter_id": "c-nanshi-040-lugui-complete",
+          "source_id": "s-nanshi-040-lugui-complete-ws754401",
+          "paragraph_id": "c-nanshi-040-lugui-complete:p005",
+          "quote": "及軌死",
+          "person_mention_id": "c-nanshi-040-lugui-complete:p005:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

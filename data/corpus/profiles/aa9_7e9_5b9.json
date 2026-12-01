@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "魯宗之",
-    "宗之"
+    "宗之",
+    "彦仁"
   ],
   "titles": [
     {
@@ -193,6 +194,60 @@
       "chapter_id": "c-weishu-weishou-038-wanghuilong",
       "source_id": "s-weishu-weishou-038-wanghuilong",
       "work_title": "魏書（魏收）"
+    },
+    {
+      "number": 40,
+      "category": "",
+      "title": "南史卷四十·魯宗之",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "祖宗之字彦仁仕晉官至南陽太守",
+      "paragraph_ids": [
+        "c-nanshi-040-luzongzhi-complete:p001",
+        "c-nanshi-040-luzongzhi-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-040-luzongzhi-complete:p001:m0001",
+        "c-nanshi-040-luzongzhi-complete:p001:m0004",
+        "c-nanshi-040-luzongzhi-complete:p003:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-040-luzongzhi-complete:p001:m0001": "c-nanshi-040-luzongzhi-complete:p001",
+        "c-nanshi-040-luzongzhi-complete:p001:m0004": "c-nanshi-040-luzongzhi-complete:p001",
+        "c-nanshi-040-luzongzhi-complete:p003:m0007": "c-nanshi-040-luzongzhi-complete:p003"
+      },
+      "mention_id": "c-nanshi-040-luzongzhi-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-040-luzongzhi-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-040-luzongzhi-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-luzongzhi-complete:p001:m0004",
+          "mention_ids": [
+            "c-nanshi-040-luzongzhi-complete:p001:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-040-luzongzhi-complete:p003:m0007",
+          "mention_ids": [
+            "c-nanshi-040-luzongzhi-complete:p003:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401",
+      "work_title": "南史"
     },
     {
       "number": 48,
@@ -742,6 +797,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401",
+      "source": {
+        "title": "南史卷四十·魯宗之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "revision_id": 754401,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十·魯宗之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi040-luzongzhigui/external/nan040-siku-ws754401.wikitext",
+        "raw_file_sha256": "c52e9d8eb351fe1e2c201996d1f63679032e10a72e5777981b53f54586387cd8",
+        "transcription_layout": "nanshi040_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi040-luzongzhigui/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-048-zhuchaoshi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-048",
@@ -946,6 +1028,78 @@
       "source_id": "s-weishu-weishou-038-wanghuilong"
     }
   ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-040-luzongzhi-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "aa9_7e9_5b9",
+      "source_quote": "祖宗之字彦仁",
+      "reading": "字彦仁，宋書同作彥仁。",
+      "note": "字彦仁，宋書同作彥仁。",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-luzongzhi-complete:textual_variant1-6",
+      "kind": "textual_variant",
+      "person_id": "aa9_7e9_5b9",
+      "source_quote": "仕晉官至南陽太守",
+      "reading": "四庫、武英殿及通行南史均南陽，晉書劉毅傳亦南陽。宋書在同處作南郡。",
+      "note": "四庫、武英殿及通行南史均南陽，晉書劉毅傳亦南陽。宋書在同處作南郡。",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-luzongzhi-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9",
+      "source_quote": "義熙元年起義以功為雍州刺史",
+      "reading": "宋書同年且見破桓蔚、封霄城縣侯，晉書紀事互證。",
+      "note": "宋書同年且見破桓蔚、封霄城縣侯，晉書紀事互證。",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-luzongzhi-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9",
+      "source_quote": "宋武帝討劉毅與宗之因㑹江陵封南陽郡公",
+      "reading": "宋武帝為追稱。宋書並進鎮北將軍，食邑二千五百戶。",
+      "note": "宋武帝為追稱。宋書並進鎮北將軍，食邑二千五百戶。",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401"
+    },
+    {
+      "id": "c-nanshi-040-luzongzhi-complete:chronology3-34",
+      "kind": "chronology",
+      "person_id": "aa9_7e9_5b9",
+      "source_quote": "㑹司馬休之見討猜懼因與休之北奔盡室入姚氏頃之病卒",
+      "reading": "通鑑繫與休之奔秦於義熙十一年，卒事在翌年正月次。南史只記事先後。",
+      "note": "通鑑繫與休之奔秦於義熙十一年，卒事在翌年正月次。南史只記事先後。",
+      "paragraph_id": "c-nanshi-040-luzongzhi-complete:p003",
+      "start_codepoint": 34,
+      "end_codepoint": 58,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-luzongzhi-complete",
+      "source_id": "s-nanshi-040-luzongzhi-complete-ws754401"
+    }
+  ],
   "person_ids": [
     "aa9_7e9_5b9"
   ],
@@ -1019,7 +1173,37 @@
     "human_reviewed": false
   },
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan040luzongzhigui-luzongzhi-death",
+      "person_id": "aa9_7e9_5b9",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-040-luzongzhi-complete:p003",
+        "start": 57,
+        "end": 58,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-040",
+          "chapter_id": "c-nanshi-040-luzongzhi-complete",
+          "source_id": "s-nanshi-040-luzongzhi-complete-ws754401",
+          "paragraph_id": "c-nanshi-040-luzongzhi-complete:p003",
+          "quote": "宋武帝討劉毅與宗之因㑹江陵封南陽郡公自以非武帝舊隷屢建大功有自疑之志㑹司馬休之見討猜懼因與休之北奔盡室入姚氏頃之病卒",
+          "person_mention_id": "c-nanshi-040-luzongzhi-complete:p003:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

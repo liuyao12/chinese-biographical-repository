@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 35,
+      "category": "",
+      "title": "南史卷三十五·顧覬之",
+      "paragraph_id": "c-nanshi-035-gujizhi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　顧覬之字偉仁呉郡呉人也高祖謙字公讓晉平原内史陸機姊夫祖崇大司農父黃老司徒左西曹掾",
+      "paragraph_ids": [
+        "c-nanshi-035-gujizhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-035-gujizhi-complete:p001:m0034"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-035-gujizhi-complete:p001:m0034": "c-nanshi-035-gujizhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-035-gujizhi-complete:p001:m0034",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-035-gujizhi-complete:p001:m0034",
+          "mention_ids": [
+            "c-nanshi-035-gujizhi-complete:p001:m0034"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "chapter_id": "c-nanshi-035-gujizhi-complete",
+      "source_id": "s-nanshi-035-gujizhi-complete-ws754397",
+      "work_title": "南史"
+    },
+    {
       "number": 81,
       "category": "",
       "title": "顧覬之家世及治理山陰",
@@ -50,6 +85,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-035-gujizhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "source_id": "s-nanshi-035-gujizhi-complete-ws754397",
+      "source": {
+        "title": "南史卷三十五·顧覬之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "revision_id": 754397,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十五·顧覬之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi035-liuzhan/external/nan035-siku-ws754397.wikitext",
+        "raw_file_sha256": "2e2727f2b758a9721a82deadb57d3f74cc1389b74d41b81197132fda2c2321f1",
+        "transcription_layout": "nanshi035_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi035-gujizhi/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-081-gujizhi-shanyin-ancestry",
       "work_id": "w-songshu",
       "book_id": "b-songshu-081",
@@ -74,6 +136,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan035gujizhi-kin-覬之-黃老",
+      "subject_person_id": "i9w_mm6_m7t_*AAA",
+      "object_person_id": "i9w_mm6_m7t_*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父黃老司徒左西曹掾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-gujizhi-complete",
+          "source_id": "s-nanshi-035-gujizhi-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-gujizhi-complete:p001",
+          "quote": "　　顧覬之字偉仁呉郡呉人也高祖謙字公讓晉平原内史陸機姊夫祖崇大司農父黃老司徒左西曹掾",
+          "subject_person_mention_id": "c-nanshi-035-gujizhi-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-gujizhi-complete:p001:m0034"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "黃老為父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song092-gujizhi-father",
       "subject_person_id": "i9w_mm6_m7t_*AAA",
@@ -148,6 +236,32 @@
     "i9w_mm6_m7t_*AA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan035gujizhi-kin-覬之-黃老",
+      "subject_person_id": "i9w_mm6_m7t_*AAA",
+      "object_person_id": "i9w_mm6_m7t_*AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父黃老司徒左西曹掾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-gujizhi-complete",
+          "source_id": "s-nanshi-035-gujizhi-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-gujizhi-complete:p001",
+          "quote": "　　顧覬之字偉仁呉郡呉人也高祖謙字公讓晉平原内史陸機姊夫祖崇大司農父黃老司徒左西曹掾",
+          "subject_person_mention_id": "c-nanshi-035-gujizhi-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-gujizhi-complete:p001:m0034"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "黃老為父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song092-gujizhi-father",
       "subject_person_id": "i9w_mm6_m7t_*AAA",

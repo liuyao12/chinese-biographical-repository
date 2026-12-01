@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉勔",
+      "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+      "paragraph_ids": [
+        "c-nanshi-039-liumian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liumian-complete:p001:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liumian-complete:p001:m0016": "c-nanshi-039-liumian-complete:p001"
+      },
+      "mention_id": "c-nanshi-039-liumian-complete:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liumian-complete:p001:m0016",
+          "mention_ids": [
+            "c-nanshi-039-liumian-complete:p001:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liumian-complete",
+      "source_id": "s-nanshi-039-liumian-complete-ws613724",
+      "work_title": "南史"
+    },
+    {
       "number": 86,
       "category": "",
       "title": "劉勔傳（傳首）",
@@ -50,6 +85,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-039-liumian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liumian-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉勔",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉勔",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liumian/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-086-liumian",
       "work_id": "w-songshu",
       "book_id": "b-songshu-086",
@@ -79,6 +141,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan039liumian-kin-穎之",
+      "subject_person_id": "e2r_5iw_ui0_A",
+      "object_person_id": "e2r_5iw_ui0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父穎之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liumian-complete",
+          "source_id": "s-nanshi-039-liumian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+          "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+          "subject_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父劉穎之，宋書明任汝南、新蔡二郡太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-songshu-086-liumian-father",
       "subject_person_id": "e2r_5iw_ui0_A",
@@ -117,6 +205,32 @@
     "e2r_5iw_ui0"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan039liumian-kin-穎之",
+      "subject_person_id": "e2r_5iw_ui0_A",
+      "object_person_id": "e2r_5iw_ui0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父穎之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liumian-complete",
+          "source_id": "s-nanshi-039-liumian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liumian-complete:p001",
+          "quote": "劉勔字伯猷彭城安上里人也祖懐義父穎之位並郡守",
+          "subject_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-039-liumian-complete:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父劉穎之，宋書明任汝南、新蔡二郡太守。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-songshu-086-liumian-father",
       "subject_person_id": "e2r_5iw_ui0_A",
