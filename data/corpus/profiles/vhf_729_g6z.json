@@ -2489,6 +2489,41 @@
       "work_title": "南史"
     },
     {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁粲及附傳",
+      "paragraph_id": "c-nanshi-026-yuancan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "哀之，名之曰湣孫。伯叔並當世榮顯，而湣孫饑寒不足。母琅邪王氏，太尉長史誕之女也。躬事績紡，以供朝夕。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuancan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuancan-complete:p001:m0061"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuancan-complete:p001:m0061": "c-nanshi-026-yuancan-complete:p001"
+      },
+      "mention_id": "c-nanshi-026-yuancan-complete:p001:m0061",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuancan-complete:p001:m0061",
+          "mention_ids": [
+            "c-nanshi-026-yuancan-complete:p001:m0061"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuancan-complete",
+      "source_id": "s-nanshi-026-yuancan-complete-ws1477359",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張邵",
@@ -3204,6 +3239,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-026-yuancan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuancan-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁粲及附傳",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁粲及附傳",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-can/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-046-zhangshao",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
@@ -3847,6 +3909,32 @@
       "model": null
     },
     {
+      "id": "a-nan026can-mother-dan",
+      "subject_person_id": "wc8_6bn_dd8",
+      "object_person_id": "vhf_729_g6z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太尉長史誕之女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuancan-complete",
+          "source_id": "s-nanshi-026-yuancan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuancan-complete:p001",
+          "quote": "粲字景倩，洵弟子也。父濯，揚州秀才，早卒。粲幼孤，祖哀之，名之曰湣孫。伯叔並當世榮顯，而湣孫饑寒不足。母琅邪王氏，太尉長史誕之女也。躬事績紡，以供朝夕。",
+          "subject_person_mention_id": "c-nanshi-026-yuancan-complete:p001:m0052",
+          "object_person_mention_id": "c-nanshi-026-yuancan-complete:p001:m0061"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太尉長史王誕女；太尉是府名，原官為長史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song052-wangdan-father",
       "subject_person_id": "vhf_729_g6z",
       "object_person_id": "7r6_k52_qji_ABAACA",
@@ -4098,6 +4186,7 @@
     "u9s_w6j_8mc_AEC": "桓修",
     "vhf_729_g6z": "王誕〔張邵早年府主〕",
     "vhf_729_g6z_A": "王詡（王誕子）",
+    "wc8_6bn_dd8": "琅邪王氏（袁粲母，王誕女）",
     "yny_37a_8rg": "王誕之母（未名）"
   },
   "dates": [],
@@ -5156,6 +5245,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan026can-mother-dan",
+      "subject_person_id": "wc8_6bn_dd8",
+      "object_person_id": "vhf_729_g6z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太尉長史誕之女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuancan-complete",
+          "source_id": "s-nanshi-026-yuancan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuancan-complete:p001",
+          "quote": "粲字景倩，洵弟子也。父濯，揚州秀才，早卒。粲幼孤，祖哀之，名之曰湣孫。伯叔並當世榮顯，而湣孫饑寒不足。母琅邪王氏，太尉長史誕之女也。躬事績紡，以供朝夕。",
+          "subject_person_mention_id": "c-nanshi-026-yuancan-complete:p001:m0052",
+          "object_person_mention_id": "c-nanshi-026-yuancan-complete:p001:m0061"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太尉長史王誕女；太尉是府名，原官為長史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-song052-wangdan-father",

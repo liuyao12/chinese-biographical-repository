@@ -12,6 +12,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 25,
+      "category": "",
+      "title": "南史卷二十五·到彥之",
+      "paragraph_id": "c-nanshi-025-daoyanzhi-complete:p006",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "平須昌縣。魏滑台、虎牢、洛陽守兵並走。彥之留朱修之守滑台，尹沖守虎牢，杜驥守金墉。十月，魏軍向金墉城，次至虎牢，杜驥奔走，尹沖眾潰而死。魏軍仍進滑台。時河冰將合，糧食又罄，彥之先有目疾，至是大動，將士疾疫，乃回軍，焚舟步至彭城。初遣彥之，資實甚盛，及還，凡百蕩盡，府藏為空。",
+      "paragraph_ids": [
+        "c-nanshi-025-daoyanzhi-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-025-daoyanzhi-complete:p006:m0119",
+        "c-nanshi-025-daoyanzhi-complete:p006:m0140"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-025-daoyanzhi-complete:p006:m0119": "c-nanshi-025-daoyanzhi-complete:p006",
+        "c-nanshi-025-daoyanzhi-complete:p006:m0140": "c-nanshi-025-daoyanzhi-complete:p006"
+      },
+      "mention_id": "c-nanshi-025-daoyanzhi-complete:p006:m0119",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-025-daoyanzhi-complete:p006:m0119",
+          "mention_ids": [
+            "c-nanshi-025-daoyanzhi-complete:p006:m0119"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-025-daoyanzhi-complete:p006:m0140",
+          "mention_ids": [
+            "c-nanshi-025-daoyanzhi-complete:p006:m0140"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-025",
+      "chapter_id": "c-nanshi-025-daoyanzhi-complete",
+      "source_id": "s-nanshi-025-daoyanzhi-complete-ws12757141",
+      "work_title": "南史"
+    },
+    {
       "number": 61,
       "category": "",
       "title": "宋書卷六十一·劉義季",
@@ -50,6 +94,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-025-daoyanzhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-025",
+      "source_id": "s-nanshi-025-daoyanzhi-complete-ws12757141",
+      "source": {
+        "title": "南史卷二十五·到彥之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12757141",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=12757141",
+        "revision_id": 12757141,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十五·到彥之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/song046-wangyi-complete/external/ws12757141.wikitext",
+        "raw_file_sha256": "7c28b60e43f51d2c524ca29994d917bfea883896e31bb1cc1ec2c995a9cf9480",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi025-dao-origin/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-061-yiji-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-061",
@@ -83,6 +154,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-025-daoyanzhi-complete:source_review6-119",
+      "kind": "source_review",
+      "person_id": "wzi_nu7_s0v",
+      "source_quote": "杜驥守金墉",
+      "reading": "後接杜驥奔走。守地和尹、朱分記。",
+      "note": "後接杜驥奔走。守地和尹、朱分記。",
+      "paragraph_id": "c-nanshi-025-daoyanzhi-complete:p006",
+      "start_codepoint": 119,
+      "end_codepoint": 124,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-025-daoyanzhi-complete",
+      "source_id": "s-nanshi-025-daoyanzhi-complete-ws12757141"
+    },
+    {
+      "id": "c-nanshi-025-daoyanzhi-complete:chronology6-140",
+      "kind": "chronology",
+      "person_id": "wzi_nu7_s0v",
+      "source_quote": "杜驥奔走",
+      "reading": "事在失金墉後，傳未以死繫杜驥。",
+      "note": "事在失金墉後，傳未以死繫杜驥。",
+      "paragraph_id": "c-nanshi-025-daoyanzhi-complete:p006",
+      "start_codepoint": 140,
+      "end_codepoint": 144,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-025-daoyanzhi-complete",
+      "source_id": "s-nanshi-025-daoyanzhi-complete-ws12757141"
+    }
+  ],
   "person_ids": [
     "wzi_nu7_s0v"
   ],

@@ -417,6 +417,41 @@
       "work_title": "南史"
     },
     {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁憲及袁承家附敘",
+      "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "陳諫十條，皆援引古今，言辭切直。太子雖外示容納，心無悛改。後主欲立寵姬張貴妃子始安王為嗣，嘗從容言之，吏部尚書蔡征順旨稱讚，憲厲色折之曰：「皇太子國家儲副，億兆宅心，卿是何人，輕言廢立。」然是夏竟廢太子為吳興王。後主知憲有規諫之事，歎曰：「袁德章實骨鯁臣。」即日詔為尚書僕射。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanxian-complete:p010"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanxian-complete:p010:m0099"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanxian-complete:p010:m0099": "c-nanshi-026-yuanxian-complete:p010"
+      },
+      "mention_id": "c-nanshi-026-yuanxian-complete:p010:m0099",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0099",
+          "mention_ids": [
+            "c-nanshi-026-yuanxian-complete:p010:m0099"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
+      "work_title": "南史"
+    },
+    {
       "number": 28,
       "category": "",
       "title": "張、龔貴嬪妃所生諸子",
@@ -872,6 +907,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-026-yuanxian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁憲及袁承家附敘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁憲及袁承家附敘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-xian/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
       "work_id": "w-suishu",
       "book_id": "b-suishu-041",
@@ -1126,6 +1188,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan026yuanxian-shen-mother",
+      "subject_person_id": "icd_mkz_d9n_AA",
+      "object_person_id": "3jv_fyp_o96",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "張貴妃子始安王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanxian-complete",
+          "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+          "quote": "以功封建安縣伯，領太子中庶子。尋除侍中、太子詹事。及太子加元服，行釋奠禮，憲表請解職，不許，尋給扶二人。皇太子頗不率典訓，憲手錶陳諫十條，皆援引古今，言辭切直。太子雖外示容納，心無悛改。後主欲立寵姬張貴妃子始安王為嗣，嘗從容言之，吏部尚書蔡征順旨稱讚，憲厲色折之曰：「皇太子國家儲副，億兆宅心，卿是何人，輕言廢立。」然是夏竟廢太子為吳興王。後主知憲有規諫之事，歎曰：「袁德章實骨鯁臣。」即日詔為尚書僕射。",
+          "subject_person_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0103",
+          "object_person_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0099"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此處始安王是陳深，陳書後主紀具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -1460,6 +1548,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan026yuanxian-shen-mother",
+      "subject_person_id": "icd_mkz_d9n_AA",
+      "object_person_id": "3jv_fyp_o96",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "張貴妃子始安王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuanxian-complete",
+          "source_id": "s-nanshi-026-yuanxian-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuanxian-complete:p010",
+          "quote": "以功封建安縣伯，領太子中庶子。尋除侍中、太子詹事。及太子加元服，行釋奠禮，憲表請解職，不許，尋給扶二人。皇太子頗不率典訓，憲手錶陳諫十條，皆援引古今，言辭切直。太子雖外示容納，心無悛改。後主欲立寵姬張貴妃子始安王為嗣，嘗從容言之，吏部尚書蔡征順旨稱讚，憲厲色折之曰：「皇太子國家儲副，億兆宅心，卿是何人，輕言廢立。」然是夏竟廢太子為吳興王。後主知憲有規諫之事，歎曰：「袁德章實骨鯁臣。」即日詔為尚書僕射。",
+          "subject_person_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0103",
+          "object_person_mention_id": "c-nanshi-026-yuanxian-complete:p010:m0099"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此處始安王是陳深，陳書後主紀具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [

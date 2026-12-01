@@ -6,11 +6,47 @@
   "identity_note": "孔沉，見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "沉"
+    "沉",
+    "沈"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 27,
+      "category": "",
+      "title": "南史卷二十七·孔琳之",
+      "paragraph_id": "c-nanshi-027-konglinzhi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孔琳之字彥琳，會稽山陰人也。曾祖群，晉御史中丞。祖沈，丞相掾。父廞，光祿大夫。",
+      "paragraph_ids": [
+        "c-nanshi-027-konglinzhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-027-konglinzhi-complete:p001:m0025"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-027-konglinzhi-complete:p001:m0025": "c-nanshi-027-konglinzhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0025",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0025",
+          "mention_ids": [
+            "c-nanshi-027-konglinzhi-complete:p001:m0025"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "chapter_id": "c-nanshi-027-konglinzhi-complete",
+      "source_id": "s-nanshi-027-konglinzhi-complete-ws1611067",
+      "work_title": "南史"
+    },
     {
       "number": 78,
       "category": "",
@@ -196,6 +232,33 @@
           "source-evidence/jin078-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-027-konglinzhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-027",
+      "source_id": "s-nanshi-027-konglinzhi-complete-ws1611067",
+      "source": {
+        "title": "南史卷二十七·孔琳之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1611067",
+        "revision_id": 1611067,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十七·孔琳之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/songshu063-yin-shen/external/nan027-ws1611067.wikitext",
+        "raw_file_sha256": "c423effa01474d9f22277078fcf38c82e163a1c6fa16da159d1e41228ffa00c6",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi027-kong-linzhi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -250,15 +313,58 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan027konglinzhi-linzhi-shen",
+      "subject_person_id": "bv7_fd0_qyg",
+      "object_person_id": "351_0hx_mpb",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖沈，丞相掾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-konglinzhi-complete",
+          "source_id": "s-nanshi-027-konglinzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-konglinzhi-complete:p001",
+          "quote": "孔琳之字彥琳，會稽山陰人也。曾祖群，晉御史中丞。祖沈，丞相掾。父廞，光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0025"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖孔沈，《晉書》作沉。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "351_0hx_mpb": "孔沉",
+    "bv7_fd0_qyg": "孔琳之",
     "pgt_a09_rs6": "孔廞",
     "z5w_3r4_r2z": "孔群"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-027-konglinzhi-complete:textual_variant1-24",
+      "kind": "textual_variant",
+      "person_id": "351_0hx_mpb",
+      "source_quote": "祖沈，丞相掾。父廞，光祿大夫",
+      "reading": "南史、宋書作沈，晉書沉。宋書父廞為據南史及晉書改各本殿。",
+      "note": "南史、宋書作沈，晉書沉。宋書父廞為據南史及晉書改各本殿。",
+      "paragraph_id": "c-nanshi-027-konglinzhi-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 38,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-027-konglinzhi-complete",
+      "source_id": "s-nanshi-027-konglinzhi-complete-ws1611067"
+    }
+  ],
   "person_ids": [
     "351_0hx_mpb"
   ],
@@ -311,6 +417,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "記官至吳興太守、廷尉。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan027konglinzhi-linzhi-shen",
+      "subject_person_id": "bv7_fd0_qyg",
+      "object_person_id": "351_0hx_mpb",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖沈，丞相掾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-027",
+          "chapter_id": "c-nanshi-027-konglinzhi-complete",
+          "source_id": "s-nanshi-027-konglinzhi-complete-ws1611067",
+          "paragraph_id": "c-nanshi-027-konglinzhi-complete:p001",
+          "quote": "孔琳之字彥琳，會稽山陰人也。曾祖群，晉御史中丞。祖沈，丞相掾。父廞，光祿大夫。",
+          "subject_person_mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-027-konglinzhi-complete:p001:m0025"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖孔沈，《晉書》作沉。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

@@ -10,7 +10,8 @@
     "淵明",
     "貞陽侯蕭淵明",
     "梁王蕭明",
-    "蕭淵明"
+    "蕭淵明",
+    "貞陽侯明"
   ],
   "titles": [],
   "addresses": [],
@@ -119,6 +120,41 @@
       "chapter_id": "c-chenshu-023-wangyang-complete",
       "source_id": "s-chenshu-023-wangyang-complete-ws1514496",
       "work_title": "陳書"
+    },
+    {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁敬、袁泌",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "陷，依鄱陽嗣王範。范卒，泌降景。景平，王僧辯表泌為富春太守，兼丹陽尹。貞陽侯明僭位，以為侍中，使于齊。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0090"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0090": "c-nanshi-026-yuanjing-yuanmi-complete:p004"
+      },
+      "mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0090",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0090",
+          "mention_ids": [
+            "c-nanshi-026-yuanjing-yuanmi-complete:p004:m0090"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "work_title": "南史"
     },
     {
       "number": 28,
@@ -371,6 +407,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁敬、袁泌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁敬、袁泌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-jing-pei/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-zizhitongjian-160-wangyang-yuanming",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-160",
@@ -429,6 +492,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-026-yuanjing-yuanmi-complete:chronology4-90",
+      "kind": "chronology",
+      "person_id": "qvt_eq1_lcf_ACA",
+      "source_quote": "貞陽侯明僭位，以為侍中，使于齊",
+      "reading": "貞陽侯明即蕭淵明，任侍中使齊在其立時。",
+      "note": "貞陽侯明即蕭淵明，任侍中使齊在其立時。",
+      "paragraph_id": "c-nanshi-026-yuanjing-yuanmi-complete:p004",
+      "start_codepoint": 90,
+      "end_codepoint": 105,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-026-yuanjing-yuanmi-complete",
+      "source_id": "s-nanshi-026-yuanjing-yuanmi-complete-ws1477359"
+    }
+  ],
   "person_ids": [
     "qvt_eq1_lcf_ACA"
   ],

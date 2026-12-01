@@ -8,7 +8,9 @@
   "names": [
     "蔡景曆",
     "蔡景歷",
-    "茂世"
+    "茂世",
+    "蔡景厯",
+    "景厯"
   ],
   "titles": [],
   "addresses": [],
@@ -170,6 +172,50 @@
       "chapter_id": "c-chenshu-016-zhangyaoer-cai",
       "source_id": "s-chenshu-016-zhangyaoer-cai-ws2261985",
       "work_title": "陳書"
+    },
+    {
+      "number": 28,
+      "category": "",
+      "title": "南史卷二十八·褚玠",
+      "paragraph_id": "c-nanshi-028-chujie-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "太建中，山陰縣多豪猾，前後令皆以贓汙免，宣帝謂中書舍人蔡景厯曰：「稽陰大邑，久無良宰，卿文士之內，試思其人。」景厯進玠，帝曰：「甚善，卿言與朕意同。」乃除山陰令。縣人張次的、王休達等與諸猾吏賄賂通姦，全丁大戶類多隱沒。玠鎖次的等，具狀啟台，宣帝手敕慰勞，並遣使",
+      "paragraph_ids": [
+        "c-nanshi-028-chujie-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-028-chujie-complete:p003:m0027",
+        "c-nanshi-028-chujie-complete:p003:m0055"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-028-chujie-complete:p003:m0027": "c-nanshi-028-chujie-complete:p003",
+        "c-nanshi-028-chujie-complete:p003:m0055": "c-nanshi-028-chujie-complete:p003"
+      },
+      "mention_id": "c-nanshi-028-chujie-complete:p003:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-028-chujie-complete:p003:m0027",
+          "mention_ids": [
+            "c-nanshi-028-chujie-complete:p003:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-028-chujie-complete:p003:m0055",
+          "mention_ids": [
+            "c-nanshi-028-chujie-complete:p003:m0055"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "chapter_id": "c-nanshi-028-chujie-complete",
+      "source_id": "s-nanshi-028-chujie-complete-ws1511857",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -333,6 +379,33 @@
         },
         "section_locator": "陳武宣章皇后及親屬"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-028-chujie-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-028",
+      "source_id": "s-nanshi-028-chujie-complete-ws1511857",
+      "source": {
+        "title": "南史卷二十八·褚玠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
+        "revision_id": 1511857,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十八·褚玠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqishu023-chu/external/nan028-ws1511857.wikitext",
+        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi028-chu-jie-liang/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -427,6 +500,22 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-016",
       "source_id": "s-chenshu-016-zhangyaoer-cai-ws2261985"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-028-chujie-complete:identity3-20",
+      "kind": "identity",
+      "person_id": "3iw_d6v_459_A",
+      "source_quote": "宣帝謂中書舍人蔡景厯曰",
+      "reading": "宣帝即陳頊，景厯為蔡景歷。陳書列薦語，南史用「進玠」轉述。",
+      "note": "宣帝即陳頊，景厯為蔡景歷。陳書列薦語，南史用「進玠」轉述。",
+      "paragraph_id": "c-nanshi-028-chujie-complete:p003",
+      "start_codepoint": 20,
+      "end_codepoint": 31,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-028-chujie-complete",
+      "source_id": "s-nanshi-028-chujie-complete-ws1511857"
     }
   ],
   "person_ids": [

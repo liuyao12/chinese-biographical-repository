@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 26,
+      "category": "",
+      "title": "南史卷二十六·袁彖及附傳",
+      "paragraph_id": "c-nanshi-026-yuantuan-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "明日釋之。後為侍中。彖充腴異眾，每從射雉郊野，數人推扶，乃能徒步。幼而母卒，養于伯母王氏，事之如親，閨門孝義。隆昌元年卒，諡靖子。",
+      "paragraph_ids": [
+        "c-nanshi-026-yuantuan-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-026-yuantuan-complete:p003:m0288"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-026-yuantuan-complete:p003:m0288": "c-nanshi-026-yuantuan-complete:p003"
+      },
+      "mention_id": "c-nanshi-026-yuantuan-complete:p003:m0288",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-026-yuantuan-complete:p003:m0288",
+          "mention_ids": [
+            "c-nanshi-026-yuantuan-complete:p003:m0288"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "chapter_id": "c-nanshi-026-yuantuan-complete",
+      "source_id": "s-nanshi-026-yuantuan-complete-ws1477359",
+      "work_title": "南史"
+    },
+    {
       "number": 48,
       "category": "",
       "title": "南齊書卷四十八·袁彖全傳",
@@ -74,6 +109,33 @@
           "source-evidence/nanqi048-roll/yuan-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuantuan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-026",
+      "source_id": "s-nanshi-026-yuantuan-complete-ws1477359",
+      "source": {
+        "title": "南史卷二十六·袁彖及附傳",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1477359",
+        "revision_id": 1477359,
+        "edition": "維基文庫固定修訂",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十六·袁彖及附傳",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/qinan-pei/nanshi026-ws1477359.wikitext",
+        "raw_file_sha256": "b40e530c99bc65fdf92fe7fedae1cf87c691780ceadd296e2f0d00e2e32814a8",
+        "transcription_layout": "nanshi026_received_text",
+        "collation_witnesses": [
+          "source-evidence/nanshi026-yuan-tuan/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -100,6 +162,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "母無名字。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026tuan-tuan-mother",
+      "subject_person_id": "x6r_6az_6zn",
+      "object_person_id": "bh9_uxh_vei",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "幼而母卒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuantuan-complete",
+          "source_id": "s-nanshi-026-yuantuan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuantuan-complete:p003",
+          "quote": "累遷太子中庶子，出為冠軍將軍，監吳興郡事。彖性剛固以微言忤武帝，又薄王晏為人，晏請交不答。武帝在便殿用金柄刀子翦瓜，晏在側曰：「外聞有金刀之言，恐不宜用此物。」帝窮問所以，晏曰：「袁彖為臣說之。」上銜怒良久。彖到郡，坐過用祿錢，免官付東冶。彖妹為竟陵王子良妃，子良世子昭胄時年八歲，見武帝而形容慘悴，帝問其故，昭胄流涕曰：「臣舅負罪，今在尚方，臣母悲泣不食已積日，臣所以不寧。」帝曰：「特為兒赦之。」既而帝游孫陵，望東冶，曰：「冶中有一好貴囚。」數日，與朝臣幸冶，履行庫藏，因宴飲，賜囚徒酒肉，敕見彖與語，明日釋之。後為侍中。彖充腴異眾，每從射雉郊野，數人推扶，乃能徒步。幼而母卒，養于伯母王氏，事之如親，閨門孝義。隆昌元年卒，諡靖子。",
+          "subject_person_mention_id": "c-nanshi-026-yuantuan-complete:p003:m0263",
+          "object_person_mention_id": "c-nanshi-026-yuantuan-complete:p003:m0288"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母早卒，未具名，與養者伯母王氏分記。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -138,6 +226,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "母無名字。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan026tuan-tuan-mother",
+      "subject_person_id": "x6r_6az_6zn",
+      "object_person_id": "bh9_uxh_vei",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "幼而母卒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-026",
+          "chapter_id": "c-nanshi-026-yuantuan-complete",
+          "source_id": "s-nanshi-026-yuantuan-complete-ws1477359",
+          "paragraph_id": "c-nanshi-026-yuantuan-complete:p003",
+          "quote": "累遷太子中庶子，出為冠軍將軍，監吳興郡事。彖性剛固以微言忤武帝，又薄王晏為人，晏請交不答。武帝在便殿用金柄刀子翦瓜，晏在側曰：「外聞有金刀之言，恐不宜用此物。」帝窮問所以，晏曰：「袁彖為臣說之。」上銜怒良久。彖到郡，坐過用祿錢，免官付東冶。彖妹為竟陵王子良妃，子良世子昭胄時年八歲，見武帝而形容慘悴，帝問其故，昭胄流涕曰：「臣舅負罪，今在尚方，臣母悲泣不食已積日，臣所以不寧。」帝曰：「特為兒赦之。」既而帝游孫陵，望東冶，曰：「冶中有一好貴囚。」數日，與朝臣幸冶，履行庫藏，因宴飲，賜囚徒酒肉，敕見彖與語，明日釋之。後為侍中。彖充腴異眾，每從射雉郊野，數人推扶，乃能徒步。幼而母卒，養于伯母王氏，事之如親，閨門孝義。隆昌元年卒，諡靖子。",
+          "subject_person_mention_id": "c-nanshi-026-yuantuan-complete:p003:m0263",
+          "object_person_mention_id": "c-nanshi-026-yuantuan-complete:p003:m0288"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母早卒，未具名，與養者伯母王氏分記。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
