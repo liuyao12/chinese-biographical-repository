@@ -110,6 +110,80 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何炯",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p001",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　何炯字士光胤從弟也父撙太中大夫",
+      "paragraph_ids": [
+        "c-nanshi-030-hejiong-complete:p001",
+        "c-nanshi-030-hejiong-complete:p002",
+        "c-nanshi-030-hejiong-complete:p003",
+        "c-nanshi-030-hejiong-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-hejiong-complete:p001:m0002",
+        "c-nanshi-030-hejiong-complete:p002:m0000",
+        "c-nanshi-030-hejiong-complete:p003:m0000",
+        "c-nanshi-030-hejiong-complete:p004:m0033",
+        "c-nanshi-030-hejiong-complete:p004:m0075"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-hejiong-complete:p001:m0002": "c-nanshi-030-hejiong-complete:p001",
+        "c-nanshi-030-hejiong-complete:p002:m0000": "c-nanshi-030-hejiong-complete:p002",
+        "c-nanshi-030-hejiong-complete:p003:m0000": "c-nanshi-030-hejiong-complete:p003",
+        "c-nanshi-030-hejiong-complete:p004:m0033": "c-nanshi-030-hejiong-complete:p004",
+        "c-nanshi-030-hejiong-complete:p004:m0075": "c-nanshi-030-hejiong-complete:p004"
+      },
+      "mention_id": "c-nanshi-030-hejiong-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-hejiong-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-030-hejiong-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-hejiong-complete:p002:m0000",
+          "mention_ids": [
+            "c-nanshi-030-hejiong-complete:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-hejiong-complete:p003:m0000",
+          "mention_ids": [
+            "c-nanshi-030-hejiong-complete:p003:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-hejiong-complete:p004:m0033",
+          "mention_ids": [
+            "c-nanshi-030-hejiong-complete:p004:m0033"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-hejiong-complete:p004:m0075",
+          "mention_ids": [
+            "c-nanshi-030-hejiong-complete:p004:m0075"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+      "work_title": "南史"
+    },
+    {
       "number": 33,
       "category": "",
       "title": "王僧孺",
@@ -339,6 +413,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何炯",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何炯",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-jiong-changyu/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-059-wangsengru",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-059",
@@ -367,12 +468,140 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan030hejiongchangyu-jiong-zun",
+      "subject_person_id": "d97_63f_52o",
+      "object_person_id": "dyv_29f_81l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父撙太中大夫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-hejiong-complete",
+          "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-hejiong-complete:p001",
+          "quote": "　　何炯字士光胤從弟也父撙太中大夫",
+          "subject_person_mention_id": "c-nanshi-030-hejiong-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-030-hejiong-complete:p001:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "何炯名下父撙，太中大夫，梁書同；與蔡撙分人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030hejiongchangyu-jiong-yin",
+      "subject_person_id": "d97_63f_52o",
+      "object_person_id": "vb0_ehz_mxj",
+      "predicate": "teacher",
+      "qualifiers": {
+        "source_term": "炯年十五從胤受業一期並通五經章句",
+        "relationship_basis": "teaching"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-hejiong-complete",
+          "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-hejiong-complete:p002",
+          "quote": "炯年十五從胤受業一期並通五經章句白晢羙容貌從兄求㸃毎曰叔寳神清杜乂膚清今觀此子復見衛杜在目從兄戢謂人曰此子非止吾門之寳亦為一代偉人",
+          "subject_person_mention_id": "c-nanshi-030-hejiong-complete:p002:m0000",
+          "object_person_mention_id": "c-nanshi-030-hejiong-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "從兄何胤受業；另有從弟親屬稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "d97_63f_52o": "何炯（廬江，南康王府記室）"
+    "d97_63f_52o": "何炯（廬江，南康王府記室）",
+    "dyv_29f_81l": "何撙（何炯父，太中大夫）",
+    "vb0_ehz_mxj": "何胤〔廬江國子祭酒〕"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-030-hejiong-complete:kinship1-2",
+      "kind": "kinship",
+      "person_id": "d97_63f_52o",
+      "source_quote": "何炯字士光胤從弟也父撙太中大夫",
+      "reading": "父為何撙，梁書明里廬江灊；胤為從兄，從叔昌宇另見下一句。父官與疾病為炯事之親屬背景。",
+      "note": "父為何撙，梁書明里廬江灊；胤為從兄，從叔昌宇另見下一句。父官與疾病為炯事之親屬背景。",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392"
+    },
+    {
+      "id": "c-nanshi-030-hejiong-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "d97_63f_52o",
+      "source_quote": "炯年十五從胤受業一期並通五經章句",
+      "reading": "地點未另記；歲數十五與學期一年分列。梁書作一朞。",
+      "note": "地點未另記；歲數十五與學期一年分列。梁書作一朞。",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392"
+    },
+    {
+      "id": "c-nanshi-030-hejiong-complete:chronology4-0",
+      "kind": "chronology",
+      "person_id": "d97_63f_52o",
+      "source_quote": "年十九觧褐揚州主簿舉秀才",
+      "reading": "本傳十九初仕。梁書補府參軍、兵庫部郎、永康令，南康王仁威府與治書侍御史互見。",
+      "note": "本傳十九初仕。梁書補府參軍、兵庫部郎、永康令，南康王仁威府與治書侍御史互見。",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392"
+    },
+    {
+      "id": "c-nanshi-030-hejiong-complete:chronology4-54",
+      "kind": "chronology",
+      "person_id": "d97_63f_52o",
+      "source_quote": "及父卒號慟不絶聲藉地腰脚虚腫",
+      "reading": "前父疾後父卒；何炯於後文以毀卒。兩卒所屬分明，並無紀年。",
+      "note": "前父疾後父卒；何炯於後文以毀卒。兩卒所屬分明，並無紀年。",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p004",
+      "start_codepoint": 54,
+      "end_codepoint": 68,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392"
+    },
+    {
+      "id": "c-nanshi-030-hejiong-complete:source_review5-48",
+      "kind": "source_review",
+      "person_id": "d97_63f_52o",
+      "source_quote": "又傷兩兄並淡仕進故禄所不及",
+      "reading": "此句兩兄未具名，不從此前何求、何點的從兄之稱硬繫。",
+      "note": "此句兩兄未具名，不從此前何求、何點的從兄之稱硬繫。",
+      "paragraph_id": "c-nanshi-030-hejiong-complete:p005",
+      "start_codepoint": 48,
+      "end_codepoint": 61,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hejiong-complete",
+      "source_id": "s-nanshi-030-hejiong-complete-ws754392"
+    }
+  ],
   "person_references": [
     {
       "id": "c-liangshu-033-wangsengru:p007:r0011",
@@ -423,9 +652,93 @@
   "person_ids": [
     "d97_63f_52o"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan030hejiongchangyu-jiong-zun",
+      "subject_person_id": "d97_63f_52o",
+      "object_person_id": "dyv_29f_81l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父撙太中大夫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-hejiong-complete",
+          "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-hejiong-complete:p001",
+          "quote": "　　何炯字士光胤從弟也父撙太中大夫",
+          "subject_person_mention_id": "c-nanshi-030-hejiong-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-030-hejiong-complete:p001:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "何炯名下父撙，太中大夫，梁書同；與蔡撙分人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030hejiongchangyu-jiong-yin",
+      "subject_person_id": "d97_63f_52o",
+      "object_person_id": "vb0_ehz_mxj",
+      "predicate": "teacher",
+      "qualifiers": {
+        "source_term": "炯年十五從胤受業一期並通五經章句",
+        "relationship_basis": "teaching"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-hejiong-complete",
+          "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-hejiong-complete:p002",
+          "quote": "炯年十五從胤受業一期並通五經章句白晢羙容貌從兄求㸃毎曰叔寳神清杜乂膚清今觀此子復見衛杜在目從兄戢謂人曰此子非止吾門之寳亦為一代偉人",
+          "subject_person_mention_id": "c-nanshi-030-hejiong-complete:p002:m0000",
+          "object_person_mention_id": "c-nanshi-030-hejiong-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "從兄何胤受業；另有從弟親屬稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan030hejiongchangyu-炯-death",
+      "person_id": "d97_63f_52o",
+      "event_type": "death",
+      "source_term": "遂以毁卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-030-hejiong-complete:p004",
+        "start": 91,
+        "end": 95,
+        "surface": "遂以毁卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-hejiong-complete",
+          "source_id": "s-nanshi-030-hejiong-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-hejiong-complete:p004",
+          "quote": "年十九觧褐揚州主簿舉秀才累遷梁仁威南康王限内記室書侍御史以父疾陳觧炯侍疾踰旬衣不解帶頭不櫛沐信宿之間形貌頓改及父卒號慟不絶聲藉地腰脚虚腫醫云湏服猪蹄湯炯以有肉味不肯服親友請譬終扵不回遂以毁卒",
+          "person_mention_id": "c-nanshi-030-hejiong-complete:p004:m0033"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

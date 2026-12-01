@@ -9,7 +9,8 @@
     "繪",
     "劉繪",
     "士章",
-    "劉士章"
+    "劉士章",
+    "劉四"
   ],
   "titles": [
     {
@@ -351,6 +352,50 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張稷",
+      "paragraph_id": "c-nanshi-031-zhangji-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "齊永明中為豫章王嶷主簿與彭城劉繪俱見禮接未嘗被呼名毎呼為劉四張五以貧求為剡令畧不視事多為小山遊㑹山賊唐㝢之作亂稷率厲部人保全縣境",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangji-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangji-complete:p004:m0014",
+        "c-nanshi-031-zhangji-complete:p004:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangji-complete:p004:m0014": "c-nanshi-031-zhangji-complete:p004",
+        "c-nanshi-031-zhangji-complete:p004:m0028": "c-nanshi-031-zhangji-complete:p004"
+      },
+      "mention_id": "c-nanshi-031-zhangji-complete:p004:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangji-complete:p004:m0014",
+          "mention_ids": [
+            "c-nanshi-031-zhangji-complete:p004:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangji-complete:p004:m0028",
+          "mention_ids": [
+            "c-nanshi-031-zhangji-complete:p004:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangji-complete",
+      "source_id": "s-nanshi-031-zhangji-complete-ws754393",
+      "work_title": "南史"
+    },
     {
       "number": 33,
       "category": "",
@@ -946,6 +991,33 @@
           "source-evidence/nanqi048-roll/liu-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangji-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangji-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張稷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張稷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-ji/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -1286,6 +1358,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-048-liuhui-complete",
       "source_id": "s-nanqishu-048-liuhui-complete-ws1511898"
+    },
+    {
+      "id": "c-nanshi-031-zhangji-complete:kinship4-11",
+      "kind": "kinship",
+      "person_id": "e2r_5iw_ui0_AA",
+      "source_quote": "與彭城劉繪俱見禮接未嘗被呼名毎呼為劉四張五",
+      "reading": "豫章王嶷以劉四、張五稱兩人，排行類或所序範圍未明。",
+      "note": "豫章王嶷以劉四、張五稱兩人，排行類或所序範圍未明。",
+      "paragraph_id": "c-nanshi-031-zhangji-complete:p004",
+      "start_codepoint": 11,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-031-zhangji-complete",
+      "source_id": "s-nanshi-031-zhangji-complete-ws754393"
     }
   ],
   "person_ids": [

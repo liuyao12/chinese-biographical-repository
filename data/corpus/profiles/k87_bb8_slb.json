@@ -12,6 +12,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張暢",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p020",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孝建二年出為㑹稽太守卒諡曰宣暢愛弟子輯臨終遺命與輯合墳論者非之",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangchang-complete:p020"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangchang-complete:p020:m0018",
+        "c-nanshi-032-zhangchang-complete:p020:m0024"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangchang-complete:p020:m0018": "c-nanshi-032-zhangchang-complete:p020",
+        "c-nanshi-032-zhangchang-complete:p020:m0024": "c-nanshi-032-zhangchang-complete:p020"
+      },
+      "mention_id": "c-nanshi-032-zhangchang-complete:p020:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p020:m0018",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p020:m0018"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p020:m0024",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p020:m0024"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張暢",
@@ -103,6 +147,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張暢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張暢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-chang/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-046-zhangchang-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
@@ -160,6 +231,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangchang-complete:kinship20-14",
+      "kind": "kinship",
+      "person_id": "k87_bb8_slb",
+      "source_quote": "暢愛弟子輯臨終遺命與輯合墳",
+      "reading": "弟子照原書，宋書補傳舊本闕子。原文另有論者非之，輯不另立傳。",
+      "note": "弟子照原書，宋書補傳舊本闕子。原文另有論者非之，輯不另立傳。",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p020",
+      "start_codepoint": 14,
+      "end_codepoint": 27,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394"
+    }
+  ],
   "person_ids": [
     "k87_bb8_slb"
   ],

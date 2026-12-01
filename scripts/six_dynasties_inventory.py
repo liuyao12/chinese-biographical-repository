@@ -143,6 +143,44 @@ def source_paragraphs(lines, layout=None):
         )
     if layout == 'wikisource_mixed_indented_prose':
         return [received_text(line.removeprefix(':').removeprefix('　　')) for line in lines]
+    if layout == 'nanshi034_siku':
+        return [
+            received_text(line.replace('{{SKchar|1593}}', '𦵏').replace('{{SKchar|1000}}', '𡚁')
+                          .replace('{{SKchar|2592}}', '𢎞').replace('{{SKchar|2593}}', '𤣥')
+                          .replace('{{SKchar|1452}}', '𨽻').replace('{{SKchar|2596}}', '𦙍')
+                          .replace('{{SKchar|3673}}', '講'))
+            for line in lines
+        ]
+    if layout == 'nanshi032_siku':
+        return [
+            received_text(line.replace('{{SKchar|2593}}', '玄').replace('{{SKchar|2592}}', '弘')
+                          .replace('{{SKchar|2596}}', '胤')
+                          .replace('{{SKchar|3697}}', '贓').replace('{{SKchar|1357}}', '𤅢')
+                          .replace('{{SKchar|441}}', '𤬛').replace('{{SKchar|2476}}', '𪒠')
+                          .replace('cq=212', ''))
+            for line in lines
+        ]
+    if layout == 'nanshi031_siku':
+        return [
+            received_text(line.replace('{{SKchar|2593}}', '玄').replace('{{SKchar|3697}}', '贓')
+                          .replace('{{SKchar|3348}}', '瓌').replace('{{SKchar|3498}}', '𥾝'))
+            for line in lines
+        ]
+    if layout == 'nanshi030_siku':
+        return [
+            received_text(line.replace('{{SKchar|1357}}', '𤅢').replace('{{SKchar|2592}}', '弘')
+                          .replace('{{SKchar|2593}}', '玄').replace('{{SKchar|2596}}', '胤')
+                          .replace('{{SKchar|1452}}', '隸')
+                          .replace('{{YL|中{{YL|大通三年}}}}', '中大通三年')
+                          .replace('{{YL|中{{YL|大同元年}}}}', '中大同元年'))
+            for line in lines
+        ]
+    if layout == 'nanshi029_siku':
+        return [
+            received_text(line.replace('{{SKchar|1452}}', '隸').replace('{{SKchar|2592}}', '弘')
+                          .replace('{{SKchar|2593}}', '玄').replace('{{SKchar|3158}}', '鬱'))
+            for line in lines
+        ]
     if layout == 'jinshu053_received_text':
         result = []
         for line in lines:

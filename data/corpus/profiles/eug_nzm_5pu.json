@@ -11,7 +11,8 @@
     "大將軍",
     "博陸侯",
     "霍",
-    "博陸"
+    "博陸",
+    "子孟"
   ],
   "titles": [
     {
@@ -143,6 +144,41 @@
       "chapter_id": "c-sanguozhi-009-caozhen",
       "source_id": "s-sanguozhi-009-caozhen",
       "work_title": "三國志"
+    },
+    {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何敬容",
+      "paragraph_id": "c-nanshi-030-hejingrong-complete:p013",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "醉尉將不敢呵灰然不無其漸甚休敢賀扵前又將弔也昔流言裁至公旦東奔燕書始来子孟不入夫聖賢被虚過以自斥未有嬰時舋而求親者也且暴鰓之魚不念杯酌之水雲霄之翼豈顧籠樊之糧何者所託己盛也昔君侯納言加首鳴玉在腰回豐貂以歩文昌聳髙蟬而趨武帳可謂盛矣不以此時薦才㧞士少報聖主之恩今卒如爰絲之説受",
+      "paragraph_ids": [
+        "c-nanshi-030-hejingrong-complete:p013"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-hejingrong-complete:p013:m0055"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-hejingrong-complete:p013:m0055": "c-nanshi-030-hejingrong-complete:p013"
+      },
+      "mention_id": "c-nanshi-030-hejingrong-complete:p013:m0055",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-hejingrong-complete:p013:m0055",
+          "mention_ids": [
+            "c-nanshi-030-hejingrong-complete:p013:m0055"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-hejingrong-complete",
+      "source_id": "s-nanshi-030-hejingrong-complete-ws754392",
+      "work_title": "南史"
     },
     {
       "number": 35,
@@ -3487,6 +3523,33 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "collation_witnesses": [
           "source-evidence/jin099-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-030-hejingrong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-hejingrong-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何敬容",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何敬容",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-jingrong/volume-reading.json"
         ]
       }
     },

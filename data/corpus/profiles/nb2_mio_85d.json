@@ -6,11 +6,67 @@
   "identity_note": "蕭元簡（梁衡陽王），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "元簡"
+    "元簡",
+    "衡陽王元簡"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何胤",
+      "paragraph_id": "c-nanshi-030-heyin-complete:p012",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "太守衡陽王元簡深加禮敬月中常命駕式閭談論終日胤以若邪處勢廹隘不容學徒乃遷秦望山山有飛泉廼起學舍即林成援因巖為堵别為小閤室寢處其中躬自啓閉僮僕無得至者山側營田二頃講隙從生徒游之",
+      "paragraph_ids": [
+        "c-nanshi-030-heyin-complete:p012",
+        "c-nanshi-030-heyin-complete:p013",
+        "c-nanshi-030-heyin-complete:p014"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-heyin-complete:p012:m0002",
+        "c-nanshi-030-heyin-complete:p013:m0064",
+        "c-nanshi-030-heyin-complete:p014:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-heyin-complete:p012:m0002": "c-nanshi-030-heyin-complete:p012",
+        "c-nanshi-030-heyin-complete:p013:m0064": "c-nanshi-030-heyin-complete:p013",
+        "c-nanshi-030-heyin-complete:p014:m0001": "c-nanshi-030-heyin-complete:p014"
+      },
+      "mention_id": "c-nanshi-030-heyin-complete:p012:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-heyin-complete:p012:m0002",
+          "mention_ids": [
+            "c-nanshi-030-heyin-complete:p012:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-heyin-complete:p013:m0064",
+          "mention_ids": [
+            "c-nanshi-030-heyin-complete:p013:m0064"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-030-heyin-complete:p014:m0001",
+          "mention_ids": [
+            "c-nanshi-030-heyin-complete:p014:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-heyin-complete",
+      "source_id": "s-nanshi-030-heyin-complete-ws754392",
+      "work_title": "南史"
+    },
     {
       "number": 49,
       "category": "",
@@ -84,6 +140,33 @@
           "source-evidence/liangshu049-zhong-zhou/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-030-heyin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-heyin-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何胤",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何胤",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-yin/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -92,6 +175,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-030-heyin-complete:identity12-0",
+      "kind": "identity",
+      "person_id": "nb2_mio_85d",
+      "source_quote": "太守衡陽王元簡深加禮敬",
+      "reading": "蕭元簡，梁衡陽王，敬何胤及其學。若邪地狹乃遷秦望山。",
+      "note": "蕭元簡，梁衡陽王，敬何胤及其學。若邪地狹乃遷秦望山。",
+      "paragraph_id": "c-nanshi-030-heyin-complete:p012",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-heyin-complete",
+      "source_id": "s-nanshi-030-heyin-complete-ws754392"
+    }
+  ],
   "person_ids": [
     "nb2_mio_85d"
   ],

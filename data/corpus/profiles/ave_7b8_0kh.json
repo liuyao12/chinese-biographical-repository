@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "晃",
-    "白象"
+    "白象",
+    "長沙王晃"
   ],
   "titles": [],
   "addresses": [],
@@ -135,6 +136,59 @@
       "chapter_id": "c-nanqishu-027-liuhuaizhen",
       "source_id": "s-nanqishu-027-liuhuaizhen-ws1508012",
       "work_title": "南齊書"
+    },
+    {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張緒",
+      "paragraph_id": "c-nanshi-031-zhangxu-complete:p008",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "復領中正長沙王晃屬選用吴郡聞人邕為州議曹緒以資籍不當執不許晃遺書扵緒固請之緒正色謂晃信曰此是身家州鄉殿下何得見逼乃止",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangxu-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangxu-complete:p008:m0004",
+        "c-nanshi-031-zhangxu-complete:p008:m0029",
+        "c-nanshi-031-zhangxu-complete:p008:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangxu-complete:p008:m0004": "c-nanshi-031-zhangxu-complete:p008",
+        "c-nanshi-031-zhangxu-complete:p008:m0029": "c-nanshi-031-zhangxu-complete:p008",
+        "c-nanshi-031-zhangxu-complete:p008:m0041": "c-nanshi-031-zhangxu-complete:p008"
+      },
+      "mention_id": "c-nanshi-031-zhangxu-complete:p008:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangxu-complete:p008:m0004",
+          "mention_ids": [
+            "c-nanshi-031-zhangxu-complete:p008:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangxu-complete:p008:m0029",
+          "mention_ids": [
+            "c-nanshi-031-zhangxu-complete:p008:m0029"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangxu-complete:p008:m0041",
+          "mention_ids": [
+            "c-nanshi-031-zhangxu-complete:p008:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangxu-complete",
+      "source_id": "s-nanshi-031-zhangxu-complete-ws754393",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -190,6 +244,33 @@
         "transcription_layout": "wikisource_mixed_indented_prose",
         "collation_witnesses": [
           "source-evidence/nanshi025-yuan-hong/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangxu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangxu-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張緒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張緒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-xu/volume-reading.json"
         ]
       }
     }

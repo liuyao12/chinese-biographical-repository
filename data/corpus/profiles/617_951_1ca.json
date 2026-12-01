@@ -6,7 +6,8 @@
   "identity_note": "只依宋085完整單元及上下文辨識；未補本傳未見之本名、親屬或年月。",
   "review": "ai_provisional",
   "names": [
-    "張竒"
+    "張竒",
+    "竒"
   ],
   "titles": [
     {
@@ -366,6 +367,68 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 34,
+      "category": "",
+      "title": "南史卷三十四·張奇",
+      "paragraph_id": "c-nanshi-034-zhangqi-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "師伯子舉周旋寒人張竒為公車令上以竒資品不當使兼市買丞以蔡道恵代之令史潘道栖諸道恵顔禕之元從夫任澹之石道兒黃難周公選等抑道恵勑使竒先到公車不施行竒兼市買丞事師伯坐以子預職莊曇生免官道栖道恵棄市緯之等六人鞭杖一百師伯尋領太子",
+      "paragraph_ids": [
+        "c-nanshi-034-zhangqi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-034-zhangqi-complete:p001:m0008",
+        "c-nanshi-034-zhangqi-complete:p001:m0016",
+        "c-nanshi-034-zhangqi-complete:p001:m0063",
+        "c-nanshi-034-zhangqi-complete:p001:m0071"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-034-zhangqi-complete:p001:m0008": "c-nanshi-034-zhangqi-complete:p001",
+        "c-nanshi-034-zhangqi-complete:p001:m0016": "c-nanshi-034-zhangqi-complete:p001",
+        "c-nanshi-034-zhangqi-complete:p001:m0063": "c-nanshi-034-zhangqi-complete:p001",
+        "c-nanshi-034-zhangqi-complete:p001:m0071": "c-nanshi-034-zhangqi-complete:p001"
+      },
+      "mention_id": "c-nanshi-034-zhangqi-complete:p001:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-034-zhangqi-complete:p001:m0008",
+          "mention_ids": [
+            "c-nanshi-034-zhangqi-complete:p001:m0008"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-034-zhangqi-complete:p001:m0016",
+          "mention_ids": [
+            "c-nanshi-034-zhangqi-complete:p001:m0016"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-034-zhangqi-complete:p001:m0063",
+          "mention_ids": [
+            "c-nanshi-034-zhangqi-complete:p001:m0063"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-034-zhangqi-complete:p001:m0071",
+          "mention_ids": [
+            "c-nanshi-034-zhangqi-complete:p001:m0071"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-034",
+      "chapter_id": "c-nanshi-034-zhangqi-complete",
+      "source_id": "s-nanshi-034-zhangqi-complete-ws754396",
+      "work_title": "南史"
+    },
+    {
       "number": 85,
       "category": "",
       "title": "《宋書》卷八十五謝莊完整本傳（編輯選錄題）",
@@ -403,6 +466,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-034-zhangqi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-034",
+      "source_id": "s-nanshi-034-zhangqi-complete-ws754396",
+      "source": {
+        "title": "南史卷三十四·張奇",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754396",
+        "revision_id": 754396,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十四·張奇",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi034-yanyanzhi/external/nan034-siku-ws754396.wikitext",
+        "raw_file_sha256": "6d0a835cea73a11a7681b5161762f1ceddd7931798dab2d3db10faad2c9f4585",
+        "transcription_layout": "nanshi034_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi034-yan-shibo/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-085-xiezhuang",
       "work_id": "w-songshu",
@@ -2719,6 +2809,36 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-085",
       "source_id": "s-songshu-085-xiezhuang"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-034-zhangqi-complete:source_review1-6",
+      "kind": "source_review",
+      "person_id": "617_951_1ca",
+      "source_quote": "寒人張竒為公車令上以竒資品不當使兼市買丞以蔡道恵代之",
+      "reading": "先授公車令，詔改令其兼市買丞，蔡道惠代公車令。",
+      "note": "先授公車令，詔改令其兼市買丞，蔡道惠代公車令。",
+      "paragraph_id": "c-nanshi-034-zhangqi-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-034-zhangqi-complete",
+      "source_id": "s-nanshi-034-zhangqi-complete-ws754396"
+    },
+    {
+      "id": "c-nanshi-034-zhangqi-complete:source_review1-62",
+      "kind": "source_review",
+      "person_id": "617_951_1ca",
+      "source_quote": "使竒先到公車不施行竒兼市買丞事",
+      "reading": "令史押住敕命，以使張奇先到公車；保留實際赴任與改命先後。",
+      "note": "令史押住敕命，以使張奇先到公車；保留實際赴任與改命先後。",
+      "paragraph_id": "c-nanshi-034-zhangqi-complete:p001",
+      "start_codepoint": 62,
+      "end_codepoint": 77,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-034-zhangqi-complete",
+      "source_id": "s-nanshi-034-zhangqi-complete-ws754396"
     }
   ],
   "person_ids": [

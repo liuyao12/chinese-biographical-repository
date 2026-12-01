@@ -12,6 +12,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張敷",
+      "paragraph_id": "c-nanshi-032-zhangfu-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　敷字景胤生而母亡年數嵗問知之雖童䝉便有感慕之色至十嵗許求母遺物而散施已盡唯得一扇乃緘録之毎至感思輒開笥流涕見從母悲感哽咽",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangfu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangfu-complete:p001:m0008",
+        "c-nanshi-032-zhangfu-complete:p001:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangfu-complete:p001:m0008": "c-nanshi-032-zhangfu-complete:p001",
+        "c-nanshi-032-zhangfu-complete:p001:m0030": "c-nanshi-032-zhangfu-complete:p001"
+      },
+      "mention_id": "c-nanshi-032-zhangfu-complete:p001:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0008",
+          "mention_ids": [
+            "c-nanshi-032-zhangfu-complete:p001:m0008"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0030",
+          "mention_ids": [
+            "c-nanshi-032-zhangfu-complete:p001:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangfu-complete",
+      "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張邵及敷、柬附傳（卷046選錄）",
@@ -58,6 +102,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-032-zhangfu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張敷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張敷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-fu-jian/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-046-zhangfu-complete",
       "work_id": "w-songshu",
@@ -110,9 +181,37 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan032zhangfujian-fu-mother",
+      "subject_person_id": "d50_8f5_wul_AAACA",
+      "object_person_id": "7xc_9s8_6fn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生而母亡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangfu-complete",
+          "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangfu-complete:p001",
+          "quote": "　　敷字景胤生而母亡年數嵗問知之雖童䝉便有感慕之色至十嵗許求母遺物而散施已盡唯得一扇乃緘録之毎至感思輒開笥流涕見從母悲感哽咽",
+          "subject_person_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生母未名。宋書同記生而母沒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "7xc_9s8_6fn": "張敷母〔未名〕"
+    "7xc_9s8_6fn": "張敷母〔未名〕",
+    "d50_8f5_wul_AAACA": "張敷"
   },
   "dates": [],
   "name_components": [],
@@ -151,9 +250,66 @@
   "person_ids": [
     "7xc_9s8_6fn"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan032zhangfujian-fu-mother",
+      "subject_person_id": "d50_8f5_wul_AAACA",
+      "object_person_id": "7xc_9s8_6fn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生而母亡"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangfu-complete",
+          "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangfu-complete:p001",
+          "quote": "　　敷字景胤生而母亡年數嵗問知之雖童䝉便有感慕之色至十嵗許求母遺物而散施已盡唯得一扇乃緘録之毎至感思輒開笥流涕見從母悲感哽咽",
+          "subject_person_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生母未名。宋書同記生而母沒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan032zhangfujian-fu-mother-death",
+      "person_id": "7xc_9s8_6fn",
+      "event_type": "death",
+      "source_term": "母亡",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-032-zhangfu-complete:p001",
+        "start": 8,
+        "end": 10,
+        "surface": "母亡"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangfu-complete",
+          "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangfu-complete:p001",
+          "quote": "　　敷字景胤生而母亡年數嵗問知之雖童䝉便有感慕之色至十嵗許求母遺物而散施已盡唯得一扇乃緘録之毎至感思輒開笥流涕見從母悲感哽咽",
+          "person_mention_id": "c-nanshi-032-zhangfu-complete:p001:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

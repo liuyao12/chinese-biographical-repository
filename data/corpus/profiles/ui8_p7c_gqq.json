@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "範岫",
-    "范岫"
+    "范岫",
+    "岫"
   ],
   "titles": [
     {
@@ -263,6 +264,50 @@
       "work_title": "梁書"
     },
     {
+      "number": 29,
+      "category": "",
+      "title": "南史卷二十九·蔡撙",
+      "paragraph_id": "c-nanshi-029-caizun-complete:p006",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "弘簡有名稱又為侍中領袐書監武帝甞謂曰卿門舊尚有堪事者多少撙曰臣門客沈約范岫各已被升擢此外無人約時為太子少傅岫為右衛将軍",
+      "paragraph_ids": [
+        "c-nanshi-029-caizun-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-029-caizun-complete:p006:m0043",
+        "c-nanshi-029-caizun-complete:p006:m0061"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-029-caizun-complete:p006:m0043": "c-nanshi-029-caizun-complete:p006",
+        "c-nanshi-029-caizun-complete:p006:m0061": "c-nanshi-029-caizun-complete:p006"
+      },
+      "mention_id": "c-nanshi-029-caizun-complete:p006:m0043",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-029-caizun-complete:p006:m0043",
+          "mention_ids": [
+            "c-nanshi-029-caizun-complete:p006:m0043"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-029-caizun-complete:p006:m0061",
+          "mention_ids": [
+            "c-nanshi-029-caizun-complete:p006:m0061"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-029",
+      "chapter_id": "c-nanshi-029-caizun-complete",
+      "source_id": "s-nanshi-029-caizun-complete-ws754390",
+      "work_title": "南史"
+    },
+    {
       "number": 47,
       "category": "",
       "title": "謝朓傳",
@@ -399,6 +444,33 @@
         "transcription_layout": "nanshi026_received_text",
         "collation_witnesses": [
           "source-evidence/nanshi026-yuan-ang/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-029-caizun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-029",
+      "source_id": "s-nanshi-029-caizun-complete-ws754390",
+      "source": {
+        "title": "南史卷二十九·蔡撙",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754390",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754390",
+        "revision_id": 754390,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷二十九·蔡撙",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi029-cai-origin/external/nan029-siku-ws754390.wikitext",
+        "raw_file_sha256": "0e4febe6a618924dd8f403c3aa4de23a1b9ced3177127a51a5cb85d9cb9d8a44",
+        "transcription_layout": "nanshi029_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi029-cai-zun-sons/volume-reading.json"
         ]
       }
     }

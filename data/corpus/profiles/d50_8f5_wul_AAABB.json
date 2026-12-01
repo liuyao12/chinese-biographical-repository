@@ -13,6 +13,59 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張牧",
+      "paragraph_id": "c-nanshi-032-zhangmu-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "弟牧嘗為猘犬所傷醫云宜食蝦蟇牧甚難之暢含笑先嘗牧因此乃食創亦即愈",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangmu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangmu-complete:p001:m0001",
+        "c-nanshi-032-zhangmu-complete:p001:m0014",
+        "c-nanshi-032-zhangmu-complete:p001:m0023"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangmu-complete:p001:m0001": "c-nanshi-032-zhangmu-complete:p001",
+        "c-nanshi-032-zhangmu-complete:p001:m0014": "c-nanshi-032-zhangmu-complete:p001",
+        "c-nanshi-032-zhangmu-complete:p001:m0023": "c-nanshi-032-zhangmu-complete:p001"
+      },
+      "mention_id": "c-nanshi-032-zhangmu-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-032-zhangmu-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0014",
+          "mention_ids": [
+            "c-nanshi-032-zhangmu-complete:p001:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0023",
+          "mention_ids": [
+            "c-nanshi-032-zhangmu-complete:p001:m0023"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangmu-complete",
+      "source_id": "s-nanshi-032-zhangmu-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張暢",
@@ -122,6 +175,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-032-zhangmu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangmu-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張牧",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張牧",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-chang/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-046-zhangchang-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
@@ -175,6 +255,32 @@
   ],
   "relations": [
     {
+      "id": "a-nan032zhangchang-chang-mu",
+      "subject_person_id": "d50_8f5_wul_AAABA",
+      "object_person_id": "d50_8f5_wul_AAABB",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟牧"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangmu-complete",
+          "source_id": "s-nanshi-032-zhangmu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangmu-complete:p001",
+          "quote": "弟牧嘗為猘犬所傷醫云宜食蝦蟇牧甚難之暢含笑先嘗牧因此乃食創亦即愈",
+          "subject_person_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0018",
+          "object_person_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "張暢的弟牧。宋書本傳作牧，補傳通行作枚。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song059-zhangchang-002",
       "subject_person_id": "d50_8f5_wul_AAABB",
       "object_person_id": "d50_8f5_wul_AAABA",
@@ -215,6 +321,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangmu-complete:source_review1-14",
+      "kind": "source_review",
+      "person_id": "d50_8f5_wul_AAABB",
+      "source_quote": "牧甚難之暢含笑先嘗牧因此乃食創亦即愈",
+      "reading": "牧的獨立附敘到創亦即愈。按史傳敘法存醫者語。",
+      "note": "牧的獨立附敘到創亦即愈。按史傳敘法存醫者語。",
+      "paragraph_id": "c-nanshi-032-zhangmu-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 32,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangmu-complete",
+      "source_id": "s-nanshi-032-zhangmu-complete-ws754394"
+    }
+  ],
   "person_references": [
     {
       "id": "c-songshu-046-zhangchang-complete:p002:r0051",
@@ -236,6 +358,32 @@
     "d50_8f5_wul_AAABB"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan032zhangchang-chang-mu",
+      "subject_person_id": "d50_8f5_wul_AAABA",
+      "object_person_id": "d50_8f5_wul_AAABB",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟牧"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangmu-complete",
+          "source_id": "s-nanshi-032-zhangmu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangmu-complete:p001",
+          "quote": "弟牧嘗為猘犬所傷醫云宜食蝦蟇牧甚難之暢含笑先嘗牧因此乃食創亦即愈",
+          "subject_person_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0018",
+          "object_person_mention_id": "c-nanshi-032-zhangmu-complete:p001:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "張暢的弟牧。宋書本傳作牧，補傳通行作枚。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song059-zhangchang-002",
       "subject_person_id": "d50_8f5_wul_AAABB",

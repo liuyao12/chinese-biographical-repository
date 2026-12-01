@@ -5,10 +5,48 @@
   "label": "張岱母（齊書報齡八十）",
   "identity_note": "張岱母（齊書報齡八十），見本組原文及身份互校。",
   "review": "ai_provisional",
-  "names": [],
+  "names": [
+    "母"
+  ],
   "titles": [],
   "addresses": [],
-  "occurrences": [],
+  "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張岱",
+      "paragraph_id": "c-nanshi-031-zhangdai-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "後為司徒左西曹掾母年八十籍注未滿岱便去官從實還養有司以岱違制將欲糾舉宋孝武曰觀過可以知仁不湏案也累遷山隂令職事閑理",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangdai-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangdai-complete:p002:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangdai-complete:p002:m0008": "c-nanshi-031-zhangdai-complete:p002"
+      },
+      "mention_id": "c-nanshi-031-zhangdai-complete:p002:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangdai-complete:p002:m0008",
+          "mention_ids": [
+            "c-nanshi-031-zhangdai-complete:p002:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangdai-complete",
+      "source_id": "s-nanshi-031-zhangdai-complete-ws754393",
+      "work_title": "南史"
+    }
+  ],
   "table_occurrences": [],
   "sources": [
     {
@@ -33,6 +71,33 @@
         "raw_path": "sources/nanqishu/nanqishu032-ws1513918.wikitext",
         "raw_file_sha256": "cc9c36ced8f64c3c359c76836ae56968c8a13c4a3b3c19a416575737314b0061",
         "section_locator": "第31行原題。傳首p001及其父祖斷言沿用。"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangdai-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangdai-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張岱",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張岱",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-dai/volume-reading.json"
+        ]
       }
     }
   ],
@@ -65,6 +130,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan031zhangdai-dai-mother",
+      "subject_person_id": "d50_8f5_wul_AAAAD",
+      "object_person_id": "lzf_j66_x47",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母年八十籍注未滿岱便去官從實還養"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangdai-complete",
+          "source_id": "s-nanshi-031-zhangdai-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangdai-complete:p002",
+          "quote": "後為司徒左西曹掾母年八十籍注未滿岱便去官從實還養有司以岱違制將欲糾舉宋孝武曰觀過可以知仁不湏案也累遷山隂令職事閑理",
+          "subject_person_mention_id": "c-nanshi-031-zhangdai-complete:p002:m0016",
+          "object_person_mention_id": "c-nanshi-031-zhangdai-complete:p002:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文母名未具，年八十與籍注未滿分記。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -91,6 +182,20 @@
       "child_person_id": "d50_8f5_wul_AAAAD",
       "chapter_id": "c-nanqishu-032-zhangdai-family",
       "source_id": "s-nanqishu-032-zhangdai-family-ws1513918"
+    },
+    {
+      "id": "c-nanshi-031-zhangdai-complete:kinship2-8",
+      "kind": "kinship",
+      "person_id": "lzf_j66_x47",
+      "source_quote": "母年八十籍注未滿岱便去官從實還養",
+      "reading": "母以實齒八十，而籍注未滿。保留雙據，不以此推母生年或姓名。",
+      "note": "母以實齒八十，而籍注未滿。保留雙據，不以此推母生年或姓名。",
+      "paragraph_id": "c-nanshi-031-zhangdai-complete:p002",
+      "start_codepoint": 8,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-031-zhangdai-complete",
+      "source_id": "s-nanshi-031-zhangdai-complete-ws754393"
     }
   ],
   "person_references": [
@@ -139,6 +244,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "上文岱任官，下文岱便去官從實還養，母年八十與籍注分清。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan031zhangdai-dai-mother",
+      "subject_person_id": "d50_8f5_wul_AAAAD",
+      "object_person_id": "lzf_j66_x47",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母年八十籍注未滿岱便去官從實還養"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangdai-complete",
+          "source_id": "s-nanshi-031-zhangdai-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangdai-complete:p002",
+          "quote": "後為司徒左西曹掾母年八十籍注未滿岱便去官從實還養有司以岱違制將欲糾舉宋孝武曰觀過可以知仁不湏案也累遷山隂令職事閑理",
+          "subject_person_mention_id": "c-nanshi-031-zhangdai-complete:p002:m0016",
+          "object_person_mention_id": "c-nanshi-031-zhangdai-complete:p002:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文母名未具，年八十與籍注未滿分記。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

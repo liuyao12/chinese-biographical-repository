@@ -6,11 +6,57 @@
   "identity_note": "《宋書》卷五十張興世傳所見，泰始初舉兵者。",
   "review": "ai_provisional",
   "names": [
-    "薛索兒"
+    "薛索兒",
+    "薛索皃"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張永",
+      "paragraph_id": "c-nanshi-031-zhangyong-complete:p008",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "明帝即位為青冀二州刺史監四州諸軍事統諸將討徐州刺史薛安都累戰剋㨗破薛索皃又遷鎮軍將軍尋為南兖州刺史加都督",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangyong-complete:p008",
+        "c-nanshi-031-zhangyong-complete:p011"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangyong-complete:p008:m0033",
+        "c-nanshi-031-zhangyong-complete:p011:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangyong-complete:p008:m0033": "c-nanshi-031-zhangyong-complete:p008",
+        "c-nanshi-031-zhangyong-complete:p011:m0002": "c-nanshi-031-zhangyong-complete:p011"
+      },
+      "mention_id": "c-nanshi-031-zhangyong-complete:p008:m0033",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangyong-complete:p008:m0033",
+          "mention_ids": [
+            "c-nanshi-031-zhangyong-complete:p008:m0033"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangyong-complete:p011:m0002",
+          "mention_ids": [
+            "c-nanshi-031-zhangyong-complete:p011:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangyong-complete",
+      "source_id": "s-nanshi-031-zhangyong-complete-ws754393",
+      "work_title": "南史"
+    },
     {
       "number": 50,
       "category": "",
@@ -50,6 +96,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-031-zhangyong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangyong-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張永",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張永",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-yong/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-050-zhangxingshi-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
@@ -79,6 +152,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-031-zhangyong-complete:identity8-17",
+      "kind": "identity",
+      "person_id": "l7y_6f0_l5x",
+      "source_quote": "統諸將討徐州刺史薛安都累戰剋㨗破薛索皃",
+      "reading": "兩薛分人，索皃另本索兒。史載先捷後在彭城敗，敘紀有別。",
+      "note": "兩薛分人，索皃另本索兒。史載先捷後在彭城敗，敘紀有別。",
+      "paragraph_id": "c-nanshi-031-zhangyong-complete:p008",
+      "start_codepoint": 17,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-031-zhangyong-complete",
+      "source_id": "s-nanshi-031-zhangyong-complete-ws754393"
+    }
+  ],
   "person_ids": [
     "l7y_6f0_l5x"
   ],

@@ -13,6 +13,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張率",
+      "paragraph_id": "c-nanshi-031-zhangshuai-complete:p012",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "七畧及藝文志所載詩賦今無其文者並補作之所著文衡十五卷文集四十卷行扵世子長公率弟盾",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangshuai-complete:p012"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangshuai-complete:p012:m0039"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangshuai-complete:p012:m0039": "c-nanshi-031-zhangshuai-complete:p012"
+      },
+      "mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0039",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0039",
+          "mention_ids": [
+            "c-nanshi-031-zhangshuai-complete:p012:m0039"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangshuai-complete",
+      "source_id": "s-nanshi-031-zhangshuai-complete-ws754393",
+      "work_title": "南史"
+    },
+    {
       "number": 33,
       "category": "",
       "title": "梁書卷三十三·張率",
@@ -138,6 +173,33 @@
           "source-evidence/liangshu049-yu-liuzhao/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangshuai-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangshuai-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張率",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張率",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-lv-dun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -166,6 +228,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan031zhanglvdun-changgong-lv",
+      "subject_person_id": "e57_bi7_daq",
+      "object_person_id": "d50_8f5_wul_AAAAEAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子長公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangshuai-complete",
+          "source_id": "s-nanshi-031-zhangshuai-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangshuai-complete:p012",
+          "quote": "自少屬文七畧及藝文志所載詩賦今無其文者並補作之所著文衡十五卷文集四十卷行扵世子長公率弟盾",
+          "subject_person_mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0039",
+          "object_person_mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承張率，梁書作子長公嗣。本條只記承嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -188,6 +276,20 @@
       "human_reviewed": false,
       "chapter_id": "c-liangshu-033-zhangshuai-roll",
       "source_id": "s-liangshu-033-zhangshuai-roll-ws1514481"
+    },
+    {
+      "id": "c-nanshi-031-zhangshuai-complete:kinship12-38",
+      "kind": "kinship",
+      "person_id": "e57_bi7_daq",
+      "source_quote": "子長公率弟盾",
+      "reading": "長公為子，盾為弟。後句過渡到下行張盾傳。",
+      "note": "長公為子，盾為弟。後句過渡到下行張盾傳。",
+      "paragraph_id": "c-nanshi-031-zhangshuai-complete:p012",
+      "start_codepoint": 38,
+      "end_codepoint": 44,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-031-zhangshuai-complete",
+      "source_id": "s-nanshi-031-zhangshuai-complete-ws754393"
     }
   ],
   "person_ids": [
@@ -216,6 +318,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "承張率本章結尾，以一句記承嗣。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan031zhanglvdun-changgong-lv",
+      "subject_person_id": "e57_bi7_daq",
+      "object_person_id": "d50_8f5_wul_AAAAEAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子長公"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangshuai-complete",
+          "source_id": "s-nanshi-031-zhangshuai-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangshuai-complete:p012",
+          "quote": "自少屬文七畧及藝文志所載詩賦今無其文者並補作之所著文衡十五卷文集四十卷行扵世子長公率弟盾",
+          "subject_person_mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0039",
+          "object_person_mention_id": "c-nanshi-031-zhangshuai-complete:p012:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "承張率，梁書作子長公嗣。本條只記承嗣。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

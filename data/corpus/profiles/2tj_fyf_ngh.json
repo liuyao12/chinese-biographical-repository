@@ -15,6 +15,59 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張暢",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p016",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "蔡超等以暢人望勸義宣留之乃觧南蠻校尉以授暢加冠軍將軍領丞相長史暢遣門生荀僧寶下都因顔竣陳義宣舋狀僧寶有私貨停巴陵不時下㑹義宣起兵津路㫁絶僧寶遂不得去",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangchang-complete:p016"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangchang-complete:p016:m0041",
+        "c-nanshi-032-zhangchang-complete:p016:m0054",
+        "c-nanshi-032-zhangchang-complete:p016:m0074"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangchang-complete:p016:m0041": "c-nanshi-032-zhangchang-complete:p016",
+        "c-nanshi-032-zhangchang-complete:p016:m0054": "c-nanshi-032-zhangchang-complete:p016",
+        "c-nanshi-032-zhangchang-complete:p016:m0074": "c-nanshi-032-zhangchang-complete:p016"
+      },
+      "mention_id": "c-nanshi-032-zhangchang-complete:p016:m0041",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p016:m0041",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p016:m0041"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p016:m0054",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p016:m0054"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p016:m0074",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p016:m0074"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張暢",
@@ -115,6 +168,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張暢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張暢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-chang/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-046-zhangchang-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
@@ -172,6 +252,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangchang-complete:textual_variant16-37",
+      "kind": "textual_variant",
+      "person_id": "2tj_fyf_ngh",
+      "source_quote": "暢遣門生荀僧寶下都因顔竣陳義宣舋狀",
+      "reading": "南史及宋書補傳荀；宋書本傳校作苟。巴陵私貨與赴京未果同一敘事。",
+      "note": "南史及宋書補傳荀；宋書本傳校作苟。巴陵私貨與赴京未果同一敘事。",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p016",
+      "start_codepoint": 37,
+      "end_codepoint": 54,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394"
+    }
+  ],
   "person_ids": [
     "2tj_fyf_ngh"
   ],

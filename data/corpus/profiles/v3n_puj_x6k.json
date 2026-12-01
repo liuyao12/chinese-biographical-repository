@@ -63,6 +63,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張敷",
+      "paragraph_id": "c-nanshi-032-zhangfu-complete:p006",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "中書舍人狄當周﨣竝管要務以敷同省名家欲詣之﨣曰彼若不相容接便不如勿往詎可輕行當曰吾等竝已員外郎矣何憂不得共坐敷先旁設二牀去壁三四尺二客就席數呼左右曰移我逺客﨣等失色而去其自標遇如此",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangfu-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangfu-complete:p006:m0004",
+        "c-nanshi-032-zhangfu-complete:p006:m0038"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangfu-complete:p006:m0004": "c-nanshi-032-zhangfu-complete:p006",
+        "c-nanshi-032-zhangfu-complete:p006:m0038": "c-nanshi-032-zhangfu-complete:p006"
+      },
+      "mention_id": "c-nanshi-032-zhangfu-complete:p006:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangfu-complete:p006:m0004",
+          "mention_ids": [
+            "c-nanshi-032-zhangfu-complete:p006:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangfu-complete:p006:m0038",
+          "mention_ids": [
+            "c-nanshi-032-zhangfu-complete:p006:m0038"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangfu-complete",
+      "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 44,
       "category": "",
       "title": "謝晦列傳（武英殿本）",
@@ -258,6 +302,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-032-zhangfu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangfu-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張敷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張敷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-fu-jian/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-044-wyd1739-xiehui",
       "work_id": "w-songshu",
@@ -507,6 +578,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangfu-complete:textual_variant6-0",
+      "kind": "textual_variant",
+      "person_id": "v3n_puj_x6k",
+      "source_quote": "中書舍人狄當周﨣竝管要務",
+      "reading": "底本狄當，通行南史與宋書校本作秋當。宋書校記具稱各本狄。周﨣／赳均同人。",
+      "note": "底本狄當，通行南史與宋書校本作秋當。宋書校記具稱各本狄。周﨣／赳均同人。",
+      "paragraph_id": "c-nanshi-032-zhangfu-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangfu-complete",
+      "source_id": "s-nanshi-032-zhangfu-complete-ws754394"
+    }
+  ],
   "person_ids": [
     "v3n_puj_x6k"
   ],
