@@ -6,7 +6,8 @@
   "identity_note": "昭冑與弟永新侯昭穎逃奔，兄弟同被誅。",
   "review": "ai_provisional",
   "names": [
-    "昭穎"
+    "昭穎",
+    "永新侯昭穎"
   ],
   "titles": [
     {
@@ -299,6 +300,41 @@
       "work_title": "南齊書"
     },
     {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·蕭昭胄",
+      "paragraph_id": "c-nanshi-044-xiao-zhaozhou-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "及陳顯達起事王侯復入宮昭胄懲往時之懼與弟永新侯昭穎逃奔江西變形為道人崔慧景舉兵昭胄兄弟出投之慧景敗昭胄兄弟首出投臺軍主胡松各以王侯還第不自安謀為身計",
+      "paragraph_ids": [
+        "c-nanshi-044-xiao-zhaozhou-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020": "c-nanshi-044-xiao-zhaozhou-complete:p003"
+      },
+      "mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-xiao-zhaozhou-complete",
+      "source_id": "s-nanshi-044-xiao-zhaozhou-complete-ws754404",
+      "work_title": "南史"
+    },
+    {
       "number": 144,
       "category": "",
       "title": "中興元年昭冑兄弟及桑偃伏誅",
@@ -385,6 +421,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-044-xiao-zhaozhou-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-xiao-zhaozhou-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·蕭昭胄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·蕭昭胄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-zhaozhou/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-zizhitongjian-144-zhaozhou-brothers",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-144",
@@ -446,6 +509,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044zhaozhou-brothers",
+      "subject_person_id": "x3q_cqm_dup_A",
+      "object_person_id": "x3q_cqm_dup_B",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zhaozhou-complete",
+          "source_id": "s-nanshi-044-xiao-zhaozhou-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zhaozhou-complete:p003",
+          "quote": "及陳顯達起事王侯復入宮昭胄懲往時之懼與弟永新侯昭穎逃奔江西變形為道人崔慧景舉兵昭胄兄弟出投之慧景敗昭胄兄弟首出投臺軍主胡松各以王侯還第不自安謀為身計",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0011",
+          "object_person_mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "永新侯昭穎為昭胄弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -454,6 +543,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-xiao-zhaozhou-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "x3q_cqm_dup_B",
+      "source_quote": "及陳顯達起事王侯復入宮昭胄懲往時之懼與弟永新侯昭穎逃奔江西變形為道人",
+      "reading": "陳顯達起兵見東昏侯紀永元元年（499）十一月；昭胄與弟昭穎變裝同逃。",
+      "note": "陳顯達起兵見東昏侯紀永元元年（499）十一月；昭胄與弟昭穎變裝同逃。",
+      "paragraph_id": "c-nanshi-044-xiao-zhaozhou-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-zhaozhou-complete",
+      "source_id": "s-nanshi-044-xiao-zhaozhou-complete-ws754404"
+    }
+  ],
   "person_ids": [
     "x3q_cqm_dup_B"
   ],
@@ -541,6 +646,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044zhaozhou-brothers",
+      "subject_person_id": "x3q_cqm_dup_A",
+      "object_person_id": "x3q_cqm_dup_B",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zhaozhou-complete",
+          "source_id": "s-nanshi-044-xiao-zhaozhou-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zhaozhou-complete:p003",
+          "quote": "及陳顯達起事王侯復入宮昭胄懲往時之懼與弟永新侯昭穎逃奔江西變形為道人崔慧景舉兵昭胄兄弟出投之慧景敗昭胄兄弟首出投臺軍主胡松各以王侯還第不自安謀為身計",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0011",
+          "object_person_mention_id": "c-nanshi-044-xiao-zhaozhou-complete:p003:m0020"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "永新侯昭穎為昭胄弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

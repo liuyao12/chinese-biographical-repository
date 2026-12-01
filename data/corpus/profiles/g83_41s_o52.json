@@ -6,7 +6,8 @@
   "identity_note": "南齊書焦度傳明言祖文珪。",
   "review": "ai_provisional",
   "names": [
-    "文珪"
+    "文珪",
+    "祖文珪"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death",
       "source_id": "s-nanqishu-030-jiaodu-at-wangjingwens-death-ws1513917",
       "work_title": "南齊書"
+    },
+    {
+      "number": 46,
+      "category": "",
+      "title": "南史卷四十六·焦度",
+      "paragraph_id": "c-nanshi-046-jiao-du-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "焦度字文績，南安氐也。祖文珪，避難居仇池。宋元嘉中，裴方明平楊難當，度父明與千餘家隨居襄陽，乃立天水郡略陽縣以居之。",
+      "paragraph_ids": [
+        "c-nanshi-046-jiao-du-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-046-jiao-du-complete:p001:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-046-jiao-du-complete:p001:m0011": "c-nanshi-046-jiao-du-complete:p001"
+      },
+      "mention_id": "c-nanshi-046-jiao-du-complete:p001:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-046-jiao-du-complete:p001:m0011",
+          "mention_ids": [
+            "c-nanshi-046-jiao-du-complete:p001:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-046",
+      "chapter_id": "c-nanshi-046-jiao-du-complete",
+      "source_id": "s-nanshi-046-jiao-du-complete-ws1748881",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +110,33 @@
           "character_conversion": {},
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-046-jiao-du-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-046",
+      "source_id": "s-nanshi-046-jiao-du-complete-ws1748881",
+      "source": {
+        "title": "南史卷四十六·焦度",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748881",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748881",
+        "revision_id": 1748881,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十六·焦度",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi046-ws1748881.wikitext",
+        "raw_file_sha256": "91fd37788316bd586949064c49a72b07eb587f52328cb440e8ac7357e94cb48f",
+        "transcription_layout": "wikisource_mixed_indented_prose",
+        "collation_witnesses": [
+          "source-evidence/nanshi046-jiao-du/volume-reading.json"
+        ]
       }
     }
   ],
@@ -113,6 +176,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-046-jiao-du-complete:textual_variant1-11",
+      "kind": "textual_variant",
+      "person_id": "g83_41s_o52",
+      "source_quote": "祖文珪，避難居仇池。",
+      "reading": "南史祖文珪避難居仇池，齊書說避難至襄陽，世系原名相合，地點分證。",
+      "note": "南史祖文珪避難居仇池，齊書說避難至襄陽，世系原名相合，地點分證。",
+      "paragraph_id": "c-nanshi-046-jiao-du-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 21,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-046-jiao-du-complete",
+      "source_id": "s-nanshi-046-jiao-du-complete-ws1748881"
+    }
+  ],
   "person_ids": [
     "g83_41s_o52"
   ],

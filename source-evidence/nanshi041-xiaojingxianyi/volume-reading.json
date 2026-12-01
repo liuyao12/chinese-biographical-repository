@@ -1,0 +1,859 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "title": "南齊書卷三十八·蕭景先與蕭毅",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2273226"
+    },
+    {
+      "path": "sources/nanqishu/nanqishu006-ws2311630.wikitext",
+      "title": "南齊書卷六·明帝紀",
+      "revision": 2311630,
+      "sha256": "e7ada4fcb0bc732993f40d1e23f8250e09c37d2e3e42e6e19986d2ab0b3a2f29",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2311630"
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "title": "南史卷四十一通行轉錄·蕭景先與蕭毅",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1552313"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "左",
+      "received_line": 23,
+      "quote": "新吳侯景先髙帝從子也",
+      "reading": "從子、祖父、母孔氏、淮陰、爵與改名、車折。",
+      "pdf_sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        38,
+        226,
+        553,
+        1095
+      ],
+      "raster_size": [
+        1300,
+        1185
+      ],
+      "raster_sha256": "aebf1c5c9aac2a3a689dc3eea35c184bb0b0c4cdb6470d775e7f10f7234fe5e8",
+      "crop_sha256": "0fea9d3f51c9fa0bb769618dc818ae4bdbbb62bedf54dda23841a8b28177eb52",
+      "local_crop_filename": "pdf-61-jingxian-origin.jpg"
+    },
+    {
+      "pdf_page": 62,
+      "half": "右",
+      "received_line": 23,
+      "quote": "領軍今日故當無折轅事邪",
+      "reading": "武帝與景先談折轅、出任領軍及盆城異聞。",
+      "pdf_sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        672,
+        226,
+        1262,
+        1095
+      ],
+      "raster_size": [
+        1300,
+        1185
+      ],
+      "raster_sha256": "108eafae872bc56ef4230029ad2960c61a0245f65975e7ab5c1d6aa01b0f8206",
+      "crop_sha256": "824ab19daaa5d801bd65590626da78dc1114af1aa5d9cf8954369c33d5445312",
+      "local_crop_filename": "pdf-62-jingxian-service-and-basin-city.jpg"
+    },
+    {
+      "pdf_page": 62,
+      "half": "左",
+      "received_line": 23,
+      "quote": "子毅位北中郎司馬",
+      "reading": "丹陽尹、臨死與諡忠、子毅官與王晏事。",
+      "pdf_sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        975,
+        226,
+        1262,
+        1095
+      ],
+      "raster_size": [
+        1300,
+        1185
+      ],
+      "raster_sha256": "108eafae872bc56ef4230029ad2960c61a0245f65975e7ab5c1d6aa01b0f8206",
+      "crop_sha256": "ac1c7921c2ce876a0814a6fedeea61058fac3e47ff8b7986943ea44507033fd8",
+      "local_crop_filename": "pdf-62-jingxian-end-and-yi.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蕭景先",
+      "raw_spans": [
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 0,
+          "end_codepoint": 27,
+          "opening": "　　新吳侯景先髙帝從子也",
+          "closing": "員外郎父敬宗始興王國中軍"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 27,
+          "end_codepoint": 51,
+          "opening": "景先少孤有至性隨母孔氏為",
+          "closing": "舅氏鞠養髙帝嘉之常相提攜"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 51,
+          "end_codepoint": 99,
+          "opening": "及鎮淮隂以景先領軍主自隨",
+          "closing": "帝寧朔府司馬自此常相隨逐"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 99,
+          "end_codepoint": 143,
+          "opening": "{{YL|建元元年}}為",
+          "closing": "名道先乃改為景先以避上諱"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 143,
+          "end_codepoint": 191,
+          "opening": "初武帝少年與景先共車行泥",
+          "closing": "脱作領軍亦不得忘今日艱辛"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 191,
+          "end_codepoint": 241,
+          "opening": "及武帝踐阼詔以景先為兼領",
+          "closing": "日故當無折轅事邪景先奉謝"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 241,
+          "end_codepoint": 301,
+          "opening": "景先事上盡心故恩寵特密初",
+          "closing": "甲仗從廉察左右尋進爵為侯"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 301,
+          "end_codepoint": 372,
+          "opening": "始昇明中沈攸之於荆州舉兵",
+          "closing": "語訖不復言即窮討之了不見"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 372,
+          "end_codepoint": 408,
+          "opening": "明旦以白帝帝曰攸之自無所",
+          "closing": "曰寧有作理尋而攸之首至及"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 408,
+          "end_codepoint": 455,
+          "opening": "{{YL|永明三年}}詔",
+          "closing": "假節司州諸軍事卒諡曰忠侯"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-041-xiaojingxian-complete:p001",
+        "c-nanshi-041-xiaojingxian-complete:p002",
+        "c-nanshi-041-xiaojingxian-complete:p003",
+        "c-nanshi-041-xiaojingxian-complete:p004",
+        "c-nanshi-041-xiaojingxian-complete:p005",
+        "c-nanshi-041-xiaojingxian-complete:p006",
+        "c-nanshi-041-xiaojingxian-complete:p007",
+        "c-nanshi-041-xiaojingxian-complete:p008",
+        "c-nanshi-041-xiaojingxian-complete:p009",
+        "c-nanshi-041-xiaojingxian-complete:p010"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "蕭毅",
+      "raw_spans": [
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 455,
+          "end_codepoint": 483,
+          "opening": "子毅位北中郎司馬性奢豪好",
+          "closing": "帝所疑忌王晏事敗幷陷誅之"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-041-xiaoyi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "ngw_hmv_7k0_AA",
+      "reading": "齊書同年同職，別具封邑。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p004",
+      "quote": "建元元年為太子左衛率封新吳縣伯",
+      "start_codepoint": 0,
+      "end_codepoint": 15
+    },
+    {
+      "person_id": "ngw_hmv_7k0_AA",
+      "reading": "南齊書聯繫昇明初任及鎮盆城。江州盆城故事在任丹陽尹之前。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p008",
+      "quote": "始昇明中沈攸之於荆州舉兵武帝時鎮江州盆城",
+      "start_codepoint": 0,
+      "end_codepoint": 20
+    },
+    {
+      "person_id": "ngw_hmv_7k0_AA",
+      "reading": "南史具永明三年任丹陽。南齊書本傳在五年司州軍令前敘任。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p010",
+      "quote": "永明三年詔以景先為丹陽尹",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "person_id": "ngw_hmv_7k0_AA",
+      "reading": "南齊書繫永明五年督司州諸軍，軍未還時遇疾卒，年五十。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p010",
+      "quote": "後假節司州諸軍事卒諡曰忠侯",
+      "start_codepoint": 27,
+      "end_codepoint": 40
+    },
+    {
+      "person_id": "z5d_bpj_ti9",
+      "reading": "齊明帝紀載建武四年正月丙辰王晏伏誅。蕭毅連坐據本傳，月日不直接互移。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaoyi-complete:p001",
+      "quote": "為明帝所疑忌王晏事敗幷陷誅之",
+      "start_codepoint": 14,
+      "end_codepoint": 28
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:identity1-2",
+      "kind": "identity",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "新吳侯景先髙帝從子也祖爰之員外郎父敬宗始興王國中軍",
+      "reading": "高帝從子，祖爰之，父敬宗，南齊書同。",
+      "note": "高帝從子，祖爰之，父敬宗，南齊書同。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "ola_uee_uz8",
+      "source_quote": "景先少孤有至性隨母孔氏為舅氏鞠養",
+      "reading": "南史補明母姓。舅氏鞠養，不署其名。南齊書同記少父喪。",
+      "note": "南史補明母姓。舅氏鞠養，不署其名。南齊書同記少父喪。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review3-20",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "武帝為廣興郡啓髙帝求景先同行除武帝寧朔府司馬",
+      "reading": "啓求者蕭賾，太祖允。司馬任屬蕭賾之府。",
+      "note": "啓求者蕭賾，太祖允。司馬任屬蕭賾之府。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p003",
+      "start_codepoint": 20,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:chronology4-0",
+      "kind": "chronology",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "建元元年為太子左衛率封新吳縣伯",
+      "reading": "齊書同年同職，別具封邑。",
+      "note": "齊書同年同職，別具封邑。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:identity4-22",
+      "kind": "identity",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "景先本名道先乃改為景先以避上諱",
+      "reading": "保留改名與書中原因。",
+      "note": "保留改名與書中原因。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p004",
+      "start_codepoint": 22,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review5-17",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "至領軍府西門車轅折俱狼狽",
+      "reading": "折轅時與蕭賾共車。",
+      "note": "折轅時與蕭賾共車。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p005",
+      "start_codepoint": 17,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review6-0",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "及武帝踐阼詔以景先為兼領軍將軍",
+      "reading": "南齊書另先列侍中、左軍，再兼領軍。",
+      "note": "南齊書另先列侍中、左軍，再兼領軍。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review7-14",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "上坐景陽樓召景先語故舊唯豫章王一人在席而已",
+      "reading": "諸人角色依語境，豫章王為蕭嶷。南齊書同。",
+      "note": "諸人角色依語境，豫章王為蕭嶷。南齊書同。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p007",
+      "start_codepoint": 14,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:chronology8-0",
+      "kind": "chronology",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "始昇明中沈攸之於荆州舉兵武帝時鎮江州盆城",
+      "reading": "南齊書聯繫昇明初任及鎮盆城。江州盆城故事在任丹陽尹之前。",
+      "note": "南齊書聯繫昇明初任及鎮盆城。江州盆城故事在任丹陽尹之前。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p008",
+      "start_codepoint": 0,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review8-27",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "壍中有小兒呼蕭丹陽",
+      "reading": "本傳記未見小兒所在。蕭丹陽在故事所指是蕭景先。",
+      "note": "本傳記未見小兒所在。蕭丹陽在故事所指是蕭景先。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p008",
+      "start_codepoint": 27,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:source_review9-13",
+      "kind": "source_review",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "焉知汝後不作丹陽尹",
+      "reading": "蕭賾回答，與永明任丹陽的後句相照。",
+      "note": "蕭賾回答，與永明任丹陽的後句相照。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p009",
+      "start_codepoint": 13,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:chronology10-0",
+      "kind": "chronology",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "永明三年詔以景先為丹陽尹",
+      "reading": "南史具永明三年任丹陽。南齊書本傳在五年司州軍令前敘任。",
+      "note": "南史具永明三年任丹陽。南齊書本傳在五年司州軍令前敘任。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p010",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaojingxian-complete:chronology10-27",
+      "kind": "chronology",
+      "person_id": "ngw_hmv_7k0_AA",
+      "source_quote": "後假節司州諸軍事卒諡曰忠侯",
+      "reading": "南齊書繫永明五年督司州諸軍，軍未還時遇疾卒，年五十。",
+      "note": "南齊書繫永明五年督司州諸軍，軍未還時遇疾卒，年五十。",
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p010",
+      "start_codepoint": 27,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaoyi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "z5d_bpj_ti9",
+      "source_quote": "子毅位北中郎司馬性奢豪好弓馬",
+      "reading": "承景先子，南齊書有較詳官次與遇害。",
+      "note": "承景先子，南齊書有較詳官次與遇害。",
+      "paragraph_id": "c-nanshi-041-xiaoyi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaoyi-complete:chronology1-14",
+      "kind": "chronology",
+      "person_id": "z5d_bpj_ti9",
+      "source_quote": "為明帝所疑忌王晏事敗幷陷誅之",
+      "reading": "齊明帝紀載建武四年正月丙辰王晏伏誅。蕭毅連坐據本傳，月日不直接互移。",
+      "note": "齊明帝紀載建武四年正月丙辰王晏伏誅。蕭毅連坐據本傳，月日不直接互移。",
+      "paragraph_id": "c-nanshi-041-xiaoyi-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "史文以車折與塹中所聞前後照應。兩處語句各依發言當時的職位，蕭丹陽之稱並非當時任職。孔氏只由當傳母姓認定。",
+    "齊書記蕭景先遺令點名毅、貞等子，其中貞與其他子未在南史本傳展開。"
+  ],
+  "volume_scope": {
+    "revision": 754402,
+    "raw_path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-siku-ws754402.wikitext",
+    "sha256": "8b767ddda292b28bf9cf8fe12dc0d38d1047841385384b7e7c645c2e7260e720",
+    "previous_review": "source-evidence/nanshi041-xiaomianbaozhi/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 23,
+        "last_line": 23,
+        "start_codepoint": 0,
+        "end_codepoint": 483
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "ngw_hmv_7k0_AA",
+      "related_person_id": "47p_kjh_ez7",
+      "relationship": "nephew",
+      "reading": "從子為原親稱；不硬推祖父與高帝的服屬。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p001",
+      "quote": "髙帝從子也",
+      "start_codepoint": 7,
+      "end_codepoint": 12
+    },
+    {
+      "subject_person_id": "ngw_hmv_7k0_AA",
+      "related_person_id": "ngw_hmv_7k0",
+      "relationship": "grandfather",
+      "reading": "祖來於景先之稱。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p001",
+      "quote": "祖爰之員外郎",
+      "start_codepoint": 12,
+      "end_codepoint": 18
+    },
+    {
+      "subject_person_id": "ngw_hmv_7k0_AA",
+      "related_person_id": "ngw_hmv_7k0_A",
+      "relationship": "father",
+      "reading": "敬宗為父。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p001",
+      "quote": "父敬宗始興王國中軍",
+      "start_codepoint": 18,
+      "end_codepoint": 27
+    },
+    {
+      "subject_person_id": "ngw_hmv_7k0_AA",
+      "related_person_id": "ola_uee_uz8",
+      "relationship": "mother",
+      "reading": "正文母姓孔，養者舅氏。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p002",
+      "quote": "隨母孔氏為舅氏鞠養",
+      "start_codepoint": 7,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "z5d_bpj_ti9",
+      "related_person_id": "ngw_hmv_7k0_AA",
+      "relationship": "father",
+      "reading": "承蕭景先子，南齊書同。",
+      "received_line": 23,
+      "paragraph_id": "c-nanshi-041-xiaoyi-complete:p001",
+      "quote": "子毅位北中郎司馬",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    }
+  ],
+  "quotation_readings": [
+    {
+      "title": "車折時蕭景先語",
+      "speaker": "蕭景先",
+      "recipient": "蕭賾",
+      "fragments": [
+        {
+          "received_line": 23,
+          "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p005",
+          "quote": "兩人脱作領軍亦不得忘今日艱辛",
+          "start_codepoint": 34,
+          "end_codepoint": 48
+        }
+      ]
+    },
+    {
+      "title": "兼領軍拜後詔語",
+      "speaker": "齊武帝",
+      "recipient": "蕭景先",
+      "fragments": [
+        {
+          "received_line": 23,
+          "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p006",
+          "quote": "領軍今日故當無折轅事邪",
+          "start_codepoint": 35,
+          "end_codepoint": 46
+        }
+      ]
+    },
+    {
+      "title": "盆城異聞",
+      "speaker": "自壍中所聞之聲",
+      "recipient": "蕭景先",
+      "fragments": [
+        {
+          "received_line": 23,
+          "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p008",
+          "quote": "賊尋當平何事嚴防",
+          "start_codepoint": 51,
+          "end_codepoint": 59
+        }
+      ]
+    },
+    {
+      "title": "永明任丹陽",
+      "speaker": "齊武帝",
+      "recipient": "蕭景先",
+      "fragments": [
+        {
+          "received_line": 23,
+          "paragraph_id": "c-nanshi-041-xiaojingxian-complete:p010",
+          "quote": "此授欲驗徃年盆城壍空中言耳",
+          "start_codepoint": 14,
+          "end_codepoint": 27
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 11,
+      "reading": "齊書另明籍貫。",
+      "quote": "蕭景先，南蘭陵蘭陵人，太祖從子也",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 11,
+      "reading": "祖與父。",
+      "quote": "祖爰之，員外郎。父敬宗，始興王國中軍",
+      "start_codepoint": 19,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 13,
+      "reading": "早孤。",
+      "quote": "景先少遭父喪，有至性",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "軍主。",
+      "quote": "太祖鎮淮陰，景先以本官領軍主自隨",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "齊武帝自求。",
+      "quote": "世祖爲廣興郡，啓太祖求景先同行",
+      "start_codepoint": 50,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "司馬所屬。",
+      "quote": "除世祖寧朔府司馬",
+      "start_codepoint": 66,
+      "end_codepoint": 74
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "昇明初任及盆城。",
+      "quote": "昇明初，爲世祖征虜府司馬，領新蔡太守，隨上鎮盆城",
+      "start_codepoint": 128,
+      "end_codepoint": 152
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "封爵年。",
+      "quote": "{{YL|建元元年}}，遷太子左衞率，封新吳縣伯，邑五百戶",
+      "start_codepoint": 192,
+      "end_codepoint": 221
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 15,
+      "reading": "本名與改名。",
+      "quote": "景先本名道先，乃改避上諱",
+      "start_codepoint": 222,
+      "end_codepoint": 234
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 21,
+      "reading": "踐阼後官履。",
+      "quote": "世祖卽位，徵爲侍中，領左軍將軍，尋兼領軍將軍",
+      "start_codepoint": 2,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 21,
+      "reading": "豫章王與敘舊。",
+      "quote": "上坐景陽樓召景先語故舊，唯豫章王一人在席而已",
+      "start_codepoint": 42,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 21,
+      "reading": "丹陽任。",
+      "quote": "遷征虜將軍、丹陽尹",
+      "start_codepoint": 121,
+      "end_codepoint": 130
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 23,
+      "reading": "接永明朝，本段末軍事在五年。",
+      "quote": "五年，荒人桓天生引蠻虜於雍州界上",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 23,
+      "reading": "制命。",
+      "quote": "可假節，司州諸軍皆受節度",
+      "start_codepoint": 93,
+      "end_codepoint": 105
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 25,
+      "reading": "軍中遇疾。",
+      "quote": "軍未還，遇疾",
+      "start_codepoint": 2,
+      "end_codepoint": 8
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 25,
+      "reading": "年齡。",
+      "quote": "卒，時年五十",
+      "start_codepoint": 374,
+      "end_codepoint": 380
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 25,
+      "reading": "本諡。",
+      "quote": "諡曰忠侯",
+      "start_codepoint": 532,
+      "end_codepoint": 536
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 27,
+      "reading": "子毅官。",
+      "quote": "建武初，爲撫軍司馬，遷北中郎司馬",
+      "start_codepoint": 49,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/nanqi040-ziliang/ws2273226.wikitext",
+      "revision": 2273226,
+      "sha256": "7d3c0710dcfc9ca462b31e469237757b9e7c87b252d206c4d96847fb2a0d1829",
+      "line": 27,
+      "reading": "子毅性與末事。",
+      "quote": "毅性奢豪，好弓馬，爲高宗所疑忌。王晏事敗，幷陷誅之",
+      "start_codepoint": 76,
+      "end_codepoint": 101
+    },
+    {
+      "path": "sources/nanqishu/nanqishu006-ws2311630.wikitext",
+      "revision": 2311630,
+      "sha256": "e7ada4fcb0bc732993f40d1e23f8250e09c37d2e3e42e6e19986d2ab0b3a2f29",
+      "line": 57,
+      "reading": "建武四年正月段，朔干支自有校記。",
+      "quote": "四年春正月庚午，大赦。",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "path": "sources/nanqishu/nanqishu006-ws2311630.wikitext",
+      "revision": 2311630,
+      "sha256": "e7ada4fcb0bc732993f40d1e23f8250e09c37d2e3e42e6e19986d2ab0b3a2f29",
+      "line": 57,
+      "reading": "月份承上，蕭毅事據本傳。",
+      "quote": "丙辰，尚書令王晏伏誅。",
+      "start_codepoint": 248,
+      "end_codepoint": 259
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 74,
+      "reading": "祖父次序。",
+      "quote": "祖爰之，員外郎。父敬宗，始興王國中軍",
+      "start_codepoint": 12,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 76,
+      "reading": "母孔氏及舅。",
+      "quote": "隨母孔氏，為舅氏鞠養",
+      "start_codepoint": 9,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 78,
+      "reading": "本名。",
+      "quote": "景先本名道先",
+      "start_codepoint": 35,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 80,
+      "reading": "折轅語。",
+      "quote": "兩人脫作領軍，亦不得忘今日艱辛",
+      "start_codepoint": 43,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 84,
+      "reading": "任丹陽年份。",
+      "quote": "{{YL|永明三年}}，詔以景先為丹陽尹",
+      "start_codepoint": 134,
+      "end_codepoint": 154
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 86,
+      "reading": "子附段。",
+      "quote": "子毅，位北中郎司馬",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第251冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf",
+    "sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      61,
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124072992"
+  }
+}

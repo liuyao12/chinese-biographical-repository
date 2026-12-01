@@ -7,11 +7,57 @@
   "review": "ai_provisional",
   "names": [
     "百歲母",
-    "母"
+    "母",
+    "百嵗母"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 41,
+      "category": "",
+      "title": "南史卷四十一·蕭坦之",
+      "paragraph_id": "c-nanshi-041-xiaotanzhi-complete:p010",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "曰廢天子古來大事比聞曹道剛朱隆之等轉已猜疑衛尉明日若不就事無所復及弟有百嵗母豈能坐聼禍敗政應作餘計耳諶惶遽明日遂廢帝坦之力也",
+      "paragraph_ids": [
+        "c-nanshi-041-xiaotanzhi-complete:p010",
+        "c-nanshi-041-xiaotanzhi-complete:p012"
+      ],
+      "mention_ids": [
+        "c-nanshi-041-xiaotanzhi-complete:p010:m0049",
+        "c-nanshi-041-xiaotanzhi-complete:p012:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-041-xiaotanzhi-complete:p010:m0049": "c-nanshi-041-xiaotanzhi-complete:p010",
+        "c-nanshi-041-xiaotanzhi-complete:p012:m0014": "c-nanshi-041-xiaotanzhi-complete:p012"
+      },
+      "mention_id": "c-nanshi-041-xiaotanzhi-complete:p010:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaotanzhi-complete:p010:m0049",
+          "mention_ids": [
+            "c-nanshi-041-xiaotanzhi-complete:p010:m0049"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaotanzhi-complete:p012:m0014",
+          "mention_ids": [
+            "c-nanshi-041-xiaotanzhi-complete:p012:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "chapter_id": "c-nanshi-041-xiaotanzhi-complete",
+      "source_id": "s-nanshi-041-xiaotanzhi-complete-ws754402",
+      "work_title": "南史"
+    },
     {
       "number": 42,
       "category": "",
@@ -85,6 +131,33 @@
           "source-evidence/nanqi042-roll/tanzhi-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-041-xiaotanzhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "source_id": "s-nanshi-041-xiaotanzhi-complete-ws754402",
+      "source": {
+        "title": "南史卷四十一·蕭坦之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "revision_id": 754402,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十一·蕭坦之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-siku-ws754402.wikitext",
+        "raw_file_sha256": "8b767ddda292b28bf9cf8fe12dc0d38d1047841385384b7e7c645c2e7260e720",
+        "transcription_layout": "nanshi041_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi041-xiaotanzhi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -122,6 +195,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-041-xiaotanzhi-complete:source_review10-47",
+      "kind": "source_review",
+      "person_id": "pqa_4c1_hmy",
+      "source_quote": "弟有百嵗母豈能坐聼禍敗",
+      "reading": "坦之對諶自稱弟，在同族話語中自謙；自述母高齡，沒有用它推算生卒。",
+      "note": "坦之對諶自稱弟，在同族話語中自謙；自述母高齡，沒有用它推算生卒。",
+      "paragraph_id": "c-nanshi-041-xiaotanzhi-complete:p010",
+      "start_codepoint": 47,
+      "end_codepoint": 58,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-041-xiaotanzhi-complete",
+      "source_id": "s-nanshi-041-xiaotanzhi-complete-ws754402"
+    },
+    {
+      "id": "c-nanshi-041-xiaotanzhi-complete:chronology12-10",
+      "kind": "chronology",
+      "person_id": "pqa_4c1_hmy",
+      "source_quote": "永元元年母憂起復職加將軍置府",
+      "reading": "499 年坦之母喪及起復，通行本、齊書明加右將軍。",
+      "note": "499 年坦之母喪及起復，通行本、齊書明加右將軍。",
+      "paragraph_id": "c-nanshi-041-xiaotanzhi-complete:p012",
+      "start_codepoint": 10,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-041-xiaotanzhi-complete",
+      "source_id": "s-nanshi-041-xiaotanzhi-complete-ws754402"
+    }
+  ],
   "person_ids": [
     "pqa_4c1_hmy"
   ],

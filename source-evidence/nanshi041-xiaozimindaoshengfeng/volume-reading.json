@@ -1,0 +1,739 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "title": "南齊書卷四十五·蕭子珉、蕭道生及蕭鳳",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2273185"
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "title": "南史卷四十一通行轉錄·蕭子珉、蕭道生及蕭鳳",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1552313"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 56,
+      "half": "右",
+      "received_line": 17,
+      "quote": "明帝立以永陽王子珉仍本國繼元王為孫",
+      "reading": "蕭子珉續繼為孫、字與永泰見害。",
+      "pdf_sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf#page=56",
+      "crop_box": [
+        672,
+        226,
+        893,
+        1095
+      ],
+      "raster_size": [
+        1300,
+        1192
+      ],
+      "raster_sha256": "988557240756463919823a7c09cf4d212ae8c041cd8270d1b0dd1dd54beddbaa",
+      "crop_sha256": "e796a461e2ae766068aacb3115ce2a480753790936d4e3cff05af49d7ff36c8e",
+      "local_crop_filename": "pdf-56-zimin-adopted-successor.jpg"
+    },
+    {
+      "pdf_page": 56,
+      "half": "左",
+      "received_line": 18,
+      "quote": "始安貞王道生字孝伯",
+      "reading": "子坦奉後接始安王道生與三子，蕭鳳字與諡。",
+      "pdf_sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf#page=56",
+      "crop_box": [
+        38,
+        226,
+        629,
+        1095
+      ],
+      "raster_size": [
+        1300,
+        1192
+      ],
+      "raster_sha256": "988557240756463919823a7c09cf4d212ae8c041cd8270d1b0dd1dd54beddbaa",
+      "crop_sha256": "77cf893babed2a98009be850a1c0be2161ea20e8540aeadb29f263bde5c67787",
+      "local_crop_filename": "pdf-56-daosheng-and-feng.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蕭子珉",
+      "raw_spans": [
+        {
+          "first_line": 17,
+          "last_line": 17,
+          "start_codepoint": 527,
+          "end_codepoint": 544,
+          "opening": "明帝立以永陽王子珉仍本國",
+          "closing": "陽王子珉仍本國繼元王為孫"
+        },
+        {
+          "first_line": 17,
+          "last_line": 17,
+          "start_codepoint": 544,
+          "end_codepoint": 566,
+          "opening": "子珉字雲璵武帝第二十子也",
+          "closing": "子也初封義安郡王後改永陽"
+        },
+        {
+          "first_line": 17,
+          "last_line": 17,
+          "start_codepoint": 566,
+          "end_codepoint": 593,
+          "opening": "{{YL|永泰元年}}見",
+          "closing": "武陵昭王曄子子坦奉元王後"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-041-xiaozi-min-complete:p001",
+        "c-nanshi-041-xiaozi-min-complete:p002",
+        "c-nanshi-041-xiaozi-min-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "蕭道生",
+      "raw_spans": [
+        {
+          "first_line": 18,
+          "last_line": 18,
+          "start_codepoint": 0,
+          "end_codepoint": 31,
+          "opening": "　　始安貞王道生字孝伯髙",
+          "closing": "奉朝請卒髙帝即位追加封諡"
+        },
+        {
+          "first_line": 18,
+          "last_line": 18,
+          "start_codepoint": 31,
+          "end_codepoint": 63,
+          "opening": "三子長鳳次鸞是為明帝次{",
+          "closing": "3509}}是為安陸昭王"
+        },
+        {
+          "first_line": 18,
+          "last_line": 18,
+          "start_codepoint": 82,
+          "end_codepoint": 118,
+          "opening": "{{YL|建武元年}}明",
+          "closing": "后立寢廟於御道西陵曰修安"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-041-xiaodaosheng-complete:p001",
+        "c-nanshi-041-xiaodaosheng-complete:p002",
+        "c-nanshi-041-xiaodaosheng-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "蕭鳳",
+      "raw_spans": [
+        {
+          "first_line": 18,
+          "last_line": 18,
+          "start_codepoint": 63,
+          "end_codepoint": 82,
+          "opening": "鳳字景慈仕宋位正員郎卒髙",
+          "closing": "正員郎卒髙帝即位諡靖世子"
+        },
+        {
+          "first_line": 18,
+          "last_line": 18,
+          "start_codepoint": 118,
+          "end_codepoint": 157,
+          "opening": "追封鳳始安靖王改華林鳳莊",
+          "closing": "鳥而改鸞鳥為神雀子遥光嗣"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-041-xiaofeng-complete:p001",
+        "c-nanshi-041-xiaofeng-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "kix_r92_2ed_N",
+      "reading": "南齊書初封作義安王，繫永明七年，後改永陽。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p002",
+      "quote": "初封義安郡王後改永陽",
+      "start_codepoint": 12,
+      "end_codepoint": 22
+    },
+    {
+      "person_id": "kix_r92_2ed_N",
+      "reading": "南齊書本傳同年並載年十四。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p003",
+      "quote": "永泰元年見害",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "person_id": "98q_mll_d6v",
+      "reading": "齊明帝尊先父與其配。另有御道西寢廟、修安陵。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p003",
+      "quote": "建武元年明帝追尊道生為景皇妃江氏為后",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "98q_mll_d6v_A",
+      "reading": "承前建武元年，南齊書另舉贈官。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p002",
+      "quote": "追封鳳始安靖王",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-041-xiaozi-min-complete:source_review1-4",
+      "kind": "source_review",
+      "person_id": "kix_r92_2ed_N",
+      "source_quote": "永陽王子珉仍本國繼元王為孫",
+      "reading": "明帝立後仍永陽原封，出繼元王以孫行承後。南齊書明同。不補中間嗣父。",
+      "note": "明帝立後仍永陽原封，出繼元王以孫行承後。南齊書明同。不補中間嗣父。",
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p001",
+      "start_codepoint": 4,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaozi-min-complete:identity2-0",
+      "kind": "identity",
+      "person_id": "kix_r92_2ed_N",
+      "source_quote": "子珉字雲璵武帝第二十子也",
+      "reading": "子珉名與字，為齊武帝第二十子；通行南史作子瑉，南齊書子珉。",
+      "note": "子珉名與字，為齊武帝第二十子；通行南史作子瑉，南齊書子珉。",
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaozi-min-complete:chronology2-12",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_N",
+      "source_quote": "初封義安郡王後改永陽",
+      "reading": "南齊書初封作義安王，繫永明七年，後改永陽。",
+      "note": "南齊書初封作義安王，繫永明七年，後改永陽。",
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p002",
+      "start_codepoint": 12,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaozi-min-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_N",
+      "source_quote": "永泰元年見害",
+      "reading": "南齊書本傳同年並載年十四。",
+      "note": "南齊書本傳同年並載年十四。",
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaozi-min-complete:source_review3-6",
+      "kind": "source_review",
+      "person_id": "6z9_z3d_zvb",
+      "source_quote": "復以武陵昭王曄子子坦奉元王後",
+      "reading": "曄為生父。南齊書明稱第三子，奉元王後的禮制措詞兩書同。",
+      "note": "曄為生父。南齊書明稱第三子，奉元王後的禮制措詞兩書同。",
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p003",
+      "start_codepoint": 6,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaodaosheng-complete:identity1-2",
+      "kind": "identity",
+      "person_id": "98q_mll_d6v",
+      "source_quote": "始安貞王道生字孝伯髙帝次兄也",
+      "reading": "道成次兄，先卷首道度為長兄。",
+      "note": "道成次兄，先卷首道度為長兄。",
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaodaosheng-complete:source_review1-16",
+      "kind": "source_review",
+      "person_id": "98q_mll_d6v",
+      "source_quote": "仕宋位奉朝請卒髙帝即位追加封諡",
+      "reading": "宋世職、卒，南齊書明建元元年追封。",
+      "note": "宋世職、卒，南齊書明建元元年追封。",
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p001",
+      "start_codepoint": 16,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaodaosheng-complete:textual_variant2-0",
+      "kind": "textual_variant",
+      "person_id": "98q_mll_d6v_B",
+      "source_quote": "三子長鳳次鸞是為明帝次𬗟是為安陸昭王",
+      "reading": "三子的名次。四庫字形𬗟，通行段首沔，南齊書緬；均題安陸昭王。",
+      "note": "三子的名次。四庫字形𬗟，通行段首沔，南齊書緬；均題安陸昭王。",
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaofeng-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "98q_mll_d6v_A",
+      "source_quote": "鳳字景慈仕宋位正員郎卒髙帝即位諡靖世子",
+      "reading": "本傳追諡在高帝即位。南齊書宋世官卒、諡靖世子同。",
+      "note": "本傳追諡在高帝即位。南齊書宋世官卒、諡靖世子同。",
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaodaosheng-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "98q_mll_d6v",
+      "source_quote": "建武元年明帝追尊道生為景皇妃江氏為后",
+      "reading": "齊明帝尊先父與其配。另有御道西寢廟、修安陵。",
+      "note": "齊明帝尊先父與其配。另有御道西寢廟、修安陵。",
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaofeng-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "98q_mll_d6v_A",
+      "source_quote": "追封鳳始安靖王",
+      "reading": "承前建武元年，南齊書另舉贈官。",
+      "note": "承前建武元年，南齊書另舉贈官。",
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaofeng-complete:source_review2-7",
+      "kind": "source_review",
+      "person_id": "98q_mll_d6v_A",
+      "source_quote": "改華林鳳莊門為望賢門",
+      "reading": "追尊時的避諱，齊書同。",
+      "note": "追尊時的避諱，齊書同。",
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-041-xiaofeng-complete:source_review2-35",
+      "kind": "source_review",
+      "person_id": "98q_mll_d6v_AA",
+      "source_quote": "子遥光嗣",
+      "reading": "承蕭鳳之子。遙光的起官與行事下篇另錄。",
+      "note": "承蕭鳳之子。遙光的起官與行事下篇另錄。",
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p002",
+      "start_codepoint": 35,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "蕭鈞、蕭子珉、蕭子坦先後繼承衡陽元王祭祀關係，生父及其爵位各依原文。",
+    "安陸昭王𬗟、沔、緬用同一安陸昭王記錄。字形及爵號依各見證，江氏保留姓及后稱。"
+  ],
+  "volume_scope": {
+    "revision": 754402,
+    "raw_path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-siku-ws754402.wikitext",
+    "sha256": "8b767ddda292b28bf9cf8fe12dc0d38d1047841385384b7e7c645c2e7260e720",
+    "previous_review": "source-evidence/nanshi041-xiaodaodujun/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 17,
+        "last_line": 17,
+        "start_codepoint": 527,
+        "end_codepoint": 593
+      },
+      {
+        "first_line": 18,
+        "last_line": 18,
+        "start_codepoint": 0,
+        "end_codepoint": 157
+      }
+    ]
+  },
+  "glyph_readings": [
+    {
+      "path": "source-evidence/nanshi041-xiaozimindaoshengfeng/external/skchars-query.json",
+      "sha256": "c4b0d65c2ecf65ee7c0cd524522068b8f4a9c469cc9ac30034d2ece2db65a7d9",
+      "raw": "{{SKchar|3509}}",
+      "projected": "𬗟",
+      "reading": "模板直接展開為𬗟，通行南史段首用沔，南齊書用緬；分據原字和同人對讀。"
+    }
+  ],
+  "kinship_readings": [
+    {
+      "subject_person_id": "kix_r92_2ed_N",
+      "related_person_id": "egx_xax_4ic_A",
+      "relationship": "ritual_successor_of",
+      "reading": "出繼禮稱為孫，不補繼父。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p001",
+      "quote": "繼元王為孫",
+      "start_codepoint": 12,
+      "end_codepoint": 17
+    },
+    {
+      "subject_person_id": "kix_r92_2ed_N",
+      "related_person_id": "kix_r92_2ed",
+      "relationship": "father",
+      "reading": "生父與排行。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p002",
+      "quote": "武帝第二十子也",
+      "start_codepoint": 5,
+      "end_codepoint": 12
+    },
+    {
+      "subject_person_id": "6z9_z3d_zvb",
+      "related_person_id": "i1v_ajd_qr0",
+      "relationship": "father",
+      "reading": "南齊書另明第三子。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p003",
+      "quote": "武陵昭王曄子子坦",
+      "start_codepoint": 8,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "6z9_z3d_zvb",
+      "related_person_id": "egx_xax_4ic_A",
+      "relationship": "ritual_successor_of",
+      "reading": "子珉後，由子坦奉後。",
+      "received_line": 17,
+      "paragraph_id": "c-nanshi-041-xiaozi-min-complete:p003",
+      "quote": "子坦奉元王後",
+      "start_codepoint": 14,
+      "end_codepoint": 20
+    },
+    {
+      "subject_person_id": "98q_mll_d6v",
+      "related_person_id": "47p_kjh_ez7",
+      "relationship": "older_brother",
+      "reading": "道生為齊高帝次兄。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p001",
+      "quote": "髙帝次兄也",
+      "start_codepoint": 11,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "98q_mll_d6v_A",
+      "related_person_id": "98q_mll_d6v",
+      "relationship": "father",
+      "reading": "三子緊承道生。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p002",
+      "quote": "三子長鳳",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    },
+    {
+      "subject_person_id": "w4m_9tw_147",
+      "related_person_id": "98q_mll_d6v",
+      "relationship": "father",
+      "reading": "次子鸞即明帝。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p002",
+      "quote": "次鸞是為明帝",
+      "start_codepoint": 4,
+      "end_codepoint": 10
+    },
+    {
+      "subject_person_id": "98q_mll_d6v_B",
+      "related_person_id": "98q_mll_d6v",
+      "relationship": "father",
+      "reading": "安陸昭王是第三子。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p002",
+      "quote": "次𬗟是為安陸昭王",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    },
+    {
+      "subject_person_id": "98q_mll_d6v",
+      "related_person_id": "069_dn8_o4r_A",
+      "relationship": "spouse",
+      "reading": "其妃江氏同被追尊。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaodaosheng-complete:p003",
+      "quote": "妃江氏為后",
+      "start_codepoint": 13,
+      "end_codepoint": 18
+    },
+    {
+      "subject_person_id": "98q_mll_d6v_AA",
+      "related_person_id": "98q_mll_d6v_A",
+      "relationship": "father",
+      "reading": "承上追封鳳為始安靖王。",
+      "received_line": 18,
+      "paragraph_id": "c-nanshi-041-xiaofeng-complete:p002",
+      "quote": "子遥光嗣",
+      "start_codepoint": 35,
+      "end_codepoint": 39
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 17,
+      "reading": "仍本國並繼為孫。",
+      "quote": "明帝卽位，以永陽王子珉仍本國，繼元王爲孫",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 19,
+      "reading": "生父排行與名、字。",
+      "quote": "子珉字雲璵，世祖第二十子也",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 19,
+      "reading": "初封年。",
+      "quote": "{{YL|永明七年}}，封義安王，後改永陽",
+      "start_codepoint": 16,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 19,
+      "reading": "卒年及齒。",
+      "quote": "{{YL|永泰元年|498年}}見害，年十四",
+      "start_codepoint": 38,
+      "end_codepoint": 60
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 19,
+      "reading": "第三子明文。",
+      "quote": "復以武陵昭王曄第三子子坦奉元王後",
+      "start_codepoint": 61,
+      "end_codepoint": 77
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "字與高帝次兄。",
+      "quote": "始安貞王道生字孝伯，太祖次兄也",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "宋朝官與卒。",
+      "quote": "宋世爲奉朝請，卒",
+      "start_codepoint": 18,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "追封道生的年。",
+      "quote": "{{YL|建元元年|479年}}，追封謚",
+      "start_codepoint": 27,
+      "end_codepoint": 47
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "夫妻追尊。",
+      "quote": "{{YL|建武元年|494年}}，追尊爲景皇，妃江氏爲后",
+      "start_codepoint": 48,
+      "end_codepoint": 76
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "陵廟。",
+      "quote": "立寢廟於御道西，陵曰脩安",
+      "start_codepoint": 77,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 23,
+      "reading": "安陸昭王緬及同輩。",
+      "quote": "生子鳳、[[南齊書/卷6|高宗]]、安陸昭王緬",
+      "start_codepoint": 90,
+      "end_codepoint": 113
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 25,
+      "reading": "蕭鳳字與官。",
+      "quote": "鳳字景慈，官至正員郎",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 25,
+      "reading": "卒朝與諡。",
+      "quote": "卒於宋世。謚靖世子",
+      "start_codepoint": 13,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 25,
+      "reading": "追贈年月與加官。",
+      "quote": "明帝建武元年，贈侍中、驃騎將軍，開府儀同三司、始安靖王",
+      "start_codepoint": 23,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 25,
+      "reading": "避諱廟門。",
+      "quote": "改華林鳳莊門爲望賢門",
+      "start_codepoint": 51,
+      "end_codepoint": 61
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/nanqishu045-ws2273185.wikitext",
+      "revision": 2273185,
+      "sha256": "9a66e3bb75c98eacffcdaaf3d866e679b06966574e4f5915630697024b9c0a1b",
+      "line": 25,
+      "reading": "承鳳為父。",
+      "quote": "子遙光嗣",
+      "start_codepoint": 83,
+      "end_codepoint": 87
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 17,
+      "reading": "此本子瑉。",
+      "quote": "以永陽王子瑉仍本國繼元王為孫",
+      "start_codepoint": 21,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 19,
+      "reading": "字與父及排行同。",
+      "quote": "子瑉字雲璵，武帝第二十子也",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 19,
+      "reading": "其後承續。",
+      "quote": "復以武陵昭王曄子子坦奉元王后",
+      "start_codepoint": 33,
+      "end_codepoint": 47
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 22,
+      "reading": "沔。四庫𬗟、南齊書緬。",
+      "quote": "次沔，是為安陸昭王",
+      "start_codepoint": 49,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 22,
+      "reading": "承道生長子。",
+      "quote": "鳳字景慈，仕宋位正員郎",
+      "start_codepoint": 59,
+      "end_codepoint": 70
+    },
+    {
+      "path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-received-ws1552313.wikitext",
+      "revision": 1552313,
+      "sha256": "e7d1a41a9929cee5b4ecddd03618e36f2e844b6ce170232a64ca82c66937a074",
+      "line": 24,
+      "reading": "始安靖王為身後封。",
+      "quote": "追封鳳始安靖王",
+      "start_codepoint": 34,
+      "end_codepoint": 41
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第251冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/NLC892-411999017142-12434_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC251%E5%86%8A.pdf",
+    "sha256": "4d131b2b04fb703677c0e86dbfb645aedd49da8d583f87b9df7950f61cc8adf2",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      56
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124072992"
+  }
+}

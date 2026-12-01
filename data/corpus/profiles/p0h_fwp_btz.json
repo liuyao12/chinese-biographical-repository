@@ -6,7 +6,8 @@
   "identity_note": "齊書三十五及四十五載。",
   "review": "ai_provisional",
   "names": [
-    "區貴人"
+    "區貴人",
+    "貴人"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,70 @@
       "chapter_id": "c-nanqishu-035-wudifive-junmother",
       "source_id": "s-nanqishu-035-wudifive-junmother-ws2401782",
       "work_title": "南齊書"
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "南史卷四十一·蕭鈞",
+      "paragraph_id": "c-nanshi-041-xiaojun-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　鈞字宣禮年五嵗所生區貴人病便加慘悴左右依常以五色䬳飴之不肯食曰須侍姨差",
+      "paragraph_ids": [
+        "c-nanshi-041-xiaojun-complete:p001",
+        "c-nanshi-041-xiaojun-complete:p004",
+        "c-nanshi-041-xiaojun-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-041-xiaojun-complete:p001:m0011",
+        "c-nanshi-041-xiaojun-complete:p004:m0000",
+        "c-nanshi-041-xiaojun-complete:p005:m0021",
+        "c-nanshi-041-xiaojun-complete:p005:m0050"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-041-xiaojun-complete:p001:m0011": "c-nanshi-041-xiaojun-complete:p001",
+        "c-nanshi-041-xiaojun-complete:p004:m0000": "c-nanshi-041-xiaojun-complete:p004",
+        "c-nanshi-041-xiaojun-complete:p005:m0021": "c-nanshi-041-xiaojun-complete:p005",
+        "c-nanshi-041-xiaojun-complete:p005:m0050": "c-nanshi-041-xiaojun-complete:p005"
+      },
+      "mention_id": "c-nanshi-041-xiaojun-complete:p001:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaojun-complete:p001:m0011",
+          "mention_ids": [
+            "c-nanshi-041-xiaojun-complete:p001:m0011"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaojun-complete:p004:m0000",
+          "mention_ids": [
+            "c-nanshi-041-xiaojun-complete:p004:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaojun-complete:p005:m0021",
+          "mention_ids": [
+            "c-nanshi-041-xiaojun-complete:p005:m0021"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-041-xiaojun-complete:p005:m0050",
+          "mention_ids": [
+            "c-nanshi-041-xiaojun-complete:p005:m0050"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "chapter_id": "c-nanshi-041-xiaojun-complete",
+      "source_id": "s-nanshi-041-xiaojun-complete-ws754402",
+      "work_title": "南史"
     },
     {
       "number": 45,
@@ -200,6 +265,33 @@
         },
         "section_locator": "衡陽王鈞本生、繼後及生母"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-041-xiaojun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-041",
+      "source_id": "s-nanshi-041-xiaojun-complete-ws754402",
+      "source": {
+        "title": "南史卷四十一·蕭鈞",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754402",
+        "revision_id": 754402,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十一·蕭鈞",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi041-xiaodaodujun/external/nan041-siku-ws754402.wikitext",
+        "raw_file_sha256": "8b767ddda292b28bf9cf8fe12dc0d38d1047841385384b7e7c645c2e7260e720",
+        "transcription_layout": "nanshi041_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi041-xiaodaodujun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -262,6 +354,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan041xiaodaodujun-jun-mother",
+      "subject_person_id": "47p_kjh_ez7_G",
+      "object_person_id": "p0h_fwp_btz",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "所生區貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-041",
+          "chapter_id": "c-nanshi-041-xiaojun-complete",
+          "source_id": "s-nanshi-041-xiaojun-complete-ws754402",
+          "paragraph_id": "c-nanshi-041-xiaojun-complete:p001",
+          "quote": "　　鈞字宣禮年五嵗所生區貴人病便加慘悴左右依常以五色䬳飴之不肯食曰須侍姨差",
+          "subject_person_mention_id": "c-nanshi-041-xiaojun-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-041-xiaojun-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生區貴人緊承鈞；南齊書明載母區貴人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -270,6 +388,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-041-xiaojun-complete:chronology4-0",
+      "kind": "chronology",
+      "person_id": "p0h_fwp_btz",
+      "source_quote": "區貴人卒居喪盡禮",
+      "reading": "居喪為鈞。南齊書在永明四年授江州後接書母卒，無月日。",
+      "note": "居喪為鈞。南齊書在永明四年授江州後接書母卒，無月日。",
+      "paragraph_id": "c-nanshi-041-xiaojun-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-041-xiaojun-complete",
+      "source_id": "s-nanshi-041-xiaojun-complete-ws754402"
+    }
+  ],
   "person_ids": [
     "p0h_fwp_btz"
   ],
@@ -330,6 +464,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "母區貴人，去官情事連於鈞。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan041xiaodaodujun-jun-mother",
+      "subject_person_id": "47p_kjh_ez7_G",
+      "object_person_id": "p0h_fwp_btz",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "所生區貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-041",
+          "chapter_id": "c-nanshi-041-xiaojun-complete",
+          "source_id": "s-nanshi-041-xiaojun-complete-ws754402",
+          "paragraph_id": "c-nanshi-041-xiaojun-complete:p001",
+          "quote": "　　鈞字宣禮年五嵗所生區貴人病便加慘悴左右依常以五色䬳飴之不肯食曰須侍姨差",
+          "subject_person_mention_id": "c-nanshi-041-xiaojun-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-041-xiaojun-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生區貴人緊承鈞；南齊書明載母區貴人。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

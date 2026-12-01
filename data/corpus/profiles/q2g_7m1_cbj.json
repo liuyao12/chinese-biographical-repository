@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "阮",
-    "阮淑媛"
+    "阮淑媛",
+    "阿姨",
+    "母阮"
   ],
   "titles": [],
   "addresses": [],
@@ -160,6 +162,69 @@
       "chapter_id": "c-nanqishu-040-zimao",
       "source_id": "s-nanqishu-040-zimao-ws2272748",
       "work_title": "南齊書"
+    },
+    {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·蕭子懋",
+      "paragraph_id": "c-nanshi-044-xiao-zimao-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　晉安王子懋字雲昌武帝第七子也諸子中最為清恬有意思亷讓好學年七歳時母阮淑媛嘗病危篤請僧行道有獻蓮華供佛者衆僧以銅甖盛水漬其莖欲華不萎子懋流涕禮佛曰若使阿姨因此和勝願諸佛令華竟齋不萎七日齋畢華更鮮紅視甖中稍有根鬚當世稱其孝感",
+      "paragraph_ids": [
+        "c-nanshi-044-xiao-zimao-complete:p001",
+        "c-nanshi-044-xiao-zimao-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-xiao-zimao-complete:p001:m0035",
+        "c-nanshi-044-xiao-zimao-complete:p001:m0076",
+        "c-nanshi-044-xiao-zimao-complete:p005:m0000",
+        "c-nanshi-044-xiao-zimao-complete:p005:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-xiao-zimao-complete:p001:m0035": "c-nanshi-044-xiao-zimao-complete:p001",
+        "c-nanshi-044-xiao-zimao-complete:p001:m0076": "c-nanshi-044-xiao-zimao-complete:p001",
+        "c-nanshi-044-xiao-zimao-complete:p005:m0000": "c-nanshi-044-xiao-zimao-complete:p005",
+        "c-nanshi-044-xiao-zimao-complete:p005:m0010": "c-nanshi-044-xiao-zimao-complete:p005"
+      },
+      "mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0035",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0035",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zimao-complete:p001:m0035"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0076",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zimao-complete:p001:m0076"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zimao-complete:p005:m0000",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zimao-complete:p005:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-xiao-zimao-complete:p005:m0010",
+          "mention_ids": [
+            "c-nanshi-044-xiao-zimao-complete:p005:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-xiao-zimao-complete",
+      "source_id": "s-nanshi-044-xiao-zimao-complete-ws754404",
+      "work_title": "南史"
     },
     {
       "number": 44,
@@ -356,6 +421,33 @@
           "character_conversion": {},
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-044-xiao-zimao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-xiao-zimao-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·蕭子懋",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·蕭子懋",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-zimao/volume-reading.json"
+        ]
       }
     },
     {
@@ -627,6 +719,32 @@
       "model": null
     },
     {
+      "id": "a-nan044zimao-mother",
+      "subject_person_id": "ltu_nhs_gk6",
+      "object_person_id": "q2g_7m1_cbj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母阮淑媛"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zimao-complete",
+          "source_id": "s-nanshi-044-xiao-zimao-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zimao-complete:p001",
+          "quote": "　　晉安王子懋字雲昌武帝第七子也諸子中最為清恬有意思亷讓好學年七歳時母阮淑媛嘗病危篤請僧行道有獻蓮華供佛者衆僧以銅甖盛水漬其莖欲華不萎子懋流涕禮佛曰若使阿姨因此和勝願諸佛令華竟齋不萎七日齋畢華更鮮紅視甖中稍有根鬚當世稱其孝感",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0035"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生母阮淑媛。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nanqi040-zimao-nan-yaozhi",
       "subject_person_id": "q2g_7m1_cbj",
       "object_person_id": "rl0_0az_tqc",
@@ -677,6 +795,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-xiao-zimao-complete:source_review1-30",
+      "kind": "source_review",
+      "person_id": "q2g_7m1_cbj",
+      "source_quote": "年七歳時母阮淑媛嘗病危篤請僧行道",
+      "reading": "母阮淑媛，卷首列亦生子峻。七歲為祈母事的相對年齡，「阿姨」承阮氏。",
+      "note": "母阮淑媛，卷首列亦生子峻。七歲為祈母事的相對年齡，「阿姨」承阮氏。",
+      "paragraph_id": "c-nanshi-044-xiao-zimao-complete:p001",
+      "start_codepoint": 30,
+      "end_codepoint": 46,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-xiao-zimao-complete",
+      "source_id": "s-nanshi-044-xiao-zimao-complete-ws754404"
+    }
+  ],
   "person_references": [
     {
       "id": "c-nanshi-044-zimao-ruan:p001:r0054",
@@ -936,6 +1070,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan044zimao-mother",
+      "subject_person_id": "ltu_nhs_gk6",
+      "object_person_id": "q2g_7m1_cbj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母阮淑媛"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-xiao-zimao-complete",
+          "source_id": "s-nanshi-044-xiao-zimao-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-xiao-zimao-complete:p001",
+          "quote": "　　晉安王子懋字雲昌武帝第七子也諸子中最為清恬有意思亷讓好學年七歳時母阮淑媛嘗病危篤請僧行道有獻蓮華供佛者衆僧以銅甖盛水漬其莖欲華不萎子懋流涕禮佛曰若使阿姨因此和勝願諸佛令華竟齋不萎七日齋畢華更鮮紅視甖中稍有根鬚當世稱其孝感",
+          "subject_person_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-044-xiao-zimao-complete:p001:m0035"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "生母阮淑媛。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-nanqi040-zimao-nan-yaozhi",

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "uhc_sr9_sbs",
+  "canonical_person_id": "uhc_sr9_sbs",
+  "label": "蕭昭基（晉安王蕭子懋子）",
+  "identity_note": "蕭昭基（晉安王蕭子懋子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "昭基",
+    "郎君"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 44,
+      "category": "",
+      "title": "南史卷四十四·董僧慧",
+      "paragraph_id": "c-nanshi-044-dong-senghui-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子懋子昭基九歳以方二寸絹為書參其消息并遺錢五百以金假人崎嶇得至僧慧覩書對錢曰此郎君書也悲慟而卒",
+      "paragraph_ids": [
+        "c-nanshi-044-dong-senghui-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-044-dong-senghui-complete:p003:m0003",
+        "c-nanshi-044-dong-senghui-complete:p003:m0039"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-044-dong-senghui-complete:p003:m0003": "c-nanshi-044-dong-senghui-complete:p003",
+        "c-nanshi-044-dong-senghui-complete:p003:m0039": "c-nanshi-044-dong-senghui-complete:p003"
+      },
+      "mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0003",
+          "mention_ids": [
+            "c-nanshi-044-dong-senghui-complete:p003:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0039",
+          "mention_ids": [
+            "c-nanshi-044-dong-senghui-complete:p003:m0039"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "chapter_id": "c-nanshi-044-dong-senghui-complete",
+      "source_id": "s-nanshi-044-dong-senghui-complete-ws754404",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-044-dong-senghui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-044",
+      "source_id": "s-nanshi-044-dong-senghui-complete-ws754404",
+      "source": {
+        "title": "南史卷四十四·董僧慧",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754404",
+        "revision_id": 754404,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十四·董僧慧",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi044-zhangmao/external/nan044-siku-ws754404.wikitext",
+        "raw_file_sha256": "be4c61a95133f7a8304e0c3ffa11cfffbeb6ef3ec62d8413ea16cf27ed4343ee",
+        "transcription_layout": "nanshi044_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi044-dong-lu/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan044donglu-zhaoji-father",
+      "subject_person_id": "uhc_sr9_sbs",
+      "object_person_id": "ltu_nhs_gk6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子懋子昭基"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-dong-senghui-complete",
+          "source_id": "s-nanshi-044-dong-senghui-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-dong-senghui-complete:p003",
+          "quote": "子懋子昭基九歳以方二寸絹為書參其消息并遺錢五百以金假人崎嶇得至僧慧覩書對錢曰此郎君書也悲慟而卒",
+          "subject_person_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0003",
+          "object_person_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "昭基為晉安王子懋子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "ltu_nhs_gk6": "晉安王子懋",
+    "uhc_sr9_sbs": "蕭昭基（晉安王蕭子懋子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-044-dong-senghui-complete:source_review3-0",
+      "kind": "source_review",
+      "person_id": "uhc_sr9_sbs",
+      "source_quote": "子懋子昭基九歳以方二寸絹為書",
+      "reading": "昭基為蕭子懋子，九歲為寄書當時的報齡。另遺錢五百。",
+      "note": "昭基為蕭子懋子，九歲為寄書當時的報齡。另遺錢五百。",
+      "paragraph_id": "c-nanshi-044-dong-senghui-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-044-dong-senghui-complete",
+      "source_id": "s-nanshi-044-dong-senghui-complete-ws754404"
+    }
+  ],
+  "person_ids": [
+    "uhc_sr9_sbs"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan044donglu-zhaoji-father",
+      "subject_person_id": "uhc_sr9_sbs",
+      "object_person_id": "ltu_nhs_gk6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子懋子昭基"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-044",
+          "chapter_id": "c-nanshi-044-dong-senghui-complete",
+          "source_id": "s-nanshi-044-dong-senghui-complete-ws754404",
+          "paragraph_id": "c-nanshi-044-dong-senghui-complete:p003",
+          "quote": "子懋子昭基九歳以方二寸絹為書參其消息并遺錢五百以金假人崎嶇得至僧慧覩書對錢曰此郎君書也悲慟而卒",
+          "subject_person_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0003",
+          "object_person_mention_id": "c-nanshi-044-dong-senghui-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "昭基為晉安王子懋子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
