@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "說",
-    "悅"
+    "悅",
+    "悦"
   ],
   "titles": [
     {
@@ -302,6 +303,61 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張悅",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "暢弟悦亦有美稱歴侍中臨海王子頊前軍長史南郡太守晉安王子勛建偽號召拜為吏部尚書與鄧琬共輔偽政",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangyue-complete:p001",
+        "c-nanshi-032-zhangyue-complete:p002",
+        "c-nanshi-032-zhangyue-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangyue-complete:p001:m0002",
+        "c-nanshi-032-zhangyue-complete:p002:m0002",
+        "c-nanshi-032-zhangyue-complete:p003:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangyue-complete:p001:m0002": "c-nanshi-032-zhangyue-complete:p001",
+        "c-nanshi-032-zhangyue-complete:p002:m0002": "c-nanshi-032-zhangyue-complete:p002",
+        "c-nanshi-032-zhangyue-complete:p003:m0015": "c-nanshi-032-zhangyue-complete:p003"
+      },
+      "mention_id": "c-nanshi-032-zhangyue-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangyue-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-032-zhangyue-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangyue-complete:p002:m0002",
+          "mention_ids": [
+            "c-nanshi-032-zhangyue-complete:p002:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangyue-complete:p003:m0015",
+          "mention_ids": [
+            "c-nanshi-032-zhangyue-complete:p003:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394",
+      "work_title": "南史"
+    },
+    {
       "number": 46,
       "category": "",
       "title": "張悅",
@@ -393,6 +449,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張悅",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張悅",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-yue-hao-yan/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-046-zhangyue-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
@@ -446,6 +529,32 @@
   ],
   "relations": [
     {
+      "id": "a-nan032zhangyuehaoyan-chang-yue",
+      "subject_person_id": "d50_8f5_wul_AAABA",
+      "object_person_id": "d50_8f5_wul_AAABC",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "暢弟悦"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangyue-complete",
+          "source_id": "s-nanshi-032-zhangyue-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangyue-complete:p001",
+          "quote": "暢弟悦亦有美稱歴侍中臨海王子頊前軍長史南郡太守晉安王子勛建偽號召拜為吏部尚書與鄧琬共輔偽政",
+          "subject_person_mention_id": "c-nanshi-032-zhangyue-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-032-zhangyue-complete:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "悅為暢弟。宋書原有說、悦等字形。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song059-zhangchang-006",
       "subject_person_id": "d50_8f5_wul_AAABC",
       "object_person_id": "d50_8f5_wul_AAABA",
@@ -487,6 +596,76 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangyue-complete:source_review1-7",
+      "kind": "source_review",
+      "person_id": "d50_8f5_wul_AAABC",
+      "source_quote": "歴侍中臨海王子頊前軍長史南郡太守",
+      "reading": "府主劉子頊，宋書本傳同前軍，補傳作前將軍。",
+      "note": "府主劉子頊，宋書本傳同前軍，補傳作前將軍。",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p001",
+      "start_codepoint": 7,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394"
+    },
+    {
+      "id": "c-nanshi-032-zhangyue-complete:chronology1-23",
+      "kind": "chronology",
+      "person_id": "d50_8f5_wul_AAABC",
+      "source_quote": "晉安王子勛建偽號召拜為吏部尚書與鄧琬共輔偽政",
+      "reading": "宋書及通鑑置在泰始二年、義嘉元年。吏部尚書為尋陽政權所授。",
+      "note": "宋書及通鑑置在泰始二年、義嘉元年。吏部尚書為尋陽政權所授。",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 45,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394"
+    },
+    {
+      "id": "c-nanshi-032-zhangyue-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "d50_8f5_wul_AAABC",
+      "source_quote": "事敗悦殺琬歸降復為太子中庶子",
+      "reading": "南史以張悅主謀，宋書鄧琬傳記出刀者為悅第二子洵，降於建安王休仁。宋書卷五十九復為太子庶子。",
+      "note": "南史以張悅主謀，宋書鄧琬傳記出刀者為悅第二子洵，降於建安王休仁。宋書卷五十九復為太子庶子。",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394"
+    },
+    {
+      "id": "c-nanshi-032-zhangyue-complete:chronology2-14",
+      "kind": "chronology",
+      "person_id": "d50_8f5_wul_AAABC",
+      "source_quote": "後拜雍州刺史",
+      "reading": "宋明帝紀記泰始四年九月丙辰。",
+      "note": "宋明帝紀記泰始四年九月丙辰。",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p002",
+      "start_codepoint": 14,
+      "end_codepoint": 20,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394"
+    },
+    {
+      "id": "c-nanshi-032-zhangyue-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "d50_8f5_wul_AAABC",
+      "source_quote": "泰始六年明帝扵巴郡置三巴校尉以悦補之加持節輔師將軍領巴郡太守未拜卒",
+      "reading": "南史繫官置與授於泰始六年。宋紀繫分郡置校尉於五年十二月庚申，補授可屬翌年，未拜而卒。",
+      "note": "南史繫官置與授於泰始六年。宋紀繫分郡置校尉於五年十二月庚申，補授可屬翌年，未拜而卒。",
+      "paragraph_id": "c-nanshi-032-zhangyue-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 33,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangyue-complete",
+      "source_id": "s-nanshi-032-zhangyue-complete-ws754394"
+    },
     {
       "id": "c-songshu-046-zhangyue-complete:received_sentence1-0",
       "kind": "received_sentence",
@@ -680,6 +859,32 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-nan032zhangyuehaoyan-chang-yue",
+      "subject_person_id": "d50_8f5_wul_AAABA",
+      "object_person_id": "d50_8f5_wul_AAABC",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "暢弟悦"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangyue-complete",
+          "source_id": "s-nanshi-032-zhangyue-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangyue-complete:p001",
+          "quote": "暢弟悦亦有美稱歴侍中臨海王子頊前軍長史南郡太守晉安王子勛建偽號召拜為吏部尚書與鄧琬共輔偽政",
+          "subject_person_mention_id": "c-nanshi-032-zhangyue-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-032-zhangyue-complete:p001:m0002"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "悅為暢弟。宋書原有說、悦等字形。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song059-zhangchang-006",
       "subject_person_id": "d50_8f5_wul_AAABC",
       "object_person_id": "d50_8f5_wul_AAABA",
@@ -765,6 +970,35 @@
   },
   "age_assertions": [],
   "life_events": [
+    {
+      "id": "le-nan032zhangyuehaoyan-yue-death",
+      "person_id": "d50_8f5_wul_AAABC",
+      "event_type": "death",
+      "source_term": "未拜卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-032-zhangyue-complete:p003",
+        "start": 30,
+        "end": 33,
+        "surface": "未拜卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-zhangyue-complete",
+          "source_id": "s-nanshi-032-zhangyue-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-zhangyue-complete:p003",
+          "quote": "泰始六年明帝扵巴郡置三巴校尉以悦補之加持節輔師將軍領巴郡太守未拜卒",
+          "person_mention_id": "c-nanshi-032-zhangyue-complete:p003:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "le-song046-yue-d50-8f5-wul-AAABC",
       "person_id": "d50_8f5_wul_AAABC",

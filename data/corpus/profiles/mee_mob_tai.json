@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何昌宇",
+      "paragraph_id": "c-nanshi-030-hechangyu-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "仕宋為尚書儀曹郎建平王景素征北南徐州府主簿以風素見重母老求禄出為湘東太守還為齊髙帝驃騎功曹",
+      "paragraph_ids": [
+        "c-nanshi-030-hechangyu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-hechangyu-complete:p002:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-hechangyu-complete:p002:m0026": "c-nanshi-030-hechangyu-complete:p002"
+      },
+      "mention_id": "c-nanshi-030-hechangyu-complete:p002:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-hechangyu-complete:p002:m0026",
+          "mention_ids": [
+            "c-nanshi-030-hechangyu-complete:p002:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-hechangyu-complete",
+      "source_id": "s-nanshi-030-hechangyu-complete-ws754392",
+      "work_title": "南史"
+    },
+    {
       "number": 43,
       "category": "",
       "title": "南齊書卷四十三·何昌宇及建平王書啟",
@@ -74,6 +109,33 @@
           "source-evidence/nanqi043-roll/he-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-030-hechangyu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-hechangyu-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何昌宇",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何昌宇",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-jiong-changyu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -111,6 +173,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-030-hechangyu-complete:kinship2-26",
+      "kind": "kinship",
+      "person_id": "mee_mob_tai",
+      "source_quote": "母老求禄出為湘東太守",
+      "reading": "求祿者是昌宇，因母老請外任；母名未載。",
+      "note": "求祿者是昌宇，因母老請外任；母名未載。",
+      "paragraph_id": "c-nanshi-030-hechangyu-complete:p002",
+      "start_codepoint": 26,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-hechangyu-complete",
+      "source_id": "s-nanshi-030-hechangyu-complete-ws754392"
+    }
+  ],
   "person_ids": [
     "mee_mob_tai"
   ],

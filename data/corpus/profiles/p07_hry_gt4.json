@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "p07_hry_gt4",
+  "canonical_person_id": "p07_hry_gt4",
+  "label": "張睪（張嵊弟）",
+  "identity_note": "張睪（張嵊弟），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "睪"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 31,
+      "category": "",
+      "title": "南史卷三十一·張嵊",
+      "paragraph_id": "c-nanshi-031-zhangsheng-complete:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "賊平元帝追贈侍中中衞將軍開府儀同三司諡忠貞子嵊弟睪知名",
+      "paragraph_ids": [
+        "c-nanshi-031-zhangsheng-complete:p009"
+      ],
+      "mention_ids": [
+        "c-nanshi-031-zhangsheng-complete:p009:m0024"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-031-zhangsheng-complete:p009:m0024": "c-nanshi-031-zhangsheng-complete:p009"
+      },
+      "mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0024",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0024",
+          "mention_ids": [
+            "c-nanshi-031-zhangsheng-complete:p009:m0024"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "chapter_id": "c-nanshi-031-zhangsheng-complete",
+      "source_id": "s-nanshi-031-zhangsheng-complete-ws754393",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-031-zhangsheng-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-031",
+      "source_id": "s-nanshi-031-zhangsheng-complete-ws754393",
+      "source": {
+        "title": "南史卷三十一·張嵊",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754393",
+        "revision_id": 754393,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十一·張嵊",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi031-zhang-yu/external/nan031-siku-ws754393.wikitext",
+        "raw_file_sha256": "c231c85bc23eb8cfe1e9feca793e8a512f8b93e191cf7737b7aad7dd914794be",
+        "transcription_layout": "nanshi031_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi031-zhang-sheng/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan031zhangsheng-sheng-gao",
+      "subject_person_id": "ant_dk4_dds_B",
+      "object_person_id": "p07_hry_gt4",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "嵊弟睪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangsheng-complete",
+          "source_id": "s-nanshi-031-zhangsheng-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangsheng-complete:p009",
+          "quote": "賊平元帝追贈侍中中衞將軍開府儀同三司諡忠貞子嵊弟睪知名",
+          "subject_person_mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0022",
+          "object_person_mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史末句嵊弟睪知名；通行作睾，未附行事官卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "ant_dk4_dds_B": "張嵊（字四山）",
+    "p07_hry_gt4": "張睪（張嵊弟）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-031-zhangsheng-complete:kinship9-22",
+      "kind": "kinship",
+      "person_id": "p07_hry_gt4",
+      "source_quote": "嵊弟睪知名",
+      "reading": "字形睪，通行睾，與淮／準和伊分繫。只此知名稱。",
+      "note": "字形睪，通行睾，與淮／準和伊分繫。只此知名稱。",
+      "paragraph_id": "c-nanshi-031-zhangsheng-complete:p009",
+      "start_codepoint": 22,
+      "end_codepoint": 27,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-031-zhangsheng-complete",
+      "source_id": "s-nanshi-031-zhangsheng-complete-ws754393"
+    }
+  ],
+  "person_ids": [
+    "p07_hry_gt4"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan031zhangsheng-sheng-gao",
+      "subject_person_id": "ant_dk4_dds_B",
+      "object_person_id": "p07_hry_gt4",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "嵊弟睪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-031",
+          "chapter_id": "c-nanshi-031-zhangsheng-complete",
+          "source_id": "s-nanshi-031-zhangsheng-complete-ws754393",
+          "paragraph_id": "c-nanshi-031-zhangsheng-complete:p009",
+          "quote": "賊平元帝追贈侍中中衞將軍開府儀同三司諡忠貞子嵊弟睪知名",
+          "subject_person_mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0022",
+          "object_person_mention_id": "c-nanshi-031-zhangsheng-complete:p009:m0024"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史末句嵊弟睪知名；通行作睾，未附行事官卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

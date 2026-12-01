@@ -6,11 +6,76 @@
   "identity_note": "秋夫子，字與蕭道度的名相同。",
   "review": "ai_provisional",
   "names": [
-    "道度"
+    "道度",
+    "徐道度"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·徐道度",
+      "paragraph_id": "c-nanshi-032-xudaodu-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "秋夫生道度叔嚮皆能精其業道度有腳疾不能行宋文帝令乗小輿入殿為諸皇子療疾無不絶驗位蘭陵太守",
+      "paragraph_ids": [
+        "c-nanshi-032-xudaodu-complete:p001",
+        "c-nanshi-032-xudaodu-complete:p002",
+        "c-nanshi-032-xudaodu-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-xudaodu-complete:p001:m0003",
+        "c-nanshi-032-xudaodu-complete:p001:m0012",
+        "c-nanshi-032-xudaodu-complete:p002:m0032",
+        "c-nanshi-032-xudaodu-complete:p003:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-xudaodu-complete:p001:m0003": "c-nanshi-032-xudaodu-complete:p001",
+        "c-nanshi-032-xudaodu-complete:p001:m0012": "c-nanshi-032-xudaodu-complete:p001",
+        "c-nanshi-032-xudaodu-complete:p002:m0032": "c-nanshi-032-xudaodu-complete:p002",
+        "c-nanshi-032-xudaodu-complete:p003:m0000": "c-nanshi-032-xudaodu-complete:p003"
+      },
+      "mention_id": "c-nanshi-032-xudaodu-complete:p001:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-032-xudaodu-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0012",
+          "mention_ids": [
+            "c-nanshi-032-xudaodu-complete:p001:m0012"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-xudaodu-complete:p002:m0032",
+          "mention_ids": [
+            "c-nanshi-032-xudaodu-complete:p002:m0032"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-032-xudaodu-complete:p003:m0000",
+          "mention_ids": [
+            "c-nanshi-032-xudaodu-complete:p003:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-xudaodu-complete",
+      "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+      "work_title": "南史"
+    },
     {
       "number": 32,
       "category": "",
@@ -88,6 +153,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-032-xudaodu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·徐道度",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·徐道度",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-xu-wenbo-family/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-032-zilong-xu",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-032",
@@ -117,6 +209,58 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan032xuwenbofamily-wenbo-father",
+      "subject_person_id": "q4c_ppp_p5h_AAA",
+      "object_person_id": "q4c_ppp_p5h_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道度生文伯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-xudaodu-complete",
+          "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-xudaodu-complete:p003",
+          "quote": "道度生文伯叔嚮生嗣伯",
+          "subject_person_mention_id": "c-nanshi-032-xudaodu-complete:p003:m0003",
+          "object_person_mention_id": "c-nanshi-032-xudaodu-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐文伯為徐道度之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan032xuwenbofamily-daodu-father",
+      "subject_person_id": "q4c_ppp_p5h_AA",
+      "object_person_id": "q4c_ppp_p5h_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "秋夫生道度"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-xudaodu-complete",
+          "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-xudaodu-complete:p001",
+          "quote": "秋夫生道度叔嚮皆能精其業道度有腳疾不能行宋文帝令乗小輿入殿為諸皇子療疾無不絶驗位蘭陵太守",
+          "subject_person_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐道度父秋夫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nanqi040-zilong-xu-道度",
       "subject_person_id": "q4c_ppp_p5h_AA",
@@ -193,6 +337,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-xudaodu-complete:chronology1-20",
+      "kind": "chronology",
+      "person_id": "q4c_ppp_p5h_AA",
+      "source_quote": "宋文帝令乗小輿入殿為諸皇子療疾無不絶驗位蘭陵太守",
+      "reading": "出入宮中的時框繫宋文帝朝，蘭陵任期及卒年月未見。",
+      "note": "出入宮中的時框繫宋文帝朝，蘭陵任期及卒年月未見。",
+      "paragraph_id": "c-nanshi-032-xudaodu-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 44,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-xudaodu-complete",
+      "source_id": "s-nanshi-032-xudaodu-complete-ws754394"
+    },
+    {
+      "id": "c-nanshi-032-xudaodu-complete:source_review2-4",
+      "kind": "source_review",
+      "person_id": "q4c_ppp_p5h_AA",
+      "source_quote": "天下有五絶而皆出錢唐",
+      "reading": "錢唐為文帝評論的地稱，另行列名及藝。",
+      "note": "錢唐為文帝評論的地稱，另行列名及藝。",
+      "paragraph_id": "c-nanshi-032-xudaodu-complete:p002",
+      "start_codepoint": 4,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-xudaodu-complete",
+      "source_id": "s-nanshi-032-xudaodu-complete-ws754394"
+    }
+  ],
   "person_references": [
     {
       "id": "c-nanqishu-040-twentythree-sons:p001:r0205",
@@ -214,6 +388,58 @@
     "q4c_ppp_p5h_AA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan032xuwenbofamily-wenbo-father",
+      "subject_person_id": "q4c_ppp_p5h_AAA",
+      "object_person_id": "q4c_ppp_p5h_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道度生文伯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-xudaodu-complete",
+          "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-xudaodu-complete:p003",
+          "quote": "道度生文伯叔嚮生嗣伯",
+          "subject_person_mention_id": "c-nanshi-032-xudaodu-complete:p003:m0003",
+          "object_person_mention_id": "c-nanshi-032-xudaodu-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐文伯為徐道度之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan032xuwenbofamily-daodu-father",
+      "subject_person_id": "q4c_ppp_p5h_AA",
+      "object_person_id": "q4c_ppp_p5h_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "秋夫生道度"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-032",
+          "chapter_id": "c-nanshi-032-xudaodu-complete",
+          "source_id": "s-nanshi-032-xudaodu-complete-ws754394",
+          "paragraph_id": "c-nanshi-032-xudaodu-complete:p001",
+          "quote": "秋夫生道度叔嚮皆能精其業道度有腳疾不能行宋文帝令乗小輿入殿為諸皇子療疾無不絶驗位蘭陵太守",
+          "subject_person_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-032-xudaodu-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "徐道度父秋夫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-nanqi040-zilong-xu-道度",
       "subject_person_id": "q4c_ppp_p5h_AA",

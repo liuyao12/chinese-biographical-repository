@@ -16,7 +16,8 @@
     "皇后何氏",
     "何妃",
     "郁林王何妃",
-    "何後"
+    "何後",
+    "女"
   ],
   "titles": [],
   "addresses": [],
@@ -347,6 +348,41 @@
       "chapter_id": "c-nanqishu-020-hejingying",
       "source_id": "s-nanqishu-020-hejingying-ws2074177",
       "work_title": "南齊書"
+    },
+    {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何戢",
+      "paragraph_id": "c-nanshi-030-heji-complete:p007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "郡陸探微顧彦先皆能畫歎其巧絶戢因王晏獻之上令晏厚酬其意卒年三十六諡懿子女為鬱林王后父追贈侍中右光祿大夫",
+      "paragraph_ids": [
+        "c-nanshi-030-heji-complete:p007"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-heji-complete:p007:m0058"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-heji-complete:p007:m0058": "c-nanshi-030-heji-complete:p007"
+      },
+      "mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+          "mention_ids": [
+            "c-nanshi-030-heji-complete:p007:m0058"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-heji-complete",
+      "source_id": "s-nanshi-030-heji-complete-ws754392",
+      "work_title": "南史"
     },
     {
       "number": 32,
@@ -696,6 +732,33 @@
           "character_conversion": {},
           "extraction_note": "依原欄自右至左轉寫。短傳另起一欄，字旁原圈點未收入正文。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-030-heji-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-heji-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何戢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何戢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-yan-ji/volume-reading.json"
+        ]
       }
     },
     {
@@ -1191,6 +1254,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan030heyanji-jingying-father",
+      "subject_person_id": "pbz_pni_tco_AA",
+      "object_person_id": "pbz_pni_tco_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "女為鬱林王后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heji-complete",
+          "source_id": "s-nanshi-030-heji-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heji-complete:p007",
+          "quote": "上頗好畫扇宋孝武賜戢蟬雀扇善畫者顧景秀所畫時吴郡陸探微顧彦先皆能畫歎其巧絶戢因王晏獻之上令晏厚酬其意卒年三十六諡懿子女為鬱林王后父追贈侍中右光祿大夫",
+          "subject_person_mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+          "object_person_mention_id": "c-nanshi-030-heji-complete:p007:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "女指何戢女何婧英，由南齊書卷二十撫軍將軍戢之女證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030heyanji-jingying-spouse",
+      "subject_person_id": "pbz_pni_tco_AA",
+      "object_person_id": "iop_ybd_afm",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "女為鬱林王后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heji-complete",
+          "source_id": "s-nanshi-030-heji-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heji-complete:p007",
+          "quote": "上頗好畫扇宋孝武賜戢蟬雀扇善畫者顧景秀所畫時吴郡陸探微顧彦先皆能畫歎其巧絶戢因王晏獻之上令晏厚酬其意卒年三十六諡懿子女為鬱林王后父追贈侍中右光祿大夫",
+          "subject_person_mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+          "object_person_mention_id": "c-nanshi-030-heji-complete:p007:m0060"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "配齊鬱林王蕭昭業，南齊書何戢傳轉錄作雞林，皇后篇以鬱林證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-taipingyulan-143-hejingying-1",
@@ -1870,6 +1985,20 @@
       "source_id": "s-nanshi-011-hejingying-ws2288359"
     },
     {
+      "id": "c-nanshi-030-heji-complete:kinship7-58",
+      "kind": "kinship",
+      "person_id": "pbz_pni_tco_AA",
+      "source_quote": "女為鬱林王后父追贈侍中右光祿大夫",
+      "reading": "女為何婧英，南齊書卷二十可證。追贈父何戢；南齊書何戢傳第二次贈官無右字。",
+      "note": "女為何婧英，南齊書卷二十可證。追贈父何戢；南齊書何戢傳第二次贈官無右字。",
+      "paragraph_id": "c-nanshi-030-heji-complete:p007",
+      "start_codepoint": 58,
+      "end_codepoint": 74,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-030-heji-complete",
+      "source_id": "s-nanshi-030-heji-complete-ws754392"
+    },
+    {
       "id": "c-taipingyulan-143-hejingying-compare-1",
       "kind": "primary_source_comparison",
       "person_id": "pbz_pni_tco_AA",
@@ -2522,6 +2651,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan030heyanji-jingying-father",
+      "subject_person_id": "pbz_pni_tco_AA",
+      "object_person_id": "pbz_pni_tco_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "女為鬱林王后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heji-complete",
+          "source_id": "s-nanshi-030-heji-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heji-complete:p007",
+          "quote": "上頗好畫扇宋孝武賜戢蟬雀扇善畫者顧景秀所畫時吴郡陸探微顧彦先皆能畫歎其巧絶戢因王晏獻之上令晏厚酬其意卒年三十六諡懿子女為鬱林王后父追贈侍中右光祿大夫",
+          "subject_person_mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+          "object_person_mention_id": "c-nanshi-030-heji-complete:p007:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "女指何戢女何婧英，由南齊書卷二十撫軍將軍戢之女證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030heyanji-jingying-spouse",
+      "subject_person_id": "pbz_pni_tco_AA",
+      "object_person_id": "iop_ybd_afm",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "女為鬱林王后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heji-complete",
+          "source_id": "s-nanshi-030-heji-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heji-complete:p007",
+          "quote": "上頗好畫扇宋孝武賜戢蟬雀扇善畫者顧景秀所畫時吴郡陸探微顧彦先皆能畫歎其巧絶戢因王晏獻之上令晏厚酬其意卒年三十六諡懿子女為鬱林王后父追贈侍中右光祿大夫",
+          "subject_person_mention_id": "c-nanshi-030-heji-complete:p007:m0058",
+          "object_person_mention_id": "c-nanshi-030-heji-complete:p007:m0060"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "配齊鬱林王蕭昭業，南齊書何戢傳轉錄作雞林，皇后篇以鬱林證。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-taipingyulan-143-hejingying-1",

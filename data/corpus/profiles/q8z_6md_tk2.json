@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "q8z_6md_tk2",
+  "canonical_person_id": "q8z_6md_tk2",
+  "label": "臧氏（臧質女，顏師仲妻）",
+  "identity_note": "臧氏（臧質女，顏師仲妻），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 34,
+      "category": "",
+      "title": "南史卷三十四·顏師伯",
+      "paragraph_id": "c-nanshi-034-yanshibo-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "師伯少孤貧渉獵書傳頗解聲樂弟師仲妻臧質女也質為徐州辟師伯為主簿孝武為徐州師伯仍為輔國安业行參軍王景文時為諮議參軍愛其諧敏進之孝武以為徐州主簿善於附㑹大被知遇及去鎮師伯以主簿送故",
+      "paragraph_ids": [
+        "c-nanshi-034-yanshibo-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-034-yanshibo-complete:p002:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-034-yanshibo-complete:p002:m0019": "c-nanshi-034-yanshibo-complete:p002"
+      },
+      "mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019",
+          "mention_ids": [
+            "c-nanshi-034-yanshibo-complete:p002:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-034",
+      "chapter_id": "c-nanshi-034-yanshibo-complete",
+      "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-034-yanshibo-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-034",
+      "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+      "source": {
+        "title": "南史卷三十四·顏師伯",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754396",
+        "revision_id": 754396,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十四·顏師伯",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi034-yanyanzhi/external/nan034-siku-ws754396.wikitext",
+        "raw_file_sha256": "6d0a835cea73a11a7681b5161762f1ceddd7931798dab2d3db10faad2c9f4585",
+        "transcription_layout": "nanshi034_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi034-yan-shibo/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan034yanshibo-shizhong-wife",
+      "subject_person_id": "n8s_vxp_q15",
+      "object_person_id": "q8z_6md_tk2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "弟師仲妻臧質女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-034",
+          "chapter_id": "c-nanshi-034-yanshibo-complete",
+          "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+          "paragraph_id": "c-nanshi-034-yanshibo-complete:p002",
+          "quote": "師伯少孤貧渉獵書傳頗解聲樂弟師仲妻臧質女也質為徐州辟師伯為主簿孝武為徐州師伯仍為輔國安业行參軍王景文時為諮議參軍愛其諧敏進之孝武以為徐州主簿善於附㑹大被知遇及去鎮師伯以主簿送故",
+          "subject_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0014",
+          "object_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "顏師仲妻為臧質女，名未載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan034yanshibo-wife-father",
+      "subject_person_id": "q8z_6md_tk2",
+      "object_person_id": "0zd_9uz_t7m_ABA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "臧質女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-034",
+          "chapter_id": "c-nanshi-034-yanshibo-complete",
+          "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+          "paragraph_id": "c-nanshi-034-yanshibo-complete:p002",
+          "quote": "師伯少孤貧渉獵書傳頗解聲樂弟師仲妻臧質女也質為徐州辟師伯為主簿孝武為徐州師伯仍為輔國安业行參軍王景文時為諮議參軍愛其諧敏進之孝武以為徐州主簿善於附㑹大被知遇及去鎮師伯以主簿送故",
+          "subject_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019",
+          "object_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文載父臧質。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "0zd_9uz_t7m_ABA": "臧質（字含文）",
+    "n8s_vxp_q15": "顏師仲（顏師伯弟）",
+    "q8z_6md_tk2": "臧氏（臧質女，顏師仲妻）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "q8z_6md_tk2"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan034yanshibo-shizhong-wife",
+      "subject_person_id": "n8s_vxp_q15",
+      "object_person_id": "q8z_6md_tk2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "弟師仲妻臧質女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-034",
+          "chapter_id": "c-nanshi-034-yanshibo-complete",
+          "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+          "paragraph_id": "c-nanshi-034-yanshibo-complete:p002",
+          "quote": "師伯少孤貧渉獵書傳頗解聲樂弟師仲妻臧質女也質為徐州辟師伯為主簿孝武為徐州師伯仍為輔國安业行參軍王景文時為諮議參軍愛其諧敏進之孝武以為徐州主簿善於附㑹大被知遇及去鎮師伯以主簿送故",
+          "subject_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0014",
+          "object_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "顏師仲妻為臧質女，名未載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan034yanshibo-wife-father",
+      "subject_person_id": "q8z_6md_tk2",
+      "object_person_id": "0zd_9uz_t7m_ABA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "臧質女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-034",
+          "chapter_id": "c-nanshi-034-yanshibo-complete",
+          "source_id": "s-nanshi-034-yanshibo-complete-ws754396",
+          "paragraph_id": "c-nanshi-034-yanshibo-complete:p002",
+          "quote": "師伯少孤貧渉獵書傳頗解聲樂弟師仲妻臧質女也質為徐州辟師伯為主簿孝武為徐州師伯仍為輔國安业行參軍王景文時為諮議參軍愛其諧敏進之孝武以為徐州主簿善於附㑹大被知遇及去鎮師伯以主簿送故",
+          "subject_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0019",
+          "object_person_mention_id": "c-nanshi-034-yanshibo-complete:p002:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文載父臧質。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

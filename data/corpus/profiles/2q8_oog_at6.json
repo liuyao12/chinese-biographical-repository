@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何鑠",
+      "paragraph_id": "c-nanshi-030-heshuo-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "初求父鑠素有風疾無故害求母王氏坐法死",
+      "paragraph_ids": [
+        "c-nanshi-030-heshuo-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-heshuo-complete:p002:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-heshuo-complete:p002:m0013": "c-nanshi-030-heshuo-complete:p002"
+      },
+      "mention_id": "c-nanshi-030-heshuo-complete:p002:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-heshuo-complete:p002:m0013",
+          "mention_ids": [
+            "c-nanshi-030-heshuo-complete:p002:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-heshuo-complete",
+      "source_id": "s-nanshi-030-heshuo-complete-ws754392",
+      "work_title": "南史"
+    },
+    {
       "number": 54,
       "category": "",
       "title": "南齊書卷五十四·褚伯玉、顧歡等高逸列傳",
@@ -61,7 +96,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1762878",
         "revision_id": 1762878,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -72,6 +107,33 @@
         "raw_file_sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
         "collation_witnesses": [
           "source-evidence/nanqi054-roll/recluses-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-030-heshuo-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-heshuo-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何鑠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何鑠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-qiu-dian/volume-reading.json"
         ]
       }
     }
@@ -99,6 +161,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "具姓無名，傳稱為父所害。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030heqiudian-qiu-wang",
+      "subject_person_id": "4j6_p4t_4k9",
+      "object_person_id": "2q8_oog_at6",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "害求母王氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heshuo-complete",
+          "source_id": "s-nanshi-030-heshuo-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heshuo-complete:p002",
+          "quote": "初求父鑠素有風疾無故害求母王氏坐法死",
+          "subject_person_mention_id": "c-nanshi-030-heshuo-complete:p002:m0011",
+          "object_person_mention_id": "c-nanshi-030-heshuo-complete:p002:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母王氏未名，與何點議婚之琅邪王氏分人。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -136,6 +224,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "具姓無名，傳稱為父所害。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan030heqiudian-qiu-wang",
+      "subject_person_id": "4j6_p4t_4k9",
+      "object_person_id": "2q8_oog_at6",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "害求母王氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heshuo-complete",
+          "source_id": "s-nanshi-030-heshuo-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heshuo-complete:p002",
+          "quote": "初求父鑠素有風疾無故害求母王氏坐法死",
+          "subject_person_mention_id": "c-nanshi-030-heshuo-complete:p002:m0011",
+          "object_person_mention_id": "c-nanshi-030-heshuo-complete:p002:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母王氏未名，與何點議婚之琅邪王氏分人。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

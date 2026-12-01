@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 30,
+      "category": "",
+      "title": "南史卷三十·何叔度",
+      "paragraph_id": "c-nanshi-030-heshudu-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "義熈五年吳興武康縣人王延祖為劫父睦以告官新制凡劫身斬刑家人棄市睦既自告於法有疑時叔度為尚書議曰設法止姦必本扵情理非謂一人為劫闔門應刑所以罪及同産欲開其相告以出造惡之身睦父子之至容可悉共逃亡而割其天屬還相縳送解腕求存扵情可愍並合",
+      "paragraph_ids": [
+        "c-nanshi-030-heshudu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-030-heshudu-complete:p002:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-030-heshudu-complete:p002:m0010": "c-nanshi-030-heshudu-complete:p002"
+      },
+      "mention_id": "c-nanshi-030-heshudu-complete:p002:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-030-heshudu-complete:p002:m0010",
+          "mention_ids": [
+            "c-nanshi-030-heshudu-complete:p002:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "chapter_id": "c-nanshi-030-heshudu-complete",
+      "source_id": "s-nanshi-030-heshudu-complete-ws754392",
+      "work_title": "南史"
+    },
+    {
       "number": 66,
       "category": "",
       "title": "宋書卷六十六·何尚之",
@@ -50,6 +85,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-030-heshudu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-030",
+      "source_id": "s-nanshi-030-heshudu-complete-ws754392",
+      "source": {
+        "title": "南史卷三十·何叔度",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754392",
+        "revision_id": 754392,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十·何叔度",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi030-he-shangzhi/external/nan030-siku-ws754392.wikitext",
+        "raw_file_sha256": "55c3c77dc43c35e8727bc169505c2fb72c2987d8f077297ccfa897244d7396c4",
+        "transcription_layout": "nanshi030_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi030-he-shangzhi/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-066-heshangzhi-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-066",
@@ -77,6 +139,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan030heshangzhi-yanzu-mu",
+      "subject_person_id": "4zz_v1c_rou",
+      "object_person_id": "jg1_hiy_tzi",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "王延祖為劫父睦以告官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heshudu-complete",
+          "source_id": "s-nanshi-030-heshudu-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heshudu-complete:p002",
+          "quote": "義熈五年吳興武康縣人王延祖為劫父睦以告官新制凡劫身斬刑家人棄市睦既自告於法有疑時叔度為尚書議曰設法止姦必本扵情理非謂一人為劫闔門應刑所以罪及同産欲開其相告以出造惡之身睦父子之至容可悉共逃亡而割其天屬還相縳送解腕求存扵情可愍並合從原從之",
+          "subject_person_mention_id": "c-nanshi-030-heshudu-complete:p002:m0010",
+          "object_person_mention_id": "c-nanshi-030-heshudu-complete:p002:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "義熙五年武康王延祖之父，與別卷晉宗室司馬睦及同名王姓人分繫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song066-yanzu-father",
       "subject_person_id": "4zz_v1c_rou",
@@ -114,6 +202,32 @@
     "4zz_v1c_rou"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan030heshangzhi-yanzu-mu",
+      "subject_person_id": "4zz_v1c_rou",
+      "object_person_id": "jg1_hiy_tzi",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "王延祖為劫父睦以告官"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-030",
+          "chapter_id": "c-nanshi-030-heshudu-complete",
+          "source_id": "s-nanshi-030-heshudu-complete-ws754392",
+          "paragraph_id": "c-nanshi-030-heshudu-complete:p002",
+          "quote": "義熈五年吳興武康縣人王延祖為劫父睦以告官新制凡劫身斬刑家人棄市睦既自告於法有疑時叔度為尚書議曰設法止姦必本扵情理非謂一人為劫闔門應刑所以罪及同産欲開其相告以出造惡之身睦父子之至容可悉共逃亡而割其天屬還相縳送解腕求存扵情可愍並合從原從之",
+          "subject_person_mention_id": "c-nanshi-030-heshudu-complete:p002:m0010",
+          "object_person_mention_id": "c-nanshi-030-heshudu-complete:p002:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "義熙五年武康王延祖之父，與別卷晉宗室司馬睦及同名王姓人分繫。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song066-yanzu-father",
       "subject_person_id": "4zz_v1c_rou",

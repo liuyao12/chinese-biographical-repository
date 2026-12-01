@@ -1,0 +1,423 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "title": "宋書卷七十三顏延之附測、㚟",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748232"
+    },
+    {
+      "path": "sources/songshu/song075-ws1997722.wikitext",
+      "title": "宋書卷七十五顏竣",
+      "revision": 1997722,
+      "sha256": "93cd4dc44e930391bfb32a8407d65d0d70636ae7f932eb9a0971194bda09cfda",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1997722"
+    },
+    {
+      "path": "sources/songshu/song008-ws2309997.wikitext",
+      "title": "宋書卷八明帝紀",
+      "revision": 2309997,
+      "sha256": "a4a72e52fc502f1fc8c275a54343ca8c594e57286f51496a6f18eb44425e8a05",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2309997"
+    },
+    {
+      "path": "source-evidence/nanshi022-wang/nan034-ws1760497.wikitext",
+      "title": "南史卷三十四通行數位轉錄",
+      "revision": 1760497,
+      "sha256": "327795811ce56d2bfe0b430a57fdf4abae612ce42fd914db3d65c9956169c174",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1760497"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 13,
+      "pdf_sha256": "d94c48b18b0b254ab28e362af8ddc6f57addc1c100c0924bce88967f550865b6",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC892-411999017142-12396_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC250%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        782,
+        233,
+        980,
+        1108
+      ],
+      "raster_size": [
+        1300,
+        1212
+      ],
+      "raster_sha256": "3032a2d1e0c690513840467ee526489f7192c68c26879f9593f4e68ee9894d8c",
+      "crop_sha256": "866632e4457b90b8bf7db3c43900abcb4050cfbe97395243a5a3cb089bc66c77",
+      "local_crop_filename": "pdf-11-ce-military-office.jpg",
+      "quote": "竣弟測亦以文章見知官至江夏王義恭大司馬錄事參軍以兄貴為憂先竣卒",
+      "reading": "殿本測及大司馬。"
+    },
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 13,
+      "pdf_sha256": "d94c48b18b0b254ab28e362af8ddc6f57addc1c100c0924bce88967f550865b6",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC892-411999017142-12396_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC250%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        685,
+        232,
+        860,
+        1109
+      ],
+      "raster_size": [
+        1300,
+        1212
+      ],
+      "raster_sha256": "3032a2d1e0c690513840467ee526489f7192c68c26879f9593f4e68ee9894d8c",
+      "crop_sha256": "174fbff4f5e7257585da1ae5cd56cd92e4c5e90663c1ccac962f4deeb66d1367",
+      "local_crop_filename": "pdf-11-chuo-edict.jpg",
+      "quote": "明帝即位詔曰延之昔師訓朕躬情契兼重",
+      "reading": "殿本詔文、第三子及轉入顏師伯前的版面。"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "顏測",
+      "raw_spans": [
+        {
+          "first_line": 13,
+          "last_line": 13,
+          "start_codepoint": 1723,
+          "end_codepoint": 1754,
+          "opening": "竣弟測亦以文章見知官至江",
+          "closing": "錄事參軍以兄貴為憂先竣卒"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-034-yance-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "顏㚟",
+      "raw_spans": [
+        {
+          "first_line": 13,
+          "last_line": 13,
+          "start_codepoint": 1754,
+          "end_codepoint": 1803,
+          "opening": "明帝即位詔曰延之昔師訓朕",
+          "closing": "為中書侍郎㚟延之第三子也"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-034-yanchuo-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "q06_zw1_rau",
+      "reading": "早於顏竣之卒，具體年齒及日月不詳。",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-034-yance-complete:p001",
+      "quote": "以兄貴為憂先竣卒",
+      "start_codepoint": 23,
+      "end_codepoint": 31
+    },
+    {
+      "person_id": "2mx_qhq_to6",
+      "reading": "宋書明帝紀繫即位泰始元年冬十二月丙寅；詔置即位後，兩傳不書此擢官詔的月日。",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+      "quote": "明帝即位詔曰延之昔師訓朕躬",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-034-yance-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "q06_zw1_rau",
+      "source_quote": "竣弟測亦以文章見知",
+      "reading": "顏測有文章名。宋書卷七十三校記各本作惻，以南史及本書顏竣傳校測。",
+      "note": "顏測有文章名。宋書卷七十三校記各本作惻，以南史及本書顏竣傳校測。",
+      "paragraph_id": "c-nanshi-034-yance-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-034-yance-complete:textual_variant1-9",
+      "kind": "textual_variant",
+      "person_id": "q06_zw1_rau",
+      "source_quote": "官至江夏王義恭大司馬錄事參軍",
+      "reading": "四庫、通行及殿本作大司馬，宋書作大司徒；留府號異文。",
+      "note": "四庫、通行及殿本作大司馬，宋書作大司徒；留府號異文。",
+      "paragraph_id": "c-nanshi-034-yance-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-034-yance-complete:chronology1-23",
+      "kind": "chronology",
+      "person_id": "q06_zw1_rau",
+      "source_quote": "以兄貴為憂先竣卒",
+      "reading": "早於顏竣之卒，具體年齒及日月不詳。",
+      "note": "早於顏竣之卒，具體年齒及日月不詳。",
+      "paragraph_id": "c-nanshi-034-yance-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-034-yanchuo-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "2mx_qhq_to6",
+      "source_quote": "明帝即位詔曰延之昔師訓朕躬",
+      "reading": "宋書明帝紀繫即位泰始元年冬十二月丙寅；詔置即位後，兩傳不書此擢官詔的月日。",
+      "note": "宋書明帝紀繫即位泰始元年冬十二月丙寅；詔置即位後，兩傳不書此擢官詔的月日。",
+      "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-034-yanchuo-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "2mx_qhq_to6",
+      "source_quote": "前記室參軍濟陽太守㚟伏事蕃朝綢繆恩舊可擢為中書侍郎",
+      "reading": "前官及擢官俱依詔；宋書伏勤、情契兼款。",
+      "note": "前官及擢官俱依詔；宋書伏勤、情契兼款。",
+      "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-034-yanchuo-complete:identity1-42",
+      "kind": "identity",
+      "person_id": "2mx_qhq_to6",
+      "source_quote": "㚟延之第三子也",
+      "reading": "四庫及宋書同作㚟，通行南史引詔作啜，敘語作奐。",
+      "note": "四庫及宋書同作㚟，通行南史引詔作啜，敘語作奐。",
+      "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 49,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "顏測與顏㚟各據自身任官與行事立附傳。顏測／惻及顏㚟／啜／奐屬各見證讀法。",
+    "讀本顏測卒早於竣，未載確年。明帝即位日繫帝紀，顏㚟擢官僅按傳文相對順序。"
+  ],
+  "volume_scope": {
+    "revision": 754396,
+    "raw_path": "source-evidence/nanshi034-yanyanzhi/external/nan034-siku-ws754396.wikitext",
+    "sha256": "6d0a835cea73a11a7681b5161762f1ceddd7931798dab2d3db10faad2c9f4585",
+    "previous_review": "source-evidence/nanshi034-yan-jun/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 13,
+        "last_line": 13,
+        "start_codepoint": 1723,
+        "end_codepoint": 1803,
+        "note": "顏測與顏㚟兩段附敘。"
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "q06_zw1_rau",
+      "related_person_id": "i5o_2t2_4i6",
+      "relationship": "older_brother",
+      "reading": "本傳稱竣弟測，後文兄也指竣。",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-034-yance-complete:p001",
+      "quote": "竣弟測",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "2mx_qhq_to6",
+      "related_person_id": "ftg_rxy_day",
+      "relationship": "father",
+      "reading": "第三子，與前行父論四子同。",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+      "quote": "㚟延之第三子也",
+      "start_codepoint": 42,
+      "end_codepoint": 49
+    }
+  ],
+  "quotation_readings": [
+    {
+      "title": "明帝擢顏㚟詔",
+      "speaker": "宋明帝",
+      "recipient": "朝廷及有司",
+      "fragments": [
+        {
+          "received_line": 13,
+          "paragraph_id": "c-nanshi-034-yanchuo-complete:p001",
+          "quote": "延之昔師訓朕躬情契兼重前記室參軍濟陽太守㚟伏事蕃朝綢繆恩舊可擢為中書侍郎",
+          "start_codepoint": 6,
+          "end_codepoint": 42
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 98,
+      "reading": "顏延之自稱有㚟子。",
+      "quote": "息㚟庸微，過宰近邑",
+      "start_codepoint": 319,
+      "end_codepoint": 328
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "卷七十三測／惻的校記。",
+      "quote": "「測」各本並作「惻」，據南史及本書顏竣傳改",
+      "start_codepoint": 18,
+      "end_codepoint": 39
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "宋書大司徒，南史大司馬。",
+      "quote": "亦以文章見知，官至江夏王義恭大司徒錄事參軍",
+      "start_codepoint": 46,
+      "end_codepoint": 67
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "宋書校記另處傅字。",
+      "quote": "「江夏王」下，各本並衍「傅」字",
+      "start_codepoint": 88,
+      "end_codepoint": 103
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "顏測蚤卒及明帝即位兩事相接。",
+      "quote": "蚤卒。太宗即位，詔曰",
+      "start_codepoint": 114,
+      "end_codepoint": 124
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "四庫作兼重。",
+      "quote": "延之昔師訓朕躬，情契兼款",
+      "start_codepoint": 126,
+      "end_codepoint": 138
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "四庫作伏事。",
+      "quote": "前記室參軍、濟陽太守㚟伏勤蕃朝",
+      "start_codepoint": 139,
+      "end_codepoint": 154
+    },
+    {
+      "path": "source-evidence/liang028-complete/external/song073-ws1748232.wikitext",
+      "revision": 1748232,
+      "sha256": "5eaa29808c475bd4beb103bfc40c92535847f29f5cf9317a5daef3725960ee94",
+      "line": 106,
+      "reading": "擢官及父子排行。",
+      "quote": "可擢為中書侍郎。」㚟，延之第三子也",
+      "start_codepoint": 160,
+      "end_codepoint": 177
+    },
+    {
+      "path": "sources/songshu/song075-ws1997722.wikitext",
+      "revision": 1997722,
+      "sha256": "93cd4dc44e930391bfb32a8407d65d0d70636ae7f932eb9a0971194bda09cfda",
+      "line": 51,
+      "reading": "顏延之論四子，本傳名字作測及㚟。",
+      "quote": "竣得臣筆，測得臣文，㚟得臣義，躍得臣酒",
+      "start_codepoint": 41,
+      "end_codepoint": 60
+    },
+    {
+      "path": "sources/songshu/song008-ws2309997.wikitext",
+      "revision": 2309997,
+      "sha256": "a4a72e52fc502f1fc8c275a54343ca8c594e57286f51496a6f18eb44425e8a05",
+      "line": 14,
+      "reading": "明帝紀所繫即位日，與任官敘事區分。",
+      "quote": "{{YL|泰始元年}}冬十二月丙寅，上即皇帝位",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi022-wang/nan034-ws1760497.wikitext",
+      "revision": 1760497,
+      "sha256": "327795811ce56d2bfe0b430a57fdf4abae612ce42fd914db3d65c9956169c174",
+      "line": 66,
+      "reading": "測，大司馬。",
+      "quote": "竣弟測亦以文章見知，官至江夏王義恭大司馬錄事參軍",
+      "start_codepoint": 0,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanshi022-wang/nan034-ws1760497.wikitext",
+      "revision": 1760497,
+      "sha256": "327795811ce56d2bfe0b430a57fdf4abae612ce42fd914db3d65c9956169c174",
+      "line": 68,
+      "reading": "兩人死亡先後。",
+      "quote": "以兄貴爲憂，先竣卒",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi022-wang/nan034-ws1760497.wikitext",
+      "revision": 1760497,
+      "sha256": "327795811ce56d2bfe0b430a57fdf4abae612ce42fd914db3d65c9956169c174",
+      "line": 70,
+      "reading": "通行轉錄引用詔文寫啜。",
+      "quote": "前記室參軍、濟陽太守啜",
+      "start_codepoint": 22,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/nanshi022-wang/nan034-ws1760497.wikitext",
+      "revision": 1760497,
+      "sha256": "327795811ce56d2bfe0b430a57fdf4abae612ce42fd914db3d65c9956169c174",
+      "line": 70,
+      "reading": "通行詔後敘語寫奐。",
+      "quote": "奐，延之第三子也",
+      "start_codepoint": 53,
+      "end_codepoint": 61
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第250冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC892-411999017142-12396_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC250%E5%86%8A.pdf",
+    "sha256": "d94c48b18b0b254ab28e362af8ddc6f57addc1c100c0924bce88967f550865b6",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      11
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999017142-12396_二十四史_第250冊.pdf"
+  }
+}

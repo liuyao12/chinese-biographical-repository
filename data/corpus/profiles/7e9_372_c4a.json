@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "何勖",
-    "勖"
+    "勖",
+    "何朂"
   ],
   "titles": [
     {
@@ -61,6 +62,41 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 32,
+      "category": "",
+      "title": "南史卷三十二·張暢",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "函箱陳精兵為外翼奉二王及妃媛直趨歴城分城兵配䕶軍將軍蕭思話留守太尉長史何朂不同欲席卷奔鬱洲自海道還都二議未决更集羣僚謀之",
+      "paragraph_ids": [
+        "c-nanshi-032-zhangchang-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-032-zhangchang-complete:p004:m0118"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-032-zhangchang-complete:p004:m0118": "c-nanshi-032-zhangchang-complete:p004"
+      },
+      "mention_id": "c-nanshi-032-zhangchang-complete:p004:m0118",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-032-zhangchang-complete:p004:m0118",
+          "mention_ids": [
+            "c-nanshi-032-zhangchang-complete:p004:m0118"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "work_title": "南史"
+    },
     {
       "number": 52,
       "category": "",
@@ -586,6 +622,33 @@
           "source-evidence/jin059-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-032",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394",
+      "source": {
+        "title": "南史卷三十二·張暢",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754394",
+        "revision_id": 754394,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十二·張暢",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi032-zhang-shao/external/nan032-siku-ws754394.wikitext",
+        "raw_file_sha256": "daf4ce127b4d79e2a8e6b49974d9c4d88246022fa200f2e184ac95c6b2122000",
+        "transcription_layout": "nanshi032_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi032-zhang-chang/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -594,6 +657,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-032-zhangchang-complete:textual_variant4-114",
+      "kind": "textual_variant",
+      "person_id": "7e9_372_c4a",
+      "source_quote": "太尉長史何朂不同欲席卷奔鬱洲自海道還都",
+      "reading": "同人作何勗／勖；與沈慶之議赴歷城各存其案。",
+      "note": "同人作何勗／勖；與沈慶之議赴歷城各存其案。",
+      "paragraph_id": "c-nanshi-032-zhangchang-complete:p004",
+      "start_codepoint": 114,
+      "end_codepoint": 133,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-032-zhangchang-complete",
+      "source_id": "s-nanshi-032-zhangchang-complete-ws754394"
+    }
+  ],
   "person_ids": [
     "7e9_372_c4a"
   ],
