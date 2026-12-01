@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "dzx_773_otn",
   "canonical_person_id": "dzx_773_otn",
-  "label": "李氏（孔仲智妻）",
-  "identity_note": "李氏（孔仲智妻），見本組原文及身份互校。",
+  "label": "李氏（孔仲智妾）",
+  "identity_note": "《南齊書》卷四十八與《南史》卷四十九同見仲智妾李氏，名未載。",
   "review": "ai_provisional",
   "names": [
     "李氏"
@@ -45,6 +45,41 @@
       "chapter_id": "c-nanqishu-048-kongzhigui-complete",
       "source_id": "s-nanqishu-048-kongzhigui-complete-ws1511898",
       "work_title": "南齊書"
+    },
+    {
+      "number": 49,
+      "category": "",
+      "title": "南史卷四十九·孔珪",
+      "paragraph_id": "c-nanshi-049-kong-gui-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "參軍，與江淹對掌辭筆。爲尚書左丞，父憂去官。與兄仲智還居父山舍。仲智妾李氏驕妬無禮，珪白太守王敬則殺之。",
+      "paragraph_ids": [
+        "c-nanshi-049-kong-gui-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-049-kong-gui-complete:p002:m0078"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-049-kong-gui-complete:p002:m0078": "c-nanshi-049-kong-gui-complete:p002"
+      },
+      "mention_id": "c-nanshi-049-kong-gui-complete:p002:m0078",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-049-kong-gui-complete:p002:m0078",
+          "mention_ids": [
+            "c-nanshi-049-kong-gui-complete:p002:m0078"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "chapter_id": "c-nanshi-049-kong-gui-complete",
+      "source_id": "s-nanshi-049-kong-gui-complete-ws12945115",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +109,33 @@
           "source-evidence/nanqi048-roll/kong-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-049-kong-gui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-049",
+      "source_id": "s-nanshi-049-kong-gui-complete-ws12945115",
+      "source": {
+        "title": "南史卷四十九·孔珪",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=12945115",
+        "revision_id": 12945115,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十九·孔珪",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi049-ws12945115.wikitext",
+        "raw_file_sha256": "52f1063ba9553040066fe6c2b40bfc941910c7dec969487a0c8da587296ec116",
+        "transcription_layout": "wikisource_nested_character_conversion",
+        "collation_witnesses": [
+          "source-evidence/nanshi049-kong-gui/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -83,7 +145,7 @@
       "object_person_id": "dzx_773_otn",
       "predicate": "spouse",
       "qualifiers": {
-        "source_term": "仲智妻李氏"
+        "source_term": "仲智妾李氏"
       },
       "evidence": [
         {
@@ -93,12 +155,38 @@
           "source_id": "s-nanqishu-048-kongzhigui-complete-ws1511898",
           "paragraph_id": "c-nanqishu-048-kongzhigui-complete:p002",
           "quote": "　　稚珪少學涉，有美譽。太守王僧虔見而重之，引爲主簿。州舉秀才。解褐宋安成王車騎法曹行參軍，轉尚書殿中郎。太祖爲驃騎，以稚珪有文翰，取爲記室參軍，與江淹對掌辭筆。遷正員郎，中書郎，尚書左丞。父憂去官，與兄仲智還居父山舍。仲智妾李氏驕妒無禮，稚珪白太守王敬則殺之。服闋，爲司徒從事中郎，州治中，別駕，從事史，本郡中正。",
-          "subject_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0102",
+          "subject_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0110",
           "object_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0113"
         }
       ],
       "status": "source_attested",
-      "interpretation_note": "李氏為仲智妻。",
+      "interpretation_note": "李氏為仲智妾，兩史同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan049konggui-kongzhongzhi-consort",
+      "subject_person_id": "ae8_7vp_h6q",
+      "object_person_id": "dzx_773_otn",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-kong-gui-complete",
+          "source_id": "s-nanshi-049-kong-gui-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-kong-gui-complete:p002",
+          "quote": "珪少學渉有美譽，太守王僧虔見而重之，引爲主簿。舉秀才，再遷殿中郎。髙帝爲驃騎，取爲記室參軍，與江淹對掌辭筆。爲尚書左丞，父憂去官。與兄仲智還居父山舍。仲智妾李氏驕妬無禮，珪白太守王敬則殺之。",
+          "subject_person_mention_id": "c-nanshi-049-kong-gui-complete:p002:m0075",
+          "object_person_mention_id": "c-nanshi-049-kong-gui-complete:p002:m0078"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩書明言仲智的妾李氏。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -106,10 +194,26 @@
   ],
   "related_people": {
     "ae8_7vp_h6q": "孔仲智（孔稚珪兄）",
-    "dzx_773_otn": "李氏（孔仲智妻）"
+    "dzx_773_otn": "李氏（孔仲智妾）"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-049-kong-gui-complete:source_review2-75",
+      "kind": "source_review",
+      "person_id": "dzx_773_otn",
+      "source_quote": "仲智妾李氏驕妬無禮，珪白太守王敬則殺之",
+      "reading": "兩書皆稱妾。孔珪請告，太守王敬則處置，死者李氏，原文未系年。",
+      "note": "兩書皆稱妾。孔珪請告，太守王敬則處置，死者李氏，原文未系年。",
+      "paragraph_id": "c-nanshi-049-kong-gui-complete:p002",
+      "start_codepoint": 75,
+      "end_codepoint": 94,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-049-kong-gui-complete",
+      "source_id": "s-nanshi-049-kong-gui-complete-ws12945115"
+    }
+  ],
   "person_ids": [
     "dzx_773_otn"
   ],
@@ -120,7 +224,7 @@
       "object_person_id": "dzx_773_otn",
       "predicate": "spouse",
       "qualifiers": {
-        "source_term": "仲智妻李氏"
+        "source_term": "仲智妾李氏"
       },
       "evidence": [
         {
@@ -130,12 +234,38 @@
           "source_id": "s-nanqishu-048-kongzhigui-complete-ws1511898",
           "paragraph_id": "c-nanqishu-048-kongzhigui-complete:p002",
           "quote": "　　稚珪少學涉，有美譽。太守王僧虔見而重之，引爲主簿。州舉秀才。解褐宋安成王車騎法曹行參軍，轉尚書殿中郎。太祖爲驃騎，以稚珪有文翰，取爲記室參軍，與江淹對掌辭筆。遷正員郎，中書郎，尚書左丞。父憂去官，與兄仲智還居父山舍。仲智妾李氏驕妒無禮，稚珪白太守王敬則殺之。服闋，爲司徒從事中郎，州治中，別駕，從事史，本郡中正。",
-          "subject_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0102",
+          "subject_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0110",
           "object_person_mention_id": "c-nanqishu-048-kongzhigui-complete:p002:m0113"
         }
       ],
       "status": "source_attested",
-      "interpretation_note": "李氏為仲智妻。",
+      "interpretation_note": "李氏為仲智妾，兩史同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan049konggui-kongzhongzhi-consort",
+      "subject_person_id": "ae8_7vp_h6q",
+      "object_person_id": "dzx_773_otn",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-049",
+          "chapter_id": "c-nanshi-049-kong-gui-complete",
+          "source_id": "s-nanshi-049-kong-gui-complete-ws12945115",
+          "paragraph_id": "c-nanshi-049-kong-gui-complete:p002",
+          "quote": "珪少學渉有美譽，太守王僧虔見而重之，引爲主簿。舉秀才，再遷殿中郎。髙帝爲驃騎，取爲記室參軍，與江淹對掌辭筆。爲尚書左丞，父憂去官。與兄仲智還居父山舍。仲智妾李氏驕妬無禮，珪白太守王敬則殺之。",
+          "subject_person_mention_id": "c-nanshi-049-kong-gui-complete:p002:m0075",
+          "object_person_mention_id": "c-nanshi-049-kong-gui-complete:p002:m0078"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩書明言仲智的妾李氏。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

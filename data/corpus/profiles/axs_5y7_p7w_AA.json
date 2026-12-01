@@ -8,7 +8,8 @@
   "names": [
     "韋叡",
     "懷文",
-    "叡"
+    "叡",
+    "韋武"
   ],
   "titles": [
     {
@@ -293,6 +294,50 @@
       "chapter_id": "c-liangshu-043-weichan-kin",
       "source_id": "s-liangshu-043-weichan-kin-ws2087360",
       "work_title": "梁書"
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "南史卷五十一·蕭宏",
+      "paragraph_id": "c-nanshi-051-xiao-hong-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "軍不前。魏人知其不武，遺以巾幗。北軍歌曰：「不畏蕭娘與呂姥，但畏合肥有韋武。」武謂韋叡也。僧珍歎曰：「使始興、呉平爲元帥，我相毗輔，中原不足平。今遂敵人見欺如此。」乃欲遣裴邃分軍取壽陽，大衆停洛口。宏固執不聽，乃令軍中曰：「人馬有前行者斬。」自是軍政不和，人懷憤怒。",
+      "paragraph_ids": [
+        "c-nanshi-051-xiao-hong-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-051-xiao-hong-complete:p004:m0044",
+        "c-nanshi-051-xiao-hong-complete:p004:m0050"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-051-xiao-hong-complete:p004:m0044": "c-nanshi-051-xiao-hong-complete:p004",
+        "c-nanshi-051-xiao-hong-complete:p004:m0050": "c-nanshi-051-xiao-hong-complete:p004"
+      },
+      "mention_id": "c-nanshi-051-xiao-hong-complete:p004:m0044",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-051-xiao-hong-complete:p004:m0044",
+          "mention_ids": [
+            "c-nanshi-051-xiao-hong-complete:p004:m0044"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-051-xiao-hong-complete:p004:m0050",
+          "mention_ids": [
+            "c-nanshi-051-xiao-hong-complete:p004:m0050"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -410,6 +455,33 @@
         "text_scope": "partial_chapter",
         "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
         "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-051",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179",
+      "source": {
+        "title": "南史卷五十一·蕭宏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2027179",
+        "revision_id": 2027179,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十一·蕭宏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi051-ws2027179.wikitext",
+        "raw_file_sha256": "1f7bd52c971f0f6872485c635a9dc1c11debee9397aa234a886a362be3cb4d0e",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi051-xiao-hong/volume-reading.json"
+        ]
       }
     }
   ],
@@ -574,6 +646,20 @@
       "generations": null,
       "chapter_id": "c-liangshu-012-weirui-first",
       "source_id": "s-liangshu-012-weirui-first-ws1514504"
+    },
+    {
+      "id": "c-nanshi-051-xiao-hong-complete:textual_variant4-48",
+      "kind": "textual_variant",
+      "person_id": "axs_5y7_p7w_AA",
+      "source_quote": "武謂韋叡也",
+      "reading": "南史歌詞韋武、釋為韋叡。通鑑作韋虎、釋為韋睿。",
+      "note": "南史歌詞韋武、釋為韋叡。通鑑作韋虎、釋為韋睿。",
+      "paragraph_id": "c-nanshi-051-xiao-hong-complete:p004",
+      "start_codepoint": 48,
+      "end_codepoint": 53,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-051-xiao-hong-complete",
+      "source_id": "s-nanshi-051-xiao-hong-complete-ws2027179"
     }
   ],
   "person_ids": [

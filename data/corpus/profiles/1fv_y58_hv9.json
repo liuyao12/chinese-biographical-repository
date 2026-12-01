@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "黃曇慶",
-    "曇慶"
+    "曇慶",
+    "黄曇慶"
   ],
   "titles": [],
   "addresses": [],
@@ -55,6 +56,50 @@
       "chapter_id": "c-nanqishu-042-jiangshi-complete",
       "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
       "work_title": "南齊書"
+    },
+    {
+      "number": 47,
+      "category": "",
+      "title": "南史卷四十七·江祏",
+      "paragraph_id": "c-nanshi-047-jiang-shi-complete:p009",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "遥光大怒遣左右黄曇慶於青溪橋道中刺殺暄曇慶見暄部伍人多不敢發事覺暄告祏謀帝處分收祏兄弟祀時在殿内疑有異遣信報祏曰劉暄似有謀今作何計祏曰政當静以鎮之俄而召祏入見停中書省先是直齋袁文曠以王敬則勲當封祏執不與帝使文曠取祏以刀環",
+      "paragraph_ids": [
+        "c-nanshi-047-jiang-shi-complete:p009"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-jiang-shi-complete:p009:m0007",
+        "c-nanshi-047-jiang-shi-complete:p009:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-jiang-shi-complete:p009:m0007": "c-nanshi-047-jiang-shi-complete:p009",
+        "c-nanshi-047-jiang-shi-complete:p009:m0019": "c-nanshi-047-jiang-shi-complete:p009"
+      },
+      "mention_id": "c-nanshi-047-jiang-shi-complete:p009:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-jiang-shi-complete:p009:m0007",
+          "mention_ids": [
+            "c-nanshi-047-jiang-shi-complete:p009:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-047-jiang-shi-complete:p009:m0019",
+          "mention_ids": [
+            "c-nanshi-047-jiang-shi-complete:p009:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -84,6 +129,33 @@
           "source-evidence/nanqi042-roll/jiang-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·江祏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·江祏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-jiang-shi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -92,6 +164,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-047-jiang-shi-complete:textual_variant9-4",
+      "kind": "textual_variant",
+      "person_id": "1fv_y58_hv9",
+      "source_quote": "遣左右黄曇慶於青溪橋道中刺殺暄曇慶見暄部伍人多不敢發",
+      "reading": "南史青溪，齊書清溪。此為未發，與劉暄後死另時。",
+      "note": "南史青溪，齊書清溪。此為未發，與劉暄後死另時。",
+      "paragraph_id": "c-nanshi-047-jiang-shi-complete:p009",
+      "start_codepoint": 4,
+      "end_codepoint": 30,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407"
+    }
+  ],
   "person_ids": [
     "1fv_y58_hv9"
   ],

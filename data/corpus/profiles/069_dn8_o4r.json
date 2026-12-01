@@ -6,7 +6,9 @@
   "identity_note": "南史江祏傳記祖遵，後父；以江氏被尊景皇后連讀。",
   "review": "ai_provisional",
   "names": [
-    "遵"
+    "遵",
+    "祖遵",
+    "祏祖遵"
   ],
   "titles": [
     {
@@ -98,6 +100,51 @@
     {
       "number": 47,
       "category": "",
+      "title": "南史卷四十七·江祏",
+      "paragraph_id": "c-nanshi-047-jiang-shi-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　江祏字𢎞業濟陽考城人也祖遵寜朔參軍父德驎司徒右長史祏姑為齊髙帝兄始安貞王道生妃追諡景皇后生齊明帝",
+      "paragraph_ids": [
+        "c-nanshi-047-jiang-shi-complete:p001",
+        "c-nanshi-047-jiang-shi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-047-jiang-shi-complete:p001:m0013",
+        "c-nanshi-047-jiang-shi-complete:p004:m0045"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-047-jiang-shi-complete:p001:m0013": "c-nanshi-047-jiang-shi-complete:p001",
+        "c-nanshi-047-jiang-shi-complete:p004:m0045": "c-nanshi-047-jiang-shi-complete:p004"
+      },
+      "mention_id": "c-nanshi-047-jiang-shi-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-047-jiang-shi-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-047-jiang-shi-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-047-jiang-shi-complete:p004:m0045",
+          "mention_ids": [
+            "c-nanshi-047-jiang-shi-complete:p004:m0045"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407",
+      "work_title": "南史"
+    },
+    {
+      "number": 47,
+      "category": "",
       "title": "江祏之姑及明帝母家",
       "paragraph_id": "c-nanshi-047-jiangshi-maternal-kin:p001",
       "count": 2,
@@ -166,6 +213,33 @@
         "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
         "collation_witnesses": [
           "source-evidence/nanqi042-roll/jiang-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-047",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407",
+      "source": {
+        "title": "南史卷四十七·江祏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754407",
+        "revision_id": 754407,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十七·江祏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi047-cui-zusi/external/siku-ws754407.wikitext",
+        "raw_file_sha256": "73d6f5f67844e1f1e3321e0216de9125816e53052c078c3ac74dbf3b88fde791",
+        "transcription_layout": "nanshi047_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi047-jiang-shi/volume-reading.json"
         ]
       }
     },
@@ -289,6 +363,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-047-jiang-shi-complete:source_review4-45",
+      "kind": "source_review",
+      "person_id": "069_dn8_o4r",
+      "source_quote": "祏祖遵以后父贈金紫光祿大夫父德驎以帝舅亦贈光祿",
+      "reading": "后父為祖遵與景皇后，帝舅是德驎與蕭鸞。前官與贈官分讀。",
+      "note": "后父為祖遵與景皇后，帝舅是德驎與蕭鸞。前官與贈官分讀。",
+      "paragraph_id": "c-nanshi-047-jiang-shi-complete:p004",
+      "start_codepoint": 45,
+      "end_codepoint": 68,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-047-jiang-shi-complete",
+      "source_id": "s-nanshi-047-jiang-shi-complete-ws754407"
+    }
+  ],
   "person_ids": [
     "069_dn8_o4r"
   ],

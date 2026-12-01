@@ -1,0 +1,538 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi050-liu-huan/external/nan050-ws754409.wikitext",
+      "title": "南史卷五十四庫本·劉廣德劉之遲劉仲威",
+      "revision": 754409,
+      "sha256": "c92121cccdbf641468d753b21f71c69cd14014f06d451bcb03f27ada2b62ccad",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754409"
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "title": "陳書卷十八·袁泌、劉仲威、劉廣德",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132778"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 63,
+      "half": "右",
+      "received_line": 186,
+      "quote": "子廣德，亦好學，負才任氣",
+      "reading": "右葉尾轉廣德。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=63",
+      "crop_box": [
+        652,
+        230,
+        749,
+        1105
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "a43d44d973c4fd9e7ca5aa629e81354131a7261a6aa7f76b36e98cb7df5de342",
+      "crop_sha256": "523ff95afc8c5e96ab40e86ff2dbd3e4c858d04edc1d84e27b4a758deb00d111",
+      "local_crop_filename": "pdf-63-liu-guangde-follows-liu-zhiheng.jpg"
+    },
+    {
+      "pdf_page": 63,
+      "half": "左",
+      "received_line": 186,
+      "quote": "魏平荊州，依于王琳",
+      "reading": "殿本見王綝，陳書與南史通行作琳。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=63",
+      "crop_box": [
+        489,
+        230,
+        618,
+        1103
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "a43d44d973c4fd9e7ca5aa629e81354131a7261a6aa7f76b36e98cb7df5de342",
+      "crop_sha256": "97b56c8c746cd28ea089201eebbe5854592041c3501bcdccde5173d0332de492",
+      "local_crop_filename": "pdf-63-liu-guangde-wang-lin-and-death.jpg"
+    },
+    {
+      "pdf_page": 63,
+      "half": "左",
+      "received_line": 190,
+      "quote": "之亨弟之遲，位荊州中從事史。子仲威",
+      "reading": "印本父段之遲，子仲威，止於終鄴中。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=63",
+      "crop_box": [
+        374,
+        230,
+        556,
+        1103
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "a43d44d973c4fd9e7ca5aa629e81354131a7261a6aa7f76b36e98cb7df5de342",
+      "crop_sha256": "a69aceaed9adfb00fa62c8727845ac51a1d4340394c34a50c0c05e82847e350f",
+      "local_crop_filename": "pdf-63-liu-zhichi-and-son-zhongwei.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉廣德",
+      "raw_spans": [
+        {
+          "first_line": 186,
+          "last_line": 186,
+          "start_codepoint": 0,
+          "end_codepoint": 50,
+          "opening": "子廣德，亦好學，負才任氣",
+          "closing": "建中，曆河東太守，卒官。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-050-liu-guangde-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉之遲",
+      "raw_spans": [
+        {
+          "first_line": 190,
+          "last_line": 190,
+          "start_codepoint": 0,
+          "end_codepoint": 14,
+          "opening": "之亨弟之遲，位荊州中從事",
+          "closing": "弟之遲，位荊州中從事史。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-050-liu-zhichi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉仲威",
+      "raw_spans": [
+        {
+          "first_line": 190,
+          "last_line": 190,
+          "start_codepoint": 14,
+          "end_codepoint": 58,
+          "opening": "子仲威，少有志氣，頗涉文",
+          "closing": "爲御史中丞，隨莊終鄴中。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-050-liu-zhongwei-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "5ma_sdx_0d5",
+      "reading": "梁承聖時，陳書補軍功、給事黃門侍郎。",
+      "received_line": 186,
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "quote": "承聖中，位湘東太守",
+      "start_codepoint": 13,
+      "end_codepoint": 22
+    },
+    {
+      "person_id": "5ma_sdx_0d5",
+      "reading": "陳書明列琳平後文帝授參軍，光大中為河東太守，太建元年569卒郡、報四十三。傳文「琳平」由其後文帝授官可辨早於太建。",
+      "received_line": 186,
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "quote": "琳平，陳太建中，曆河東太守，卒官",
+      "start_codepoint": 33,
+      "end_codepoint": 49
+    },
+    {
+      "person_id": "w4g_nze_033",
+      "reading": "兩史同承聖和中書侍郎。",
+      "received_line": 190,
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "quote": "梁承聖中，爲中書侍郎",
+      "start_codepoint": 14,
+      "end_codepoint": 24
+    },
+    {
+      "person_id": "w4g_nze_033",
+      "reading": "陳書明「隨莊入齊」，同終鄴，未載確卒年月及歲。",
+      "received_line": 190,
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "quote": "隨莊終鄴中",
+      "start_codepoint": 38,
+      "end_codepoint": 43
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-050-liu-guangde-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "5ma_sdx_0d5",
+      "source_quote": "子廣德，亦好學，負才任氣",
+      "reading": "承父之亨，陳書明稱父之亨且同操行。",
+      "note": "承父之亨，陳書明稱父之亨且同操行。",
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-guangde-complete:chronology1-13",
+      "kind": "chronology",
+      "person_id": "5ma_sdx_0d5",
+      "source_quote": "承聖中，位湘東太守",
+      "reading": "梁承聖時，陳書補軍功、給事黃門侍郎。",
+      "note": "梁承聖時，陳書補軍功、給事黃門侍郎。",
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-guangde-complete:textual_variant1-23",
+      "kind": "textual_variant",
+      "person_id": "hu7_m9r_hro",
+      "source_quote": "魏平荊州，依于王琳",
+      "reading": "四庫、殿本作王綝。陳書同一依附及州陷作琳，非唐人王綝。",
+      "note": "四庫、殿本作王綝。陳書同一依附及州陷作琳，非唐人王綝。",
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-guangde-complete:chronology1-33",
+      "kind": "chronology",
+      "person_id": "5ma_sdx_0d5",
+      "source_quote": "琳平，陳太建中，曆河東太守，卒官",
+      "reading": "陳書明列琳平後文帝授參軍，光大中為河東太守，太建元年569卒郡、報四十三。傳文「琳平」由其後文帝授官可辨早於太建。",
+      "note": "陳書明列琳平後文帝授參軍，光大中為河東太守，太建元年569卒郡、報四十三。傳文「琳平」由其後文帝授官可辨早於太建。",
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "start_codepoint": 33,
+      "end_codepoint": 49,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhichi-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "bad_xuh_4v2",
+      "source_quote": "之亨弟之遲",
+      "reading": "獨立附傳篇題和本文同親稱，通行、四庫、殿本均之遲。",
+      "note": "獨立附傳篇題和本文同親稱，通行、四庫、殿本均之遲。",
+      "paragraph_id": "c-nanshi-050-liu-zhichi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhichi-complete:source_review1-6",
+      "kind": "source_review",
+      "person_id": "bad_xuh_4v2",
+      "source_quote": "位荊州中從事史",
+      "reading": "南史所繫之遲官。陳書於仲威異作父之遴、荊州治中從事史。",
+      "note": "南史所繫之遲官。陳書於仲威異作父之遴、荊州治中從事史。",
+      "paragraph_id": "c-nanshi-050-liu-zhichi-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhongwei-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "w4g_nze_033",
+      "source_quote": "子仲威，少有志氣，頗涉文史",
+      "reading": "南史三本承之遲，陳書通行與殿本明作父之遴。同祖劉虬、同官同終事可證為一人，父名兩說各存。",
+      "note": "南史三本承之遲，陳書通行與殿本明作父之遴。同祖劉虬、同官同終事可證為一人，父名兩說各存。",
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhongwei-complete:chronology1-14",
+      "kind": "chronology",
+      "person_id": "w4g_nze_033",
+      "source_quote": "梁承聖中，爲中書侍郎",
+      "reading": "兩史同承聖和中書侍郎。",
+      "note": "兩史同承聖和中書侍郎。",
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhongwei-complete:source_review1-25",
+      "kind": "source_review",
+      "person_id": "9fj_3xx_9gx",
+      "source_quote": "蕭莊稱尊號，以爲御史中丞",
+      "reading": "陳書同任，稱偽署。袁泌篇以此官名託莊於仲威同入齊。",
+      "note": "陳書同任，稱偽署。袁泌篇以此官名託莊於仲威同入齊。",
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-050-liu-zhongwei-complete:chronology1-38",
+      "kind": "chronology",
+      "person_id": "w4g_nze_033",
+      "source_quote": "隨莊終鄴中",
+      "reading": "陳書明「隨莊入齊」，同終鄴，未載確卒年月及歲。",
+      "note": "陳書明「隨莊入齊」，同終鄴，未載確卒年月及歲。",
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "start_codepoint": 38,
+      "end_codepoint": 43,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "之遲正文只有兄弟與一官，但原已有獨立分題。仲威承子字另敘才性、兩官、入齊與終地，獨立存目。",
+    "劉仲威兩史同官同終，沿用陳書該人物索引；南史之遲和陳書之遴的父名各按來源保留，不將二人同指。",
+    "王琳、王綝為同一位受廣德依附者的本系異寫，非同形異時的唐朝人物。廣德太建中的末任與陳書光大中始任分開。"
+  ],
+  "volume_scope": {
+    "revision": 1748892,
+    "raw_path": "sources/nanshi/nanshi050-ws1748892.wikitext",
+    "sha256": "a794fe14a9c06b63e524443f12be21c182116489be39cd391a8c0779b335af6b",
+    "previous_review": "source-evidence/nanshi050-liu-zhiheng/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 186,
+        "last_line": 186,
+        "start_codepoint": 0,
+        "end_codepoint": 50
+      },
+      {
+        "first_line": 190,
+        "last_line": 190,
+        "start_codepoint": 0,
+        "end_codepoint": 58
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "5ma_sdx_0d5",
+      "related_person_id": "r0m_ih0_odl",
+      "relationship": "father",
+      "source_term": "子",
+      "reading": "承前之亨，陳書明文同父。",
+      "received_line": 186,
+      "paragraph_id": "c-nanshi-050-liu-guangde-complete:p001",
+      "quote": "子廣德，亦好學",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "subject_person_id": "bad_xuh_4v2",
+      "related_person_id": "r0m_ih0_odl",
+      "relationship": "older_brother",
+      "source_term": "弟",
+      "reading": "正文、小題俱同。",
+      "received_line": 190,
+      "paragraph_id": "c-nanshi-050-liu-zhichi-complete:p001",
+      "quote": "之亨弟之遲",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "subject_person_id": "w4g_nze_033",
+      "related_person_id": "bad_xuh_4v2",
+      "relationship": "father",
+      "source_term": "子",
+      "reading": "南史承上之遲，陳書有父之遴的同人異說。",
+      "received_line": 190,
+      "paragraph_id": "c-nanshi-050-liu-zhongwei-complete:p001",
+      "quote": "子仲威，少有志氣",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    }
+  ],
+  "kinship_alternate_witnesses": [
+    {
+      "subject_person_id": "w4g_nze_033",
+      "related_person_id": "q7n_s7f_1cs",
+      "relationship": "father",
+      "source_term": "父",
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "line": 31,
+      "reading": "陳書人名作之遴，南史三本承之遲。陳書同時將荊州治中從事史繫父之遴，南史以相近官稱繫之遲。各存異文，不確定會通後的父名。",
+      "quote": "父之遴，荊州治中從事史",
+      "start_codepoint": 28,
+      "end_codepoint": 39
+    }
+  ],
+  "quotation_readings": [],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi050-liu-huan/external/nan050-ws754409.wikitext",
+      "revision": 754409,
+      "sha256": "c92121cccdbf641468d753b21f71c69cd14014f06d451bcb03f27ada2b62ccad",
+      "line": 22,
+      "reading": "承劉之亨子，梁官及年段。",
+      "quote": "子廣徳亦好學負才任氣承聖中位湘東太守",
+      "start_codepoint": 384,
+      "end_codepoint": 402
+    },
+    {
+      "path": "source-evidence/nanshi050-liu-huan/external/nan050-ws754409.wikitext",
+      "revision": 754409,
+      "sha256": "c92121cccdbf641468d753b21f71c69cd14014f06d451bcb03f27ada2b62ccad",
+      "line": 22,
+      "reading": "四庫綝，殿本同。",
+      "quote": "魏平荆州依于王綝綝平陳太建中歴河東太守卒官",
+      "start_codepoint": 402,
+      "end_codepoint": 423
+    },
+    {
+      "path": "source-evidence/nanshi050-liu-huan/external/nan050-ws754409.wikitext",
+      "revision": 754409,
+      "sha256": "c92121cccdbf641468d753b21f71c69cd14014f06d451bcb03f27ada2b62ccad",
+      "line": 22,
+      "reading": "該本父段之遲，續稱子仲威。",
+      "quote": "之亨弟之遲位荆州中從事史子仲威",
+      "start_codepoint": 423,
+      "end_codepoint": 438
+    },
+    {
+      "path": "source-evidence/nanshi050-liu-huan/external/nan050-ws754409.wikitext",
+      "revision": 754409,
+      "sha256": "c92121cccdbf641468d753b21f71c69cd14014f06d451bcb03f27ada2b62ccad",
+      "line": 22,
+      "reading": "官與終。",
+      "quote": "梁承聖中為中書侍郎蕭莊稱尊號以為御史中丞隨莊終鄴中",
+      "start_codepoint": 446,
+      "end_codepoint": 471
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 26,
+      "reading": "袁泌送蕭莊，託付仲威，足證同事同官。",
+      "quote": "屬莊於御史中丞劉仲威，令共入齊",
+      "start_codepoint": 213,
+      "end_codepoint": 228
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 31,
+      "reading": "陳書父之遴與南史之遲異，祖虯同一家。",
+      "quote": "祖虯，齊世以國子博士徵，不就。父之遴，荊州治中從事史",
+      "start_codepoint": 13,
+      "end_codepoint": 39
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 33,
+      "reading": "同官、隨莊與地，補入齊。",
+      "quote": "梁承聖中為中書侍郎。蕭莊偽署御史中丞，隨莊入齊，終於鄴中",
+      "start_codepoint": 14,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 35,
+      "reading": "廣德父明作之亨，仲威從弟。",
+      "quote": "仲威從弟廣德，亦好學，負才任氣。父之亨",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 35,
+      "reading": "承聖、同太守及軍功。",
+      "quote": "廣德，承聖中以軍功官至給事黃門侍郎、湘東太守",
+      "start_codepoint": 36,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 35,
+      "reading": "陳書琳；據文帝敘其回陳，非太建時同名戰事。",
+      "quote": "荊州陷後，依于王琳。琳平，文帝以廣德為寧遠始興王府限外記室參軍",
+      "start_codepoint": 59,
+      "end_codepoint": 90
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 35,
+      "reading": "任河東所在年段較早。",
+      "quote": "光大中，假節、員外散騎常侍、雲旗將軍、河東太守",
+      "start_codepoint": 125,
+      "end_codepoint": 148
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 35,
+      "reading": "569及年四十三，陳書殿本並可驗。",
+      "quote": "太建元年卒於郡，時年四十三，贈左衛將軍",
+      "start_codepoint": 149,
+      "end_codepoint": 168
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第253冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf",
+    "sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      63
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073003"
+  },
+  "external_print_witnesses": [
+    {
+      "edition": "國家圖書館藏乾隆四年武英殿刊《陳書》卷十八，SSID-12529769",
+      "pdf_page": 103,
+      "pdf_sha256": "391f2ab60671356da638fb3618eaf1719a2526463e4483092e50b79d20a4eb15",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/SSID-12529769_%E6%AC%BD%E5%AE%9A%E9%99%B3%E6%9B%B8_%E5%8D%B78-18.pdf#page=103",
+      "crop_box": [
+        488,
+        167,
+        835,
+        1226
+      ],
+      "raster_size": [
+        837,
+        1300
+      ],
+      "render_scale_to": 1300,
+      "raster_sha256": "a34ad62412247bc81052d3ee036262ebd8eeaa8d8d4ac1176fa3a9893896d722",
+      "crop_sha256": "69f4e51741026160ccff55c9fcc19185e84c42c6ff5e76871c2a6fda37a20993",
+      "local_crop_filename": "chen-pdf-103-zhongwei-father-and-guangde.jpg",
+      "quote": "父之遴荊州治中從事史",
+      "reading": "卷十八第二葉，父作之遴，與南史之遲異。右葉還有廣德父之亨和太建元年卒。"
+    }
+  ]
+}

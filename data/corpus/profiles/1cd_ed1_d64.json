@@ -9,7 +9,8 @@
     "王弼",
     "弼",
     "輔嗣",
-    "王輔嗣"
+    "王輔嗣",
+    "小王"
   ],
   "titles": [],
   "addresses": [],
@@ -162,6 +163,51 @@
       "chapter_id": "c-jinshu-043-wangyan",
       "source_id": "s-jinshu-043-ws2618531-wangrong",
       "work_title": "晉書"
+    },
+    {
+      "number": 48,
+      "category": "",
+      "title": "南史卷四十八·陸澄",
+      "paragraph_id": "c-nanshi-048-lu-cheng-complete:p006",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "又與儉書陳王弼注易𤣥學之所宗今若𢎞儒鄭注不可廢并言左氏杜學之長穀梁舊有麋信近益以范甯不足兩立世有一孝經題為鄭𤣥注觀其用辭不與注書相類案𤣥自序所注衆書亦無孝經且為小學之類不宜列在帝典",
+      "paragraph_ids": [
+        "c-nanshi-048-lu-cheng-complete:p006",
+        "c-nanshi-048-lu-cheng-complete:p007"
+      ],
+      "mention_ids": [
+        "c-nanshi-048-lu-cheng-complete:p006:m0005",
+        "c-nanshi-048-lu-cheng-complete:p007:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-048-lu-cheng-complete:p006:m0005": "c-nanshi-048-lu-cheng-complete:p006",
+        "c-nanshi-048-lu-cheng-complete:p007:m0015": "c-nanshi-048-lu-cheng-complete:p007"
+      },
+      "mention_id": "c-nanshi-048-lu-cheng-complete:p006:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-048-lu-cheng-complete:p006:m0005",
+          "mention_ids": [
+            "c-nanshi-048-lu-cheng-complete:p006:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-048-lu-cheng-complete:p007:m0015",
+          "mention_ids": [
+            "c-nanshi-048-lu-cheng-complete:p007:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+      "work_title": "南史"
     },
     {
       "number": 50,
@@ -3725,6 +3771,33 @@
             }
           }
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+      "source": {
+        "title": "南史卷四十八·陸澄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "revision_id": 613755,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十八·陸澄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi048-lu-cheng/external/siku-ws613755.wikitext",
+        "raw_file_sha256": "82603946711ee4083c02bd20a08c628d5873a9d170f165a87eb0221864aa4314",
+        "transcription_layout": "nanshi048_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi048-lu-cheng/volume-reading.json"
+        ]
       }
     },
     {
@@ -7472,6 +7545,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-048-lu-cheng-complete:source_review6-5",
+      "kind": "source_review",
+      "person_id": "1cd_ed1_d64",
+      "source_quote": "王弼注易𤣥學之所宗今若𢎞儒鄭注不可廢",
+      "reading": "書中主張兼存鄭注，四庫標字照錄；通行及殿本作玄、弘。齊書全文另存其並立理由。",
+      "note": "書中主張兼存鄭注，四庫標字照錄；通行及殿本作玄、弘。齊書全文另存其並立理由。",
+      "paragraph_id": "c-nanshi-048-lu-cheng-complete:p006",
+      "start_codepoint": 5,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755"
+    }
+  ],
   "person_ids": [
     "1cd_ed1_d64"
   ],

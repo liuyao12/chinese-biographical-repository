@@ -1,0 +1,444 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "title": "南史卷五十一四庫本·蕭朗、庾丹",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613769"
+    },
+    {
+      "path": "sources/liangshu/liangshu050-ws1514482.wikitext",
+      "title": "梁書卷五十·何子朗",
+      "revision": 1514482,
+      "sha256": "46f17adb85a40252096bb10bb6b90ba40178ae6da293368629eded0273320cf8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514482"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 78,
+      "half": "右",
+      "received_line": 125,
+      "quote": "猷弟朗字靖徹，天監五年",
+      "reading": "猷弟朗、封侯、桂州任與庾丹所在，跨半葉。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=78",
+      "crop_box": [
+        657,
+        230,
+        872,
+        1105
+      ],
+      "raster_size": [
+        1300,
+        1198
+      ],
+      "raster_sha256": "9e3813cb9ec61aefa8d5a4c282aca198a56ec5d876019d4371c79e54f9b2d236",
+      "crop_sha256": "064bd14cb2050cfe614ac46887bebe6e2b81a7ee95bc0551cb66ea28a0fa9f07",
+      "local_crop_filename": "pdf-78-xiao-lang-and-yu-dan-transition.jpg"
+    },
+    {
+      "pdf_page": 78,
+      "half": "左",
+      "received_line": 125,
+      "quote": "爲建康正，坐事流廣州",
+      "reading": "景休、周捨、還錢與最後省主語的流寓句。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=78",
+      "crop_box": [
+        448,
+        230,
+        627,
+        1105
+      ],
+      "raster_size": [
+        1300,
+        1198
+      ],
+      "raster_sha256": "9e3813cb9ec61aefa8d5a4c282aca198a56ec5d876019d4371c79e54f9b2d236",
+      "crop_sha256": "e74f7718bb10ed0c8a781cc88361fff262a893ff82d28248c5b9c90596c0deac",
+      "local_crop_filename": "pdf-78-yu-dan-father-circles-and-exile.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蕭朗",
+      "raw_spans": [
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 0,
+          "end_codepoint": 48,
+          "opening": "猷弟朗字靖徹，天監五年，",
+          "closing": "督。性倨而虐，群下患之。"
+        },
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 58,
+          "end_codepoint": 75,
+          "opening": "帝聞之，使-{於}-嶺表",
+          "closing": "-{於}-嶺表以功自效。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-051-xiao-lang-complete:p001",
+        "c-nanshi-051-xiao-lang-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "庾丹",
+      "raw_spans": [
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 48,
+          "end_codepoint": 58,
+          "opening": "記室庾丹以忠諫見害，",
+          "closing": "記室庾丹以忠諫見害，"
+        },
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 75,
+          "end_codepoint": 117,
+          "opening": "丹父景休位-{御}-史中",
+          "closing": "朗倶爲周-{舍}-所狎。"
+        },
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 117,
+          "end_codepoint": 171,
+          "opening": "初景休罷巴東郡頗有資産，",
+          "closing": "休，景休悅，乃悉爲還之。"
+        },
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 171,
+          "end_codepoint": 182,
+          "opening": "爲建康正，坐事流廣州。",
+          "closing": "爲建康正，坐事流廣州。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-051-yu-dan-complete:p001",
+        "c-nanshi-051-yu-dan-complete:p002",
+        "c-nanshi-051-yu-dan-complete:p003",
+        "c-nanshi-051-yu-dan-complete:p004"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "uez_bjn_t4j",
+      "reading": "梁天監五年506，封侯的紀年。篇未書侯號。",
+      "received_line": 125,
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p001",
+      "quote": "天監五年，例以王子封侯",
+      "start_codepoint": 7,
+      "end_codepoint": 18
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-051-xiao-lang-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "uez_bjn_t4j",
+      "source_quote": "猷弟朗字靖徹",
+      "reading": "猷弟，字靖徹；與庾丹交往的何子朗另是一人。",
+      "note": "猷弟，字靖徹；與庾丹交往的何子朗另是一人。",
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-xiao-lang-complete:chronology1-7",
+      "kind": "chronology",
+      "person_id": "uez_bjn_t4j",
+      "source_quote": "天監五年，例以王子封侯",
+      "reading": "梁天監五年506，封侯的紀年。篇未書侯號。",
+      "note": "梁天監五年506，封侯的紀年。篇未書侯號。",
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p001",
+      "start_codepoint": 7,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-xiao-lang-complete:source_review1-19",
+      "kind": "source_review",
+      "person_id": "uez_bjn_t4j",
+      "source_quote": "暦太子洗馬，桂州刺史，加都督",
+      "reading": "桂州、都督承太子洗馬；各任欠具體年月。",
+      "note": "桂州、都督承太子洗馬；各任欠具體年月。",
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-xiao-lang-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "帝聞之，使於嶺表以功自效",
+      "reading": "帝為梁武帝，承前蕭朗虐下、忠諫者受害。此句省奉命者，語脈以蕭朗為先，原文保留零主語。",
+      "note": "帝為梁武帝，承前蕭朗虐下、忠諫者受害。此句省奉命者，語脈以蕭朗為先，原文保留零主語。",
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "qca_mpb_dgk",
+      "source_quote": "記室庾丹以忠諫見害",
+      "reading": "記室在蕭朗事內起行述；後面追敘庾丹父親、交遊與債事，登為獨立附傳。",
+      "note": "記室在蕭朗事內起行述；後面追敘庾丹父親、交遊與債事，登為獨立附傳。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "iff_r4g_fcy",
+      "source_quote": "丹父景休位御史中丞",
+      "reading": "庾丹父景休，明載官御史中丞。",
+      "note": "庾丹父景休，明載官御史中丞。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review2-10",
+      "kind": "source_review",
+      "person_id": "qca_mpb_dgk",
+      "source_quote": "丹少有俊才，與伏挺、何子朗倶爲周舍所狎",
+      "reading": "同句列三人與周捨親習；梁書何子朗有與周捨共談的外證。",
+      "note": "同句列三人與周捨親習；梁書何子朗有與周捨共談的外證。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p002",
+      "start_codepoint": 10,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review3-0",
+      "kind": "source_review",
+      "person_id": "iff_r4g_fcy",
+      "source_quote": "初景休罷巴東郡頗有資産",
+      "reading": "巴東離任後的財資，與兒子欠債的敘事各有主詞。",
+      "note": "巴東離任後的財資，與兒子欠債的敘事各有主詞。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review3-12",
+      "kind": "source_review",
+      "person_id": "qca_mpb_dgk",
+      "source_quote": "丹負錢數百萬，責者塡門",
+      "reading": "數百萬按原文所報欠錢；景休初拒還而後代還。",
+      "note": "數百萬按原文所報欠錢；景休初拒還而後代還。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p003",
+      "start_codepoint": 12,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-051-yu-dan-complete:source_review3-33",
+      "kind": "source_review",
+      "person_id": "iff_r4g_fcy",
+      "source_quote": "旣而朝賢之丹不之景休，景休悅，乃悉爲還之",
+      "reading": "保留原連文。後一句景休是代還人；兩之及朝賢語關係另留讀法。",
+      "note": "保留原連文。後一句景休是代還人；兩之及朝賢語關係另留讀法。",
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p003",
+      "start_codepoint": 33,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "猷弟蕭朗、周捨所狎何子朗、記室庾丹三人依原姓名和角色各立。",
+    "原行庾丹遭害後回接帝命，隨後再起丹父與丹少年的行述。蕭朗及庾丹兩項各自保存原字位，互參而無重疊。",
+    "建康正與坐事流廣州的主語在南史省略。地方志明指父景休，因成書時代和所據仍是南史而列為後人辨讀，清冊不定為任官或流徙事實。"
+  ],
+  "volume_scope": {
+    "revision": 2027179,
+    "raw_path": "sources/nanshi/nanshi051-ws2027179.wikitext",
+    "sha256": "1f7bd52c971f0f6872485c635a9dc1c11debee9397aa234a886a362be3cb4d0e",
+    "previous_review": "source-evidence/nanshi051-xiao-shao/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 125,
+        "last_line": 125,
+        "start_codepoint": 0,
+        "end_codepoint": 182
+      }
+    ]
+  },
+  "source_only_readings": [
+    {
+      "kind": "unresolved_subject",
+      "person_id": null,
+      "candidate_person_ids": [
+        "iff_r4g_fcy",
+        "qca_mpb_dgk"
+      ],
+      "reading": "句前明名為景休，篇內主體是庾丹。廣東通志讀景休並辨舊誤，南史本句無人名，二候保留。",
+      "received_line": 125,
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p004",
+      "quote": "爲建康正，坐事流廣州。",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    }
+  ],
+  "kinship_readings": [
+    {
+      "subject_person_id": "asf_oz2_jik",
+      "related_person_id": "uez_bjn_t4j",
+      "relationship": "brother",
+      "source_term": "弟",
+      "reading": "猷弟，兄蕭猷。",
+      "received_line": 125,
+      "paragraph_id": "c-nanshi-051-xiao-lang-complete:p001",
+      "quote": "猷弟朗",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "qca_mpb_dgk",
+      "related_person_id": "iff_r4g_fcy",
+      "relationship": "father",
+      "source_term": "父",
+      "reading": "庾丹之父，原詞明載。",
+      "received_line": 125,
+      "paragraph_id": "c-nanshi-051-yu-dan-complete:p002",
+      "quote": "丹父景休",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "quotation_readings": [],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "兄弟、字、歲號、封侯。",
+      "quote": "猷弟朗字靖徹{{YL|天監五年}}例以王子封侯",
+      "start_codepoint": 328,
+      "end_codepoint": 351
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "職位及治下所評。",
+      "quote": "歴太子洗馬桂州刺史加都督性倨而虐羣下患之",
+      "start_codepoint": 351,
+      "end_codepoint": 371
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "王府記室遭害及省主詞之帝命。",
+      "quote": "記室庾丹以忠諌見害帝聞之使於嶺表以功自効",
+      "start_codepoint": 371,
+      "end_codepoint": 391
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "父與官。",
+      "quote": "丹父景休位御史中丞",
+      "start_codepoint": 391,
+      "end_codepoint": 400
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "三位年輕人物及周捨。",
+      "quote": "丹少有儁才與伏挺何子朗俱為周捨所狎",
+      "start_codepoint": 400,
+      "end_codepoint": 417
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "父之資產及子之債分記。",
+      "quote": "初景休罷巴東郡頗有資産丹負錢數百萬責者填門",
+      "start_codepoint": 417,
+      "end_codepoint": 438
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "字脈同通行，兩之及父子照留。",
+      "quote": "既而朝賢之丹不之景休景休悦乃悉為還之",
+      "start_codepoint": 445,
+      "end_codepoint": 463
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-jing/external/nan051-ws613769.wikitext",
+      "revision": 613769,
+      "sha256": "9c11573b4b3490a301c4ee3f423eb03d1214eba45e9def8fe224202d87eac72d",
+      "line": 25,
+      "reading": "四庫同樣省句主，原字可直接回查。",
+      "quote": "為建康正坐事流廣州",
+      "start_codepoint": 463,
+      "end_codepoint": 472
+    },
+    {
+      "path": "sources/liangshu/liangshu050-ws1514482.wikitext",
+      "revision": 1514482,
+      "sha256": "46f17adb85a40252096bb10bb6b90ba40178ae6da293368629eded0273320cf8",
+      "line": 91,
+      "reading": "何子朗與周捨交往，也是同名與蕭朗區別的旁證。",
+      "quote": "子朗字世明，早有才思，工清言，周捨每與共談，服其精理",
+      "start_codepoint": 2,
+      "end_codepoint": 28
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第253冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf",
+    "sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      78
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073003"
+  },
+  "supplemental_witness_readings": [
+    {
+      "path": "source-evidence/nanshi051-xiao-lang/guangdong-source-reading.json",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/SSID-12476327_%E5%BB%A3%E6%9D%B1%E9%80%9A%E5%BF%97_94.pdf",
+      "sha256": "e59af99b8b517c2689bc4f2591714c44b49ac5720e630c1de4f3f2ff13437732"
+    }
+  ]
+}

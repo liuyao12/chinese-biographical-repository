@@ -6,7 +6,8 @@
   "identity_note": "陸澄父，州從事。",
   "review": "ai_provisional",
   "names": [
-    "瑗"
+    "瑗",
+    "父瑗"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-nanqishu-039-lucheng-wangjian",
       "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
       "work_title": "南齊書"
+    },
+    {
+      "number": 48,
+      "category": "",
+      "title": "南史卷四十八·陸澄",
+      "paragraph_id": "c-nanshi-048-lu-cheng-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　陸澄字彥深吳郡吳人也祖劭臨海太守父瑗州從事澄少好學博覽無所不知行坐眠食手不釋卷",
+      "paragraph_ids": [
+        "c-nanshi-048-lu-cheng-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-048-lu-cheng-complete:p001:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-048-lu-cheng-complete:p001:m0018": "c-nanshi-048-lu-cheng-complete:p001"
+      },
+      "mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0018",
+          "mention_ids": [
+            "c-nanshi-048-lu-cheng-complete:p001:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+      "work_title": "南史"
     },
     {
       "number": 48,
@@ -112,6 +148,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-048",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+      "source": {
+        "title": "南史卷四十八·陸澄",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613755",
+        "revision_id": 613755,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十八·陸澄",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi048-lu-cheng/external/siku-ws613755.wikitext",
+        "raw_file_sha256": "82603946711ee4083c02bd20a08c628d5873a9d170f165a87eb0221864aa4314",
+        "transcription_layout": "nanshi048_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi048-lu-cheng/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-048-lucheng-wangjian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-048",
@@ -169,6 +232,32 @@
       "model": null
     },
     {
+      "id": "a-nan048lucheng-cheng-father",
+      "subject_person_id": "77h_id3_a0i_AA",
+      "object_person_id": "77h_id3_a0i_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-048",
+          "chapter_id": "c-nanshi-048-lu-cheng-complete",
+          "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+          "paragraph_id": "c-nanshi-048-lu-cheng-complete:p001",
+          "quote": "　　陸澄字彥深吳郡吳人也祖劭臨海太守父瑗州從事澄少好學博覽無所不知行坐眠食手不釋卷",
+          "subject_person_mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、齊書同載父瑗。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nanshi-048-lucheng-wangjian-cheng-father",
       "subject_person_id": "77h_id3_a0i_AA",
       "object_person_id": "77h_id3_a0i_A",
@@ -203,6 +292,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-048-lu-cheng-complete:source_review1-18",
+      "kind": "source_review",
+      "person_id": "77h_id3_a0i_A",
+      "source_quote": "父瑗州從事",
+      "reading": "南史、齊書同。",
+      "note": "南史、齊書同。",
+      "paragraph_id": "c-nanshi-048-lu-cheng-complete:p001",
+      "start_codepoint": 18,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-048-lu-cheng-complete",
+      "source_id": "s-nanshi-048-lu-cheng-complete-ws613755"
+    }
+  ],
   "person_references": [
     {
       "id": "c-nanqishu-039-lucheng-wangjian:p001:r0022",
@@ -266,6 +371,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan048lucheng-cheng-father",
+      "subject_person_id": "77h_id3_a0i_AA",
+      "object_person_id": "77h_id3_a0i_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-048",
+          "chapter_id": "c-nanshi-048-lu-cheng-complete",
+          "source_id": "s-nanshi-048-lu-cheng-complete-ws613755",
+          "paragraph_id": "c-nanshi-048-lu-cheng-complete:p001",
+          "quote": "　　陸澄字彥深吳郡吳人也祖劭臨海太守父瑗州從事澄少好學博覽無所不知行坐眠食手不釋卷",
+          "subject_person_mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-048-lu-cheng-complete:p001:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、齊書同載父瑗。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-nanshi-048-lucheng-wangjian-cheng-father",

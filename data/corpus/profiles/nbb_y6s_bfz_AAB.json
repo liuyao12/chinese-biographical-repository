@@ -15,6 +15,41 @@
     {
       "number": 50,
       "category": "",
+      "title": "南史卷五十·明僧紹",
+      "paragraph_id": "c-nanshi-050-ming-sengshao-complete:p007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "僧紹子元琳、仲璋、山賓並傳家業，山賓最知名。",
+      "paragraph_ids": [
+        "c-nanshi-050-ming-sengshao-complete:p007"
+      ],
+      "mention_ids": [
+        "c-nanshi-050-ming-sengshao-complete:p007:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-050-ming-sengshao-complete:p007:m0003": "c-nanshi-050-ming-sengshao-complete:p007"
+      },
+      "mention_id": "c-nanshi-050-ming-sengshao-complete:p007:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-050-ming-sengshao-complete:p007:m0003",
+          "mention_ids": [
+            "c-nanshi-050-ming-sengshao-complete:p007:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-050",
+      "chapter_id": "c-nanshi-050-ming-sengshao-complete",
+      "source_id": "s-nanshi-050-ming-sengshao-complete-ws1748892",
+      "work_title": "南史"
+    },
+    {
+      "number": 50,
+      "category": "",
       "title": "南史卷五十·僧紹子元琳、仲璋、山賓",
       "paragraph_id": "c-nanshi-050-mingshanbin-brothers:p001",
       "count": 1,
@@ -173,7 +208,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1762878",
         "revision_id": 1762878,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -184,6 +219,33 @@
         "raw_file_sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
         "collation_witnesses": [
           "source-evidence/nanqi054-roll/recluses-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-050-ming-sengshao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-050",
+      "source_id": "s-nanshi-050-ming-sengshao-complete-ws1748892",
+      "source": {
+        "title": "南史卷五十·明僧紹",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748892",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748892",
+        "revision_id": 1748892,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十·明僧紹",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi050-ws1748892.wikitext",
+        "raw_file_sha256": "a794fe14a9c06b63e524443f12be21c182116489be39cd391a8c0779b335af6b",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi050-ming-shaoseng/volume-reading.json"
         ]
       }
     },
@@ -273,6 +335,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-050-ming-sengshao-complete:textual_variant7-0",
+      "kind": "textual_variant",
+      "person_id": "nbb_y6s_bfz_AAB",
+      "source_quote": "僧紹子元琳、仲璋、山賓並傳家業",
+      "reading": "南史通行、四庫、殿本並列元琳與仲璋。齊書一人元琳字仲璋，梁書另載明山賓兄仲璋。",
+      "note": "南史通行、四庫、殿本並列元琳與仲璋。齊書一人元琳字仲璋，梁書另載明山賓兄仲璋。",
+      "paragraph_id": "c-nanshi-050-ming-sengshao-complete:p007",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-050-ming-sengshao-complete",
+      "source_id": "s-nanshi-050-ming-sengshao-complete-ws1748892"
+    }
+  ],
   "person_ids": [
     "nbb_y6s_bfz_AAB"
   ],

@@ -1,0 +1,732 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "title": "南史卷四十九四庫本·劉訏",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754408"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "title": "梁書卷五十一·劉訏",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1504714"
+    },
+    {
+      "path": "source-evidence/liang015-xiefei-facts/external/liang002-fixed.wikitext",
+      "title": "梁書卷二·武帝紀",
+      "revision": 2401748,
+      "sha256": "7cfc6c0f26c1fa931664acd1f5519749ebb6ec6f11149df8b726f260174ebee2",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2401748"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 38,
+      "half": "左",
+      "received_line": 185,
+      "quote": "訏字彦度，懷珍從孫也",
+      "reading": "王敬胤詔畢另起訏，書承宗與靈真。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=38",
+      "crop_box": [
+        67,
+        226,
+        310,
+        1100
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "d06289216a9f8c95475a8c68113373830974e4ef6d1e6adb8dd1339aca60593e",
+      "crop_sha256": "561f37d60d00582300fe6b3c82c524d44ce2453691fae6b382250e58a03e1fdc",
+      "local_crop_filename": "pdf-38-liu-xu-origin-after-wang-edict.jpg"
+    },
+    {
+      "pdf_page": 39,
+      "half": "右",
+      "received_line": 189,
+      "quote": "三人日夕招攜，故都下謂之三隱",
+      "reading": "掛檄、阮孝緒、何炯及孝標書。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=39",
+      "crop_box": [
+        669,
+        232,
+        1230,
+        1104
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "f1170a5784066b8303d4b64271e87cc265441f0fc08c21602e311ca8eb5406ae",
+      "crop_sha256": "8bdce4419c8a6be6eba032c577bb39c5783d71e7442fa1c0a7a0f8c788ecf680",
+      "local_crop_filename": "pdf-39-three-hermits-and-their-friends.jpg"
+    },
+    {
+      "pdf_page": 39,
+      "half": "左",
+      "received_line": 195,
+      "quote": "天監十七年，卒於歊舍",
+      "reading": "殿本作天監七年。訏卒歊舍、遺命、玄貞處士；下接劉善明。",
+      "pdf_sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf#page=39",
+      "crop_box": [
+        118,
+        232,
+        625,
+        1106
+      ],
+      "raster_size": [
+        1300,
+        1205
+      ],
+      "raster_sha256": "f1170a5784066b8303d4b64271e87cc265441f0fc08c21602e311ca8eb5406ae",
+      "crop_sha256": "7c4c37cf0dc5621b5fe8c76f94ca6ee0b3fa3225c3a22985ae83fc933a8b2103",
+      "local_crop_filename": "pdf-39-liu-xu-death-year-seven-and-last-wish.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉訏",
+      "raw_spans": [
+        {
+          "first_line": 185,
+          "last_line": 185,
+          "start_codepoint": 0,
+          "end_codepoint": 40,
+          "opening": "-{訏}-字彦度，懷珍從",
+          "closing": "，齊鎭西諮議、武昌太守。"
+        },
+        {
+          "first_line": 187,
+          "last_line": 187,
+          "start_codepoint": 0,
+          "end_codepoint": 118,
+          "opening": "-{訏}-幼稱純孝，數歳",
+          "closing": "}-聞而逃匿，事息乃還。"
+        },
+        {
+          "first_line": 189,
+          "last_line": 189,
+          "start_codepoint": 0,
+          "end_codepoint": 123,
+          "opening": "本州刺史張稷-{辟}-爲",
+          "closing": "夕招攜，故都下謂之三隱。"
+        },
+        {
+          "first_line": 191,
+          "last_line": 191,
+          "start_codepoint": 0,
+          "end_codepoint": 170,
+          "opening": "-{訏}-善玄言，尤精意",
+          "closing": "，寒年之-{纖}-纊。」"
+        },
+        {
+          "first_line": 193,
+          "last_line": 193,
+          "start_codepoint": 0,
+          "end_codepoint": 172,
+          "opening": "-{訏}-嘗著-{-{穀",
+          "closing": "是衆論-{咸}-歸重焉。"
+        },
+        {
+          "first_line": 195,
+          "last_line": 195,
+          "start_codepoint": 0,
+          "end_codepoint": 184,
+          "opening": "天監十七年，卒-{於}-",
+          "closing": "刊石立銘，諡曰玄貞處士。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-049-liu-xu-complete:p001",
+        "c-nanshi-049-liu-xu-complete:p002",
+        "c-nanshi-049-liu-xu-complete:p003",
+        "c-nanshi-049-liu-xu-complete:p004",
+        "c-nanshi-049-liu-xu-complete:p005",
+        "c-nanshi-049-liu-xu-complete:p006"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "4hs_bas_xsx",
+      "reading": "年數歲及父母先後卒，母未名，兩卒均無確年。吁在後句指本傳訏。",
+      "received_line": 187,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p002",
+      "quote": "數歳父母繼卒",
+      "start_codepoint": 6,
+      "end_codepoint": 12
+    },
+    {
+      "person_id": "ant_dk4_dds",
+      "reading": "梁書同辟。武帝紀張稷天監十年（511）春任青冀二州刺史，為最後卒年校勘的時間下界。",
+      "received_line": 189,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p003",
+      "quote": "本州刺史張稷辟爲主簿",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "person_id": "4hs_bas_xsx",
+      "reading": "通行據梁書補十，梁書並載三十一。四庫、殿本作天監七年（508）。張稷天監十年任刺史在辟訏之前，據此與梁書支持十七年（518）。",
+      "received_line": 195,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p006",
+      "quote": "天監十七年，卒於歊舍",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-049-liu-xu-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "訏字彦度，懷珍從孫也",
+      "reading": "梁書劉訏字彥度，平原人。南史原稱懷珍從孫。",
+      "note": "梁書劉訏字彥度，平原人。南史原稱懷珍從孫。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review1-11",
+      "kind": "source_review",
+      "person_id": "rnz_15o_t5c",
+      "source_quote": "祖承宗，宋太宰參軍",
+      "reading": "祖承宗與所任原文，梁書這一段只載父。",
+      "note": "祖承宗與所任原文，梁書這一段只載父。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review1-21",
+      "kind": "source_review",
+      "person_id": "9wi_35k_meh",
+      "source_quote": "父靈眞，齊鎭西諮議、武昌太守",
+      "reading": "梁書靈真，父與武昌太守同。與東莞莒人劉勰祖靈真分辨。",
+      "note": "梁書靈真，父與武昌太守同。與東莞莒人劉勰祖靈真分辨。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:chronology2-6",
+      "kind": "chronology",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "數歳父母繼卒",
+      "reading": "年數歲及父母先後卒，母未名，兩卒均無確年。吁在後句指本傳訏。",
+      "note": "年數歲及父母先後卒，母未名，兩卒均無確年。吁在後句指本傳訏。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p002",
+      "start_codepoint": 6,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:textual_variant2-79",
+      "kind": "textual_variant",
+      "person_id": "dz6_ap9_5ad",
+      "source_quote": "長兄絜爲娉妻，克日成婚",
+      "reading": "南史絜，梁書潔。同為長兄，婚配未成，女名無。",
+      "note": "南史絜，梁書潔。同為長兄，婚配未成，女名無。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p002",
+      "start_codepoint": 79,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "ant_dk4_dds",
+      "source_quote": "本州刺史張稷辟爲主簿",
+      "reading": "梁書同辟。武帝紀張稷天監十年（511）春任青冀二州刺史，為最後卒年校勘的時間下界。",
+      "note": "梁書同辟。武帝紀張稷天監十年（511）春任青冀二州刺史，為最後卒年校勘的時間下界。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review3-66",
+      "kind": "source_review",
+      "person_id": "372_tla_k26",
+      "source_quote": "訏經一造，孝緒即顧以神交",
+      "reading": "三隱之一阮孝緒，原文稱陳留人，與訏一見深交。",
+      "note": "三隱之一阮孝緒，原文稱陳留人，與訏一見深交。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p003",
+      "start_codepoint": 66,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review3-88",
+      "kind": "source_review",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "三人日夕招攜，故都下謂之三隱",
+      "reading": "三人為劉訏、阮孝緒、劉歊。",
+      "note": "三人為劉訏、阮孝緒、劉歊。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p003",
+      "start_codepoint": 88,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review4-11",
+      "kind": "source_review",
+      "person_id": "5fs_m5b_gsy",
+      "source_quote": "曾與歊聽講鍾山諸寺，因共卜築宋熙寺東澗",
+      "reading": "聽講與卜築皆由訏、歊同行。梁書同。",
+      "note": "聽講與卜築皆由訏、歊同行。梁書同。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+      "start_codepoint": 11,
+      "end_codepoint": 30,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:textual_variant4-37",
+      "kind": "textual_variant",
+      "person_id": "d97_63f_52o",
+      "source_quote": "尚書郎何炯嘗遇之於路",
+      "reading": "通行何炯，四庫何烱。其語以荀奉倩、衞叔寶比劉訏。",
+      "note": "通行何炯，四庫何烱。其語以荀奉倩、衞叔寶比劉訏。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+      "start_codepoint": 37,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review4-81",
+      "kind": "source_review",
+      "person_id": "39h_re1_x8i",
+      "source_quote": "族祖孝標與書稱之曰",
+      "reading": "孝標為劉峻。族祖留原親稱，不推中間世次。",
+      "note": "孝標為劉峻。族祖留原親稱，不推中間世次。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+      "start_codepoint": 81,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:textual_variant5-0",
+      "kind": "textual_variant",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "訏嘗著穀皮巾，披納衣",
+      "reading": "通行穀為雙重轉換，四庫同。後「林穀」四庫及殿本作「林谷」，依原照錄。",
+      "note": "通行穀為雙重轉換，四庫同。後「林穀」四庫及殿本作「林谷」，依原照錄。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:chronology6-0",
+      "kind": "chronology",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "天監十七年，卒於歊舍",
+      "reading": "通行據梁書補十，梁書並載三十一。四庫、殿本作天監七年（508）。張稷天監十年任刺史在辟訏之前，據此與梁書支持十七年（518）。",
+      "note": "通行據梁書補十，梁書並載三十一。四庫、殿本作天監七年（508）。張稷天監十年任刺史在辟訏之前，據此與梁書支持十七年（518）。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review6-47",
+      "kind": "source_review",
+      "person_id": "5fs_m5b_gsy",
+      "source_quote": "歊從而行之",
+      "reading": "歊依訏臨終語行，兩史同。",
+      "note": "歊依訏臨終語行，兩史同。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p006",
+      "start_codepoint": 47,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-049-liu-xu-complete:source_review6-53",
+      "kind": "source_review",
+      "person_id": "4hs_bas_xsx",
+      "source_quote": "宗人至友，相與刊石立銘，諡曰玄貞處士",
+      "reading": "宗人、至友共同立銘。梁書玄貞處士同。",
+      "note": "宗人、至友共同立銘。梁書玄貞處士同。",
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p006",
+      "start_codepoint": 53,
+      "end_codepoint": 71,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "吁與訏同段續敘同人。靈真由平原劉氏、訏父及武昌太守對讀，與東莞劉勰祖分開。絜、潔據長兄及聘妻對讀，與魏書崔浩傳劉潔分開。",
+    "母與撫養他的伯父伯母、昆姊均無名。未據送聘句定婚姻已成。",
+    "兩種卒年以證據並存。十七年是通行本據梁書及張稷任官時間校補，七年為南史四庫、武英殿的原讀。"
+  ],
+  "volume_scope": {
+    "revision": 12945115,
+    "raw_path": "sources/nanshi/nanshi049-ws12945115.wikitext",
+    "sha256": "52f1063ba9553040066fe6c2b40bfc941910c7dec969487a0c8da587296ec116",
+    "previous_review": "source-evidence/nanshi049-liu-xiao/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 185,
+        "last_line": 185,
+        "start_codepoint": 0,
+        "end_codepoint": 40
+      },
+      {
+        "first_line": 187,
+        "last_line": 187,
+        "start_codepoint": 0,
+        "end_codepoint": 118
+      },
+      {
+        "first_line": 189,
+        "last_line": 189,
+        "start_codepoint": 0,
+        "end_codepoint": 123
+      },
+      {
+        "first_line": 191,
+        "last_line": 191,
+        "start_codepoint": 0,
+        "end_codepoint": 170
+      },
+      {
+        "first_line": 193,
+        "last_line": 193,
+        "start_codepoint": 0,
+        "end_codepoint": 172
+      },
+      {
+        "first_line": 195,
+        "last_line": 195,
+        "start_codepoint": 0,
+        "end_codepoint": 184
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "w3a_mm0_hw1_*A",
+      "relationship": "paternal_relative",
+      "source_term": "從孫",
+      "reading": "原從孫。",
+      "received_line": 185,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "quote": "懷珍從孫",
+      "start_codepoint": 5,
+      "end_codepoint": 9
+    },
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "rnz_15o_t5c",
+      "relationship": "paternal_grandfather",
+      "source_term": "祖",
+      "reading": "祖承宗。",
+      "received_line": 185,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "quote": "祖承宗",
+      "start_codepoint": 11,
+      "end_codepoint": 14
+    },
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "9wi_35k_meh",
+      "relationship": "father",
+      "source_term": "父",
+      "reading": "父靈真。",
+      "received_line": 185,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p001",
+      "quote": "父靈眞",
+      "start_codepoint": 21,
+      "end_codepoint": 24
+    },
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "dz6_ap9_5ad",
+      "relationship": "eldest_brother",
+      "source_term": "長兄",
+      "reading": "梁書潔。",
+      "received_line": 187,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p002",
+      "quote": "長兄絜",
+      "start_codepoint": 79,
+      "end_codepoint": 82
+    },
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "5fs_m5b_gsy",
+      "relationship": "paternal_relative",
+      "source_term": "族兄",
+      "reading": "族兄。",
+      "received_line": 189,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p003",
+      "quote": "訏族兄歊",
+      "start_codepoint": 79,
+      "end_codepoint": 83
+    },
+    {
+      "subject_person_id": "4hs_bas_xsx",
+      "related_person_id": "39h_re1_x8i",
+      "relationship": "paternal_relative",
+      "source_term": "族祖",
+      "reading": "族祖劉峻。",
+      "received_line": 191,
+      "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+      "quote": "族祖孝標",
+      "start_codepoint": 81,
+      "end_codepoint": 85
+    }
+  ],
+  "quotation_readings": [
+    {
+      "title": "評訏風神",
+      "speaker": "何炯",
+      "recipient": "未明",
+      "fragments": [
+        {
+          "received_line": 191,
+          "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+          "quote": "此人風神穎俊，蓋荀奉倩、衞叔寶之流也。",
+          "start_codepoint": 51,
+          "end_codepoint": 70
+        }
+      ]
+    },
+    {
+      "title": "劉峻書稱二人",
+      "speaker": "劉峻",
+      "recipient": "本傳所述對象",
+      "fragments": [
+        {
+          "received_line": 191,
+          "paragraph_id": "c-nanshi-049-liu-xu-complete:p004",
+          "quote": "訏超超越俗，如半天朱霞。歊矯矯出塵，如云中白鶴。皆儉歳之粱稷，寒年之纖纊。",
+          "start_codepoint": 92,
+          "end_codepoint": 129
+        }
+      ]
+    },
+    {
+      "title": "臨終語歊",
+      "speaker": "劉訏",
+      "recipient": "劉歊",
+      "fragments": [
+        {
+          "received_line": 195,
+          "paragraph_id": "c-nanshi-049-liu-xu-complete:p006",
+          "quote": "氣絶便斂，斂畢即埋，靈筵一不須立。勿設饗祀，無求繼嗣。",
+          "start_codepoint": 19,
+          "end_codepoint": 46
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "從孫及祖父。",
+      "quote": "訏字彦度懷珍從孫也祖承宗宋太宰參軍父靈真",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "絜。",
+      "quote": "長兄絜為聘妻",
+      "start_codepoint": 99,
+      "end_codepoint": 105
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "張稷辟。",
+      "quote": "本州刺史張稷辟為主簿",
+      "start_codepoint": 118,
+      "end_codepoint": 128
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "三隱與族兄。",
+      "quote": "訏族兄歊又履高操三人日夕招攜故都下謂之三隱",
+      "start_codepoint": 185,
+      "end_codepoint": 206
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "何烱。",
+      "quote": "尚書郞何烱嘗遇之於路",
+      "start_codepoint": 252,
+      "end_codepoint": 262
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "族祖孝標。",
+      "quote": "族祖孝標與書稱之曰",
+      "start_codepoint": 287,
+      "end_codepoint": 296
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "林谷。",
+      "quote": "姿貌甚華在林谷之間",
+      "start_codepoint": 349,
+      "end_codepoint": 358
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "四庫脫十。",
+      "quote": "{{YL|天監七年}}卒於歊舍",
+      "start_codepoint": 440,
+      "end_codepoint": 455
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-gaozhi/external/nan049-ws754408.wikitext",
+      "revision": 754408,
+      "sha256": "84f7be341b6b4735288ae8eb8450843b11131309663ab6dddd141410c0c52cb2",
+      "line": 26,
+      "reading": "立銘。",
+      "quote": "宗人至友相與刋石立銘",
+      "start_codepoint": 488,
+      "end_codepoint": 498
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 125,
+      "reading": "平原、父靈真及武昌官。",
+      "quote": "劉訏字彥度，平原人也。父靈真，齊武昌太守",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 125,
+      "reading": "梁書潔。",
+      "quote": "長兄潔爲之娉妻，剋日成婚",
+      "start_codepoint": 105,
+      "end_codepoint": 117
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 125,
+      "reading": "同時人張稷。",
+      "quote": "本州刺史張稷辟爲主簿，不就",
+      "start_codepoint": 129,
+      "end_codepoint": 142
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 127,
+      "reading": "族兄、聽講及卜築。",
+      "quote": "曾與族兄劉歊聽講於鐘山諸寺，因共卜築宋熙寺東澗",
+      "start_codepoint": 12,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 127,
+      "reading": "梁書十七年，三十一。",
+      "quote": "{{YL|天監十七年}}，卒於歊舍，時年三十一",
+      "start_codepoint": 42,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 127,
+      "reading": "臨終語對讀。",
+      "quote": "氣絕便斂，斂畢卽埋，靈筵一不須立，勿設饗祀，無求繼嗣",
+      "start_codepoint": 75,
+      "end_codepoint": 101
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang051-ws1504714.wikitext",
+      "revision": 1504714,
+      "sha256": "293fc08207806d94794975b330f9f4434d0d8ae9072e16b41c2bb98b2e9b853e",
+      "line": 127,
+      "reading": "同諡。",
+      "quote": "諡曰玄貞處士",
+      "start_codepoint": 120,
+      "end_codepoint": 126
+    },
+    {
+      "path": "source-evidence/liang015-xiefei-facts/external/liang002-fixed.wikitext",
+      "revision": 2401748,
+      "sha256": "7cfc6c0f26c1fa931664acd1f5519749ebb6ec6f11149df8b726f260174ebee2",
+      "line": 219,
+      "reading": "紀年所在。",
+      "quote": "天監十年",
+      "start_codepoint": 2,
+      "end_codepoint": 6
+    },
+    {
+      "path": "source-evidence/liang015-xiefei-facts/external/liang002-fixed.wikitext",
+      "revision": 2401748,
+      "sha256": "7cfc6c0f26c1fa931664acd1f5519749ebb6ec6f11149df8b726f260174ebee2",
+      "line": 220,
+      "reading": "張稷天監十年任。",
+      "quote": "癸卯，以尚書左僕射張稷爲安北將軍，青冀二州刺史",
+      "start_codepoint": 31,
+      "end_codepoint": 54
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第253冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/NLC892-411999017142-12469_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC253%E5%86%8A.pdf",
+    "sha256": "eac844a7328a3bd51f2b9821687535848f8e27b84f5306ce8b454f34ad2503f9",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      38,
+      39
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073003"
+  }
+}
