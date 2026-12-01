@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "寶晊",
-    "安陸王寶晊"
+    "安陸王寶晊",
+    "安陸王寶旺",
+    "寳晊"
   ],
   "titles": [
     {
@@ -249,6 +251,68 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangliang",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
+      "work_title": "南史"
+    },
+    {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉繪",
+      "paragraph_id": "c-nanshi-039-liuhui-complete:p008",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "明帝即位為太子中庶子安陸王寶旺為湘州以繪為冠軍長史長沙内史行湘州事寳晊妃悛女也寳晊愛其侍婢繪奪取具以啓聞寳晊以為恨與繪不協",
+      "paragraph_ids": [
+        "c-nanshi-039-liuhui-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liuhui-complete:p008:m0010",
+        "c-nanshi-039-liuhui-complete:p008:m0033",
+        "c-nanshi-039-liuhui-complete:p008:m0039",
+        "c-nanshi-039-liuhui-complete:p008:m0052"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liuhui-complete:p008:m0010": "c-nanshi-039-liuhui-complete:p008",
+        "c-nanshi-039-liuhui-complete:p008:m0033": "c-nanshi-039-liuhui-complete:p008",
+        "c-nanshi-039-liuhui-complete:p008:m0039": "c-nanshi-039-liuhui-complete:p008",
+        "c-nanshi-039-liuhui-complete:p008:m0052": "c-nanshi-039-liuhui-complete:p008"
+      },
+      "mention_id": "c-nanshi-039-liuhui-complete:p008:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liuhui-complete:p008:m0010",
+          "mention_ids": [
+            "c-nanshi-039-liuhui-complete:p008:m0010"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuhui-complete:p008:m0033",
+          "mention_ids": [
+            "c-nanshi-039-liuhui-complete:p008:m0033"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuhui-complete:p008:m0039",
+          "mention_ids": [
+            "c-nanshi-039-liuhui-complete:p008:m0039"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuhui-complete:p008:m0052",
+          "mention_ids": [
+            "c-nanshi-039-liuhui-complete:p008:m0052"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liuhui-complete",
+      "source_id": "s-nanshi-039-liuhui-complete-ws613724",
       "work_title": "南史"
     },
     {
@@ -649,6 +713,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-039-liuhui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liuhui-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉繪",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉繪",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liuhui/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-nanshi-041-bao-zhi-lineage",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-041",
@@ -800,6 +891,32 @@
       "human_reviewed": false
     },
     {
+      "id": "a-nan039liuhui-kin-妃-寶晊",
+      "subject_person_id": "5wq_yuu_zik",
+      "object_person_id": "98q_mll_d6v_BA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寳晊妃悛女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuhui-complete",
+          "source_id": "s-nanshi-039-liuhui-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuhui-complete:p008",
+          "quote": "明帝即位為太子中庶子安陸王寶旺為湘州以繪為冠軍長史長沙内史行湘州事寳晊妃悛女也寳晊愛其侍婢繪奪取具以啓聞寳晊以為恨與繪不協",
+          "subject_person_mention_id": "c-nanshi-039-liuhui-complete:p008:m0035",
+          "object_person_mention_id": "c-nanshi-039-liuhui-complete:p008:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "四庫又有寶旺一形，上下均稱同一安陸王。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-nan023-wangliang-baozhi-father",
       "subject_person_id": "98q_mll_d6v_BA",
       "object_person_id": "98q_mll_d6v_B",
@@ -870,6 +987,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-045-mian-complete",
       "source_id": "s-nanqishu-045-mian-complete-ws2273185"
+    },
+    {
+      "id": "c-nanshi-039-liuhui-complete:textual_variant8-10",
+      "kind": "textual_variant",
+      "person_id": "98q_mll_d6v_BA",
+      "source_quote": "安陸王寶旺為湘州",
+      "reading": "四庫此處寶旺，下文寳晊；殿本與齊書及通行南史寶晊。",
+      "note": "四庫此處寶旺，下文寳晊；殿本與齊書及通行南史寶晊。",
+      "paragraph_id": "c-nanshi-039-liuhui-complete:p008",
+      "start_codepoint": 10,
+      "end_codepoint": 18,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuhui-complete",
+      "source_id": "s-nanshi-039-liuhui-complete-ws613724"
     }
   ],
   "person_references": [
@@ -1000,6 +1131,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "寶晊妃與侍婢分別照錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan039liuhui-kin-妃-寶晊",
+      "subject_person_id": "5wq_yuu_zik",
+      "object_person_id": "98q_mll_d6v_BA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寳晊妃悛女也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuhui-complete",
+          "source_id": "s-nanshi-039-liuhui-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuhui-complete:p008",
+          "quote": "明帝即位為太子中庶子安陸王寶旺為湘州以繪為冠軍長史長沙内史行湘州事寳晊妃悛女也寳晊愛其侍婢繪奪取具以啓聞寳晊以為恨與繪不協",
+          "subject_person_mention_id": "c-nanshi-039-liuhui-complete:p008:m0035",
+          "object_person_mention_id": "c-nanshi-039-liuhui-complete:p008:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "四庫又有寶旺一形，上下均稱同一安陸王。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

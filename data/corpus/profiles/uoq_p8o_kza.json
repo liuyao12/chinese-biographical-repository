@@ -9,7 +9,8 @@
     "顧寶先",
     "寶先",
     "顧彥先",
-    "顧彦先"
+    "顧彦先",
+    "寳先"
   ],
   "titles": [],
   "addresses": [],
@@ -162,6 +163,50 @@
       "chapter_id": "c-nanqishu-032-heji-family",
       "source_id": "s-nanqishu-032-heji-family-ws1513918",
       "work_title": "南齊書"
+    },
+    {
+      "number": 35,
+      "category": "",
+      "title": "南史卷三十五·顧寶先",
+      "paragraph_id": "c-nanshi-035-gubaoxian-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "次子寳先大明中為尚書水部郎先是琛為左丞荀萬秋所劾及寳先為郎萬秋猶在職自陳不拜孝武詔曰勑違糾慢憲司之職若有不公自當更有釐改而自頃劾無輕重輒致私絶此風難長主者嚴為其科",
+      "paragraph_ids": [
+        "c-nanshi-035-gubaoxian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-035-gubaoxian-complete:p001:m0002",
+        "c-nanshi-035-gubaoxian-complete:p001:m0025"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-035-gubaoxian-complete:p001:m0002": "c-nanshi-035-gubaoxian-complete:p001",
+        "c-nanshi-035-gubaoxian-complete:p001:m0025": "c-nanshi-035-gubaoxian-complete:p001"
+      },
+      "mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0002",
+          "mention_ids": [
+            "c-nanshi-035-gubaoxian-complete:p001:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0025",
+          "mention_ids": [
+            "c-nanshi-035-gubaoxian-complete:p001:m0025"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "chapter_id": "c-nanshi-035-gubaoxian-complete",
+      "source_id": "s-nanshi-035-gubaoxian-complete-ws754397",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -272,6 +317,33 @@
           "source-evidence/nanshi030-he-yan-ji/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-035-gubaoxian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "source_id": "s-nanshi-035-gubaoxian-complete-ws754397",
+      "source": {
+        "title": "南史卷三十五·顧寶先",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "revision_id": 754397,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十五·顧寶先",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi035-liuzhan/external/nan035-siku-ws754397.wikitext",
+        "raw_file_sha256": "2e2727f2b758a9721a82deadb57d3f74cc1389b74d41b81197132fda2c2321f1",
+        "transcription_layout": "nanshi035_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi035-guchen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -297,6 +369,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "顧寶先是顧琛少子，任山陰令。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan035guchen-kin-琛",
+      "subject_person_id": "uoq_p8o_kza",
+      "object_person_id": "5sg_fhh_puu",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子寳先"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-gubaoxian-complete",
+          "source_id": "s-nanshi-035-gubaoxian-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-gubaoxian-complete:p001",
+          "quote": "次子寳先大明中為尚書水部郎先是琛為左丞荀萬秋所劾及寳先為郎萬秋猶在職自陳不拜孝武詔曰勑違糾慢憲司之職若有不公自當更有釐改而自頃劾無輕重輒致私絶此風難長主者嚴為其科",
+          "subject_person_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上文顧琛，宋書與兩子姓名同證。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -339,6 +437,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-030-heji-complete",
       "source_id": "s-nanshi-030-heji-complete-ws754392"
+    },
+    {
+      "id": "c-nanshi-035-gubaoxian-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "uoq_p8o_kza",
+      "source_quote": "次子寳先大明中為尚書水部郎",
+      "reading": "大明中，不詳年月。",
+      "note": "大明中，不詳年月。",
+      "paragraph_id": "c-nanshi-035-gubaoxian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-035-gubaoxian-complete",
+      "source_id": "s-nanshi-035-gubaoxian-complete-ws754397"
+    },
+    {
+      "id": "c-nanshi-035-gubaoxian-complete:source_review1-24",
+      "kind": "source_review",
+      "person_id": "uoq_p8o_kza",
+      "source_quote": "及寳先為郎萬秋猶在職自陳不拜",
+      "reading": "原書承寶先為自陳之人，荀萬秋先曾劾琛。",
+      "note": "原書承寶先為自陳之人，荀萬秋先曾劾琛。",
+      "paragraph_id": "c-nanshi-035-gubaoxian-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 38,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-035-gubaoxian-complete",
+      "source_id": "s-nanshi-035-gubaoxian-complete-ws754397"
     }
   ],
   "person_references": [
@@ -399,6 +525,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "顧寶先是顧琛少子，任山陰令。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan035guchen-kin-琛",
+      "subject_person_id": "uoq_p8o_kza",
+      "object_person_id": "5sg_fhh_puu",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子寳先"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-gubaoxian-complete",
+          "source_id": "s-nanshi-035-gubaoxian-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-gubaoxian-complete:p001",
+          "quote": "次子寳先大明中為尚書水部郎先是琛為左丞荀萬秋所劾及寳先為郎萬秋猶在職自陳不拜孝武詔曰勑違糾慢憲司之職若有不公自當更有釐改而自頃劾無輕重輒致私絶此風難長主者嚴為其科",
+          "subject_person_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-035-gubaoxian-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上文顧琛，宋書與兩子姓名同證。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

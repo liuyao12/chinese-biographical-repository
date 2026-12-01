@@ -6,7 +6,8 @@
   "identity_note": "劉孝先（彭城，入蜀任府諮議），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "劉孝先"
+    "劉孝先",
+    "孝先"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-nanshi-034-liuxiaoxian-complete",
       "source_id": "s-nanshi-034-liuxiaoxian-complete-ws754396",
       "work_title": "南史"
+    },
+    {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉孝先",
+      "paragraph_id": "c-nanshi-039-liuxiaoxian-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "第七弟孝先位武陵王主簿與兄孝勝俱隨紀軍出峽口兵敗元帝以為黄門郎遷侍中",
+      "paragraph_ids": [
+        "c-nanshi-039-liuxiaoxian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liuxiaoxian-complete:p001:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liuxiaoxian-complete:p001:m0003": "c-nanshi-039-liuxiaoxian-complete:p001"
+      },
+      "mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-039-liuxiaoxian-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liuxiaoxian-complete",
+      "source_id": "s-nanshi-039-liuxiaoxian-complete-ws613724",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -75,6 +111,33 @@
           "source-evidence/nanshi034-zhou-hongrang/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-039-liuxiaoxian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liuxiaoxian-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉孝先",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉孝先",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liuqian/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -100,6 +163,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本傳以隨兄稱之，劉孝勝另見蕭紀長史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan039liuqian-kin-孝先-孝勝",
+      "subject_person_id": "ee0_6al_up1",
+      "object_person_id": "0c1_8hb_thg",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "與兄孝勝俱隨紀軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuxiaoxian-complete",
+          "source_id": "s-nanshi-039-liuxiaoxian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuxiaoxian-complete:p001",
+          "quote": "第七弟孝先位武陵王主簿與兄孝勝俱隨紀軍出峽口兵敗元帝以為黄門郎遷侍中",
+          "subject_person_mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "具名兄弟，俱隨蕭紀，梁書同。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -139,6 +228,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-034-liuxiaoxian-complete",
       "source_id": "s-nanshi-034-liuxiaoxian-complete-ws754396"
+    },
+    {
+      "id": "c-nanshi-039-liuxiaoxian-complete:chronology1-22",
+      "kind": "chronology",
+      "person_id": "ee0_6al_up1",
+      "source_quote": "兵敗元帝以為黄門郎遷侍中",
+      "reading": "梁書承聖中赴峽口，敗後至江陵授黃門侍郎。",
+      "note": "梁書承聖中赴峽口，敗後至江陵授黃門侍郎。",
+      "paragraph_id": "c-nanshi-039-liuxiaoxian-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuxiaoxian-complete",
+      "source_id": "s-nanshi-039-liuxiaoxian-complete-ws613724"
     }
   ],
   "person_ids": [
@@ -167,6 +270,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本傳以隨兄稱之，劉孝勝另見蕭紀長史。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan039liuqian-kin-孝先-孝勝",
+      "subject_person_id": "ee0_6al_up1",
+      "object_person_id": "0c1_8hb_thg",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "與兄孝勝俱隨紀軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuxiaoxian-complete",
+          "source_id": "s-nanshi-039-liuxiaoxian-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuxiaoxian-complete:p001",
+          "quote": "第七弟孝先位武陵王主簿與兄孝勝俱隨紀軍出峽口兵敗元帝以為黄門郎遷侍中",
+          "subject_person_mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-039-liuxiaoxian-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "具名兄弟，俱隨蕭紀，梁書同。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

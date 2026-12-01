@@ -6,7 +6,8 @@
   "identity_note": "羊徽之父祖旁證，詳世說方正劉注與南史卷三十六。",
   "review": "ai_provisional",
   "names": [
-    "权"
+    "权",
+    "權"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-nanshi-036-song060-yanghui",
       "source_id": "s-nanshi-036-song060-yanghui-ws1489333",
       "work_title": "南史"
+    },
+    {
+      "number": 36,
+      "category": "",
+      "title": "南史卷三十六·羊欣",
+      "paragraph_id": "c-nanshi-036-yangxin-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　羊欣字敬元泰山南城人也曾祖忱晉徐州刺史祖權黃門郎父不疑桂陽太守",
+      "paragraph_ids": [
+        "c-nanshi-036-yangxin-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-036-yangxin-complete:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-036-yangxin-complete:p001:m0022": "c-nanshi-036-yangxin-complete:p001"
+      },
+      "mention_id": "c-nanshi-036-yangxin-complete:p001:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-036-yangxin-complete:p001:m0022",
+          "mention_ids": [
+            "c-nanshi-036-yangxin-complete:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "chapter_id": "c-nanshi-036-yangxin-complete",
+      "source_id": "s-nanshi-036-yangxin-complete-ws754398",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -74,6 +110,33 @@
           "character_conversion": {},
           "extraction_note": "依已引原句保留原字，只去姓名排版界符。"
         }
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-036-yangxin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "source_id": "s-nanshi-036-yangxin-complete-ws754398",
+      "source": {
+        "title": "南史卷三十六·羊欣",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "revision_id": 754398,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十六·羊欣",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi036-yangxin/external/nan036-siku-ws754398.wikitext",
+        "raw_file_sha256": "f7273025f441999da3be40f48a6f4f9a59bb29e863d06277e5059043e9183bc1",
+        "transcription_layout": "nanshi036_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi036-yangxin/volume-reading.json"
+        ]
       }
     }
   ],
@@ -131,9 +194,36 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan036yangxin-kin-權",
+      "subject_person_id": "qav_j5i_grm",
+      "object_person_id": "wc5_hn7_a5w_AA",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖權黃門郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-yangxin-complete",
+          "source_id": "s-nanshi-036-yangxin-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-yangxin-complete:p001",
+          "quote": "　　羊欣字敬元泰山南城人也曾祖忱晉徐州刺史祖權黃門郎父不疑桂陽太守",
+          "subject_person_mention_id": "c-nanshi-036-yangxin-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-036-yangxin-complete:p001:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖名權。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "qav_j5i_grm": "羊欣",
     "wc5_hn7_a5w_A": "羊忱（字長和）",
     "wc5_hn7_a5w_AA": "羊權（黃門郎）",
     "wc5_hn7_a5w_AAA": "羊不疑（桂陽太守）"
@@ -194,6 +284,32 @@
         }
       ],
       "interpretation_note": "按傳首或譜下注中具名父祖、弟兄辨屬。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan036yangxin-kin-權",
+      "subject_person_id": "qav_j5i_grm",
+      "object_person_id": "wc5_hn7_a5w_AA",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖權黃門郎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-yangxin-complete",
+          "source_id": "s-nanshi-036-yangxin-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-yangxin-complete:p001",
+          "quote": "　　羊欣字敬元泰山南城人也曾祖忱晉徐州刺史祖權黃門郎父不疑桂陽太守",
+          "subject_person_mention_id": "c-nanshi-036-yangxin-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-036-yangxin-complete:p001:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "祖名權。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

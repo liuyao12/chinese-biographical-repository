@@ -6,11 +6,47 @@
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
-    "劭之"
+    "劭之",
+    "邵之"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 37,
+      "category": "",
+      "title": "南史卷三十七·沈文秀",
+      "paragraph_id": "c-nanshi-037-shenwenxiu-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "文秀字仲逺慶之弟子也父邵之南中郎行參軍文秀宋前廢帝時累遷青州刺史將之鎮部曲出次白下文秀說慶之以帝狂悖禍在難測欲因此衆力圖之慶之不從及行慶之果見殺又遣直閤江方興領兵誅文秀未至而明帝已定亂",
+      "paragraph_ids": [
+        "c-nanshi-037-shenwenxiu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-037-shenwenxiu-complete:p001:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-037-shenwenxiu-complete:p001:m0011": "c-nanshi-037-shenwenxiu-complete:p001"
+      },
+      "mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0011",
+          "mention_ids": [
+            "c-nanshi-037-shenwenxiu-complete:p001:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "chapter_id": "c-nanshi-037-shenwenxiu-complete",
+      "source_id": "s-nanshi-037-shenwenxiu-complete-ws2357838",
+      "work_title": "南史"
+    },
     {
       "number": 88,
       "category": "",
@@ -50,6 +86,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-037-shenwenxiu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "source_id": "s-nanshi-037-shenwenxiu-complete-ws2357838",
+      "source": {
+        "title": "南史卷三十七·沈文秀",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "revision_id": 2357838,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十七·沈文秀",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi037-shenqingzhi/external/nan037-siku-ws2357838.wikitext",
+        "raw_file_sha256": "e21f8b7f3f4472599d512a52d1b8ac9058d9bf9bad5080cd9f174fda42c02d90",
+        "transcription_layout": "nanshi037_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi037-shenwenji/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-088-shenwenxiu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-088",
@@ -79,6 +142,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan037shenwenji-kin-wenxiu-father",
+      "subject_person_id": "jyf_yg2_dqk_A",
+      "object_person_id": "jyf_yg2_dqk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邵之南中郎行參軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-shenwenxiu-complete",
+          "source_id": "s-nanshi-037-shenwenxiu-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-shenwenxiu-complete:p001",
+          "quote": "文秀字仲逺慶之弟子也父邵之南中郎行參軍文秀宋前廢帝時累遷青州刺史將之鎮部曲出次白下文秀說慶之以帝狂悖禍在難測欲因此衆力圖之慶之不從及行慶之果見殺又遣直閤江方興領兵誅文秀未至而明帝已定亂",
+          "subject_person_mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書作劭之，其官同。沿既存劭之身分。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song088-shenwenxiu-father",
       "subject_person_id": "jyf_yg2_dqk_A",
@@ -117,6 +206,32 @@
     "jyf_yg2_dqk"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan037shenwenji-kin-wenxiu-father",
+      "subject_person_id": "jyf_yg2_dqk_A",
+      "object_person_id": "jyf_yg2_dqk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邵之南中郎行參軍"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-shenwenxiu-complete",
+          "source_id": "s-nanshi-037-shenwenxiu-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-shenwenxiu-complete:p001",
+          "quote": "文秀字仲逺慶之弟子也父邵之南中郎行參軍文秀宋前廢帝時累遷青州刺史將之鎮部曲出次白下文秀說慶之以帝狂悖禍在難測欲因此衆力圖之慶之不從及行慶之果見殺又遣直閤江方興領兵誅文秀未至而明帝已定亂",
+          "subject_person_mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-037-shenwenxiu-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋書作劭之，其官同。沿既存劭之身分。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song088-shenwenxiu-father",
       "subject_person_id": "jyf_yg2_dqk_A",

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "id": "gg7_mve_fny",
+  "canonical_person_id": "gg7_mve_fny",
+  "label": "江僧安（江智淵父）",
+  "identity_note": "江僧安（江智淵父），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "僧安",
+    "江僧安"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 36,
+      "category": "",
+      "title": "南史卷三十六·江智深",
+      "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "江智深夷之弟子也父僧安宋太子中庶子",
+      "paragraph_ids": [
+        "c-nanshi-036-jiangzhishen-complete:p001",
+        "c-nanshi-036-jiangzhishen-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-036-jiangzhishen-complete:p001:m0009",
+        "c-nanshi-036-jiangzhishen-complete:p006:m0062"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-036-jiangzhishen-complete:p001:m0009": "c-nanshi-036-jiangzhishen-complete:p001",
+        "c-nanshi-036-jiangzhishen-complete:p006:m0062": "c-nanshi-036-jiangzhishen-complete:p006"
+      },
+      "mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0009",
+          "mention_ids": [
+            "c-nanshi-036-jiangzhishen-complete:p001:m0009"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-036-jiangzhishen-complete:p006:m0062",
+          "mention_ids": [
+            "c-nanshi-036-jiangzhishen-complete:p006:m0062"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+      "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+      "source": {
+        "title": "南史卷三十六·江智深",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "revision_id": 754398,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十六·江智深",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi036-yangxin/external/nan036-siku-ws754398.wikitext",
+        "raw_file_sha256": "f7273025f441999da3be40f48a6f4f9a59bb29e863d06277e5059043e9183bc1",
+        "transcription_layout": "nanshi036_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi036-jiangzhishen/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan036jiangzhishen-father-of-jiangzhishen",
+      "subject_person_id": "te6_vtz_e8l",
+      "object_person_id": "gg7_mve_fny",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父僧安宋太子中庶子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+          "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p001",
+          "quote": "江智深夷之弟子也父僧安宋太子中庶子",
+          "subject_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "gg7_mve_fny": "江僧安（江智淵父）",
+    "te6_vtz_e8l": "江智淵"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "gg7_mve_fny"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan036jiangzhishen-father-of-jiangzhishen",
+      "subject_person_id": "te6_vtz_e8l",
+      "object_person_id": "gg7_mve_fny",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父僧安宋太子中庶子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangzhishen-complete",
+          "source_id": "s-nanshi-036-jiangzhishen-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangzhishen-complete:p001",
+          "quote": "江智深夷之弟子也父僧安宋太子中庶子",
+          "subject_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-036-jiangzhishen-complete:p001:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父名及官。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

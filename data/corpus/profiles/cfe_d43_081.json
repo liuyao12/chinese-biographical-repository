@@ -12,6 +12,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 35,
+      "category": "",
+      "title": "南史卷三十五·庾仲文",
+      "paragraph_id": "c-nanshi-035-yuzhongwen-complete:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "今者之疇一事錯誤免侍中官王珣時賢少失桓𦙍春蒐之謬皆白衣領職況公犯憲制邪孔萬祀居左局言仲文貴要異他尚書令又云不癡不聾不成姑公敢作此言亦為異也",
+      "paragraph_ids": [
+        "c-nanshi-035-yuzhongwen-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-035-yuzhongwen-complete:p008:m0115"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-035-yuzhongwen-complete:p008:m0115": "c-nanshi-035-yuzhongwen-complete:p008"
+      },
+      "mention_id": "c-nanshi-035-yuzhongwen-complete:p008:m0115",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-035-yuzhongwen-complete:p008:m0115",
+          "mention_ids": [
+            "c-nanshi-035-yuzhongwen-complete:p008:m0115"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "chapter_id": "c-nanshi-035-yuzhongwen-complete",
+      "source_id": "s-nanshi-035-yuzhongwen-complete-ws754397",
+      "work_title": "南史"
+    },
+    {
       "number": 53,
       "category": "",
       "title": "《宋書》卷五十三〈庾登之、沖遠及附弟炳之〉",
@@ -49,6 +84,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-035-yuzhongwen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "source_id": "s-nanshi-035-yuzhongwen-complete-ws754397",
+      "source": {
+        "title": "南史卷三十五·庾仲文",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "revision_id": 754397,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十五·庾仲文",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi035-liuzhan/external/nan035-siku-ws754397.wikitext",
+        "raw_file_sha256": "2e2727f2b758a9721a82deadb57d3f74cc1389b74d41b81197132fda2c2321f1",
+        "transcription_layout": "nanshi035_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi035-yuzhongwen/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-053-yu-dengzhi",
       "work_id": "w-songshu",
@@ -303,6 +365,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-035-yuzhongwen-complete:source_review8-115",
+      "kind": "source_review",
+      "person_id": "cfe_d43_081",
+      "source_quote": "孔萬祀居左局言仲文貴要異他尚書令",
+      "reading": "四庫轉錄與殿本尚書下有令字，通行數位本止於尚書，宋書作尚書身。",
+      "note": "四庫轉錄與殿本尚書下有令字，通行數位本止於尚書，宋書作尚書身。",
+      "paragraph_id": "c-nanshi-035-yuzhongwen-complete:p008",
+      "start_codepoint": 115,
+      "end_codepoint": 131,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-035-yuzhongwen-complete",
+      "source_id": "s-nanshi-035-yuzhongwen-complete-ws754397"
+    }
+  ],
   "person_ids": [
     "cfe_d43_081"
   ],

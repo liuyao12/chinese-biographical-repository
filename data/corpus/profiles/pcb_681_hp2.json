@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "pcb_681_hp2",
+  "canonical_person_id": "pcb_681_hp2",
+  "label": "鄧胤之（鄧琬父）",
+  "identity_note": "鄧胤之（鄧琬父），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "𦙍之"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 40,
+      "category": "",
+      "title": "南史卷四十·鄧琬",
+      "paragraph_id": "c-nanshi-040-dengwan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "　　鄧琬字元琰豫章南昌人也父𦙍之宋孝武征虜長史光祿勳",
+      "paragraph_ids": [
+        "c-nanshi-040-dengwan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-040-dengwan-complete:p001:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-040-dengwan-complete:p001:m0014": "c-nanshi-040-dengwan-complete:p001"
+      },
+      "mention_id": "c-nanshi-040-dengwan-complete:p001:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-040-dengwan-complete:p001:m0014",
+          "mention_ids": [
+            "c-nanshi-040-dengwan-complete:p001:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "chapter_id": "c-nanshi-040-dengwan-complete",
+      "source_id": "s-nanshi-040-dengwan-complete-ws754401",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-040-dengwan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-040",
+      "source_id": "s-nanshi-040-dengwan-complete-ws754401",
+      "source": {
+        "title": "南史卷四十·鄧琬",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754401",
+        "revision_id": 754401,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷四十·鄧琬",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi040-luzongzhigui/external/nan040-siku-ws754401.wikitext",
+        "raw_file_sha256": "c52e9d8eb351fe1e2c201996d1f63679032e10a72e5777981b53f54586387cd8",
+        "transcription_layout": "nanshi040_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi040-dengwan/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan040dengwan-deng-father",
+      "subject_person_id": "8yj_s5k_qoq",
+      "object_person_id": "pcb_681_hp2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父𦙍之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-040",
+          "chapter_id": "c-nanshi-040-dengwan-complete",
+          "source_id": "s-nanshi-040-dengwan-complete-ws754401",
+          "paragraph_id": "c-nanshi-040-dengwan-complete:p001",
+          "quote": "　　鄧琬字元琰豫章南昌人也父𦙍之宋孝武征虜長史光祿勳",
+          "subject_person_mention_id": "c-nanshi-040-dengwan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-040-dengwan-complete:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文父𦙍之緊承鄧琬；宋書明作父胤之。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "8yj_s5k_qoq": "鄧琬",
+    "pcb_681_hp2": "鄧胤之（鄧琬父）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-040-dengwan-complete:source_review1-13",
+      "kind": "source_review",
+      "person_id": "pcb_681_hp2",
+      "source_quote": "父𦙍之宋孝武征虜長史光祿勳",
+      "reading": "𦙍即胤，宋書明列父胤之及祖潛之、曾祖玄、高祖混。",
+      "note": "𦙍即胤，宋書明列父胤之及祖潛之、曾祖玄、高祖混。",
+      "paragraph_id": "c-nanshi-040-dengwan-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 26,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-040-dengwan-complete",
+      "source_id": "s-nanshi-040-dengwan-complete-ws754401"
+    }
+  ],
+  "person_ids": [
+    "pcb_681_hp2"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan040dengwan-deng-father",
+      "subject_person_id": "8yj_s5k_qoq",
+      "object_person_id": "pcb_681_hp2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父𦙍之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-040",
+          "chapter_id": "c-nanshi-040-dengwan-complete",
+          "source_id": "s-nanshi-040-dengwan-complete-ws754401",
+          "paragraph_id": "c-nanshi-040-dengwan-complete:p001",
+          "quote": "　　鄧琬字元琰豫章南昌人也父𦙍之宋孝武征虜長史光祿勳",
+          "subject_person_mention_id": "c-nanshi-040-dengwan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-040-dengwan-complete:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文父𦙍之緊承鄧琬；宋書明作父胤之。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

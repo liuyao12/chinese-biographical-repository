@@ -144,6 +144,41 @@
       "work_title": "南史"
     },
     {
+      "number": 36,
+      "category": "",
+      "title": "南史卷三十六·江斆",
+      "paragraph_id": "c-nanshi-036-jiangxiao-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "少有美譽尚孝武女臨汝公主拜駙馬都尉為丹陽丞時袁粲為尹見斆歎曰風流不墜政在江郎數與宴賞留連日夜",
+      "paragraph_ids": [
+        "c-nanshi-036-jiangxiao-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-036-jiangxiao-complete:p002:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-036-jiangxiao-complete:p002:m0008": "c-nanshi-036-jiangxiao-complete:p002"
+      },
+      "mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008",
+          "mention_ids": [
+            "c-nanshi-036-jiangxiao-complete:p002:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "chapter_id": "c-nanshi-036-jiangxiao-complete",
+      "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+      "work_title": "南史"
+    },
+    {
       "number": 41,
       "category": "",
       "title": "宋書卷四十一·江斅讓婚表",
@@ -362,6 +397,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-036-jiangxiao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-036",
+      "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+      "source": {
+        "title": "南史卷三十六·江斆",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754398",
+        "revision_id": 754398,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十六·江斆",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi036-yangxin/external/nan036-siku-ws754398.wikitext",
+        "raw_file_sha256": "f7273025f441999da3be40f48a6f4f9a59bb29e863d06277e5059043e9183bc1",
+        "transcription_layout": "nanshi036_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi036-jiangxiao/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-041-jiangxiao-marriage",
       "work_id": "w-songshu",
       "book_id": "b-songshu-041",
@@ -469,6 +531,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan036jiangxiao-jiangxiao-wife",
+      "subject_person_id": "s2k_e90_mxi",
+      "object_person_id": "hx8_st4_jdd_G",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚孝武女臨汝公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangxiao-complete",
+          "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangxiao-complete:p002",
+          "quote": "少有美譽尚孝武女臨汝公主拜駙馬都尉為丹陽丞時袁粲為尹見斆歎曰風流不墜政在江郎數與宴賞留連日夜",
+          "subject_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0027",
+          "object_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "江斆所尚臨汝公主，與母淮陽分立。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan036jiangxiao-father-of-linru",
+      "subject_person_id": "hx8_st4_jdd_G",
+      "object_person_id": "hx8_st4_jdd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武女臨汝公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangxiao-complete",
+          "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangxiao-complete:p002",
+          "quote": "少有美譽尚孝武女臨汝公主拜駙馬都尉為丹陽丞時袁粲為尹見斆歎曰風流不墜政在江郎數與宴賞留連日夜",
+          "subject_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008",
+          "object_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "臨汝宋孝武帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -578,6 +692,58 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan036jiangxiao-jiangxiao-wife",
+      "subject_person_id": "s2k_e90_mxi",
+      "object_person_id": "hx8_st4_jdd_G",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚孝武女臨汝公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangxiao-complete",
+          "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangxiao-complete:p002",
+          "quote": "少有美譽尚孝武女臨汝公主拜駙馬都尉為丹陽丞時袁粲為尹見斆歎曰風流不墜政在江郎數與宴賞留連日夜",
+          "subject_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0027",
+          "object_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "江斆所尚臨汝公主，與母淮陽分立。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan036jiangxiao-father-of-linru",
+      "subject_person_id": "hx8_st4_jdd_G",
+      "object_person_id": "hx8_st4_jdd",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武女臨汝公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-036",
+          "chapter_id": "c-nanshi-036-jiangxiao-complete",
+          "source_id": "s-nanshi-036-jiangxiao-complete-ws754398",
+          "paragraph_id": "c-nanshi-036-jiangxiao-complete:p002",
+          "quote": "少有美譽尚孝武女臨汝公主拜駙馬都尉為丹陽丞時袁粲為尹見斆歎曰風流不墜政在江郎數與宴賞留連日夜",
+          "subject_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0008",
+          "object_person_mention_id": "c-nanshi-036-jiangxiao-complete:p002:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "臨汝宋孝武帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

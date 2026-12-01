@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "諒",
-    "求信"
+    "求信",
+    "小名春"
   ],
   "titles": [],
   "addresses": [],
@@ -55,6 +56,69 @@
       "chapter_id": "c-liangshu-033-liuliang-roll",
       "source_id": "s-liangshu-033-liuliang-roll-ws1514481",
       "work_title": "梁書"
+    },
+    {
+      "number": 39,
+      "category": "",
+      "title": "南史卷三十九·劉諒",
+      "paragraph_id": "c-nanshi-039-liuliang-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "孝綽子諒字求信小名春少好學有文才尤悉晉代故事時人號曰皮裏晉書位中書宣城王記室為湘東王所善",
+      "paragraph_ids": [
+        "c-nanshi-039-liuliang-complete:p001",
+        "c-nanshi-039-liuliang-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-039-liuliang-complete:p001:m0003",
+        "c-nanshi-039-liuliang-complete:p001:m0005",
+        "c-nanshi-039-liuliang-complete:p001:m0007",
+        "c-nanshi-039-liuliang-complete:p002:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-039-liuliang-complete:p001:m0003": "c-nanshi-039-liuliang-complete:p001",
+        "c-nanshi-039-liuliang-complete:p001:m0005": "c-nanshi-039-liuliang-complete:p001",
+        "c-nanshi-039-liuliang-complete:p001:m0007": "c-nanshi-039-liuliang-complete:p001",
+        "c-nanshi-039-liuliang-complete:p002:m0010": "c-nanshi-039-liuliang-complete:p002"
+      },
+      "mention_id": "c-nanshi-039-liuliang-complete:p001:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-039-liuliang-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-039-liuliang-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuliang-complete:p001:m0005",
+          "mention_ids": [
+            "c-nanshi-039-liuliang-complete:p001:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuliang-complete:p001:m0007",
+          "mention_ids": [
+            "c-nanshi-039-liuliang-complete:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-039-liuliang-complete:p002:m0010",
+          "mention_ids": [
+            "c-nanshi-039-liuliang-complete:p002:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "chapter_id": "c-nanshi-039-liuliang-complete",
+      "source_id": "s-nanshi-039-liuliang-complete-ws613724",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -85,6 +149,33 @@
           "source-evidence/liangshu033-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-039-liuliang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-039",
+      "source_id": "s-nanshi-039-liuliang-complete-ws613724",
+      "source": {
+        "title": "南史卷三十九·劉諒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=613724",
+        "revision_id": 613724,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十九·劉諒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/nan039-siku-ws613724.wikitext",
+        "raw_file_sha256": "ee3e5c7807af5310abba6f284a560f49a94b3cc91ae678f3fe9a0ec614b3de0f",
+        "transcription_layout": "nanshi039_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi039-liuwifeliang/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -110,6 +201,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "子及字明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan039liuwifeliang-kin-諒-孝綽",
+      "subject_person_id": "i9r_mrm_8ou",
+      "object_person_id": "di1_zqb_t0f",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝綽子諒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuliang-complete",
+          "source_id": "s-nanshi-039-liuliang-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuliang-complete:p001",
+          "quote": "孝綽子諒字求信小名春少好學有文才尤悉晉代故事時人號曰皮裏晉書位中書宣城王記室為湘東王所善",
+          "subject_person_mention_id": "c-nanshi-039-liuliang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-039-liuliang-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁書同父。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -149,6 +266,48 @@
       "human_reviewed": false,
       "chapter_id": "c-liangshu-033-liuliang-roll",
       "source_id": "s-liangshu-033-liuliang-roll-ws1514481"
+    },
+    {
+      "id": "c-nanshi-039-liuliang-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "i9r_mrm_8ou",
+      "source_quote": "孝綽子諒字求信小名春",
+      "reading": "梁書同名及字，南史補小名春。",
+      "note": "梁書同名及字，南史補小名春。",
+      "paragraph_id": "c-nanshi-039-liuliang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuliang-complete",
+      "source_id": "s-nanshi-039-liuliang-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-039-liuliang-complete:textual_variant1-22",
+      "kind": "textual_variant",
+      "person_id": "i9r_mrm_8ou",
+      "source_quote": "時人號曰皮裏晉書位中書宣城王記室",
+      "reading": "號皮裏晉書。南史稱宣城王記室，梁書中城王記室參軍。依各書保留中／宣，不強接王身分。",
+      "note": "號皮裏晉書。南史稱宣城王記室，梁書中城王記室參軍。依各書保留中／宣，不強接王身分。",
+      "paragraph_id": "c-nanshi-039-liuliang-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 38,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuliang-complete",
+      "source_id": "s-nanshi-039-liuliang-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-039-liuliang-complete:source_review2-13",
+      "kind": "source_review",
+      "person_id": "i9r_mrm_8ou",
+      "source_quote": "今日可謂帝子降於北渚",
+      "reading": "用《九歌》湘夫人，原句兮。對湘東王說。",
+      "note": "用《九歌》湘夫人，原句兮。對湘東王說。",
+      "paragraph_id": "c-nanshi-039-liuliang-complete:p002",
+      "start_codepoint": 13,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-039-liuliang-complete",
+      "source_id": "s-nanshi-039-liuliang-complete-ws613724"
     }
   ],
   "person_ids": [
@@ -177,6 +336,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "子及字明載。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan039liuwifeliang-kin-諒-孝綽",
+      "subject_person_id": "i9r_mrm_8ou",
+      "object_person_id": "di1_zqb_t0f",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝綽子諒"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-039",
+          "chapter_id": "c-nanshi-039-liuliang-complete",
+          "source_id": "s-nanshi-039-liuliang-complete-ws613724",
+          "paragraph_id": "c-nanshi-039-liuliang-complete:p001",
+          "quote": "孝綽子諒字求信小名春少好學有文才尤悉晉代故事時人號曰皮裏晉書位中書宣城王記室為湘東王所善",
+          "subject_person_mention_id": "c-nanshi-039-liuliang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-039-liuliang-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁書同父。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

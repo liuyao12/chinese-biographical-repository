@@ -6,11 +6,47 @@
   "identity_note": "宗元寶（宗羅雲子），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "元寶"
+    "元寶",
+    "元寳"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 37,
+      "category": "",
+      "title": "南史卷三十七·宗慤",
+      "paragraph_id": "c-nanshi-037-zongque-complete:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子羅雲卒子元寳嗣",
+      "paragraph_ids": [
+        "c-nanshi-037-zongque-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanshi-037-zongque-complete:p008:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-037-zongque-complete:p008:m0005": "c-nanshi-037-zongque-complete:p008"
+      },
+      "mention_id": "c-nanshi-037-zongque-complete:p008:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-037-zongque-complete:p008:m0005",
+          "mention_ids": [
+            "c-nanshi-037-zongque-complete:p008:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "chapter_id": "c-nanshi-037-zongque-complete",
+      "source_id": "s-nanshi-037-zongque-complete-ws2357838",
+      "work_title": "南史"
+    },
     {
       "number": 76,
       "category": "",
@@ -50,6 +86,33 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-nanshi-037-zongque-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-037",
+      "source_id": "s-nanshi-037-zongque-complete-ws2357838",
+      "source": {
+        "title": "南史卷三十七·宗慤",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2357838",
+        "revision_id": 2357838,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十七·宗慤",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi037-shenqingzhi/external/nan037-siku-ws2357838.wikitext",
+        "raw_file_sha256": "e21f8b7f3f4472599d512a52d1b8ac9058d9bf9bad5080cd9f174fda42c02d90",
+        "transcription_layout": "nanshi037_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi037-zongque/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-076-zongque-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-076",
@@ -77,6 +140,32 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-nan037zongque-kin-元寳-羅雲",
+      "subject_person_id": "gwr_w5o_3dw",
+      "object_person_id": "c9q_13n_q9j",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "羅雲卒子元寳嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-zongque-complete",
+          "source_id": "s-nanshi-037-zongque-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-zongque-complete:p008",
+          "quote": "子羅雲卒子元寳嗣",
+          "subject_person_mention_id": "c-nanshi-037-zongque-complete:p008:m0005",
+          "object_person_mention_id": "c-nanshi-037-zongque-complete:p008:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "元寶為羅雲子，孫嗣；宋書次第相同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song076-zong-yuanbao",
       "subject_person_id": "gwr_w5o_3dw",
@@ -130,6 +219,32 @@
     "gwr_w5o_3dw"
   ],
   "preferred_relations": [
+    {
+      "id": "a-nan037zongque-kin-元寳-羅雲",
+      "subject_person_id": "gwr_w5o_3dw",
+      "object_person_id": "c9q_13n_q9j",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "羅雲卒子元寳嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-037",
+          "chapter_id": "c-nanshi-037-zongque-complete",
+          "source_id": "s-nanshi-037-zongque-complete-ws2357838",
+          "paragraph_id": "c-nanshi-037-zongque-complete:p008",
+          "quote": "子羅雲卒子元寳嗣",
+          "subject_person_mention_id": "c-nanshi-037-zongque-complete:p008:m0005",
+          "object_person_mention_id": "c-nanshi-037-zongque-complete:p008:m0001"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "元寶為羅雲子，孫嗣；宋書次第相同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
     {
       "id": "a-song076-zong-yuanbao",
       "subject_person_id": "gwr_w5o_3dw",

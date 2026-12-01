@@ -194,6 +194,41 @@
       "chapter_id": "c-nanshi-038-liujingyan-liujia",
       "source_id": "s-nanshi-038-liujingyan-liujia-ws1569807",
       "work_title": "南史"
+    },
+    {
+      "number": 38,
+      "category": "",
+      "title": "南史卷三十八·柳偃",
+      "paragraph_id": "c-nanshi-038-liuyan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "見詔問讀何書對曰尚書又問有何美句對曰德唯善政政在飬民衆咸異之詔尚武帝女長城公主拜駙馬都尉都亭侯位鄱陽内史卒",
+      "paragraph_ids": [
+        "c-nanshi-038-liuyan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-038-liuyan-complete:p001:m0048"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-038-liuyan-complete:p001:m0048": "c-nanshi-038-liuyan-complete:p001"
+      },
+      "mention_id": "c-nanshi-038-liuyan-complete:p001:m0048",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-038-liuyan-complete:p001:m0048",
+          "mention_ids": [
+            "c-nanshi-038-liuyan-complete:p001:m0048"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "chapter_id": "c-nanshi-038-liuyan-complete",
+      "source_id": "s-nanshi-038-liuyan-complete-ws754400",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -412,6 +447,33 @@
         },
         "section_locator": "柳惲、柳偃、兩公主與柳盼的親屬"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-038-liuyan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "source_id": "s-nanshi-038-liuyan-complete-ws754400",
+      "source": {
+        "title": "南史卷三十八·柳偃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754400",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754400",
+        "revision_id": 754400,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十八·柳偃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi038-liuyuanjing/external/nan038-siku-ws754400.wikitext",
+        "raw_file_sha256": "d94863db77d61326ea11d92a115979d1c792a872056cf52914b078ec931ff01e",
+        "transcription_layout": "nanshi038_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi038-liuyun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -573,6 +635,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan038liuyun-kin-偃-長城",
+      "subject_person_id": "5jc_z9b_i2n_AAAAAA",
+      "object_person_id": "fo7_f8v_rmf_I",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "詔尚武帝女長城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "chapter_id": "c-nanshi-038-liuyan-complete",
+          "source_id": "s-nanshi-038-liuyan-complete-ws754400",
+          "paragraph_id": "c-nanshi-038-liuyan-complete:p001",
+          "quote": "少子偃字彦游年十二梁武帝引見詔問讀何書對曰尚書又問有何美句對曰德唯善政政在飬民衆咸異之詔尚武帝女長城公主拜駙馬都尉都亭侯位鄱陽内史卒",
+          "subject_person_mention_id": "c-nanshi-038-liuyan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-038-liuyan-complete:p001:m0048"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁武帝女。依既有配偶，不合併宋、齊同號者。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -761,6 +849,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan038liuyun-kin-偃-長城",
+      "subject_person_id": "5jc_z9b_i2n_AAAAAA",
+      "object_person_id": "fo7_f8v_rmf_I",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "詔尚武帝女長城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "chapter_id": "c-nanshi-038-liuyan-complete",
+          "source_id": "s-nanshi-038-liuyan-complete-ws754400",
+          "paragraph_id": "c-nanshi-038-liuyan-complete:p001",
+          "quote": "少子偃字彦游年十二梁武帝引見詔問讀何書對曰尚書又問有何美句對曰德唯善政政在飬民衆咸異之詔尚武帝女長城公主拜駙馬都尉都亭侯位鄱陽内史卒",
+          "subject_person_mention_id": "c-nanshi-038-liuyan-complete:p001:m0002",
+          "object_person_mention_id": "c-nanshi-038-liuyan-complete:p001:m0048"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁武帝女。依既有配偶，不合併宋、齊同號者。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

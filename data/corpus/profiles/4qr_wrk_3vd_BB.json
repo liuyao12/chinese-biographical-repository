@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "羲",
-    "臣"
+    "臣",
+    "義"
   ],
   "titles": [
     {
@@ -106,6 +107,41 @@
     }
   ],
   "occurrences": [
+    {
+      "number": 35,
+      "category": "",
+      "title": "南史卷三十五·庾悅",
+      "paragraph_id": "c-nanshi-035-yuyue-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "庾悦字仲豫潁州𨻳陵人也晉太尉亮之曾孫也祖義呉國内史父淮西中郎將豫州刺史",
+      "paragraph_ids": [
+        "c-nanshi-035-yuyue-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-035-yuyue-complete:p001:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-035-yuyue-complete:p001:m0020": "c-nanshi-035-yuyue-complete:p001"
+      },
+      "mention_id": "c-nanshi-035-yuyue-complete:p001:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-035-yuyue-complete:p001:m0020",
+          "mention_ids": [
+            "c-nanshi-035-yuyue-complete:p001:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "chapter_id": "c-nanshi-035-yuyue-complete",
+      "source_id": "s-nanshi-035-yuyue-complete-ws754397",
+      "work_title": "南史"
+    },
     {
       "number": 52,
       "category": "",
@@ -737,6 +773,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-035-yuyue-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-035",
+      "source_id": "s-nanshi-035-yuyue-complete-ws754397",
+      "source": {
+        "title": "南史卷三十五·庾悅",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=754397",
+        "revision_id": 754397,
+        "edition": "維基文庫四庫全書本固定轉錄",
+        "accessed_on": "2026-11-23",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷三十五·庾悅",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanshi035-liuzhan/external/nan035-siku-ws754397.wikitext",
+        "raw_file_sha256": "2e2727f2b758a9721a82deadb57d3f74cc1389b74d41b81197132fda2c2321f1",
+        "transcription_layout": "nanshi035_siku",
+        "collation_witnesses": [
+          "source-evidence/nanshi035-yuyue-dengzhi/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-052-yuyue",
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
@@ -841,6 +904,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "羲官會稽內史，小子原稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan035yuyuedengzhi-kin-悅-羲",
+      "subject_person_id": "4qr_wrk_3vd_BBAA",
+      "object_person_id": "4qr_wrk_3vd_BB",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖義"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-yuyue-complete",
+          "source_id": "s-nanshi-035-yuyue-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-yuyue-complete:p001",
+          "quote": "庾悦字仲豫潁州𨻳陵人也晉太尉亮之曾孫也祖義呉國内史父淮西中郎將豫州刺史",
+          "subject_person_mention_id": "c-nanshi-035-yuyue-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-035-yuyue-complete:p001:m0020"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "底本名義；宋書校本作羲。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -991,6 +1080,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "羲官會稽內史，小子原稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan035yuyuedengzhi-kin-悅-羲",
+      "subject_person_id": "4qr_wrk_3vd_BBAA",
+      "object_person_id": "4qr_wrk_3vd_BB",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖義"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-035",
+          "chapter_id": "c-nanshi-035-yuyue-complete",
+          "source_id": "s-nanshi-035-yuyue-complete-ws754397",
+          "paragraph_id": "c-nanshi-035-yuyue-complete:p001",
+          "quote": "庾悦字仲豫潁州𨻳陵人也晉太尉亮之曾孫也祖義呉國内史父淮西中郎將豫州刺史",
+          "subject_person_mention_id": "c-nanshi-035-yuyue-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-035-yuyue-complete:p001:m0020"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "底本名義；宋書校本作羲。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
