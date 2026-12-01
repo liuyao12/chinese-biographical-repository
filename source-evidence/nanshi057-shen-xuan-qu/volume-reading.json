@@ -1,0 +1,391 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "title": "《南史》卷五十七四庫本",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613806"
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-ws1494993.wikitext",
+      "title": "《梁書》卷十三沈約傳",
+      "revision": 1494993,
+      "sha256": "9dd64c455ede2510043c25fe381090339b25d1e6d51759287213de83650e3fcc",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1494993"
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-siku-ws734069.wikitext",
+      "title": "《梁書》卷十三四庫本",
+      "revision": 734069,
+      "sha256": "c2105655a239ba6f36016ce60c1dd3f42cbc53efb0ed843e84ac122c05cb6937",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=734069"
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "title": "《陳書》卷十八沈眾傳",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132778"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 33,
+      "half": "左",
+      "received_line": 74,
+      "quote": "子旋，字士規，襲爵",
+      "reading": "沈旋起、母憂、末官、集注。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=33",
+      "crop_box": [
+        236,
+        241,
+        405,
+        1107
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "49cb81345c5490886243547f4b3795f2431ccaf2dd67267f8cd2d7c6b56745f7",
+      "crop_sha256": "4420813989cd14c2926ad1ba81b70210da892c024cbbdb67014884adbf5150a8",
+      "local_crop_filename": "pdf-33-shen-xuan-career-and-annotations.jpg"
+    },
+    {
+      "pdf_page": 33,
+      "half": "左",
+      "received_line": 74,
+      "quote": "旋弟趨字孝鯉，亦知名，位黃門郎。",
+      "reading": "黃門郎及接旋卒原作寔。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=33",
+      "crop_box": [
+        179,
+        241,
+        294,
+        1108
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "49cb81345c5490886243547f4b3795f2431ccaf2dd67267f8cd2d7c6b56745f7",
+      "crop_sha256": "c51e0bc96c175fea5077a2d2b9cb761943b8409d7a5691e2693e683e945d31d7",
+      "local_crop_filename": "pdf-33-shen-qu-and-xuan-successor.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "沈旋",
+      "raw_spans": [
+        {
+          "first_line": 74,
+          "last_line": 74,
+          "start_codepoint": 0,
+          "end_codepoint": 61,
+          "opening": "子旋，字士規，襲爵，位司",
+          "closing": "曰恭。集注邇言，行於世。"
+        },
+        {
+          "first_line": 74,
+          "last_line": 74,
+          "start_codepoint": 77,
+          "end_codepoint": 88,
+          "opening": "旋卒，子寔嗣。寔弟眾。",
+          "closing": "旋卒，子寔嗣。寔弟眾。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-shen-xuan-complete:p001",
+        "c-nanshi-057-shen-xuan-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "沈趨",
+      "raw_spans": [
+        {
+          "first_line": 74,
+          "last_line": 74,
+          "start_codepoint": 61,
+          "end_codepoint": 77,
+          "opening": "旋弟趨字孝鯉，亦知名，位",
+          "closing": "孝鯉，亦知名，位黃門郎。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-shen-qu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-057-shen-xuan-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "834_739_iso",
+      "source_quote": "子旋，字士規，襲爵，位司徒右長史，太子僕。",
+      "reading": "子承前傳沈約，旋字士規，襲建昌縣侯。梁書分記官，增永嘉太守等。",
+      "note": "子承前傳沈約，旋字士規，襲建昌縣侯。梁書分記官，增永嘉太守等。",
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-xuan-complete:source_review1-21",
+      "kind": "source_review",
+      "person_id": "834_739_iso",
+      "source_quote": "以母憂去官，因蔬食辟穀，服除，猶絕粳粱。",
+      "reading": "母憂去官與服除後蔬食相次。梁書於此前明「免約喪」；本文稱母而未書名。",
+      "note": "母憂去官與服除後蔬食相次。梁書於此前明「免約喪」；本文稱母而未書名。",
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 41,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-xuan-complete:source_review1-41",
+      "kind": "source_review",
+      "person_id": "834_739_iso",
+      "source_quote": "終於南康內史，諡曰恭。集注邇言，行於世。",
+      "reading": "南康內史與諡，梁書作恭侯。梁書本段無集注邇言。",
+      "note": "南康內史與諡，梁書作恭侯。梁書本段無集注邇言。",
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-qu-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "qmh_dxa_o4p",
+      "source_quote": "旋弟趨字孝鯉，亦知名，位黃門郎。",
+      "reading": "短敘全收，弟為旋弟，趨字孝鯉，官黃門郎。梁書旋段未載此人。",
+      "note": "短敘全收，弟為旋弟，趨字孝鯉，官黃門郎。梁書旋段未載此人。",
+      "paragraph_id": "c-nanshi-057-shen-qu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-xuan-complete:textual_variant2-0",
+      "kind": "textual_variant",
+      "person_id": "09x_zwy_y6q",
+      "source_quote": "旋卒，子寔嗣。",
+      "reading": "旋卒後寔嗣。殿本、四庫南史及四庫梁書寔；梁書通行轉錄用𢉴。",
+      "note": "旋卒後寔嗣。殿本、四庫南史及四庫梁書寔；梁書通行轉錄用𢉴。",
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-xuan-complete:source_review2-7",
+      "kind": "source_review",
+      "person_id": "qae_fmd_3eh",
+      "source_quote": "寔弟眾。",
+      "reading": "沈眾為寔弟。陳書沈眾傳明祖約父旋，專傳從下題眾字仲師起。",
+      "note": "沈眾為寔弟。陳書沈眾傳明祖約父旋，專傳從下題眾字仲師起。",
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "子旋的父由上一分題約及子旋題詞定位。共同題中的寔只見承嗣與弟眾，按實段落定於旋傳末。",
+    "趨的字與任官適足成短附敘，別於只作旋之後嗣的寔。"
+  ],
+  "volume_scope": {
+    "revision": 1484916,
+    "raw_path": "sources/nanshi/nanshi057-ws1484916.wikitext",
+    "sha256": "74d78dc0225319da0b2e2a19ee9f0151c3af1cef6a947b1bb3f07ad120c66af9",
+    "previous_review": "source-evidence/nanshi057-shen-yue/volume-reading.json",
+    "scope_decision": "沈旋一段中旋弟趨的名、字、時評與黃門郎成一獨立短敘；旋卒及寔承緒兩句回旋主段。眾在下題另收實傳。",
+    "inspected_sections": [
+      {
+        "first_line": 74,
+        "last_line": 74,
+        "start_codepoint": 0,
+        "end_codepoint": 61
+      },
+      {
+        "first_line": 74,
+        "last_line": 74,
+        "start_codepoint": 61,
+        "end_codepoint": 77
+      },
+      {
+        "first_line": 74,
+        "last_line": 74,
+        "start_codepoint": 77,
+        "end_codepoint": 88
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "834_739_iso",
+      "related_person_id": "p8b_7w1_y3q",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p001",
+      "quote": "子旋，字士規",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "subject_person_id": "qmh_dxa_o4p",
+      "related_person_id": "834_739_iso",
+      "relationship": "elder_brother",
+      "source_term": "弟",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-057-shen-qu-complete:p001",
+      "quote": "旋弟趨字孝鯉",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "subject_person_id": "09x_zwy_y6q",
+      "related_person_id": "834_739_iso",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p002",
+      "quote": "旋卒，子寔嗣。",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "subject_person_id": "qae_fmd_3eh",
+      "related_person_id": "09x_zwy_y6q",
+      "relationship": "elder_brother",
+      "source_term": "弟",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-057-shen-xuan-complete:p002",
+      "quote": "寔弟眾。",
+      "start_codepoint": 7,
+      "end_codepoint": 11
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 12,
+      "reading": "旋字及初見官。",
+      "quote": "子旋字士規襲爵位司徒右長史太子僕",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 12,
+      "reading": "末官、諡及集注。",
+      "quote": "終于南康内史諡曰恭集注邇言行於世",
+      "start_codepoint": 34,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 12,
+      "reading": "趨短敘。",
+      "quote": "旋弟趨字孝鯉亦知名位黄門郎",
+      "start_codepoint": 50,
+      "end_codepoint": 63
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 12,
+      "reading": "旋卒、寔和眾。",
+      "quote": "旋卒子寔嗣寔弟衆",
+      "start_codepoint": 63,
+      "end_codepoint": 71
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-ws1494993.wikitext",
+      "revision": 1494993,
+      "sha256": "9dd64c455ede2510043c25fe381090339b25d1e6d51759287213de83650e3fcc",
+      "line": 69,
+      "reading": "詳早期仕歷。",
+      "quote": "子旋，及約時已歷中書侍郎，永嘉太守，司徒從事中郎，司徒右長史",
+      "start_codepoint": 2,
+      "end_codepoint": 32
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-ws1494993.wikitext",
+      "revision": 1494993,
+      "sha256": "9dd64c455ede2510043c25fe381090339b25d1e6d51759287213de83650e3fcc",
+      "line": 69,
+      "reading": "先父喪，後母憂。",
+      "quote": "免約喪，爲太子僕，復以母憂去官",
+      "start_codepoint": 33,
+      "end_codepoint": 48
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-ws1494993.wikitext",
+      "revision": 1494993,
+      "sha256": "9dd64c455ede2510043c25fe381090339b25d1e6d51759287213de83650e3fcc",
+      "line": 69,
+      "reading": "南康。",
+      "quote": "出爲招遠將軍、南康內史，在部以清治稱",
+      "start_codepoint": 77,
+      "end_codepoint": 95
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-ws1494993.wikitext",
+      "revision": 1494993,
+      "sha256": "9dd64c455ede2510043c25fe381090339b25d1e6d51759287213de83650e3fcc",
+      "line": 69,
+      "reading": "𢉴和恭侯。",
+      "quote": "卒官，諡曰恭侯。子𢉴嗣。",
+      "start_codepoint": 96,
+      "end_codepoint": 108
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/liang013-siku-ws734069.wikitext",
+      "revision": 734069,
+      "sha256": "c2105655a239ba6f36016ce60c1dd3f42cbc53efb0ed843e84ac122c05cb6937",
+      "line": 12,
+      "reading": "寔，與南史同。",
+      "quote": "卒官諡曰恭侯子寔嗣",
+      "start_codepoint": 5034,
+      "end_codepoint": 5043
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen018-ws2132778.wikitext",
+      "revision": 2132778,
+      "sha256": "a75d7858959eee8f49b189a6785928faa88eb8d36c5945a37edd1dffbfbac66c",
+      "line": 11,
+      "reading": "三代明文。",
+      "quote": "祖約，梁特進。父旋，梁給事黃門侍郎。",
+      "start_codepoint": 15,
+      "end_codepoint": 33
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      33
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

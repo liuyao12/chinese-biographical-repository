@@ -1,0 +1,357 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "title": "《南史》卷五十六四庫本",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754413"
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "title": "《梁書》卷三十四張纘",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511900"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 8,
+      "half": "右",
+      "received_line": 35,
+      "quote": "邵陵王綸引為賓客，深相禮遇",
+      "reading": "吳興、綸延與南浦送行，席間發言起。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=8",
+      "crop_box": [
+        917,
+        242,
+        1143,
+        1106
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "00808c2204a906da30e17171e666f619c84f7771d174ed5c66f70b3b09b31471",
+      "crop_sha256": "0ba6bce5aa3af9c46e9d5f1ce22ef84a31231a5d11ccccd443cc7a909c796ac2",
+      "local_crop_filename": "pdf-8-wu-gui-and-nanpu.jpg"
+    },
+    {
+      "pdf_page": 8,
+      "half": "右",
+      "received_line": 35,
+      "quote": "時人謂張纘一杯酒殺吳氏三人",
+      "reading": "翁孺問父、父母相繼亡及時人評語。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=8",
+      "crop_box": [
+        694,
+        242,
+        976,
+        1110
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "00808c2204a906da30e17171e666f619c84f7771d174ed5c66f70b3b09b31471",
+      "crop_sha256": "dcf1a30545366a27192f74f0811af3df5bf2cc1bbbc80cfd266555eb6348b949",
+      "local_crop_filename": "pdf-8-wu-family-deaths.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳規",
+      "raw_spans": [
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 17,
+          "end_codepoint": 187,
+          "opening": "初，吳興吳規頗有才學，邵",
+          "closing": "氏三人，其輕傲皆此類也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-056-wu-gui-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "6v3_aad_yz2",
+      "reading": "梁書將張纘改湘州繫大同九年（543），與上文相合。南浦餞別敘事只有此傳本所見的相對次序。",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "quote": "遇纘出之湘鎮，路經郢服，綸餞之南浦",
+      "start_codepoint": 38,
+      "end_codepoint": 55
+    },
+    {
+      "person_id": "ell_ac9_0yi",
+      "reading": "三人先後以翁孺當夜為首，後吳規，妻翌日。各死亡只標原文相對時距。",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "quote": "翁孺因氣結，爾夜便卒",
+      "start_codepoint": 105,
+      "end_codepoint": 115
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-056-wu-gui-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "6v3_aad_yz2",
+      "source_quote": "初，吳興吳規頗有才學，邵陵王綸引為賓客，深相禮遇",
+      "reading": "所引賓客吳規，吳興人。",
+      "note": "所引賓客吳規，吳興人。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-wu-gui-complete:chronology1-38",
+      "kind": "chronology",
+      "person_id": "6v3_aad_yz2",
+      "source_quote": "遇纘出之湘鎮，路經郢服，綸餞之南浦",
+      "reading": "梁書將張纘改湘州繫大同九年（543），與上文相合。南浦餞別敘事只有此傳本所見的相對次序。",
+      "note": "梁書將張纘改湘州繫大同九年（543），與上文相合。南浦餞別敘事只有此傳本所見的相對次序。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 38,
+      "end_codepoint": 55,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-wu-gui-complete:source_review1-86",
+      "kind": "source_review",
+      "person_id": "ell_ac9_0yi",
+      "source_quote": "規尋起還，其子翁孺見父不悅，問而知之",
+      "reading": "翁孺為吳規子，問父而知席中事。",
+      "note": "翁孺為吳規子，問父而知席中事。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 104,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-wu-gui-complete:chronology1-105",
+      "kind": "chronology",
+      "person_id": "ell_ac9_0yi",
+      "source_quote": "翁孺因氣結，爾夜便卒",
+      "reading": "三人先後以翁孺當夜為首，後吳規，妻翌日。各死亡只標原文相對時距。",
+      "note": "三人先後以翁孺當夜為首，後吳規，妻翌日。各死亡只標原文相對時距。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 105,
+      "end_codepoint": 115,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-wu-gui-complete:source_review1-135",
+      "kind": "source_review",
+      "person_id": "6v3_aad_yz2",
+      "source_quote": "規妻深痛夫、子，翌日又亡",
+      "reading": "妻名無載，夫、子均指此段吳家父子。",
+      "note": "妻名無載，夫、子均指此段吳家父子。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 135,
+      "end_codepoint": 147,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-wu-gui-complete:source_review1-148",
+      "kind": "source_review",
+      "person_id": "wec_66y_sxi",
+      "source_quote": "時人謂張纘一杯酒殺吳氏三人，其輕傲皆此類也",
+      "reading": "一杯酒殺屬時人評論，原敘述未載直接殺害動作。作者以此評纘之輕傲。",
+      "note": "一杯酒殺屬時人評論，原敘述未載直接殺害動作。作者以此評纘之輕傲。",
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "start_codepoint": 148,
+      "end_codepoint": 169,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "吳規姓名、吳興籍及綸客同見各版。翁孺關係由其子及見父定位。妻缺姓名與年齡。",
+    "連錄沖犯後的三次死亡及時人評語。異文按南史三見證並列；對讀梁書張纘赴湘與治湘間，梁書在此未傳吳規故事。"
+  ],
+  "volume_scope": {
+    "revision": 1524795,
+    "raw_path": "sources/nanshi/nanshi056-ws1524795.wikitext",
+    "sha256": "0f302479b50b7cf4f8e9e5a85563975282792a922b72259ddbcd6f3169fa3a54",
+    "previous_review": "source-evidence/nanshi056-zhang-zuan/volume-reading.json",
+    "scope_decision": "張纘赴湘段以初字轉入吳規，見吳規隨王、南浦言辭及三人相繼亡的故事，收至作者評語。",
+    "inspected_sections": [
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 17,
+        "end_codepoint": 187
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "ell_ac9_0yi",
+      "related_person_id": "6v3_aad_yz2",
+      "relationship": "father",
+      "source_term": "其子",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "quote": "規尋起還，其子翁孺見父不悅",
+      "start_codepoint": 86,
+      "end_codepoint": 99
+    },
+    {
+      "subject_person_id": "6v3_aad_yz2",
+      "related_person_id": null,
+      "relationship": "wife",
+      "source_term": "妻",
+      "reading": "段內只載規妻，姓名無載。",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+      "quote": "規妻深痛夫、子，翌日又亡",
+      "start_codepoint": 135,
+      "end_codepoint": 147
+    }
+  ],
+  "quotation_readings": [
+    {
+      "title": "南浦席上張纘語",
+      "speaker": "張纘",
+      "recipient": "吳規",
+      "fragments": [
+        {
+          "received_line": 35,
+          "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+          "quote": "吳規，此酒慶汝得陪今宴。",
+          "start_codepoint": 73,
+          "end_codepoint": 85
+        }
+      ]
+    },
+    {
+      "title": "時人論吳氏三死",
+      "speaker": "時人",
+      "subject": "張纘",
+      "fragments": [
+        {
+          "received_line": 35,
+          "paragraph_id": "c-nanshi-056-wu-gui-complete:p001",
+          "quote": "時人謂張纘一杯酒殺吳氏三人",
+          "start_codepoint": 148,
+          "end_codepoint": 161
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "吳規籍貫與事綸。",
+      "quote": "初呉興呉規頗有才學邵陵王綸引為賔客",
+      "start_codepoint": 741,
+      "end_codepoint": 758
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "場地。",
+      "quote": "路經郢服綸餞之南浦",
+      "start_codepoint": 779,
+      "end_codepoint": 788
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "張纘發語。",
+      "quote": "呉規此酒慶汝得陪今宴",
+      "start_codepoint": 801,
+      "end_codepoint": 811
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "翁孺關係。",
+      "quote": "其子翁孺見父不悦",
+      "start_codepoint": 815,
+      "end_codepoint": 823
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "妻姓名未見。",
+      "quote": "規妻深痛夫子翌日又亡",
+      "start_codepoint": 852,
+      "end_codepoint": 862
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 13,
+      "reading": "時人評語，四庫盃。",
+      "quote": "時人謂張纘一盃酒殺呉氏三人",
+      "start_codepoint": 862,
+      "end_codepoint": 875
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 32,
+      "reading": "大同九年，旋改湘州。",
+      "quote": "九年，遷宣惠將軍、丹陽尹，未拜",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 32,
+      "reading": "梁書接賦全文，賦後接在州政事。",
+      "quote": "述職經途，乃作《南征賦》",
+      "start_codepoint": 41,
+      "end_codepoint": 53
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 56,
+      "reading": "本傳對應赴湘與在湘兩節的後界。",
+      "quote": "纘至州，停遣十郡慰勞",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      8
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

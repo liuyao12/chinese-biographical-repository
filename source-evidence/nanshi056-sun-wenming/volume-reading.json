@@ -1,0 +1,349 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "title": "《南史》卷五十六四庫本",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754413"
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/liang011-ws1544245.wikitext",
+      "title": "《梁書》卷十一張弘策",
+      "revision": 1544245,
+      "sha256": "33e45afbee4703eaca2e0a42117a00307fe7c3d48525d9ebb8aab7a8a3300f70",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1544245"
+    },
+    {
+      "path": "source-evidence/liang021-wangzhi/external/liangshu002-ws2401748.wikitext",
+      "title": "《梁書》武帝紀下",
+      "revision": 2401748,
+      "sha256": "7cfc6c0f26c1fa931664acd1f5519749ebb6ec6f11149df8b726f260174ebee2",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2401748"
+    },
+    {
+      "path": "source-evidence/nanqi045-roll/external/tt145-ws803185.wikitext",
+      "title": "《資治通鑑》卷一百四十五",
+      "revision": 803185,
+      "sha256": "c37c923ca2c24313d4830d9519f034e301ee4eb4c942cfb8567367a6c022fc6f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803185"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 4,
+      "half": "左",
+      "received_line": 15,
+      "quote": "文明又嘗夢乘馬至雲龍門",
+      "reading": "孫文明名、赦、夢、作亂及神獸門。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=4",
+      "crop_box": [
+        64,
+        242,
+        235,
+        1105
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "84efa7ca8f833a0d658efc8fdcb5376a05db898081815a36459b3d3f94bbfee9",
+      "crop_sha256": "d55a0aa49382b1b3a4a179ca51d96b859f66fef56d7b8c24d98a352e8d2c49bf",
+      "local_crop_filename": "pdf-4-wenming-dream-and-uprising.jpg"
+    },
+    {
+      "pdf_page": 5,
+      "half": "右",
+      "received_line": 15,
+      "quote": "官軍捕文明斬於東市",
+      "reading": "僧珍邀擊、帝言、五鼓、散去與斬文明。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=5",
+      "crop_box": [
+        955,
+        244,
+        1197,
+        1109
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "e5754b4598189036c5ce3487313505425f3f0bd82942ce42d0e6d9c25466d2a9",
+      "crop_sha256": "0e71603c6ff419846b77860ebe5a85a6f04f081d255399721c0b34909c9c9337",
+      "local_crop_filename": "pdf-5-wenming-dispersal-and-execution.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孫文明",
+      "raw_spans": [
+        {
+          "first_line": 15,
+          "last_line": 15,
+          "start_codepoint": 0,
+          "end_codepoint": 76,
+          "opening": "時東昏餘党孫文明等初逢赦",
+          "closing": "獸門、總章觀，入衛尉府，"
+        },
+        {
+          "first_line": 15,
+          "last_line": 15,
+          "start_codepoint": 90,
+          "end_codepoint": 182,
+          "opening": "賊又進燒尚書省及閣道雲龍",
+          "closing": "於東市，張氏親屬臠食之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-056-sun-wenming-complete:p001",
+        "c-nanshi-056-sun-wenming-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "e8l_zhx_u7l",
+      "reading": "《南史》獨詳東市處斬與死後張氏親屬事；通鑑同夜日次只概記討捕悉誅。追捕次序依原文，不另定處刑時刻。",
+      "received_line": 15,
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p002",
+      "quote": "官軍捕文明斬於東市，張氏親屬臠食之",
+      "start_codepoint": 74,
+      "end_codepoint": 91
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "e8l_zhx_u7l",
+      "source_quote": "時東昏餘党孫文明等初逢赦令，多未自安",
+      "reading": "東昏為蕭寶卷，通鑑稱嬖臣，梁書十一只稱餘黨而未具孫名。",
+      "note": "東昏為蕭寶卷，通鑑稱嬖臣，梁書十一只稱餘黨而未具孫名。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:source_review1-19",
+      "kind": "source_review",
+      "person_id": "e8l_zhx_u7l",
+      "source_quote": "文明又嘗夢乘馬至雲龍門，心惑其夢，遂作亂",
+      "reading": "《南史》以夢解孫文明起事動機，屬其敘事。",
+      "note": "《南史》以夢解孫文明起事動機，屬其敘事。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:textual_variant1-60",
+      "kind": "textual_variant",
+      "person_id": "e8l_zhx_u7l",
+      "source_quote": "至夜燒神獸門、總章觀",
+      "reading": "南史通行、四庫與殿本作獸，梁書紀傳及通鑑作虎。通鑑繫天監元年（502）五月乙亥夜。",
+      "note": "南史通行、四庫與殿本作獸，梁書紀傳及通鑑作虎。通鑑繫天監元年（502）五月乙亥夜。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 70,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:textual_variant2-14",
+      "kind": "textual_variant",
+      "person_id": "pg6_38p_8ec",
+      "source_quote": "前軍司馬呂僧珍直殿省，帥羽林兵邀擊不能卻",
+      "reading": "通鑑同不能卻，梁書本傳作以宿衛兵拒破之。今按各書保全。",
+      "note": "通鑑同不能卻，梁書本傳作以宿衛兵拒破之。今按各書保全。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p002",
+      "start_codepoint": 14,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:source_review2-48",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "賊夜來是眾少，曉則走矣。",
+      "reading": "梁武帝蕭衍所語，收引後緊接命打五鼓。",
+      "note": "梁武帝蕭衍所語，收引後緊接命打五鼓。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p002",
+      "start_codepoint": 48,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-sun-wenming-complete:chronology2-74",
+      "kind": "chronology",
+      "person_id": "e8l_zhx_u7l",
+      "source_quote": "官軍捕文明斬於東市，張氏親屬臠食之",
+      "reading": "《南史》獨詳東市處斬與死後張氏親屬事；通鑑同夜日次只概記討捕悉誅。追捕次序依原文，不另定處刑時刻。",
+      "note": "《南史》獨詳東市處斬與死後張氏親屬事；通鑑同夜日次只概記討捕悉誅。追捕次序依原文，不另定處刑時刻。",
+      "paragraph_id": "c-nanshi-056-sun-wenming-complete:p002",
+      "start_codepoint": 74,
+      "end_codepoint": 91,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "記錄孫文明為東昏舊人。本文沒有字、籍貫、親屬或年齒。",
+    "覆核附於張弘策傳的起事與敗亡敘事；上、僧珍依同段承接，張氏親屬沒有個人姓名。"
+  ],
+  "volume_scope": {
+    "revision": 1524795,
+    "raw_path": "sources/nanshi/nanshi056-ws1524795.wikitext",
+    "sha256": "0f302479b50b7cf4f8e9e5a85563975282792a922b72259ddbcd6f3169fa3a54",
+    "previous_review": "source-evidence/nanshi056-zhang-hongce/volume-reading.json",
+    "scope_decision": "原行前後兩截連作一人附敘。弘策受害及帝哀留在主傳，以同一行起訖驗證不重讀。",
+    "inspected_sections": [
+      {
+        "first_line": 15,
+        "last_line": 15,
+        "start_codepoint": 0,
+        "end_codepoint": 76
+      },
+      {
+        "first_line": 15,
+        "last_line": 15,
+        "start_codepoint": 90,
+        "end_codepoint": 182
+      }
+    ]
+  },
+  "quotation_readings": [
+    {
+      "title": "宮省火起時帝語",
+      "speaker": "蕭衍",
+      "recipient": "呂僧珍",
+      "fragments": [
+        {
+          "received_line": 15,
+          "paragraph_id": "c-nanshi-056-sun-wenming-complete:p002",
+          "quote": "賊夜來是眾少，曉則走矣。",
+          "start_codepoint": 48,
+          "end_codepoint": 60
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 12,
+      "reading": "同載夢與起事。",
+      "quote": "文明又嘗夢乘馬至雲龍門心惑其夢遂作亂",
+      "start_codepoint": 1210,
+      "end_codepoint": 1228
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 12,
+      "reading": "南史四庫獸。",
+      "quote": "神獸門總章觀",
+      "start_codepoint": 1247,
+      "end_codepoint": 1253
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/liang011-ws1544245.wikitext",
+      "revision": 1544245,
+      "sha256": "33e45afbee4703eaca2e0a42117a00307fe7c3d48525d9ebb8aab7a8a3300f70",
+      "line": 20,
+      "reading": "未具孫文明姓名。",
+      "quote": "時東昏餘黨初逢赦令，多未自安",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/liang011-ws1544245.wikitext",
+      "revision": 1544245,
+      "sha256": "33e45afbee4703eaca2e0a42117a00307fe7c3d48525d9ebb8aab7a8a3300f70",
+      "line": 20,
+      "reading": "梁書虎。",
+      "quote": "作亂，燒神虎門、總章觀",
+      "start_codepoint": 32,
+      "end_codepoint": 43
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/liang011-ws1544245.wikitext",
+      "revision": 1544245,
+      "sha256": "33e45afbee4703eaca2e0a42117a00307fe7c3d48525d9ebb8aab7a8a3300f70",
+      "line": 20,
+      "reading": "僧珍以宿衛兵破亂，與南史此處不能卻不同。",
+      "quote": "以宿衛兵拒破之",
+      "start_codepoint": 55,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/liang021-wangzhi/external/liangshu002-ws2401748.wikitext",
+      "revision": 2401748,
+      "sha256": "7cfc6c0f26c1fa931664acd1f5519749ebb6ec6f11149df8b726f260174ebee2",
+      "line": 49,
+      "reading": "天監元年。",
+      "quote": "五月乙亥夜，盜入南、北掖，燒神虎門、總章觀",
+      "start_codepoint": 2,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanqi045-roll/external/tt145-ws803185.wikitext",
+      "revision": 803185,
+      "sha256": "c37c923ca2c24313d4830d9519f034e301ee4eb4c942cfb8567367a6c022fc6f",
+      "line": 83,
+      "reading": "有孫文明姓名及所事。",
+      "quote": "齊東昏侯嬖臣孫文明等，雖經赦令，猶不自安",
+      "start_codepoint": 0,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanqi045-roll/external/tt145-ws803185.wikitext",
+      "revision": 803185,
+      "sha256": "c37c923ca2c24313d4830d9519f034e301ee4eb4c942cfb8567367a6c022fc6f",
+      "line": 83,
+      "reading": "天監元年五月乙亥夜。",
+      "quote": "五月，乙亥夜",
+      "start_codepoint": 21,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanqi045-roll/external/tt145-ws803185.wikitext",
+      "revision": 803185,
+      "sha256": "c37c923ca2c24313d4830d9519f034e301ee4eb4c942cfb8567367a6c022fc6f",
+      "line": 83,
+      "reading": "與南史同。",
+      "quote": "以宿衛兵拒之，不能卻",
+      "start_codepoint": 87,
+      "end_codepoint": 97
+    },
+    {
+      "path": "source-evidence/nanqi045-roll/external/tt145-ws803185.wikitext",
+      "revision": 803185,
+      "sha256": "c37c923ca2c24313d4830d9519f034e301ee4eb4c942cfb8567367a6c022fc6f",
+      "line": 83,
+      "reading": "通鑑補兩將赴救，誅討概語。",
+      "quote": "領軍將軍王茂、驍騎將軍張惠紹聞難，引兵赴救，盜乃散走；討捕，悉誅之。",
+      "start_codepoint": 128,
+      "end_codepoint": 162
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      4,
+      5
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

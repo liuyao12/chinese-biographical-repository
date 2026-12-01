@@ -1,0 +1,341 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "title": "《南史》卷五十七四庫本",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613806"
+    },
+    {
+      "path": "source-evidence/jin082-roll/ws1777407.wikitext",
+      "title": "《晉書》卷八十二孫盛、孫放傳",
+      "revision": 1777407,
+      "sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1777407"
+    },
+    {
+      "path": "source-evidence/nanshi057-sun-boyi-kang/external/chuxue002-ws366298.wikitext",
+      "title": "《初學記》卷二引《宋齊語》",
+      "revision": 366298,
+      "sha256": "242f1bf2872421e03fa780fca2ee6ff31b4603548399c9c7b21d0d2b23542693",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=366298"
+    },
+    {
+      "path": "source-evidence/nanshi057-sun-boyi-kang/external/chuxue002-siku-ws768434.wikitext",
+      "title": "《初學記》卷二四庫本引《宋齊語》",
+      "revision": 768434,
+      "sha256": "28e60232533fee1ff0e8d1ef85c7918e89e025e94fd3ac618dfed277706e08a0",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=768434"
+    },
+    {
+      "path": "source-evidence/liang021-wangjiansihui/ws1504742.wikitext",
+      "title": "《文選》卷三十八任昉〈為蕭揚州薦士表〉注引《孫氏世錄》",
+      "revision": 1504742,
+      "sha256": "98c7a81de1bedb67c73de96d32b92655e536d8545af4540efbc61ec3cb36249b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1504742"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 40,
+      "half": "右",
+      "received_line": 122,
+      "quote": "父康，起部郎，貧常映雪讀書",
+      "reading": "首欄起孫伯翳，中接父康，第三欄末接范縝。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=40",
+      "crop_box": [
+        1000,
+        240,
+        1234,
+        1111
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "a2bc7f087db051200544b48ebe9a347dad5414707e71425660628679bc6a1919",
+      "crop_sha256": "4c2d614994d5f48e3c1d4fd322fb4c704601384b3e2df976122bfbe819bc7463",
+      "local_crop_filename": "pdf-40-sun-boyi-ancestry-and-sun-kang.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孫伯翳",
+      "raw_spans": [
+        {
+          "first_line": 122,
+          "last_line": 122,
+          "start_codepoint": 0,
+          "end_codepoint": 32,
+          "opening": "孫伯翳，太原人，晉秘書監",
+          "closing": "，晉國子博士、長沙太守。"
+        },
+        {
+          "first_line": 122,
+          "last_line": 122,
+          "start_codepoint": 54,
+          "end_codepoint": 67,
+          "opening": "伯翳位終驃騎鄱陽王參軍事",
+          "closing": "翳位終驃騎鄱陽王參軍事。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-sun-boyi-complete:p001",
+        "c-nanshi-057-sun-boyi-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孫康",
+      "raw_spans": [
+        {
+          "first_line": 122,
+          "last_line": 122,
+          "start_codepoint": 32,
+          "end_codepoint": 54,
+          "opening": "父康，起部郎，貧常映雪讀",
+          "closing": "雪讀書，清介，交遊不雜。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-sun-kang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-057-sun-boyi-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "f3v_htb_pi7",
+      "source_quote": "孫伯翳，太原人，晉秘書監盛之玄孫。",
+      "reading": "與范雲所諮太原孫伯翳同人。晉書孫盛本傳具秘書監，玄孫關係從南史。",
+      "note": "與范雲所諮太原孫伯翳同人。晉書孫盛本傳具秘書監，玄孫關係從南史。",
+      "paragraph_id": "c-nanshi-057-sun-boyi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-sun-boyi-complete:textual_variant1-17",
+      "kind": "textual_variant",
+      "person_id": "elp_337_oqi",
+      "source_quote": "曾祖放，晉國子博士、長沙太守。",
+      "reading": "曾祖孫放，晉書記事在孫盛諸子並作終於長沙相，南史長沙太守。中間祖名無文。",
+      "note": "曾祖孫放，晉書記事在孫盛諸子並作終於長沙相，南史長沙太守。中間祖名無文。",
+      "paragraph_id": "c-nanshi-057-sun-boyi-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-sun-kang-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "9cy_zvk_q0d",
+      "source_quote": "父康，起部郎，貧常映雪讀書，清介，交遊不雜。",
+      "reading": "康是孫伯翳父。文選注引孫氏世錄與初學記引宋齊語俱指孫康映雪；所見通行初學記清淡，四庫初學記與文選注清介。",
+      "note": "康是孫伯翳父。文選注引孫氏世錄與初學記引宋齊語俱指孫康映雪；所見通行初學記清淡，四庫初學記與文選注清介。",
+      "paragraph_id": "c-nanshi-057-sun-kang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-sun-boyi-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "f3v_htb_pi7",
+      "source_quote": "伯翳位終驃騎鄱陽王參軍事。",
+      "reading": "終官原稱，王名、授任和卒年本段未明。",
+      "note": "終官原稱，王名、授任和卒年本段未明。",
+      "paragraph_id": "c-nanshi-057-sun-boyi-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "孫伯翳在范雲傳為對話者，獨立敘述另在末一原行。兩傳以孫康父子關係原文交界。",
+    "放之名與孫盛父子另見晉書。伯翳之父康已見，放與康間的祖名無文。映雪的異文按所引書標明，未從成語補官年。"
+  ],
+  "volume_scope": {
+    "revision": 1484916,
+    "raw_path": "sources/nanshi/nanshi057-ws1484916.wikitext",
+    "sha256": "74d78dc0225319da0b2e2a19ee9f0151c3af1cef6a947b1bb3f07ad120c66af9",
+    "previous_review": "source-evidence/nanshi057-fan-yun/volume-reading.json",
+    "scope_decision": "孫伯翳一原行單獨所記里、世系、終官。中父康一段具官與獨立映雪行實，另取起訖。",
+    "inspected_sections": [
+      {
+        "first_line": 122,
+        "last_line": 122,
+        "start_codepoint": 0,
+        "end_codepoint": 32
+      },
+      {
+        "first_line": 122,
+        "last_line": 122,
+        "start_codepoint": 32,
+        "end_codepoint": 54
+      },
+      {
+        "first_line": 122,
+        "last_line": 122,
+        "start_codepoint": 54,
+        "end_codepoint": 67
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "f3v_htb_pi7",
+      "related_person_id": "e74_385_649",
+      "relationship": "great_great_grandfather",
+      "source_term": "玄孫",
+      "received_line": 122,
+      "paragraph_id": "c-nanshi-057-sun-boyi-complete:p001",
+      "quote": "晉秘書監盛之玄孫",
+      "start_codepoint": 8,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "f3v_htb_pi7",
+      "related_person_id": "elp_337_oqi",
+      "relationship": "great_grandfather",
+      "source_term": "曾祖",
+      "received_line": 122,
+      "paragraph_id": "c-nanshi-057-sun-boyi-complete:p001",
+      "quote": "曾祖放",
+      "start_codepoint": 17,
+      "end_codepoint": 20
+    },
+    {
+      "subject_person_id": "f3v_htb_pi7",
+      "related_person_id": "9cy_zvk_q0d",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 122,
+      "paragraph_id": "c-nanshi-057-sun-kang-complete:p001",
+      "quote": "父康",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 13,
+      "reading": "前段人名。",
+      "quote": "先以車迎太原孫伯翳謀之",
+      "start_codepoint": 1416,
+      "end_codepoint": 1427
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 13,
+      "reading": "地、遠祖。",
+      "quote": "孫伯翳太原人晉祕書監盛之{{SKchar|2593}}孫",
+      "start_codepoint": 2256,
+      "end_codepoint": 2284
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 13,
+      "reading": "清介原文。",
+      "quote": "父康起部郎貧常映雪讀書清介",
+      "start_codepoint": 2296,
+      "end_codepoint": 2309
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 13,
+      "reading": "終官。",
+      "quote": "伯翳位終驃騎鄱陽王參軍事",
+      "start_codepoint": 2313,
+      "end_codepoint": 2325
+    },
+    {
+      "path": "source-evidence/jin082-roll/ws1777407.wikitext",
+      "revision": 1777407,
+      "sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+      "line": 89,
+      "reading": "孫盛。",
+      "quote": "累遷秘書監，加給事中",
+      "start_codepoint": 364,
+      "end_codepoint": 374
+    },
+    {
+      "path": "source-evidence/jin082-roll/ws1777407.wikitext",
+      "revision": 1777407,
+      "sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+      "line": 91,
+      "reading": "父子。",
+      "quote": "子潛、放。",
+      "start_codepoint": 226,
+      "end_codepoint": 231
+    },
+    {
+      "path": "source-evidence/jin082-roll/ws1777407.wikitext",
+      "revision": 1777407,
+      "sha256": "db06eccd64a3926250129fac847f560364e59e54aebd527fa30d634b0321720f",
+      "line": 96,
+      "reading": "孫放長沙相。",
+      "quote": "終於長沙相。",
+      "start_codepoint": 206,
+      "end_codepoint": 212
+    },
+    {
+      "path": "source-evidence/nanshi057-sun-boyi-kang/external/chuxue002-ws366298.wikitext",
+      "revision": 366298,
+      "sha256": "242f1bf2872421e03fa780fca2ee6ff31b4603548399c9c7b21d0d2b23542693",
+      "line": 25,
+      "reading": "清淡。",
+      "quote": "《宋齊語》曰：孫康家貧，常映雪讀書，清淡交遊不雜。",
+      "start_codepoint": 1040,
+      "end_codepoint": 1065
+    },
+    {
+      "path": "source-evidence/nanshi057-sun-boyi-kang/external/chuxue002-siku-ws768434.wikitext",
+      "revision": 768434,
+      "sha256": "28e60232533fee1ff0e8d1ef85c7918e89e025e94fd3ac618dfed277706e08a0",
+      "line": 12,
+      "reading": "清介。",
+      "quote": "宋齊語曰孫康家貧常映雪讀書清介交逰不雜",
+      "start_codepoint": 341,
+      "end_codepoint": 360
+    },
+    {
+      "path": "source-evidence/liang021-wangjiansihui/ws1504742.wikitext",
+      "revision": 1504742,
+      "sha256": "98c7a81de1bedb67c73de96d32b92655e536d8545af4540efbc61ec3cb36249b",
+      "line": 213,
+      "reading": "世錄引文，清介。",
+      "quote": "孫氏世錄曰：孫康家貧，常映雪讀書，清介交遊不雜。",
+      "start_codepoint": 286,
+      "end_codepoint": 310
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      40
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

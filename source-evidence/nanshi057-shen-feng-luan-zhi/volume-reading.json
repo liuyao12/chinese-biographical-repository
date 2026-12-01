@@ -1,0 +1,615 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "title": "《南史》卷五十七四庫本",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613806"
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "title": "《宋書》卷一百沈約自序",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2083420"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 22,
+      "half": "右",
+      "received_line": 10,
+      "quote": "戎子酆字聖通",
+      "reading": "沈戎段末起子酆，跨左右葉。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=22",
+      "crop_box": [
+        680,
+        865,
+        747,
+        1108
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "a8767c205b1c935252104d382549e161804fe58f84b3f8653bd5188c7268944d",
+      "crop_sha256": "9b88ef0e849e40218d8a492c61b02f5e3a35b759d12fc535184c60f047149880",
+      "local_crop_filename": "pdf-22-feng-at-the-leaf-turn.jpg"
+    },
+    {
+      "pdf_page": 22,
+      "half": "左",
+      "received_line": 10,
+      "quote": "第二子仲高，安平相",
+      "reading": "酆零陵及瑞，仲高安平與景河間。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=22",
+      "crop_box": [
+        456,
+        243,
+        626,
+        1107
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "a8767c205b1c935252104d382549e161804fe58f84b3f8653bd5188c7268944d",
+      "crop_sha256": "bc5426650afeaf3a94fc92c15bf1c5474b821590e91cc1dafed5dca337e63660",
+      "local_crop_filename": "pdf-22-feng-and-hu-jing-branches.jpg"
+    },
+    {
+      "pdf_page": 22,
+      "half": "左",
+      "received_line": 10,
+      "quote": "仲高子鸞字建光",
+      "reading": "鸞、舅陸稠、婚、沈直及下接兩兒。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=22",
+      "crop_box": [
+        234,
+        240,
+        510,
+        1107
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "a8767c205b1c935252104d382549e161804fe58f84b3f8653bd5188c7268944d",
+      "crop_sha256": "bf8f92641b3a65a692e74cbfdef6f36854ef3c67828cf19fd73dd8fde7882cb8",
+      "local_crop_filename": "pdf-22-shen-luan-marriage-and-shen-zhi.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "沈酆",
+      "raw_spans": [
+        {
+          "first_line": 10,
+          "last_line": 10,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "戎子酆字聖通，位零陵太守",
+          "closing": "陵太守，致黃龍芝草之瑞。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-shen-feng-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "沈鸞",
+      "raw_spans": [
+        {
+          "first_line": 10,
+          "last_line": 10,
+          "start_codepoint": 53,
+          "end_codepoint": 113,
+          "opening": "仲高子鸞字建光，少有高名",
+          "closing": "漢朝，復以女妻鸞，早卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-shen-luan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "沈直",
+      "raw_spans": [
+        {
+          "first_line": 10,
+          "last_line": 10,
+          "start_codepoint": 113,
+          "end_codepoint": 131,
+          "opening": "又直字伯平，州舉茂才，亦",
+          "closing": "州舉茂才，亦有清名，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-shen-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "thc_3mp_qdg",
+      "reading": "以陸稠之女妻鸞。南史以早卒接此句，宋書自序明載鸞年二十三早卒；陸女卒年無文。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "quote": "復以女妻鸞，早卒。",
+      "start_codepoint": 51,
+      "end_codepoint": 60
+    },
+    {
+      "person_id": "y9n_xde_6ut",
+      "reading": "宋書自序載年二十八。南史只卒，未列年號。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-zhi-complete:p001",
+      "quote": "州舉茂才，亦有清名，卒。",
+      "start_codepoint": 6,
+      "end_codepoint": 18
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-057-branch-hu-and-jing:source_review1-0",
+      "kind": "source_review",
+      "person_id": "i4k_6d9_xay",
+      "source_quote": "第二子仲高，安平相",
+      "reading": "沈戎第二子，南史留字仲高；宋書自序有名滸。殿及四庫也只作仲高。",
+      "note": "沈戎第二子，南史留字仲高；宋書自序有名滸。殿及四庫也只作仲高。",
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-branch-hu-and-jing:source_review1-10",
+      "kind": "source_review",
+      "person_id": "ngp_89a_ypi",
+      "source_quote": "少子景河間相，演之、慶之、曇慶、懷文其後也",
+      "reading": "沈景為沈戎少子，河間相。四人是此支後裔，缺中間代次。另在各自列傳定位。",
+      "note": "沈景為沈戎少子，河間相。四人是此支後裔，缺中間代次。另在各自列傳定位。",
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-feng-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "qca_krq_r9j",
+      "source_quote": "戎子酆字聖通，位零陵太守",
+      "reading": "沈戎之子沈酆。四庫酆形作鄷，宋書自序同名、字、官。",
+      "note": "沈戎之子沈酆。四庫酆形作鄷，宋書自序同名、字、官。",
+      "paragraph_id": "c-nanshi-057-shen-feng-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-feng-complete:source_review1-13",
+      "kind": "source_review",
+      "person_id": "qca_krq_r9j",
+      "source_quote": "致黃龍芝草之瑞。",
+      "reading": "早期自序寫黃龍、芝草之瑞，邑政年代不載。",
+      "note": "早期自序寫黃龍、芝草之瑞，邑政年代不載。",
+      "paragraph_id": "c-nanshi-057-shen-feng-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-luan-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "thc_3mp_qdg",
+      "source_quote": "仲高子鸞字建光，少有高名",
+      "reading": "字建光。父仲高即宋書自序所載滸，另見上下兩段。",
+      "note": "字建光。父仲高即宋書自序所載滸，另見上下兩段。",
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-luan-complete:source_review1-13",
+      "kind": "source_review",
+      "person_id": "thc_3mp_qdg",
+      "source_quote": "州舉茂才，公府辟州別駕從事史",
+      "reading": "本傳記舉與辟，宋書同。",
+      "note": "本傳記舉與辟，宋書同。",
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-luan-complete:source_review1-28",
+      "kind": "source_review",
+      "person_id": "3d2_s5a_a5n",
+      "source_quote": "時廣陵太守陸稠，鸞之舅也",
+      "reading": "舅名陸稠。其姊妹即鸞母，姓名未具。",
+      "note": "舅名陸稠。其姊妹即鸞母，姓名未具。",
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "start_codepoint": 28,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-luan-complete:chronology1-51",
+      "kind": "chronology",
+      "person_id": "thc_3mp_qdg",
+      "source_quote": "復以女妻鸞，早卒。",
+      "reading": "以陸稠之女妻鸞。南史以早卒接此句，宋書自序明載鸞年二十三早卒；陸女卒年無文。",
+      "note": "以陸稠之女妻鸞。南史以早卒接此句，宋書自序明載鸞年二十三早卒；陸女卒年無文。",
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "start_codepoint": 51,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-zhi-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "y9n_xde_6ut",
+      "source_quote": "又直字伯平，州舉茂才，亦有清名",
+      "reading": "沈鸞子直，南史此句作又，宋書自序明稱子直。下句續直子瑜、儀。",
+      "note": "沈鸞子直，南史此句作又，宋書自序明稱子直。下句續直子瑜、儀。",
+      "paragraph_id": "c-nanshi-057-shen-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-057-shen-zhi-complete:chronology1-6",
+      "kind": "chronology",
+      "person_id": "y9n_xde_6ut",
+      "source_quote": "州舉茂才，亦有清名，卒。",
+      "reading": "宋書自序載年二十八。南史只卒，未列年號。",
+      "note": "宋書自序載年二十八。南史只卒，未列年號。",
+      "paragraph_id": "c-nanshi-057-shen-zhi-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "酆、鸞、直原事同一行分讀，滸、景及遠裔之簡錄保為支系背景。",
+    "沈氏支系保留名字、稱謂及明示關係。陸稠女與沈鸞之母的姓名均未載。"
+  ],
+  "context_sections": [
+    {
+      "title": "沈滸與沈景支系",
+      "chapter_path": "corpus/nanshi/057-branch-hu-and-jing.json",
+      "raw_path": "sources/nanshi/nanshi057-ws1484916.wikitext",
+      "raw_spans": [
+        {
+          "first_line": 10,
+          "last_line": 10,
+          "start_codepoint": 21,
+          "end_codepoint": 53,
+          "opening": "第二子仲高，安平相，少子",
+          "closing": "慶之、曇慶、懷文其後也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-057-branch-hu-and-jing:p001"
+      ],
+      "reason": "承戎第二子及少子，分支名號及劉宋四人未具中間世系。"
+    }
+  ],
+  "volume_scope": {
+    "revision": 1484916,
+    "raw_path": "sources/nanshi/nanshi057-ws1484916.wikitext",
+    "sha256": "74d78dc0225319da0b2e2a19ee9f0151c3af1cef6a947b1bb3f07ad120c66af9",
+    "previous_review": "source-evidence/nanshi057-shen-rong/volume-reading.json",
+    "scope_decision": "同一原行分酆、鸞、直各自事。戎第二子滸與少子景，以及景以下四位遠裔，只作短錄背景。下一段子瑜、儀另起。",
+    "inspected_sections": [
+      {
+        "first_line": 10,
+        "last_line": 10,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      },
+      {
+        "first_line": 10,
+        "last_line": 10,
+        "start_codepoint": 21,
+        "end_codepoint": 53
+      },
+      {
+        "first_line": 10,
+        "last_line": 10,
+        "start_codepoint": 53,
+        "end_codepoint": 113
+      },
+      {
+        "first_line": 10,
+        "last_line": 10,
+        "start_codepoint": 113,
+        "end_codepoint": 131
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "qca_krq_r9j",
+      "related_person_id": "z71_n2l_dsp",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-feng-complete:p001",
+      "quote": "戎子酆字聖通",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "subject_person_id": "i4k_6d9_xay",
+      "related_person_id": "z71_n2l_dsp",
+      "relationship": "father",
+      "source_term": "第二子",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "第二子仲高，安平相",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    },
+    {
+      "subject_person_id": "ngp_89a_ypi",
+      "related_person_id": "z71_n2l_dsp",
+      "relationship": "father",
+      "source_term": "少子",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "少子景河間相",
+      "start_codepoint": 10,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "bc8_80d_613",
+      "related_person_id": "ngp_89a_ypi",
+      "relationship": "ancestor",
+      "source_term": "其後",
+      "reading": "共同承沈景，傳無逐代父系。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "演之、慶之、曇慶、懷文其後也",
+      "start_codepoint": 17,
+      "end_codepoint": 31
+    },
+    {
+      "subject_person_id": "408_ce3_5d8",
+      "related_person_id": "ngp_89a_ypi",
+      "relationship": "ancestor",
+      "source_term": "其後",
+      "reading": "共同承沈景，傳無逐代父系。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "演之、慶之、曇慶、懷文其後也",
+      "start_codepoint": 17,
+      "end_codepoint": 31
+    },
+    {
+      "subject_person_id": "mr2_8h9_bgl",
+      "related_person_id": "ngp_89a_ypi",
+      "relationship": "ancestor",
+      "source_term": "其後",
+      "reading": "共同承沈景，傳無逐代父系。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "演之、慶之、曇慶、懷文其後也",
+      "start_codepoint": 17,
+      "end_codepoint": 31
+    },
+    {
+      "subject_person_id": "njd_hwp_506",
+      "related_person_id": "ngp_89a_ypi",
+      "relationship": "ancestor",
+      "source_term": "其後",
+      "reading": "共同承沈景，傳無逐代父系。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-branch-hu-and-jing:p001",
+      "quote": "演之、慶之、曇慶、懷文其後也",
+      "start_codepoint": 17,
+      "end_codepoint": 31
+    },
+    {
+      "subject_person_id": "thc_3mp_qdg",
+      "related_person_id": "i4k_6d9_xay",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "quote": "仲高子鸞字建光",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "subject_person_id": "thc_3mp_qdg",
+      "related_person_id": "3d2_s5a_a5n",
+      "relationship": "maternal_uncle",
+      "source_term": "舅",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "quote": "陸稠，鸞之舅也",
+      "start_codepoint": 33,
+      "end_codepoint": 40
+    },
+    {
+      "subject_person_id": "thc_3mp_qdg",
+      "related_person_id": null,
+      "relationship": "wife",
+      "source_term": "以女妻",
+      "reading": "陸稠女未具名。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-luan-complete:p001",
+      "quote": "復以女妻鸞",
+      "start_codepoint": 51,
+      "end_codepoint": 56
+    },
+    {
+      "subject_person_id": "y9n_xde_6ut",
+      "related_person_id": "thc_3mp_qdg",
+      "relationship": "father",
+      "source_term": "又",
+      "reading": "南史承上，宋書自序原作子直。",
+      "received_line": 10,
+      "paragraph_id": "c-nanshi-057-shen-zhi-complete:p001",
+      "quote": "又直字伯平",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "quotation_readings": [],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 11,
+      "reading": "酆通行字，四庫鄷；字、官同。",
+      "quote": "戎子鄷字聖通任零陵太守",
+      "start_codepoint": 389,
+      "end_codepoint": 400
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 11,
+      "reading": "仲高與景。",
+      "quote": "第二子仲髙安平相少子景河間相",
+      "start_codepoint": 407,
+      "end_codepoint": 421
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 11,
+      "reading": "四支後裔不具中間代。",
+      "quote": "演之慶之曇慶懐文其後也",
+      "start_codepoint": 421,
+      "end_codepoint": 432
+    },
+    {
+      "path": "source-evidence/nanshi057-shen-rong/external/siku-ws613806.wikitext",
+      "revision": 613806,
+      "sha256": "d2093fb18d3b0f1d99bbc754ba0ed2f191578e749176b3585647f7073b56c2c3",
+      "line": 11,
+      "reading": "同父子。",
+      "quote": "仲高子鸞字建光少有髙名",
+      "start_codepoint": 432,
+      "end_codepoint": 443
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 25,
+      "reading": "祖先分題具名滸。",
+      "quote": "十四世祖 滸",
+      "start_codepoint": 3,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "酆承戎。",
+      "quote": "{{ProperNoun|戎}}子{{ProperNoun|酆}}，字{{ProperNoun|聖通}}",
+      "start_codepoint": 2,
+      "end_codepoint": 54
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "滸名仲高字。",
+      "quote": "第二子{{ProperNoun|滸}}，字{{ProperNoun|仲高}}",
+      "start_codepoint": 84,
+      "end_codepoint": 122
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "景為少子。",
+      "quote": "少子{{ProperNoun|景}}，{{ProperNoun|河間}}相",
+      "start_codepoint": 142,
+      "end_codepoint": 179
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "滸子即鸞。",
+      "quote": "{{ProperNoun|滸}}子{{ProperNoun|鸞}}，字{{ProperNoun|建光}}",
+      "start_codepoint": 446,
+      "end_codepoint": 498
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "舅陸稠。",
+      "quote": "太守{{ProperNoun|陸稠}}，{{ProperNoun|鸞}}之舅也",
+      "start_codepoint": 541,
+      "end_codepoint": 580
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "婚及鸞卒年。",
+      "quote": "以女妻{{ProperNoun|鸞}}。年二十三，早卒。",
+      "start_codepoint": 612,
+      "end_codepoint": 640
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "直字伯平，子字定父子。",
+      "quote": "子{{ProperNoun|直}}，字{{ProperNoun|伯平}}",
+      "start_codepoint": 640,
+      "end_codepoint": 676
+    },
+    {
+      "path": "source-evidence/songshu063-yin-shen/external/song100-ws2083420.wikitext",
+      "revision": 2083420,
+      "sha256": "f766bac0c93454383e1669492f39b8677d7df0ba09d981b678f4400c3cae03e8",
+      "line": 27,
+      "reading": "直享年。",
+      "quote": "州舉茂才，亦有清名，年二十八卒",
+      "start_codepoint": 677,
+      "end_codepoint": 692
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      22
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

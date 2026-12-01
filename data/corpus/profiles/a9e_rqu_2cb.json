@@ -354,6 +354,41 @@
       "chapter_id": "c-liangshu-044-jing-consorts-mother",
       "source_id": "s-liangshu-044-jing-consorts-mother-ws2376749",
       "work_title": "梁書"
+    },
+    {
+      "number": 54,
+      "category": "",
+      "title": "南史卷五十四·梁元帝諸子總敘",
+      "paragraph_id": "c-nanshi-054-yuan-sons-overview:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武烈世子方等。王貴嬪生貞惠世子方諸、始安王方略。袁貴人生湣懷太子方矩。夏貴妃生敬皇帝。自餘不顯。",
+      "paragraph_ids": [
+        "c-nanshi-054-yuan-sons-overview:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-054-yuan-sons-overview:p001:m0043"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-054-yuan-sons-overview:p001:m0043": "c-nanshi-054-yuan-sons-overview:p001"
+      },
+      "mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0043",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0043",
+          "mention_ids": [
+            "c-nanshi-054-yuan-sons-overview:p001:m0043"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-054",
+      "chapter_id": "c-nanshi-054-yuan-sons-overview",
+      "source_id": "s-nanshi-054-yuan-sons-overview-ws2063857",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -440,6 +475,33 @@
           "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
         },
         "section_locator": "敬夏太后、敬王皇后"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-054-yuan-sons-overview",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-054",
+      "source_id": "s-nanshi-054-yuan-sons-overview-ws2063857",
+      "source": {
+        "title": "南史卷五十四·梁元帝諸子總敘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2063857",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2063857",
+        "revision_id": 2063857,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十四·梁元帝諸子總敘",
+        "text_scope": "partial_chapter",
+        "raw_path": "sources/nanshi/nanshi054-ws2063857.wikitext",
+        "raw_file_sha256": "7b7f56f3400ac8be18786d2473e138b9f6cb8728448633b7aeeeddf898bc0d5e",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi054-xiao-fangdeng/volume-reading.json"
+        ]
       }
     }
   ],
@@ -542,6 +604,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan054fangdeng-yuan-mother-梁敬帝",
+      "subject_person_id": "s14_u6j_1ek",
+      "object_person_id": "a9e_rqu_2cb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-054",
+          "chapter_id": "c-nanshi-054-yuan-sons-overview",
+          "source_id": "s-nanshi-054-yuan-sons-overview-ws2063857",
+          "paragraph_id": "c-nanshi-054-yuan-sons-overview:p001",
+          "quote": "元帝諸子。徐妃生武烈世子方等。王貴嬪生貞惠世子方諸、始安王方略。袁貴人生湣懷太子方矩。夏貴妃生敬皇帝。自餘不顯。",
+          "subject_person_mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0047",
+          "object_person_mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以卷首明文繫此子所生。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -551,6 +639,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-054-yuan-sons-overview:textual_variant1-43",
+      "kind": "textual_variant",
+      "person_id": "a9e_rqu_2cb",
+      "source_quote": "夏貴妃生敬皇帝",
+      "reading": "母子同見梁書世系，但梁書稱夏賢妃；敬皇帝為蕭方智。",
+      "note": "母子同見梁書世系，但梁書稱夏賢妃；敬皇帝為蕭方智。",
+      "paragraph_id": "c-nanshi-054-yuan-sons-overview:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 50,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-054-yuan-sons-overview",
+      "source_id": "s-nanshi-054-yuan-sons-overview-ws2063857"
+    }
+  ],
   "person_ids": [
     "a9e_rqu_2cb"
   ],
@@ -653,6 +757,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan054fangdeng-yuan-mother-梁敬帝",
+      "subject_person_id": "s14_u6j_1ek",
+      "object_person_id": "a9e_rqu_2cb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-054",
+          "chapter_id": "c-nanshi-054-yuan-sons-overview",
+          "source_id": "s-nanshi-054-yuan-sons-overview-ws2063857",
+          "paragraph_id": "c-nanshi-054-yuan-sons-overview:p001",
+          "quote": "元帝諸子。徐妃生武烈世子方等。王貴嬪生貞惠世子方諸、始安王方略。袁貴人生湣懷太子方矩。夏貴妃生敬皇帝。自餘不顯。",
+          "subject_person_mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0047",
+          "object_person_mention_id": "c-nanshi-054-yuan-sons-overview:p001:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以卷首明文繫此子所生。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],
