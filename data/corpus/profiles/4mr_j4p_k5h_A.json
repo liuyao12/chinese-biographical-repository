@@ -106,6 +106,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-074-yin-bu-ning-complete-2-60",
+      "title": "僕射",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "4mr_j4p_k5h_A",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-yin-bu-ning-complete-2-60:a",
+          "paragraph_id": "c-nanshi-074-yin-bu-ning-complete:p002",
+          "start": 60,
+          "end": 62,
+          "surface": "僕射",
+          "person_mention_id": "c-nanshi-074-yin-bu-ning-complete:p002:m0062",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-yin-bu-ning-complete",
+          "source_id": "s-nanshi-074-yin-bu-ning-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-yin-bu-ning-complete:p002",
+          "quote": "文帝時，兼尚書右丞，遷東宮通事舍人。及廢帝嗣立，宣帝為太傅、錄尚書輔政，甚為朝望所歸。不佞素以名節自立，又受委東宮，乃與僕射到仲舉、中書舍人劉師知、尚書左丞王暹等謀，矯詔出宣帝。眾人猶豫未敢先發，不佞乃馳詣相府，面宣詔旨，令相王還第。及事發，仲舉等皆伏誅，宣帝雅重不佞，特赦之，免其官而已。及即位，以為軍師始興王諮議參軍。後兼尚書左丞，加通直散騎常侍，卒官。不佞兄不疑、不占、不齊並早亡，事第二寡嫂張氏甚謹，所得祿奉，不入私室。長子梵童，位尚書金部郎。",
+          "person_mention_id": "c-nanshi-074-yin-bu-ning-complete:p002:m0062"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -825,6 +873,50 @@
       "chapter_id": "c-nanshi-069-yu-ji-complete",
       "source_id": "s-nanshi-069-yu-ji-complete-ws1748898",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·殷不佞",
+      "paragraph_id": "c-nanshi-074-yin-bu-ning-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "太傅、錄尚書輔政，甚為朝望所歸。不佞素以名節自立，又受委東宮，乃與僕射到仲舉、中書舍人劉師知、尚書左丞王暹等謀，矯詔出宣帝。眾人猶豫未敢先發，不佞乃馳詣相府，面宣詔旨，令相王還第。及事發，仲舉等皆伏誅，宣帝雅重不佞，特赦之，免其官而已。及即位，以為軍師始興王諮議參軍。後兼尚書",
+      "paragraph_ids": [
+        "c-nanshi-074-yin-bu-ning-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-yin-bu-ning-complete:p002:m0062",
+        "c-nanshi-074-yin-bu-ning-complete:p002:m0121"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-yin-bu-ning-complete:p002:m0062": "c-nanshi-074-yin-bu-ning-complete:p002",
+        "c-nanshi-074-yin-bu-ning-complete:p002:m0121": "c-nanshi-074-yin-bu-ning-complete:p002"
+      },
+      "mention_id": "c-nanshi-074-yin-bu-ning-complete:p002:m0062",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-yin-bu-ning-complete:p002:m0062",
+          "mention_ids": [
+            "c-nanshi-074-yin-bu-ning-complete:p002:m0062"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-074-yin-bu-ning-complete:p002:m0121",
+          "mention_ids": [
+            "c-nanshi-074-yin-bu-ning-complete:p002:m0121"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-yin-bu-ning-complete",
+      "source_id": "s-nanshi-074-yin-bu-ning-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -1306,6 +1398,33 @@
         "transcription_layout": "songshu064_markup",
         "collation_witnesses": [
           "source-evidence/nanshi069-yu-ji/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-074-yin-bu-ning-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-yin-bu-ning-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·殷不佞",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·殷不佞",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-yin-bu-ning/volume-reading.json"
         ]
       }
     }

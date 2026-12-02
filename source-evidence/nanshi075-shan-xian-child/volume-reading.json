@@ -1,0 +1,235 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五剡縣小兒",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五剡縣小兒",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 26,
+      "half": "左",
+      "received_line": 204,
+      "quote": "剡縣有小兒年八歲",
+      "reading": "建武二年另起，子母患病、問語與終句皆同葉，後卷接別題。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=26",
+      "crop_box": [
+        48,
+        224,
+        271,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "cd03c85ccd3c779496b8fc683fd7612bf4126dceb47cec7d52ecf367c95adca0",
+      "crop_sha256": "d2009dc1279cdabf3b36680eed7ab42caf9933cf6377e3df2517feab32f2ce28",
+      "local_crop_filename": "pdf-26-shan-xian-child-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "剡縣小兒",
+      "raw_spans": [
+        {
+          "first_line": 204,
+          "last_line": 204,
+          "start_codepoint": 0,
+          "end_codepoint": 113,
+          "opening": "{{YL|建武二年}}，",
+          "closing": "善才，求表廬，事竟不行。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-shan-xian-child-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-shan-xian-child-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "3uj_fde_8qg",
+      "source_quote": "建武二年，剡縣有小兒年八歲",
+      "reading": "建武二年（495）屬剡縣小兒；名氏皆無，年八，南齊書同。",
+      "note": "建武二年（495）屬剡縣小兒；名氏皆無，年八，南齊書同。",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-shan-xian-child-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "216_1st_ezf",
+      "source_quote": "與母俱得赤班病，母死",
+      "reading": "小兒與其母各為原文人物，病名保留赤班。",
+      "note": "小兒與其母各為原文人物，病名保留赤班。",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-shan-xian-child-complete:textual_variant1-47",
+      "kind": "textual_variant",
+      "person_id": "3uj_fde_8qg",
+      "source_quote": "母嘗數問我病，昨來覺聲羸，今不復問，何也？",
+      "reading": "南齊書末作今不復聞，何謂也。問話主語是小兒，引語內母為所念。",
+      "note": "南齊書末作今不復聞，何謂也。問話主語是小兒，引語內母為所念。",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 68,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-shan-xian-child-complete:source_review1-75",
+      "kind": "source_review",
+      "person_id": "3uj_fde_8qg",
+      "source_quote": "扶匐至母屍側，頓絕而死",
+      "reading": "齊書作匍匐、尸，仍歸同一記事。",
+      "note": "齊書作匍匐、尸，仍歸同一記事。",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "start_codepoint": 75,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-shan-xian-child-complete:identity1-87",
+      "kind": "identity",
+      "person_id": "wfs_e6a_s9x",
+      "source_quote": "鄉鄰告之縣令宗善才，求表廬，事竟不行",
+      "reading": "宗善才為剡令，鄉鄰請表而事未行。",
+      "note": "宗善才為剡令，鄉鄰請表而事未行。",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "start_codepoint": 87,
+      "end_codepoint": 105,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-du-qi/volume-reading.json",
+    "scope_decision": "嘉靖、四庫目均列剡縣小兒，南齊書亦另段。原文從建武二年及小兒年齒到縣令宗善才未表廬，無承上棲家之親屬語。",
+    "inspected_sections": [
+      {
+        "first_line": 204,
+        "last_line": 204,
+        "start_codepoint": 0,
+        "end_codepoint": 113
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "3uj_fde_8qg",
+      "paragraph_id": "c-nanshi-075-shan-xian-child-complete:p001",
+      "quote": "母嘗數問我病，昨來覺聲羸，今不復問，何也？",
+      "start_codepoint": 47,
+      "end_codepoint": 68
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 15,
+      "reading": "卷目兩項同列。",
+      "quote": "京產子栖剡縣小兒",
+      "start_codepoint": 85,
+      "end_codepoint": 93
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "原年及齒病。",
+      "quote": "{{YL|建武二年}}剡縣有小兒年八歲與母俱得赤班病",
+      "start_codepoint": 748,
+      "end_codepoint": 774
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "宗善才及終句。",
+      "quote": "鄉隣告之縣令宗善才求表廬事竟不行",
+      "start_codepoint": 825,
+      "end_codepoint": 841
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 151,
+      "reading": "同年；模板自帶換算。",
+      "quote": "{{YL|建武二年|495年}}，剡縣有小兒，年八歲",
+      "start_codepoint": 2,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 151,
+      "reading": "聞、謂兩異文。",
+      "quote": "昨來覺聲羸，今不復聞，何謂也",
+      "start_codepoint": 69,
+      "end_codepoint": 83
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 151,
+      "reading": "兒卒。",
+      "quote": "匍匐至母尸側，頓絕而死",
+      "start_codepoint": 91,
+      "end_codepoint": 102
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 151,
+      "reading": "終句同。",
+      "quote": "鄉隣告之縣令宗善才，求表廬，事竟不行",
+      "start_codepoint": 103,
+      "end_codepoint": 121
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      26
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

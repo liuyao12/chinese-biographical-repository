@@ -9,7 +9,56 @@
     "蔡仲熊",
     "仲熊"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-076-shi-bao-zhi-complete-2-62",
+      "title": "尚書左丞",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "xas_evq_l56",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-shi-bao-zhi-complete-2-62:a",
+          "paragraph_id": "c-nanshi-076-shi-bao-zhi-complete:p002",
+          "start": 62,
+          "end": 66,
+          "surface": "尚書左丞",
+          "person_mention_id": "c-nanshi-076-shi-bao-zhi-complete:p002:m0029",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-shi-bao-zhi-complete",
+          "source_id": "s-nanshi-076-shi-bao-zhi-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-shi-bao-zhi-complete:p002",
+          "quote": "靈和寺沙門釋寶亮欲以納被遺之，未及有言，寶志忽來牽被而去。蔡仲熊嘗問仕何所至。了自不答，直解杖頭左索繩擲與之，莫之解。仲熊至尚書左丞，方知言驗。",
+          "person_mention_id": "c-nanshi-076-shi-bao-zhi-complete:p002:m0029"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -169,6 +218,50 @@
       "chapter_id": "c-nanshi-060-xu-mian-complete",
       "source_id": "s-nanshi-060-xu-mian-complete-ws1495505",
       "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·釋寶志",
+      "paragraph_id": "c-nanshi-076-shi-bao-zhi-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "靈和寺沙門釋寶亮欲以納被遺之，未及有言，寶志忽來牽被而去。蔡仲熊嘗問仕何所至。了自不答，直解杖頭左索繩擲與之，莫之解。仲熊至尚書左丞，方知言驗。",
+      "paragraph_ids": [
+        "c-nanshi-076-shi-bao-zhi-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-shi-bao-zhi-complete:p002:m0029",
+        "c-nanshi-076-shi-bao-zhi-complete:p002:m0059"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-shi-bao-zhi-complete:p002:m0029": "c-nanshi-076-shi-bao-zhi-complete:p002",
+        "c-nanshi-076-shi-bao-zhi-complete:p002:m0059": "c-nanshi-076-shi-bao-zhi-complete:p002"
+      },
+      "mention_id": "c-nanshi-076-shi-bao-zhi-complete:p002:m0029",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-shi-bao-zhi-complete:p002:m0029",
+          "mention_ids": [
+            "c-nanshi-076-shi-bao-zhi-complete:p002:m0029"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-076-shi-bao-zhi-complete:p002:m0059",
+          "mention_ids": [
+            "c-nanshi-076-shi-bao-zhi-complete:p002:m0059"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-shi-bao-zhi-complete",
+      "source_id": "s-nanshi-076-shi-bao-zhi-complete-ws1532396",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -280,6 +373,33 @@
           "source-evidence/nanshi060-xu-mian/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-076-shi-bao-zhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-shi-bao-zhi-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·釋寶志",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·釋寶志",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-shi-bao-zhi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -358,6 +478,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-050-cai-zhongxiong-complete",
       "source_id": "s-nanshi-050-cai-zhongxiong-complete-ws1748892"
+    },
+    {
+      "id": "c-nanshi-076-shi-bao-zhi-complete:identity2-59",
+      "kind": "identity",
+      "person_id": "xas_evq_l56",
+      "source_quote": "仲熊至尚書左丞，方知言驗",
+      "reading": "前名蔡仲熊。左索繩與左丞為本傳相驗的敘法。",
+      "note": "前名蔡仲熊。左索繩與左丞為本傳相驗的敘法。",
+      "paragraph_id": "c-nanshi-076-shi-bao-zhi-complete:p002",
+      "start_codepoint": 59,
+      "end_codepoint": 71,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-shi-bao-zhi-complete",
+      "source_id": "s-nanshi-076-shi-bao-zhi-complete-ws1532396"
     }
   ],
   "person_ids": [

@@ -10,7 +10,8 @@
     "茂遠",
     "昭",
     "傅公",
-    "傅茂遠"
+    "傅茂遠",
+    "傅照"
   ],
   "titles": [
     {
@@ -56,6 +57,54 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本句所載官名，任期無確切年月。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-076-ruan-xiao-xu-complete-6-12",
+      "title": "秘書監",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "jmo_mhy_5mr",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-ruan-xiao-xu-complete-6-12:a",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p006",
+          "start": 12,
+          "end": 15,
+          "surface": "秘書監",
+          "person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p006",
+          "quote": "天監十二年，詔公卿舉士，秘書監傅照上疏薦之，與吳郡範元琰俱征，並不到。陳郡袁峻謂曰：「往者天地閉，賢人隱。今世路已清，而子猶遁，可乎？」答曰：「昔周德雖興，夷、齊不厭薇蕨。漢道方盛，黃、綺無悶山林。為仁由己，何關人世？況僕非往賢之類邪？」初，謝朏及伏暅應徵，天子以為隱者苟立虛名，以要顯譽，故孝緒與何胤並得遂其高志。",
+          "person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false,
@@ -724,6 +773,41 @@
       "chapter_id": "c-nanshi-062-bao-ji-complete",
       "source_id": "s-nanshi-062-bao-ji-complete-ws2642929",
       "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·阮孝緒",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "天監十二年，詔公卿舉士，秘書監傅照上疏薦之，與吳郡範元琰俱征，並不到。陳郡袁峻謂曰：「往者天地閉，賢人隱。今世路已清，而子猶遁，可乎？」答曰：「昔周德雖興，夷、齊不厭薇蕨。漢道方盛，黃、綺無悶山林。為仁由己，何關人世？況僕非往賢之類邪",
+      "paragraph_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015": "c-nanshi-076-ruan-xiao-xu-complete:p006"
+      },
+      "mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015",
+          "mention_ids": [
+            "c-nanshi-076-ruan-xiao-xu-complete:p006:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -1000,6 +1084,33 @@
           "source-evidence/nanshi062-bao-quan/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·阮孝緒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·阮孝緒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-ruan-xiao-xu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -1176,6 +1287,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-062-bao-ji-complete",
       "source_id": "s-nanshi-062-bao-ji-complete-ws2642929"
+    },
+    {
+      "id": "c-nanshi-076-ruan-xiao-xu-complete:chronology6-0",
+      "kind": "chronology",
+      "person_id": "jmo_mhy_5mr",
+      "source_quote": "天監十二年，詔公卿舉士，秘書監傅照上疏薦之",
+      "reading": "513年。傅照用原字，傅昭字茂遠本傳另見。",
+      "note": "513年。傅照用原字，傅昭字茂遠本傳另見。",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 21,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396"
     }
   ],
   "person_ids": [

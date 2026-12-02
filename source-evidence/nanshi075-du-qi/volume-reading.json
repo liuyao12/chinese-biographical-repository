@@ -1,0 +1,341 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五杜栖",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五杜栖",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "title": "《冊府元龜》卷七百五十三杜棲",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=767488"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 26,
+      "half": "右",
+      "received_line": 202,
+      "quote": "京產高祖子恭以來及子棲世傳五斗米道不替",
+      "reading": "祖系與杜栖表字孟山，下接議曹西曹及禮儀。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=26",
+      "crop_box": [
+        628,
+        226,
+        829,
+        969
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "cd03c85ccd3c779496b8fc683fd7612bf4126dceb47cec7d52ecf367c95adca0",
+      "crop_sha256": "d6c119243d396c713b3968ec436c6ef0bd7d036a30123f27036cf3790aa4982f",
+      "local_crop_filename": "pdf-26-du-qi-entry.jpg"
+    },
+    {
+      "pdf_page": 26,
+      "half": "左",
+      "received_line": 202,
+      "quote": "卒時年三十六",
+      "reading": "扶養、守喪、何點嘆語與三十六歲卒，後另起剡縣小兒。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=26",
+      "crop_box": [
+        228,
+        224,
+        586,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "cd03c85ccd3c779496b8fc683fd7612bf4126dceb47cec7d52ecf367c95adca0",
+      "crop_sha256": "8c01907764b804a0e503180bc31b6a2bba390f63ffa13ddee7bf6658be80c54c",
+      "local_crop_filename": "pdf-26-du-qi-closing.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "杜棲",
+      "raw_spans": [
+        {
+          "first_line": 202,
+          "last_line": 202,
+          "start_codepoint": 0,
+          "end_codepoint": 249,
+          "opening": "京產高祖子恭以來及子棲世",
+          "closing": "年三十六，當時咸嗟惜焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-du-qi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-du-qi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "cx3_7fo_lvx",
+      "source_quote": "京產高祖子恭以來及子棲世傳五斗米道不替",
+      "reading": "子恭為京產高祖，棲為京產子。齊書稱京產為杜子恭玄孫，各中間代依原有證據。",
+      "note": "子恭為京產高祖，棲為京產子。齊書稱京產為杜子恭玄孫，各中間代依原有證據。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:identity1-20",
+      "kind": "identity",
+      "person_id": "qil_xxj_ujk",
+      "source_quote": "棲字孟山，善清言，能彈琴",
+      "reading": "通行棲，嘉靖、四庫及南齊書作栖。",
+      "note": "通行棲，嘉靖、四庫及南齊書作栖。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:textual_variant1-44",
+      "kind": "textual_variant",
+      "person_id": "qil_xxj_ujk",
+      "source_quote": "辟議曹從事，仍轉西曹書佐",
+      "reading": "南齊書西曹佐，冊府元龜西曹書佐。",
+      "note": "南齊書西曹佐，冊府元龜西曹書佐。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 44,
+      "end_codepoint": 56,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:textual_variant1-67",
+      "kind": "textual_variant",
+      "person_id": "vb0_ehz_mxj",
+      "source_quote": "國子祭酒何胤掌禮，又重棲，以為學士，掌昏冠儀",
+      "reading": "四庫何胤以避諱字記，南齊書治禮、掌婚冠儀。",
+      "note": "四庫何胤以避諱字記，南齊書治禮、掌婚冠儀。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 67,
+      "end_codepoint": 89,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:chronology1-116",
+      "kind": "chronology",
+      "person_id": "qil_xxj_ujk",
+      "source_quote": "京產亡，水漿不入口七日",
+      "reading": "七日係喪父後。齊書京產卒于499年，此段未明載棲自卒之年。",
+      "note": "七日係喪父後。齊書京產卒于499年，此段未明載棲自卒之年。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 116,
+      "end_codepoint": 127,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:source_review1-171",
+      "kind": "source_review",
+      "person_id": "aa6_83c_juy_DBABAB",
+      "source_quote": "時何胤、謝朏並隱東山，遺書敦譬，誡以毀滅",
+      "reading": "二人致書，傳只有致書意旨。",
+      "note": "二人致書，傳只有致書意旨。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 171,
+      "end_codepoint": 191,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:kinship1-207",
+      "kind": "kinship",
+      "person_id": "rff_oam_3my",
+      "source_quote": "初，胤兄點見棲歎曰",
+      "reading": "點是何胤兄，嘆語是往事回敘，不作卒日發言。",
+      "note": "點是何胤兄，嘆語是往事回敘，不作卒日發言。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 207,
+      "end_codepoint": 216,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-du-qi-complete:chronology1-235",
+      "kind": "chronology",
+      "person_id": "qil_xxj_ujk",
+      "source_quote": "卒時年三十六",
+      "reading": "南史與南齊書同齒；祥禫相對順序保留，未推曆年。",
+      "note": "南史與南齊書同齒；祥禫相對順序保留，未推曆年。",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "start_codepoint": 235,
+      "end_codepoint": 241,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-cai-zhong-shan/volume-reading.json",
+    "scope_decision": "嘉靖、四庫卷目列京產子栖，南齊書孝義篇有正傳。南史自京產高祖起至三十六歲卒，子棲部全取。",
+    "inspected_sections": [
+      {
+        "first_line": 202,
+        "last_line": 202,
+        "start_codepoint": 0,
+        "end_codepoint": 249
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "rff_oam_3my",
+      "recipient_person_id": "qil_xxj_ujk",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "quote": "卿風韻如此，雖獲嘉譽，不永年矣。",
+      "start_codepoint": 218,
+      "end_codepoint": 234
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 15,
+      "reading": "卷目相鄰。",
+      "quote": "京產子栖剡縣小兒",
+      "start_codepoint": 85,
+      "end_codepoint": 93
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "高祖、子栖與字。",
+      "quote": "京産高祖子恭以來及子栖世傳五斗米道不替栖字孟山",
+      "start_codepoint": 499,
+      "end_codepoint": 522
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "何胤避諱字。",
+      "quote": "國子祭酒何{{SKchar|2596}}掌禮",
+      "start_codepoint": 558,
+      "end_codepoint": 580
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "卒齒。",
+      "quote": "卒時年三十六當時咸嗟惜焉",
+      "start_codepoint": 736,
+      "end_codepoint": 748
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 147,
+      "reading": "具字、籍貫、父。",
+      "quote": "杜栖字孟山，吳郡錢唐人，徵士京產子也",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 147,
+      "reading": "西曹佐。",
+      "quote": "辟議曹從事，仍轉西曹佐",
+      "start_codepoint": 162,
+      "end_codepoint": 173
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 147,
+      "reading": "治與婚異文。",
+      "quote": "國子祭酒何胤治禮，又重栖，以爲學士，掌婚冠儀",
+      "start_codepoint": 184,
+      "end_codepoint": 206
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 149,
+      "reading": "同一勸書情節。",
+      "quote": "時何胤、謝朏竝隱東山，遺書敦譬，誡以毀滅",
+      "start_codepoint": 88,
+      "end_codepoint": 108
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 149,
+      "reading": "齒同。",
+      "quote": "卒時年三十六。當世咸嗟惜焉",
+      "start_codepoint": 152,
+      "end_codepoint": 165
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 22,
+      "reading": "西曹書佐，父老歸養。",
+      "quote": "杜棲為豫章王嶷西曹書佐以父京産年老歸養",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 22,
+      "reading": "止於慟哭而絕，無年齒。",
+      "quote": "至祥禫暮夜見其父慟哭而絶",
+      "start_codepoint": 117,
+      "end_codepoint": 129
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      26
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

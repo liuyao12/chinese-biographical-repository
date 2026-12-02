@@ -181,6 +181,41 @@
       "work_title": "南史"
     },
     {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·杜棲",
+      "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "京產高祖子恭以來及子棲世傳五斗米道不替。棲字孟山，善清言，能彈琴。刺史齊豫章王嶷聞其名，辟議曹從事，仍轉西曹書佐。竟陵王子良數致禮接。國子祭酒何胤掌禮，又重棲，以為學士，掌昏冠儀。以父老歸養。棲肥白長壯，及京產病",
+      "paragraph_ids": [
+        "c-nanshi-075-du-qi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-du-qi-complete:p001:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-du-qi-complete:p001:m0004": "c-nanshi-075-du-qi-complete:p001"
+      },
+      "mention_id": "c-nanshi-075-du-qi-complete:p001:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-du-qi-complete:p001:m0004",
+          "mention_ids": [
+            "c-nanshi-075-du-qi-complete:p001:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-du-qi-complete",
+      "source_id": "s-nanshi-075-du-qi-complete-ws11123045",
+      "work_title": "南史"
+    },
+    {
       "number": 100,
       "category": "",
       "title": "晉書卷一百·孫恩",
@@ -349,6 +384,33 @@
           "source-evidence/nanshi057-shen-jing-mufu-du-jiong/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-075-du-qi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-du-qi-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·杜棲",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·杜棲",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-du-qi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -376,6 +438,33 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原文玄孫，中間一代未具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075duqi-du-ancestor",
+      "subject_person_id": "cx3_7fo_lvx",
+      "object_person_id": "thg_cmo_kzx",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "高祖",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-qi-complete",
+          "source_id": "s-nanshi-075-du-qi-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+          "quote": "京產高祖子恭以來及子棲世傳五斗米道不替。棲字孟山，善清言，能彈琴。刺史齊豫章王嶷聞其名，辟議曹從事，仍轉西曹書佐。竟陵王子良數致禮接。國子祭酒何胤掌禮，又重棲，以為學士，掌昏冠儀。以父老歸養。棲肥白長壯，及京產病，旬日間便皮骨自支。京產亡，水漿不入口七日，晨夜不罷哭，不食鹽菜。每營買祭奠，身自看視，號泣不自持。朔望節歲，絕而復續，嘔血數升。時何胤、謝朏並隱東山，遺書敦譬，誡以毀滅。至祥禫，暮夢見其父，慟哭而絕。初，胤兄點見棲歎曰：「卿風韻如此，雖獲嘉譽，不永年矣。」卒時年三十六，當時咸嗟惜焉。",
+          "subject_person_mention_id": "c-nanshi-075-du-qi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-du-qi-complete:p001:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高祖繫京產。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -445,6 +534,33 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原文玄孫，中間一代未具名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075duqi-du-ancestor",
+      "subject_person_id": "cx3_7fo_lvx",
+      "object_person_id": "thg_cmo_kzx",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "高祖",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-qi-complete",
+          "source_id": "s-nanshi-075-du-qi-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-qi-complete:p001",
+          "quote": "京產高祖子恭以來及子棲世傳五斗米道不替。棲字孟山，善清言，能彈琴。刺史齊豫章王嶷聞其名，辟議曹從事，仍轉西曹書佐。竟陵王子良數致禮接。國子祭酒何胤掌禮，又重棲，以為學士，掌昏冠儀。以父老歸養。棲肥白長壯，及京產病，旬日間便皮骨自支。京產亡，水漿不入口七日，晨夜不罷哭，不食鹽菜。每營買祭奠，身自看視，號泣不自持。朔望節歲，絕而復續，嘔血數升。時何胤、謝朏並隱東山，遺書敦譬，誡以毀滅。至祥禫，暮夢見其父，慟哭而絕。初，胤兄點見棲歎曰：「卿風韻如此，雖獲嘉譽，不永年矣。」卒時年三十六，當時咸嗟惜焉。",
+          "subject_person_mention_id": "c-nanshi-075-du-qi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-du-qi-complete:p001:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高祖繫京產。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

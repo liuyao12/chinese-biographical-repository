@@ -8,7 +8,56 @@
   "names": [
     "柔之"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-074-si-ma-hao-complete-1-18",
+      "title": "晉侍中",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "sr5_59u_mj0",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-si-ma-hao-complete-1-18:a",
+          "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+          "start": 18,
+          "end": 21,
+          "surface": "晉侍中",
+          "person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+          "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+          "quote": "司馬暠字文升，河內溫人也。高祖柔之，晉侍中，以南頓王孫紹齊文獻王攸後。父子產，即梁武帝之外兄也，位岳陽太守。",
+          "person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -45,6 +94,41 @@
       "chapter_id": "c-jinshu-059-prince-jiong",
       "source_id": "s-jinshu-059-prince-jiong-ws2650517",
       "work_title": "晉書"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·司馬暠",
+      "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "司馬暠字文升，河內溫人也。高祖柔之，晉侍中，以南頓王孫紹齊文獻王攸後。父子產，即梁武帝之外兄也，位岳陽太守。",
+      "paragraph_ids": [
+        "c-nanshi-074-si-ma-hao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-si-ma-hao-complete:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-si-ma-hao-complete:p001:m0015": "c-nanshi-074-si-ma-hao-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015",
+          "mention_ids": [
+            "c-nanshi-074-si-ma-hao-complete:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+      "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +156,33 @@
         "raw_file_sha256": "a83fe708c8dffc5965863d337a19fd4e7222ae41e29aa99e1c2a11ed8030d1d3",
         "collation_witnesses": [
           "source-evidence/jin059-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·司馬暠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·司馬暠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-si-ma-hao/volume-reading.json"
         ]
       }
     }
@@ -128,11 +239,39 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan074simahao-great-great-grandfather",
+      "subject_person_id": "fbk_w0f_v9w",
+      "object_person_id": "sr5_59u_mj0",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "高祖",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+          "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+          "quote": "司馬暠字文升，河內溫人也。高祖柔之，晉侍中，以南頓王孫紹齊文獻王攸後。父子產，即梁武帝之外兄也，位岳陽太守。",
+          "subject_person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "司馬暠傳稱高祖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "6g1_wve_x2d": "司馬建之〔司馬柔之子〕",
     "dkn_ge4_286_AAAACD": "司馬宗",
+    "fbk_w0f_v9w": "司馬暠〔字文升，小字羅兒，河內溫〕",
     "sr5_59u_mj0": "司馬柔之〔南頓王宗子、襲齊祀〕"
   },
   "dates": [],
@@ -152,6 +291,34 @@
       "related_person_id": "ee0_b2a_68e",
       "chapter_id": "c-jinshu-059-prince-jiong",
       "source_id": "s-jinshu-059-prince-jiong-ws2650517"
+    },
+    {
+      "id": "c-nanshi-074-si-ma-hao-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "sr5_59u_mj0",
+      "source_quote": "高祖柔之，晉侍中",
+      "reading": "高祖關係按南史明文，無中間三代名單。",
+      "note": "高祖關係按南史明文，無中間三代名單。",
+      "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 21,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+      "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368"
+    },
+    {
+      "id": "c-nanshi-074-si-ma-hao-complete:textual_variant1-22",
+      "kind": "textual_variant",
+      "person_id": "sr5_59u_mj0",
+      "source_quote": "以南頓王孫紹齊文獻王攸後",
+      "reading": "南史稱柔之為南頓王宗孫；晉書正文稱宗子，校注引南史疑子為孫誤。紹攸後為承祀記事，兩系各有原文。",
+      "note": "南史稱柔之為南頓王宗孫；晉書正文稱宗子，校注引南史疑子為孫誤。紹攸後為承祀記事，兩系各有原文。",
+      "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+      "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368"
     }
   ],
   "person_ids": [
@@ -206,6 +373,33 @@
       ],
       "status": "source_attested",
       "interpretation_note": "柔之被害後子建之立。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan074simahao-great-great-grandfather",
+      "subject_person_id": "fbk_w0f_v9w",
+      "object_person_id": "sr5_59u_mj0",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "高祖",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-si-ma-hao-complete",
+          "source_id": "s-nanshi-074-si-ma-hao-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-si-ma-hao-complete:p001",
+          "quote": "司馬暠字文升，河內溫人也。高祖柔之，晉侍中，以南頓王孫紹齊文獻王攸後。父子產，即梁武帝之外兄也，位岳陽太守。",
+          "subject_person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-si-ma-hao-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "司馬暠傳稱高祖。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

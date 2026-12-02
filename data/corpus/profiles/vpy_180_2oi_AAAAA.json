@@ -194,6 +194,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-076-ruan-xiao-xu-complete-5-153",
+      "title": "比部郎",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "vpy_180_2oi_AAAAA",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-ruan-xiao-xu-complete-5-153:a",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p005",
+          "start": 153,
+          "end": 156,
+          "surface": "比部郎",
+          "person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p005",
+          "quote": "梁武起兵圍建鄴，家貧無以爨，僮妾竊鄰人墓樵以繼火。孝緒知之，乃不食，更令撤屋而炊。所居以一鹿床為精舍，以樹環繞。天監初，御史中丞任昉尋其兄履之，欲造而不敢，望而歎曰：「其室雖邇，其人甚遠。」其為名流所欽尚如此。自是欽慕風譽者，莫不懷刺斂衽，望塵而息。殷芸欲贈以詩，昉曰：「趣舍既異，何必相干。」芸乃止。唯與比部郎裴子野交。子野薦之尚書徐勉，言其「年十餘歲隨父為湘州行事，不書官紙，以成親之清白。論其志行粗類管幼安，比以采章如似皇甫謐」。",
+          "person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -1595,6 +1643,50 @@
       "chapter_id": "c-nanshi-056-zhang-zuan-complete",
       "source_id": "s-nanshi-056-zhang-zuan-complete-ws1524795",
       "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·阮孝緒",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p005",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "塵而息。殷芸欲贈以詩，昉曰：「趣舍既異，何必相干。」芸乃止。唯與比部郎裴子野交。子野薦之尚書徐勉，言其「年十餘歲隨父為湘州行事，不書官紙，以成親之清白。論其志行粗類管幼安，比以采章如似皇甫謐」。",
+      "paragraph_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156",
+        "c-nanshi-076-ruan-xiao-xu-complete:p005:m0161"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156": "c-nanshi-076-ruan-xiao-xu-complete:p005",
+        "c-nanshi-076-ruan-xiao-xu-complete:p005:m0161": "c-nanshi-076-ruan-xiao-xu-complete:p005"
+      },
+      "mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156",
+          "mention_ids": [
+            "c-nanshi-076-ruan-xiao-xu-complete:p005:m0156"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p005:m0161",
+          "mention_ids": [
+            "c-nanshi-076-ruan-xiao-xu-complete:p005:m0161"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -2144,6 +2236,33 @@
         "transcription_layout": null,
         "collation_witnesses": [
           "source-evidence/nanshi056-zhang-zuan/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·阮孝緒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·阮孝緒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-ruan-xiao-xu/volume-reading.json"
         ]
       }
     }

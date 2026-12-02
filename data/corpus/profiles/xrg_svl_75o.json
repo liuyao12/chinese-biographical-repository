@@ -6,7 +6,8 @@
   "identity_note": "南史寫晏父母在都，齊書卷四十二另記晏遭母喪。",
   "review": "ai_provisional",
   "names": [
-    "母"
+    "母",
+    "王晏之母"
   ],
   "titles": [],
   "addresses": [],
@@ -44,6 +45,41 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wanghuan",
       "source_id": "s-nanshi-023-ws2478204-wanghuan",
+      "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·阮孝緒",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "胤之，胤之母周氏卒，遺財百餘萬應歸孝緒，孝緒一無所納，盡以歸胤之姊琅邪王晏之母，聞者咸歎異之。乳人憐其傳重辛苦，輒竊玉羊金獸等物與之。孝緒見而駭愕，啟彥之送還王氏。",
+      "paragraph_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043": "c-nanshi-076-ruan-xiao-xu-complete:p002"
+      },
+      "mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043",
+          "mention_ids": [
+            "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
       "work_title": "南史"
     }
   ],
@@ -375,6 +411,33 @@
         },
         "section_locator": "曇生從子 晏"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·阮孝緒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·阮孝緒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-ruan-xiao-xu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -459,14 +522,57 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan076ruanxiaoxu-ruan-sister",
+      "subject_person_id": "0j2_3w6_xm2",
+      "object_person_id": "xrg_svl_75o",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p002",
+          "quote": "孝緒七歲出繼從伯胤之，胤之母周氏卒，遺財百餘萬應歸孝緒，孝緒一無所納，盡以歸胤之姊琅邪王晏之母，聞者咸歎異之。乳人憐其傳重辛苦，輒竊玉羊金獸等物與之。孝緒見而駭愕，啟彥之送還王氏。",
+          "subject_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0008",
+          "object_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依同段原稱及具名端點。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "0j2_3w6_xm2": "阮胤之（阮孝緒從伯及所繼）",
     "i08_s4b_5bb": "王晏〔齊尚書令〕",
     "xrg_svl_75o": "王晏母（齊尚書令之母）"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-076-ruan-xiao-xu-complete:kinship2-35",
+      "kind": "kinship",
+      "person_id": "xrg_svl_75o",
+      "source_quote": "盡以歸胤之姊琅邪王晏之母",
+      "reading": "兩稱同一人，是胤之姊及王晏母。末句王氏指退物所入之家。",
+      "note": "兩稱同一人，是胤之姊及王晏母。末句王氏指退物所入之家。",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p002",
+      "start_codepoint": 35,
+      "end_codepoint": 47,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396"
+    }
+  ],
   "person_references": [
     {
       "id": "c-nanqishu-042-wangyan:p004:r0023",
@@ -599,6 +705,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan076ruanxiaoxu-ruan-sister",
+      "subject_person_id": "0j2_3w6_xm2",
+      "object_person_id": "xrg_svl_75o",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p002",
+          "quote": "孝緒七歲出繼從伯胤之，胤之母周氏卒，遺財百餘萬應歸孝緒，孝緒一無所納，盡以歸胤之姊琅邪王晏之母，聞者咸歎異之。乳人憐其傳重辛苦，輒竊玉羊金獸等物與之。孝緒見而駭愕，啟彥之送還王氏。",
+          "subject_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0008",
+          "object_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p002:m0043"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依同段原稱及具名端點。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

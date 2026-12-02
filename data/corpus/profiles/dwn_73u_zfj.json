@@ -9,7 +9,56 @@
     "道鞠",
     "杜道鞠"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-075-du-jing-chan-complete-1-29",
+      "title": "州從事",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "dwn_73u_zfj",
+      "attestations": [
+        {
+          "id": "th-nanshi-075-du-jing-chan-complete-1-29:a",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+          "start": 29,
+          "end": 32,
+          "surface": "州從事",
+          "person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+          "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+          "quote": "杜京產，字景齊，吳郡錢唐人也。祖運，劉毅衛軍參軍。父道鞠，州從事，善彈棋。",
+          "person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -81,6 +130,41 @@
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
       "work_title": "南齊書"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·杜京產",
+      "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "杜京產，字景齊，吳郡錢唐人也。祖運，劉毅衛軍參軍。父道鞠，州從事，善彈棋。",
+      "paragraph_ids": [
+        "c-nanshi-075-du-jing-chan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-du-jing-chan-complete:p001:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-du-jing-chan-complete:p001:m0026": "c-nanshi-075-du-jing-chan-complete:p001"
+      },
+      "mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026",
+          "mention_ids": [
+            "c-nanshi-075-du-jing-chan-complete:p001:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+      "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -137,6 +221,33 @@
           "source-evidence/nanshi032-xu-wenbo-family/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·杜京產",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·杜京產",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-du-jing-chan/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -166,6 +277,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan075dujingchan-father",
+      "subject_person_id": "cx3_7fo_lvx",
+      "object_person_id": "dwn_73u_zfj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+          "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+          "quote": "杜京產，字景齊，吳郡錢唐人也。祖運，劉毅衛軍參軍。父道鞠，州從事，善彈棋。",
+          "subject_person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段親稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -174,6 +311,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-075-du-jing-chan-complete:kinship1-25",
+      "kind": "kinship",
+      "person_id": "dwn_73u_zfj",
+      "source_quote": "父道鞠，州從事，善彈棋",
+      "reading": "道鞠是京產父；祖父兩人不合。",
+      "note": "道鞠是京產父；祖父兩人不合。",
+      "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 36,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+      "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045"
+    }
+  ],
   "person_ids": [
     "dwn_73u_zfj"
   ],
@@ -201,6 +354,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "父為州從事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075dujingchan-father",
+      "subject_person_id": "cx3_7fo_lvx",
+      "object_person_id": "dwn_73u_zfj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+          "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p001",
+          "quote": "杜京產，字景齊，吳郡錢唐人也。祖運，劉毅衛軍參軍。父道鞠，州從事，善彈棋。",
+          "subject_person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-du-jing-chan-complete:p001:m0026"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段親稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

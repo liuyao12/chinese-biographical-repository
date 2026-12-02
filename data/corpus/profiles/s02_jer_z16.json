@@ -6,9 +6,59 @@
   "identity_note": "褚仲都（博士，全緩受易之師），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "褚仲都"
+    "褚仲都",
+    "仲都"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-074-chu-xiu-complete-1-31",
+      "title": "五經博士",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "s02_jer_z16",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-chu-xiu-complete-1-31:a",
+          "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+          "start": 31,
+          "end": 35,
+          "surface": "五經博士",
+          "person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-chu-xiu-complete",
+          "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+          "quote": "褚修，吳郡錢唐人也。父仲都，善周易，為當時之冠。梁天監中，歷位五經博士。修少傳父業，武陵王紀為揚州，引為宣惠參軍，兼限內記室。修性至孝，父喪毀瘠過禮，因患冷氣。及丁母憂，水漿不入口二十三日，每號慟輒嘔血，遂以毀卒。",
+          "person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -45,6 +95,41 @@
       "chapter_id": "c-nanshi-071-quan-huan-complete",
       "source_id": "s-nanshi-071-quan-huan-complete-ws1532354",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·褚修",
+      "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "褚修，吳郡錢唐人也。父仲都，善周易，為當時之冠。梁天監中，歷位五經博士。修少傳父業，武陵王紀為揚州，引為宣惠參軍，兼限內記室。修性至孝，父喪毀瘠過禮，因患冷氣。及丁母憂，水漿不入口二十三日，每號慟輒嘔血，遂以毀卒。",
+      "paragraph_ids": [
+        "c-nanshi-074-chu-xiu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-chu-xiu-complete:p001:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-chu-xiu-complete:p001:m0011": "c-nanshi-074-chu-xiu-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011",
+          "mention_ids": [
+            "c-nanshi-074-chu-xiu-complete:p001:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-chu-xiu-complete",
+      "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -75,10 +160,65 @@
           "source-evidence/nanshi071-quan-huan/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-chu-xiu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·褚修",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·褚修",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-chu-xiu/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan074chuxiu-father",
+      "subject_person_id": "a0j_rzr_d3c",
+      "object_person_id": "s02_jer_z16",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-chu-xiu-complete",
+          "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+          "quote": "褚修，吳郡錢唐人也。父仲都，善周易，為當時之冠。梁天監中，歷位五經博士。修少傳父業，武陵王紀為揚州，引為宣惠參軍，兼限內記室。修性至孝，父喪毀瘠過禮，因患冷氣。及丁母憂，水漿不入口二十三日，每號慟輒嘔血，遂以毀卒。",
+          "subject_person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本傳父及母稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "a0j_rzr_d3c": "褚修〔吳郡錢唐，褚仲都子〕",
     "s02_jer_z16": "褚仲都（博士，全緩受易之師）"
   },
   "dates": [],
@@ -97,12 +237,67 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-071-quan-huan-complete",
       "source_id": "s-nanshi-071-quan-huan-complete-ws1532354"
+    },
+    {
+      "id": "c-nanshi-074-chu-xiu-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "s02_jer_z16",
+      "source_quote": "父仲都，善周易，為當時之冠",
+      "reading": "仲都為父，南史卷七十一亦有博士褚仲都授易。",
+      "note": "仲都為父，南史卷七十一亦有博士褚仲都授易。",
+      "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-chu-xiu-complete",
+      "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368"
+    },
+    {
+      "id": "c-nanshi-074-chu-xiu-complete:chronology1-24",
+      "kind": "chronology",
+      "person_id": "s02_jer_z16",
+      "source_quote": "梁天監中，歷位五經博士",
+      "reading": "承前父仲都。天監中為原書範圍，未定任始。",
+      "note": "承前父仲都。天監中為原書範圍，未定任始。",
+      "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 35,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-chu-xiu-complete",
+      "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368"
     }
   ],
   "person_ids": [
     "s02_jer_z16"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan074chuxiu-father",
+      "subject_person_id": "a0j_rzr_d3c",
+      "object_person_id": "s02_jer_z16",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-chu-xiu-complete",
+          "source_id": "s-nanshi-074-chu-xiu-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-chu-xiu-complete:p001",
+          "quote": "褚修，吳郡錢唐人也。父仲都，善周易，為當時之冠。梁天監中，歷位五經博士。修少傳父業，武陵王紀為揚州，引為宣惠參軍，兼限內記室。修性至孝，父喪毀瘠過禮，因患冷氣。及丁母憂，水漿不入口二十三日，每號慟輒嘔血，遂以毀卒。",
+          "subject_person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-chu-xiu-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依本傳父及母稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

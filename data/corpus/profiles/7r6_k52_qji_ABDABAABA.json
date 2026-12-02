@@ -2215,6 +2215,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-075-zong-ce-complete-4-106",
+      "title": "侍中",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "7r6_k52_qji_ABDABAABA",
+      "attestations": [
+        {
+          "id": "th-nanshi-075-zong-ce-complete-4-106:a",
+          "paragraph_id": "c-nanshi-075-zong-ce-complete:p004",
+          "start": 106,
+          "end": 108,
+          "surface": "侍中",
+          "person_mention_id": "c-nanshi-075-zong-ce-complete:p004:m0108",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-zong-ce-complete",
+          "source_id": "s-nanshi-075-zong-ce-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-zong-ce-complete:p004",
+          "quote": "魚復侯子響為江州，厚遣贈遺。測曰：「少有狂疾，尋山采藥，遠來至此，量腹而進松術，度形而衣薜蘿，淡然已足，豈容當此橫施。」子響命駕造之，測不見。後子響不告而來，奄至所住，測不得已，巾褐對之，竟不交言。子響不悅而退。侍中王秀之彌所欽慕，乃令陸探微畫其形與己相對，又貽書曰：「昔人有圖畫僑、劄，輕以自方耳。」王儉亦雅重之，贈以蒲褥筍席。",
+          "person_mention_id": "c-nanshi-075-zong-ce-complete:p004:m0108"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -2908,6 +2956,41 @@
       "chapter_id": "c-nanshi-070-yu-yuan-complete",
       "source_id": "s-nanshi-070-yu-yuan-complete-ws1748901",
       "work_title": "南史"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·宗測",
+      "paragraph_id": "c-nanshi-075-zong-ce-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "響不告而來，奄至所住，測不得已，巾褐對之，竟不交言。子響不悅而退。侍中王秀之彌所欽慕，乃令陸探微畫其形與己相對，又貽書曰：「昔人有圖畫僑、劄，輕以自方耳。」王儉亦雅重之，贈以蒲褥筍席。",
+      "paragraph_ids": [
+        "c-nanshi-075-zong-ce-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-zong-ce-complete:p004:m0108"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-zong-ce-complete:p004:m0108": "c-nanshi-075-zong-ce-complete:p004"
+      },
+      "mention_id": "c-nanshi-075-zong-ce-complete:p004:m0108",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-zong-ce-complete:p004:m0108",
+          "mention_ids": [
+            "c-nanshi-075-zong-ce-complete:p004:m0108"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-zong-ce-complete",
+      "source_id": "s-nanshi-075-zong-ce-complete-ws11123045",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -3540,6 +3623,33 @@
         "transcription_layout": "songshu064_markup",
         "collation_witnesses": [
           "source-evidence/nanshi070-yu-yuan/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-075-zong-ce-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-zong-ce-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·宗測",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·宗測",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-zong-ce/volume-reading.json"
         ]
       }
     }

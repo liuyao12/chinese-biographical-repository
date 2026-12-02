@@ -1,0 +1,236 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "title": "《南史》四庫本卷七十四",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613854"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/liangshu021-roll/external/liang047-ws2083834.wikitext",
+      "title": "《梁書》卷四十七徐普濟",
+      "revision": 2083834,
+      "sha256": "8451f2ffe6c6ee26083b275ac79d164450f1527e4c113390c83f3fb783ca5608",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2083834"
+    },
+    {
+      "path": "source-evidence/nanshi073-wang-wen-shu/external/cefu0210-siku-ws765804.wikitext",
+      "title": "《冊府元龜》卷二一〇旌表徐普濟",
+      "revision": 765804,
+      "sha256": "a6ea31d399056c1677301f0aa1be5c9c2e69274e1ff97da271d7e2b2611f05fa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=765804"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 107,
+      "half": "左",
+      "received_line": 7,
+      "quote": "時有徐普濟者，長沙臨湘人",
+      "reading": "左頁在曇恭末、張悌之間，至累日方蘇。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=107",
+      "crop_box": [
+        370,
+        231,
+        528,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "7d91888b25779ef3ba40b652c4dc9b16e5fcf467156fe1e0f9bff07b3ff6a411",
+      "crop_sha256": "b645122b166f8c5eef6dfba2558c5c96577fb879fa4d81118685ac4d458a8b8a",
+      "local_crop_filename": "pdf-107-xu-pu-ji-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "徐普濟",
+      "raw_spans": [
+        {
+          "first_line": 7,
+          "last_line": 7,
+          "start_codepoint": 0,
+          "end_codepoint": 59,
+          "opening": "時有徐普濟者，長沙臨湘人",
+          "closing": "，焚炙已悶絕，累日方蘇。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-074-xu-pu-ji-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-074-xu-pu-ji-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "z6m_3gw_ix1",
+      "source_quote": "時有徐普濟者，長沙臨湘人",
+      "reading": "一人獨段，與梁書、四庫本、元龜及通志同姓名與郡縣。",
+      "note": "一人獨段，與梁書、四庫本、元龜及通志同姓名與郡縣。",
+      "paragraph_id": "c-nanshi-074-xu-pu-ji-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-xu-pu-ji-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "z6m_3gw_ix1",
+      "source_quote": "居喪未葬，而鄰家火起，延及其舍",
+      "reading": "所喪親屬與鄰人均未具名，葬事未詳。梁書居喪未及葬。",
+      "note": "所喪親屬與鄰人均未具名，葬事未詳。梁書居喪未及葬。",
+      "paragraph_id": "c-nanshi-074-xu-pu-ji-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-xu-pu-ji-complete:chronology1-48",
+      "kind": "chronology",
+      "person_id": "z6m_3gw_ix1",
+      "source_quote": "焚炙已悶絕，累日方蘇",
+      "reading": "悶絕而後蘇，累日為敘事時長。元龜接滕曇恭天監元年旌表文字，徐段沒有另具年月。",
+      "note": "悶絕而後蘇，累日為敘事時長。元龜接滕曇恭天監元年旌表文字，徐段沒有另具年月。",
+      "paragraph_id": "c-nanshi-074-xu-pu-ji-complete:p001",
+      "start_codepoint": 48,
+      "end_codepoint": 58,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532368,
+    "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+    "sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+    "previous_review": "source-evidence/nanshi074-teng-tan-gong/volume-reading.json",
+    "scope_decision": "據收到獨段與四庫附目定此附傳，正文及並行見證各定位。",
+    "inspected_sections": [
+      {
+        "first_line": 7,
+        "last_line": 7,
+        "start_codepoint": 0,
+        "end_codepoint": 59
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 11,
+      "reading": "徐普濟具於附目。",
+      "quote": "{{SK anchor|滕曇恭}}{{SK notes|徐普濟張悌等}}",
+      "start_codepoint": 2,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "同姓名、籍與未葬。",
+      "quote": "時有徐普濟者長沙臨湘人居䘮未{{SKchar|1593}}",
+      "start_codepoint": 271,
+      "end_codepoint": 300
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "復蘇。",
+      "quote": "焚炙已悶絶累日方蘓",
+      "start_codepoint": 325,
+      "end_codepoint": 334
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 98,
+      "reading": "籍與居喪。",
+      "quote": "時有徐普濟者長沙臨湘人居喪未葬",
+      "start_codepoint": 270,
+      "end_codepoint": 285
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 98,
+      "reading": "通志炙作灸。",
+      "quote": "焚灸已悶絶累日方蘇",
+      "start_codepoint": 309,
+      "end_codepoint": 318
+    },
+    {
+      "path": "source-evidence/liangshu021-roll/external/liang047-ws2083834.wikitext",
+      "revision": 2083834,
+      "sha256": "8451f2ffe6c6ee26083b275ac79d164450f1527e4c113390c83f3fb783ca5608",
+      "line": 13,
+      "reading": "梁書另起分題。",
+      "quote": "===徐普濟===",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/liangshu021-roll/external/liang047-ws2083834.wikitext",
+      "revision": 2083834,
+      "sha256": "8451f2ffe6c6ee26083b275ac79d164450f1527e4c113390c83f3fb783ca5608",
+      "line": 14,
+      "reading": "未及葬。",
+      "quote": "居喪未及葬，而鄰家火起，延及其舍",
+      "start_codepoint": 15,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/liangshu021-roll/external/liang047-ws2083834.wikitext",
+      "revision": 2083834,
+      "sha256": "8451f2ffe6c6ee26083b275ac79d164450f1527e4c113390c83f3fb783ca5608",
+      "line": 14,
+      "reading": "所救為普濟本人。",
+      "quote": "焚炙已悶絕，累日方蘇",
+      "start_codepoint": 51,
+      "end_codepoint": 61
+    },
+    {
+      "path": "source-evidence/nanshi073-wang-wen-shu/external/cefu0210-siku-ws765804.wikitext",
+      "revision": 765804,
+      "sha256": "a6ea31d399056c1677301f0aa1be5c9c2e69274e1ff97da271d7e2b2611f05fa",
+      "line": 37,
+      "reading": "又字接曇恭旌表，徐無另具日。",
+      "quote": "又長沙臨湘人徐普濟居喪未及{{SKchar|1593}}而鄰家火延其舍",
+      "start_codepoint": 52,
+      "end_codepoint": 87
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      107
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

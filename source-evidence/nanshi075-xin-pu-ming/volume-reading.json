@@ -1,0 +1,268 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五辛普明",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五辛普明",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 16,
+      "half": "左",
+      "received_line": 132,
+      "quote": "普明字文達，少就康之受業",
+      "reading": "關康之後接辛普明，帳施靈無以字。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=16",
+      "crop_box": [
+        40,
+        225,
+        285,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "8b37cbc4f4b941ec7ed435012418773cf78f26b31b7d69d24814c1d26705d3cd",
+      "crop_sha256": "d45264553208c4814ff59701a27ba9e684aed3bb0e95ef52aab9186e1efe5eb5",
+      "local_crop_filename": "pdf-16-xin-pu-ming-opening.jpg"
+    },
+    {
+      "pdf_page": 17,
+      "half": "右",
+      "received_line": 132,
+      "quote": "今實己足，豈可利亡者餘贈邪",
+      "reading": "末辭及議曹從事不就，下一欄起惠明。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=17",
+      "crop_box": [
+        1060,
+        222,
+        1170,
+        968
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "1c5914217d6d7b18051a18472ea1eec886435c4e1f7fb3222979298c04789d41",
+      "crop_sha256": "7cdce6e6683a3b6c6ff7e2908a56d3a0f496a1284dd398e371d100b2ea29debb",
+      "local_crop_filename": "pdf-17-xin-pu-ming-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "辛普明",
+      "raw_spans": [
+        {
+          "first_line": 132,
+          "last_line": 132,
+          "start_codepoint": 0,
+          "end_codepoint": 183,
+          "opening": "普明字文達，少就康之受業",
+          "closing": "州，徵為議曹從事，不就。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-xin-pu-ming-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-xin-pu-ming-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "9nx_u6s_5v7",
+      "source_quote": "普明字文達，少就康之受業",
+      "reading": "上段全名河南辛普明，會稽是僑居；關康之為所從受業。",
+      "note": "上段全名河南辛普明，會稽是僑居；關康之為所從受業。",
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-xin-pu-ming-complete:textual_variant1-27",
+      "kind": "textual_variant",
+      "person_id": "0qo_53i_e4u",
+      "source_quote": "兄亡，仍以帳施靈",
+      "reading": "兄未具名。嘉靖、四庫無以，通行依齊書、通志補。齊書具靈座。",
+      "note": "兄未具名。嘉靖、四庫無以，通行依齊書、通志補。齊書具靈座。",
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-xin-pu-ming-complete:source_review1-66",
+      "kind": "source_review",
+      "person_id": "9nx_u6s_5v7",
+      "source_quote": "當葬兄，皆送金為贈，後至者不復受",
+      "reading": "南史說後至者不復受，齊書作初受後皆反之，各存所述。",
+      "note": "南史說後至者不復受，齊書作初受後皆反之，各存所述。",
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "start_codepoint": 66,
+      "end_codepoint": 82,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-xin-pu-ming-complete:textual_variant1-107",
+      "kind": "textual_variant",
+      "person_id": "9nx_u6s_5v7",
+      "source_quote": "今實己足，豈可利亡者餘贈邪",
+      "reading": "四庫寔已足，嘉靖見已足；齊書作今何忍亡者餘物以爲家財。",
+      "note": "四庫寔已足，嘉靖見已足；齊書作今何忍亡者餘物以爲家財。",
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "start_codepoint": 107,
+      "end_codepoint": 120,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-xin-pu-ming-complete:source_review1-122",
+      "kind": "source_review",
+      "person_id": "ijh_3fs_6u2",
+      "source_quote": "齊豫章王嶷為揚州，徵為議曹從事，不就",
+      "reading": "南史明記不就。齊書另記後遭母喪及五十歲卒，沒有獨立卒年月。",
+      "note": "南史明記不就。齊書另記後遭母喪及五十歲卒，沒有獨立卒年月。",
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "start_codepoint": 122,
+      "end_codepoint": 140,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-guan-kang-zhi/volume-reading.json",
+    "scope_decision": "辛普明獨段，河南起稱承上。會稽受學居喪與辭辟分事件，齊書另一傳原位互校。",
+    "inspected_sections": [
+      {
+        "first_line": 132,
+        "last_line": 132,
+        "start_codepoint": 0,
+        "end_codepoint": 183
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "paragraph_id": "c-nanshi-075-xin-pu-ming-complete:p001",
+      "speaker_person_id": "9nx_u6s_5v7",
+      "quote": "本以兄墓不周，故不逆親友之意。今實己足，豈可利亡者餘贈邪。",
+      "start_codepoint": 92,
+      "end_codepoint": 121
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "字、師。",
+      "quote": "普明字文逹少就康之受業",
+      "start_codepoint": 361,
+      "end_codepoint": 372
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "無以字。",
+      "quote": "兄亡仍帳施靈",
+      "start_codepoint": 384,
+      "end_codepoint": 390
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "寔、已字形。",
+      "quote": "今寔已足豈可利亡者餘贈邪",
+      "start_codepoint": 448,
+      "end_codepoint": 460
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 103,
+      "reading": "全名、本籍與僑居。",
+      "quote": "河南辛普明僑居會稽",
+      "start_codepoint": 2,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 103,
+      "reading": "補以字並具座。",
+      "quote": "兄亡，以帳施靈座",
+      "start_codepoint": 21,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 103,
+      "reading": "齊書的還賻措辭。",
+      "quote": "賻助甚多，普明初受，後皆反之",
+      "start_codepoint": 54,
+      "end_codepoint": 68
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 103,
+      "reading": "齊書另記母喪。",
+      "quote": "後遭母喪，幾至毀滅",
+      "start_codepoint": 105,
+      "end_codepoint": 114
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 103,
+      "reading": "卒齒五十。",
+      "quote": "年五十，卒",
+      "start_codepoint": 129,
+      "end_codepoint": 134
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      16,
+      17
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

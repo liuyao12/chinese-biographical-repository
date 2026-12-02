@@ -1,0 +1,559 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "title": "《南史》四庫本卷七十六卷目、臧榮緒",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754425"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "title": "《南齊書》卷五十四臧榮緒",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1762878"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 27,
+      "half": "左",
+      "received_line": 5,
+      "quote": "臧榮緒，東莞莒人也",
+      "reading": "卷首隱逸下、主附卷目；臧榮緒由卷目下另起，父庸人。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=27",
+      "crop_box": [
+        199,
+        218,
+        570,
+        962
+      ],
+      "raster_size": [
+        1200,
+        1062
+      ],
+      "raster_sha256": "cb98207a62ecc44f712565e8364554d7af28555c160cd02bf29a65dac3d9ce0b",
+      "crop_sha256": "c340e3b7bf1b4d029bed2bd66acbd7ae9e99d1fc688fa8ea9a6cbdc1a5c391fb",
+      "local_crop_filename": "pdf-27-nan076-title-and-zang-entry.jpg"
+    },
+    {
+      "pdf_page": 28,
+      "half": "右",
+      "received_line": 9,
+      "quote": "永明六年卒",
+      "reading": "臧榮緒下半具褚彥回、披褐、永明六年及二隱，接吳苞。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=28",
+      "crop_box": [
+        826,
+        225,
+        1169,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d5b7b0f2bd01db8117d132fb54f9fa3f1bea6bfbeb93a39cd025bda345dbd9be",
+      "crop_sha256": "8a497e19dc476bdef98a6959a66d32bd9e45db921b26d3b5c256f63cffe0a65f",
+      "local_crop_filename": "pdf-28-zang-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "臧榮緒",
+      "raw_spans": [
+        {
+          "first_line": 5,
+          "last_line": 5,
+          "start_codepoint": 0,
+          "end_codepoint": 69,
+          "opening": "臧榮緒，東莞莒人也。祖奉",
+          "closing": "此避唐諱改。</ref>"
+        },
+        {
+          "first_line": 7,
+          "last_line": 7,
+          "start_codepoint": 0,
+          "end_codepoint": 78,
+          "opening": "榮緒幼孤，躬自灌園，以供",
+          "closing": "百一十卷。隱居京口教授。"
+        },
+        {
+          "first_line": 9,
+          "last_line": 9,
+          "start_codepoint": 0,
+          "end_codepoint": 157,
+          "opening": "齊高帝為揚州刺史，征榮緒",
+          "closing": "俱隱在京口，時號為二隱。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-076-zang-rong-xu-complete:p001",
+        "c-nanshi-076-zang-rong-xu-complete:p002",
+        "c-nanshi-076-zang-rong-xu-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "nzb_dy0_0ry",
+      "source_quote": "臧榮緒，東莞莒人也",
+      "reading": "南齊書地望同。",
+      "note": "南齊書地望同。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "yx6_ao6_2mb",
+      "source_quote": "祖奉先，建陵令",
+      "reading": "奉先為榮緒祖，官建陵令。",
+      "note": "奉先為榮緒祖，官建陵令。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:textual_variant1-18",
+      "kind": "textual_variant",
+      "person_id": "z6b_99m_p1s",
+      "source_quote": "父庸人，國子助教",
+      "reading": "嘉靖及四庫作庸人，南齊書作庸民，通行校記繫避唐諱。",
+      "note": "嘉靖及四庫作庸人，南齊書作庸民，通行校記繫避唐諱。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p001",
+      "start_codepoint": 18,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:kinship2-15",
+      "kind": "kinship",
+      "person_id": "i3z_7o0_0v7",
+      "source_quote": "母喪後，乃著嫡寢論",
+      "reading": "母未具名。篇名照通行，現段只有撰著事。",
+      "note": "母未具名。篇名照通行，現段只有撰著事。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p002",
+      "start_codepoint": 15,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:source_review2-53",
+      "kind": "source_review",
+      "person_id": "nzb_dy0_0ry",
+      "source_quote": "括東、西晉為一書，紀錄志傳百一十卷",
+      "reading": "總述東西晉史，南齊書作紀、錄、志、傳。另有褚淵啟所言晉史十袠，計量詞分別保留。",
+      "note": "總述東西晉史，南齊書作紀、錄、志、傳。另有褚淵啟所言晉史十袠，計量詞分別保留。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p002",
+      "start_codepoint": 53,
+      "end_codepoint": 70,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:source_review3-9",
+      "kind": "source_review",
+      "person_id": "nzb_dy0_0ry",
+      "source_quote": "征榮緒為主簿，不到",
+      "reading": "揚州召辟未就。南齊書另有南徐州辟西曹、舉秀才。",
+      "note": "揚州召辟未就。南齊書另有南徐州辟西曹、舉秀才。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 9,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:identity3-19",
+      "kind": "identity",
+      "person_id": "jyx_72x_8t2",
+      "source_quote": "建元中，司徒褚彥回啟高帝稱述其美，以置秘閣",
+      "reading": "彥回是褚淵字。南齊書具褚淵啟與高帝答，南史敘其事。",
+      "note": "彥回是褚淵字。南齊書具褚淵啟與高帝答，南史敘其事。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 19,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:chronology3-95",
+      "kind": "chronology",
+      "person_id": "fp6_ia6_7yw",
+      "source_quote": "常以宣尼庚子日生，其日陳五經拜之",
+      "reading": "庚子日是榮緒奉祀所據生日，句無月與紀年。",
+      "note": "庚子日是榮緒奉祀所據生日，句無月與紀年。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 95,
+      "end_codepoint": 111,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:textual_variant3-112",
+      "kind": "textual_variant",
+      "person_id": "nzb_dy0_0ry",
+      "source_quote": "自號披褐先生",
+      "reading": "四庫正文披，卷末考證稱監本彼；南齊書作被褐先生。",
+      "note": "四庫正文披，卷末考證稱監本彼；南齊書作被褐先生。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 112,
+      "end_codepoint": 118,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:chronology3-131",
+      "kind": "chronology",
+      "person_id": "nzb_dy0_0ry",
+      "source_quote": "永明六年卒",
+      "reading": "488年；南齊書同年，補年七十四。",
+      "note": "488年；南齊書同年，補年七十四。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 131,
+      "end_codepoint": 136,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-076-zang-rong-xu-complete:identity3-139",
+      "kind": "identity",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "榮緒與關康之俱隱在京口，時號為二隱",
+      "reading": "二隱在京口，關康之本傳見南史卷七十五。",
+      "note": "二隱在京口，關康之本傳見南史卷七十五。",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "start_codepoint": 139,
+      "end_codepoint": 156,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532396,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+    "sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+    "source_index": {
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "raw": [
+        "{{header2|title=[[../]]|author=李延壽|section=卷七十六 列傳第六十六 隱逸下|times=唐|previous=[[../卷75|卷七十五]]|next=[[../卷77|卷七十七]]|type=|from=|notes=臧榮緒 吳苞 徐伯珍 沈麟士 阮孝緒 鄧郁 陶弘景 諸葛璩 劉慧斐 范元琰 庾詵 張孝秀 庾承先 馬樞}}",
+        "__TOC__",
+        ""
+      ],
+      "registered_pending": [
+        {
+          "title": "吳苞",
+          "body_line": 12,
+          "heading_line": 11,
+          "heading_raw": "==吳苞=="
+        },
+        {
+          "title": "徐伯珍",
+          "body_line": 23,
+          "heading_line": 22,
+          "heading_raw": "==徐伯珍=="
+        },
+        {
+          "title": "沈麟士",
+          "body_line": 30,
+          "heading_line": 29,
+          "heading_raw": "==沈麟士=="
+        },
+        {
+          "title": "阮孝緒",
+          "body_line": 45,
+          "heading_line": 44,
+          "heading_raw": "==阮孝緒=="
+        },
+        {
+          "title": "鄧郁",
+          "body_line": 72,
+          "heading_line": 71,
+          "heading_raw": "==鄧郁=="
+        },
+        {
+          "title": "陶弘景",
+          "body_line": 75,
+          "heading_line": 74,
+          "heading_raw": "==陶弘景=="
+        },
+        {
+          "title": "諸葛璩",
+          "body_line": 110,
+          "heading_line": 109,
+          "heading_raw": "==諸葛璩=="
+        },
+        {
+          "title": "劉慧斐",
+          "body_line": 117,
+          "heading_line": 116,
+          "heading_raw": "==劉慧斐=="
+        },
+        {
+          "title": "范元琰",
+          "body_line": 128,
+          "heading_line": 127,
+          "heading_raw": "==范元琰=="
+        },
+        {
+          "title": "庾詵",
+          "body_line": 135,
+          "heading_line": 134,
+          "heading_raw": "==庾詵=="
+        },
+        {
+          "title": "張孝秀",
+          "body_line": 144,
+          "heading_line": 143,
+          "heading_raw": "==張孝秀=="
+        },
+        {
+          "title": "庾承先",
+          "body_line": 151,
+          "heading_line": 150,
+          "heading_raw": "==庾承先=="
+        },
+        {
+          "title": "馬樞",
+          "body_line": 156,
+          "heading_line": 155,
+          "heading_raw": "==馬樞=="
+        }
+      ],
+      "received_headings": [
+        {
+          "heading_line": 4,
+          "title": "臧榮緒"
+        },
+        {
+          "heading_line": 11,
+          "title": "吳苞"
+        },
+        {
+          "heading_line": 22,
+          "title": "徐伯珍"
+        },
+        {
+          "heading_line": 29,
+          "title": "沈麟士"
+        },
+        {
+          "heading_line": 44,
+          "title": "阮孝緒"
+        },
+        {
+          "heading_line": 71,
+          "title": "鄧郁"
+        },
+        {
+          "heading_line": 74,
+          "title": "陶弘景"
+        },
+        {
+          "heading_line": 109,
+          "title": "諸葛璩"
+        },
+        {
+          "heading_line": 116,
+          "title": "劉慧斐"
+        },
+        {
+          "heading_line": 127,
+          "title": "范元琰"
+        },
+        {
+          "heading_line": 134,
+          "title": "庾詵"
+        },
+        {
+          "heading_line": 143,
+          "title": "張孝秀"
+        },
+        {
+          "heading_line": 150,
+          "title": "庾承先"
+        },
+        {
+          "heading_line": 155,
+          "title": "馬樞"
+        }
+      ]
+    },
+    "scope_decision": "卷首十四主目登記，臧榮緒三原段全收。《南齊書》緊接關康之小傳，本卷末句只記二隱，關氏在上卷有獨立傳。",
+    "inspected_sections": [
+      {
+        "first_line": 5,
+        "last_line": 5,
+        "start_codepoint": 0,
+        "end_codepoint": 69
+      },
+      {
+        "first_line": 7,
+        "last_line": 7,
+        "start_codepoint": 0,
+        "end_codepoint": 78
+      },
+      {
+        "first_line": 9,
+        "last_line": 9,
+        "start_codepoint": 0,
+        "end_codepoint": 157
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "nzb_dy0_0ry",
+      "paragraph_id": "c-nanshi-076-zang-rong-xu-complete:p003",
+      "quote": "昔呂尚奉丹書，武王致齋降位，李、釋教誡，並有禮敬之儀，因甄明至道。",
+      "start_codepoint": 53,
+      "end_codepoint": 86
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "line": 11,
+      "reading": "吳苞及三附目。",
+      "quote": "吳苞{{SK notes|趙僧巖　蔡薈　孔嗣之}}",
+      "start_codepoint": 8,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "line": 16,
+      "reading": "父庸人。",
+      "quote": "祖奉先建陵令父庸人國子助敎",
+      "start_codepoint": 10,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "line": 16,
+      "reading": "史著篇部。",
+      "quote": "紀錄志傳百一十卷",
+      "start_codepoint": 73,
+      "end_codepoint": 81
+    },
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "line": 16,
+      "reading": "披。",
+      "quote": "自號披褐先生",
+      "start_codepoint": 180,
+      "end_codepoint": 186
+    },
+    {
+      "path": "source-evidence/nanshi076-zang-rong-xu/external/nanshi076-siku-ws754425.wikitext",
+      "revision": 754425,
+      "sha256": "3e74ba5209736f38a79be005c251a91f64d6e0e73e66a704c28d0b1480d461de",
+      "line": 30,
+      "reading": "四庫考證記彼。",
+      "quote": "臧榮緒傳自號披褐先生○披監本訛彼今改正",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 102,
+      "reading": "父庸民。",
+      "quote": "祖奉先，建陵令，父庸民，國子助教",
+      "start_codepoint": 12,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 106,
+      "reading": "著史卷數。",
+      "quote": "紀、錄、志、傳百一十卷",
+      "start_codepoint": 15,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 106,
+      "reading": "褚淵全名。",
+      "quote": "司徒褚淵少時嘗命駕尋之",
+      "start_codepoint": 64,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 106,
+      "reading": "為褚淵啟中的說法。",
+      "quote": "撰《晉史》十袠",
+      "start_codepoint": 153,
+      "end_codepoint": 160
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 108,
+      "reading": "被字。",
+      "quote": "自號「被褐先生」",
+      "start_codepoint": 74,
+      "end_codepoint": 82
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 108,
+      "reading": "卒年和齒。",
+      "quote": "永明六年，卒。年七十四",
+      "start_codepoint": 95,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 110,
+      "reading": "二隱相同。",
+      "quote": "榮緒與關康之俱隱在京口，世號爲「二隱」",
+      "start_codepoint": 4,
+      "end_codepoint": 23
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      27,
+      28
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

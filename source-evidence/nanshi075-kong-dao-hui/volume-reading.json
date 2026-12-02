@@ -1,0 +1,376 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五孔道徽、孔祐、孔總",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "title": "《南齊書》卷五十四孔道徵",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1762878"
+    },
+    {
+      "path": "source-evidence/jin078-roll/ws1506266.wikitext",
+      "title": "《晉書》卷七十八孔愉",
+      "revision": 1506266,
+      "sha256": "a966c78ffbb3317e62fd0adba704b52c557be2c7e90079896721db04abd4eaee",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1506266"
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-bi/external/liang053-ws1339157.wikitext",
+      "title": "《梁書》卷五十三丘仲孚",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1339157"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 25,
+      "half": "左",
+      "received_line": 198,
+      "quote": "會稽山陰人孔道徽，守志業不仕",
+      "reading": "杜京產辭疾之後，起孔道徽、父祐。王僧虔與張緒書跨葉。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=25",
+      "crop_box": [
+        42,
+        226,
+        263,
+        969
+      ],
+      "raster_size": [
+        1200,
+        1066
+      ],
+      "raster_sha256": "8b16a32f8d4a90dbeee702cc3076d1d97cb78b10897ddec798301d2b0b1483bf",
+      "crop_sha256": "5b64beeaf49d5ff1c8081ae506b0e6b4b4e15e64637abad5a2fe4bb66bd727a4",
+      "local_crop_filename": "pdf-25-kong-dao-hui-entry.jpg"
+    },
+    {
+      "pdf_page": 26,
+      "half": "右",
+      "received_line": 198,
+      "quote": "道徽兄子總，有操行",
+      "reading": "有敬康曾孫書末、道徽西曹不至、兄子總與丘仲孚之薦。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=26",
+      "crop_box": [
+        865,
+        226,
+        1166,
+        968
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "cd03c85ccd3c779496b8fc683fd7612bf4126dceb47cec7d52ecf367c95adca0",
+      "crop_sha256": "4929528ff542cb75637f04768bcc2a11c03f7b11f7cefc0d2903886197eaee79",
+      "local_crop_filename": "pdf-26-kong-zong-closing.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔道徽",
+      "raw_spans": [
+        {
+          "first_line": 198,
+          "last_line": 198,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "會稽山陰人孔道徽，守志業",
+          "closing": "守志業不仕，與京產友善。"
+        },
+        {
+          "first_line": 198,
+          "last_line": 198,
+          "start_codepoint": 137,
+          "end_codepoint": 185,
+          "opening": "道徽少厲高行，能世其家風",
+          "closing": "書佐，不至。鄉里宗慕之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-kong-dao-hui-complete:p001",
+        "c-nanshi-075-kong-dao-hui-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孔佑",
+      "raw_spans": [
+        {
+          "first_line": 198,
+          "last_line": 198,
+          "start_codepoint": 21,
+          "end_codepoint": 137,
+          "opening": "道徽父佑至行通神，隱於四",
+          "closing": "不可屈。此古之遺德也。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-kong-you-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孔總",
+      "raw_spans": [
+        {
+          "first_line": 198,
+          "last_line": 198,
+          "start_codepoint": 185,
+          "end_codepoint": 225,
+          "opening": "道徽兄子總，有操行，遇饑",
+          "closing": "，除竟陵王侍郎，竟不至。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-kong-zong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-kong-dao-hui-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "1to_ha2_bf0",
+      "source_quote": "會稽山陰人孔道徽，守志業不仕，與京產友善",
+      "reading": "嘉靖與四庫作道徽；齊書作道徵，友與杜京產及守業不仕相合。",
+      "note": "嘉靖與四庫作道徽；齊書作道徵，友與杜京產及守業不仕相合。",
+      "paragraph_id": "c-nanshi-075-kong-dao-hui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-dao-hui-complete:source_review2-13",
+      "kind": "source_review",
+      "person_id": "1to_ha2_bf0",
+      "source_quote": "隱居南山，終身不窺都邑",
+      "reading": "道徽居南山，父佑另居四明山。",
+      "note": "道徽居南山，父佑另居四明山。",
+      "paragraph_id": "c-nanshi-075-kong-dao-hui-complete:p002",
+      "start_codepoint": 13,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-dao-hui-complete:source_review2-25",
+      "kind": "source_review",
+      "person_id": "ijh_3fs_6u2",
+      "source_quote": "豫章王嶷為揚州，辟西曹書佐，不至",
+      "reading": "豫章王辟道徽，未至，原段無確年。",
+      "note": "豫章王辟道徽，未至，原段無確年。",
+      "paragraph_id": "c-nanshi-075-kong-dao-hui-complete:p002",
+      "start_codepoint": 25,
+      "end_codepoint": 41,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-you-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "5wl_ngk_ews",
+      "source_quote": "道徽父佑至行通神，隱於四明山",
+      "reading": "父佑從通行，四庫與嘉靖作祐。",
+      "note": "父佑從通行，四庫與嘉靖作祐。",
+      "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-you-complete:kinship1-79",
+      "kind": "kinship",
+      "person_id": "f84_da6_42a",
+      "source_quote": "孔佑，敬康曾孫也",
+      "reading": "王僧虔書明稱曾孫，敬康按晉書孔愉字與會稽山陰相合；未補中間二代。",
+      "note": "王僧虔書明稱曾孫，敬康按晉書孔愉字與會稽山陰相合；未補中間二代。",
+      "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 87,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-you-complete:source_review1-67",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAEB",
+      "source_quote": "太守王僧虔與張緒書曰",
+      "reading": "書出王僧虔、受者張緒。引為主簿而不可屈。",
+      "note": "書出王僧虔、受者張緒。引為主簿而不可屈。",
+      "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+      "start_codepoint": 67,
+      "end_codepoint": 77,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-zong-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "a2s_ya7_6i4",
+      "source_quote": "道徽兄子總，有操行",
+      "reading": "總為道徽兄之子，父傳未名。",
+      "note": "總為道徽兄之子，父傳未名。",
+      "paragraph_id": "c-nanshi-075-kong-zong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-zong-complete:source_review1-19",
+      "kind": "source_review",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "縣令吳興丘仲孚薦之，除竟陵王侍郎，竟不至",
+      "reading": "丘為推薦人，孔總未赴任。",
+      "note": "丘為推薦人，孔總未赴任。",
+      "paragraph_id": "c-nanshi-075-kong-zong-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-du-jing-chan/volume-reading.json",
+    "scope_decision": "四庫卷目列孔道徽。原行孔道徽起迄兩片；父佑獨有四明山事及王僧虔書，兄子總獨有饑寒、薦除不至，分附而保全一原行。",
+    "inspected_sections": [
+      {
+        "first_line": 198,
+        "last_line": 198,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      },
+      {
+        "first_line": 198,
+        "last_line": 198,
+        "start_codepoint": 21,
+        "end_codepoint": 137
+      },
+      {
+        "first_line": 198,
+        "last_line": 198,
+        "start_codepoint": 137,
+        "end_codepoint": 185
+      },
+      {
+        "first_line": 198,
+        "last_line": 198,
+        "start_codepoint": 185,
+        "end_codepoint": 225
+      }
+    ]
+  },
+  "documents": [
+    {
+      "kind": "letter",
+      "title": "王僧虔與張緒論孔佑書〔據事題〕",
+      "author_person_id": "7r6_k52_qji_ABAAAAEB",
+      "recipient_person_id": "d50_8f5_wul_AAAACA",
+      "spans": [
+        {
+          "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+          "quote": "孔佑，敬康曾孫也。行動幽祗，德標松桂，引為主簿，遂不可屈。此古之遺德也。",
+          "start_codepoint": 79,
+          "end_codepoint": 115
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 15,
+      "reading": "卷目有道徽。",
+      "quote": "杜京產{{SK notes|孔道徽",
+      "start_codepoint": 67,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "道徽，父祐。",
+      "quote": "孔道徽守志業不仕與京産友善道徽父祐",
+      "start_codepoint": 272,
+      "end_codepoint": 289
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "書者、受者與曾孫。",
+      "quote": "太守王僧虔與張緒書曰孔祐敬康曽孫也",
+      "start_codepoint": 343,
+      "end_codepoint": 360
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "具兄子原稱。",
+      "quote": "道徽兄子總有操行",
+      "start_codepoint": 422,
+      "end_codepoint": 430
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 166,
+      "reading": "齊書道徵，僅一短節。",
+      "quote": "會稽孔道徵，守志業不仕，京產與之友善",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/jin078-roll/ws1506266.wikitext",
+      "revision": 1506266,
+      "sha256": "a966c78ffbb3317e62fd0adba704b52c557be2c7e90079896721db04abd4eaee",
+      "line": 11,
+      "reading": "諱、字與籍貫。",
+      "quote": "孔愉，字敬康，會稽山陰人也",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi049-yu-bi/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 45,
+      "reading": "與本傳「吳興」相合。",
+      "quote": "丘仲孚字公信，吳興烏程人也",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      25,
+      26
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "title": "《南史》四庫本卷七十四王知玄",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613854"
+    },
+    {
+      "path": "sources/chenshu/chenshu032-ws1514501.wikitext",
+      "title": "《陳書》卷三十二王知玄",
+      "revision": 1514501,
+      "sha256": "49b30d405b92473c56bd6c744cff71a3fad67e7a9b75699e9d3522357bdb96e5",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514501"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七王知元",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 120,
+      "half": "左",
+      "received_line": 99,
+      "quote": "有太原王知玄者，僑居會稽剡縣",
+      "reading": "宣帝時起於前葉末欄，左葉自帝時續有太原王知玄，作丁憂；其後論曰另起。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=120",
+      "crop_box": [
+        457,
+        216,
+        571,
+        973
+      ],
+      "raster_size": [
+        1200,
+        1073
+      ],
+      "raster_sha256": "835b79f7c0f5f8c94483830a7af8d638597ecc9ee67394ae0b560b0845d05e75",
+      "crop_sha256": "3cc96f679f524f8d09671f7b26b7ccac674612d520f804f49433cd39306e2952",
+      "local_crop_filename": "pdf-120-wang-zhi-xuan.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "王知玄",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 0,
+          "end_codepoint": 118,
+          "opening": "宣帝時，有太原王知玄者，",
+          "closing": "「清苦里」。</ref>"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-074-wang-zhi-xuan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-074-wang-zhi-xuan-complete:textual_variant1-4",
+      "kind": "textual_variant",
+      "person_id": "n7w_ii7_6wk",
+      "source_quote": "有太原王知玄者，僑居會稽剡縣",
+      "reading": "王知玄為太原人，會稽剡縣為僑居；陳書同名，通志寫知元，四庫用玄之異體。",
+      "note": "王知玄為太原人，會稽剡縣為僑居；陳書同名，通志寫知元，四庫用玄之異體。",
+      "paragraph_id": "c-nanshi-074-wang-zhi-xuan-complete:p001",
+      "start_codepoint": 4,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-wang-zhi-xuan-complete:textual_variant1-25",
+      "kind": "textual_variant",
+      "person_id": "jhg_j8x_fs1",
+      "source_quote": "及丁父憂",
+      "reading": "父字通行依陳書補，嘉靖、四庫、通志只作丁憂。保留父的據本與未具名情形。",
+      "note": "父字通行依陳書補，嘉靖、四庫、通志只作丁憂。保留父的據本與未具名情形。",
+      "paragraph_id": "c-nanshi-074-wang-zhi-xuan-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-wang-zhi-xuan-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "n7w_ii7_6wk",
+      "source_quote": "宣帝時",
+      "reading": "只繫陳宣帝一朝，具體居喪、卒與改里日期無記。",
+      "note": "只繫陳宣帝一朝，具體居喪、卒與改里日期無記。",
+      "paragraph_id": "c-nanshi-074-wang-zhi-xuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 3,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-wang-zhi-xuan-complete:textual_variant1-39",
+      "kind": "textual_variant",
+      "person_id": "icd_mkz_d9n",
+      "source_quote": "詔改所居青苦裏為孝家裏",
+      "reading": "南史通行與四庫青苦；陳書、通志清苦，孝家為改名。",
+      "note": "南史通行與四庫青苦；陳書、通志清苦，孝家為改名。",
+      "paragraph_id": "c-nanshi-074-wang-zhi-xuan-complete:p001",
+      "start_codepoint": 39,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532368,
+    "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+    "sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+    "previous_review": "source-evidence/nanshi074-zhang-zhao/volume-reading.json",
+    "scope_decision": "張昭兄弟後有王知玄獨立敘事；本段完整，以卷末論題斷開。",
+    "inspected_sections": [
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 0,
+        "end_codepoint": 118
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 30,
+      "reading": "以碼記玄字異體。",
+      "quote": "宣帝時有太原王知{{SKchar|2593}}者僑居㑹稽剡縣",
+      "start_codepoint": 583,
+      "end_codepoint": 613
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 30,
+      "reading": "缺父字。",
+      "quote": "及丁憂哀毁而卒",
+      "start_codepoint": 618,
+      "end_codepoint": 625
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 30,
+      "reading": "四庫青苦。",
+      "quote": "詔改所居靑苦里為孝家里",
+      "start_codepoint": 628,
+      "end_codepoint": 639
+    },
+    {
+      "path": "sources/chenshu/chenshu032-ws1514501.wikitext",
+      "revision": 1514501,
+      "sha256": "49b30d405b92473c56bd6c744cff71a3fad67e7a9b75699e9d3522357bdb96e5",
+      "line": 58,
+      "reading": "高宗即陳宣帝，太原、剡縣分記。",
+      "quote": "高宗世有太原王知玄者，僑居于會稽剡縣",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "sources/chenshu/chenshu032-ws1514501.wikitext",
+      "revision": 1514501,
+      "sha256": "49b30d405b92473c56bd6c744cff71a3fad67e7a9b75699e9d3522357bdb96e5",
+      "line": 58,
+      "reading": "父字有明文。",
+      "quote": "及丁父憂，哀毀而卒",
+      "start_codepoint": 27,
+      "end_codepoint": 36
+    },
+    {
+      "path": "sources/chenshu/chenshu032-ws1514501.wikitext",
+      "revision": 1514501,
+      "sha256": "49b30d405b92473c56bd6c744cff71a3fad67e7a9b75699e9d3522357bdb96e5",
+      "line": 58,
+      "reading": "清苦與青苦互見。",
+      "quote": "詔改其所居清苦里為「孝家里」",
+      "start_codepoint": 42,
+      "end_codepoint": 56
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 119,
+      "reading": "通志知元。",
+      "quote": "宣帝時有太原王知元者",
+      "start_codepoint": 177,
+      "end_codepoint": 187
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 119,
+      "reading": "同樣只作丁憂。",
+      "quote": "及丁憂哀毁而卒",
+      "start_codepoint": 198,
+      "end_codepoint": 205
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 119,
+      "reading": "通志清苦。",
+      "quote": "改所居清苦里為孝家里",
+      "start_codepoint": 209,
+      "end_codepoint": 219
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      120
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

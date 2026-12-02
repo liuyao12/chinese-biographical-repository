@@ -1,0 +1,286 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五宗彧之",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三宗彧之",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    },
+    {
+      "path": "source-evidence/liang030-peiziye-source-reading/external-references/song064-fixed.wikitext",
+      "title": "《宋書》卷六十四裴松之，大使巡行",
+      "revision": 1748217,
+      "sha256": "aeb7f890fb1a261a285786bd19844cbc090dc96e35d7ca61cf8ca1eadf66afb8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748217"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 9,
+      "half": "右",
+      "received_line": 53,
+      "quote": "彧之字叔粲，少文從父弟也",
+      "reading": "宗尚之壽終之後起彧之，越中縫續陸子真。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=9",
+      "crop_box": [
+        635,
+        230,
+        757,
+        967
+      ],
+      "raster_size": [
+        1200,
+        1063
+      ],
+      "raster_sha256": "e73d3a971cc3a8c9d6d2bfd67054ba34ad0f7c255f51e198ba226bf7170bb897",
+      "crop_sha256": "97c10196a74b936786cd1739246d7e47c8b43a03b4095e2261327ccc5c654e83",
+      "local_crop_filename": "pdf-9-zong-yu-zhi-entry.jpg"
+    },
+    {
+      "pdf_page": 9,
+      "half": "左",
+      "received_line": 53,
+      "quote": "何宜枉軒冕之客",
+      "reading": "嘉靖何宜及家卒，下一欄起沈道虔。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=9",
+      "crop_box": [
+        420,
+        227,
+        569,
+        968
+      ],
+      "raster_size": [
+        1200,
+        1063
+      ],
+      "raster_sha256": "e73d3a971cc3a8c9d6d2bfd67054ba34ad0f7c255f51e198ba226bf7170bb897",
+      "crop_sha256": "8eb340db9340ad18b398f7ab02a048799bbd33c6963cab42bdb16a976f2c3f16",
+      "local_crop_filename": "pdf-9-zong-yu-zhi-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "宗彧之",
+      "raw_spans": [
+        {
+          "first_line": 53,
+          "last_line": 53,
+          "start_codepoint": 0,
+          "end_codepoint": 117,
+          "opening": "彧之字叔粲，少文從父弟也",
+          "closing": "薦之，又不就征。卒於家。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-zong-yu-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "s3w_mp7_02e",
+      "source_quote": "彧之字叔粲，少文從父弟也",
+      "reading": "南史承宗少文省姓；宋書另題宗彧之，確認宗姓及從父弟。原句未具兩支父名。",
+      "note": "南史承宗少文省姓；宋書另題宗彧之，確認宗姓及從父弟。原句未具兩支父名。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "s3w_mp7_02e",
+      "source_quote": "早孤，事兄恭謹",
+      "reading": "兄在此未具名；少文的稱謂從父弟另存。",
+      "note": "兄在此未具名；少文的稱謂從父弟另存。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "s3w_mp7_02e",
+      "source_quote": "徵辟一無所就",
+      "reading": "宋書補州主簿、秀才、宋初著作佐郎及後來員外散騎侍郎，俱非已就職。",
+      "note": "宋書補州主簿、秀才、宋初著作佐郎及後來員外散騎侍郎，俱非已就職。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:chronology1-47",
+      "kind": "chronology",
+      "person_id": "bwi_et2_b4c",
+      "source_quote": "宋元嘉初，大使陸子真觀采風俗，三詣彧之",
+      "reading": "宋書裴松之傳載元嘉三年（426）分遣大使及尚書三公郎陸子真。宗彧之兩傳均只記元嘉初。",
+      "note": "宋書裴松之傳載元嘉三年（426）分遣大使及尚書三公郎陸子真。宗彧之兩傳均只記元嘉初。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:textual_variant1-91",
+      "kind": "textual_variant",
+      "person_id": "s3w_mp7_02e",
+      "source_quote": "何宜枉軒冕之客",
+      "reading": "嘉靖、四庫南史同何宜，宋書作何枉。",
+      "note": "嘉靖、四庫南史同何宜，宋書作何枉。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 91,
+      "end_codepoint": 98,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-zong-yu-zhi-complete:chronology1-100",
+      "kind": "chronology",
+      "person_id": "s3w_mp7_02e",
+      "source_quote": "子真還，表薦之，又不就征。卒於家。",
+      "reading": "南史未明卒年，宋書元嘉八年（431）卒，時年五十。",
+      "note": "南史未明卒年，宋書元嘉八年（431）卒，時年五十。",
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "start_codepoint": 100,
+      "end_codepoint": 117,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-zong-ce/volume-reading.json",
+    "scope_decision": "彧之另起字叔粲，下至卒於家；據宋書還其姓與曹辟、卒歲的獨立定位。",
+    "inspected_sections": [
+      {
+        "first_line": 53,
+        "last_line": 53,
+        "start_codepoint": 0,
+        "end_codepoint": 117
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "paragraph_id": "c-nanshi-075-zong-yu-zhi-complete:p001",
+      "speaker_person_id": "s3w_mp7_02e",
+      "quote": "我布衣草萊之人，少長壟畝，何宜枉軒冕之客。",
+      "start_codepoint": 78,
+      "end_codepoint": 99
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 20,
+      "reading": "四庫同字與親稱。",
+      "quote": "彧之字叔粲少文從父弟也",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 20,
+      "reading": "何宜同。",
+      "quote": "何宜枉軒冕之客",
+      "start_codepoint": 77,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 20,
+      "reading": "家卒，未舉年齡。",
+      "quote": "子眞還表薦之又不就徵卒於家",
+      "start_codepoint": 84,
+      "end_codepoint": 97
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 145,
+      "reading": "宗姓、郡縣與親稱。",
+      "quote": "宗彧之字叔粲，南陽湼陽人，炳從父弟也",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 145,
+      "reading": "宋書無宜。",
+      "quote": "何枉軒冕之客",
+      "start_codepoint": 137,
+      "end_codepoint": 143
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 145,
+      "reading": "補431年及五十歲。",
+      "quote": "元嘉八年，卒，時年五十",
+      "start_codepoint": 173,
+      "end_codepoint": 184
+    },
+    {
+      "path": "source-evidence/liang030-peiziye-source-reading/external-references/song064-fixed.wikitext",
+      "revision": 1748217,
+      "sha256": "aeb7f890fb1a261a285786bd19844cbc090dc96e35d7ca61cf8ca1eadf66afb8",
+      "line": 54,
+      "reading": "大使巡行的另一具年見證。",
+      "quote": "{{YL|元嘉三年}}，誅司徒{{ProperNoun|徐羨之}}等，分遣大使，巡行天下",
+      "start_codepoint": 19,
+      "end_codepoint": 63
+    },
+    {
+      "path": "source-evidence/liang030-peiziye-source-reading/external-references/song064-fixed.wikitext",
+      "revision": 1748217,
+      "sha256": "aeb7f890fb1a261a285786bd19844cbc090dc96e35d7ca61cf8ca1eadf66afb8",
+      "line": 54,
+      "reading": "同名使者及原職，注中州別有校論。",
+      "quote": "尚書三公郎{{ProperNoun|陸子真}}<ref>",
+      "start_codepoint": 222,
+      "end_codepoint": 250
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      9
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

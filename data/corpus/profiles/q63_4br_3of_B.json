@@ -107,6 +107,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-076-zhu-ge-qu-complete-2-5",
+      "title": "南徐州行事",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "q63_4br_3of_B",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-zhu-ge-qu-complete-2-5:a",
+          "paragraph_id": "c-nanshi-076-zhu-ge-qu-complete:p002",
+          "start": 5,
+          "end": 10,
+          "surface": "南徐州行事",
+          "person_mention_id": "c-nanshi-076-zhu-ge-qu-complete:p002:m0010",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-zhu-ge-qu-complete",
+          "source_id": "s-nanshi-076-zhu-ge-qu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-zhu-ge-qu-complete:p002",
+          "quote": "齊建武初，南徐州行事江祀薦璩於明帝，言璩安貧守道，悅禮敦詩，如其簡退，可揚清厲俗，請辟為議曹從事。帝許之。璩辭不赴。陳郡謝朓為東海太守，下教揚其風概，餉穀百斛。梁天監中，舉秀才，不就。",
+          "person_mention_id": "c-nanshi-076-zhu-ge-qu-complete:p002:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -591,6 +639,41 @@
       "chapter_id": "c-nanshi-072-cui-weizu-complete",
       "source_id": "s-nanshi-072-cui-weizu-complete-ws1749825",
       "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·諸葛璩",
+      "paragraph_id": "c-nanshi-076-zhu-ge-qu-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "齊建武初，南徐州行事江祀薦璩於明帝，言璩安貧守道，悅禮敦詩，如其簡退，可揚清厲俗，請辟為議曹從事。帝許之。璩辭不赴。陳郡謝朓為東海太守，下教揚其風概，餉穀百斛。梁天監中，舉秀才，不就。",
+      "paragraph_ids": [
+        "c-nanshi-076-zhu-ge-qu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-zhu-ge-qu-complete:p002:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-zhu-ge-qu-complete:p002:m0010": "c-nanshi-076-zhu-ge-qu-complete:p002"
+      },
+      "mention_id": "c-nanshi-076-zhu-ge-qu-complete:p002:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-zhu-ge-qu-complete:p002:m0010",
+          "mention_ids": [
+            "c-nanshi-076-zhu-ge-qu-complete:p002:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-zhu-ge-qu-complete",
+      "source_id": "s-nanshi-076-zhu-ge-qu-complete-ws1532396",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -857,6 +940,33 @@
           "source-evidence/nanshi072-cui-weizu/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-076-zhu-ge-qu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-zhu-ge-qu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·諸葛璩",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·諸葛璩",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-zhu-ge-qu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -1006,6 +1116,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-047-jiang-si-complete",
       "source_id": "s-nanshi-047-jiang-si-complete-ws754407"
+    },
+    {
+      "id": "c-nanshi-076-zhu-ge-qu-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "q63_4br_3of_B",
+      "source_quote": "齊建武初，南徐州行事江祀薦璩於明帝",
+      "reading": "齊建武初薦。南史簡敘，梁書另存薦語全文。",
+      "note": "齊建武初薦。南史簡敘，梁書另存薦語全文。",
+      "paragraph_id": "c-nanshi-076-zhu-ge-qu-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-zhu-ge-qu-complete",
+      "source_id": "s-nanshi-076-zhu-ge-qu-complete-ws1532396"
     }
   ],
   "person_references": [

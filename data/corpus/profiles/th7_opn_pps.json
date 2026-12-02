@@ -9,7 +9,56 @@
     "臧盾",
     "盾"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-074-ji-fen-complete-4-53",
+      "title": "丹陽尹丞",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "th7_opn_pps",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-ji-fen-complete-4-53:a",
+          "paragraph_id": "c-nanshi-074-ji-fen-complete:p004",
+          "start": 53,
+          "end": 57,
+          "surface": "丹陽尹丞",
+          "person_mention_id": "c-nanshi-074-ji-fen-complete:p004:m0057",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-ji-fen-complete",
+          "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-ji-fen-complete:p004",
+          "quote": "年十七，應辟為本州主簿，出監萬年縣。攝官期月，風化大行。自雍還郢，湘州刺史柳忱復召為主簿。後秣陵鄉人裴儉、丹陽尹丞臧盾、揚州中正張仄連名薦翂，以為孝行純至，明通易、老。敕付太常旌舉。初，翂以父陷罪，因成悸疾，後因發而卒。",
+          "person_mention_id": "c-nanshi-074-ji-fen-complete:p004:m0057"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -195,6 +244,41 @@
       "chapter_id": "c-nanshi-062-xu-xiaoke-wife-zang-complete",
       "source_id": "s-nanshi-062-xu-xiaoke-wife-zang-complete-ws2642929",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·吉翂",
+      "paragraph_id": "c-nanshi-074-ji-fen-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，風化大行。自雍還郢，湘州刺史柳忱復召為主簿。後秣陵鄉人裴儉、丹陽尹丞臧盾、揚州中正張仄連名薦翂，以為孝行純至，明通易、老。敕付太常旌舉。初，翂以父陷罪，因成悸疾，後因發而卒。",
+      "paragraph_ids": [
+        "c-nanshi-074-ji-fen-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-ji-fen-complete:p004:m0057"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-ji-fen-complete:p004:m0057": "c-nanshi-074-ji-fen-complete:p004"
+      },
+      "mention_id": "c-nanshi-074-ji-fen-complete:p004:m0057",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-ji-fen-complete:p004:m0057",
+          "mention_ids": [
+            "c-nanshi-074-ji-fen-complete:p004:m0057"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -333,6 +417,33 @@
           "source-evidence/nanshi062-xu-xiaoke/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·吉翂",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·吉翂",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-ji-fen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -341,6 +452,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-074-ji-fen-complete:textual_variant4-53",
+      "kind": "textual_variant",
+      "person_id": "th7_opn_pps",
+      "source_quote": "丹陽尹丞臧盾",
+      "reading": "通行據梁書補讀，四庫及嘉靖作丹陽郡守。原傳另具裴儉、張仄為同薦。",
+      "note": "通行據梁書補讀，四庫及嘉靖作丹陽郡守。原傳另具裴儉、張仄為同薦。",
+      "paragraph_id": "c-nanshi-074-ji-fen-complete:p004",
+      "start_codepoint": 53,
+      "end_codepoint": 59,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368"
+    }
+  ],
   "person_ids": [
     "th7_opn_pps"
   ],
