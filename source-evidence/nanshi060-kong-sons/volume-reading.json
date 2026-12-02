@@ -1,0 +1,278 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "title": "《南史》卷六十四庫本",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754415"
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "title": "《梁書》卷三十六孔休源二子",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1506951"
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-siku-ws762686.wikitext",
+      "title": "《梁書》卷三十六四庫本",
+      "revision": 762686,
+      "sha256": "45d78c991de965cc0678fb166a2e591d4c7de0929e2b17aba148166fe25df88a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=762686"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 79,
+      "half": "右",
+      "received_line": 67,
+      "quote": "長子雲章頗有父風",
+      "reading": "右數第八欄下半及鄰欄上部，長子雲章。",
+      "pdf_sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf#page=79",
+      "crop_box": [
+        733,
+        585,
+        875,
+        1024
+      ],
+      "raster_size": [
+        1300,
+        1139
+      ],
+      "raster_sha256": "a72805475b2f0624668325cbfd4ed702ca268bbd101ec2378972ad5e84a314a1",
+      "crop_sha256": "0327fa6abe89ed3e75af7e6da18d841aa82cdb8e0c47aceaffb2e59cfbe1a760",
+      "local_crop_filename": "pdf-79-elder-kong-yunzhang.jpg"
+    },
+    {
+      "pdf_page": 79,
+      "half": "右",
+      "received_line": 70,
+      "quote": "少子宗范聰敏有識度",
+      "reading": "嘉靖本少子宗範，中書郎。",
+      "pdf_sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf#page=79",
+      "crop_box": [
+        731,
+        257,
+        803,
+        891
+      ],
+      "raster_size": [
+        1300,
+        1139
+      ],
+      "raster_sha256": "a72805475b2f0624668325cbfd4ed702ca268bbd101ec2378972ad5e84a314a1",
+      "crop_sha256": "85a733c47793c185e9bcc9beb1f992298ef5a8935f454292c1a1e94ba0f01397",
+      "local_crop_filename": "pdf-79-younger-kong-zongfan.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔雲章",
+      "raw_spans": [
+        {
+          "first_line": 67,
+          "last_line": 67,
+          "start_codepoint": 0,
+          "end_codepoint": 16,
+          "opening": "長子雲章頗有父風，位東揚",
+          "closing": "頗有父風，位東揚州別駕。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-060-kong-yunzhang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孔宗范",
+      "raw_spans": [
+        {
+          "first_line": 70,
+          "last_line": 70,
+          "start_codepoint": 0,
+          "end_codepoint": 15,
+          "opening": "少子宗范聰敏有識度，位中",
+          "closing": "范聰敏有識度，位中書郎。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-060-kong-zongfan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-060-kong-yunzhang-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "t3g_6uh_kd1",
+      "source_quote": "長子雲章頗有父風，位東揚州別駕。",
+      "reading": "長子為孔休源之長子。南史通行、四庫、嘉靖及梁書四庫作雲章，通行梁書作雲童。東揚州別駕兩史同，岳陽王府諮議及持戒見梁書。",
+      "note": "長子為孔休源之長子。南史通行、四庫、嘉靖及梁書四庫作雲章，通行梁書作雲童。東揚州別駕兩史同，岳陽王府諮議及持戒見梁書。",
+      "paragraph_id": "c-nanshi-060-kong-yunzhang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-060-kong-zongfan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "pvj_ma5_5yu",
+      "source_quote": "少子宗范聰敏有識度，位中書郎。",
+      "reading": "少子為孔休源之少子。通行南史作宗范，四庫及嘉靖南史作宗範，兩梁書本作宗軌。兩史同終中書郎；都官郎、司徒左西掾見梁書。",
+      "note": "少子為孔休源之少子。通行南史作宗范，四庫及嘉靖南史作宗範，兩梁書本作宗軌。兩史同終中書郎；都官郎、司徒左西掾見梁書。",
+      "paragraph_id": "c-nanshi-060-kong-zongfan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "通行本分題簡作雲、宗，正文具全名。以兩書父傳尾部的長少排序、評語及相同末官互證。任官年未載。"
+  ],
+  "volume_scope": {
+    "revision": 1495505,
+    "raw_path": "sources/nanshi/nanshi060-ws1495505.wikitext",
+    "sha256": "63c7fc362d8b3bdbba954a305782431abda568ffa95985fa63bf32ccb1511bdf",
+    "previous_review": "source-evidence/nanshi060-kong-xiuyuan/volume-reading.json",
+    "scope_decision": "兩篇分題全各一行，篇名依正文全名，保留分題底文。長少各指孔休源之子。",
+    "inspected_sections": [
+      {
+        "first_line": 67,
+        "last_line": 67,
+        "start_codepoint": 0,
+        "end_codepoint": 16
+      },
+      {
+        "first_line": 70,
+        "last_line": 70,
+        "start_codepoint": 0,
+        "end_codepoint": 15
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "t3g_6uh_kd1",
+      "related_person_id": "g7c_o6p_gu1",
+      "relationship": "father",
+      "source_term": "長子",
+      "received_line": 67,
+      "paragraph_id": "c-nanshi-060-kong-yunzhang-complete:p001",
+      "quote": "長子雲章",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    },
+    {
+      "subject_person_id": "pvj_ma5_5yu",
+      "related_person_id": "g7c_o6p_gu1",
+      "relationship": "father",
+      "source_term": "少子",
+      "received_line": 70,
+      "paragraph_id": "c-nanshi-060-kong-zongfan-complete:p001",
+      "quote": "少子宗范",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "line": 14,
+      "reading": "長子全名及州職。",
+      "quote": "長子雲章頗有父風位東揚州别駕",
+      "start_codepoint": 1051,
+      "end_codepoint": 1065
+    },
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "line": 14,
+      "reading": "四庫作宗範。",
+      "quote": "少子宗範聰敏有識度位中書郎",
+      "start_codepoint": 1065,
+      "end_codepoint": 1078
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "line": 25,
+      "reading": "長子名作雲童。",
+      "quote": "長子雲童，頗有父風，而篤信佛理，遍持經戒",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "line": 25,
+      "reading": "官次。",
+      "quote": "官至岳陽王府諮議、東揚州別駕",
+      "start_codepoint": 23,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "line": 27,
+      "reading": "少子名作宗軌。",
+      "quote": "少子宗軌，聰敏有識度，歷尚書都官郎，司徒左西掾，中書郎",
+      "start_codepoint": 2,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-siku-ws762686.wikitext",
+      "revision": 762686,
+      "sha256": "45d78c991de965cc0678fb166a2e591d4c7de0929e2b17aba148166fe25df88a",
+      "line": 11,
+      "reading": "雲章。",
+      "quote": "長子雲章頗有父風而篤信佛理",
+      "start_codepoint": 1475,
+      "end_codepoint": 1488
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-siku-ws762686.wikitext",
+      "revision": 762686,
+      "sha256": "45d78c991de965cc0678fb166a2e591d4c7de0929e2b17aba148166fe25df88a",
+      "line": 11,
+      "reading": "官次。",
+      "quote": "官至岳陽王府諮議東揚州别駕",
+      "start_codepoint": 1492,
+      "end_codepoint": 1505
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-siku-ws762686.wikitext",
+      "revision": 762686,
+      "sha256": "45d78c991de965cc0678fb166a2e591d4c7de0929e2b17aba148166fe25df88a",
+      "line": 11,
+      "reading": "宗軌。",
+      "quote": "少子宗軌聪敏有識度厯尚書都官郎司徒左西掾中書郎",
+      "start_codepoint": 1505,
+      "end_codepoint": 1528
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第9冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf",
+    "sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      79
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124315096"
+  }
+}
