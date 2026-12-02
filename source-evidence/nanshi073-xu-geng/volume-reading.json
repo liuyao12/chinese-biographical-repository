@@ -1,0 +1,280 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本徐耕",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一徐耕",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanqi042-wangyan/ws8730259.wikitext",
+      "title": "《史記》卷三十平準書",
+      "revision": 8730259,
+      "sha256": "ec59b579705ad5dc9ecccd75633bfd6dcfef13e807ba5dfb9e16684d4b509227",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=8730259"
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "title": "《冊府元龜》四庫本卷八〇三",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=767636"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 89,
+      "half": "右",
+      "received_line": 57,
+      "quote": "以米千斛助官振貸",
+      "reading": "徐耕正段與詔酬縣令，後接大明八年異事。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=89",
+      "crop_box": [
+        832,
+        216,
+        996,
+        958
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "03f231726283d1c69483da72fdd5531faaac8523a819a0ecf5ee98445bee3e9c",
+      "crop_sha256": "1dfad6372b67e60fb803400dde3ee026126d5ca54596153a1fadc8bd75ef1ff4",
+      "local_crop_filename": "pdf-89-xu-geng-aid.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "徐耕",
+      "raw_spans": [
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 0,
+          "end_codepoint": 62,
+          "opening": "徐耕，晉陵延陵人也。元嘉",
+          "closing": "式。詔書褒美，酬以縣令。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xu-geng-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "bj2_ye0_s4s",
+      "reading": "宋元嘉二十一年（444），旱賑時間，無獨立到任紀日。",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "quote": "元嘉二十一年，大旱人饑",
+      "start_codepoint": 10,
+      "end_codepoint": 21
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xu-geng-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "bj2_ye0_s4s",
+      "source_quote": "徐耕，晉陵延陵人也",
+      "reading": "晉陵郡延陵縣，宋書同。",
+      "note": "晉陵郡延陵縣，宋書同。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-geng-complete:chronology1-10",
+      "kind": "chronology",
+      "person_id": "bj2_ye0_s4s",
+      "source_quote": "元嘉二十一年，大旱人饑",
+      "reading": "宋元嘉二十一年（444），旱賑時間，無獨立到任紀日。",
+      "note": "宋元嘉二十一年（444），旱賑時間，無獨立到任紀日。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-geng-complete:source_review1-28",
+      "kind": "source_review",
+      "person_id": "bj2_ye0_s4s",
+      "source_quote": "以米千斛助官振貸",
+      "reading": "宋書原辭作賑貸，亦作千斛。",
+      "note": "宋書原辭作賑貸，亦作千斛。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 28,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-geng-complete:source_review1-42",
+      "kind": "source_review",
+      "person_id": "h6s_hqj_u6k",
+      "source_quote": "當時議以耕比漢卜式",
+      "reading": "借卜式助徙民及受縣令的前事比較，史記平準書原段俱存。",
+      "note": "借卜式助徙民及受縣令的前事比較，史記平準書原段俱存。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 51,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-geng-complete:source_review1-52",
+      "kind": "source_review",
+      "person_id": "bj2_ye0_s4s",
+      "source_quote": "詔書褒美，酬以縣令",
+      "reading": "兩傳末不言所酬縣名；宋書傳首所稱平原令另記。",
+      "note": "兩傳末不言所酬縣名；宋書傳首所稱平原令另記。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jiang-gong/volume-reading.json",
+    "scope_decision": "覆徐耕元嘉二十一年濟糧，對宋書原辭及漢卜式史事。",
+    "inspected_sections": [
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 0,
+        "end_codepoint": 62
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "四庫原用飢、振。",
+      "quote": "大旱人飢耕詣縣陳辭以米千斛助官振貸",
+      "start_codepoint": 168,
+      "end_codepoint": 185
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "漢事比較。",
+      "quote": "議以耕比漢卜式",
+      "start_codepoint": 191,
+      "end_codepoint": 198
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 77,
+      "reading": "另載平原令。",
+      "quote": "自令史除平原令",
+      "start_codepoint": 10,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 77,
+      "reading": "444。",
+      "quote": "元嘉二十一年，大旱民飢",
+      "start_codepoint": 18,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 77,
+      "reading": "徐耕陳辭。",
+      "quote": "今以千斛，助官賑貸",
+      "start_codepoint": 160,
+      "end_codepoint": 169
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 77,
+      "reading": "同事與詔。",
+      "quote": "當時議者以耕比漢卜式，詔書褒美，酬以縣令",
+      "start_codepoint": 344,
+      "end_codepoint": 364
+    },
+    {
+      "path": "source-evidence/nanqi042-wangyan/ws8730259.wikitext",
+      "revision": 8730259,
+      "sha256": "ec59b579705ad5dc9ecccd75633bfd6dcfef13e807ba5dfb9e16684d4b509227",
+      "line": 59,
+      "reading": "捐私濟公的敘事相類。",
+      "quote": "卜式持錢二十萬予河南守，以給徙民",
+      "start_codepoint": 373,
+      "end_codepoint": 389
+    },
+    {
+      "path": "source-evidence/nanqi042-wangyan/ws8730259.wikitext",
+      "revision": 8730259,
+      "sha256": "ec59b579705ad5dc9ecccd75633bfd6dcfef13e807ba5dfb9e16684d4b509227",
+      "line": 61,
+      "reading": "令職為漢事，徐耕比況不當移其職名。",
+      "quote": "拜為緱氏令試之，緱氏便之",
+      "start_codepoint": 94,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "line": 32,
+      "reading": "人、地、紀年。",
+      "quote": "徐耕晋陵延陵人{{YL|元嘉二十一年}}大旱民饑",
+      "start_codepoint": 2,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "line": 32,
+      "reading": "千斛與宋書同。",
+      "quote": "今以千斛助官賑貸",
+      "start_codepoint": 144,
+      "end_codepoint": 152
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      89
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

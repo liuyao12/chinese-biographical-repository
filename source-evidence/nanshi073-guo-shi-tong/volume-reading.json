@@ -1,0 +1,289 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一郭世道",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 83,
+      "half": "右",
+      "received_line": 15,
+      "quote": "郭世通，會稽永興人也",
+      "reading": "姓名、家事、還錢與元嘉四年旌表。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=83",
+      "crop_box": [
+        624,
+        211,
+        1055,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "f9b52a5996aa7ec88c3dae96d149c4d691aa8334634a0c4a193d66f039ab6528",
+      "crop_sha256": "5a9bd1f7f098074c41f3828ea5bb26d4e179afa6c7932cfefe7beae822de175c",
+      "local_crop_filename": "pdf-83-guo-shi-tong-account.jpg"
+    },
+    {
+      "pdf_page": 83,
+      "half": "左",
+      "received_line": 15,
+      "quote": "太守孟顗察孝廉，不就",
+      "reading": "改獨楓里，察舉收句。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=83",
+      "crop_box": [
+        536,
+        221,
+        594,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "f9b52a5996aa7ec88c3dae96d149c4d691aa8334634a0c4a193d66f039ab6528",
+      "crop_sha256": "06301331a90dcff6d36c588af6c7e81ee9bd65023b26d9ba440db490252cb328",
+      "local_crop_filename": "pdf-83-guo-shi-tong-close.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "郭世通",
+      "raw_spans": [
+        {
+          "first_line": 15,
+          "last_line": 15,
+          "start_codepoint": 0,
+          "end_codepoint": 261,
+          "opening": "郭世通<ref>郭世通　",
+          "closing": "。太守孟顗察孝廉，不就。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-guo-shi-tong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "cns_bhg_35z",
+      "reading": "兩史同年齒，無確年。宋書又記生而失母，父再娶。",
+      "received_line": 15,
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "quote": "年十四喪父，居喪殆不勝哀",
+      "start_codepoint": 11,
+      "end_codepoint": 23
+    },
+    {
+      "person_id": "0fc_2tn_v77",
+      "reading": "宋元嘉四年（427），宋書同記大使、袁愉表。",
+      "received_line": 15,
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "quote": "元嘉四年，大使巡行天下，散騎常侍袁愉表其淳行",
+      "start_codepoint": 170,
+      "end_codepoint": 192
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "cns_bhg_35z",
+      "source_quote": "郭世通，會稽永興人也",
+      "reading": "嘉靖、四庫及通行南史稱世通，宋書稱世道。郡縣、從繼母與元嘉四年旌表等皆合，暫從同人。",
+      "note": "嘉靖、四庫及通行南史稱世通，宋書稱世道。郡縣、從繼母與元嘉四年旌表等皆合，暫從同人。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:chronology1-11",
+      "kind": "chronology",
+      "person_id": "cns_bhg_35z",
+      "source_quote": "年十四喪父，居喪殆不勝哀",
+      "reading": "兩史同年齒，無確年。宋書又記生而失母，父再娶。",
+      "note": "兩史同年齒，無確年。宋書又記生而失母，父再娶。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:kinship1-24",
+      "kind": "kinship",
+      "person_id": "cns_bhg_35z",
+      "source_quote": "家貧，傭力以養繼母",
+      "reading": "父與繼母未見姓名。後文「母亡」接繼母事。",
+      "note": "父與繼母未見姓名。後文「母亡」接繼母事。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:source_review1-131",
+      "kind": "source_review",
+      "person_id": "cns_bhg_35z",
+      "source_quote": "誤得一千錢，當時不覺，分背方悟，追還本主",
+      "reading": "宋書另敘同伴不從，世道以己錢充數。拒半直兩史同。",
+      "note": "宋書另敘同伴不從，世道以己錢充數。拒半直兩史同。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 131,
+      "end_codepoint": 151,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:chronology1-170",
+      "kind": "chronology",
+      "person_id": "0fc_2tn_v77",
+      "source_quote": "元嘉四年，大使巡行天下，散騎常侍袁愉表其淳行",
+      "reading": "宋元嘉四年（427），宋書同記大使、袁愉表。",
+      "note": "宋元嘉四年（427），宋書同記大使、袁愉表。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 170,
+      "end_codepoint": 192,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-guo-shi-tong-complete:source_review1-209",
+      "kind": "source_review",
+      "person_id": "cns_bhg_35z",
+      "source_quote": "改所居獨楓裏為孝行焉。太守孟顗察孝廉，不就。",
+      "reading": "改名與察孝廉為兩事，察舉之日未載。",
+      "note": "改名與察孝廉為兩事，察舉之日未載。",
+      "paragraph_id": "c-nanshi-073-guo-shi-tong-complete:p001",
+      "start_codepoint": 209,
+      "end_codepoint": 231,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jia-en/volume-reading.json",
+    "scope_decision": "覆郭世通本傳一段，與宋書郭世道由郡里、家事和元嘉旌表對同，以下郭原平另覆。",
+    "inspected_sections": [
+      {
+        "first_line": 15,
+        "last_line": 15,
+        "start_codepoint": 0,
+        "end_codepoint": 261
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 27,
+      "reading": "世通及父喪。",
+      "quote": "郭世通㑹稽永興人也年十四喪父",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 27,
+      "reading": "袁愉表。",
+      "quote": "散騎常侍袁愉表其淳行",
+      "start_codepoint": 174,
+      "end_codepoint": 184
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 27,
+      "reading": "地名。",
+      "quote": "改所居獨楓里為孝行焉",
+      "start_codepoint": 197,
+      "end_codepoint": 207
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 23,
+      "reading": "原題世道。",
+      "quote": "==郭世道==",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 24,
+      "reading": "母與繼母分。",
+      "quote": "生而失母，父更娶",
+      "start_codepoint": 35,
+      "end_codepoint": 43
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 24,
+      "reading": "宋書補以己錢還主。",
+      "quote": "世道以己錢充數送還之",
+      "start_codepoint": 296,
+      "end_codepoint": 306
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 26,
+      "reading": "427及袁愉。",
+      "quote": "元嘉四年，遣大使巡行天下，散騎常侍袁愉表其淳行",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 26,
+      "reading": "察舉。",
+      "quote": "太守孟顗察孝廉，不就。",
+      "start_codepoint": 52,
+      "end_codepoint": 63
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      83
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

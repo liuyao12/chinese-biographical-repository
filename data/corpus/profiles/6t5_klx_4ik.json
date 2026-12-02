@@ -45,6 +45,41 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·蔣雋之妻黃氏",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "又義興蔣雋之妻黃氏，夫亡不重嫁，家逼之，欲自殺，乃止。建元三年，詔蠲表門閭。",
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007",
+          "mention_ids": [
+            "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+      "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +107,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·蔣雋之妻黃氏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·蔣雋之妻黃氏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-jiang-jun-zhi-wife-huang/volume-reading.json"
         ]
       }
     }
@@ -102,6 +164,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangjunzhiwifehuang-spouse",
+      "subject_person_id": "uuf_20t_m39",
+      "object_person_id": "6t5_klx_4ik",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "蔣雋之妻黃氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+          "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+          "quote": "又義興蔣雋之妻黃氏，夫亡不重嫁，家逼之，欲自殺，乃止。建元三年，詔蠲表門閭。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩史皆稱妻黃氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -124,6 +212,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598"
+    },
+    {
+      "id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:kinship1-1",
+      "kind": "kinship",
+      "person_id": "6t5_klx_4ik",
+      "source_quote": "義興蔣雋之妻黃氏",
+      "reading": "同齊書蔣儁之妻黃氏，地、夫亡、詔年相合，沿原有識別。",
+      "note": "同齊書蔣儁之妻黃氏，地、夫亡、詔年相合，沿原有識別。",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 9,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+      "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:chronology1-27",
+      "kind": "chronology",
+      "person_id": "6t5_klx_4ik",
+      "source_quote": "建元三年，詔蠲表門閭",
+      "reading": "南齊建元三年（481），南齊書明蠲租賦並表門閭，無夫婦卒年。",
+      "note": "南齊建元三年（481），南齊書明蠲租賦並表門閭，無夫婦卒年。",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 37,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+      "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284"
     }
   ],
   "person_ids": [
@@ -152,6 +268,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "數位篇題作蔣儁妻。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangjunzhiwifehuang-spouse",
+      "subject_person_id": "uuf_20t_m39",
+      "object_person_id": "6t5_klx_4ik",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "蔣雋之妻黃氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete",
+          "source_id": "s-nanshi-073-jiang-jun-zhi-wife-huang-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+          "quote": "又義興蔣雋之妻黃氏，夫亡不重嫁，家逼之，欲自殺，乃止。建元三年，詔蠲表門閭。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "兩史皆稱妻黃氏。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

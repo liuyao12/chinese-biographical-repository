@@ -1,0 +1,334 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五樂頤",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三樂頤之",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七樂頤",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanshi024-wangyanzhi/external/ws1495293.wikitext",
+      "title": "《後漢書》卷六十八郭太傳",
+      "revision": 1495293,
+      "sha256": "7298f2fca08fa1edc22a971fa3f2785e32d0221ecaa3be805c167f954c43fd57",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1495293"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 103,
+      "half": "右",
+      "received_line": 183,
+      "quote": "出陶家後渚",
+      "reading": "嘉靖卷面近中右欄作出陶後渚。庾杲之語止郢州中從事。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=103",
+      "crop_box": [
+        614,
+        217,
+        1052,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1065
+      ],
+      "raster_sha256": "3707595371d4ee8263c6558fb1f1583bbc099ae10fca9496c67b35dc297bac21",
+      "crop_sha256": "3b5e9ac2383cdd7acbce8054941d0d5575e4dc82f01f5dec08941f58da94e21b",
+      "local_crop_filename": "pdf-103-yue-yi-zhi-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "樂頤之",
+      "raw_spans": [
+        {
+          "first_line": 183,
+          "last_line": 183,
+          "start_codepoint": 0,
+          "end_codepoint": 276,
+          "opening": "樂頤之字文德<ref>樂",
+          "closing": "林宗。」仕至郢州中從事。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yue-yi-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "ass_8l1_vgw",
+      "source_quote": "樂頤之字文德，南陽涅陽人也，世居南郡",
+      "reading": "南史作樂頤之，齊書及通志作樂頤。籍南陽涅陽，世居南郡。",
+      "note": "南史作樂頤之，齊書及通志作樂頤。籍南陽涅陽，世居南郡。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:kinship1-33",
+      "kind": "kinship",
+      "person_id": "pv0_zwl_a7m",
+      "source_quote": "父在郢病亡",
+      "reading": "父未具名，地為郢。病亡及凶問未繫年。",
+      "note": "父未具名，地為郢。病亡及凶問未繫年。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 33,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:textual_variant1-66",
+      "kind": "textual_variant",
+      "person_id": "ass_8l1_vgw",
+      "source_quote": "出陶家後渚",
+      "reading": "家據齊書補，四庫南史及嘉靖影像作陶後渚，通志有家。地望尚可依原稱查考。",
+      "note": "家據齊書補，四庫南史及嘉靖影像作陶後渚，通志有家。地望尚可依原稱查考。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 66,
+      "end_codepoint": 71,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:kinship1-169",
+      "kind": "kinship",
+      "person_id": "ogl_dfn_pd5",
+      "source_quote": "母聞之，自出常膳魚羹數種",
+      "reading": "母未具名，奉母事的主人仍是樂頤之。",
+      "note": "母未具名，奉母事的主人仍是樂頤之。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 169,
+      "end_codepoint": 181,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:source_review1-114",
+      "kind": "source_review",
+      "person_id": "ass_8l1_vgw",
+      "source_quote": "湘州刺史王僧虔引為主簿，以同僚非人，棄官去",
+      "reading": "湘州刺史是王僧虔；主簿為頤之所任。",
+      "note": "湘州刺史是王僧虔；主簿為頤之所任。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 114,
+      "end_codepoint": 135,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:source_review1-187",
+      "kind": "source_review",
+      "person_id": "719_b25_cc3_AA",
+      "source_quote": "卿過於茅季偉，我非郭林宗。",
+      "reading": "說話者庾杲之，以茅容奉母、郭泰作客比擬。",
+      "note": "說話者庾杲之，以茅容奉母、郭泰作客比擬。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 187,
+      "end_codepoint": 200,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yue-yi-zhi-complete:textual_variant1-201",
+      "kind": "textual_variant",
+      "person_id": "ass_8l1_vgw",
+      "source_quote": "仕至郢州中從事",
+      "reading": "南史與通志作郢州中從事，齊書作郢州治中且載卒。卒年不詳。",
+      "note": "南史與通志作郢州中從事，齊書作郢州治中且載卒。卒年不詳。",
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "start_codepoint": 201,
+      "end_codepoint": 208,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wang-wen-shu/volume-reading.json",
+    "scope_decision": "樂頤之本段止郢州中從事，分校齊書樂頤、郢州治中及原文陶家後渚補字。弟預另段。",
+    "inspected_sections": [
+      {
+        "first_line": 183,
+        "last_line": 183,
+        "start_codepoint": 0,
+        "end_codepoint": 276
+      }
+    ]
+  },
+  "speech_attributions": [
+    {
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "speakers": [
+        "719_b25_cc3_AA"
+      ],
+      "quote": "我不能食此。",
+      "start_codepoint": 162,
+      "end_codepoint": 168
+    },
+    {
+      "paragraph_id": "c-nanshi-073-yue-yi-zhi-complete:p001",
+      "speakers": [
+        "719_b25_cc3_AA"
+      ],
+      "quote": "卿過於茅季偉，我非郭林宗。",
+      "start_codepoint": 187,
+      "end_codepoint": 200
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 123,
+      "reading": "同字、籍與世居。",
+      "quote": "樂頤字文德，南陽涅陽人。世居南郡",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 123,
+      "reading": "有家字。",
+      "quote": "出陶家後渚",
+      "start_codepoint": 67,
+      "end_codepoint": 72
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 125,
+      "reading": "庾杲之語。",
+      "quote": "卿過於茅季偉，我非郭林宗",
+      "start_codepoint": 76,
+      "end_codepoint": 88
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 125,
+      "reading": "齊書官名及卒。",
+      "quote": "仕至郢州治中，卒",
+      "start_codepoint": 90,
+      "end_codepoint": 98
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 57,
+      "reading": "頤之及世居。",
+      "quote": "樂頤之字文徳南陽湼陽人也世居南郡",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 57,
+      "reading": "無家字。",
+      "quote": "出陶後渚",
+      "start_codepoint": 58,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 57,
+      "reading": "官名。",
+      "quote": "仕至郢州中從事",
+      "start_codepoint": 168,
+      "end_codepoint": 175
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 91,
+      "reading": "名無之字。",
+      "quote": "樂頤字文徳南陽湼陽人世居南郡",
+      "start_codepoint": 119,
+      "end_codepoint": 133
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 91,
+      "reading": "家字同齊書。",
+      "quote": "出陶家後渚",
+      "start_codepoint": 172,
+      "end_codepoint": 177
+    },
+    {
+      "path": "source-evidence/nanshi024-wangyanzhi/external/ws1495293.wikitext",
+      "revision": 1495293,
+      "sha256": "7298f2fca08fa1edc22a971fa3f2785e32d0221ecaa3be805c167f954c43fd57",
+      "line": 11,
+      "reading": "太、泰及字林宗。",
+      "quote": "郭{{參|太|本名「泰」，避范曄父名諱改。}}字林宗",
+      "start_codepoint": 0,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi024-wangyanzhi/external/ws1495293.wikitext",
+      "revision": 1495293,
+      "sha256": "7298f2fca08fa1edc22a971fa3f2785e32d0221ecaa3be805c167f954c43fd57",
+      "line": 25,
+      "reading": "季偉為茅容字。",
+      "quote": "茅容字季偉，陳留人也",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi024-wangyanzhi/external/ws1495293.wikitext",
+      "revision": 1495293,
+      "sha256": "7298f2fca08fa1edc22a971fa3f2785e32d0221ecaa3be805c167f954c43fd57",
+      "line": 25,
+      "reading": "飯客與奉母為庾杲之語所對本事。",
+      "quote": "林宗謂爲己設，旣而以供其母，自以草蔬與客同飯",
+      "start_codepoint": 96,
+      "end_codepoint": 118
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      103
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

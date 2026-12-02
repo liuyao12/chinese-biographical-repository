@@ -82,6 +82,41 @@
       "work_title": "宋書"
     },
     {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·徐耕",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "一年，大旱人饑，耕詣縣陳辭，以米千斛助官振貸。縣為言上，當時議以耕比漢卜式。詔書褒美，酬以縣令。",
+      "paragraph_ids": [
+        "c-nanshi-073-xu-geng-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-xu-geng-complete:p001:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-xu-geng-complete:p001:m0049": "c-nanshi-073-xu-geng-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-xu-geng-complete:p001:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-xu-geng-complete:p001:m0049",
+          "mention_ids": [
+            "c-nanshi-073-xu-geng-complete:p001:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-xu-geng-complete",
+      "source_id": "s-nanshi-073-xu-geng-complete-ws1554284",
+      "work_title": "南史"
+    },
+    {
       "number": 112,
       "category": "liezhuan",
       "title": "平津侯主父列傳第五十二",
@@ -161,6 +196,33 @@
         "transcription_layout": "nanshi034_siku",
         "collation_witnesses": [
           "source-evidence/nanshi034-shen-huaiwen/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-xu-geng-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-xu-geng-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·徐耕",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·徐耕",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-xu-geng/volume-reading.json"
         ]
       }
     },
@@ -1798,6 +1860,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-xu-geng-complete:source_review1-42",
+      "kind": "source_review",
+      "person_id": "h6s_hqj_u6k",
+      "source_quote": "當時議以耕比漢卜式",
+      "reading": "借卜式助徙民及受縣令的前事比較，史記平準書原段俱存。",
+      "note": "借卜式助徙民及受縣令的前事比較，史記平準書原段俱存。",
+      "paragraph_id": "c-nanshi-073-xu-geng-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 51,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-xu-geng-complete",
+      "source_id": "s-nanshi-073-xu-geng-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "h6s_hqj_u6k"
   ],

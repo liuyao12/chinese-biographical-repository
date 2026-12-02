@@ -1,0 +1,280 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五吳達之",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三吳達之",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七吳達之",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 102,
+      "half": "右",
+      "received_line": 175,
+      "quote": "吳達之，義興人也",
+      "reading": "右頁自吳達之至兩家贖還、讓舊田，左頁接下。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=102",
+      "crop_box": [
+        615,
+        231,
+        781,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "62b011f76b819524877c7acf69c2c337e0559674dc9c94330f244c15b22ca6b2",
+      "crop_sha256": "70a86e24d4af441ebed467bc22a4b12a9cd665d4a5ef8e06ff3c75f859af2f78",
+      "local_crop_filename": "pdf-102-wu-da-zhi-entry.jpg"
+    },
+    {
+      "pdf_page": 102,
+      "half": "左",
+      "received_line": 175,
+      "quote": "齊建元三年，詔表門閭",
+      "reading": "左頁首欄續至齊建元三年，後接蔡曇智。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=102",
+      "crop_box": [
+        521,
+        227,
+        578,
+        761
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "62b011f76b819524877c7acf69c2c337e0559674dc9c94330f244c15b22ca6b2",
+      "crop_sha256": "448458262bdfe8db92d2f8d2ca60803749eaf847ea426934aff961c0d9e2afe2",
+      "local_crop_filename": "pdf-102-wu-da-zhi-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳達之",
+      "raw_spans": [
+        {
+          "first_line": 175,
+          "last_line": 175,
+          "start_codepoint": 0,
+          "end_codepoint": 139,
+          "opening": "吳達之，義興人也。嫂亡無",
+          "closing": "。齊建元三年，詔表門閭。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-wu-da-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "吳達之，義興人也",
+      "reading": "齊書同姓名及郡望。",
+      "note": "齊書同姓名及郡望。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "嫂亡無以葬，自賣為十夫客，以營塚槨",
+      "reading": "嫂未具名，與其夫未與下文敬伯夫婦連定。十夫客據原稱。",
+      "note": "嫂未具名，與其夫未與下文敬伯夫婦連定。十夫客據原稱。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:kinship1-27",
+      "kind": "kinship",
+      "person_id": "w7v_div_iuo",
+      "source_quote": "從祖弟敬伯，夫妻荒年被略賣江北",
+      "reading": "敬伯為達之父系同輩旁親，妻及中介世系未名。荒年未誌年號。",
+      "note": "敬伯為達之父系同輩旁親，妻及中介世系未名。荒年未誌年號。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:source_review1-43",
+      "kind": "source_review",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "達之有田十畝，貨以贖之，與同財共宅",
+      "reading": "十畝屬達之；承接贖敬伯夫婦。",
+      "note": "十畝屬達之；承接贖敬伯夫婦。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:source_review1-61",
+      "kind": "source_review",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "郡命為主簿，固以讓兄",
+      "reading": "受徵而固讓，未有到任記。兄未具名。",
+      "note": "受徵而固讓，未有到任記。兄未具名。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 61,
+      "end_codepoint": 71,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:textual_variant1-72",
+      "kind": "textual_variant",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "又讓世業舊田與族弟，弟亦不受",
+      "reading": "原校據齊書補業；四庫南史作世舊田，通志作先世舊田。族弟不就同段敬伯強定。",
+      "note": "原校據齊書補業；四庫南史作世舊田，通志作先世舊田。族弟不就同段敬伯強定。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 72,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-da-zhi-complete:chronology1-92",
+      "kind": "chronology",
+      "person_id": "am7_f43_jh6",
+      "source_quote": "齊建元三年，詔表門閭",
+      "reading": "南齊建元三年即481年。諸前事無分月日。",
+      "note": "南齊建元三年即481年。諸前事無分月日。",
+      "paragraph_id": "c-nanshi-073-wu-da-zhi-complete:p001",
+      "start_codepoint": 92,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jian-yuan-households/volume-reading.json",
+    "scope_decision": "吳達之本段止建元三年詔；先是有蔡曇智為另人起筆。",
+    "inspected_sections": [
+      {
+        "first_line": 175,
+        "last_line": 175,
+        "start_codepoint": 0,
+        "end_codepoint": 139
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-055-filial-complete",
+      "chapter_path": "corpus/nanqishu/055-filial-complete.json",
+      "paragraph_id": "c-nanqishu-055-filial-complete:p023",
+      "reading": "齊書補字依據。",
+      "quote": "又讓世業舊田與族弟",
+      "start_codepoint": 74,
+      "end_codepoint": 83
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 99,
+      "reading": "從祖弟及其妻。",
+      "quote": "從祖弟敬伯夫妻荒年被略賣江北",
+      "start_codepoint": 29,
+      "end_codepoint": 43
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 99,
+      "reading": "業字。",
+      "quote": "又讓世業舊田與族弟",
+      "start_codepoint": 74,
+      "end_codepoint": 83
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 99,
+      "reading": "旌表年。",
+      "quote": "{{YL|建元三年|481年}}，詔表門閭",
+      "start_codepoint": 94,
+      "end_codepoint": 115
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 55,
+      "reading": "四庫無業。",
+      "quote": "又譲世舊田與族弟",
+      "start_codepoint": 76,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 90,
+      "reading": "無賣字。",
+      "quote": "從祖弟敬伯夫妻荒年被略江北",
+      "start_codepoint": 24,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 90,
+      "reading": "通志作先世。",
+      "quote": "又讓先世舊田與族弟",
+      "start_codepoint": 61,
+      "end_codepoint": 70
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      102
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

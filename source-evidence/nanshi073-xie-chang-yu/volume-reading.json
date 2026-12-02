@@ -1,0 +1,202 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三謝昌宇",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/nanqi037-ws2180629.wikitext",
+      "title": "《南齊書》卷三十七劉悛",
+      "revision": 2180629,
+      "sha256": "52586d6afb53c5b9fbb24d3803b7476ec6314de28ca8f9245dc1a3bb8b30032e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180629"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 100,
+      "half": "右",
+      "received_line": 159,
+      "quote": "為劉悛廣州參軍",
+      "reading": "印本見昌㝢形，參軍及兩處二旬均可定位。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=100",
+      "crop_box": [
+        833,
+        218,
+        951,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1062
+      ],
+      "raster_sha256": "c03c6cf3e955869211ee7f4a1935b5d71f4ce8c52c168237c28224692dcb4147",
+      "crop_sha256": "c24ea3177edb7b4485a0d75e09d13af3352a99e8538ab0328e78d6ca88745090",
+      "local_crop_filename": "pdf-100-xie-chang-yu-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "謝昌宇",
+      "raw_spans": [
+        {
+          "first_line": 159,
+          "last_line": 159,
+          "start_codepoint": 0,
+          "end_codepoint": 48,
+          "opening": "昌宇，陳郡人也，為劉悛廣",
+          "closing": "不食。昌宇亡而鵠遂飛去。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xie-chang-yu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xie-chang-yu-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "ib3_0sm_2lj",
+      "source_quote": "昌宇，陳郡人也",
+      "reading": "篇中合舉具姓；四庫南史及通志作昌㝢，仍各存其字。陳郡謝氏與廬江何昌宇由姓籍別定。",
+      "note": "篇中合舉具姓；四庫南史及通志作昌㝢，仍各存其字。陳郡謝氏與廬江何昌宇由姓籍別定。",
+      "paragraph_id": "c-nanshi-073-xie-chang-yu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xie-chang-yu-complete:source_review1-8",
+      "kind": "source_review",
+      "person_id": "ib3_0sm_2lj",
+      "source_quote": "為劉悛廣州參軍",
+      "reading": "《南齊書》劉悛本傳見其為廣州刺史。本段無參軍任期。",
+      "note": "《南齊書》劉悛本傳見其為廣州刺史。本段無參軍任期。",
+      "paragraph_id": "c-nanshi-073-xie-chang-yu-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xie-chang-yu-complete:source_review1-26",
+      "kind": "source_review",
+      "person_id": "ib3_0sm_2lj",
+      "source_quote": "昌宇病二旬，而鵠二旬不食",
+      "reading": "兩處二旬均是敘事時長，沒有曆年日月。",
+      "note": "兩處二旬均是敘事時長，沒有曆年日月。",
+      "paragraph_id": "c-nanshi-073-xie-chang-yu-complete:p001",
+      "start_codepoint": 26,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xie-chang-yu-complete:source_review1-39",
+      "kind": "source_review",
+      "person_id": "ib3_0sm_2lj",
+      "source_quote": "昌宇亡而鵠遂飛去",
+      "reading": "傳記具卒事，無年。",
+      "note": "傳記具卒事，無年。",
+      "paragraph_id": "c-nanshi-073-xie-chang-yu-complete:p001",
+      "start_codepoint": 39,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-lu-kang-zuo/volume-reading.json",
+    "scope_decision": "覆謝昌宇獨段、文內稱謂及並行見證。",
+    "inspected_sections": [
+      {
+        "first_line": 159,
+        "last_line": 159,
+        "start_codepoint": 0,
+        "end_codepoint": 48
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-073-zong-yuan-qing-complete",
+      "chapter_path": "corpus/nanshi/073-zong-yuan-qing-complete.json",
+      "paragraph_id": "c-nanshi-073-zong-yuan-qing-complete:p001",
+      "reading": "解叔謙傳後合舉具姓名。",
+      "quote": "謝昌宇",
+      "start_codepoint": 21,
+      "end_codepoint": 24
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "四庫本同段實錄。",
+      "quote": "昌㝢陳郡人也為劉悛廣州參軍孝性甚至嘗飬一鵠昌㝢病二旬而鵠二旬不食昌㝢亡而鵠遂飛去",
+      "start_codepoint": 433,
+      "end_codepoint": 473
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "通志同段實錄。",
+      "quote": "昌㝢陳郡人也為劉悛廣州參軍孝性甚重嘗養一鵠昌㝢病二旬而鵠二旬不食昌㝢亡而鵠遂飛去",
+      "start_codepoint": 538,
+      "end_codepoint": 578
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/nanqi037-ws2180629.wikitext",
+      "revision": 2180629,
+      "sha256": "52586d6afb53c5b9fbb24d3803b7476ec6314de28ca8f9245dc1a3bb8b30032e",
+      "line": 30,
+      "reading": "本傳姓名、字及本里。",
+      "quote": "劉悛字士操，彭城安上里人也",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/nanqi037-ws2180629.wikitext",
+      "revision": 2180629,
+      "sha256": "52586d6afb53c5b9fbb24d3803b7476ec6314de28ca8f9245dc1a3bb8b30032e",
+      "line": 38,
+      "reading": "本傳廣州官稱。",
+      "quote": "出爲持節、督廣州、廣州刺史，將軍如故",
+      "start_codepoint": 159,
+      "end_codepoint": 177
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      100
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

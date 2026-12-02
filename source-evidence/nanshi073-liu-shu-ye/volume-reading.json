@@ -1,0 +1,244 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三柳叔夜",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七柳叔夜",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/jin076-zhangkai/external/yu-ws2611418.wikitext",
+      "title": "《太平御覽》柳叔夜條",
+      "revision": 2611418,
+      "sha256": "57003b2016e75c14a28a109d8abe35549989762999de1fa421dacf668240c2e7",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2611418"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 101,
+      "half": "左",
+      "received_line": 167,
+      "quote": "叔夜年十六為新野太守",
+      "reading": "自又柳叔夜、父宗起，年十六及兩官，止遂自殺。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=101",
+      "crop_box": [
+        264,
+        234,
+        480,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "9290767e1a21f389f1a01808c8ca8ebddfb7b8da69aaeb83c479e6c75f0b00e7",
+      "crop_sha256": "703eb93a5f62cafdb4167919ec80608aedb28fcfddd0ca1c7ef9e0948ce28c51",
+      "local_crop_filename": "pdf-101-liu-shu-ye-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "柳叔夜",
+      "raw_spans": [
+        {
+          "first_line": 167,
+          "last_line": 167,
+          "start_codepoint": 0,
+          "end_codepoint": 79,
+          "opening": "又柳叔夜，河東人。父宗，",
+          "closing": "，豈可負之邪。」遂自殺。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-liu-shu-ye-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-liu-shu-ye-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "6aw_j14_cp9",
+      "source_quote": "又柳叔夜，河東人",
+      "reading": "四庫本題目及三本文內姓氏對應。",
+      "note": "四庫本題目及三本文內姓氏對應。",
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-shu-ye-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "ut6_7xs_jg7",
+      "source_quote": "父宗，宋黃門郎",
+      "reading": "宗明為叔夜父，此處只載本名與官，未見家譜足以接同族宗支。",
+      "note": "宗明為叔夜父，此處只載本名與官，未見家譜足以接同族宗支。",
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-shu-ye-complete:chronology1-17",
+      "kind": "chronology",
+      "person_id": "6aw_j14_cp9",
+      "source_quote": "叔夜年十六為新野太守",
+      "reading": "《御覽》同有十六，為任官時年齡；太守起月與出生年未明。",
+      "note": "《御覽》同有十六，為任官時年齡；太守起月與出生年未明。",
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-shu-ye-complete:identity1-60",
+      "kind": "identity",
+      "person_id": "98q_mll_d6v_AA",
+      "source_quote": "吾已許始安以死，豈可負之邪。",
+      "reading": "始安指上句遙光，據齊書本傳爵。語者叔夜。御覽作耶。",
+      "note": "始安指上句遙光，據齊書本傳爵。語者叔夜。御覽作耶。",
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 74,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-shu-ye-complete:chronology1-75",
+      "kind": "chronology",
+      "person_id": "6aw_j14_cp9",
+      "source_quote": "遂自殺",
+      "reading": "應遙光敗，據卷四十五屬永元元年八月，日無獨證。",
+      "note": "應遙光敗，據卷四十五屬永元元年八月，日無獨證。",
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "start_codepoint": 75,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-liu-lian/volume-reading.json",
+    "scope_decision": "依又柳叔夜原行及四庫目定人、父與遙光，保留十六歲任職原文及卒事。",
+    "inspected_sections": [
+      {
+        "first_line": 167,
+        "last_line": 167,
+        "start_codepoint": 0,
+        "end_codepoint": 79
+      }
+    ]
+  },
+  "speech_attributions": [
+    {
+      "paragraph_id": "c-nanshi-073-liu-shu-ye-complete:p001",
+      "speakers": [
+        "6aw_j14_cp9"
+      ],
+      "quote": "吾已許始安以死，豈可負之邪。",
+      "start_codepoint": 60,
+      "end_codepoint": 74
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 20,
+      "reading": "四庫目具栁叔夜。",
+      "quote": "劉渢{{SK notes|弟溓　栁叔夜}}",
+      "start_codepoint": 92,
+      "end_codepoint": 113
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 53,
+      "reading": "四庫本以栁爲姓字。",
+      "quote": "又栁叔夜河東人父宗宋黄門郎",
+      "start_codepoint": 519,
+      "end_codepoint": 532
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 53,
+      "reading": "四庫作也。",
+      "quote": "吾已許始安以死豈可負之也遂自殺",
+      "start_codepoint": 567,
+      "end_codepoint": 582
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 89,
+      "reading": "年齡、前後兩官。",
+      "quote": "叔夜年十六為新野太守甚有名績補遥光諮議參軍",
+      "start_codepoint": 522,
+      "end_codepoint": 543
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 89,
+      "reading": "通志同通行原句。",
+      "quote": "吾已許始安以死豈可負之邪遂自殺",
+      "start_codepoint": 557,
+      "end_codepoint": 572
+    },
+    {
+      "path": "source-evidence/jin076-zhangkai/external/yu-ws2611418.wikitext",
+      "revision": 2611418,
+      "sha256": "57003b2016e75c14a28a109d8abe35549989762999de1fa421dacf668240c2e7",
+      "line": 74,
+      "reading": "御覽引南史，同太守時年。",
+      "quote": "《南史》曰：柳叔夜，年十六爲新野太守",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/jin076-zhangkai/external/yu-ws2611418.wikitext",
+      "revision": 2611418,
+      "sha256": "57003b2016e75c14a28a109d8abe35549989762999de1fa421dacf668240c2e7",
+      "line": 74,
+      "reading": "耶，問號爲數位本標點。",
+      "quote": "吾已許始安以死，豈可負之耶？",
+      "start_codepoint": 51,
+      "end_codepoint": 65
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      101
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

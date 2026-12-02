@@ -1,0 +1,202 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "title": "《建康實錄》卷十二宋文帝",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1386915"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 87,
+      "half": "右",
+      "received_line": 39,
+      "quote": "後又有河南孝廉秦綿",
+      "reading": "秦綿河南孝廉、墓側所居及臨終語。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=87",
+      "crop_box": [
+        778,
+        202,
+        1067,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "0074427fb9dce955bca2b0dece3ffd06d9805f96910aee8311157b694159abef",
+      "crop_sha256": "82061eab296e4fc062282aafe6b26374527423722f8864f35819723cd605f73f",
+      "local_crop_filename": "pdf-87-qin-mian-filiality-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "秦綿",
+      "raw_spans": [
+        {
+          "first_line": 39,
+          "last_line": 39,
+          "start_codepoint": 0,
+          "end_codepoint": 103,
+          "opening": "後又有河南孝廉秦綿，遭母",
+          "closing": "獨存，有知則大獲吾志。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-qin-mian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-qin-mian-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "e2w_g4y_ctf",
+      "source_quote": "後又有河南孝廉秦綿",
+      "reading": "河南、孝廉為傳文稱號，建康實錄未稱孝廉。",
+      "note": "河南、孝廉為傳文稱號，建康實錄未稱孝廉。",
+      "paragraph_id": "c-nanshi-073-qin-mian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qin-mian-complete:source_review1-10",
+      "kind": "source_review",
+      "person_id": "e2w_g4y_ctf",
+      "source_quote": "遭母喪，送葬不忍復還，鄉人為作茅庵",
+      "reading": "建康實錄同鄉人墓旁作室。母姓名未明。",
+      "note": "建康實錄同鄉人墓旁作室。母姓名未明。",
+      "paragraph_id": "c-nanshi-073-qin-mian-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qin-mian-complete:source_review1-60",
+      "kind": "source_review",
+      "person_id": "e2w_g4y_ctf",
+      "source_quote": "服訖猶不還家，遇疾不療，卒",
+      "reading": "服終、遇疾而卒，是歷時敘事。建康實錄元嘉四年載表閭，無卒年。",
+      "note": "服終、遇疾而卒，是歷時敘事。建康實錄元嘉四年載表閭，無卒年。",
+      "paragraph_id": "c-nanshi-073-qin-mian-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 73,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-chen-yi/volume-reading.json",
+    "scope_decision": "覆秦綿全段，據建康實錄對讀母葬與表閭，絕對卒年付闕。",
+    "inspected_sections": [
+      {
+        "first_line": 39,
+        "last_line": 39,
+        "start_codepoint": 0,
+        "end_codepoint": 103
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "e2w_g4y_ctf",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-073-qin-mian-complete:p001",
+      "quote": "若死者無知，固不宜獨存，有知則大獲吾志。",
+      "start_codepoint": 82,
+      "end_codepoint": 102
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "地、察舉稱謂。",
+      "quote": "後又有河南孝㢘秦綿",
+      "start_codepoint": 546,
+      "end_codepoint": 555
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "鄉人所作。",
+      "quote": "鄉人為作茅菴",
+      "start_codepoint": 578,
+      "end_codepoint": 584
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "臨卒語。",
+      "quote": "若死者無知固不宜獨存有知則大獲吾志",
+      "start_codepoint": 627,
+      "end_codepoint": 644
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "line": 67,
+      "reading": "承元嘉四年（427）。",
+      "quote": "四年春正月",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "line": 73,
+      "reading": "本事。",
+      "quote": "河南秦綿性至孝，母塟，至墓留不忍歸，鄉人於墓所為築室",
+      "start_codepoint": 0,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "line": 73,
+      "reading": "秦綿與吳逵並敘荐表。",
+      "quote": "至是，孔邈等並表薦之，帝各表其門閭",
+      "start_codepoint": 103,
+      "end_codepoint": 120
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      87
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一賈恩",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 82,
+      "half": "左",
+      "received_line": 13,
+      "quote": "恩及妻桓氏號哭奔救",
+      "reading": "題起、元嘉三年、妻與同救。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=82",
+      "crop_box": [
+        59,
+        221,
+        163,
+        959
+      ],
+      "raster_size": [
+        1200,
+        1049
+      ],
+      "raster_sha256": "543b66802229c0137f0e6fe7a07b1c522785c0a00e8f673f855a6e0f594cc5e9",
+      "crop_sha256": "e5cb63500baecbdd021d91aca3a54d5daf7af54d951c3703329182b093a120bc",
+      "local_crop_filename": "pdf-82-jia-en-mother-and-wife.jpg"
+    },
+    {
+      "pdf_page": 83,
+      "half": "右",
+      "received_line": 13,
+      "quote": "追贈恩天水郡顯親左尉",
+      "reading": "恩及栢俱燒死、孝義里及追贈。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=83",
+      "crop_box": [
+        1015,
+        214,
+        1157,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "f9b52a5996aa7ec88c3dae96d149c4d691aa8334634a0c4a193d66f039ab6528",
+      "crop_sha256": "e04de9cda8aeb7f0e31939347a13b7a96a61ec338885ceeb86fc2969a09201b2",
+      "local_crop_filename": "pdf-83-jia-en-awards.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "賈恩",
+      "raw_spans": [
+        {
+          "first_line": 13,
+          "last_line": 13,
+          "start_codepoint": 0,
+          "end_codepoint": 36,
+          "opening": "賈恩，會稽諸暨人也。少有",
+          "closing": "過禮。未葬，為鄰火所逼，"
+        },
+        {
+          "first_line": 13,
+          "last_line": 13,
+          "start_codepoint": 63,
+          "end_codepoint": 91,
+          "opening": "有司奏改其裏為孝義裏，蠲",
+          "closing": "。追贈恩天水郡顯親左尉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jia-en-complete:p001",
+        "c-nanshi-073-jia-en-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "賈恩妻桓氏",
+      "raw_spans": [
+        {
+          "first_line": 13,
+          "last_line": 13,
+          "start_codepoint": 36,
+          "end_codepoint": 63,
+          "opening": "恩及妻桓氏號哭奔救，鄰近",
+          "closing": "棺櫬得免，恩及桓俱燒死。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jia-en-wife-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "cat_rh3_pwo",
+      "reading": "宋元嘉三年（426）。此年明繫母亡，事在未葬，夫妻遇火的月日未明。",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-073-jia-en-complete:p001",
+      "quote": "元嘉三年母亡，居喪過禮",
+      "start_codepoint": 15,
+      "end_codepoint": 26
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-jia-en-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "cat_rh3_pwo",
+      "source_quote": "賈恩，會稽諸暨人也",
+      "reading": "四庫、嘉靖與宋書同名、地。",
+      "note": "四庫、嘉靖與宋書同名、地。",
+      "paragraph_id": "c-nanshi-073-jia-en-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jia-en-complete:chronology1-15",
+      "kind": "chronology",
+      "person_id": "cat_rh3_pwo",
+      "source_quote": "元嘉三年母亡，居喪過禮",
+      "reading": "宋元嘉三年（426）。此年明繫母亡，事在未葬，夫妻遇火的月日未明。",
+      "note": "宋元嘉三年（426）。此年明繫母亡，事在未葬，夫妻遇火的月日未明。",
+      "paragraph_id": "c-nanshi-073-jia-en-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jia-en-wife-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "8da_nlb_5fa",
+      "source_quote": "恩及妻桓氏號哭奔救",
+      "reading": "通行南史及宋書桓氏，嘉靖及四庫所見栢。兩史均指賈恩妻。",
+      "note": "通行南史及宋書桓氏，嘉靖及四庫所見栢。兩史均指賈恩妻。",
+      "paragraph_id": "c-nanshi-073-jia-en-wife-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jia-en-wife-complete:source_review1-15",
+      "kind": "source_review",
+      "person_id": "cat_rh3_pwo",
+      "source_quote": "棺櫬得免，恩及桓俱燒死",
+      "reading": "夫妻同事及卒；一段保留共享敘事字界。宋書見燒死。",
+      "note": "夫妻同事及卒；一段保留共享敘事字界。宋書見燒死。",
+      "paragraph_id": "c-nanshi-073-jia-en-wife-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jia-en-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "cat_rh3_pwo",
+      "source_quote": "有司奏改其裏為孝義裏，蠲租布三世",
+      "reading": "兩史同。嘉靖、四庫里，通行轉錄裏。",
+      "note": "兩史同。嘉靖、四庫里，通行轉錄裏。",
+      "paragraph_id": "c-nanshi-073-jia-en-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jia-en-complete:textual_variant2-17",
+      "kind": "textual_variant",
+      "person_id": "cat_rh3_pwo",
+      "source_quote": "追贈恩天水郡顯親左尉",
+      "reading": "宋書明寫顯親縣，注文存「郡／部」；贈官屬賈恩。",
+      "note": "宋書明寫顯親縣，注文存「郡／部」；贈官屬賈恩。",
+      "paragraph_id": "c-nanshi-073-jia-en-complete:p002",
+      "start_codepoint": 17,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-liu-yu/volume-reading.json",
+    "scope_decision": "覆賈恩與妻桓氏，合記事共享原段字界，考桓／栢、改孝義里與贈顯親左尉。",
+    "inspected_sections": [
+      {
+        "first_line": 13,
+        "last_line": 13,
+        "start_codepoint": 0,
+        "end_codepoint": 36
+      },
+      {
+        "first_line": 13,
+        "last_line": 13,
+        "start_codepoint": 36,
+        "end_codepoint": 63
+      },
+      {
+        "first_line": 13,
+        "last_line": 13,
+        "start_codepoint": 63,
+        "end_codepoint": 91
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "cat_rh3_pwo",
+      "related_person_id": "8da_nlb_5fa",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 13,
+      "paragraph_id": "c-nanshi-073-jia-en-wife-complete:p001",
+      "quote": "恩及妻桓氏",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 26,
+      "reading": "426母喪。",
+      "quote": "{{YL|元嘉三年}}母亡",
+      "start_codepoint": 14,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 26,
+      "reading": "栢異文。",
+      "quote": "恩及妻栢氏號哭奔救",
+      "start_codepoint": 52,
+      "end_codepoint": 61
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 26,
+      "reading": "同卒。",
+      "quote": "恩及栢俱燒死",
+      "start_codepoint": 69,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 26,
+      "reading": "贈官。",
+      "quote": "天水郡顯親左尉",
+      "start_codepoint": 93,
+      "end_codepoint": 100
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 21,
+      "reading": "年、母喪。",
+      "quote": "元嘉三年，母亡，居喪過禮。",
+      "start_codepoint": 22,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 21,
+      "reading": "桓、事蹟。",
+      "quote": "恩及妻桓氏號哭奔救",
+      "start_codepoint": 44,
+      "end_codepoint": 53
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 21,
+      "reading": "同卒。",
+      "quote": "恩及桓俱見燒死",
+      "start_codepoint": 64,
+      "end_codepoint": 71
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 21,
+      "reading": "縣左尉。",
+      "quote": "追贈天水郡顯親縣左尉。",
+      "start_codepoint": 89,
+      "end_codepoint": 100
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      82,
+      83
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

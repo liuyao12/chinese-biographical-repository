@@ -1,0 +1,250 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本丘傑",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-qiu-jie/external/yulan0949-ws2611386.wikitext",
+      "title": "《太平御覽》卷九四九蝦蟇引《南史》",
+      "revision": 2611386,
+      "sha256": "6f39a23f222735add925f6e07ecaa2734f2a66da9c07110985dae7b21aaa3bb9",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2611386"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 87,
+      "half": "左",
+      "received_line": 49,
+      "quote": "十四遭母喪",
+      "reading": "文首歲數及喪句；母字據御覽引文校補。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=87",
+      "crop_box": [
+        43,
+        208,
+        115,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "0074427fb9dce955bca2b0dece3ffd06d9805f96910aee8311157b694159abef",
+      "crop_sha256": "828c1260b3c227ef2aaa7e4c12a3faf2ccd022b9dfd7e8e1dbc06186b92f207e",
+      "local_crop_filename": "pdf-87-qiu-jie-opening.jpg"
+    },
+    {
+      "pdf_page": 88,
+      "half": "右",
+      "received_line": 49,
+      "quote": "大明七年，災火焚失之",
+      "reading": "夢語後甌與大明七年火災。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=88",
+      "crop_box": [
+        937,
+        206,
+        1166,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "e349960a0be572eab41211425f05df5ef99fa879d695bf0067a3acb02912b664",
+      "crop_sha256": "48a9df2132879e3120c67088fdd73822964314b504f3621c473f284e02861ce9",
+      "local_crop_filename": "pdf-88-qiu-jie-vessel.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "丘傑",
+      "raw_spans": [
+        {
+          "first_line": 49,
+          "last_line": 49,
+          "start_codepoint": 0,
+          "end_codepoint": 157,
+          "opening": "丘傑字偉跱，吳興烏程人也",
+          "closing": "。大明七年，災火焚失之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-qiu-jie-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "m9o_lrb_o8t",
+      "reading": "歲餘承居喪，為敘事相對年期；母未具名。",
+      "received_line": 49,
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "quote": "歲餘忽夢見母曰",
+      "start_codepoint": 30,
+      "end_codepoint": 37
+    },
+    {
+      "person_id": "m9o_lrb_o8t",
+      "reading": "宋大明七年（463）甌焚，傳文無丘傑卒年。",
+      "received_line": 49,
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "quote": "大明七年，災火焚失之",
+      "start_codepoint": 105,
+      "end_codepoint": 115
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-qiu-jie-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "m9o_lrb_o8t",
+      "source_quote": "丘傑字偉跱，吳興烏程人也",
+      "reading": "御覽引作丘杰、偉峙。依原籍原字另立識別。較早的同名晉吏部郎無烏程及字偉跱旁證。",
+      "note": "御覽引作丘杰、偉峙。依原籍原字另立識別。較早的同名晉吏部郎無烏程及字偉跱旁證。",
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qiu-jie-complete:textual_variant1-13",
+      "kind": "textual_variant",
+      "person_id": "m9o_lrb_o8t",
+      "source_quote": "十四遭母喪",
+      "reading": "嘉靖、四庫作遭喪，通行本據御覽九四九所引南史補母。",
+      "note": "嘉靖、四庫作遭喪，通行本據御覽九四九所引南史補母。",
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qiu-jie-complete:chronology1-30",
+      "kind": "chronology",
+      "person_id": "m9o_lrb_o8t",
+      "source_quote": "歲餘忽夢見母曰",
+      "reading": "歲餘承居喪，為敘事相對年期；母未具名。",
+      "note": "歲餘承居喪，為敘事相對年期；母未具名。",
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "start_codepoint": 30,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qiu-jie-complete:source_review1-98",
+      "kind": "source_review",
+      "person_id": "m9o_lrb_o8t",
+      "source_quote": "丘氏世保此甌",
+      "reading": "甌為丘氏世守舊物。",
+      "note": "甌為丘氏世守舊物。",
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "start_codepoint": 98,
+      "end_codepoint": 104,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qiu-jie-complete:chronology1-105",
+      "kind": "chronology",
+      "person_id": "m9o_lrb_o8t",
+      "source_quote": "大明七年，災火焚失之",
+      "reading": "宋大明七年（463）甌焚，傳文無丘傑卒年。",
+      "note": "宋大明七年（463）甌焚，傳文無丘傑卒年。",
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "start_codepoint": 105,
+      "end_codepoint": 115,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-zhang-chu/volume-reading.json",
+    "scope_decision": "覆丘傑主傳，以御覽卷九四九引文審讀母字及 463 年焚甌。",
+    "inspected_sections": [
+      {
+        "first_line": 49,
+        "last_line": 49,
+        "start_codepoint": 0,
+        "end_codepoint": 157
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": null,
+      "relationship_to_subject": "母",
+      "event_context": "丘傑夢見母",
+      "received_line": 49,
+      "paragraph_id": "c-nanshi-073-qiu-jie-complete:p001",
+      "quote": "死止是分別耳，何事乃爾荼苦。",
+      "start_codepoint": 39,
+      "end_codepoint": 53
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 32,
+      "reading": "年歲與「母」字闕。",
+      "quote": "丘傑字偉跱呉興烏程人也十四遭䘮",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 32,
+      "reading": "大明七年甌焚。",
+      "quote": "丘氏世保此甌{{YL|大明七年}}災火焚失之",
+      "start_codepoint": 82,
+      "end_codepoint": 104
+    },
+    {
+      "path": "source-evidence/nanshi073-qiu-jie/external/yulan0949-ws2611386.wikitext",
+      "revision": 2611386,
+      "sha256": "6f39a23f222735add925f6e07ecaa2734f2a66da9c07110985dae7b21aaa3bb9",
+      "line": 65,
+      "reading": "《御覽》引南史有母，名字作杰、偉峙。",
+      "quote": "丘杰，字偉峙，吳興烏程人也。年十四遭母喪",
+      "start_codepoint": 10,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/nanshi073-qiu-jie/external/yulan0949-ws2611386.wikitext",
+      "revision": 2611386,
+      "sha256": "6f39a23f222735add925f6e07ecaa2734f2a66da9c07110985dae7b21aaa3bb9",
+      "line": 65,
+      "reading": "夢見母。",
+      "quote": "歲餘，夢見母曰",
+      "start_codepoint": 42,
+      "end_codepoint": 49
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      87,
+      88
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

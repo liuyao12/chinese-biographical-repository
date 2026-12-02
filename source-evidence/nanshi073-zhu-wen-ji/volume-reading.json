@@ -1,0 +1,237 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三朱文濟",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+      "title": "《南史》卷七十三王文殊",
+      "revision": 1554284,
+      "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284"
+    },
+    {
+      "path": "source-evidence/liang033-wangyun/ws513423.wikitext",
+      "title": "《南史》卷二十謝瀹及謝覽",
+      "revision": 513423,
+      "sha256": "40009508c2a0915beed1b103fcf714a5103cc66586d1f06e615197f72d9ebb3d",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=513423"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 99,
+      "half": "左",
+      "received_line": 153,
+      "quote": "太守謝瀹命為儒林，不就",
+      "reading": "卷頁最左兩欄，文濟段止不就。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        43,
+        222,
+        142,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "dee183d58bc93665ff95da2680e49a2d94cb4274ccee84ec79cbdd154f51ab8f",
+      "local_crop_filename": "pdf-99-zhu-wen-ji.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "朱文濟",
+      "raw_spans": [
+        {
+          "first_line": 153,
+          "last_line": 153,
+          "start_codepoint": 0,
+          "end_codepoint": 28,
+          "opening": "文濟字敬達，吳興人。自賣",
+          "closing": "太守謝瀹命為儒林，不就。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-zhu-wen-ji-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-zhu-wen-ji-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "1ap_0r7_4y7",
+      "source_quote": "文濟字敬達，吳興人",
+      "reading": "篇中合舉朱文濟，正文載字與郡望。",
+      "note": "篇中合舉朱文濟，正文載字與郡望。",
+      "paragraph_id": "c-nanshi-073-zhu-wen-ji-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhu-wen-ji-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "1ap_0r7_4y7",
+      "source_quote": "自賣以葬母",
+      "reading": "母未具名，喪葬及求資均無紀年。",
+      "note": "母未具名，喪葬及求資均無紀年。",
+      "paragraph_id": "c-nanshi-073-zhu-wen-ji-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhu-wen-ji-complete:identity1-16",
+      "kind": "identity",
+      "person_id": "aa6_83c_juy_DBABAC",
+      "source_quote": "太守謝瀹命為儒林",
+      "reading": "《南齊書》本傳有吳興太守，《南史》王文殊段同稱吳興太守謝瀹。此處接義潔；柳惲鄰另有既存索引，身份未在本段處置。",
+      "note": "《南齊書》本傳有吳興太守，《南史》王文殊段同稱吳興太守謝瀹。此處接義潔；柳惲鄰另有既存索引，身份未在本段處置。",
+      "paragraph_id": "c-nanshi-073-zhu-wen-ji-complete:p001",
+      "start_codepoint": 16,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhu-wen-ji-complete:source_review1-20",
+      "kind": "source_review",
+      "person_id": "1ap_0r7_4y7",
+      "source_quote": "命為儒林，不就",
+      "reading": "《通志》作徴為儒林祭酒，二本文字各錄。朱文濟未就，無任職紀錄。",
+      "note": "《通志》作徴為儒林祭酒，二本文字各錄。朱文濟未就，無任職紀錄。",
+      "paragraph_id": "c-nanshi-073-zhu-wen-ji-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-yu-zhen/volume-reading.json",
+    "scope_decision": "覆朱文濟獨段、文內稱謂及並行見證。",
+    "inspected_sections": [
+      {
+        "first_line": 153,
+        "last_line": 153,
+        "start_codepoint": 0,
+        "end_codepoint": 28
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-073-zong-yuan-qing-complete",
+      "chapter_path": "corpus/nanshi/073-zong-yuan-qing-complete.json",
+      "paragraph_id": "c-nanshi-073-zong-yuan-qing-complete:p001",
+      "reading": "解叔謙傳後合舉具姓名。",
+      "quote": "朱文濟",
+      "start_codepoint": 10,
+      "end_codepoint": 13
+    },
+    {
+      "chapter_id": "c-nanshi-020-xielan-xieju-wangyun",
+      "chapter_path": "corpus/nanshi/020-xielan-xieju-wangyun.json",
+      "paragraph_id": "c-nanshi-020-xielan-xieju-wangyun:p001",
+      "reading": "瀹名、字。",
+      "quote": "顥弟瀹字義潔。",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "chapter_id": "c-nanqishu-043-xieyue",
+      "chapter_path": "corpus/nanqishu/043-xieyue.json",
+      "paragraph_id": "c-nanqishu-043-xieyue:p004",
+      "reading": "本傳官歷與本卷太守稱相合。",
+      "quote": "遷司徒左長史，出爲吳興太守。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "四庫本同段實錄。",
+      "quote": "文濟字敬達呉興人自賣以{{SKchar|1593}}母太守謝{{SKchar|1357}}命為儒林不就",
+      "start_codepoint": 287,
+      "end_codepoint": 338
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "通志同段實錄。",
+      "quote": "文濟字敬達吳興人自賣以葬母太守謝{{SKchar|1357}}徴為儒林祭酒不就",
+      "start_codepoint": 404,
+      "end_codepoint": 443
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+      "revision": 1554284,
+      "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+      "line": 181,
+      "reading": "本卷明具郡名與太守姓名。",
+      "quote": "吳興太守謝瀹聘為功曹，不就。",
+      "start_codepoint": 48,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/liang033-wangyun/ws513423.wikitext",
+      "revision": 513423,
+      "sha256": "40009508c2a0915beed1b103fcf714a5103cc66586d1f06e615197f72d9ebb3d",
+      "line": 88,
+      "reading": "瀹字義潔。",
+      "quote": "顥弟瀹字義潔。",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "path": "source-evidence/liang033-wangyun/ws513423.wikitext",
+      "revision": 513423,
+      "sha256": "40009508c2a0915beed1b103fcf714a5103cc66586d1f06e615197f72d9ebb3d",
+      "line": 104,
+      "reading": "子傳明記曾任吳興。",
+      "quote": "初齊明帝及覽父瀹、東海徐孝嗣並為吳興",
+      "start_codepoint": 90,
+      "end_codepoint": 108
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

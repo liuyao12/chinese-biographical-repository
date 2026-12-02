@@ -1,0 +1,303 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本徐元妻許",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一孫棘附徐元妻許",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 92,
+      "half": "右",
+      "received_line": 79,
+      "quote": "先是，新蔡徐元妻許二十一喪夫",
+      "reading": "全段銜接孫棘妻及錢延慶，三事分明。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=92",
+      "crop_box": [
+        605,
+        231,
+        890,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "4d2083109800dbbae93b4f31b20a59df8b89aa75202ccafb6876d65c4d4de5ba",
+      "crop_sha256": "b32fe69a2482203dba891f6a8eb946e9cae003c23fca2aa30765ef3b15f433a5",
+      "local_crop_filename": "pdf-92-xu-yuan-wife-xu-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "徐元妻許",
+      "raw_spans": [
+        {
+          "first_line": 79,
+          "last_line": 79,
+          "start_codepoint": 0,
+          "end_codepoint": 89,
+          "opening": "先是，新蔡徐元妻許二十一",
+          "closing": "父季。元嘉中，八十餘卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xu-yuan-wife-xu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "b82_py6_xfx",
+      "reading": "許氏二十一歲喪夫，宋書同且明書年二十一。",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "先是，新蔡徐元妻許二十一喪夫",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "person_id": "b82_py6_xfx",
+      "reading": "兩書同元嘉中及八十餘歲，無精確卒年。",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "元嘉中，八十餘卒",
+      "start_codepoint": 80,
+      "end_codepoint": 88
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "b82_py6_xfx",
+      "source_quote": "先是，新蔡徐元妻許二十一喪夫",
+      "reading": "許氏二十一歲喪夫，宋書同且明書年二十一。",
+      "note": "許氏二十一歲喪夫，宋書同且明書年二十一。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:kinship1-15",
+      "kind": "kinship",
+      "person_id": "tt8_mff_syk",
+      "source_quote": "子甄年三歲",
+      "reading": "甄三歲是喪父時齡。",
+      "note": "甄三歲是喪父時齡。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:kinship1-21",
+      "kind": "kinship",
+      "person_id": "9iy_74a_p9d",
+      "source_quote": "父攬湣其年少",
+      "reading": "攬是許氏父，與夫父季別人。",
+      "note": "攬是許氏父，與夫父季別人。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:source_review1-28",
+      "kind": "source_review",
+      "person_id": "ha1_l7i_5xh",
+      "source_quote": "以更適同縣張買",
+      "reading": "議改嫁對象同縣張買；兩書後續有還父及歸徐氏，未見成婚。",
+      "note": "議改嫁對象同縣張買；兩書後續有還父及歸徐氏，未見成婚。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 28,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:kinship1-70",
+      "kind": "kinship",
+      "person_id": "5k1_jjc_yl4",
+      "source_quote": "許歸徐氏，養元父季",
+      "reading": "徐季是徐元父；許歸徐照養。",
+      "note": "徐季是徐元父；許歸徐照養。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 70,
+      "end_codepoint": 79,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-yuan-wife-xu-complete:chronology1-80",
+      "kind": "chronology",
+      "person_id": "b82_py6_xfx",
+      "source_quote": "元嘉中，八十餘卒",
+      "reading": "兩書同元嘉中及八十餘歲，無精確卒年。",
+      "note": "兩書同元嘉中及八十餘歲，無精確卒年。",
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "start_codepoint": 80,
+      "end_codepoint": 88,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-sun-ji/volume-reading.json",
+    "scope_decision": "覆徐元妻許全段，父、夫、夫父、子及議婚對象分係，原文年歲照錄。",
+    "inspected_sections": [
+      {
+        "first_line": 79,
+        "last_line": 79,
+        "start_codepoint": 0,
+        "end_codepoint": 89
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "hpv_dgb_0as",
+      "related_person_id": "b82_py6_xfx",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "徐元妻許",
+      "start_codepoint": 5,
+      "end_codepoint": 9
+    },
+    {
+      "subject_person_id": "b82_py6_xfx",
+      "related_person_id": "9iy_74a_p9d",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "父攬湣其年少",
+      "start_codepoint": 21,
+      "end_codepoint": 27
+    },
+    {
+      "subject_person_id": "b82_py6_xfx",
+      "related_person_id": "tt8_mff_syk",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "子甄年三歲",
+      "start_codepoint": 15,
+      "end_codepoint": 20
+    },
+    {
+      "subject_person_id": "hpv_dgb_0as",
+      "related_person_id": "5k1_jjc_yl4",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-073-xu-yuan-wife-xu-complete:p001",
+      "quote": "養元父季",
+      "start_codepoint": 75,
+      "end_codepoint": 79
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 17,
+      "reading": "與孫棘妻許各人。",
+      "quote": "徐元妻許錢延慶",
+      "start_codepoint": 24,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 40,
+      "reading": "夫亡，許年二十一、子年三。",
+      "quote": "先是新蔡徐元妻許二十一䘮夫子甄年三嵗",
+      "start_codepoint": 157,
+      "end_codepoint": 175
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 40,
+      "reading": "歸夫家、奉養及終年。",
+      "quote": "許歸徐氏飬元父季元嘉中八十餘卒",
+      "start_codepoint": 216,
+      "end_codepoint": 231
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 115,
+      "reading": "宋書明年齡分屬。",
+      "quote": "新蔡徐元妻許，年二十一，喪夫，子甄年三歲",
+      "start_codepoint": 3,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 115,
+      "reading": "父許攬及所議張買。",
+      "quote": "父攬愍其年少，以更適同縣張買",
+      "start_codepoint": 24,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 115,
+      "reading": "另載張買作為。",
+      "quote": "買知不可奪，夜送還攬。許歸徐氏，養元父季",
+      "start_codepoint": 67,
+      "end_codepoint": 87
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 115,
+      "reading": "概年、概歲同。",
+      "quote": "元嘉中，年八十餘，卒",
+      "start_codepoint": 88,
+      "end_codepoint": 98
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      92
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

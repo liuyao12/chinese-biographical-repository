@@ -1,0 +1,263 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本解叔謙",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五樂頤附解仲恭",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 99,
+      "half": "右",
+      "received_line": 147,
+      "quote": "解叔謙字楚梁，雁門人也",
+      "reading": "姓名原文及母疾敘事前半。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        611,
+        232,
+        825,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "98485b1cad993a338c6eb8e16ad1ba87b6c226fddfdebc247a4f273c6f50bfef",
+      "local_crop_filename": "pdf-99-jie-shu-qian-opening.jpg"
+    },
+    {
+      "pdf_page": 99,
+      "half": "左",
+      "received_line": 147,
+      "quote": "齊建武初，以奉朝請征，不至",
+      "reading": "本傳段末，後接六人。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        369,
+        221,
+        591,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "0bdfd300e21edaeb1762eddbcb8e8b959ea77dc781d97b2e921d7c77107483a7",
+      "local_crop_filename": "pdf-99-jie-shu-qian-completion.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "解叔謙",
+      "raw_spans": [
+        {
+          "first_line": 147,
+          "last_line": 147,
+          "start_codepoint": 0,
+          "end_codepoint": 226,
+          "opening": "解叔謙字楚梁，雁門人也<",
+          "closing": "武初，以奉朝請征，不至。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jie-shu-qian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "zqk_nnv_z03",
+      "reading": "建武初記征召，未至，無到任和確年。",
+      "received_line": 147,
+      "paragraph_id": "c-nanshi-073-jie-shu-qian-complete:p001",
+      "quote": "齊建武初，以奉朝請征，不至",
+      "start_codepoint": 153,
+      "end_codepoint": 166
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-jie-shu-qian-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "zqk_nnv_z03",
+      "source_quote": "解叔謙字楚梁，雁門人也",
+      "reading": "南史及通志解叔謙字楚梁，齊書解仲恭、同雁門並稱僑居南郡。因母病、山中老者與所述療物俱合，暫繫齊書既有身份。",
+      "note": "南史及通志解叔謙字楚梁，齊書解仲恭、同雁門並稱僑居南郡。因母病、山中老者與所述療物俱合，暫繫齊書既有身份。",
+      "paragraph_id": "c-nanshi-073-jie-shu-qian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jie-shu-qian-complete:kinship1-12",
+      "kind": "kinship",
+      "person_id": "zqk_nnv_z03",
+      "source_quote": "母有疾，叔謙夜于庭中稽顙祈福",
+      "reading": "母未具名。齊書另載與未名兄弟分財。",
+      "note": "母未具名。齊書另載與未名兄弟分財。",
+      "paragraph_id": "c-nanshi-073-jie-shu-qian-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jie-shu-qian-complete:source_review1-59",
+      "kind": "source_review",
+      "person_id": "zqk_nnv_z03",
+      "source_quote": "乃求訪至宜都郡，遙見山中一老公伐木",
+      "reading": "南史明宜都、伐木，齊書入山遇老父，原文兩型各存。",
+      "note": "南史明宜都、伐木，齊書入山遇老父，原文兩型各存。",
+      "paragraph_id": "c-nanshi-073-jie-shu-qian-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 76,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jie-shu-qian-complete:chronology1-153",
+      "kind": "chronology",
+      "person_id": "zqk_nnv_z03",
+      "source_quote": "齊建武初，以奉朝請征，不至",
+      "reading": "建武初記征召，未至，無到任和確年。",
+      "note": "建武初記征召，未至，無到任和確年。",
+      "paragraph_id": "c-nanshi-073-jie-shu-qian-complete:p001",
+      "start_codepoint": 153,
+      "end_codepoint": 166,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-liu-huai-yin-huai-ze/volume-reading.json",
+    "scope_decision": "覆解叔謙主傳，南齊書解仲恭的同事異名，各存原證。",
+    "inspected_sections": [
+      {
+        "first_line": 147,
+        "last_line": 147,
+        "start_codepoint": 0,
+        "end_codepoint": 226
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "四庫姓名、字、籍。",
+      "quote": "解叔謙字楚梁鴈門人也",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "南史的征召未至。",
+      "quote": "齊建武初以奉朝請徴不至",
+      "start_codepoint": 127,
+      "end_codepoint": 138
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "通志同名、字、籍。",
+      "quote": "解叔謙字楚梁鴈門人也",
+      "start_codepoint": 134,
+      "end_codepoint": 144
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "通志同建武初。",
+      "quote": "建武初以奉朝請徴不至",
+      "start_codepoint": 259,
+      "end_codepoint": 269
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 131,
+      "reading": "齊書附於樂頤。",
+      "quote": "===附 解仲恭===",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 133,
+      "reading": "名、籍及僑居。",
+      "quote": "鴈門解仲恭，亦僑居南郡",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 133,
+      "reading": "兩書同一敘事骨幹。",
+      "quote": "母病經時不差，入山採藥，遇一老父",
+      "start_codepoint": 32,
+      "end_codepoint": 48
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 133,
+      "reading": "齊書本段末，未載奉朝請。",
+      "quote": "至今江陵人猶有識此藤者",
+      "start_codepoint": 98,
+      "end_codepoint": 109
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

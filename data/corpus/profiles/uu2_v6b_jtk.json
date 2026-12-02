@@ -6,7 +6,8 @@
   "identity_note": "吳尉之（吳欣之弟），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "尉之"
+    "尉之",
+    "慰之"
   ],
   "titles": [],
   "addresses": [],
@@ -54,6 +55,50 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·吳欣之",
+      "paragraph_id": "c-nanshi-073-wu-xin-zhi-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "吳欣之，晉陵利城人也。宋元嘉末，弟慰之為武進縣吏。隨王誕起義，元凶遣軍主華欽討之，吏人皆散，慰之獨留見執。將死，欣之詣欽乞代弟命，辭淚哀切，兄弟皆見原。齊建元三年，有詔蠲表之。",
+      "paragraph_ids": [
+        "c-nanshi-073-wu-xin-zhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-wu-xin-zhi-complete:p001:m0017",
+        "c-nanshi-073-wu-xin-zhi-complete:p001:m0046"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-wu-xin-zhi-complete:p001:m0017": "c-nanshi-073-wu-xin-zhi-complete:p001",
+        "c-nanshi-073-wu-xin-zhi-complete:p001:m0046": "c-nanshi-073-wu-xin-zhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0017",
+          "mention_ids": [
+            "c-nanshi-073-wu-xin-zhi-complete:p001:m0017"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0046",
+          "mention_ids": [
+            "c-nanshi-073-wu-xin-zhi-complete:p001:m0046"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-wu-xin-zhi-complete",
+      "source_id": "s-nanshi-073-wu-xin-zhi-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -81,6 +126,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-wu-xin-zhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-wu-xin-zhi-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·吳欣之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·吳欣之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-wu-xin-zhi/volume-reading.json"
         ]
       }
     }
@@ -111,6 +183,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073wuxinzhi-brother",
+      "subject_person_id": "kt2_4ey_bau",
+      "object_person_id": "uu2_v6b_jtk",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟慰之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-wu-xin-zhi-complete",
+          "source_id": "s-nanshi-073-wu-xin-zhi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-wu-xin-zhi-complete:p001",
+          "quote": "吳欣之，晉陵利城人也。宋元嘉末，弟慰之為武進縣吏。隨王誕起義，元凶遣軍主華欽討之，吏人皆散，慰之獨留見執。將死，欣之詣欽乞代弟命，辭淚哀切，兄弟皆見原。齊建元三年，有詔蠲表之。",
+          "subject_person_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "欣之之弟慰之，齊書尉之。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -119,6 +217,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-wu-xin-zhi-complete:chronology1-11",
+      "kind": "chronology",
+      "person_id": "uu2_v6b_jtk",
+      "source_quote": "宋元嘉末，弟慰之為武進縣吏",
+      "reading": "南史嘉靖、四庫、通志慰之、縣吏，齊書尉之、縣戍。同兄名、故事、旌年而判同。",
+      "note": "南史嘉靖、四庫、通志慰之、縣吏，齊書尉之、縣戍。同兄名、故事、旌年而判同。",
+      "paragraph_id": "c-nanshi-073-wu-xin-zhi-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wu-xin-zhi-complete",
+      "source_id": "s-nanshi-073-wu-xin-zhi-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "uu2_v6b_jtk"
   ],
@@ -145,6 +259,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "華欽前請代死。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073wuxinzhi-brother",
+      "subject_person_id": "kt2_4ey_bau",
+      "object_person_id": "uu2_v6b_jtk",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟慰之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-wu-xin-zhi-complete",
+          "source_id": "s-nanshi-073-wu-xin-zhi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-wu-xin-zhi-complete:p001",
+          "quote": "吳欣之，晉陵利城人也。宋元嘉末，弟慰之為武進縣吏。隨王誕起義，元凶遣軍主華欽討之，吏人皆散，慰之獨留見執。將死，欣之詣欽乞代弟命，辭淚哀切，兄弟皆見原。齊建元三年，有詔蠲表之。",
+          "subject_person_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-wu-xin-zhi-complete:p001:m0017"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "欣之之弟慰之，齊書尉之。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

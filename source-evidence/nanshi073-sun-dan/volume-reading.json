@@ -1,0 +1,227 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本孫淡",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五孫淡",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 98,
+      "half": "左",
+      "received_line": 139,
+      "quote": "孫淡，太原人也，世居長沙",
+      "reading": "全段大半，末於家另葉。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=98",
+      "crop_box": [
+        45,
+        211,
+        166,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "bb430a63cac26d46a4f04b352fd1affa1117578ff981e9ceddba9e51539098bd",
+      "crop_sha256": "10305d2e114c763d429dc116073fd83d62c548df3d78bdd297a3a56289a46f84",
+      "local_crop_filename": "pdf-98-sun-dan-main.jpg"
+    },
+    {
+      "pdf_page": 99,
+      "half": "右",
+      "received_line": 139,
+      "quote": "卒於家",
+      "reading": "末欄頂二字承上。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        1100,
+        218,
+        1164,
+        342
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "22656747c1fe2983a8952bc40d1842ee9f59e9ec57e14429f4ebe5c7b10f3a62",
+      "local_crop_filename": "pdf-99-sun-dan-death.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孫淡",
+      "raw_spans": [
+        {
+          "first_line": 139,
+          "last_line": 139,
+          "start_codepoint": 0,
+          "end_codepoint": 57,
+          "opening": "孫淡，太原人也，世居長沙",
+          "closing": "三年，蠲表門閭。卒於家。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-sun-dan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "mth_z3r_k7d",
+      "reading": "481 年南齊旌表，兩史同。",
+      "received_line": 139,
+      "paragraph_id": "c-nanshi-073-sun-dan-complete:p001",
+      "quote": "齊建元三年，蠲表門閭",
+      "start_codepoint": 42,
+      "end_codepoint": 52
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-sun-dan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "mth_z3r_k7d",
+      "source_quote": "孫淡，太原人也，世居長沙",
+      "reading": "世居與本貫分開，齊書作居長沙。",
+      "note": "世居與本貫分開，齊書作居長沙。",
+      "paragraph_id": "c-nanshi-073-sun-dan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-sun-dan-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "mth_z3r_k7d",
+      "source_quote": "事母至孝，母疾，不眠食，以差為期",
+      "reading": "母未具名。齊書另載豫章王任湘州時辟淡。",
+      "note": "母未具名。齊書另載豫章王任湘州時辟淡。",
+      "paragraph_id": "c-nanshi-073-sun-dan-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-sun-dan-complete:chronology1-42",
+      "kind": "chronology",
+      "person_id": "mth_z3r_k7d",
+      "source_quote": "齊建元三年，蠲表門閭",
+      "reading": "481 年南齊旌表，兩史同。",
+      "note": "481 年南齊旌表，兩史同。",
+      "paragraph_id": "c-nanshi-073-sun-dan-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-sun-dan-complete:source_review1-53",
+      "kind": "source_review",
+      "person_id": "mth_z3r_k7d",
+      "source_quote": "卒於家",
+      "reading": "原傳無卒年或年齡，不能承旌表年。",
+      "note": "原傳無卒年或年齡，不能承旌表年。",
+      "paragraph_id": "c-nanshi-073-sun-dan-complete:p001",
+      "start_codepoint": 53,
+      "end_codepoint": 56,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-qiu-guan-xian/volume-reading.json",
+    "scope_decision": "覆孫淡全段，太原、長沙與豫章王辟命及建元三年旌表分記。",
+    "inspected_sections": [
+      {
+        "first_line": 139,
+        "last_line": 139,
+        "start_codepoint": 0,
+        "end_codepoint": 57
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 49,
+      "reading": "籍與居。",
+      "quote": "孫淡太原人也世居長沙",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 49,
+      "reading": "481 對表旌。",
+      "quote": "齊{{YL|建元三年}}蠲表門閭卒於家",
+      "start_codepoint": 35,
+      "end_codepoint": 54
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 37,
+      "reading": "籍與所居。",
+      "quote": "孫淡，太原人也。居長沙",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 37,
+      "reading": "南齊書獨記辟命。",
+      "quote": "豫章王領湘州，辟驃騎行參軍",
+      "start_codepoint": 43,
+      "end_codepoint": 56
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 37,
+      "reading": "481。",
+      "quote": "{{YL|建元三年|481年}}，蠲租稅，表門閭",
+      "start_codepoint": 57,
+      "end_codepoint": 81
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      98,
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

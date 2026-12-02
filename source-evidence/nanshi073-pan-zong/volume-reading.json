@@ -1,0 +1,537 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一潘綜",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 86,
+      "half": "右",
+      "received_line": 35,
+      "quote": "綜與父驃共走避賊",
+      "reading": "起、孫恩之亂、父驃與同行。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=86",
+      "crop_box": [
+        623,
+        225,
+        735,
+        962
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "03f08439c38a4c53eddd1ac3bd5ca706a29a22d88b867c0e7ac5a98acc57a77b",
+      "crop_sha256": "6908d251c1bdad80afc3a88386ede55e6ca0a5cdf5570bbc1f457fde8730d5cb",
+      "local_crop_filename": "pdf-86-pan-zong-opening.jpg"
+    },
+    {
+      "pdf_page": 86,
+      "half": "左",
+      "received_line": 35,
+      "quote": "元嘉四年，有司奏改其裏為純孝裏",
+      "reading": "父子言、另人語、丘沈荐舉、王韶之與純孝里。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=86",
+      "crop_box": [
+        105,
+        221,
+        596,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "03f08439c38a4c53eddd1ac3bd5ca706a29a22d88b867c0e7ac5a98acc57a77b",
+      "crop_sha256": "050e80f3fa41bbca4f59990ef436208fbb87f6d146cf58b237ee681d7993fe94",
+      "local_crop_filename": "pdf-86-pan-zong-speeches-and-awards.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "潘綜",
+      "raw_spans": [
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 0,
+          "end_codepoint": 31,
+          "opening": "潘綜，吳興烏程人也。孫恩",
+          "closing": "村邑，綜與父驃共走避賊。"
+        },
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 69,
+          "end_codepoint": 87,
+          "opening": "綜迎賊叩頭曰：「父年老，",
+          "closing": "：「父年老，乞賜生命。」"
+        },
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 128,
+          "end_codepoint": 288,
+          "opening": "綜抱父于腹下，賊斫綜頭面",
+          "closing": "裏為純孝裏，蠲租布三世。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-pan-zong-complete:p001",
+        "c-nanshi-073-pan-zong-complete:p002",
+        "c-nanshi-073-pan-zong-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "潘驃",
+      "raw_spans": [
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 31,
+          "end_codepoint": 69,
+          "opening": "驃年老行遲，賊轉逼驃。驃",
+          "closing": "幸勿俱死。」驃困乏坐地，"
+        },
+        {
+          "first_line": 35,
+          "last_line": 35,
+          "start_codepoint": 87,
+          "end_codepoint": 128,
+          "opening": "賊至，驃亦請賊曰：「兒年",
+          "closing": "，乞活此兒。」賊因斫驃，"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-pan-piao-complete:p001",
+        "c-nanshi-073-pan-piao-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "a7f_c0a_373",
+      "reading": "東晉隆安間孫恩，吳興之事見其晉書本傳，本條未繫某一日。",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p001",
+      "quote": "孫恩之亂，祅黨攻破村邑",
+      "start_codepoint": 10,
+      "end_codepoint": 21
+    },
+    {
+      "person_id": "yne_6u2_1pu",
+      "reading": "宋元嘉四年（427），宋書同，南史嘉靖、四庫作里。",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "quote": "元嘉四年，有司奏改其裏為純孝裏",
+      "start_codepoint": 138,
+      "end_codepoint": 153
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-pan-zong-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "yne_6u2_1pu",
+      "source_quote": "潘綜，吳興烏程人也",
+      "reading": "兩史及嘉靖、四庫同名、里。",
+      "note": "兩史及嘉靖、四庫同名、里。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:chronology1-10",
+      "kind": "chronology",
+      "person_id": "a7f_c0a_373",
+      "source_quote": "孫恩之亂，祅黨攻破村邑",
+      "reading": "東晉隆安間孫恩，吳興之事見其晉書本傳，本條未繫某一日。",
+      "note": "東晉隆安間孫恩，吳興之事見其晉書本傳，本條未繫某一日。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-piao-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "5xg_3vq_pxg",
+      "source_quote": "驃年老行遲",
+      "reading": "潘驃是潘綜父，前後兩次說話分存。",
+      "note": "潘驃是潘綜父，前後兩次說話分存。",
+      "paragraph_id": "c-nanshi-073-pan-piao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:source_review3-58",
+      "kind": "source_review",
+      "person_id": "yne_6u2_1pu",
+      "source_quote": "賊乃止，父子並得免",
+      "reading": "兩史均記事後父子得免。",
+      "note": "兩史均記事後父子得免。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 58,
+      "end_codepoint": 67,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:textual_variant3-68",
+      "kind": "textual_variant",
+      "person_id": "bj0_ty3_ndr",
+      "source_quote": "鄉人秘書監丘系祖",
+      "reading": "宋書作丘繼祖，南史丘系祖。鄉同吳興烏程、同祕書監，與丘靈鞠祖丘系暫繫一人。",
+      "note": "宋書作丘繼祖，南史丘系祖。鄉同吳興烏程、同祕書監，與丘靈鞠祖丘系暫繫一人。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 68,
+      "end_codepoint": 76,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:textual_variant3-87",
+      "kind": "textual_variant",
+      "person_id": "yne_6u2_1pu",
+      "source_quote": "薦補左戶令史，除遂昌長",
+      "reading": "宋書作廉補左民令史，同遂昌長。",
+      "note": "宋書作廉補左民令史，同遂昌長。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 87,
+      "end_codepoint": 98,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:source_review3-104",
+      "kind": "source_review",
+      "person_id": "yfa_tz5_3ge",
+      "source_quote": "太守王韶之臨郡，發教列上州台",
+      "reading": "宋書具王韶之發教，並列潘綜與吳逵；下贈四言詩六章。",
+      "note": "宋書具王韶之發教，並列潘綜與吳逵；下贈四言詩六章。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 104,
+      "end_codepoint": 118,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-pan-zong-complete:chronology3-138",
+      "kind": "chronology",
+      "person_id": "yne_6u2_1pu",
+      "source_quote": "元嘉四年，有司奏改其裏為純孝裏",
+      "reading": "宋元嘉四年（427），宋書同，南史嘉靖、四庫作里。",
+      "note": "宋元嘉四年（427），宋書同，南史嘉靖、四庫作里。",
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 138,
+      "end_codepoint": 153,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wu-kui/volume-reading.json",
+    "scope_decision": "覆潘綜及父潘驃，奔避、父子與旁人各自言語照字界。王韶之發教與贈詩回引宋書。",
+    "inspected_sections": [
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 0,
+        "end_codepoint": 31
+      },
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 31,
+        "end_codepoint": 69
+      },
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 69,
+        "end_codepoint": 87
+      },
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 87,
+        "end_codepoint": 128
+      },
+      {
+        "first_line": 35,
+        "last_line": 35,
+        "start_codepoint": 128,
+        "end_codepoint": 288
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "yne_6u2_1pu",
+      "related_person_id": "5xg_3vq_pxg",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p001",
+      "quote": "綜與父驃",
+      "start_codepoint": 22,
+      "end_codepoint": 26
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "5xg_3vq_pxg",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-piao-complete:p001",
+      "start_codepoint": 16,
+      "end_codepoint": 31,
+      "opening": "我不能去，汝走可脫，幸勿俱死。",
+      "closing": "我不能去，汝走可脫，幸勿俱死。",
+      "range_sha256": "69a4994c2914ca3cc90594dea3ceeda2d70d0e77642e7d0e2ccd71b7b6df031f"
+    },
+    {
+      "speaker_person_id": "yne_6u2_1pu",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p002",
+      "start_codepoint": 8,
+      "end_codepoint": 17,
+      "opening": "父年老，乞賜生命。",
+      "closing": "父年老，乞賜生命。",
+      "range_sha256": "96f7f5b16a55a9dd75a13a68f54d952142e49cb66a4b32cc63a77bcab83e8e0b"
+    },
+    {
+      "speaker_person_id": "5xg_3vq_pxg",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-piao-complete:p002",
+      "start_codepoint": 10,
+      "end_codepoint": 35,
+      "opening": "兒年少自能走，今為老子不去。老子不惜",
+      "closing": "今為老子不去。老子不惜死，乞活此兒。",
+      "range_sha256": "e5eea503a395a11a53d06bdfdd3e6ecaf8ebf44c6bc2662dc543d5988bd87725"
+    },
+    {
+      "speaker_description": "旁一賊",
+      "received_line": 35,
+      "paragraph_id": "c-nanshi-073-pan-zong-complete:p003",
+      "start_codepoint": 33,
+      "end_codepoint": 57,
+      "opening": "卿欲舉大事，此兒以死救父，云何可殺？",
+      "closing": "此兒以死救父，云何可殺？殺孝子不祥。",
+      "range_sha256": "7e40824465110cf4d083c5a9e35907e61453f1c104df3620201e2a27de8d495a"
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-qiu-xi-complete",
+      "chapter_path": "corpus/nanshi/072-qiu-xi-complete.json",
+      "paragraph_id": "c-nanshi-072-qiu-xi-complete:p001",
+      "reading": "丘靈鞠祖祕書監丘系。",
+      "quote": "祖系，祕書監。",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "姓名、地。",
+      "quote": "潘綜呉興烏程人也",
+      "start_codepoint": 219,
+      "end_codepoint": 227
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "父子。",
+      "quote": "綜與父驃共走避賊",
+      "start_codepoint": 237,
+      "end_codepoint": 245
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "兩位荐舉者。",
+      "quote": "鄉人祕書監丘系祖廷尉沈赤黔",
+      "start_codepoint": 375,
+      "end_codepoint": 388
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "左戶及後任。",
+      "quote": "薦補左戸令史除遂昌長",
+      "start_codepoint": 392,
+      "end_codepoint": 402
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "改里。",
+      "quote": "有司奏改其里為純孝里",
+      "start_codepoint": 445,
+      "end_codepoint": 455
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 47,
+      "reading": "父子。",
+      "quote": "綜與父驃共走避賊",
+      "start_codepoint": 22,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 49,
+      "reading": "丘繼祖。",
+      "quote": "祕書監丘繼祖、廷尉沈赤黔",
+      "start_codepoint": 3,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 49,
+      "reading": "左民。",
+      "quote": "廉補左民令史，除遂昌長",
+      "start_codepoint": 20,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 49,
+      "reading": "發教之兩人一。",
+      "quote": "烏程潘綜守死孝道，全親濟難",
+      "start_codepoint": 101,
+      "end_codepoint": 114
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 49,
+      "reading": "發教之兩人二。",
+      "quote": "烏程吳逵義行純至，列墳成行",
+      "start_codepoint": 115,
+      "end_codepoint": 128
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 51,
+      "reading": "四言贈詩一。",
+      "quote": "東寶惟金，南木有喬",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 53,
+      "reading": "四言贈詩二。",
+      "quote": "唐后明敭，漢宗蒲輪",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 55,
+      "reading": "四言贈詩三。",
+      "quote": "仁義伊在，惟吳惟潘",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 57,
+      "reading": "四言贈詩四。",
+      "quote": "人亦有言，無善不彰",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 59,
+      "reading": "四言贈詩五。",
+      "quote": "江革奉摯，慶祿是荷",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 61,
+      "reading": "四言贈詩六。",
+      "quote": "伊余朽駘，竊服懼盜",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 63,
+      "reading": "427純孝里。",
+      "quote": "元嘉四年，有司奏改其里為純孝里",
+      "start_codepoint": 0,
+      "end_codepoint": 15
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      86
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

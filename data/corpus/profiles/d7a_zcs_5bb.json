@@ -59,6 +59,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-073-tong-chao-zhi-complete-1-17",
+      "title": "太守",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "d7a_zcs_5bb",
+      "attestations": [
+        {
+          "id": "th-nanshi-073-tong-chao-zhi-complete-1-17:a",
+          "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+          "start": 17,
+          "end": 19,
+          "surface": "太守",
+          "person_mention_id": "c-nanshi-073-tong-chao-zhi-complete:p001:m0019",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-tong-chao-zhi-complete",
+          "source_id": "s-nanshi-073-tong-chao-zhi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+          "quote": "永明初，廣陵人童超之二息犯罪爭死，太守劉悛表以聞。",
+          "person_mention_id": "c-nanshi-073-tong-chao-zhi-complete:p001:m0019"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -819,6 +867,76 @@
       "chapter_id": "c-nanshi-059-jiang-yan-complete",
       "source_id": "s-nanshi-059-jiang-yan-complete-ws1553912",
       "work_title": "南史"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·童超之",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "永明初，廣陵人童超之二息犯罪爭死，太守劉悛表以聞。",
+      "paragraph_ids": [
+        "c-nanshi-073-tong-chao-zhi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-tong-chao-zhi-complete:p001:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-tong-chao-zhi-complete:p001:m0019": "c-nanshi-073-tong-chao-zhi-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-tong-chao-zhi-complete:p001:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-tong-chao-zhi-complete:p001:m0019",
+          "mention_ids": [
+            "c-nanshi-073-tong-chao-zhi-complete:p001:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-tong-chao-zhi-complete",
+      "source_id": "s-nanshi-073-tong-chao-zhi-complete-ws1554284",
+      "work_title": "南史"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·謝昌宇",
+      "paragraph_id": "c-nanshi-073-xie-chang-yu-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "昌宇，陳郡人也，為劉悛廣州參軍。孝性甚至。嘗養一鵠，昌宇病二旬，而鵠二旬不食。昌宇亡而鵠遂飛去。",
+      "paragraph_ids": [
+        "c-nanshi-073-xie-chang-yu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-xie-chang-yu-complete:p001:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-xie-chang-yu-complete:p001:m0009": "c-nanshi-073-xie-chang-yu-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-xie-chang-yu-complete:p001:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-xie-chang-yu-complete:p001:m0009",
+          "mention_ids": [
+            "c-nanshi-073-xie-chang-yu-complete:p001:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-xie-chang-yu-complete",
+      "source_id": "s-nanshi-073-xie-chang-yu-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -1060,6 +1178,60 @@
         "transcription_layout": null,
         "collation_witnesses": [
           "source-evidence/nanshi059-jiang-yan/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-tong-chao-zhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-tong-chao-zhi-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·童超之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·童超之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-tong-chao-zhi/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-xie-chang-yu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-xie-chang-yu-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·謝昌宇",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·謝昌宇",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-xie-chang-yu/volume-reading.json"
         ]
       }
     }
@@ -1524,6 +1696,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-039-liuquan-complete",
       "source_id": "s-nanshi-039-liuquan-complete-ws613724"
+    },
+    {
+      "id": "c-nanshi-073-tong-chao-zhi-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "d7a_zcs_5bb",
+      "source_quote": "永明初，廣陵人童超之二息犯罪爭死",
+      "reading": "永明初原無確年，兩史同。",
+      "note": "永明初原無確年，兩史同。",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-tong-chao-zhi-complete",
+      "source_id": "s-nanshi-073-tong-chao-zhi-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-tong-chao-zhi-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "d7a_zcs_5bb",
+      "source_quote": "太守劉悛表以聞",
+      "reading": "南史及齊書止於表聞；通志續「詔皆原其罪」。",
+      "note": "南史及齊書止於表聞；通志續「詔皆原其罪」。",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-tong-chao-zhi-complete",
+      "source_id": "s-nanshi-073-tong-chao-zhi-complete-ws1554284"
     }
   ],
   "person_ids": [

@@ -1,0 +1,354 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三庾道愍",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七庾道愍",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "sources/songshu/song072-ws1997159.wikitext",
+      "title": "《宋書》卷七十二劉休祐",
+      "revision": 1997159,
+      "sha256": "cd2c4382536683f029cb539b03761e815ddbacd14695a3aedcf4ef51b559ebb3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1997159"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 104,
+      "half": "左",
+      "received_line": 197,
+      "quote": "庾道湣，潁川鄢陵人",
+      "reading": "卷頁左首起本傳，籍、祖與求生母。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=104",
+      "crop_box": [
+        36,
+        214,
+        260,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1066
+      ],
+      "raster_sha256": "60b999470d541b9d3e84a5b8fd6490889ba0be45dbea522c5209d428be8cb0da",
+      "crop_sha256": "df29c02bc13056507022bf346d29a46f78d2a80865265487e3076b8d07f1fe6c",
+      "local_crop_filename": "pdf-104-yu-dao-min-entry.jpg"
+    },
+    {
+      "pdf_page": 105,
+      "half": "右",
+      "received_line": 201,
+      "quote": "道湣仕齊，位射聲校尉",
+      "reading": "尋母續文、相板及射聲校尉，後接沙彌。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=105",
+      "crop_box": [
+        772,
+        216,
+        1140,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1067
+      ],
+      "raster_sha256": "2bbba7673cee1433db83309c2a9d287ab4e9d5f138648f792d6d776569e763f8",
+      "crop_sha256": "599b0b003840f952de99cdf2377e16f272385ad365a0f673c2f140f1748d0690",
+      "local_crop_filename": "pdf-105-yu-dao-min-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "庾道湣",
+      "raw_spans": [
+        {
+          "first_line": 197,
+          "last_line": 197,
+          "start_codepoint": 0,
+          "end_codepoint": 162,
+          "opening": "庾道湣，潁川鄢陵人，晉司",
+          "closing": "泣，遠近赴之，莫不揮淚。"
+        },
+        {
+          "first_line": 199,
+          "last_line": 199,
+          "start_codepoint": 0,
+          "end_codepoint": 108,
+          "opening": "道湣尤精相板，宋明帝時，",
+          "closing": "休佑具以狀言，帝乃意解。"
+        },
+        {
+          "first_line": 201,
+          "last_line": 201,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "道湣仕齊，位射聲校尉。族",
+          "closing": "尉。族孫沙彌亦以孝行著。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yu-dao-min-complete:p001",
+        "c-nanshi-073-yu-dao-min-complete:p002",
+        "c-nanshi-073-yu-dao-min-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "gms_yza_i7e",
+      "source_quote": "庾道湣，潁川鄢陵人，晉司空冰之玄孫也",
+      "reading": "庾道湣名作湣，四庫、通志作愍。玄孫據原文，三代中介未名。",
+      "note": "庾道湣名作湣，四庫、通志作愍。玄孫據原文，三代中介未名。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:kinship1-38",
+      "kind": "kinship",
+      "person_id": "uhv_fif_hvc",
+      "source_quote": "其所生母流漂交州，道湣尚在繈褓",
+      "reading": "明載生母，未具名。嬰時母至交州，未誌年。",
+      "note": "明載生母，未具名。嬰時母至交州，未誌年。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p001",
+      "start_codepoint": 38,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:source_review1-59",
+      "kind": "source_review",
+      "person_id": "gms_yza_i7e",
+      "source_quote": "求為廣州綏寧府佐",
+      "reading": "求為是往南尋母的敘事，有職稱而未具任期。",
+      "note": "求為是往南尋母的敘事，有職稱而未具任期。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 67,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:identity1-121",
+      "kind": "identity",
+      "person_id": "uhv_fif_hvc",
+      "source_quote": "旦有一嫗負薪外還，而道湣心動，因訪之，乃其母也",
+      "reading": "一嫗與前文生母同指，旦是寄止翌晨。",
+      "note": "一嫗與前文生母同指，旦是寄止翌晨。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p001",
+      "start_codepoint": 121,
+      "end_codepoint": 144,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:identity2-7",
+      "kind": "identity",
+      "person_id": "3bh_k4m_fg4_E",
+      "source_quote": "宋明帝時，山陽王休佑屢以言語忤顏",
+      "reading": "佑為底文，宋書與四庫作祐。山陽是當時爵。",
+      "note": "佑為底文，宋書與四庫作祐。山陽是當時爵。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:identity2-60",
+      "kind": "identity",
+      "person_id": "jyx_72x_8t2",
+      "source_quote": "休佑以褚彥回詳密，求換其板",
+      "reading": "彥回為褚淵字，通志正文作褚淵。托稱他物者休佑。",
+      "note": "彥回為褚淵字，通志正文作褚淵。托稱他物者休佑。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p002",
+      "start_codepoint": 60,
+      "end_codepoint": 73,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:source_review2-47",
+      "kind": "source_review",
+      "person_id": "gms_yza_i7e",
+      "source_quote": "此乃甚貴，然使人多愆忤。",
+      "reading": "道湣相板而答休佑，時屬宋明帝朝，板本為休佑所有。",
+      "note": "道湣相板而答休佑，時屬宋明帝朝，板本為休佑所有。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p002",
+      "start_codepoint": 47,
+      "end_codepoint": 59,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "gms_yza_i7e",
+      "source_quote": "道湣仕齊，位射聲校尉",
+      "reading": "官至射聲校尉在齊，始任無年。",
+      "note": "官至射聲校尉在齊，始任無年。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-dao-min-complete:kinship3-11",
+      "kind": "kinship",
+      "person_id": "w2c_6w6_x5r",
+      "source_quote": "族孫沙彌亦以孝行著",
+      "reading": "族孫接下文庾冰六世孫。依原旁支稱，不補中介親等。",
+      "note": "族孫接下文庾冰六世孫。依原旁支稱，不補中介親等。",
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p003",
+      "start_codepoint": 11,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jiang-mi-of-yan/volume-reading.json",
+    "scope_decision": "庾道湣三段，母子、玄孫及族孫原詞分列，宋明帝及休佑據本朝本傳旁證。",
+    "inspected_sections": [
+      {
+        "first_line": 197,
+        "last_line": 197,
+        "start_codepoint": 0,
+        "end_codepoint": 162
+      },
+      {
+        "first_line": 199,
+        "last_line": 199,
+        "start_codepoint": 0,
+        "end_codepoint": 108
+      },
+      {
+        "first_line": 201,
+        "last_line": 201,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "paragraph_id": "c-nanshi-073-yu-dao-min-complete:p002",
+      "speaker_person_id": "gms_yza_i7e",
+      "recipient_person_id": "3bh_k4m_fg4_E",
+      "quote": "此乃甚貴，然使人多愆忤。",
+      "start_codepoint": 47,
+      "end_codepoint": 59
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 60,
+      "reading": "愍、氷及玄字形。",
+      "quote": "庾道愍頴川{{SKchar|738}}陵人晉司空氷之{{SKchar|2593}}孫也",
+      "start_codepoint": 2,
+      "end_codepoint": 45
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 60,
+      "reading": "生母與交州。",
+      "quote": "其所生母流漂交州道愍尚在襁褓",
+      "start_codepoint": 60,
+      "end_codepoint": 74
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 60,
+      "reading": "四庫作祐。",
+      "quote": "宋明帝時山陽王休祐",
+      "start_codepoint": 184,
+      "end_codepoint": 193
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 60,
+      "reading": "仕齊與族孫。",
+      "quote": "道愍仕齊位射聲校尉族孫沙彌亦以孝行著",
+      "start_codepoint": 266,
+      "end_codepoint": 284
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 94,
+      "reading": "元孫與玄孫異形。",
+      "quote": "庾道愍潁川{{SKchar|738}}陵人晉司空氷之元孫也",
+      "start_codepoint": 2,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 94,
+      "reading": "通志具淵名。",
+      "quote": "休祐以褚淵詳密求換其板",
+      "start_codepoint": 216,
+      "end_codepoint": 227
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 94,
+      "reading": "通志指梁史，不接錄沙彌本傳。",
+      "quote": "族孫沙彌亦以孝行著列在梁史",
+      "start_codepoint": 262,
+      "end_codepoint": 275
+    },
+    {
+      "path": "sources/songshu/song072-ws1997159.wikitext",
+      "revision": 1997159,
+      "sha256": "cd2c4382536683f029cb539b03761e815ddbacd14695a3aedcf4ef51b559ebb3",
+      "line": 137,
+      "reading": "山陽王為休祐原爵。",
+      "quote": "年十一，封山陽王，食邑二千戶",
+      "start_codepoint": 52,
+      "end_codepoint": 66
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      104,
+      105
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

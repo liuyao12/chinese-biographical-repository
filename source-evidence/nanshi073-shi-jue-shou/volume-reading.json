@@ -1,0 +1,259 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本師覺授",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三宗炳",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    },
+    {
+      "path": "source-evidence/nanshi033-xun-xu/external/sui033-ws2436650.wikitext",
+      "title": "《隋書》卷三十三經籍志",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2436650"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 88,
+      "half": "右",
+      "received_line": 51,
+      "quote": "與外兄宗少文並有素業",
+      "reading": "外兄、苫前題字、孝子傳卷數，及諸辟不就。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=88",
+      "crop_box": [
+        672,
+        208,
+        939,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "e349960a0be572eab41211425f05df5ef99fa879d695bf0067a3acb02912b664",
+      "crop_sha256": "19656deaf16c57012cf36b03758be00da5b9a63df4a5d63292a19d3e081e6867",
+      "local_crop_filename": "pdf-88-shi-jue-shou-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "師覺授",
+      "raw_spans": [
+        {
+          "first_line": 51,
+          "last_line": 51,
+          "start_codepoint": 0,
+          "end_codepoint": 114,
+          "opening": "師覺授字覺授，南陽涅陽人",
+          "closing": "並不就。乃表薦之，會卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-shi-jue-shou-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "grm_1iu_1th",
+      "source_quote": "師覺授字覺授，南陽涅陽人也",
+      "reading": "名、字同形。四庫用湼。",
+      "note": "名、字同形。四庫用湼。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "nwk_pqi_g48",
+      "source_quote": "與外兄宗少文並有素業",
+      "reading": "宗少文即宗炳，宋書本傳母為同郡師氏；外兄原稱保留，近屬世系尚未具證。",
+      "note": "宗少文即宗炳，宋書本傳母為同郡師氏；外兄原稱保留，近屬世系尚未具證。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:source_review1-46",
+      "kind": "source_review",
+      "person_id": "grm_1iu_1th",
+      "source_quote": "至孝師君苫前",
+      "reading": "函面題語；遇持函者與家中哭事未具名。",
+      "note": "函面題語；遇持函者與家中哭事未具名。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 46,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:source_review1-79",
+      "kind": "source_review",
+      "person_id": "grm_1iu_1th",
+      "source_quote": "後撰孝子傳八卷",
+      "reading": "隋書經籍志同。",
+      "note": "隋書經籍志同。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:source_review1-87",
+      "kind": "source_review",
+      "person_id": "grm_1iu_1th",
+      "source_quote": "宋臨川王義慶辟為州祭酒、主簿，並不就",
+      "reading": "兩項辟命均未就職，劉義慶所辟未載年月。",
+      "note": "兩項辟命均未就職，劉義慶所辟未載年月。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 87,
+      "end_codepoint": 105,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-shi-jue-shou-complete:chronology1-106",
+      "kind": "chronology",
+      "person_id": "grm_1iu_1th",
+      "source_quote": "乃表薦之，會卒",
+      "reading": "先辟不就再上表，傳文無卒年。",
+      "note": "先辟不就再上表，傳文無卒年。",
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "start_codepoint": 106,
+      "end_codepoint": 113,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-qiu-jie/volume-reading.json",
+    "scope_decision": "覆師覺授主傳，宗炳母師氏同族證與外兄原稱並記，核隋志書目。",
+    "inspected_sections": [
+      {
+        "first_line": 51,
+        "last_line": 51,
+        "start_codepoint": 0,
+        "end_codepoint": 114
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "grm_1iu_1th",
+      "related_person_id": "nwk_pqi_g48",
+      "relationship": "maternal_older_cousin",
+      "source_term": "外兄",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "quote": "與外兄宗少文並有素業",
+      "start_codepoint": 14,
+      "end_codepoint": 24
+    }
+  ],
+  "documented_inscriptions": [
+    {
+      "by_authority": "持書者未名",
+      "subject_person_id": "grm_1iu_1th",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-073-shi-jue-shou-complete:p001",
+      "quote": "至孝師君苫前",
+      "start_codepoint": 46,
+      "end_codepoint": 52
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 33,
+      "reading": "名字、同郡與外兄。",
+      "quote": "師覺授字覺授南陽湼陽人也與外兄宗少文",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 33,
+      "reading": "撰述卷數。",
+      "quote": "後撰孝子傳八卷",
+      "start_codepoint": 67,
+      "end_codepoint": 74
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 33,
+      "reading": "兩職均未就。",
+      "quote": "宋臨川王義慶辟為州祭酒主簿並不就",
+      "start_codepoint": 74,
+      "end_codepoint": 90
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 32,
+      "reading": "宗少文即宗炳。",
+      "quote": "宗炳字少文，南陽湼陽人也",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 32,
+      "reading": "與外兄親稱相容，親系精細環節付闕。",
+      "quote": "母同郡師氏",
+      "start_codepoint": 29,
+      "end_codepoint": 34
+    },
+    {
+      "path": "source-evidence/nanshi033-xun-xu/external/sui033-ws2436650.wikitext",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "line": 929,
+      "reading": "書名、卷數、作者俱同。",
+      "quote": "《孝子傳》八卷師覺授撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      88
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

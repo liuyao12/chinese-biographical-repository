@@ -55,6 +55,50 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·乘公濟妻姚氏",
+      "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "又吳興乘公濟妻姚氏，生二男，而公濟及兄公願、幹伯並卒，各有一子，姚養育之，賣田宅為取婦，自與二男寄止鄰家。明帝詔為其二子婚，表閭復徭役。",
+      "paragraph_ids": [
+        "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007",
+        "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0032"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+        "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0032": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007",
+          "mention_ids": [
+            "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0032",
+          "mention_ids": [
+            "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0032"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+      "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -84,6 +128,33 @@
           "source-evidence/nanqi055-roll/filial-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·乘公濟妻姚氏",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·乘公濟妻姚氏",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-cheng-gong-ji-wife-yao/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -109,6 +180,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本段所生與所養兒童分辨。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073chenggongjiwifeyao-spouse",
+      "subject_person_id": "ohr_9ae_yil",
+      "object_person_id": "mo2_4vl_i2m",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "乘公濟妻姚氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+          "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+          "quote": "又吳興乘公濟妻姚氏，生二男，而公濟及兄公願、幹伯並卒，各有一子，姚養育之，賣田宅為取婦，自與二男寄止鄰家。明帝詔為其二子婚，表閭復徭役。",
+          "subject_person_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "姚氏為公濟妻。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -148,6 +245,48 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598"
+    },
+    {
+      "id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:kinship1-1",
+      "kind": "kinship",
+      "person_id": "mo2_4vl_i2m",
+      "source_quote": "吳興乘公濟妻姚氏，生二男",
+      "reading": "夫公濟；所生二男未具名。",
+      "note": "夫公濟；所生二男未具名。",
+      "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+      "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:source_review1-32",
+      "kind": "source_review",
+      "person_id": "mo2_4vl_i2m",
+      "source_quote": "姚養育之，賣田宅為取婦，自與二男寄止鄰家",
+      "reading": "所扶養的遺孤與姚氏二男照敘事先後記，未把欣之、天保當作姚親生。",
+      "note": "所扶養的遺孤與姚氏二男照敘事先後記，未把欣之、天保當作姚親生。",
+      "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 52,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+      "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:chronology1-53",
+      "kind": "chronology",
+      "person_id": "mo2_4vl_i2m",
+      "source_quote": "明帝詔為其二子婚，表閭復徭役",
+      "reading": "明帝為齊明帝蕭鸞，齊書段首建武三年（496）。詔下二子未另出姓名。",
+      "note": "明帝為齊明帝蕭鸞，齊書段首建武三年（496）。詔下二子未另出姓名。",
+      "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+      "start_codepoint": 53,
+      "end_codepoint": 67,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+      "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284"
     }
   ],
   "person_ids": [
@@ -176,6 +315,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本段所生與所養兒童分辨。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073chenggongjiwifeyao-spouse",
+      "subject_person_id": "ohr_9ae_yil",
+      "object_person_id": "mo2_4vl_i2m",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "乘公濟妻姚氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete",
+          "source_id": "s-nanshi-073-cheng-gong-ji-wife-yao-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001",
+          "quote": "又吳興乘公濟妻姚氏，生二男，而公濟及兄公願、幹伯並卒，各有一子，姚養育之，賣田宅為取婦，自與二男寄止鄰家。明帝詔為其二子婚，表閭復徭役。",
+          "subject_person_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-073-cheng-gong-ji-wife-yao-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "姚氏為公濟妻。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

@@ -127,6 +127,69 @@
       "chapter_id": "c-songshu-059-zhangchang",
       "source_id": "s-songshu-059-zhangchang",
       "work_title": "宋書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·崔懷順",
+      "paragraph_id": "c-nanshi-073-cui-huai-shun-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "崔懷順，清河東武城人也。父邪利，魯郡太守，宋元嘉中為魏所獲。懷順與妻房氏篤愛，聞父見虜，即日遣妻，布衣蔬食如居喪禮，歲時北向流涕。邪利後仕魏，書戒懷順不許如此。懷順得書更號泣。懷順從叔模為滎陽太守，亦入魏，模子雖居處改節，不廢婚宦",
+      "paragraph_ids": [
+        "c-nanshi-073-cui-huai-shun-complete:p001",
+        "c-nanshi-073-cui-huai-shun-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0013",
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0065",
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0142",
+        "c-nanshi-073-cui-huai-shun-complete:p002:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0013": "c-nanshi-073-cui-huai-shun-complete:p001",
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0065": "c-nanshi-073-cui-huai-shun-complete:p001",
+        "c-nanshi-073-cui-huai-shun-complete:p001:m0142": "c-nanshi-073-cui-huai-shun-complete:p001",
+        "c-nanshi-073-cui-huai-shun-complete:p002:m0020": "c-nanshi-073-cui-huai-shun-complete:p002"
+      },
+      "mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-073-cui-huai-shun-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0065",
+          "mention_ids": [
+            "c-nanshi-073-cui-huai-shun-complete:p001:m0065"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0142",
+          "mention_ids": [
+            "c-nanshi-073-cui-huai-shun-complete:p001:m0142"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cui-huai-shun-complete:p002:m0020",
+          "mention_ids": [
+            "c-nanshi-073-cui-huai-shun-complete:p002:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+      "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -154,6 +217,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·崔懷順",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·崔懷順",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-cui-huai-shun/volume-reading.json"
         ]
       }
     },
@@ -212,6 +302,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073cuihuaishun-father",
+      "subject_person_id": "3iy_odt_bv3",
+      "object_person_id": "w24_xki_l2n",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邪利"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+          "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cui-huai-shun-complete:p001",
+          "quote": "崔懷順，清河東武城人也。父邪利，魯郡太守，宋元嘉中為魏所獲。懷順與妻房氏篤愛，聞父見虜，即日遣妻，布衣蔬食如居喪禮，歲時北向流涕。邪利後仕魏，書戒懷順不許如此。懷順得書更號泣。懷順從叔模為滎陽太守，亦入魏，模子雖居處改節，不廢婚宦。宋大明中，懷順宗人冀州刺史元孫北使魏，魏人問之曰：「崔邪利、模並力屈歸命，二家子侄出處不同，義將安在？」元孫曰：「王尊驅驥，王陽回車，欲令忠孝並弘，臣子兩遂。」",
+          "subject_person_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、南齊書同父為邪利。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -220,6 +336,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-cui-huai-shun-complete:chronology1-12",
+      "kind": "chronology",
+      "person_id": "w24_xki_l2n",
+      "source_quote": "父邪利，魯郡太守，宋元嘉中為魏所獲",
+      "reading": "宋書紀繫 450 十一月戊子鄒山、兼陽平；魏書真君十一年韓文曄自述同年同地，稱歸國。",
+      "note": "宋書紀繫 450 十一月戊子鄒山、兼陽平；魏書真君十一年韓文曄自述同年同地，稱歸國。",
+      "paragraph_id": "c-nanshi-073-cui-huai-shun-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 29,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+      "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-cui-huai-shun-complete:source_review1-65",
+      "kind": "source_review",
+      "person_id": "w24_xki_l2n",
+      "source_quote": "邪利後仕魏",
+      "reading": "南齊書稱中書，魏書見受廣寧太守，官稱均有原證，無從定完整次序。",
+      "note": "南齊書稱中書，魏書見受廣寧太守，官稱均有原證，無從定完整次序。",
+      "paragraph_id": "c-nanshi-073-cui-huai-shun-complete:p001",
+      "start_codepoint": 65,
+      "end_codepoint": 70,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+      "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "w24_xki_l2n"
   ],
@@ -246,6 +392,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "魏書所記邪利二子中有懷順。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073cuihuaishun-father",
+      "subject_person_id": "3iy_odt_bv3",
+      "object_person_id": "w24_xki_l2n",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父邪利"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cui-huai-shun-complete",
+          "source_id": "s-nanshi-073-cui-huai-shun-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cui-huai-shun-complete:p001",
+          "quote": "崔懷順，清河東武城人也。父邪利，魯郡太守，宋元嘉中為魏所獲。懷順與妻房氏篤愛，聞父見虜，即日遣妻，布衣蔬食如居喪禮，歲時北向流涕。邪利後仕魏，書戒懷順不許如此。懷順得書更號泣。懷順從叔模為滎陽太守，亦入魏，模子雖居處改節，不廢婚宦。宋大明中，懷順宗人冀州刺史元孫北使魏，魏人問之曰：「崔邪利、模並力屈歸命，二家子侄出處不同，義將安在？」元孫曰：「王尊驅驥，王陽回車，欲令忠孝並弘，臣子兩遂。」",
+          "subject_person_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-cui-huai-shun-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、南齊書同父為邪利。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

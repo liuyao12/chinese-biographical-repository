@@ -1,0 +1,185 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本蕭矯妻羊",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 95,
+      "half": "左",
+      "received_line": 107,
+      "quote": "蕭矯妻羊字淑禕",
+      "reading": "蕭矯妻、字、父母和夜中所見，令字刻本仍見。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=95",
+      "crop_box": [
+        156,
+        207,
+        364,
+        958
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "1ab055178a29a828bd6a65e39d3aba2bb3ba12f891ee4b034404dd207e48fc49",
+      "crop_sha256": "44f1495a9e48753cbd8206b12d9ca75ad61b812dc28e77b9c3d660e5ed44765a",
+      "local_crop_filename": "pdf-95-xiao-jiao-wife-yang.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蕭矯妻羊",
+      "raw_spans": [
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 0,
+          "end_codepoint": 115,
+          "opening": "蕭矯妻羊字淑禕，性至孝，",
+          "closing": "訖不見。明日如言而疾愈。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xiao-jiao-wife-yang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xiao-jiao-wife-yang-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "jhi_epn_s5d",
+      "source_quote": "蕭矯妻羊字淑禕",
+      "reading": "丈夫蕭矯，妻羊氏，字淑禕；通志作淑褘。無夫室以外世系。",
+      "note": "丈夫蕭矯，妻羊氏，字淑禕；通志作淑褘。無夫室以外世系。",
+      "paragraph_id": "c-nanshi-073-xiao-jiao-wife-yang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xiao-jiao-wife-yang-complete:source_review1-12",
+      "kind": "source_review",
+      "person_id": "jhi_epn_s5d",
+      "source_quote": "居父喪，哭輒吐血。母嘗有疾",
+      "reading": "父母俱未具名，父喪與母疾各事無確年。",
+      "note": "父母俱未具名，父喪與母疾各事無確年。",
+      "paragraph_id": "c-nanshi-073-xiao-jiao-wife-yang-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xiao-jiao-wife-yang-complete:textual_variant1-50",
+      "kind": "textual_variant",
+      "person_id": "jhi_epn_s5d",
+      "source_quote": "若人無患，今洩氣在亥",
+      "reading": "南史通行作人、今，嘉靖與四庫用令，通志母、今；枯桑君僅見所報自稱。",
+      "note": "南史通行作人、今，嘉靖與四庫用令，通志母、今；枯桑君僅見所報自稱。",
+      "paragraph_id": "c-nanshi-073-xiao-jiao-wife-yang-complete:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xianyu-siblings/volume-reading.json",
+    "scope_decision": "覆蕭矯妻羊氏，氏、字、夫及本傳未具名的父母，附傳續覆。",
+    "inspected_sections": [
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 0,
+        "end_codepoint": 115
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "jm2_okv_1eq",
+      "related_person_id": "jhi_epn_s5d",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-073-xiao-jiao-wife-yang-complete:p001",
+      "quote": "蕭矯妻羊",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "氏、字、夫。",
+      "quote": "蕭矯妻羊字淑禕性至孝",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "人、令。",
+      "quote": "若人無患令泄氣在亥",
+      "start_codepoint": 43,
+      "end_codepoint": 52
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "字末褘。",
+      "quote": "蕭矯妻羊字淑褘性至孝",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "通志母、今，南史首句人。",
+      "quote": "若母無患今泄氣在亥",
+      "start_codepoint": 43,
+      "end_codepoint": 52
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      95
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

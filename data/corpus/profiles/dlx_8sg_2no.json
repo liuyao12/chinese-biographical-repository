@@ -11,6 +11,54 @@
   ],
   "titles": [
     {
+      "id": "th-nanshi-073-xu-zhao-xian-complete-1-178",
+      "title": "雍州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "dlx_8sg_2no",
+      "attestations": [
+        {
+          "id": "th-nanshi-073-xu-zhao-xian-complete-1-178:a",
+          "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+          "start": 178,
+          "end": 182,
+          "surface": "雍州刺史",
+          "person_mention_id": "c-nanshi-073-xu-zhao-xian-complete:p001:m0182",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-xu-zhao-xian-complete",
+          "source_id": "s-nanshi-073-xu-zhao-xian-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+          "quote": "許昭先，義興人也。叔父肇之坐事繫獄，七年不判。子侄二十許人，昭先家最貧薄，專獨料訴，無日在家，餉饋肇之，莫非珍新。資產既盡，賣宅以充之。肇之諸子倦怠，唯昭先無有懈息，如是七載。尚書沈演之嘉其操行，肇之事由此得釋。昭先舅夫妻並疫病死亡，家貧無以殯送，昭先賣衣物以營殯葬。舅子三人並幼，贍護皆得成長。昭先父母皆老病，家無僮役，竭力致養，甘旨必從。宗黨嘉其孝行。雍州刺史劉真道板為征虜參軍，昭先以親老不就；補迎主簿，昭先以叔未仕，又固辭。",
+          "person_mention_id": "c-nanshi-073-xu-zhao-xian-complete:p001:m0182"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    },
+    {
       "id": "th-song047-031",
       "person_id": "dlx_8sg_2no",
       "title": "錢唐令",
@@ -1072,10 +1120,72 @@
       "chapter_id": "c-songshu-047-liuzhendao",
       "source_id": "s-songshu-047-liuzhendao-ws2190557",
       "work_title": "宋書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·許昭先",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "。昭先父母皆老病，家無僮役，竭力致養，甘旨必從。宗黨嘉其孝行。雍州刺史劉真道板為征虜參軍，昭先以親老不就；補迎主簿，昭先以叔未仕，又固辭。",
+      "paragraph_ids": [
+        "c-nanshi-073-xu-zhao-xian-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-xu-zhao-xian-complete:p001:m0182"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-xu-zhao-xian-complete:p001:m0182": "c-nanshi-073-xu-zhao-xian-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-xu-zhao-xian-complete:p001:m0182",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-xu-zhao-xian-complete:p001:m0182",
+          "mention_ids": [
+            "c-nanshi-073-xu-zhao-xian-complete:p001:m0182"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-xu-zhao-xian-complete",
+      "source_id": "s-nanshi-073-xu-zhao-xian-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-073-xu-zhao-xian-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-xu-zhao-xian-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·許昭先",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·許昭先",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-xu-zhao-xian/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-047-liuhuaisu",
       "work_id": "w-songshu",
@@ -1476,6 +1586,20 @@
   ],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:source_review1-178",
+      "kind": "source_review",
+      "person_id": "dlx_8sg_2no",
+      "source_quote": "雍州刺史劉真道板為征虜參軍，昭先以親老不就",
+      "reading": "劉真道為刺史，昭先辭參軍。兩人職分不混。",
+      "note": "劉真道為刺史，昭先辭參軍。兩人職分不混。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 178,
+      "end_codepoint": 199,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-xu-zhao-xian-complete",
+      "source_id": "s-nanshi-073-xu-zhao-xian-complete-ws1554284"
+    },
     {
       "id": "c-songshu-047-liuzhendao:received_sentence1-0",
       "kind": "received_sentence",

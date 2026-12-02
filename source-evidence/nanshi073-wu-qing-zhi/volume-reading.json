@@ -1,0 +1,246 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本吳慶之",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "sources/nanqishu/nanqishu032-ws1513918.wikitext",
+      "title": "《南齊書》卷三十二王琨",
+      "revision": 1513918,
+      "sha256": "cc9c36ced8f64c3c359c76836ae56968c8a13c4a3b3c19a416575737314b0061",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513918"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 94,
+      "half": "左",
+      "received_line": 99,
+      "quote": "吳慶之字文悅，濮陽人也",
+      "reading": "嘉靖作江興；後句吳興太守，通行據通志改首句。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        46,
+        213,
+        334,
+        971
+      ],
+      "raster_size": [
+        1200,
+        1067
+      ],
+      "raster_sha256": "0678d8d7a6fd4b968ac29878053e527a69d5e0becf75c2f9825ffda605a15462",
+      "crop_sha256": "a593ac8f7a19f01f894c60e5b3d851f12932334fda10e38025893791359bec60",
+      "local_crop_filename": "pdf-94-wu-qing-zhi-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳慶之",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 0,
+          "end_codepoint": 207,
+          "opening": "吳慶之字文悅，濮陽人也，",
+          "closing": "。琨追謝之，望塵不及矣。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-wu-qing-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-wu-qing-zhi-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "z24_464_re1",
+      "source_quote": "吳慶之字文悅，濮陽人也，寓居吳興",
+      "reading": "四庫、嘉靖在寓居用江；通志與通行本吳，後句吳興太守亦相合。籍貫與寓居分。",
+      "note": "四庫、嘉靖在寓居用江；通志與通行本吳，後句吳興太守亦相合。籍貫與寓居分。",
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-qing-zhi-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "2n6_7xk_5ov",
+      "source_quote": "宋江夏王義恭為揚州，召為西曹書佐",
+      "reading": "劉義恭在揚州，其府召吳慶之為西曹書佐；本傳不定年月。",
+      "note": "劉義恭在揚州，其府召吳慶之為西曹書佐；本傳不定年月。",
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-qing-zhi-complete:chronology1-34",
+      "kind": "chronology",
+      "person_id": "z24_464_re1",
+      "source_quote": "及義恭誅，慶之自傷為吏無狀，不復肯仕",
+      "reading": "義恭遇害後不仕，吳慶之卒無紀年。",
+      "note": "義恭遇害後不仕，吳慶之卒無紀年。",
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "start_codepoint": 34,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-qing-zhi-complete:source_review1-58",
+      "kind": "source_review",
+      "person_id": "x8e_w7w_w75",
+      "source_quote": "後王琨為吳興太守，欲召為功曹",
+      "reading": "王琨本句吳興太守，南齊書另有同名者任義興太守；身份暫不合。吳慶之拒召。",
+      "note": "王琨本句吳興太守，南齊書另有同名者任義興太守；身份暫不合。吳慶之拒召。",
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "start_codepoint": 58,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-qing-zhi-complete:textual_variant1-107",
+      "kind": "textual_variant",
+      "person_id": "z24_464_re1",
+      "source_quote": "蓄魚於樹，棲鳥於泉耳",
+      "reading": "通志作淵。格言屬吳慶之辭，未另置人物。",
+      "note": "通志作淵。格言屬吳慶之辭，未另置人物。",
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "start_codepoint": 107,
+      "end_codepoint": 117,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-gu-jiang-three/volume-reading.json",
+    "scope_decision": "覆吳慶之全段，江興／吳興及王琨所招功曹與所任職分開。",
+    "inspected_sections": [
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 0,
+        "end_codepoint": 207
+      }
+    ]
+  },
+  "identity_candidates": [
+    {
+      "person_id": "x8e_w7w_w75",
+      "candidate_person_id": "7r6_k52_qji_ABAACA",
+      "status": "unresolved",
+      "reading": "同名王琨在齊書本傳有義興太守，與本篇吳興官稱待辨。",
+      "received_line": 99,
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "quote": "王琨為吳興太守",
+      "start_codepoint": 59,
+      "end_codepoint": 66
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "z24_464_re1",
+      "received_line": 99,
+      "paragraph_id": "c-nanshi-073-wu-qing-zhi-complete:p001",
+      "quote": "走素無人世情，直以明府見接有禮，所以奔走歲時。若欲見吏，則是蓄魚於樹，棲鳥於泉耳。",
+      "start_codepoint": 77,
+      "end_codepoint": 118
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 43,
+      "reading": "江興舊讀。",
+      "quote": "呉慶之字文悦濮陽人也寓居江興",
+      "start_codepoint": 211,
+      "end_codepoint": 225
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 43,
+      "reading": "後段作吳興。",
+      "quote": "王琨為呉興太守欲召為功曹",
+      "start_codepoint": 261,
+      "end_codepoint": 273
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 78,
+      "reading": "通志作吳興，通行本校據。",
+      "quote": "吳慶之字文悦濮陽人也寓居吳興",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 78,
+      "reading": "同辭。",
+      "quote": "走素無人世情直以明府見接有禮",
+      "start_codepoint": 81,
+      "end_codepoint": 95
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 78,
+      "reading": "通志淵，南史泉。",
+      "quote": "栖鳥於淵耳",
+      "start_codepoint": 111,
+      "end_codepoint": 116
+    },
+    {
+      "path": "sources/nanqishu/nanqishu032-ws1513918.wikitext",
+      "revision": 1513918,
+      "sha256": "cc9c36ced8f64c3c359c76836ae56968c8a13c4a3b3c19a416575737314b0061",
+      "line": 13,
+      "reading": "另一王琨本傳作義興太守，與吳興地不同。",
+      "quote": "義興太守",
+      "start_codepoint": 108,
+      "end_codepoint": 112
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      94
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -45,6 +45,41 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·永興王氏女",
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "年五歲，得毒病，兩目皆盲。性至孝，年二十父死，臨屍一叫，眼皆血出。小妹娥舐其血，左目即開，時人稱為孝感。",
+      "paragraph_ids": [
+        "c-nanshi-073-wang-daughters-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-wang-daughters-complete:p001:m0044"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-wang-daughters-complete:p001:m0044": "c-nanshi-073-wang-daughters-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0044",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0044",
+          "mention_ids": [
+            "c-nanshi-073-wang-daughters-complete:p001:m0044"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-wang-daughters-complete",
+      "source_id": "s-nanshi-073-wang-daughters-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +107,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-wang-daughters-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-wang-daughters-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·永興王氏女",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·永興王氏女",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-wang-daughters/volume-reading.json"
         ]
       }
     }
@@ -102,6 +164,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073wangdaughters-younger-sister",
+      "subject_person_id": "jsn_kyr_dde",
+      "object_person_id": "2v6_ovr_kcc",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "小妹娥"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-wang-daughters-complete",
+          "source_id": "s-nanshi-073-wang-daughters-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+          "quote": "又永興概中裏王氏女年五歲，得毒病，兩目皆盲。性至孝，年二十父死，臨屍一叫，眼皆血出。小妹娥舐其血，左目即開，時人稱為孝感。",
+          "subject_person_mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0006",
+          "object_person_mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0044"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "娥為王氏女小妹。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -110,6 +198,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-wang-daughters-complete:kinship1-42",
+      "kind": "kinship",
+      "person_id": "2v6_ovr_kcc",
+      "source_quote": "小妹娥舐其血",
+      "reading": "娥為其小妹。南史、南齊書所傳「左目即開」為孝義敘事，與家世別記。",
+      "note": "娥為其小妹。南史、南齊書所傳「左目即開」為孝義敘事，與家世別記。",
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 48,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wang-daughters-complete",
+      "source_id": "s-nanshi-073-wang-daughters-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "2v6_ovr_kcc"
   ],
@@ -136,6 +240,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "失明故事中妹以名見。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073wangdaughters-younger-sister",
+      "subject_person_id": "jsn_kyr_dde",
+      "object_person_id": "2v6_ovr_kcc",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "小妹娥"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-wang-daughters-complete",
+          "source_id": "s-nanshi-073-wang-daughters-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+          "quote": "又永興概中裏王氏女年五歲，得毒病，兩目皆盲。性至孝，年二十父死，臨屍一叫，眼皆血出。小妹娥舐其血，左目即開，時人稱為孝感。",
+          "subject_person_mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0006",
+          "object_person_mention_id": "c-nanshi-073-wang-daughters-complete:p001:m0044"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "娥為王氏女小妹。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

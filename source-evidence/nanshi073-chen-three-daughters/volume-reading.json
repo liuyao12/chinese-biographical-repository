@@ -1,0 +1,275 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本會稽陳氏三女",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五韓係伯附陳氏",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 96,
+      "half": "右",
+      "received_line": 117,
+      "quote": "會稽寒人陳氏，有三女",
+      "reading": "右半尾欄起。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        617,
+        792,
+        679,
+        965
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "67ef361e482a78eea89c7a553e557117312baef510f2b3b8629db7410e040d4f",
+      "local_crop_filename": "pdf-96-chen-three-daughters-opening.jpg"
+    },
+    {
+      "pdf_page": 96,
+      "half": "左",
+      "received_line": 117,
+      "quote": "祖父母尋相繼卒",
+      "reading": "三女同葬。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        352,
+        214,
+        592,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "2f1bddbd7117de925e34a03efa4502259c3ec99a142cd6675e9f6b03b79cfaf6",
+      "local_crop_filename": "pdf-96-chen-three-daughters-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "會稽陳氏三女",
+      "raw_spans": [
+        {
+          "first_line": 117,
+          "last_line": 117,
+          "start_codepoint": 0,
+          "end_codepoint": 113,
+          "opening": "又會稽寒人陳氏，有三女，",
+          "closing": "自營殯葬，為庵舍居墓側。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-chen-three-daughters-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-chen-three-daughters-complete:source_review1-1",
+      "kind": "source_review",
+      "person_id": "5zw_o00_ep5",
+      "source_quote": "會稽寒人陳氏，有三女，無男",
+      "reading": "南史及通志有寒字，齊書作會稽人。三女皆未載名字。",
+      "note": "南史及通志有寒字，齊書作會稽人。三女皆未載名字。",
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-three-daughters-complete:kinship1-15",
+      "kind": "kinship",
+      "person_id": "5zw_o00_ep5",
+      "source_quote": "祖父母年八九十，老無所知，父篤癃病，母不安其室",
+      "reading": "各輩未具名，八九十為祖父母並列概齡。",
+      "note": "各輩未具名，八九十為祖父母並列概齡。",
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-three-daughters-complete:source_review1-43",
+      "kind": "source_review",
+      "person_id": "5zw_o00_ep5",
+      "source_quote": "三女相率於西湖采菱蓴，更日至市貨賣",
+      "reading": "三女輪流為事，文無可分各次。",
+      "note": "三女輪流為事，文無可分各次。",
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-three-daughters-complete:source_review1-79",
+      "kind": "source_review",
+      "person_id": "5zw_o00_ep5",
+      "source_quote": "長女自傷煢獨，誓不肯行",
+      "reading": "只標長女，以下仍三女共敘。",
+      "note": "只標長女，以下仍三女共敘。",
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-three-daughters-complete:kinship1-91",
+      "kind": "kinship",
+      "person_id": "5zw_o00_ep5",
+      "source_quote": "祖父母尋相繼卒，三女自營殯葬",
+      "reading": "僅祖父母相繼卒。本傳三女自身無卒年月。",
+      "note": "僅祖父母相繼卒。本傳三女自身無卒年月。",
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "start_codepoint": 91,
+      "end_codepoint": 105,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-ding-shi/volume-reading.json",
+    "scope_decision": "覆會稽陳氏三女共同事蹟及長女誓言，原文未分名者照群體保存。",
+    "inspected_sections": [
+      {
+        "first_line": 117,
+        "last_line": 117,
+        "start_codepoint": 0,
+        "end_codepoint": 113
+      }
+    ]
+  },
+  "group_readings": [
+    {
+      "group_description": "陳氏三名未具名女兒",
+      "received_line": 117,
+      "paragraph_id": "c-nanshi-073-chen-three-daughters-complete:p001",
+      "quote": "三女自營殯葬",
+      "start_codepoint": 99,
+      "end_codepoint": 105
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "三女原段。",
+      "quote": "又㑹稽寒人陳氏有三女無男",
+      "start_codepoint": 385,
+      "end_codepoint": 397
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "輪番鬻取。",
+      "quote": "更日至市貨賣未嘗虧怠",
+      "start_codepoint": 430,
+      "end_codepoint": 440
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "共同葬事。",
+      "quote": "祖父母尋相繼卒三女自營殯",
+      "start_codepoint": 461,
+      "end_codepoint": 473
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "同南史稱寒人。",
+      "quote": "又㑹稽寒人陳氏有三女無男",
+      "start_codepoint": 358,
+      "end_codepoint": 370
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 73,
+      "reading": "齊書省寒。",
+      "quote": "又會稽人陳氏，有三女，無男",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 73,
+      "reading": "祖父母年齡並舉。",
+      "quote": "祖父母年八九十，老耄無所知",
+      "start_codepoint": 16,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 73,
+      "reading": "長女單敘。",
+      "quote": "長女自傷煢獨，誓不肯行",
+      "start_codepoint": 85,
+      "end_codepoint": 96
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 73,
+      "reading": "三個人共營葬。",
+      "quote": "祖父母尋相繼卒，三女自營殯葬",
+      "start_codepoint": 97,
+      "end_codepoint": 111
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      96
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

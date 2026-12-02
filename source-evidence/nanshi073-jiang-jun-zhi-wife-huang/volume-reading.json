@@ -1,0 +1,212 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本蔣雋之妻黃氏",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五韓係伯附黃氏",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 96,
+      "half": "右",
+      "received_line": 113,
+      "quote": "建元三年，詔蠲表門閭",
+      "reading": "全段跨兩欄，夫亡和建元三年。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        994,
+        215,
+        1093,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "841aaa8979db7264500b8d5e2d67d9f90b709b0b1890133d451285dc2f797b4d",
+      "local_crop_filename": "pdf-96-jiang-jun-zhi-wife-huang.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蔣雋之妻黃氏",
+      "raw_spans": [
+        {
+          "first_line": 113,
+          "last_line": 113,
+          "start_codepoint": 0,
+          "end_codepoint": 38,
+          "opening": "又義興蔣雋之妻黃氏，夫亡",
+          "closing": "。建元三年，詔蠲表門閭。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "6t5_klx_4ik",
+      "reading": "481 年詔旌。",
+      "received_line": 113,
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "quote": "建元三年，詔蠲表門閭",
+      "start_codepoint": 27,
+      "end_codepoint": 37
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:kinship1-1",
+      "kind": "kinship",
+      "person_id": "6t5_klx_4ik",
+      "source_quote": "義興蔣雋之妻黃氏",
+      "reading": "同齊書蔣儁之妻黃氏，地、夫亡、詔年相合，沿原有識別。",
+      "note": "同齊書蔣儁之妻黃氏，地、夫亡、詔年相合，沿原有識別。",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:textual_variant1-3",
+      "kind": "textual_variant",
+      "person_id": "uuf_20t_m39",
+      "source_quote": "蔣雋之妻黃氏",
+      "reading": "嘉靖、四庫南史作雋形，宋鄭樵通志和南齊書作儁。",
+      "note": "嘉靖、四庫南史作雋形，宋鄭樵通志和南齊書作儁。",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "start_codepoint": 3,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:chronology1-27",
+      "kind": "chronology",
+      "person_id": "6t5_klx_4ik",
+      "source_quote": "建元三年，詔蠲表門閭",
+      "reading": "南齊建元三年（481），南齊書明蠲租賦並表門閭，無夫婦卒年。",
+      "note": "南齊建元三年（481），南齊書明蠲租賦並表門閭，無夫婦卒年。",
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wu-kang-zhi-wife-zhao/volume-reading.json",
+    "scope_decision": "覆蔣雋之妻黃氏全段，南齊書儁與建元三年同事。",
+    "inspected_sections": [
+      {
+        "first_line": 113,
+        "last_line": 113,
+        "start_codepoint": 0,
+        "end_codepoint": 38
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "uuf_20t_m39",
+      "related_person_id": "6t5_klx_4ik",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 113,
+      "paragraph_id": "c-nanshi-073-jiang-jun-zhi-wife-huang-complete:p001",
+      "quote": "蔣雋之妻黃氏",
+      "start_codepoint": 3,
+      "end_codepoint": 9
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "四庫夫名雋。",
+      "quote": "又義興蒋雋之妻黄氏",
+      "start_codepoint": 166,
+      "end_codepoint": 175
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "與通行本同。",
+      "quote": "{{YL|建元三年}}詔蠲表門閭",
+      "start_codepoint": 188,
+      "end_codepoint": 204
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "通志從儁。",
+      "quote": "義興蒋儁之妻黄氏",
+      "start_codepoint": 167,
+      "end_codepoint": 175
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 61,
+      "reading": "同人，儁異於雋。",
+      "quote": "義興蔣儁之妻黃氏",
+      "start_codepoint": 2,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 61,
+      "reading": "481，明蠲租賦及表門閭。",
+      "quote": "{{YL|建元三年|481年}}，詔蠲租賦，表門閭",
+      "start_codepoint": 29,
+      "end_codepoint": 54
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      96
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

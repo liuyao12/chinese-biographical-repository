@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "王文殊",
-    "文殊"
+    "文殊",
+    "令章"
   ],
   "titles": [],
   "addresses": [],
@@ -64,6 +65,59 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·王文殊",
+      "paragraph_id": "c-nanshi-073-wang-wen-shu-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王文殊字令章，吳興故鄣人也。父沒魏，文殊思慕泣血，終身蔬食，不衣帛，服麻縕而已。不婚，不交人物。吳興太守謝瀹聘為功曹，不就。立小屋於縣西，端拱其中，歲時伏臘，月朝十五，未嘗不北望長悲，如此三十餘年。太守孔琇",
+      "paragraph_ids": [
+        "c-nanshi-073-wang-wen-shu-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0000",
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0004",
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0000": "c-nanshi-073-wang-wen-shu-complete:p001",
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0004": "c-nanshi-073-wang-wen-shu-complete:p001",
+        "c-nanshi-073-wang-wen-shu-complete:p001:m0018": "c-nanshi-073-wang-wen-shu-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-wang-wen-shu-complete:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-wang-wen-shu-complete:p001:m0000",
+          "mention_ids": [
+            "c-nanshi-073-wang-wen-shu-complete:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-wang-wen-shu-complete:p001:m0004",
+          "mention_ids": [
+            "c-nanshi-073-wang-wen-shu-complete:p001:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-wang-wen-shu-complete:p001:m0018",
+          "mention_ids": [
+            "c-nanshi-073-wang-wen-shu-complete:p001:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -93,6 +147,33 @@
           "source-evidence/nanqi055-roll/filial-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·王文殊",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·王文殊",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-wang-wen-shu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -115,6 +196,62 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598"
+    },
+    {
+      "id": "c-nanshi-073-wang-wen-shu-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "3is_vof_0zk",
+      "source_quote": "王文殊字令章，吳興故鄣人也",
+      "reading": "南史通行、四庫與齊書皆吳興故鄣，通志作吳郡故鄣。字令章見南史、通志。",
+      "note": "南史通行、四庫與齊書皆吳興故鄣，通志作吳郡故鄣。字令章見南史、通志。",
+      "paragraph_id": "c-nanshi-073-wang-wen-shu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-wang-wen-shu-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "3is_vof_0zk",
+      "source_quote": "父沒魏，文殊思慕泣血",
+      "reading": "父未具名，魏地與父沒年月未詳；齊書正文作沒虜、表作沒獯庭。",
+      "note": "父未具名，魏地與父沒年月未詳；齊書正文作沒虜、表作沒獯庭。",
+      "paragraph_id": "c-nanshi-073-wang-wen-shu-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 24,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-wang-wen-shu-complete:chronology1-74",
+      "kind": "chronology",
+      "person_id": "3is_vof_0zk",
+      "source_quote": "歲時伏臘，月朝十五，未嘗不北望長悲，如此三十餘年",
+      "reading": "按反覆祭望與跨度；三十餘年不折算生卒。通志北望作望北。",
+      "note": "按反覆祭望與跨度；三十餘年不折算生卒。通志北望作望北。",
+      "paragraph_id": "c-nanshi-073-wang-wen-shu-complete:p001",
+      "start_codepoint": 74,
+      "end_codepoint": 98,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-wang-wen-shu-complete:source_review1-114",
+      "kind": "source_review",
+      "person_id": "3is_vof_0zk",
+      "source_quote": "改所居為孝行裏",
+      "reading": "原作裏，與齊書引文里字並存，按原里名記。",
+      "note": "原作裏，與齊書引文里字並存，按原里名記。",
+      "paragraph_id": "c-nanshi-073-wang-wen-shu-complete:p001",
+      "start_codepoint": 114,
+      "end_codepoint": 121,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-wang-wen-shu-complete",
+      "source_id": "s-nanshi-073-wang-wen-shu-complete-ws1554284"
     }
   ],
   "person_ids": [

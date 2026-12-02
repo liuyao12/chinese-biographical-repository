@@ -1,0 +1,217 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本張楚",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 87,
+      "half": "左",
+      "received_line": 47,
+      "quote": "孝行張氏之閭",
+      "reading": "嘉靖本整段含時又、旌表及蠲租布。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=87",
+      "crop_box": [
+        108,
+        207,
+        324,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "0074427fb9dce955bca2b0dece3ffd06d9805f96910aee8311157b694159abef",
+      "crop_sha256": "b013583ffca2082b2300dc46e7dc285f4be6f2f40ad0af277d09c29d5b2f0f54",
+      "local_crop_filename": "pdf-87-zhang-chu-filiality.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "張楚",
+      "raw_spans": [
+        {
+          "first_line": 47,
+          "last_line": 47,
+          "start_codepoint": 0,
+          "end_codepoint": 73,
+          "opening": "時又有益州梓潼人張楚，母",
+          "closing": "。蠲租布三世，身加旌命。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-zhang-chu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-zhang-chu-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "3ax_4x3_40r",
+      "source_quote": "時又有益州梓潼人張楚",
+      "reading": "益州梓潼；四庫作時又益州。",
+      "note": "益州梓潼；四庫作時又益州。",
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhang-chu-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "3ax_4x3_40r",
+      "source_quote": "母疾，命在屬纊",
+      "reading": "母未具名。傳記後續敘病癒。",
+      "note": "母未具名。傳記後續敘病癒。",
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhang-chu-complete:source_review1-19",
+      "kind": "source_review",
+      "person_id": "3ax_4x3_40r",
+      "source_quote": "楚祈禱苦至，燒指自誓",
+      "reading": "按傳文記所述祈禱與誓行。",
+      "note": "按傳文記所述祈禱與誓行。",
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhang-chu-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "3ax_4x3_40r",
+      "source_quote": "見榜門曰：「孝行張氏之閭」，易其裏為孝行裏",
+      "reading": "門榜與新里名分存，四庫兩用里。",
+      "note": "門榜與新里名分存，四庫兩用里。",
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-zhang-chu-complete:chronology1-62",
+      "kind": "chronology",
+      "person_id": "3ax_4x3_40r",
+      "source_quote": "蠲租布三世，身加旌命",
+      "reading": "三世是蠲免世數。南史無事年，通志繫元嘉中。",
+      "note": "三世是蠲免世數。南史無事年，通志繫元嘉中。",
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "start_codepoint": 62,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-yu-qian/volume-reading.json",
+    "scope_decision": "覆張楚病母、祈禱及門閭旌表全段，四庫與嘉靖並核。",
+    "inspected_sections": [
+      {
+        "first_line": 47,
+        "last_line": 47,
+        "start_codepoint": 0,
+        "end_codepoint": 73
+      }
+    ]
+  },
+  "documented_inscriptions": [
+    {
+      "by_authority": "榜門",
+      "subject_person_id": "3ax_4x3_40r",
+      "received_line": 47,
+      "paragraph_id": "c-nanshi-073-zhang-chu-complete:p001",
+      "quote": "孝行張氏之閭",
+      "start_codepoint": 46,
+      "end_codepoint": 52
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 13,
+      "reading": "在張進之目下。",
+      "quote": "{{SK notes|俞僉張楚}}",
+      "start_codepoint": 40,
+      "end_codepoint": 57
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 31,
+      "reading": "四庫卷文省「有」。",
+      "quote": "時又益州梓潼人張楚母疾命在屬纊",
+      "start_codepoint": 212,
+      "end_codepoint": 227
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 31,
+      "reading": "門榜、改里與蠲租布。",
+      "quote": "孝行張氏之閭易其里為孝行里蠲租布三世身加旌命",
+      "start_codepoint": 248,
+      "end_codepoint": 270
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 67,
+      "reading": "姓名及郡。",
+      "quote": "張楚者益州梓潼人也",
+      "start_codepoint": 2,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 67,
+      "reading": "通志獨繫元嘉中，無確年。",
+      "quote": "元嘉中詔榜門曰孝行張氏之閭",
+      "start_codepoint": 35,
+      "end_codepoint": 48
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      87
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

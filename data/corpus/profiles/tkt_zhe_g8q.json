@@ -73,6 +73,77 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·華寶",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "華寶，晉陵無錫人也。父豪，晉義熙末戍長安，寶年八歲，臨別謂寶曰：「須我還當為汝上頭。」長安陷，寶年至七十不婚冠。或問之，寶輒號慟彌日，不忍答也。",
+      "paragraph_ids": [
+        "c-nanshi-073-hua-bao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-hua-bao-complete:p001:m0000",
+        "c-nanshi-073-hua-bao-complete:p001:m0021",
+        "c-nanshi-073-hua-bao-complete:p001:m0029",
+        "c-nanshi-073-hua-bao-complete:p001:m0047",
+        "c-nanshi-073-hua-bao-complete:p001:m0060"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-hua-bao-complete:p001:m0000": "c-nanshi-073-hua-bao-complete:p001",
+        "c-nanshi-073-hua-bao-complete:p001:m0021": "c-nanshi-073-hua-bao-complete:p001",
+        "c-nanshi-073-hua-bao-complete:p001:m0029": "c-nanshi-073-hua-bao-complete:p001",
+        "c-nanshi-073-hua-bao-complete:p001:m0047": "c-nanshi-073-hua-bao-complete:p001",
+        "c-nanshi-073-hua-bao-complete:p001:m0060": "c-nanshi-073-hua-bao-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-hua-bao-complete:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0000",
+          "mention_ids": [
+            "c-nanshi-073-hua-bao-complete:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0021",
+          "mention_ids": [
+            "c-nanshi-073-hua-bao-complete:p001:m0021"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0029",
+          "mention_ids": [
+            "c-nanshi-073-hua-bao-complete:p001:m0029"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0047",
+          "mention_ids": [
+            "c-nanshi-073-hua-bao-complete:p001:m0047"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0060",
+          "mention_ids": [
+            "c-nanshi-073-hua-bao-complete:p001:m0060"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-hua-bao-complete",
+      "source_id": "s-nanshi-073-hua-bao-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -102,6 +173,33 @@
           "source-evidence/nanqi055-roll/filial-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-073-hua-bao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-hua-bao-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·華寶",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·華寶",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-hua-bao/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -127,6 +225,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "義熙末父戍長安。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073huabao-father",
+      "subject_person_id": "tkt_zhe_g8q",
+      "object_person_id": "i5k_wnf_vn6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父豪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-hua-bao-complete",
+          "source_id": "s-nanshi-073-hua-bao-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+          "quote": "華寶，晉陵無錫人也。父豪，晉義熙末戍長安，寶年八歲，臨別謂寶曰：「須我還當為汝上頭。」長安陷，寶年至七十不婚冠。或問之，寶輒號慟彌日，不忍答也。",
+          "subject_person_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、南齊書俱記父豪。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -166,6 +290,48 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598"
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "華寶，晉陵無錫人也",
+      "reading": "南齊書同地。",
+      "note": "南齊書同地。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-hua-bao-complete",
+      "source_id": "s-nanshi-073-hua-bao-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:textual_variant1-21",
+      "kind": "textual_variant",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "寶年八歲",
+      "reading": "嘉靖、四庫省寶字，通行據齊書補；八歲指華寶。",
+      "note": "嘉靖、四庫省寶字，通行據齊書補；八歲指華寶。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 25,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-hua-bao-complete",
+      "source_id": "s-nanshi-073-hua-bao-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:chronology1-43",
+      "kind": "chronology",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "長安陷，寶年至七十不婚冠",
+      "reading": "晉書記義熙十四年（418）冬守軍敗走；齊書此節加豪歿，無確日。七十是寶仍未婚冠的年齡，無卒事。",
+      "note": "晉書記義熙十四年（418）冬守軍敗走；齊書此節加豪歿，無確日。七十是寶仍未婚冠的年齡，無卒事。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 55,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-hua-bao-complete",
+      "source_id": "s-nanshi-073-hua-bao-complete-ws1554284"
     }
   ],
   "person_ids": [
@@ -194,6 +360,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "義熙末父戍長安。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073huabao-father",
+      "subject_person_id": "tkt_zhe_g8q",
+      "object_person_id": "i5k_wnf_vn6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父豪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-hua-bao-complete",
+          "source_id": "s-nanshi-073-hua-bao-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+          "quote": "華寶，晉陵無錫人也。父豪，晉義熙末戍長安，寶年八歲，臨別謂寶曰：「須我還當為汝上頭。」長安陷，寶年至七十不婚冠。或問之，寶輒號慟彌日，不忍答也。",
+          "subject_person_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-hua-bao-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、南齊書俱記父豪。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

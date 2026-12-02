@@ -1,0 +1,175 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三魯康祚",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 100,
+      "half": "右",
+      "received_line": 157,
+      "quote": "康祚位至屯騎校尉",
+      "reading": "康祚從第二欄下起，屯騎校尉之尉轉入第五欄。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=100",
+      "crop_box": [
+        884,
+        216,
+        1117,
+        959
+      ],
+      "raster_size": [
+        1200,
+        1062
+      ],
+      "raster_sha256": "c03c6cf3e955869211ee7f4a1935b5d71f4ce8c52c168237c28224692dcb4147",
+      "crop_sha256": "c80f25224df7adb9bf25e5bab34e15a5166a29c03f3dcb9a82826bfcdfb66fc6",
+      "local_crop_filename": "pdf-100-lu-kang-zuo-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "魯康祚",
+      "raw_spans": [
+        {
+          "first_line": 157,
+          "last_line": 157,
+          "start_codepoint": 0,
+          "end_codepoint": 64,
+          "opening": "康祚，扶風人，亦有至行。",
+          "closing": "冥應。康祚位至屯騎校尉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-lu-kang-zuo-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-lu-kang-zuo-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "4o9_80p_2l0",
+      "source_quote": "康祚，扶風人",
+      "reading": "篇中合舉具姓，據正文原籍。",
+      "note": "篇中合舉具姓，據正文原籍。",
+      "paragraph_id": "c-nanshi-073-lu-kang-zuo-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-lu-kang-zuo-complete:kinship1-12",
+      "kind": "kinship",
+      "person_id": "4o9_80p_2l0",
+      "source_quote": "母患乳癰，諸醫療不愈",
+      "reading": "母未具名，敘述無紀年。",
+      "note": "母未具名，敘述無紀年。",
+      "paragraph_id": "c-nanshi-073-lu-kang-zuo-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-lu-kang-zuo-complete:source_review1-36",
+      "kind": "source_review",
+      "person_id": "4o9_80p_2l0",
+      "source_quote": "母即覺小寬，因此漸差",
+      "reading": "通志作少寛。傳文繼載時人以為冥應。",
+      "note": "通志作少寛。傳文繼載時人以為冥應。",
+      "paragraph_id": "c-nanshi-073-lu-kang-zuo-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-lu-kang-zuo-complete:source_review1-55",
+      "kind": "source_review",
+      "person_id": "4o9_80p_2l0",
+      "source_quote": "康祚位至屯騎校尉",
+      "reading": "有官稱，任期無起訖。",
+      "note": "有官稱，任期無起訖。",
+      "paragraph_id": "c-nanshi-073-lu-kang-zuo-complete:p001",
+      "start_codepoint": 55,
+      "end_codepoint": 63,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-kuang-xin/volume-reading.json",
+    "scope_decision": "覆魯康祚獨段、文內稱謂及並行見證。",
+    "inspected_sections": [
+      {
+        "first_line": 157,
+        "last_line": 157,
+        "start_codepoint": 0,
+        "end_codepoint": 64
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-073-zong-yuan-qing-complete",
+      "chapter_path": "corpus/nanshi/073-zong-yuan-qing-complete.json",
+      "paragraph_id": "c-nanshi-073-zong-yuan-qing-complete:p001",
+      "reading": "解叔謙傳後合舉具姓名。",
+      "quote": "魯康祚",
+      "start_codepoint": 17,
+      "end_codepoint": 20
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "四庫本同段實錄。",
+      "quote": "康祚扶風人亦有至行母患乳癰諸醫療不愈康祚乃跪兩手捧癰大悲泣母即覺小寛因此漸差時人以其有㝠應康祚位至屯騎校尉",
+      "start_codepoint": 380,
+      "end_codepoint": 433
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "通志同段實錄。",
+      "quote": "康祚扶風人亦有至行母患乳癰諸醫療不愈康祚乃跪兩手捧癰大悲泣母即覺少寛因此漸差時人以其有㝠應康祚位至屯騎校尉",
+      "start_codepoint": 485,
+      "end_codepoint": 538
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      100
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

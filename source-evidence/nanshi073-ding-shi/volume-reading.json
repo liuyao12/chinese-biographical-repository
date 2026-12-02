@@ -1,0 +1,419 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本丁氏及王氏",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五韓係伯附丁氏",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 96,
+      "half": "右",
+      "received_line": 115,
+      "quote": "會稽永興吳翼之母丁氏",
+      "reading": "姓吳及母子、賑飢見證和三調。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        684,
+        214,
+        1010,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "310f9c53d5a7db741f83a3bddc5cb07cad173cd30180996ee90011a2f74826ea",
+      "local_crop_filename": "pdf-96-ding-shi-relief.jpg"
+    },
+    {
+      "pdf_page": 96,
+      "half": "右",
+      "received_line": 115,
+      "quote": "丁長子婦王氏守寡",
+      "reading": "長子婦及原文州郡上言、旌表。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        615,
+        213,
+        732,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "7552ad87f40a34596cf2a79a5300ce099019ceec452aca7eea09880538ac291f",
+      "local_crop_filename": "pdf-96-ding-shi-daughter-in-law-wang.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳翼之母丁氏",
+      "raw_spans": [
+        {
+          "first_line": 115,
+          "last_line": 115,
+          "start_codepoint": 0,
+          "end_codepoint": 282,
+          "opening": "又會稽永興吳翼之母丁氏<",
+          "closing": "「輸」字。</ref>。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-ding-shi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "丁長子婦王氏",
+      "raw_spans": [
+        {
+          "first_line": 115,
+          "last_line": 115,
+          "start_codepoint": 282,
+          "end_codepoint": 311,
+          "opening": "丁長子婦王氏守寡，執志不",
+          "closing": "上言，詔表門閭，蠲租稅。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "vdh_rqk_4zo",
+      "reading": "元徽末為捐鹽米所承，宋元徽年號尾段；無具體年月日。",
+      "received_line": 115,
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "quote": "元徽末，大雪，商旅斷行",
+      "start_codepoint": 96,
+      "end_codepoint": 107
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-ding-shi-complete:kinship1-1",
+      "kind": "kinship",
+      "person_id": "vdh_rqk_4zo",
+      "source_quote": "會稽永興吳翼之母丁氏",
+      "reading": "齊書倪翼之，南史各見證吳翼之，同母與事，沿已登錄人物。齊書起筆永明元年（483），此前賑事分年。",
+      "note": "齊書倪翼之，南史各見證吳翼之，同母與事，沿已登錄人物。齊書起筆永明元年（483），此前賑事分年。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-complete:textual_variant1-43",
+      "kind": "textual_variant",
+      "person_id": "6uc_9s7_gbs",
+      "source_quote": "同里陳攘父母死，孤單無親戚，丁收養之",
+      "reading": "南史攘，四庫考證一本穣，齊書穰。同人撫育；未證法定為嗣。",
+      "note": "南史攘，四庫考證一本穣，齊書穰。同人撫育；未證法定為嗣。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-complete:kinship1-70",
+      "kind": "kinship",
+      "person_id": "ktr_d0k_prp",
+      "source_quote": "同里王禮妻徐氏，荒年客死山陰，丁為買棺器",
+      "reading": "王禮妻徐氏客死；通行南史以南齊書補句主丁，嘉靖與四庫加陰字。",
+      "note": "王禮妻徐氏客死；通行南史以南齊書補句主丁，嘉靖與四庫加陰字。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 70,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-complete:chronology1-96",
+      "kind": "chronology",
+      "person_id": "vdh_rqk_4zo",
+      "source_quote": "元徽末，大雪，商旅斷行",
+      "reading": "元徽末為捐鹽米所承，宋元徽年號尾段；無具體年月日。",
+      "note": "元徽末為捐鹽米所承，宋元徽年號尾段；無具體年月日。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 96,
+      "end_codepoint": 107,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-complete:source_review1-126",
+      "kind": "source_review",
+      "person_id": "1tx_a4y_518",
+      "source_quote": "同里左僑家露四喪無以葬",
+      "reading": "四喪為其家死者數，未各具名。",
+      "note": "四喪為其家死者數，未各具名。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 126,
+      "end_codepoint": 137,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-complete:textual_variant1-144",
+      "kind": "textual_variant",
+      "person_id": "vdh_rqk_4zo",
+      "source_quote": "有三調不登者，代為輸送",
+      "reading": "嘉靖、四庫無輸，通行依齊書補。",
+      "note": "嘉靖、四庫無輸，通行依齊書補。",
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "start_codepoint": 144,
+      "end_codepoint": 155,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "v6r_b86_oni",
+      "source_quote": "丁長子婦王氏守寡，執志不再醮",
+      "reading": "王氏夫為丁氏長子，傳無專名，無從逕與吳翼之相等同。",
+      "note": "王氏夫為丁氏長子，傳無專名，無從逕與吳翼之相等同。",
+      "paragraph_id": "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:source_review1-15",
+      "kind": "source_review",
+      "person_id": "v6r_b86_oni",
+      "source_quote": "州郡上言，詔表門閭，蠲租稅",
+      "reading": "兩史條末詔在王氏段末，所旌專指王氏或兼丁氏待考。",
+      "note": "兩史條末詔在王氏段末，所旌專指王氏或兼丁氏待考。",
+      "paragraph_id": "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jiang-jun-zhi-wife-huang/volume-reading.json",
+    "scope_decision": "覆丁氏一生濟助及長子婦王氏守志，兩人分段，永明元年與元徽末分繫。",
+    "inspected_sections": [
+      {
+        "first_line": 115,
+        "last_line": 115,
+        "start_codepoint": 0,
+        "end_codepoint": 282
+      },
+      {
+        "first_line": 115,
+        "last_line": 115,
+        "start_codepoint": 282,
+        "end_codepoint": 311
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "qjp_am5_aau",
+      "related_person_id": "vdh_rqk_4zo",
+      "relationship": "mother",
+      "source_term": "母",
+      "received_line": 115,
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "quote": "吳翼之母丁氏",
+      "start_codepoint": 5,
+      "end_codepoint": 11
+    },
+    {
+      "subject_person_id": "29c_p9s_xo8",
+      "related_person_id": "ktr_d0k_prp",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 115,
+      "paragraph_id": "c-nanshi-073-ding-shi-complete:p001",
+      "quote": "王禮妻徐氏",
+      "start_codepoint": 72,
+      "end_codepoint": 77
+    },
+    {
+      "subject_person_id": "v6r_b86_oni",
+      "related_person_id": "vdh_rqk_4zo",
+      "relationship": "mother_in_law",
+      "source_term": "長子婦",
+      "received_line": 115,
+      "paragraph_id": "c-nanshi-073-ding-shi-daughter-in-law-wang-complete:p001",
+      "quote": "丁長子婦王氏",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "四庫作吳，母關係。",
+      "quote": "呉翼之母丁氏少䘮夫",
+      "start_codepoint": 209,
+      "end_codepoint": 218
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "陳攘。",
+      "quote": "同里陳攘父母死",
+      "start_codepoint": 241,
+      "end_codepoint": 248
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "徐、作者丁與陰字。",
+      "quote": "又同里王禮妻徐荒年客死丁隂為買棺器",
+      "start_codepoint": 263,
+      "end_codepoint": 280
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "四庫無輸，至王氏另敘。",
+      "quote": "有三調不登者代為送丁長子婦王氏守寡",
+      "start_codepoint": 352,
+      "end_codepoint": 369
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 68,
+      "reading": "四庫考證載一本文字。",
+      "quote": "攘一本作穣",
+      "start_codepoint": 50,
+      "end_codepoint": 55
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 20,
+      "reading": "通志目次分列。",
+      "quote": "吳翼母丁氏　丁長子婦王氏",
+      "start_codepoint": 89,
+      "end_codepoint": 101
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "同南史攘。",
+      "quote": "同里陳攘父母死",
+      "start_codepoint": 241,
+      "end_codepoint": 248
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "齊書記 483、倪。",
+      "quote": "{{YL|永明元年}}，會稽永興倪翼之母丁氏",
+      "start_codepoint": 2,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "攘、穰異字。",
+      "quote": "同里陳穰父母死",
+      "start_codepoint": 57,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "南史通行所據「丁」。",
+      "quote": "又同里王禮妻徐氏，荒年客死山陰，丁爲買棺器",
+      "start_codepoint": 85,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "早於永明的賑救一事。",
+      "quote": "元徽末，大雪，商旅斷行",
+      "start_codepoint": 112,
+      "end_codepoint": 123
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "南史通行所補輸。",
+      "quote": "有三調不登者，代爲輸送",
+      "start_codepoint": 161,
+      "end_codepoint": 172
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 65,
+      "reading": "王氏以丁為夫母。",
+      "quote": "丁長子婦王氏守寡執志不再醮",
+      "start_codepoint": 173,
+      "end_codepoint": 186
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      96
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

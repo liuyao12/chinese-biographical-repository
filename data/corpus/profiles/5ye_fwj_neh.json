@@ -15,7 +15,56 @@
     "主上",
     "今上"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-073-yu-chi-complete-1-44",
+      "title": "吳興太守",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "5ye_fwj_neh",
+      "attestations": [
+        {
+          "id": "th-nanshi-073-yu-chi-complete-1-44:a",
+          "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+          "start": 44,
+          "end": 48,
+          "surface": "吳興太守",
+          "person_mention_id": "c-nanshi-073-yu-chi-complete:p001:m0040",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-yu-chi-complete",
+          "source_id": "s-nanshi-073-yu-chi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+          "quote": "持字元德，少孤，性至孝，父憂，居喪過禮。篤志好學，仕梁為尚書左戶郎，後兼建康監。陳文帝為吳興太守，以為郡丞，兼掌書翰。天嘉初，為尚書左丞，封崇德縣子。拜封之日，請令史為客，受其餉遺，文帝怒之，因坐免。後為臨安令，坐杖殺人免封。還為給事黃門侍郎，曆鹽官令，秘書監，知國史事。又為少府卿，遷太中大夫，領步兵校尉，卒。持善字書，每屬辭，好為奇字，文士亦以此譏之。有集十卷。",
+          "person_mention_id": "c-nanshi-073-yu-chi-complete:p001:m0040"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -3751,6 +3800,50 @@
       "chapter_id": "c-nanshi-071-zheng-zhuo-complete",
       "source_id": "s-nanshi-071-zheng-zhuo-complete-ws1532354",
       "work_title": "南史"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·庾持",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "少孤，性至孝，父憂，居喪過禮。篤志好學，仕梁為尚書左戶郎，後兼建康監。陳文帝為吳興太守，以為郡丞，兼掌書翰。天嘉初，為尚書左丞，封崇德縣子。拜封之日，請令史為客，受其餉遺，文帝怒之，因坐免。後為臨安令，坐杖殺人免封。還為給事黃門侍郎，曆鹽官令，秘書監，知國史事。又為少府卿，遷",
+      "paragraph_ids": [
+        "c-nanshi-073-yu-chi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-yu-chi-complete:p001:m0040",
+        "c-nanshi-073-yu-chi-complete:p001:m0091"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-yu-chi-complete:p001:m0040": "c-nanshi-073-yu-chi-complete:p001",
+        "c-nanshi-073-yu-chi-complete:p001:m0091": "c-nanshi-073-yu-chi-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-yu-chi-complete:p001:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-yu-chi-complete:p001:m0040",
+          "mention_ids": [
+            "c-nanshi-073-yu-chi-complete:p001:m0040"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-yu-chi-complete:p001:m0091",
+          "mention_ids": [
+            "c-nanshi-073-yu-chi-complete:p001:m0091"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-yu-chi-complete",
+      "source_id": "s-nanshi-073-yu-chi-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -6654,6 +6747,33 @@
           "source-evidence/nanshi071-zheng-zhuo/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-073-yu-chi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-yu-chi-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·庾持",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·庾持",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-yu-chi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -7207,6 +7327,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-071-shen-zhu-complete",
       "source_id": "s-nanshi-071-shen-zhu-complete-ws1532354"
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "5ye_fwj_neh",
+      "source_quote": "陳文帝為吳興太守，以為郡丞，兼掌書翰",
+      "reading": "吳興太守是陳文帝，庾持為郡丞。按本文為陳文帝稱，任在受禪前。",
+      "note": "吳興太守是陳文帝，庾持為郡丞。按本文為陳文帝稱，任在受禪前。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 58,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-yu-chi-complete",
+      "source_id": "s-nanshi-073-yu-chi-complete-ws1554284"
     }
   ],
   "person_references": [

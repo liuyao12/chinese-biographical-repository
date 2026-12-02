@@ -1,0 +1,189 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本童超之",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五吳欣之附章起之",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 98,
+      "half": "右",
+      "received_line": 131,
+      "quote": "廣陵人童超之二息犯罪爭死",
+      "reading": "嘉靖作童起之，介於兩種傳本。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=98",
+      "crop_box": [
+        1026,
+        211,
+        1159,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "bb430a63cac26d46a4f04b352fd1affa1117578ff981e9ceddba9e51539098bd",
+      "crop_sha256": "0ec6989f15596fdf0a73c3c3703a4f5c6943cf2e47a4fe37e9e6bbe924cb24d7",
+      "local_crop_filename": "pdf-98-tong-chao-zhi-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "童超之",
+      "raw_spans": [
+        {
+          "first_line": 131,
+          "last_line": 131,
+          "start_codepoint": 0,
+          "end_codepoint": 64,
+          "opening": "永明初，廣陵人童超之二息",
+          "closing": "ef>，太守劉悛表以聞。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-tong-chao-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "d7a_zcs_5bb",
+      "reading": "永明初原無確年，兩史同。",
+      "received_line": 131,
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "quote": "永明初，廣陵人童超之二息犯罪爭死",
+      "start_codepoint": 0,
+      "end_codepoint": 16
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-tong-chao-zhi-complete:textual_variant1-4",
+      "kind": "textual_variant",
+      "person_id": "tlg_rms_qgj",
+      "source_quote": "廣陵人童超之二息犯罪爭死",
+      "reading": "四庫、通志、通行南史作童超之，嘉靖童起之，南齊書章起之；同郡、二息與奏者皆合，兩子姓名不見。",
+      "note": "四庫、通志、通行南史作童超之，嘉靖童起之，南齊書章起之；同郡、二息與奏者皆合，兩子姓名不見。",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "start_codepoint": 4,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-tong-chao-zhi-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "d7a_zcs_5bb",
+      "source_quote": "永明初，廣陵人童超之二息犯罪爭死",
+      "reading": "永明初原無確年，兩史同。",
+      "note": "永明初原無確年，兩史同。",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-tong-chao-zhi-complete:source_review1-17",
+      "kind": "source_review",
+      "person_id": "d7a_zcs_5bb",
+      "source_quote": "太守劉悛表以聞",
+      "reading": "南史及齊書止於表聞；通志續「詔皆原其罪」。",
+      "note": "南史及齊書止於表聞；通志續「詔皆原其罪」。",
+      "paragraph_id": "c-nanshi-073-tong-chao-zhi-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wu-xin-zhi/volume-reading.json",
+    "scope_decision": "覆童超之二息附傳，姓名三讀、太守奏報及有無詔原分存。",
+    "inspected_sections": [
+      {
+        "first_line": 131,
+        "last_line": 131,
+        "start_codepoint": 0,
+        "end_codepoint": 64
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 47,
+      "reading": "童超之，太守作大守。",
+      "quote": "永明初廣陵人童超之二息犯罪争死大守劉悛表以聞",
+      "start_codepoint": 83,
+      "end_codepoint": 105
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 20,
+      "reading": "附在吳欣之目。",
+      "quote": "{{SK notes|童超之}}",
+      "start_codepoint": 138,
+      "end_codepoint": 154
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 85,
+      "reading": "通志增詔原。",
+      "quote": "廣陵人童超之二息犯罪争死太守劉悛表以聞詔皆原其罪",
+      "start_codepoint": 85,
+      "end_codepoint": 109
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 29,
+      "reading": "齊書章起之。",
+      "quote": "永明初，廣陵民章起之二息犯罪爭死，太守劉悛表以聞",
+      "start_codepoint": 2,
+      "end_codepoint": 26
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      98
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

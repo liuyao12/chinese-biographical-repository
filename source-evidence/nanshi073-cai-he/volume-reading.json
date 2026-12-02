@@ -1,0 +1,418 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五何氏兄弟",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三吳達之附蔡何",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七蔡何",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 102,
+      "half": "左",
+      "received_line": 177,
+      "quote": "有蔡曇智，鄉里號蔡曾子",
+      "reading": "蔡、何與沈顗語跨五欄，柳下惠及曾子之稱不接作人物同一。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=102",
+      "crop_box": [
+        345,
+        227,
+        580,
+        953
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "62b011f76b819524877c7acf69c2c337e0559674dc9c94330f244c15b22ca6b2",
+      "crop_sha256": "b3f5e298e2e4635a6aa546c236f18d3d45e76af79f789256416f89c6d2618c03",
+      "local_crop_filename": "pdf-102-cai-he-first.jpg"
+    },
+    {
+      "pdf_page": 102,
+      "half": "左",
+      "received_line": 179,
+      "quote": "伯璵與弟幼璵俱厲節操",
+      "reading": "何氏兄弟及養孤，幼璵終段接王文殊前。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=102",
+      "crop_box": [
+        201,
+        228,
+        418,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "62b011f76b819524877c7acf69c2c337e0559674dc9c94330f244c15b22ca6b2",
+      "crop_sha256": "4df61df71d2bbb1881e6bb24022fb07b21988473c2f622bcb6e660c457ccced4",
+      "local_crop_filename": "pdf-102-cai-he-brothers.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蔡曇智",
+      "raw_spans": [
+        {
+          "first_line": 177,
+          "last_line": 177,
+          "start_codepoint": 0,
+          "end_codepoint": 14,
+          "opening": "先是有蔡曇智，鄉里號蔡曾",
+          "closing": "有蔡曇智，鄉里號蔡曾子，"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-cai-he-complete:p001"
+      ],
+      "paragraph_slices": {
+        "c-nanshi-073-cai-he-complete:p001": [
+          {
+            "start": 0,
+            "end": 14
+          }
+        ]
+      }
+    },
+    {
+      "title": "何伯璵",
+      "raw_spans": [
+        {
+          "first_line": 177,
+          "last_line": 177,
+          "start_codepoint": 14,
+          "end_codepoint": 78,
+          "opening": "廬江何伯璵兄弟，鄉里號為",
+          "closing": "，偽夫正，薄夫厚。」云。"
+        },
+        {
+          "first_line": 179,
+          "last_line": 179,
+          "start_codepoint": 0,
+          "end_codepoint": 51,
+          "opening": "伯璵與弟幼璵俱厲節操，養",
+          "closing": "守下車莫不修謁。伯璵卒，"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-cai-he-complete:p001",
+        "c-nanshi-073-cai-he-complete:p002"
+      ],
+      "paragraph_slices": {
+        "c-nanshi-073-cai-he-complete:p001": [
+          {
+            "start": 14,
+            "end": 78
+          }
+        ],
+        "c-nanshi-073-cai-he-complete:p002": [
+          {
+            "start": 0,
+            "end": 51
+          }
+        ]
+      }
+    },
+    {
+      "title": "何幼璵",
+      "raw_spans": [
+        {
+          "first_line": 179,
+          "last_line": 179,
+          "start_codepoint": 51,
+          "end_codepoint": 79,
+          "opening": "幼璵末好佛法，翦落長齋，",
+          "closing": "，梁初卒。兄弟年八十餘。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-cai-he-complete:p002"
+      ],
+      "paragraph_slices": {
+        "c-nanshi-073-cai-he-complete:p002": [
+          {
+            "start": 51,
+            "end": 79
+          }
+        ]
+      }
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-cai-he-complete:source_review1-2",
+      "kind": "source_review",
+      "person_id": "lp8_jo6_k68",
+      "source_quote": "有蔡曇智，鄉里號蔡曾子",
+      "reading": "鄉號有曾子，仍繫蔡曇智。其籍與行年未具。",
+      "note": "鄉號有曾子，仍繫蔡曇智。其籍與行年未具。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "廬江何伯璵兄弟，鄉里號為何展禽",
+      "reading": "兄弟承下段何幼璵，廬江為郡望，何展禽是鄉號。",
+      "note": "兄弟承下段何幼璵，廬江為郡望，何展禽是鄉號。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:source_review1-30",
+      "kind": "source_review",
+      "person_id": "mkm_ktf_mao",
+      "source_quote": "並為高士沈顗所重",
+      "reading": "常云的語者是沈顗。蔡與何各一語。",
+      "note": "常云的語者是沈顗。蔡與何各一語。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "start_codepoint": 30,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:textual_variant1-60",
+      "kind": "textual_variant",
+      "person_id": "mkm_ktf_mao",
+      "source_quote": "聞何伯璵之風，偽夫正，薄夫厚。",
+      "reading": "南史通行、四庫同作正，通志作貞。",
+      "note": "南史通行、四庫同作正，通志作貞。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 75,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:kinship2-0",
+      "kind": "kinship",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "伯璵與弟幼璵俱厲節操，養孤兄子",
+      "reading": "幼璵是伯璵弟。所養為孤兄子，兄及其子皆未名。",
+      "note": "幼璵是伯璵弟。所養為孤兄子，兄及其子皆未名。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:chronology2-47",
+      "kind": "chronology",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "伯璵卒",
+      "reading": "南史未記卒年；齊書本條獨具永明十一年。",
+      "note": "南史未記卒年；齊書本條獨具永明十一年。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 47,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:textual_variant2-51",
+      "kind": "textual_variant",
+      "person_id": "keo_nlx_f0g",
+      "source_quote": "幼璵末好佛法，翦落長齋，持行精苦",
+      "reading": "南史通行、四庫及通志作末，齊書作少，先後讀法分錄。",
+      "note": "南史通行、四庫及通志作末，齊書作少，先後讀法分錄。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 51,
+      "end_codepoint": 67,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:chronology2-68",
+      "kind": "chronology",
+      "person_id": "keo_nlx_f0g",
+      "source_quote": "梁初卒。兄弟年八十餘",
+      "reading": "梁初屬幼璵卒期，八十餘為兩人的約數。",
+      "note": "梁初屬幼璵卒期，八十餘為兩人的約數。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 68,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wu-da-zhi/volume-reading.json",
+    "scope_decision": "依四庫目列蔡曇智、何伯璵，另定幼璵卒事終段；相連的原段與沈顗兩語各存一次。",
+    "inspected_sections": [
+      {
+        "first_line": 177,
+        "last_line": 177,
+        "start_codepoint": 0,
+        "end_codepoint": 78
+      },
+      {
+        "first_line": 179,
+        "last_line": 179,
+        "start_codepoint": 0,
+        "end_codepoint": 79
+      }
+    ]
+  },
+  "speech_attributions": [
+    {
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "speakers": [
+        "mkm_ktf_mao"
+      ],
+      "quote": "聞蔡曇智之風，怯夫勇，鄙夫有立志。",
+      "start_codepoint": 43,
+      "end_codepoint": 60
+    },
+    {
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "speakers": [
+        "mkm_ktf_mao"
+      ],
+      "quote": "聞何伯璵之風，偽夫正，薄夫厚。",
+      "start_codepoint": 60,
+      "end_codepoint": 75
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-055-filial-complete",
+      "chapter_path": "corpus/nanqishu/055-filial-complete.json",
+      "paragraph_id": "c-nanqishu-055-filial-complete:p025",
+      "reading": "齊書另具伯璵死年，作幼璵少好。",
+      "quote": "永明十一年，伯璵卒。幼璵少好佛法",
+      "start_codepoint": 61,
+      "end_codepoint": 77
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 107,
+      "reading": "兄弟原名。",
+      "quote": "又有何伯璵，弟幼璵，俱厲節操",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 107,
+      "reading": "永明十一年即493年，幼璵作少。",
+      "quote": "{{YL|永明十一年}}，伯璵卒。幼璵少好佛法",
+      "start_codepoint": 61,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 107,
+      "reading": "梁初屬幼璵，年俱為約數。",
+      "quote": "梁初卒。兄弟年竝八十餘",
+      "start_codepoint": 95,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 20,
+      "reading": "四庫小目列蔡何。",
+      "quote": "呉達之{{SK notes|蔡曇智何伯璵}}",
+      "start_codepoint": 214,
+      "end_codepoint": 236
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 55,
+      "reading": "蔡鄉號、何籍。",
+      "quote": "先是有蔡曇智鄉里號蔡曽子廬江何伯璵兄弟",
+      "start_codepoint": 108,
+      "end_codepoint": 127
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 55,
+      "reading": "作正。",
+      "quote": "聞何伯璵之風偽夫正薄夫厚",
+      "start_codepoint": 158,
+      "end_codepoint": 170
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 55,
+      "reading": "作末。",
+      "quote": "伯璵卒㓜璵末好佛法",
+      "start_codepoint": 211,
+      "end_codepoint": 220
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 90,
+      "reading": "作貞。",
+      "quote": "聞何伯璵之風偽夫貞薄夫厚",
+      "start_codepoint": 143,
+      "end_codepoint": 155
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 90,
+      "reading": "末、剪髮。",
+      "quote": "伯璵卒㓜璵末好佛法剪髪長齋",
+      "start_codepoint": 210,
+      "end_codepoint": 223
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      102
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

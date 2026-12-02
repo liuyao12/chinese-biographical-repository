@@ -1,0 +1,359 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本范叔孫",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一范叔孫",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "title": "《冊府元龜》四庫本卷八〇三",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=767636"
+    },
+    {
+      "path": "source-evidence/nanshi073-fan-shu-sun/external/yulan0477-siku-ws651881.wikitext",
+      "title": "《太平御覽》四庫本卷四七七",
+      "revision": 651881,
+      "sha256": "7a3bbf79a47d31d6aec77e7afee8956bc6309b958d1ea670c80d09e9b71f4025",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=651881"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 89,
+      "half": "左",
+      "received_line": 63,
+      "quote": "周窮濟急",
+      "reading": "傳首、七人及經日；南史通行從宋書作經月。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=89",
+      "crop_box": [
+        45,
+        215,
+        216,
+        964
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "03f231726283d1c69483da72fdd5531faaac8523a819a0ecf5ee98445bee3e9c",
+      "crop_sha256": "15d55ee79302a92b4d5cc947018026f8e38f4b6afceda9b442a7a9a69e9a1249",
+      "local_crop_filename": "pdf-89-fan-shu-sun-opening.jpg"
+    },
+    {
+      "pdf_page": 90,
+      "half": "右",
+      "received_line": 63,
+      "quote": "范敬宗家口六人俱得病",
+      "reading": "范敬宗、孝建初除官未就。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=90",
+      "crop_box": [
+        934,
+        214,
+        1155,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "70a3c76bf27d394fec67e90f3123396e065d25221dd42058780aa51eddc557a9",
+      "crop_sha256": "995f93cf86a9963e3cd70d38b6a13b8f33e654cb24291000cf23b0f770c311db",
+      "local_crop_filename": "pdf-90-fan-shu-sun-continuation.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "范叔孫",
+      "raw_spans": [
+        {
+          "first_line": 63,
+          "last_line": 63,
+          "start_codepoint": 0,
+          "end_codepoint": 235,
+          "opening": "范叔孫，吳郡錢唐人也。少",
+          "closing": "，除竟陵王國中軍，不就。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-fan-shu-sun-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "f9x_wuy_cjo",
+      "reading": "宋書足稱中軍將軍，兩史俱不就。孝建始 454，事無確年。",
+      "received_line": 63,
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "quote": "宋孝武孝建初，除竟陵王國中軍，不就",
+      "start_codepoint": 143,
+      "end_codepoint": 160
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "f9x_wuy_cjo",
+      "source_quote": "范叔孫，吳郡錢唐人也",
+      "reading": "宋書名籍同；元龜作錢塘。",
+      "note": "宋書名籍同；元龜作錢塘。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:textual_variant1-11",
+      "kind": "textual_variant",
+      "person_id": "f9x_wuy_cjo",
+      "source_quote": "少而仁厚，周窮濟急",
+      "reading": "御覽引宋書作周；元龜作拯。宋書校記又存舊刻固字。",
+      "note": "御覽引宋書作周；元龜作拯。宋書校記又存舊刻固字。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:kinship1-21",
+      "kind": "kinship",
+      "person_id": "8b2_wgo_4gi",
+      "source_quote": "同里范法先父母兄弟七人同時疫死",
+      "reading": "七人為所列一組，法先未計入。父母兄弟姓名未載。",
+      "note": "七人為所列一組，法先未計入。父母兄弟姓名未載。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:textual_variant1-47",
+      "kind": "textual_variant",
+      "person_id": "8b2_wgo_4gi",
+      "source_quote": "喪屍經月不收",
+      "reading": "通行南史從宋書改月，嘉靖、四庫作日；元龜亦月。",
+      "note": "通行南史從宋書改月，嘉靖、四庫作日；元龜亦月。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:textual_variant1-66",
+      "kind": "textual_variant",
+      "person_id": "gw5_i6m_l1q",
+      "source_quote": "又同里施夫疾病，父死不殯",
+      "reading": "宋書及元龜見施淵夫，並稱父母。南史校記以省淵為唐諱。",
+      "note": "宋書及元龜見施淵夫，並稱父母。南史校記以省淵為唐諱。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 66,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:kinship1-79",
+      "kind": "kinship",
+      "person_id": "10e_77y_qxq",
+      "source_quote": "范苗父子並亡",
+      "reading": "除范苗外另外一人未具名。",
+      "note": "除范苗外另外一人未具名。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 85,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:textual_variant1-86",
+      "kind": "textual_variant",
+      "person_id": "ey4_g7c_za7",
+      "source_quote": "范敬宗家口六人俱得病，二人喪沒",
+      "reading": "嘉靖、四庫、元龜范，宋書危；所記家口及喪沒名數一致。",
+      "note": "嘉靖、四庫、元龜范，宋書危；所記家口及喪沒名數一致。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 101,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-fan-shu-sun-complete:chronology1-143",
+      "kind": "chronology",
+      "person_id": "f9x_wuy_cjo",
+      "source_quote": "宋孝武孝建初，除竟陵王國中軍，不就",
+      "reading": "宋書足稱中軍將軍，兩史俱不就。孝建始 454，事無確年。",
+      "note": "宋書足稱中軍將軍，兩史俱不就。孝建始 454，事無確年。",
+      "paragraph_id": "c-nanshi-073-fan-shu-sun-complete:p001",
+      "start_codepoint": 143,
+      "end_codepoint": 160,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-sun-fa-zong/volume-reading.json",
+    "scope_decision": "覆范叔孫至不就，並核御覽及元龜所引宋書、各家名數；吳國夫另作附傳。",
+    "inspected_sections": [
+      {
+        "first_line": 63,
+        "last_line": 63,
+        "start_codepoint": 0,
+        "end_codepoint": 235
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 37,
+      "reading": "原作周。",
+      "quote": "少而仁厚周窮濟急",
+      "start_codepoint": 11,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 37,
+      "reading": "四庫日，通行本月。",
+      "quote": "䘮屍經日不収",
+      "start_codepoint": 42,
+      "end_codepoint": 48
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 37,
+      "reading": "省淵及母。",
+      "quote": "又同里施夫疾病父死不殯",
+      "start_codepoint": 58,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 37,
+      "reading": "四庫范，宋書危。",
+      "quote": "范敬宗家口六人俱得病",
+      "start_codepoint": 75,
+      "end_codepoint": 85
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 85,
+      "reading": "通行本《南史》月所據。",
+      "quote": "喪尸經月不收",
+      "start_codepoint": 100,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 85,
+      "reading": "姓名全及父母。",
+      "quote": "又同里施淵夫疾病，父母死不殯",
+      "start_codepoint": 119,
+      "end_codepoint": 133
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 85,
+      "reading": "危姓，家口六病、二沒。",
+      "quote": "又同里危敬宗家口六人俱得病，二人喪沒",
+      "start_codepoint": 144,
+      "end_codepoint": 162
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 85,
+      "reading": "除官未就，孝建初無確年。",
+      "quote": "世祖孝建初，除竟陵王國中軍將軍，不就",
+      "start_codepoint": 203,
+      "end_codepoint": 221
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "line": 30,
+      "reading": "拯字異讀。",
+      "quote": "少而仁厚拯窮濟急",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "line": 30,
+      "reading": "元龜亦月。",
+      "quote": "䘮屍經月不収",
+      "start_codepoint": 41,
+      "end_codepoint": 47
+    },
+    {
+      "path": "source-evidence/nanshi073-xu-geng/external/cefu0803-siku-ws767636.wikitext",
+      "revision": 767636,
+      "sha256": "e5fc9cd84f88ad761da85b6d297e09e05a861ec6e8c7325852d82a44b1a84379",
+      "line": 30,
+      "reading": "范姓同南史。",
+      "quote": "又同里范敬宗家内六人俱得病",
+      "start_codepoint": 79,
+      "end_codepoint": 92
+    },
+    {
+      "path": "source-evidence/nanshi073-fan-shu-sun/external/yulan0477-siku-ws651881.wikitext",
+      "revision": 651881,
+      "sha256": "7a3bbf79a47d31d6aec77e7afee8956bc6309b958d1ea670c80d09e9b71f4025",
+      "line": 11,
+      "reading": "御覽引宋書作周。",
+      "quote": "宋書曰范叔孫少而仁厚周窮濟急",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      89,
+      90
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}
