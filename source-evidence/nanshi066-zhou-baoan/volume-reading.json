@@ -1,0 +1,527 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi066-du-sengming/external/nanshi066-siku-ws1748899.wikitext",
+      "title": "《南史》卷六十六四庫本",
+      "revision": 1748899,
+      "sha256": "b6b1b0a458b773669eab4b2e14f73300f41eb9f437efb4184644da1c9c196f93",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748899"
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "title": "《陳書》卷八 周寶安",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1750028"
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen002-ws2360700.wikitext",
+      "title": "《陳書》卷二 高祖紀下",
+      "revision": 2360700,
+      "sha256": "b2b11b5623e4439570767db1974667508710e1f4d71ea9efea9c343bfc7e21d8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2360700"
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "title": "《陳書》卷三 文帝紀",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2361318"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 45,
+      "half": "左",
+      "received_line": 55,
+      "quote": "寶安字安人",
+      "reading": "安人、早歲、監晉陵、父繫王琳及改行。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=45",
+      "crop_box": [
+        42,
+        225,
+        276,
+        945
+      ],
+      "raster_size": [
+        1200,
+        1063
+      ],
+      "raster_sha256": "1d83d185f703ec566798a21caab58c327bd4dcedf7a11cc8d6950c87aa038012",
+      "crop_sha256": "650ef313323fa6a2098e19015d0d926dc9d6d22b0ad2bb4caf1695e29e142ce0",
+      "local_crop_filename": "pdf-45-zhou-baoan-heading-and-youth.jpg"
+    },
+    {
+      "pdf_page": 46,
+      "half": "右",
+      "received_line": 57,
+      "quote": "天嘉二年，重拜吳興太守，襲封壽昌縣公",
+      "reading": "吳興、壽昌、討留異、左衛、諡成。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=46",
+      "crop_box": [
+        835,
+        221,
+        1159,
+        931
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "dcb3a8997d08bb9539b4f9a4e3f9852cc546e483780c4f4daf241d2d2f46f5e6",
+      "crop_sha256": "f978dba5fe4a9d589a512a016617d2181ea4441620c63091f94d3c5968b4c7c9",
+      "local_crop_filename": "pdf-46-zhou-baoan-offices-and-final-title.jpg"
+    },
+    {
+      "pdf_page": 46,
+      "half": "右",
+      "received_line": 59,
+      "quote": "子屻嗣，位晉陵、定遠二郡太守",
+      "reading": "字形及二郡太守。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=46",
+      "crop_box": [
+        784,
+        219,
+        848,
+        932
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "dcb3a8997d08bb9539b4f9a4e3f9852cc546e483780c4f4daf241d2d2f46f5e6",
+      "crop_sha256": "85107ef4684b643d73da11a8a5bb6ed3860ef19ad1b1b1130141874fc54b50d9",
+      "local_crop_filename": "pdf-46-zhou-ren-two-commanders.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "周寶安",
+      "raw_spans": [
+        {
+          "first_line": 55,
+          "last_line": 55,
+          "start_codepoint": 0,
+          "end_codepoint": 153,
+          "opening": "寶安字安人，年十餘歲，便",
+          "closing": "軍，領其舊兵，仍令南討。"
+        },
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 0,
+          "end_codepoint": 114,
+          "opening": "文帝即位，深器重之，寄以",
+          "closing": "，領衞尉卿。卒，諡曰成。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-066-zhou-baoan-complete:p001",
+        "c-nanshi-066-zhou-baoan-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "周屻",
+      "raw_spans": [
+        {
+          "first_line": 59,
+          "last_line": 59,
+          "start_codepoint": 0,
+          "end_codepoint": 15,
+          "opening": "子屻嗣，位晉陵、定遠二郡",
+          "closing": "，位晉陵、定遠二郡太守。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-066-zhou-ren-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "父為晉陵太守，因征討使子監郡。時年十餘歲見上句。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "quote": "令寶安監知郡事",
+      "start_codepoint": 53,
+      "end_codepoint": 60
+    },
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "永定元年（557）父被執。寶安改行、後除吳興，陳書補員外散騎侍郎、貞威將軍。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "quote": "及文育西征敗績，縶于王琳",
+      "start_codepoint": 72,
+      "end_codepoint": 84
+    },
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "559父遇害，陳武帝紀五月乙酉。寶安領舊部南討。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "quote": "文育爲熊曇朗所害，征寶安還，起爲猛烈將軍",
+      "start_codepoint": 122,
+      "end_codepoint": 142
+    },
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "561；陳書另帶雄信將軍，襲壽昌縣公。",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "quote": "天嘉二年，重拜吳興太守，襲封壽昌縣公",
+      "start_codepoint": 48,
+      "end_codepoint": 66
+    },
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "天嘉三年（562），陳文帝紀三月庚寅侯安都破留異於桃支嶺。",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "quote": "三年，征留異，爲侯安都前軍",
+      "start_codepoint": 67,
+      "end_codepoint": 80
+    },
+    {
+      "person_id": "jyy_gn4_oyc",
+      "reading": "陳書補天嘉四年南徐州及後官、天康元年（566）卒二十九，贈侍中、左衛將軍。",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "quote": "再遷左衞將軍，領衞尉卿。卒，諡曰成",
+      "start_codepoint": 96,
+      "end_codepoint": 113
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "寶安字安人",
+      "reading": "南史通行與印本字安人，四庫、陳書作安民。父周文育依本卷分題及上傳嗣句。",
+      "note": "南史通行與印本字安人，四庫、陳書作安民。父周文育依本卷分題及上傳嗣句。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology1-53",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "令寶安監知郡事",
+      "reading": "父為晉陵太守，因征討使子監郡。時年十餘歲見上句。",
+      "note": "父為晉陵太守，因征討使子監郡。時年十餘歲見上句。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "start_codepoint": 53,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology1-72",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "及文育西征敗績，縶于王琳",
+      "reading": "永定元年（557）父被執。寶安改行、後除吳興，陳書補員外散騎侍郎、貞威將軍。",
+      "note": "永定元年（557）父被執。寶安改行、後除吳興，陳書補員外散騎侍郎、貞威將軍。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "start_codepoint": 72,
+      "end_codepoint": 84,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology1-122",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "文育爲熊曇朗所害，征寶安還，起爲猛烈將軍",
+      "reading": "559父遇害，陳武帝紀五月乙酉。寶安領舊部南討。",
+      "note": "559父遇害，陳武帝紀五月乙酉。寶安領舊部南討。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p001",
+      "start_codepoint": 122,
+      "end_codepoint": 142,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology2-48",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "天嘉二年，重拜吳興太守，襲封壽昌縣公",
+      "reading": "561；陳書另帶雄信將軍，襲壽昌縣公。",
+      "note": "561；陳書另帶雄信將軍，襲壽昌縣公。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "start_codepoint": 48,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology2-67",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "三年，征留異，爲侯安都前軍",
+      "reading": "天嘉三年（562），陳文帝紀三月庚寅侯安都破留異於桃支嶺。",
+      "note": "天嘉三年（562），陳文帝紀三月庚寅侯安都破留異於桃支嶺。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "start_codepoint": 67,
+      "end_codepoint": 80,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-baoan-complete:chronology2-96",
+      "kind": "chronology",
+      "person_id": "jyy_gn4_oyc",
+      "source_quote": "再遷左衞將軍，領衞尉卿。卒，諡曰成",
+      "reading": "陳書補天嘉四年南徐州及後官、天康元年（566）卒二十九，贈侍中、左衛將軍。",
+      "note": "陳書補天嘉四年南徐州及後官、天康元年（566）卒二十九，贈侍中、左衛將軍。",
+      "paragraph_id": "c-nanshi-066-zhou-baoan-complete:p002",
+      "start_codepoint": 96,
+      "end_codepoint": 113,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-066-zhou-ren-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "ka3_irs_pps",
+      "source_quote": "子屻嗣，位晉陵、定遠二郡太守",
+      "reading": "通行作屻，四庫、陳書作䂮。陳書另記封江安縣伯、太建九年（577）卒二十四。",
+      "note": "通行作屻，四庫、陳書作䂮。陳書另記封江安縣伯、太建九年（577）卒二十四。",
+      "paragraph_id": "c-nanshi-066-zhou-ren-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "父周文育、子周寶安、孫周屻三代分立。屻／䂮出於同段父子、嗣爵與晉陵定遠官。",
+    "王琳指同卷與卷六十四軍事人物王琳子珩。熊曇朗為殺文育者，另見本卷周文育傳。"
+  ],
+  "volume_scope": {
+    "revision": 1748897,
+    "raw_path": "source-evidence/nanshi024-wangqing/ws1748897.wikitext",
+    "sha256": "a368d565b41de29a47103890d8f0499c69494bd58fa207673780a72d1ca92b74",
+    "previous_review": "source-evidence/nanshi066-zhou-wenyu/volume-reading.json",
+    "headings": [
+      {
+        "title": "周寶安",
+        "line": 53,
+        "quote": "===文育子 寶安==="
+      }
+    ],
+    "scope_decision": "周寶安本傳二原行。其子周屻另具父子、嗣爵與兩郡履歷，取末原行為獨立附傳。",
+    "inspected_sections": [
+      {
+        "first_line": 55,
+        "last_line": 55,
+        "start_codepoint": 0,
+        "end_codepoint": 153
+      },
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 0,
+        "end_codepoint": 114
+      },
+      {
+        "first_line": 59,
+        "last_line": 59,
+        "start_codepoint": 0,
+        "end_codepoint": 15
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "jyy_gn4_oyc",
+      "related_person_id": "ka3_irs_pps",
+      "relationship": "son_and_heir",
+      "source_term": "子、嗣",
+      "received_line": 59,
+      "paragraph_id": "c-nanshi-066-zhou-ren-complete:p001",
+      "quote": "子屻嗣",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi066-du-sengming/external/nanshi066-siku-ws1748899.wikitext",
+      "revision": 1748899,
+      "sha256": "b6b1b0a458b773669eab4b2e14f73300f41eb9f437efb4184644da1c9c196f93",
+      "line": 15,
+      "reading": "字。",
+      "quote": "寶安字安民",
+      "start_codepoint": 2,
+      "end_codepoint": 7
+    },
+    {
+      "path": "source-evidence/nanshi066-du-sengming/external/nanshi066-siku-ws1748899.wikitext",
+      "revision": 1748899,
+      "sha256": "b6b1b0a458b773669eab4b2e14f73300f41eb9f437efb4184644da1c9c196f93",
+      "line": 15,
+      "reading": "授官及襲公爵。",
+      "quote": "{{YL|天嘉二年}}重拜呉興太守襲封壽昌縣公",
+      "start_codepoint": 169,
+      "end_codepoint": 192
+    },
+    {
+      "path": "source-evidence/nanshi066-du-sengming/external/nanshi066-siku-ws1748899.wikitext",
+      "revision": 1748899,
+      "sha256": "b6b1b0a458b773669eab4b2e14f73300f41eb9f437efb4184644da1c9c196f93",
+      "line": 15,
+      "reading": "䂮名。",
+      "quote": "諡曰成子䂮嗣位晉陵定逺二郡",
+      "start_codepoint": 226,
+      "end_codepoint": 239
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 48,
+      "reading": "字安民。",
+      "quote": "寶安字安民",
+      "start_codepoint": 2,
+      "end_codepoint": 7
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 48,
+      "reading": "監郡。",
+      "quote": "令寶安監知郡事",
+      "start_codepoint": 55,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 48,
+      "reading": "承舊部。",
+      "quote": "文育為熊曇朗所害，徵寶安還。起為猛烈將軍",
+      "start_codepoint": 137,
+      "end_codepoint": 157
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 50,
+      "reading": "再任及嗣。",
+      "quote": "天嘉二年，重除雄信將軍、吳興太守，襲封壽昌縣公",
+      "start_codepoint": 52,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 50,
+      "reading": "三年。",
+      "quote": "三年，征留異，為侯安都前軍",
+      "start_codepoint": 76,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 50,
+      "reading": "卒年齡。",
+      "quote": "{{YL|天康元年}}卒，時年二十九",
+      "start_codepoint": 162,
+      "end_codepoint": 180
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 52,
+      "reading": "父子。",
+      "quote": "子䂮嗣",
+      "start_codepoint": 2,
+      "end_codepoint": 5
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 52,
+      "reading": "封與戶。",
+      "quote": "封江安縣伯，邑四百戶",
+      "start_codepoint": 31,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 52,
+      "reading": "官歷。",
+      "quote": "歷晉陵、定遠二郡太守",
+      "start_codepoint": 42,
+      "end_codepoint": 52
+    },
+    {
+      "path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
+      "revision": 1750028,
+      "sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
+      "line": 52,
+      "reading": "卒年與年齡。",
+      "quote": "{{YL|太建九年}}卒，時年二十四",
+      "start_codepoint": 53,
+      "end_codepoint": 71
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen002-ws2360700.wikitext",
+      "revision": 2360700,
+      "sha256": "b2b11b5623e4439570767db1974667508710e1f4d71ea9efea9c343bfc7e21d8",
+      "line": 19,
+      "reading": "永定元年父被囚。",
+      "quote": "西討都督周文育、侯安都於郢州敗績，囚于王琳",
+      "start_codepoint": 5,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen002-ws2360700.wikitext",
+      "revision": 2360700,
+      "sha256": "b2b11b5623e4439570767db1974667508710e1f4d71ea9efea9c343bfc7e21d8",
+      "line": 53,
+      "reading": "永定三年父遇害。",
+      "quote": "乙酉，北江州刺史熊曇朗殺都督周文育于軍",
+      "start_codepoint": 86,
+      "end_codepoint": 105
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "line": 81,
+      "reading": "天嘉三年三月。",
+      "quote": "庚寅，司空侯安都破留異於桃支嶺",
+      "start_codepoint": 69,
+      "end_codepoint": 84
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第10冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf",
+    "sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      45,
+      46
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf"
+  }
+}

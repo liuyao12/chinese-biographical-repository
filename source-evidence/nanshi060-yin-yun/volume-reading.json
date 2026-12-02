@@ -1,0 +1,245 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "title": "《南史》卷六十四庫本",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754415"
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "title": "《梁書》卷四十一殷芸",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1512987"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 94,
+      "half": "左",
+      "received_line": 184,
+      "quote": "芸字灌蔬，倜儻不拘細行",
+      "reading": "嘉靖版接宗人芸，全敘少學、何憲、祕書監、司徒左長史、東宮學士省與卒。",
+      "pdf_sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        73,
+        229,
+        273,
+        1037
+      ],
+      "raster_size": [
+        1300,
+        1155
+      ],
+      "raster_sha256": "42526f288937c0ecf66ae3512d8cde8916e6415d222b9e6b765a4dea1baa7814",
+      "crop_sha256": "99cd5fddcec2e44d82fb5d9c0b23ae723d56371dafab3ab50a3061dcf1af9bf6",
+      "local_crop_filename": "pdf-94-yin-yun-complete.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "殷芸",
+      "raw_spans": [
+        {
+          "first_line": 184,
+          "last_line": 184,
+          "start_codepoint": 0,
+          "end_codepoint": 72,
+          "opening": "芸字灌蔬，倜儻不拘細行，",
+          "closing": "史。後直東宮學士省，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-060-yin-yun-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "8d4_fth_d4l",
+      "reading": "南史把天監中與秘書監、左長史連繫，梁書列天監初、七年、十年及累遷，末二官無具年。",
+      "received_line": 184,
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "quote": "天監中，位秘書監、司徒左長史。",
+      "start_codepoint": 47,
+      "end_codepoint": 62
+    },
+    {
+      "person_id": "8d4_fth_d4l",
+      "reading": "梁書普通六年（525）直東宮學士省、大通三年（529）卒59。南史在末兩事間無具年。",
+      "received_line": 184,
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "quote": "後直東宮學士省，卒。",
+      "start_codepoint": 62,
+      "end_codepoint": 72
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-060-yin-yun-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "8d4_fth_d4l",
+      "source_quote": "芸字灌蔬，倜儻不拘細行",
+      "reading": "兩史均字灌蔬；梁書明著陳郡長平。殷芸與殷鈞關係由前段宗人稱保留。",
+      "note": "兩史均字灌蔬；梁書明著陳郡長平。殷芸與殷鈞關係由前段宗人稱保留。",
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-060-yin-yun-complete:source_review1-33",
+      "kind": "source_review",
+      "person_id": "8d4_fth_d4l",
+      "source_quote": "幼而廬江何憲見之，深相歎賞",
+      "reading": "梁書同載何憲賞識，天監是後文官次。",
+      "note": "梁書同載何憲賞識，天監是後文官次。",
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "start_codepoint": 33,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-060-yin-yun-complete:chronology1-47",
+      "kind": "chronology",
+      "person_id": "8d4_fth_d4l",
+      "source_quote": "天監中，位秘書監、司徒左長史。",
+      "reading": "南史把天監中與秘書監、左長史連繫，梁書列天監初、七年、十年及累遷，末二官無具年。",
+      "note": "南史把天監中與秘書監、左長史連繫，梁書列天監初、七年、十年及累遷，末二官無具年。",
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-060-yin-yun-complete:chronology1-62",
+      "kind": "chronology",
+      "person_id": "8d4_fth_d4l",
+      "source_quote": "後直東宮學士省，卒。",
+      "reading": "梁書普通六年（525）直東宮學士省、大通三年（529）卒59。南史在末兩事間無具年。",
+      "note": "梁書普通六年（525）直東宮學士省、大通三年（529）卒59。南史在末兩事間無具年。",
+      "paragraph_id": "c-nanshi-060-yin-yun-complete:p001",
+      "start_codepoint": 62,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "殷鈞前傳的宗人稱為同族線索。殷芸本條不載父母、子女，未補親等。"
+  ],
+  "volume_scope": {
+    "revision": 1495505,
+    "raw_path": "sources/nanshi/nanshi060-ws1495505.wikitext",
+    "sha256": "63c7fc362d8b3bdbba954a305782431abda568ffa95985fa63bf32ccb1511bdf",
+    "previous_review": "source-evidence/nanshi060-yin-jun/volume-reading.json",
+    "scope_decision": "殷芸獨立分題，正文一原行完整保留。與前傳殷鈞僅見宗人，梁書同名同字與兩處末官。",
+    "inspected_sections": [
+      {
+        "first_line": 184,
+        "last_line": 184,
+        "start_codepoint": 0,
+        "end_codepoint": 72
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "line": 21,
+      "reading": "字。",
+      "quote": "芸字灌蔬",
+      "start_codepoint": 2,
+      "end_codepoint": 6
+    },
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "line": 21,
+      "reading": "何憲。",
+      "quote": "幼而廬江何憲見之深相歎賞",
+      "start_codepoint": 29,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nanshi060-fan-xiu/external/siku-ws754415.wikitext",
+      "revision": 754415,
+      "sha256": "7d5fca60834292a3522642ccdb6cc64097def2bd34ce84a604dc2530a366ed6a",
+      "line": 21,
+      "reading": "天監與末官。",
+      "quote": "天監中位祕書監司徒左長史後直東宮學士省卒",
+      "start_codepoint": 41,
+      "end_codepoint": 61
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "line": 118,
+      "reading": "姓、字、籍。",
+      "quote": "殷芸字灌蔬，陳郡長平人",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "line": 118,
+      "reading": "何憲。",
+      "quote": "幼而廬江何憲見之，深相歎賞",
+      "start_codepoint": 44,
+      "end_codepoint": 57
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "line": 118,
+      "reading": "末官。",
+      "quote": "累遷通直散騎常侍、秘書監、司徒左長史",
+      "start_codepoint": 160,
+      "end_codepoint": 178
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "line": 118,
+      "reading": "直學士省年。",
+      "quote": "{{YL|普通六年}}，直東宮學士省",
+      "start_codepoint": 179,
+      "end_codepoint": 197
+    },
+    {
+      "path": "sources/liangshu/liangshu041-ws1512987.wikitext",
+      "revision": 1512987,
+      "sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
+      "line": 118,
+      "reading": "卒年與年齒。",
+      "quote": "{{YL|大通三年}}卒，時年五十九",
+      "start_codepoint": 198,
+      "end_codepoint": 216
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第9冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf",
+    "sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      94
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124315096"
+  }
+}

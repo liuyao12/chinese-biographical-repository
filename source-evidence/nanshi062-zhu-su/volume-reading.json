@@ -1,0 +1,260 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi062-he-yang/external/siku-ws754416.wikitext",
+      "title": "《南史》卷六十二四庫本",
+      "revision": 754416,
+      "sha256": "12bc4ae417dd9326dbc27038ec0c580eb41a0404f99e000cc81381f27a66daff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754416"
+    },
+    {
+      "path": "source-evidence/nanshi062-he-chen/external/liang38-ws1508285.wikitext",
+      "title": "《梁書》卷三十八 朱异",
+      "revision": 1508285,
+      "sha256": "d1c8458202a8a41f5f9def90606aa6b627a7505651a2164e3a8eb2d8dc2fb901",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508285"
+    },
+    {
+      "path": "source-evidence/nanshi062-he-chen/external/liang38-siku-ws762694.wikitext",
+      "title": "《梁書》卷三十八四庫本",
+      "revision": 762694,
+      "sha256": "ff4f32f822822ac1c905b2ee1df7d67b234d8a00600f0ca0e6c56ec8b00f382c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=762694"
+    },
+    {
+      "path": "source-evidence/nanshi062-zhu-yi/external/tongzhi142-ws784383.wikitext",
+      "title": "《通志》卷一四二 朱異",
+      "revision": 784383,
+      "sha256": "954b360e6b72847804a28f904303f1b5e2f453d86aec97a9edfb2642e18f984e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784383"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 120,
+      "half": "右",
+      "received_line": 89,
+      "quote": "子肅，位國子博士；次閏，司徒掾。並遇亂卒。",
+      "reading": "前欄結朱異作品，接二子仕履與並遇亂卒，再接顧協。",
+      "pdf_sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf#page=120",
+      "crop_box": [
+        1055,
+        245,
+        1177,
+        1043
+      ],
+      "raster_size": [
+        1300,
+        1159
+      ],
+      "raster_sha256": "8a0f261765957917e827fdda90cb7a1b577b3fc01321cf98137b9b1c2b45a96e",
+      "crop_sha256": "36923d1c7daa01c0a1277a8667ed21fe3d2394a2b9b96b186b79a791e6d50a4f",
+      "local_crop_filename": "pdf-120-zhu-su-zhu-run.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "朱肅",
+      "raw_spans": [
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 0,
+          "end_codepoint": 9,
+          "opening": "子肅，位國子博士；",
+          "closing": "子肅，位國子博士；"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-062-zhu-su-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "朱閏",
+      "raw_spans": [
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 9,
+          "end_codepoint": 21,
+          "opening": "次閏，司徒掾。並遇亂卒。",
+          "closing": "次閏，司徒掾。並遇亂卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-062-zhu-run-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_ids": [
+        "qsc_4b8_t5a",
+        "59h_def_7f5"
+      ],
+      "reading": "原文並遇亂卒，兩人都沒有各自的確日或先後。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-062-zhu-run-complete:p001",
+      "quote": "並遇亂卒。",
+      "start_codepoint": 7,
+      "end_codepoint": 12
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-062-zhu-su-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "qsc_4b8_t5a",
+      "source_quote": "子肅，位國子博士",
+      "reading": "本卷分題異子，梁書進稱長子。國子博士兩史同。",
+      "note": "本卷分題異子，梁書進稱長子。國子博士兩史同。",
+      "paragraph_id": "c-nanshi-062-zhu-su-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-062-zhu-run-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "59h_def_7f5",
+      "source_quote": "次閏，司徒掾",
+      "reading": "梁書稱次子。通志作閠，南史嘉靖、四庫、通行與梁書作閏。",
+      "note": "梁書稱次子。通志作閠，南史嘉靖、四庫、通行與梁書作閏。",
+      "paragraph_id": "c-nanshi-062-zhu-run-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-062-zhu-run-complete:source_review1-7",
+      "kind": "source_review",
+      "person_id": "59h_def_7f5",
+      "source_quote": "並遇亂卒。",
+      "reading": "並及兄弟。梁書同文，與章前朱異太清三年卒分述，兩子本句未具卒年月。",
+      "note": "並及兄弟。梁書同文，與章前朱異太清三年卒分述，兩子本句未具卒年月。",
+      "paragraph_id": "c-nanshi-062-zhu-run-complete:p001",
+      "start_codepoint": 7,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2642929,
+    "raw_path": "sources/nanshi/nanshi062-ws2642929.wikitext",
+    "sha256": "e3093f386a1993b04186590173f2ed018928728ba044189712d799006c57226f",
+    "previous_review": "source-evidence/nanshi062-zhu-yi/volume-reading.json",
+    "heading": {
+      "line": 87,
+      "quote": "===異子 肅==="
+    },
+    "scope_decision": "朱肅分題一原行包含朱異二子仕履。朱閏另外有專屬司徒掾句，連分段雙子亂卒共述另錄附敘。",
+    "inspected_sections": [
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 0,
+        "end_codepoint": 9
+      },
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 9,
+        "end_codepoint": 21
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "qsc_4b8_t5a",
+      "related_person_id": "4nv_kdx_8z9",
+      "relationship": "father",
+      "source_term": "異子",
+      "received_line": 87,
+      "quote": "異子 肅",
+      "start_codepoint": 3,
+      "end_codepoint": 7
+    },
+    {
+      "subject_person_id": "59h_def_7f5",
+      "related_person_id": "4nv_kdx_8z9",
+      "relationship": "father",
+      "source_term": "次",
+      "reading": "梁書明書次子。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-062-zhu-run-complete:p001",
+      "quote": "次閏",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi062-he-yang/external/siku-ws754416.wikitext",
+      "revision": 754416,
+      "sha256": "12bc4ae417dd9326dbc27038ec0c580eb41a0404f99e000cc81381f27a66daff",
+      "line": 14,
+      "reading": "二子原行。",
+      "quote": "子肅位國子博士次閏司徒掾並遇亂卒",
+      "start_codepoint": 2169,
+      "end_codepoint": 2185
+    },
+    {
+      "path": "source-evidence/nanshi062-he-chen/external/liang38-ws1508285.wikitext",
+      "revision": 1508285,
+      "sha256": "d1c8458202a8a41f5f9def90606aa6b627a7505651a2164e3a8eb2d8dc2fb901",
+      "line": 29,
+      "reading": "長次明書。",
+      "quote": "長子肅，官至國子博士；次子閏，司徒掾",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi062-he-chen/external/liang38-ws1508285.wikitext",
+      "revision": 1508285,
+      "sha256": "d1c8458202a8a41f5f9def90606aa6b627a7505651a2164e3a8eb2d8dc2fb901",
+      "line": 29,
+      "reading": "合述。",
+      "quote": "並遇亂卒",
+      "start_codepoint": 21,
+      "end_codepoint": 25
+    },
+    {
+      "path": "source-evidence/nanshi062-he-chen/external/liang38-siku-ws762694.wikitext",
+      "revision": 762694,
+      "sha256": "ff4f32f822822ac1c905b2ee1df7d67b234d8a00600f0ca0e6c56ec8b00f382c",
+      "line": 11,
+      "reading": "同長次。",
+      "quote": "長子肅官至國子博士次子閏司徒掾竝遇亂卒",
+      "start_codepoint": 1539,
+      "end_codepoint": 1558
+    },
+    {
+      "path": "source-evidence/nanshi062-zhu-yi/external/tongzhi142-ws784383.wikitext",
+      "revision": 784383,
+      "sha256": "954b360e6b72847804a28f904303f1b5e2f453d86aec97a9edfb2642e18f984e",
+      "line": 23,
+      "reading": "閠。",
+      "quote": "子肅位國子博士次閠司徒掾並遇亂卒",
+      "start_codepoint": 2110,
+      "end_codepoint": 2126
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第9冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NLC892-412004000289-21941_%E5%8D%97%E5%8F%B2_%E7%AC%AC9%E5%86%8A.pdf",
+    "sha256": "ea0a265f3e31e235914a0be26a293cab39e98634946d87530eedbb5bd2d604a3",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      120
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124315096"
+  }
+}
