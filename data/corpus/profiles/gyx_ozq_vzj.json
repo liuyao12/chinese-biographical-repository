@@ -6,7 +6,8 @@
   "identity_note": "子良上表列五官殷濔。",
   "review": "ai_provisional",
   "names": [
-    "殷濔"
+    "殷濔",
+    "濔"
   ],
   "titles": [
     {
@@ -94,6 +95,50 @@
       "chapter_id": "c-nanqishu-040-ziliang",
       "source_id": "s-nanqishu-040-ziliang-ws2272748",
       "work_title": "南齊書"
+    },
+    {
+      "number": 70,
+      "category": "",
+      "title": "南史卷七十·沈瑀",
+      "paragraph_id": "c-nanshi-070-shen-yu-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "爲奉朝請，嘗詣齊尚書左丞殷濔，濔與語及政事，甚器之，謂曰：「觀卿才幹，當居吾此職。」司徒竟陵王子良聞瑀名，引爲府行參軍，領揚州部傳從事。時建康令沈徽孚恃勢傲瑀，瑀以法繩之，眾憚其強。子良甚相知賞，雖家事皆以委瑀。子良薨，瑀復事刺",
+      "paragraph_ids": [
+        "c-nanshi-070-shen-yu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-070-shen-yu-complete:p002:m0012",
+        "c-nanshi-070-shen-yu-complete:p002:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-070-shen-yu-complete:p002:m0012": "c-nanshi-070-shen-yu-complete:p002",
+        "c-nanshi-070-shen-yu-complete:p002:m0015": "c-nanshi-070-shen-yu-complete:p002"
+      },
+      "mention_id": "c-nanshi-070-shen-yu-complete:p002:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-070-shen-yu-complete:p002:m0012",
+          "mention_ids": [
+            "c-nanshi-070-shen-yu-complete:p002:m0012"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-shen-yu-complete:p002:m0015",
+          "mention_ids": [
+            "c-nanshi-070-shen-yu-complete:p002:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-070",
+      "chapter_id": "c-nanshi-070-shen-yu-complete",
+      "source_id": "s-nanshi-070-shen-yu-complete-ws1748901",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -478,6 +523,33 @@
         },
         "section_locator": "竟陵文宣王子良、邯鄲超"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-070-shen-yu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-070",
+      "source_id": "s-nanshi-070-shen-yu-complete-ws1748901",
+      "source": {
+        "title": "南史卷七十·沈瑀",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748901",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748901",
+        "revision_id": 1748901,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十·沈瑀",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+        "raw_file_sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi070-shen-yu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -486,6 +558,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-070-shen-yu-complete:textual_variant2-5",
+      "kind": "textual_variant",
+      "person_id": "gyx_ozq_vzj",
+      "source_quote": "嘗詣齊尚書左丞殷濔",
+      "reading": "通行與四庫左丞，梁書右丞。",
+      "note": "通行與四庫左丞，梁書右丞。",
+      "paragraph_id": "c-nanshi-070-shen-yu-complete:p002",
+      "start_codepoint": 5,
+      "end_codepoint": 14,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-shen-yu-complete",
+      "source_id": "s-nanshi-070-shen-yu-complete-ws1748901"
+    }
+  ],
   "person_ids": [
     "gyx_ozq_vzj"
   ],

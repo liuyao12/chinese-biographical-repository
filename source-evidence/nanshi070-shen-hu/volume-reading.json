@@ -1,0 +1,840 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "title": "《宋書》卷六十五 申恬",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2110981"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 7,
+      "half": "左",
+      "received_line": 57,
+      "quote": "申怙字公休魏郡魏人也",
+      "reading": "嘉靖本怙右為古。此四欄同見鍾、宣、永、謨及朱脩之。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=7",
+      "crop_box": [
+        38,
+        244,
+        259,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1065
+      ],
+      "raster_sha256": "c37e45b1aa9083e5618b5b0a5d84e77844fde09619ee622a9e8c93d089804e1f",
+      "crop_sha256": "18a8091d4cb93710c7130faa0dd7e0f8000c38feddc2bf5ec3708e04f6ec9293",
+      "local_crop_filename": "pdf-7-shen-hu-ancestry.jpg"
+    },
+    {
+      "pdf_page": 8,
+      "half": "右",
+      "received_line": 61,
+      "quote": "二十一年冀州移鎮歷下",
+      "reading": "右葉連見官歷、豫州徵還道卒及子寔開頭。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=8",
+      "crop_box": [
+        629,
+        241,
+        1166,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "608157fce1a3959aff1aba938d10392aea542cdb7385e83e3e6e6db281675fc8",
+      "crop_sha256": "274f0972d1a9194ae489a1ba7be2087edcf36de0aaf0bf85eed69b836134c0a2",
+      "local_crop_filename": "pdf-8-shen-hu-offices.jpg"
+    },
+    {
+      "pdf_page": 8,
+      "half": "左",
+      "received_line": 71,
+      "quote": "謨子元嗣海陵太守",
+      "reading": "上端承寔所任南譙太守，接元嗣、謙。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=8",
+      "crop_box": [
+        514,
+        225,
+        570,
+        777
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "608157fce1a3959aff1aba938d10392aea542cdb7385e83e3e6e6db281675fc8",
+      "crop_sha256": "43462c9cda8b209a7d8d045df55215e486b2bf95b7c98b659173159af5dabb6a",
+      "local_crop_filename": "pdf-8-shen-hu-heirs.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "申怙",
+      "raw_spans": [
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 0,
+          "end_codepoint": 12,
+          "opening": "申怙字公休，魏郡魏人也。",
+          "closing": "申怙字公休，魏郡魏人也。"
+        },
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 27,
+          "end_codepoint": 66,
+          "opening": "宋武帝平廣固，怙父宣、宣",
+          "closing": "。武帝踐阼，拜太中大夫。"
+        },
+        {
+          "first_line": 59,
+          "last_line": 59,
+          "start_codepoint": 0,
+          "end_codepoint": 106,
+          "opening": "怙初爲驃騎劉道憐長兼行參",
+          "closing": "害，出其不意，悉皆禽殄。"
+        },
+        {
+          "first_line": 61,
+          "last_line": 61,
+          "start_codepoint": 0,
+          "end_codepoint": 114,
+          "opening": "元嘉十二年，遷督魯東平濟",
+          "closing": "桑，二三年間，遂皆優實。"
+        },
+        {
+          "first_line": 63,
+          "last_line": 63,
+          "start_codepoint": 0,
+          "end_codepoint": 46,
+          "opening": "性清約，頻處州郡，妻子不",
+          "closing": "道卒。死之日，家無遺財。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-hu-complete:p001",
+        "c-nanshi-070-shen-hu-complete:p002",
+        "c-nanshi-070-shen-hu-complete:p003",
+        "c-nanshi-070-shen-hu-complete:p004",
+        "c-nanshi-070-shen-hu-complete:p005"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申鍾",
+      "raw_spans": [
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 12,
+          "end_codepoint": 27,
+          "opening": "曾祖-{鍾}-，爲石季龍",
+          "closing": "{鍾}-，爲石季龍司徒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-zhong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申宣",
+      "raw_spans": [
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 66,
+          "end_codepoint": 80,
+          "opening": "宣元嘉初，歴兗、青二州刺",
+          "closing": "嘉初，歴兗、青二州刺史。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-xuan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申謨",
+      "raw_spans": [
+        {
+          "first_line": 57,
+          "last_line": 57,
+          "start_codepoint": 80,
+          "end_codepoint": 108,
+          "opening": "怙兄謨與朱修之守滑台。魏",
+          "closing": "虜。後得還，爲竟陵太守。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-mo-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申寔",
+      "raw_spans": [
+        {
+          "first_line": 67,
+          "last_line": 67,
+          "start_codepoint": 0,
+          "end_codepoint": 8,
+          "opening": "子寔，南譙太守。",
+          "closing": "子寔，南譙太守。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-shi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申元嗣",
+      "raw_spans": [
+        {
+          "first_line": 71,
+          "last_line": 71,
+          "start_codepoint": 0,
+          "end_codepoint": 10,
+          "opening": "謨子元嗣，海陵太守。",
+          "closing": "謨子元嗣，海陵太守。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-yuansi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "申謙",
+      "raw_spans": [
+        {
+          "first_line": 75,
+          "last_line": 75,
+          "start_codepoint": 0,
+          "end_codepoint": 10,
+          "opening": "元嗣弟謙，臨川內史。",
+          "closing": "元嗣弟謙，臨川內史。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-shen-qian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "ln4_2v7_eph",
+      "reading": "此處回到申宣，宋書亦繫元嘉初。",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-070-shen-xuan-complete:p001",
+      "quote": "宣元嘉初，歴兗、青二州刺史。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "person_id": "eoh_62h_4ay",
+      "reading": "元嘉十二年（435）泰山。宋書有將軍如故。",
+      "received_line": 61,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "quote": "元嘉十二年，遷督魯東平濟北三郡諸軍事、泰山太守",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "person_id": "eoh_62h_4ay",
+      "reading": "元嘉二十一年（444）冀州，次年（445）加濟南。宋書保存就此上表及詔。",
+      "received_line": 61,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "quote": "二十一年，冀州移鎮曆下，以怙爲冀州刺史，加督。明年，加濟南太守。",
+      "start_codepoint": 34,
+      "end_codepoint": 66
+    },
+    {
+      "person_id": "eoh_62h_4ay",
+      "reading": "453年，宋書明列加督徐州東莞、東安二郡。",
+      "received_line": 61,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "quote": "孝武踐阼，爲青州刺史，尋加督。",
+      "start_codepoint": 66,
+      "end_codepoint": 81
+    },
+    {
+      "person_id": "eoh_62h_4ay",
+      "reading": "宋書補孝建二年（455）遷豫州，次年（456）道卒，年六十九。",
+      "received_line": 63,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p005",
+      "quote": "後拜豫州刺史，以疾征還，道卒。",
+      "start_codepoint": 22,
+      "end_codepoint": 37
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-070-shen-hu-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "申怙字公休，魏郡魏人也。",
+      "reading": "通行南史、四庫、嘉靖均怙。宋書作恬，同字、同籍、同曾祖、同仕歷，兩名同人。",
+      "note": "通行南史、四庫、嘉靖均怙。宋書作恬，同字、同籍、同曾祖、同仕歷，兩名同人。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-zhong-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "68g_9sr_o95",
+      "source_quote": "曾祖鍾，爲石季龍司徒。",
+      "reading": "申怙曾祖申鍾。宋書作石虎，季龍為字。",
+      "note": "申怙曾祖申鍾。宋書作石虎，季龍為字。",
+      "paragraph_id": "c-nanshi-070-shen-zhong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:kinship2-7",
+      "kind": "kinship",
+      "person_id": "j04_vdq_uu6",
+      "source_quote": "怙父宣、宣從父兄永皆得歸晉",
+      "reading": "從父兄以申宣為中心。",
+      "note": "從父兄以申宣為中心。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:source_review2-28",
+      "kind": "source_review",
+      "person_id": "j04_vdq_uu6",
+      "source_quote": "武帝踐阼，拜太中大夫。",
+      "reading": "此句無主名。宋書前有永歷青兗，承永事；南史原句保留主語省略。",
+      "note": "此句無主名。宋書前有永歷青兗，承永事；南史原句保留主語省略。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p002",
+      "start_codepoint": 28,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-xuan-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "ln4_2v7_eph",
+      "source_quote": "宣元嘉初，歴兗、青二州刺史。",
+      "reading": "此處回到申宣，宋書亦繫元嘉初。",
+      "note": "此處回到申宣，宋書亦繫元嘉初。",
+      "paragraph_id": "c-nanshi-070-shen-xuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-mo-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "e80_ync_pkd",
+      "source_quote": "怙兄謨與朱修之守滑台。",
+      "reading": "謨為申怙兄。朱修之在宋書作朱脩之。下文還任竟陵，宋書繫於元嘉中。",
+      "note": "謨為申怙兄。朱修之在宋書作朱脩之。下文還任竟陵，宋書繫於元嘉中。",
+      "paragraph_id": "c-nanshi-070-shen-mo-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:textual_variant3-30",
+      "kind": "textual_variant",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "直省十年，不請休急。",
+      "reading": "四庫南史、宋書作休息。保留固定通行本休急。",
+      "note": "四庫南史、宋書作休息。保留固定通行本休急。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p003",
+      "start_codepoint": 30,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:chronology4-0",
+      "kind": "chronology",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "元嘉十二年，遷督魯東平濟北三郡諸軍事、泰山太守",
+      "reading": "元嘉十二年（435）泰山。宋書有將軍如故。",
+      "note": "元嘉十二年（435）泰山。宋書有將軍如故。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:chronology4-34",
+      "kind": "chronology",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "二十一年，冀州移鎮曆下，以怙爲冀州刺史，加督。明年，加濟南太守。",
+      "reading": "元嘉二十一年（444）冀州，次年（445）加濟南。宋書保存就此上表及詔。",
+      "note": "元嘉二十一年（444）冀州，次年（445）加濟南。宋書保存就此上表及詔。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "start_codepoint": 34,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:chronology4-66",
+      "kind": "chronology",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "孝武踐阼，爲青州刺史，尋加督。",
+      "reading": "453年，宋書明列加督徐州東莞、東安二郡。",
+      "note": "453年，宋書明列加督徐州東莞、東安二郡。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p004",
+      "start_codepoint": 66,
+      "end_codepoint": 81,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-hu-complete:chronology5-22",
+      "kind": "chronology",
+      "person_id": "eoh_62h_4ay",
+      "source_quote": "後拜豫州刺史，以疾征還，道卒。",
+      "reading": "宋書補孝建二年（455）遷豫州，次年（456）道卒，年六十九。",
+      "note": "宋書補孝建二年（455）遷豫州，次年（456）道卒，年六十九。",
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p005",
+      "start_codepoint": 22,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-shi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "n14_t0v_pvu",
+      "source_quote": "子寔，南譙太守。",
+      "reading": "申怙子。宋書有早卒及校注，南史僅記官。",
+      "note": "申怙子。宋書有早卒及校注，南史僅記官。",
+      "paragraph_id": "c-nanshi-070-shen-shi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-yuansi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "t7b_u1r_46b",
+      "source_quote": "謨子元嗣，海陵太守。",
+      "reading": "申謨子、申怙從子。宋書加廣陵太守。",
+      "note": "申謨子、申怙從子。宋書加廣陵太守。",
+      "paragraph_id": "c-nanshi-070-shen-yuansi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-shen-qian-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "puf_opt_uq9",
+      "source_quote": "元嗣弟謙，臨川內史。",
+      "reading": "宋書補泰始初因軍功歷軍校、至輔國將軍。",
+      "note": "宋書補泰始初因軍功歷軍校、至輔國將軍。",
+      "paragraph_id": "c-nanshi-070-shen-qian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "eoh_62h_4ay",
+      "reading": "妻、子在此地無具名，與下文寔分開按原文辨讀。",
+      "received_line": 63,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p005",
+      "quote": "妻子不免饑寒",
+      "start_codepoint": 9,
+      "end_codepoint": 15
+    }
+  ],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-du-wan-you-wen/volume-reading.json",
+    "headings": [
+      {
+        "line": 55,
+        "quote": "=申怙="
+      },
+      {
+        "line": 65,
+        "quote": "==怙子 寔=="
+      },
+      {
+        "line": 69,
+        "quote": "==怙從子 元嗣=="
+      },
+      {
+        "line": 73,
+        "quote": "==元嗣弟 謙=="
+      }
+    ],
+    "scope_decision": "分題申怙、申寔、申元嗣、申謙。鍾、宣、謨在第57行有各自仕歷，析出三段。申永同歸一語保留於申怙本傳，與申坦下文分題互參。",
+    "inspected_sections": [
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 0,
+        "end_codepoint": 12
+      },
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 12,
+        "end_codepoint": 27
+      },
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 27,
+        "end_codepoint": 66
+      },
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 66,
+        "end_codepoint": 80
+      },
+      {
+        "first_line": 57,
+        "last_line": 57,
+        "start_codepoint": 80,
+        "end_codepoint": 108
+      },
+      {
+        "first_line": 59,
+        "last_line": 59,
+        "start_codepoint": 0,
+        "end_codepoint": 106
+      },
+      {
+        "first_line": 61,
+        "last_line": 61,
+        "start_codepoint": 0,
+        "end_codepoint": 114
+      },
+      {
+        "first_line": 63,
+        "last_line": 63,
+        "start_codepoint": 0,
+        "end_codepoint": 46
+      },
+      {
+        "first_line": 67,
+        "last_line": 67,
+        "start_codepoint": 0,
+        "end_codepoint": 8
+      },
+      {
+        "first_line": 71,
+        "last_line": 71,
+        "start_codepoint": 0,
+        "end_codepoint": 10
+      },
+      {
+        "first_line": 75,
+        "last_line": 75,
+        "start_codepoint": 0,
+        "end_codepoint": 10
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "eoh_62h_4ay",
+      "related_person_id": "68g_9sr_o95",
+      "relationship": "great_grandfather",
+      "source_term": "曾祖",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-070-shen-zhong-complete:p001",
+      "quote": "曾祖鍾",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "eoh_62h_4ay",
+      "related_person_id": "ln4_2v7_eph",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p002",
+      "quote": "怙父宣",
+      "start_codepoint": 7,
+      "end_codepoint": 10
+    },
+    {
+      "subject_person_id": "ln4_2v7_eph",
+      "related_person_id": "j04_vdq_uu6",
+      "relationship": "elder_paternal_cousin",
+      "source_term": "從父兄",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-070-shen-hu-complete:p002",
+      "quote": "宣從父兄永",
+      "start_codepoint": 11,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "eoh_62h_4ay",
+      "related_person_id": "e80_ync_pkd",
+      "relationship": "elder_brother",
+      "source_term": "兄",
+      "received_line": 57,
+      "paragraph_id": "c-nanshi-070-shen-mo-complete:p001",
+      "quote": "怙兄謨",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "eoh_62h_4ay",
+      "related_person_id": "n14_t0v_pvu",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 67,
+      "paragraph_id": "c-nanshi-070-shen-shi-complete:p001",
+      "quote": "子寔",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    },
+    {
+      "subject_person_id": "e80_ync_pkd",
+      "related_person_id": "t7b_u1r_46b",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 71,
+      "paragraph_id": "c-nanshi-070-shen-yuansi-complete:p001",
+      "quote": "謨子元嗣",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    },
+    {
+      "subject_person_id": "t7b_u1r_46b",
+      "related_person_id": "puf_opt_uq9",
+      "relationship": "younger_brother",
+      "source_term": "弟",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-070-shen-qian-complete:p001",
+      "quote": "元嗣弟謙",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "名作怙，曾祖及官稱可互核。",
+      "quote": "申怙字公休魏郡魏人也曽祖鍾為石季龍司徒",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "宣、永的親屬和同歸。",
+      "quote": "怙父宣宣從父兄永皆得歸晉",
+      "start_codepoint": 27,
+      "end_codepoint": 39
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "首句受官者未具名。",
+      "quote": "武帝踐阼拜太中大夫宣元嘉初歴兖青二州刺史",
+      "start_codepoint": 45,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "謨的見虜、返國與仕宦。",
+      "quote": "怙兄謨與朱脩之守滑臺魏尅滑臺見虜後得還為竟陵太守",
+      "start_codepoint": 65,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "息字同宋書，固定通行本作急。",
+      "quote": "度還臺直省十年不請休息",
+      "start_codepoint": 112,
+      "end_codepoint": 123
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 18,
+      "reading": "三人先後及官銜。",
+      "quote": "家無遺財子寔南譙太守謨子元嗣海陵太守元嗣弟謙臨川内史",
+      "start_codepoint": 311,
+      "end_codepoint": 337
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 45,
+      "reading": "與南史申怙同字、同籍、同曾祖，石虎即南史所稱石季龍。",
+      "quote": "申恬字公休，魏郡魏人也。曾祖鍾，為石虎司徒。",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 45,
+      "reading": "太中大夫一句承永之仕歷，南史省去永歷二州，主語留待見證各自解讀。",
+      "quote": "恬父宣、宣從父兄永皆得歸國，並以幹用見知。永歷青、兗二州刺史。高祖踐阼，拜太中大夫。",
+      "start_codepoint": 28,
+      "end_codepoint": 70
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 45,
+      "reading": "分別校宣、謨仕歷與謨事時段。",
+      "quote": "宣，太祖元嘉初，亦歷兗、青二州刺史。恬兄謨，與朱脩之守滑臺，為虜所沒，後得叛還。元嘉中，為竟陵太守。",
+      "start_codepoint": 70,
+      "end_codepoint": 120
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 47,
+      "reading": "直省年數相同，通行南史休急。",
+      "quote": "高祖踐阼，拜東宮殿中將軍，度還臺。直省十載，不請休息。",
+      "start_codepoint": 51,
+      "end_codepoint": 78
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 47,
+      "reading": "元嘉十二年（435）泰山。",
+      "quote": "元嘉十二年，遷督魯東平濟北三郡軍事、泰山太守",
+      "start_codepoint": 168,
+      "end_codepoint": 190
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 49,
+      "reading": "元嘉二十一年（444）冀州，次年加濟南。",
+      "quote": "二十一年，冀州移鎮歷下，以恬督冀州青州之濟南樂安太原三郡諸軍事、揚烈將軍、冀州刺史，明年，加濟南太守。",
+      "start_codepoint": 0,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 49,
+      "reading": "宋書存申恬上表，歷下戍防。",
+      "quote": "臣近至止，即履行所統，究其形宜。河、濟之間，應置戍扞，其中四處，急須修立",
+      "start_codepoint": 118,
+      "end_codepoint": 154
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 49,
+      "reading": "表末與文帝詔各有引語界線。",
+      "quote": "若得依先處分，公私允緝。」上從之。詔有司曰：「恬所陳當是事宜，近諸除授可悉停。",
+      "start_codepoint": 327,
+      "end_codepoint": 366
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 51,
+      "reading": "孝武帝即位（453）遷青州。宋書另記兩次加督。",
+      "quote": "世祖踐阼，遷青州刺史，將軍如故。尋加督徐州之東莞東安二郡諸軍事。明年，又督冀州。",
+      "start_codepoint": 206,
+      "end_codepoint": 246
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 53,
+      "reading": "孝建二年（455）遷任，次年卒年六十九。",
+      "quote": "孝建二年，遷督豫州軍事、寧朔將軍、豫州刺史。明年，疾病徵還，於道卒，時年六十九。",
+      "start_codepoint": 0,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 53,
+      "reading": "傳文另有早卒，校注解說舊本衍字；南史沒有早卒語。",
+      "quote": "子寔，南譙郡太守，早卒。",
+      "start_codepoint": 49,
+      "end_codepoint": 61
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 55,
+      "reading": "宋書補元嗣廣陵、謙泰始初軍歷及輔國將軍。",
+      "quote": "謨子元嗣，海陵、廣陵太守。元嗣弟謙，泰始初，以軍功歷軍校，官至輔國將軍、臨川內史。",
+      "start_codepoint": 0,
+      "end_codepoint": 41
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      7,
+      8
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

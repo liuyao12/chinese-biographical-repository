@@ -1,0 +1,392 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "title": "《南史》卷六十九四庫本",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613837"
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "title": "《陳書》卷三十 蕭濟",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511158"
+    },
+    {
+      "path": "sources/liangshu/liangshu005-ws2312810.wikitext",
+      "title": "《梁書》卷五 元帝紀",
+      "revision": 2312810,
+      "sha256": "8db54746cef2dcc177304ef83a2e0de6384208ce216a8794e7760cf604d853e1",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2312810"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 112,
+      "half": "左",
+      "received_line": 97,
+      "quote": "時有蕭濟字孝康，東海蘭陵人也",
+      "reading": "顧野王傳之後連蕭濟，字籍、梁太子舍人及松陽爵。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=112",
+      "crop_box": [
+        41,
+        238,
+        153,
+        980
+      ],
+      "raster_size": [
+        1200,
+        1083
+      ],
+      "raster_sha256": "21304544dbc7bccc3655cb9dba602b5339663ebc5d6211f11a24364710abee5c",
+      "crop_sha256": "9101107739f1505235aca3756ae53dbc527ed16c0f177e08039e7a6ae197fb89",
+      "local_crop_filename": "pdf-112-xiao-ji-opening.jpg"
+    },
+    {
+      "pdf_page": 113,
+      "half": "右",
+      "received_line": 97,
+      "quote": "太建中，歷位五兵、度支、祠部三尚書，卒",
+      "reading": "陳文帝故府及三尚書。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=113",
+      "crop_box": [
+        1052,
+        238,
+        1160,
+        981
+      ],
+      "raster_size": [
+        1200,
+        1092
+      ],
+      "raster_sha256": "f334c44a547073995744af719c001824a6baaee1b65de5e6d85c057c3c18623b",
+      "crop_sha256": "3073143478b964619693471b6c2b04af8c0804e7f5318e352b613c8105966b18",
+      "local_crop_filename": "pdf-113-xiao-ji-offices-and-death.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蕭濟",
+      "raw_spans": [
+        {
+          "first_line": 97,
+          "last_line": 97,
+          "start_codepoint": 0,
+          "end_codepoint": 89,
+          "opening": "時有蕭濟字孝康，東海蘭陵",
+          "closing": "、度支、祠部三尚書，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-069-xiao-ji-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "jg5_pgj_to7",
+      "reading": "陳書先任祕書郎，侯邑五百戶。梁書元帝紀承聖元年（552）三月平侯景。",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "quote": "仕梁為太子舍人。預平侯景功，封松陽縣侯",
+      "start_codepoint": 23,
+      "end_codepoint": 42
+    },
+    {
+      "person_id": "jg5_pgj_to7",
+      "reading": "陳書前有承聖二年（553）中書侍郎，後歷宣毅府長史、司徒左長史。",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "quote": "陳文帝為會稽太守，以濟為宣毅府長史",
+      "start_codepoint": 43,
+      "end_codepoint": 60
+    },
+    {
+      "person_id": "jg5_pgj_to7",
+      "reading": "文帝559嗣位後授職。陳書另記太府卿未拜，因所生母憂。",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "quote": "及即位，授侍中",
+      "start_codepoint": 61,
+      "end_codepoint": 68
+    },
+    {
+      "person_id": "jg5_pgj_to7",
+      "reading": "陳書太建初任五兵，後任度支、國子祭酒、揚州長史等。祠部後加給事中，金紫光祿大夫未拜而卒，年六十六。卒年兩傳未明。",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "quote": "太建中，歷位五兵、度支、祠部三尚書，卒",
+      "start_codepoint": 69,
+      "end_codepoint": 88
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "時有蕭濟字孝康，東海蘭陵人也",
+      "reading": "字、郡縣與陳書同。",
+      "note": "字、郡縣與陳書同。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:source_review1-15",
+      "kind": "source_review",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "好學，博通經史",
+      "reading": "陳書補詢梁武帝左氏疑義三十餘條，張纘、劉之遴參與。",
+      "note": "陳書補詢梁武帝左氏疑義三十餘條，張纘、劉之遴參與。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:chronology1-23",
+      "kind": "chronology",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "仕梁為太子舍人。預平侯景功，封松陽縣侯",
+      "reading": "陳書先任祕書郎，侯邑五百戶。梁書元帝紀承聖元年（552）三月平侯景。",
+      "note": "陳書先任祕書郎，侯邑五百戶。梁書元帝紀承聖元年（552）三月平侯景。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:chronology1-43",
+      "kind": "chronology",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "陳文帝為會稽太守，以濟為宣毅府長史",
+      "reading": "陳書前有承聖二年（553）中書侍郎，後歷宣毅府長史、司徒左長史。",
+      "note": "陳書前有承聖二年（553）中書侍郎，後歷宣毅府長史、司徒左長史。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:chronology1-61",
+      "kind": "chronology",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "及即位，授侍中",
+      "reading": "文帝559嗣位後授職。陳書另記太府卿未拜，因所生母憂。",
+      "note": "文帝559嗣位後授職。陳書另記太府卿未拜，因所生母憂。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 61,
+      "end_codepoint": 68,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-xiao-ji-complete:chronology1-69",
+      "kind": "chronology",
+      "person_id": "jg5_pgj_to7",
+      "source_quote": "太建中，歷位五兵、度支、祠部三尚書，卒",
+      "reading": "陳書太建初任五兵，後任度支、國子祭酒、揚州長史等。祠部後加給事中，金紫光祿大夫未拜而卒，年六十六。卒年兩傳未明。",
+      "note": "陳書太建初任五兵，後任度支、國子祭酒、揚州長史等。祠部後加給事中，金紫光祿大夫未拜而卒，年六十六。卒年兩傳未明。",
+      "paragraph_id": "c-nanshi-069-xiao-ji-complete:p001",
+      "start_codepoint": 69,
+      "end_codepoint": 88,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748898,
+    "raw_path": "sources/nanshi/nanshi069-ws1748898.wikitext",
+    "sha256": "995cf2af83b718520114252b90b1541708b1ad8291733bf75ddac0211069bfe6",
+    "previous_review": "source-evidence/nanshi069-gu-yewang/volume-reading.json",
+    "headings": [
+      {
+        "title": "蕭濟",
+        "line": 95,
+        "quote": "===附 蕭濟==="
+      }
+    ],
+    "scope_decision": "蕭濟原附題全一行。陳書首列、篇幅較長，官次、所生母憂及宣帝評語留平行引文。兩傳本段均無父母姓名。",
+    "inspected_sections": [
+      {
+        "first_line": 97,
+        "last_line": 97,
+        "start_codepoint": 0,
+        "end_codepoint": 89
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "姓名、字、郡望。",
+      "quote": "時有蕭濟字孝康東海蘭陵人也",
+      "start_codepoint": 1168,
+      "end_codepoint": 1181
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "封爵。",
+      "quote": "預平侯景功封松陽縣侯",
+      "start_codepoint": 1194,
+      "end_codepoint": 1204
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "兩個任命的次敘。",
+      "quote": "陳文帝為會稽太守以濟為宣毅府長史及即位授侍中",
+      "start_codepoint": 1204,
+      "end_codepoint": 1226
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "晚期官職。",
+      "quote": "太建中歴位五兵度支祠部三尚書卒",
+      "start_codepoint": 1226,
+      "end_codepoint": 1241
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 11,
+      "reading": "字籍。",
+      "quote": "蕭濟字孝康，東海蘭陵人也",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 11,
+      "reading": "左氏問答與同參者。",
+      "quote": "諮梁武帝[[左傳|左氏]]疑義三十餘條，尚書僕射范陽張纘、太常卿南陽劉之遴並與濟討論",
+      "start_codepoint": 24,
+      "end_codepoint": 66
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 11,
+      "reading": "初仕、封爵及封戶。",
+      "quote": "解褐梁祕書郎，遷太子舍人。預平侯景之功，封松陽縣侯，邑五百戶",
+      "start_codepoint": 74,
+      "end_codepoint": 104
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 13,
+      "reading": "553。",
+      "quote": "{{YL|承聖二年}}，徵為中書侍郎，轉通直散騎常侍",
+      "start_codepoint": 23,
+      "end_codepoint": 49
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 13,
+      "reading": "府職和授侍中。",
+      "quote": "世祖為會稽太守，又以濟為宣毅府長史，遷司徒左長史。世祖即位，授侍中",
+      "start_codepoint": 50,
+      "end_codepoint": 83
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 13,
+      "reading": "所生母。",
+      "quote": "尋遷太府卿，丁所生母憂，不拜",
+      "start_codepoint": 84,
+      "end_codepoint": 98
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 13,
+      "reading": "地方官次。",
+      "quote": "歷守蘭陵、陽羨、臨津、臨安等郡，所在皆著聲績",
+      "start_codepoint": 117,
+      "end_codepoint": 139
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 15,
+      "reading": "太建初。",
+      "quote": "太建初，入為五兵尚書",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 15,
+      "reading": "宣帝閱揚州曹事後所語。",
+      "quote": "我本期蕭長史長於經傳，不言精練繁劇，乃至於此",
+      "start_codepoint": 168,
+      "end_codepoint": 190
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 15,
+      "reading": "升遷、未拜與卒年齒。",
+      "quote": "遷祠部尚書，加給事中，復為金紫光祿大夫。未拜而卒，時年六十六",
+      "start_codepoint": 192,
+      "end_codepoint": 222
+    },
+    {
+      "path": "sources/liangshu/liangshu005-ws2312810.wikitext",
+      "revision": 2312810,
+      "sha256": "8db54746cef2dcc177304ef83a2e0de6384208ce216a8794e7760cf604d853e1",
+      "line": 92,
+      "reading": "承聖元年三月。",
+      "quote": "三月，王僧辯等平侯景，傳其首于江陵",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第10冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf",
+    "sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      112,
+      113
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "title": "《梁書》卷五十三 良吏",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1339157"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 32,
+      "half": "右",
+      "received_line": 19,
+      "quote": "暅字玄曜幼傳父業",
+      "reading": "玄曜、早仕及任官，何貞秀等共一百五十四人。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=32",
+      "crop_box": [
+        613,
+        195,
+        1103,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "f32ecebdc4c451317a1823aef2d54a598ad263186c23f81f27426f62d75a085d",
+      "crop_sha256": "9c44117ac80ebd298ada91858951ee8cf521820c6dd7400c77fadcbc5dec0792",
+      "local_crop_filename": "pdf-32-given-name-office-and-governance.jpg"
+    },
+    {
+      "pdf_page": 32,
+      "half": "左",
+      "received_line": 25,
+      "quote": "虞㬭奏曰",
+      "reading": "虞㬭、在位，並見去年十二月二十一日。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=32",
+      "crop_box": [
+        41,
+        202,
+        575,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "f32ecebdc4c451317a1823aef2d54a598ad263186c23f81f27426f62d75a085d",
+      "crop_sha256": "ea809384f28e5edfe69af4f07630067d9e5757aac9a36037cfcdf17401f8f1be",
+      "local_crop_filename": "pdf-32-impeachment-name-and-variant.jpg"
+    },
+    {
+      "pdf_page": 33,
+      "half": "右",
+      "received_line": 29,
+      "quote": "子挺",
+      "reading": "任遙、左長史以及末段子挺。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=33",
+      "crop_box": [
+        612,
+        200,
+        1174,
+        963
+      ],
+      "raster_size": [
+        1200,
+        1050
+      ],
+      "raster_sha256": "a3cfc5fa2b1e94d89a99906ceddf73053d83dd1e3de18ede3ec8dbd42d981d46",
+      "crop_sha256": "eeba99cd9108e890381a4db7b11bc6011a9a589a97be0d33598863a213d4fae9",
+      "local_crop_filename": "pdf-33-last-offices-and-son.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "伏暅",
+      "raw_spans": [
+        {
+          "first_line": 19,
+          "last_line": 19,
+          "start_codepoint": 0,
+          "end_codepoint": 60,
+          "opening": "暅字玄曜，幼傳父業，能言",
+          "closing": "頻以外職處暅，令得養焉。"
+        },
+        {
+          "first_line": 21,
+          "last_line": 21,
+          "start_codepoint": 0,
+          "end_codepoint": 32,
+          "opening": "梁武帝踐阼，兼五經博士，",
+          "closing": "中書侍郎周舍總知五禮事。"
+        },
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 0,
+          "end_codepoint": 126,
+          "opening": "出為永陽內史，在郡清潔，",
+          "closing": "安、海寧並同時生為立祠。"
+        },
+        {
+          "first_line": 25,
+          "last_line": 25,
+          "start_codepoint": 0,
+          "end_codepoint": 418,
+          "opening": "徵為國子博士，領長水校尉",
+          "closing": "」有詔勿論，暅遂得就郡。"
+        },
+        {
+          "first_line": 27,
+          "last_line": 27,
+          "start_codepoint": 0,
+          "end_codepoint": 19,
+          "opening": "徵為給事黃門侍郎，領國子",
+          "closing": "郎，領國子博士，未赴卒。"
+        },
+        {
+          "first_line": 29,
+          "last_line": 29,
+          "start_codepoint": 0,
+          "end_codepoint": 153,
+          "opening": "初，暅父曼容與樂安任遙皆",
+          "closing": "年士子或以此依之。子挺。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-fu-xuan-complete:p001",
+        "c-nanshi-071-fu-xuan-complete:p002",
+        "c-nanshi-071-fu-xuan-complete:p003",
+        "c-nanshi-071-fu-xuan-complete:p004",
+        "c-nanshi-071-fu-xuan-complete:p005",
+        "c-nanshi-071-fu-xuan-complete:p006"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "51z_lyl_1iu",
+      "reading": "梁受禪在天監元年（502）。梁書把踐阼遷國子博士和服闋以後兼五經博士分敘，按各本次第。",
+      "received_line": 21,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p002",
+      "quote": "梁武帝踐阼，兼五經博士",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "person_id": "51z_lyl_1iu",
+      "reading": "未赴給事黃門侍郎兼領國子博士任而卒。梁書載普通元年（520）卒郡，五十九。",
+      "received_line": 27,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p005",
+      "quote": "未赴卒",
+      "start_codepoint": 15,
+      "end_codepoint": 18
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "暅字玄曜",
+      "reading": "嘉靖刊本作玄曜，梁書通行固定本作玄耀。",
+      "note": "嘉靖刊本作玄曜，梁書通行固定本作玄耀。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review1-5",
+      "kind": "source_review",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "幼傳父業，能言玄理",
+      "reading": "父伏曼容，承其業。",
+      "note": "父伏曼容，承其業。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p001",
+      "start_codepoint": 5,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review1-15",
+      "kind": "source_review",
+      "person_id": "3tw_vgd_quf",
+      "source_quote": "與樂安任昉、彭城劉曼俱知名",
+      "reading": "任昉與劉曼兩人，劉曼為彭城人。",
+      "note": "任昉與劉曼兩人，劉曼為彭城人。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "時曼容已致仕，故頻以外職處暅，令得養焉",
+      "reading": "伏暅以外職便養父，梁書亦載。",
+      "note": "伏暅以外職便養父，梁書亦載。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 59,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "梁武帝踐阼，兼五經博士",
+      "reading": "梁受禪在天監元年（502）。梁書把踐阼遷國子博士和服闋以後兼五經博士分敘，按各本次第。",
+      "note": "梁受禪在天監元年（502）。梁書把踐阼遷國子博士和服闋以後兼五經博士分敘，按各本次第。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review3-17",
+      "kind": "source_review",
+      "person_id": "f3o_8vb_z65",
+      "source_quote": "郡人何貞秀等一百五十四人詣州言狀",
+      "reading": "何貞秀率名列一百五十四人，勘有十五事，梁書同數。",
+      "note": "何貞秀率名列一百五十四人，勘有十五事，梁書同數。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p003",
+      "start_codepoint": 17,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review3-72",
+      "kind": "source_review",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "人賦稅不登者，輒以太守田米助之",
+      "reading": "屬新安太守任內。始新、遂安、海寧為新安屬縣。",
+      "note": "屬新安太守任內。始新、遂安、海寧為新安屬縣。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p003",
+      "start_codepoint": 72,
+      "end_codepoint": 87,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:kinship4-85",
+      "kind": "kinship",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "尋求假到東陽迎妹喪",
+      "reading": "妹妹未具名，存行程與婚姻地均未詳。",
+      "note": "妹妹未具名，存行程與婚姻地均未詳。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 85,
+      "end_codepoint": 94,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:textual_variant4-119",
+      "kind": "textual_variant",
+      "person_id": "dvw_egm_0x4",
+      "source_quote": "書侍御史虞暅奏曰",
+      "reading": "通行《南史》作書侍御史虞暅，四庫及嘉靖書影作虞㬭，梁書作治書侍御史虞㬭。",
+      "note": "通行《南史》作書侍御史虞暅，四庫及嘉靖書影作虞㬭，梁書作治書侍御史虞㬭。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 119,
+      "end_codepoint": 127,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:textual_variant4-214",
+      "kind": "textual_variant",
+      "person_id": "2vu_7v7_z0d",
+      "source_quote": "而遠以清見擢，名位轉隆",
+      "reading": "通行本校注據梁書等改名，四庫及嘉靖為在位。遠為何遠，語屬劾奏。",
+      "note": "通行本校注據梁書等改名，四庫及嘉靖為在位。遠為何遠，語屬劾奏。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 214,
+      "end_codepoint": 225,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review4-247",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "去年十二月二十一日下詔曰",
+      "reading": "虞㬭奏中轉引梁武帝詔，原文「去年」為相對紀年。",
+      "note": "虞㬭奏中轉引梁武帝詔，原文「去年」為相對紀年。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 247,
+      "end_codepoint": 259,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review4-355",
+      "kind": "source_review",
+      "person_id": "dvw_egm_0x4",
+      "source_quote": "請以暅大不敬論。",
+      "reading": "大不敬出虞㬭劾奏，梁武帝詔勿論。",
+      "note": "大不敬出虞㬭劾奏，梁武帝詔勿論。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 355,
+      "end_codepoint": 363,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:source_review4-364",
+      "kind": "source_review",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "有詔勿論，暅遂得就郡",
+      "reading": "梁書作勿治，兩傳均載赴豫章任。",
+      "note": "梁書作勿治，兩傳均載赴豫章任。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 364,
+      "end_codepoint": 374,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:chronology5-15",
+      "kind": "chronology",
+      "person_id": "51z_lyl_1iu",
+      "source_quote": "未赴卒",
+      "reading": "未赴給事黃門侍郎兼領國子博士任而卒。梁書載普通元年（520）卒郡，五十九。",
+      "note": "未赴給事黃門侍郎兼領國子博士任而卒。梁書載普通元年（520）卒郡，五十九。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p005",
+      "start_codepoint": 15,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:textual_variant6-7",
+      "kind": "textual_variant",
+      "person_id": "xe7_apv_yp8",
+      "source_quote": "樂安任遙皆昵于齊太尉王儉",
+      "reading": "南史任遙，梁書此見任瑤，兩本均是任昉父。",
+      "note": "南史任遙，梁書此見任瑤，兩本均是任昉父。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "start_codepoint": 7,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:textual_variant6-38",
+      "kind": "textual_variant",
+      "person_id": "tvc_q3c_t7w",
+      "source_quote": "齊末已為司徒左長史",
+      "reading": "南史左長史，梁書右長史。",
+      "note": "南史左長史，梁書右長史。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "start_codepoint": 38,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-fu-xuan-complete:kinship6-113",
+      "kind": "kinship",
+      "person_id": "wt0_z6x_0m9",
+      "source_quote": "子挺。",
+      "reading": "伏挺為伏暅子，伏曼容孫，其獨立附傳次段起。",
+      "note": "伏挺為伏暅子，伏曼容孫，其獨立附傳次段起。",
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "start_codepoint": 113,
+      "end_codepoint": 116,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "51z_lyl_1iu",
+      "other_person_id": "dvw_egm_0x4",
+      "reading": "通行本暅同形但姓與敘事角色俱異。虞氏為劾奏者，伏氏為被劾豫章內史。",
+      "received_line": 25,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "quote": "書侍御史虞暅奏曰",
+      "start_codepoint": 119,
+      "end_codepoint": 127
+    }
+  ],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-fu-manrong/volume-reading.json",
+    "scope_decision": "伏暅承父伏曼容傳， n19 至 n29 構成獨立附傳。任遙在篇末作父輩故交，與任昉、伏暅兩人敘事同段。子挺承接 n31 以後附傳。",
+    "inspected_sections": [
+      {
+        "first_line": 19,
+        "last_line": 19,
+        "start_codepoint": 0,
+        "end_codepoint": 60
+      },
+      {
+        "first_line": 21,
+        "last_line": 21,
+        "start_codepoint": 0,
+        "end_codepoint": 32
+      },
+      {
+        "first_line": 23,
+        "last_line": 23,
+        "start_codepoint": 0,
+        "end_codepoint": 126
+      },
+      {
+        "first_line": 25,
+        "last_line": 25,
+        "start_codepoint": 0,
+        "end_codepoint": 418
+      },
+      {
+        "first_line": 27,
+        "last_line": 27,
+        "start_codepoint": 0,
+        "end_codepoint": 19
+      },
+      {
+        "first_line": 29,
+        "last_line": 29,
+        "start_codepoint": 0,
+        "end_codepoint": 153
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "51z_lyl_1iu",
+      "related_person_id": "x7h_bwf_3es",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 29,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "quote": "暅父曼容",
+      "start_codepoint": 2,
+      "end_codepoint": 6
+    },
+    {
+      "subject_person_id": "51z_lyl_1iu",
+      "related_person_id": null,
+      "relationship": "younger_sister",
+      "source_term": "妹",
+      "received_line": 25,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "quote": "到東陽迎妹喪",
+      "start_codepoint": 88,
+      "end_codepoint": 94
+    },
+    {
+      "subject_person_id": "51z_lyl_1iu",
+      "related_person_id": "wt0_z6x_0m9",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 29,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "quote": "子挺",
+      "start_codepoint": 113,
+      "end_codepoint": 115
+    },
+    {
+      "subject_person_id": "tvc_q3c_t7w",
+      "related_person_id": "xe7_apv_yp8",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 29,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p006",
+      "quote": "遙子昉",
+      "start_codepoint": 20,
+      "end_codepoint": 23
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "dvw_egm_0x4",
+      "quoted_by_person_id": null,
+      "received_line": 25,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 129,
+      "end_codepoint": 363,
+      "opening": "風聞豫章內史伏暅，去歲啟假，以迎妹喪",
+      "closing": "辨跡求心，無一可恕。請以暅大不敬論。",
+      "range_sha256": "5468ac56bed8b536995c3103eafb35b543d3b0e807c15736277129be150dc938"
+    },
+    {
+      "speaker_person_id": "fo7_f8v_rmf",
+      "quoted_by_person_id": "dvw_egm_0x4",
+      "received_line": 25,
+      "paragraph_id": "c-nanshi-071-fu-xuan-complete:p004",
+      "start_codepoint": 261,
+      "end_codepoint": 299,
+      "opening": "國子博士、領長水校尉伏暅為政廉平，宜",
+      "closing": "養，勿使恚望，致虧士風，可豫章內史。",
+      "range_sha256": "ae3b7cba089ec53e26d9433d5a878295787e8e09a9984fb96c65e79f90ba38f2"
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 21,
+      "reading": "曜為四庫原碼字。",
+      "quote": "暅字{{SKchar|2593}}曜",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 21,
+      "reading": "四庫有虞㬭。",
+      "quote": "書侍御史虞㬭奏曰",
+      "start_codepoint": 319,
+      "end_codepoint": 327
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 21,
+      "reading": "四庫作在。",
+      "quote": "而遠以清見擢在位轉隆",
+      "start_codepoint": 399,
+      "end_codepoint": 409
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 21,
+      "reading": "詔勿論及未赴卒。",
+      "quote": "有詔勿論暅遂得就郡徴爲給事黄門侍郎領國子博士未赴卒",
+      "start_codepoint": 523,
+      "end_codepoint": 548
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 21,
+      "reading": "左、獨。",
+      "quote": "齊末已爲司徒左長史暅獨滯於參軍事",
+      "start_codepoint": 581,
+      "end_codepoint": 597
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 71,
+      "reading": "梁書明父子，作玄耀。",
+      "quote": "伏暅字玄耀，曼容之子也。",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 73,
+      "reading": "踐阼時所授與南史撮舉有別。",
+      "quote": "高祖踐阼，遷國子博士，父憂去職。",
+      "start_codepoint": 22,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 73,
+      "reading": "五禮官。",
+      "quote": "兼《五經》博士，與吏部尚書徐勉、中書侍郎周捨，總知五禮事。",
+      "start_codepoint": 66,
+      "end_codepoint": 95
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 75,
+      "reading": "永陽人數同。",
+      "quote": "郡民何貞秀等一百五十四人詣州言狀",
+      "start_codepoint": 19,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 77,
+      "reading": "官作治書侍御史。",
+      "quote": "治書侍御史虞㬭奏曰",
+      "start_codepoint": 123,
+      "end_codepoint": 132
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 81,
+      "reading": "梁書同通行南史校改為名。",
+      "quote": "而遠以清公見擢，名位轉隆",
+      "start_codepoint": 89,
+      "end_codepoint": 101
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 81,
+      "reading": "於劾奏中引詔。",
+      "quote": "去年十二月二十一日詔曰",
+      "start_codepoint": 132,
+      "end_codepoint": 143
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 85,
+      "reading": "詔及赴郡。",
+      "quote": "有詔勿治，暅遂得就郡。",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 87,
+      "reading": "520年卒、五十九歲。",
+      "quote": "普通元年，卒於郡，時年五十九。",
+      "start_codepoint": 26,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 87,
+      "reading": "徐勉所為。",
+      "quote": "尚書右僕射徐勉爲之墓誌",
+      "start_codepoint": 41,
+      "end_codepoint": 52
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 89,
+      "reading": "任瑤、匿。",
+      "quote": "樂安任瑤皆匿於齊太尉王儉，瑤子昉及暅並見知",
+      "start_codepoint": 9,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 89,
+      "reading": "右、猶。",
+      "quote": "昉已爲司徒右長史，暅猶滯於參軍事",
+      "start_codepoint": 43,
+      "end_codepoint": 59
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      32,
+      33
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "title": "《南齊書》卷五十三 傅琰",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1501803"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 14,
+      "half": "右",
+      "received_line": 143,
+      "quote": "琰子翽為官亦有能名",
+      "reading": "開頭承周洽，轉入孫廉問而傅翽答。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=14",
+      "crop_box": [
+        915,
+        218,
+        1170,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "d4e98b5127cede551d37451655de6f6305fe76de951577d0414da6bbf7c060e7",
+      "crop_sha256": "ed61c02a8bafd5cc7c3bcb38ce89b1eaf33e5253fcad62c28f38842476696713",
+      "local_crop_filename": "pdf-14-fu-hui-and-sun-lian.jpg"
+    },
+    {
+      "pdf_page": 14,
+      "half": "右",
+      "received_line": 143,
+      "quote": "時臨淮劉玄明亦有吏能",
+      "reading": "劉玄明仕履與傅翽接替。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=14",
+      "crop_box": [
+        754,
+        218,
+        966,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "d4e98b5127cede551d37451655de6f6305fe76de951577d0414da6bbf7c060e7",
+      "crop_sha256": "0b38dd5000ea95e94f97d8ff757c5bdffd36af692dbef6423269d58d4db2485e",
+      "local_crop_filename": "pdf-14-liu-xuanming.jpg"
+    },
+    {
+      "pdf_page": 14,
+      "half": "右",
+      "received_line": 143,
+      "quote": "天監中為建康令復有能名",
+      "reading": "含劉玄明末答、傅翽終官、子岐。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=14",
+      "crop_box": [
+        674,
+        219,
+        838,
+        947
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "d4e98b5127cede551d37451655de6f6305fe76de951577d0414da6bbf7c060e7",
+      "crop_sha256": "636a8bc9e1cffedea2848b8693ba6005c719c97053079856c91db8d0df4176e3",
+      "local_crop_filename": "pdf-14-fu-hui-close.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "傅翽",
+      "raw_spans": [
+        {
+          "first_line": 143,
+          "last_line": 143,
+          "start_codepoint": 0,
+          "end_codepoint": 101,
+          "opening": "琰子翽，爲官亦有能名，後",
+          "closing": "物無疑滯，欲不理得乎。」"
+        },
+        {
+          "first_line": 143,
+          "last_line": 143,
+          "start_codepoint": 134,
+          "end_codepoint": 233,
+          "opening": "後翽又代玄明爲山陰令，問",
+          "closing": "能名，位驃騎諮議。子岐。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-fu-hui-complete:p001",
+        "c-nanshi-070-fu-hui-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉玄明",
+      "raw_spans": [
+        {
+          "first_line": 143,
+          "last_line": 143,
+          "start_codepoint": 101,
+          "end_codepoint": 134,
+          "opening": "時臨淮劉玄明亦有吏能，曆",
+          "closing": "爲天下第一，終於司農卿。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-liu-xuanming-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "048_fbe_cy2",
+      "reading": "梁天監（502至519）間。通志傅岐傳首同繫傅翽天監中為建康令。",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "quote": "翽天監中爲建康令，復有能名，位驃騎諮議。",
+      "start_codepoint": 76,
+      "end_codepoint": 96
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-070-fu-hui-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "048_fbe_cy2",
+      "source_quote": "琰子翽",
+      "reading": "傅琰子。南齊書用琰子翽相稱。",
+      "note": "傅琰子。南齊書用琰子翽相稱。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 3,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:source_review1-29",
+      "kind": "source_review",
+      "person_id": "048_fbe_cy2",
+      "source_quote": "聞丈人發奸擿伏，惠化如神，何以至此？",
+      "reading": "建康令孫廉對傅翽，丈人為通稱，不據此立姻親。孫廉身份待卷後分題及卷二十九同名對讀。",
+      "note": "建康令孫廉對傅翽，丈人為通稱，不據此立姻親。孫廉身份待卷後分題及卷二十九同名對讀。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "start_codepoint": 29,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:source_review1-52",
+      "kind": "source_review",
+      "person_id": "048_fbe_cy2",
+      "source_quote": "無他也，唯勤而清。清則憲綱自行，勤則事無不理。憲綱自行則吏不能欺，事自理則物無疑滯，欲不理得乎。",
+      "reading": "傅翽答孫廉，勤和清各有敘明。",
+      "note": "傅翽答孫廉，勤和清各有敘明。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 100,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-liu-xuanming-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "dtz_jtf_33x",
+      "source_quote": "時臨淮劉玄明亦有吏能，曆山陰、建康令，政常爲天下第一，終於司農卿。",
+      "reading": "劉玄明字面籍臨淮；南齊書同稱臨淮及山陰令，此處南史補建康、司農。",
+      "note": "劉玄明字面籍臨淮；南齊書同稱臨淮及山陰令，此處南史補建康、司農。",
+      "paragraph_id": "c-nanshi-070-liu-xuanming-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:source_review2-17",
+      "kind": "source_review",
+      "person_id": "048_fbe_cy2",
+      "source_quote": "願以舊政告新令尹。",
+      "reading": "傅翽接劉玄明為山陰令後問。",
+      "note": "傅翽接劉玄明為山陰令後問。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "start_codepoint": 17,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:source_review2-31",
+      "kind": "source_review",
+      "person_id": "dtz_jtf_33x",
+      "source_quote": "我有奇術，卿家譜所不載，臨別當相示。",
+      "reading": "劉玄明答傅翽，家譜指連前分題傳說中的治縣之譜。",
+      "note": "劉玄明答傅翽，家譜指連前分題傳說中的治縣之譜。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "start_codepoint": 31,
+      "end_codepoint": 49,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:textual_variant2-55",
+      "kind": "textual_variant",
+      "person_id": "dtz_jtf_33x",
+      "source_quote": "作縣令唯日食一升飯而莫飲酒，此第一策也。",
+      "reading": "南齊書作「作縣唯日食一升飰，而莫飲酒」，無此第一策也。",
+      "note": "南齊書作「作縣唯日食一升飰，而莫飲酒」，無此第一策也。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "start_codepoint": 55,
+      "end_codepoint": 75,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:chronology2-76",
+      "kind": "chronology",
+      "person_id": "048_fbe_cy2",
+      "source_quote": "翽天監中爲建康令，復有能名，位驃騎諮議。",
+      "reading": "梁天監（502至519）間。通志傅岐傳首同繫傅翽天監中為建康令。",
+      "note": "梁天監（502至519）間。通志傅岐傳首同繫傅翽天監中為建康令。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "start_codepoint": 76,
+      "end_codepoint": 96,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-fu-hui-complete:kinship2-96",
+      "kind": "kinship",
+      "person_id": "7lj_8ce_gkl",
+      "source_quote": "子岐。",
+      "reading": "傅翽子。下文傅岐有分題，通志傅岐傳稱父翽。",
+      "note": "傅翽子。下文傅岐有分題，通志傅岐傳稱父翽。",
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "start_codepoint": 96,
+      "end_codepoint": 99,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-qiu-shen-zhou/volume-reading.json",
+    "headings": [
+      {
+        "line": 141,
+        "quote": "==琰子 翽=="
+      }
+    ],
+    "scope_decision": "第143行主傅翽，劉玄明自「時臨淮」至司農卿具獨立仕履。下接傅翽接任與問答，仍屬同一分題。建康令孫廉以對話人出現，卷後另有孫廉分題。",
+    "inspected_sections": [
+      {
+        "first_line": 143,
+        "last_line": 143,
+        "start_codepoint": 0,
+        "end_codepoint": 101
+      },
+      {
+        "first_line": 143,
+        "last_line": 143,
+        "start_codepoint": 101,
+        "end_codepoint": 134
+      },
+      {
+        "first_line": 143,
+        "last_line": 143,
+        "start_codepoint": 134,
+        "end_codepoint": 233
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "048_fbe_cy2",
+      "related_person_id": "o6u_fls_sgx",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "quote": "琰子翽",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "048_fbe_cy2",
+      "related_person_id": "7lj_8ce_gkl",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "quote": "子岐。",
+      "start_codepoint": 96,
+      "end_codepoint": 99
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_role": "建康令孫廉",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "quote": "聞丈人發奸擿伏，惠化如神，何以至此？",
+      "start_codepoint": 29,
+      "end_codepoint": 47
+    },
+    {
+      "speaker_person_id": "048_fbe_cy2",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p001",
+      "quote": "無他也，唯勤而清。清則憲綱自行，勤則事無不理。憲綱自行則吏不能欺，事自理則物無疑滯，欲不理得乎。",
+      "start_codepoint": 52,
+      "end_codepoint": 100
+    },
+    {
+      "speaker_person_id": "048_fbe_cy2",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "quote": "願以舊政告新令尹。",
+      "start_codepoint": 17,
+      "end_codepoint": 26
+    },
+    {
+      "speaker_person_id": "dtz_jtf_33x",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "quote": "我有奇術，卿家譜所不載，臨別當相示。",
+      "start_codepoint": 31,
+      "end_codepoint": 49
+    },
+    {
+      "speaker_person_id": "dtz_jtf_33x",
+      "received_line": 143,
+      "paragraph_id": "c-nanshi-070-fu-hui-complete:p002",
+      "quote": "作縣令唯日食一升飯而莫飲酒，此第一策也。",
+      "start_codepoint": 55,
+      "end_codepoint": 75
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/nanqishu/053-local-officials-complete.json",
+      "chapter_id": "c-nanqishu-053-local-officials-complete",
+      "paragraph_id": "c-nanqishu-053-local-officials-complete:p007",
+      "quote": "琰子翽問之，玄明曰：「我臨去當告卿。」",
+      "start_codepoint": 22,
+      "end_codepoint": 41
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "父、子、交談人及各官。",
+      "quote": "琰子翽為官亦有能名後為呉令别建康令孫亷",
+      "start_codepoint": 774,
+      "end_codepoint": 793
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "四庫凝滯，通行本疑滯。",
+      "quote": "事自理則物無凝滯欲不理得乎",
+      "start_codepoint": 842,
+      "end_codepoint": 855
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "獨立附敘。",
+      "quote": "時臨淮劉{{SKchar|2593}}明亦有吏能歴山隂建康令政常為天下第一終於司農卿",
+      "start_codepoint": 855,
+      "end_codepoint": 897
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "傅翽終職及子。",
+      "quote": "翽天監中為建康令復有能名位驃騎諮議子岐",
+      "start_codepoint": 985,
+      "end_codepoint": 1004
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 30,
+      "reading": "臨淮及山陰令。",
+      "quote": "臨淮劉玄明亦有吏能，爲山陰令，大著名績。",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 30,
+      "reading": "見傅翽父子與劉玄明兩次答語。",
+      "quote": "琰子翽問之，玄明曰：「我臨去當告卿。」將別，謂之曰：「作縣唯日食一升飰，而莫飲酒。」",
+      "start_codepoint": 22,
+      "end_codepoint": 64
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      14
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 42,
+      "half": "左",
+      "received_line": 103,
+      "quote": "孔子祛會稽山陰人也",
+      "reading": "嘉靖祛。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=42",
+      "crop_box": [
+        53,
+        207,
+        185,
+        922
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "6dcc4f9131a1cbd2637387debf461f76af0cbbb2588c009a9c9121b2ac5593f3",
+      "crop_sha256": "a41120016d7d829ff52f5fda7eb366423ad65e05f1b020a8cb700ea6748ad71d",
+      "local_crop_filename": "pdf-42-received-name-and-native-place.jpg"
+    },
+    {
+      "pdf_page": 43,
+      "half": "右",
+      "received_line": 105,
+      "quote": "集注尚書二十卷",
+      "reading": "撰錄、三人執經及卷數二十，已用3000像素裁圖複核。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=43",
+      "crop_box": [
+        784,
+        191,
+        1153,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1031
+      ],
+      "raster_sha256": "b109676b53ada05afa2eb267d9d6ae581a2a22b4e47319e1892961efc8043cc3",
+      "crop_sha256": "cc96a1e1f4954571b90de382654096227f0fbc88e60040a0aa8c2fa1028b5575",
+      "local_crop_filename": "pdf-43-posts-and-work-counts.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔子驅",
+      "raw_spans": [
+        {
+          "first_line": 103,
+          "last_line": 103,
+          "start_codepoint": 0,
+          "end_codepoint": 281,
+          "opening": "孔子驅，會稽山陰人也。少",
+          "closing": "。後加通直正員郎，卒官。"
+        },
+        {
+          "first_line": 105,
+          "last_line": 105,
+          "start_codepoint": 0,
+          "end_codepoint": 43,
+          "opening": "子驅凡著尚書義二十卷，集",
+          "closing": "何承天集禮論一百五十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-kong-ziqu-complete:p001",
+        "c-nanshi-071-kong-ziqu-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "ppr_or5_s7b",
+      "reading": "梁書另載中大同元年（546）卒，年五十一。",
+      "received_line": 103,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "quote": "後加通直正員郎，卒官。",
+      "start_codepoint": 164,
+      "end_codepoint": 175
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "ppr_or5_s7b",
+      "source_quote": "孔子驅，會稽山陰人也。",
+      "reading": "通行南史作驅，四庫及嘉靖祛，梁書袪。西省和共撰梁官職事對讀確同。",
+      "note": "通行南史作驅，四庫及嘉靖祛，梁書袪。西省和共撰梁官職事對讀確同。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:source_review1-58",
+      "kind": "source_review",
+      "person_id": "ppr_or5_s7b",
+      "source_quote": "講尚書四十遍，聽者常數百人。",
+      "reading": "梁書同四十遍、諸生數，另記初為長沙嗣王侍郎。",
+      "note": "梁書同四十遍、諸生數，另記初為長沙嗣王侍郎。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 58,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:source_review1-72",
+      "kind": "source_review",
+      "person_id": "oxi_0y1_afh",
+      "source_quote": "為西省學士，助賀琛撰錄",
+      "reading": "隨賀琛撰錄《梁官》；同卷沈峻及梁書各見此事。",
+      "note": "隨賀琛撰錄《梁官》；同卷沈峻及梁書各見此事。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 72,
+      "end_codepoint": 83,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:source_review1-112",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "梁武帝撰五經講疏及孔子正言",
+      "reading": "梁武帝撰二書，孔子驅查群書建立義證。孔子正言是書名。",
+      "note": "梁武帝撰二書，孔子驅查群書建立義證。孔子正言是書名。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 112,
+      "end_codepoint": 125,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:source_review1-145",
+      "kind": "source_review",
+      "person_id": "4nv_kdx_8z9",
+      "source_quote": "與右衛朱異、左丞賀琛于士林館遞日執經",
+      "reading": "梁右衛朱异會同孔子驅、賀琛按日更番。",
+      "note": "梁右衛朱异會同孔子驅、賀琛按日更番。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 145,
+      "end_codepoint": 163,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:chronology1-164",
+      "kind": "chronology",
+      "person_id": "ppr_or5_s7b",
+      "source_quote": "後加通直正員郎，卒官。",
+      "reading": "梁書另載中大同元年（546）卒，年五十一。",
+      "note": "梁書另載中大同元年（546）卒，年五十一。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "start_codepoint": 164,
+      "end_codepoint": 175,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:textual_variant2-11",
+      "kind": "textual_variant",
+      "person_id": "ppr_or5_s7b",
+      "source_quote": "集注尚書三十卷",
+      "reading": "通行南史、梁書三十，嘉靖書影及四庫南史作二十。",
+      "note": "通行南史、梁書三十，嘉靖書影及四庫南史作二十。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-ziqu-complete:source_review2-30",
+      "kind": "source_review",
+      "person_id": "92h_l93_ixy",
+      "source_quote": "續何承天集禮論一百五十卷。",
+      "reading": "孔子驅續何承天原作。",
+      "note": "孔子驅續何承天原作。",
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "start_codepoint": 30,
+      "end_codepoint": 43,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-shen-wena/volume-reading.json",
+    "scope_decision": "孔子驅目次傳起 n103，n105 四部著述相連。賀琛、朱異在主傳共學或奉詔，何承天著作見續撰，均留在原段。",
+    "inspected_sections": [
+      {
+        "first_line": 103,
+        "last_line": 103,
+        "start_codepoint": 0,
+        "end_codepoint": 281
+      },
+      {
+        "first_line": 105,
+        "last_line": 105,
+        "start_codepoint": 0,
+        "end_codepoint": 43
+      }
+    ]
+  },
+  "works_cited": [
+    {
+      "person_id": "fo7_f8v_rmf",
+      "title": "五經講疏",
+      "received_line": 103,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "quote": "五經講疏",
+      "start_codepoint": 116,
+      "end_codepoint": 120
+    },
+    {
+      "person_id": "fo7_f8v_rmf",
+      "title": "孔子正言",
+      "received_line": 103,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p001",
+      "quote": "孔子正言",
+      "start_codepoint": 121,
+      "end_codepoint": 125
+    },
+    {
+      "person_id": "ppr_or5_s7b",
+      "title": "尚書義",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "quote": "尚書義二十卷",
+      "start_codepoint": 4,
+      "end_codepoint": 10
+    },
+    {
+      "person_id": "ppr_or5_s7b",
+      "title": "集注尚書",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "quote": "集注尚書三十卷",
+      "start_codepoint": 11,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "ppr_or5_s7b",
+      "title": "續朱異集注周易",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "quote": "續朱異集注周易一百卷",
+      "start_codepoint": 19,
+      "end_codepoint": 29
+    },
+    {
+      "person_id": "ppr_or5_s7b",
+      "title": "續何承天集禮論",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-071-kong-ziqu-complete:p002",
+      "quote": "續何承天集禮論一百五十卷",
+      "start_codepoint": 30,
+      "end_codepoint": 42
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "祛。",
+      "quote": "孔子祛㑹稽山隂人也",
+      "start_codepoint": 2,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "西省、撰錄。",
+      "quote": "為西省學士助賀琛撰録",
+      "start_codepoint": 62,
+      "end_codepoint": 72
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "三人、執經。",
+      "quote": "敇子祛與右衞朱异左丞賀琛於士林館逓日執經",
+      "start_codepoint": 122,
+      "end_codepoint": 142
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "兩書皆二十。",
+      "quote": "尚書義二十卷集注尚書二十卷",
+      "start_codepoint": 155,
+      "end_codepoint": 168
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 124,
+      "reading": "袪。",
+      "quote": "孔子袪，會稽山陰人。",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 124,
+      "reading": "梁官。",
+      "quote": "中書舍人賀琛受敕撰《梁官》，啓子袪爲西省學士，助撰錄。",
+      "start_codepoint": 89,
+      "end_codepoint": 116
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 124,
+      "reading": "二書。",
+      "quote": "高祖撰《五經講疏》及《孔子正言》",
+      "start_codepoint": 194,
+      "end_codepoint": 210
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 124,
+      "reading": "546年，五十一。",
+      "quote": "中大同元年，卒官，時年五十一。",
+      "start_codepoint": 263,
+      "end_codepoint": 278
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 124,
+      "reading": "三種卷數。",
+      "quote": "《集注尚書》三十卷，續朱异《集注周易》一百卷，續何承天《集禮論》一百五十卷。",
+      "start_codepoint": 291,
+      "end_codepoint": 329
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      42,
+      43
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 39,
+      "half": "左",
+      "received_line": 83,
+      "quote": "盧廣范陽涿人",
+      "reading": "籍貫、自云承盧諶。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=39",
+      "crop_box": [
+        51,
+        195,
+        215,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "20df3febfb9e8b3ef336e91b79490d5ad2e0f282f003fb62b3a024615de20473",
+      "crop_sha256": "aaa84081d899e1d3fe5b3e9c510b30123b74950114fa7de819a879db0cdf3eb0",
+      "local_crop_filename": "pdf-39-origin-and-ancestral-report.jpg"
+    },
+    {
+      "pdf_page": 40,
+      "half": "右",
+      "received_line": 83,
+      "quote": "後為尋陽太守武陵王長史",
+      "reading": "北來三人、徐勉及末官。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=40",
+      "crop_box": [
+        997,
+        198,
+        1170,
+        939
+      ],
+      "raster_size": [
+        1200,
+        1052
+      ],
+      "raster_sha256": "ce44d9988e210eab82ac9e4a9f45e1dcf6554282dd84bc26ef216abf16a6c9c9",
+      "crop_sha256": "7f7d793f2a14e76afbc15aa7cae22302b201fc155606934b56a57ae181814ba9",
+      "local_crop_filename": "pdf-40-northern-scholars-and-offices.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "盧廣",
+      "raw_spans": [
+        {
+          "first_line": 83,
+          "last_line": 83,
+          "start_codepoint": 0,
+          "end_codepoint": 8,
+          "opening": "盧廣，范陽涿人，",
+          "closing": "盧廣，范陽涿人，"
+        },
+        {
+          "first_line": 83,
+          "last_line": 83,
+          "start_codepoint": 22,
+          "end_codepoint": 124,
+          "opening": "少明經，有儒術。天監中歸",
+          "closing": "太守、武陵王長史，卒官。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-lu-guang-complete:p001",
+        "c-nanshi-071-lu-guang-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "盧諶",
+      "raw_spans": [
+        {
+          "first_line": 83,
+          "last_line": 83,
+          "start_codepoint": 8,
+          "end_codepoint": 22,
+          "opening": "自雲晉司空從事中郎諶之後",
+          "closing": "晉司空從事中郎諶之後也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-lu-chen-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "gf5_boh_k4k",
+      "reading": "天監（502至519）間自北歸梁。梁書另載初任、始安坐免、復起而後至步兵校尉。",
+      "received_line": 83,
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "quote": "天監中歸梁，位步兵校尉，兼國子博士",
+      "start_codepoint": 8,
+      "end_codepoint": 25
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-lu-guang-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "gf5_boh_k4k",
+      "source_quote": "盧廣，范陽涿人",
+      "reading": "南史、梁書同姓名、籍。",
+      "note": "南史、梁書同姓名、籍。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-chen-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "m8n_ntm_79h_ABBA",
+      "source_quote": "自雲晉司空從事中郎諶之後也。",
+      "reading": "盧廣自述，未具世次。晉書載盧諶為司空劉琨從事中郎，可對出世系所指。",
+      "note": "盧廣自述，未具世次。晉書載盧諶為司空劉琨從事中郎，可對出世系所指。",
+      "paragraph_id": "c-nanshi-071-lu-chen-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-guang-complete:chronology2-8",
+      "kind": "chronology",
+      "person_id": "gf5_boh_k4k",
+      "source_quote": "天監中歸梁，位步兵校尉，兼國子博士",
+      "reading": "天監（502至519）間自北歸梁。梁書另載初任、始安坐免、復起而後至步兵校尉。",
+      "note": "天監（502至519）間自北歸梁。梁書另載初任、始安坐免、復起而後至步兵校尉。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "start_codepoint": 8,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-guang-complete:source_review2-39",
+      "kind": "source_review",
+      "person_id": "jrr_1c2_4vj",
+      "source_quote": "崔靈恩、孫詳、蔣顯並聚徒講說",
+      "reading": "三位北來儒者並舉。孫詳、蔣顯復在沈峻傳的薦書見。",
+      "note": "三位北來儒者並舉。孫詳、蔣顯復在沈峻傳的薦書見。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "start_codepoint": 39,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-guang-complete:source_review2-60",
+      "kind": "source_review",
+      "person_id": "gf5_boh_k4k",
+      "source_quote": "唯廣言論清雅，不類北人",
+      "reading": "傳者以語音聲辭評眾儒。梁書同。",
+      "note": "傳者以語音聲辭評眾儒。梁書同。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "start_codepoint": 60,
+      "end_codepoint": 71,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-guang-complete:source_review2-72",
+      "kind": "source_review",
+      "person_id": "r9i_hp1_yo6",
+      "source_quote": "僕射徐勉兼通經術，深相賞好",
+      "reading": "徐勉賞重盧廣。",
+      "note": "徐勉賞重盧廣。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "start_codepoint": 72,
+      "end_codepoint": 85,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-lu-guang-complete:source_review2-86",
+      "kind": "source_review",
+      "person_id": "gf5_boh_k4k",
+      "source_quote": "後為尋陽太守、武陵王長史，卒官。",
+      "reading": "武陵王即蕭紀；梁書稱先為桂陽嗣王長史兼尋陽太守，再為武陵王長史兼仍任太守。兩史均無卒年。",
+      "note": "武陵王即蕭紀；梁書稱先為桂陽嗣王長史兼尋陽太守，再為武陵王長史兼仍任太守。兩史均無卒年。",
+      "paragraph_id": "c-nanshi-071-lu-guang-complete:p002",
+      "start_codepoint": 86,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-kong-qian/volume-reading.json",
+    "scope_decision": "盧廣正文 n83 全行。盧諶具名官及廣自述承系，隔出其一語。孫詳、蔣顯與崔靈恩共一個教學對舉，同入盧廣傳按人索引。沈峻傳再出孫、蔣，續核 n85 以下。",
+    "inspected_sections": [
+      {
+        "first_line": 83,
+        "last_line": 83,
+        "start_codepoint": 0,
+        "end_codepoint": 8
+      },
+      {
+        "first_line": 83,
+        "last_line": 83,
+        "start_codepoint": 8,
+        "end_codepoint": 22
+      },
+      {
+        "first_line": 83,
+        "last_line": 83,
+        "start_codepoint": 22,
+        "end_codepoint": 124
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "gf5_boh_k4k",
+      "related_person_id": "m8n_ntm_79h_ABBA",
+      "relationship": "descendant",
+      "source_term": "自雲",
+      "source_confidence": "self_reported",
+      "received_line": 83,
+      "paragraph_id": "c-nanshi-071-lu-chen-complete:p001",
+      "quote": "自雲晉司空從事中郎諶之後也。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "自云。",
+      "quote": "盧廣范陽涿人自云晉司空從事中郎諶之後也",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "三人合說。",
+      "quote": "崔靈恩孫詳蒋顯並聚徒講説",
+      "start_codepoint": 54,
+      "end_codepoint": 66
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "末官。",
+      "quote": "後為尋陽太守武陵王長史卒官",
+      "start_codepoint": 93,
+      "end_codepoint": 106
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 114,
+      "reading": "同自稱。",
+      "quote": "盧廣，范陽涿人，自云晉司空從事中郎諶之後也。",
+      "start_codepoint": 2,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 114,
+      "reading": "梁書另載諶事。",
+      "quote": "諶沒死冉閔之亂",
+      "start_codepoint": 24,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 116,
+      "reading": "梁書載歸梁前官及坐免。",
+      "quote": "初拜員外散騎侍郎，出爲始安太守，坐事免。",
+      "start_codepoint": 17,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 116,
+      "reading": "同列。",
+      "quote": "北來人，儒學者有崔靈恩、孫詳、蔣顯",
+      "start_codepoint": 74,
+      "end_codepoint": 91
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 116,
+      "reading": "先後兩府。",
+      "quote": "出爲信武桂陽嗣王長史、尋陽太守。又爲武陵王長史，太守如故，卒官。",
+      "start_codepoint": 145,
+      "end_codepoint": 177
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/jinshu/044-luchen.json",
+      "chapter_id": "c-jinshu-044-luchen",
+      "paragraph_id": "c-jinshu-044-luchen:line067",
+      "reading": "本傳遷從事中郎。",
+      "quote": "琨為司空，以諶為主薄，轉從事中郎。",
+      "start_codepoint": 128,
+      "end_codepoint": 145
+    },
+    {
+      "chapter_path": "corpus/jinshu/044-luchen.json",
+      "chapter_id": "c-jinshu-044-luchen",
+      "paragraph_id": "c-jinshu-044-luchen:line071",
+      "reading": "盧諶自稱之官。",
+      "quote": "吾身沒之後，但稱晉司空從事中郎爾。",
+      "start_codepoint": 73,
+      "end_codepoint": 90
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      39,
+      40
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

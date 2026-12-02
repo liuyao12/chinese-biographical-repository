@@ -1,0 +1,241 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "title": "《陳書》卷三十三 儒林",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261988"
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen036-ws1530928.wikitext",
+      "title": "《陳書》卷三十六 始興王叔陵",
+      "revision": 1530928,
+      "sha256": "9fe484e49b63884a5b9e36d2be8738aa557b7283aff018f09b1876aec714435f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1530928"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 48,
+      "half": "右",
+      "received_line": 141,
+      "quote": "全緩字弘立呉郡錢唐人也",
+      "reading": "全傳，含籍、受易、府官與經學。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=48",
+      "crop_box": [
+        626,
+        217,
+        797,
+        950
+      ],
+      "raster_size": [
+        1200,
+        1046
+      ],
+      "raster_sha256": "b98af0eec13538b1c2ca12f44210a5cb3a08899ec7f67244d2213e0a1059ec07",
+      "crop_sha256": "1be9ce43a751ad76dea9ddd5fdd4d75366b18131e024b42c20399302a0255e10",
+      "local_crop_filename": "pdf-48-quan-huan-entire-entry.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "全緩",
+      "raw_spans": [
+        {
+          "first_line": 141,
+          "last_line": 141,
+          "start_codepoint": 0,
+          "end_codepoint": 68,
+          "opening": "全緩字弘立，吳郡錢唐人也",
+          "closing": "、莊，時人言玄者咸推之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-quan-huan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "hfk_jca_sms",
+      "reading": "太建（569至582）間。陳書稱隨府入湘州，以疾卒，七十四；始興王叔陵傳對讀湘州府。",
+      "received_line": 141,
+      "paragraph_id": "c-nanshi-071-quan-huan-complete:p001",
+      "quote": "陳太建中，位鎮南始興王府諮議參軍。",
+      "start_codepoint": 33,
+      "end_codepoint": 50
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-quan-huan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "hfk_jca_sms",
+      "source_quote": "全緩字弘立，吳郡錢唐人也。",
+      "reading": "南史錢唐，陳書錢塘；兩傳弘立。",
+      "note": "南史錢唐，陳書錢塘；兩傳弘立。",
+      "paragraph_id": "c-nanshi-071-quan-huan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-quan-huan-complete:source_review1-13",
+      "kind": "source_review",
+      "person_id": "s02_jer_z16",
+      "source_quote": "幼受易於博士褚仲都",
+      "reading": "褚仲都為授《易》者，兩史一致。",
+      "note": "褚仲都為授《易》者，兩史一致。",
+      "paragraph_id": "c-nanshi-071-quan-huan-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-quan-huan-complete:chronology1-33",
+      "kind": "chronology",
+      "person_id": "hfk_jca_sms",
+      "source_quote": "陳太建中，位鎮南始興王府諮議參軍。",
+      "reading": "太建（569至582）間。陳書稱隨府入湘州，以疾卒，七十四；始興王叔陵傳對讀湘州府。",
+      "note": "太建（569至582）間。陳書稱隨府入湘州，以疾卒，七十四；始興王叔陵傳對讀湘州府。",
+      "paragraph_id": "c-nanshi-071-quan-huan-complete:p001",
+      "start_codepoint": 33,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-quan-huan-complete:source_review1-50",
+      "kind": "source_review",
+      "person_id": "hfk_jca_sms",
+      "source_quote": "緩通周易、老、莊，時人言玄者咸推之。",
+      "reading": "兩史載治周易、老、莊。陳書另有梁司義郎、紹泰元年（555）尚書水部郎。",
+      "note": "兩史載治周易、老、莊。陳書另有梁司義郎、紹泰元年（555）尚書水部郎。",
+      "paragraph_id": "c-nanshi-071-quan-huan-complete:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 68,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-zheng-attached/volume-reading.json",
+    "scope_decision": "全緩正文同一 n141。褚仲都為授業者，始興王為府主，兩人按全緩一段的不同指涉標。",
+    "inspected_sections": [
+      {
+        "first_line": 141,
+        "last_line": 141,
+        "start_codepoint": 0,
+        "end_codepoint": 68
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 34,
+      "reading": "錢唐。",
+      "quote": "全緩字{{SKchar|2592}}立呉郡錢唐人也",
+      "start_codepoint": 2,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 34,
+      "reading": "師褚仲都。",
+      "quote": "㓜受易於博士禇仲都",
+      "start_codepoint": 27,
+      "end_codepoint": 36
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 34,
+      "reading": "末任。",
+      "quote": "陳太建中位鎮南始興王府諮議參軍",
+      "start_codepoint": 44,
+      "end_codepoint": 59
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 67,
+      "reading": "錢塘。",
+      "quote": "全緩字弘立，吳郡錢塘人也。",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 67,
+      "reading": "陳書補555。",
+      "quote": "紹泰元年，除尚書水部郎。",
+      "start_codepoint": 68,
+      "end_codepoint": 80
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 67,
+      "reading": "所至、疾卒及年。",
+      "quote": "隨府詣湘州，以疾卒，時年七十四。",
+      "start_codepoint": 103,
+      "end_codepoint": 119
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen036-ws1530928.wikitext",
+      "revision": 1530928,
+      "sha256": "9fe484e49b63884a5b9e36d2be8738aa557b7283aff018f09b1876aec714435f",
+      "line": 14,
+      "reading": "封王紀。",
+      "quote": "太建元年，封始興郡王",
+      "start_codepoint": 63,
+      "end_codepoint": 73
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen036-ws1530928.wikitext",
+      "revision": 1530928,
+      "sha256": "9fe484e49b63884a5b9e36d2be8738aa557b7283aff018f09b1876aec714435f",
+      "line": 14,
+      "reading": "同府主湘州。",
+      "quote": "四年，遷都督湘衡桂武四州諸軍事、平南將軍、湘州刺史",
+      "start_codepoint": 257,
+      "end_codepoint": 282
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      48
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

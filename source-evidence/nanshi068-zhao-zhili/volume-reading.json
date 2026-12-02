@@ -1,0 +1,604 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "title": "《南史》卷六十八四庫本",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613834"
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "title": "《陳書》卷十六 趙知禮",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261985"
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/chenshu016-siku-ws750778.wikitext",
+      "title": "《陳書》卷十六四庫本",
+      "revision": 750778,
+      "sha256": "16bd3a66c6bc8834de8a846d8905e16660eee90b78caf323445df65e1f9d7043",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=750778"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 88,
+      "half": "左",
+      "received_line": 12,
+      "quote": "父孝穆，梁候官令",
+      "reading": "嘉靖印本趙知禮字籍、父孝穆、梁侯官令及佐陳武。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=88",
+      "crop_box": [
+        42,
+        238,
+        256,
+        963
+      ],
+      "raster_size": [
+        1200,
+        1085
+      ],
+      "raster_sha256": "8ab6acf56e942b0c7f0c70124cc00493e9e73e83b08a133d0b25b3f40fb74a4f",
+      "crop_sha256": "bb55a0d0b5b35c4dcfcad4f68fd66668ce956950a03c1ed1939613343f764033",
+      "local_crop_filename": "pdf-88-zhao-zhili-opening.jpg"
+    },
+    {
+      "pdf_page": 89,
+      "half": "右",
+      "received_line": 14,
+      "quote": "卒，贈侍中，諡曰忠。子元恭嗣",
+      "reading": "始平、吳州、右將軍、卒諡忠，子元恭嗣。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=89",
+      "crop_box": [
+        876,
+        216,
+        1166,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1066
+      ],
+      "raster_sha256": "3111cf46297fca8604db80980a45874155bdfe804d763e43b1752ff11d55386a",
+      "crop_sha256": "887de7c20294e2a4df6a91bef4b5348f0276847bdd1cfa3271a38367438c28da",
+      "local_crop_filename": "pdf-89-zhao-zhilis-offices-and-son.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "趙知禮",
+      "raw_spans": [
+        {
+          "first_line": 12,
+          "last_line": 12,
+          "start_codepoint": 0,
+          "end_codepoint": 14,
+          "opening": "趙知禮字齊旦，天水隴西人",
+          "closing": "禮字齊旦，天水隴西人也。"
+        },
+        {
+          "first_line": 12,
+          "last_line": 12,
+          "start_codepoint": 23,
+          "end_codepoint": 168,
+          "opening": "知禮涉獵文史，善書翰。陳",
+          "closing": "侍、太府卿，權知領軍事。"
+        },
+        {
+          "first_line": 14,
+          "last_line": 14,
+          "start_codepoint": 0,
+          "end_codepoint": 70,
+          "opening": "天嘉元年，進爵為伯。王琳",
+          "closing": "侍中，諡曰忠。子元恭嗣。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-068-zhao-zhili-complete:p001",
+        "c-nanshi-068-zhao-zhili-complete:p002",
+        "c-nanshi-068-zhao-zhili-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "趙孝穆",
+      "raw_spans": [
+        {
+          "first_line": 12,
+          "last_line": 12,
+          "start_codepoint": 14,
+          "end_codepoint": 23,
+          "opening": "父孝穆，梁候官令。",
+          "closing": "父孝穆，梁候官令。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-068-zhao-xiaomu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "83h_l6y_3qt",
+      "reading": "陳書補邑三百戶，中間尚任從事中郎、黃門侍郎、衛尉卿。",
+      "received_line": 12,
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "quote": "及景平，授中書侍郎，封始平縣子",
+      "start_codepoint": 109,
+      "end_codepoint": 124
+    },
+    {
+      "person_id": "83h_l6y_3qt",
+      "reading": "557受命後官，陳書區分通直後遷散騎常侍，守太府卿。",
+      "received_line": 12,
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "quote": "陳受命，位散騎常侍、太府卿，權知領軍事",
+      "start_codepoint": 125,
+      "end_codepoint": 144
+    },
+    {
+      "person_id": "83h_l6y_3qt",
+      "reading": "560，陳書補增邑通前七百戶，督吳州諸軍事。",
+      "received_line": 14,
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "quote": "天嘉元年，進爵為伯。王琳平，授吳州刺史",
+      "start_codepoint": 0,
+      "end_codepoint": 19
+    },
+    {
+      "person_id": "83h_l6y_3qt",
+      "reading": "陳書承天嘉元年後的六年（565），時年四十七，諡忠。",
+      "received_line": 14,
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "quote": "卒，贈侍中，諡曰忠",
+      "start_codepoint": 55,
+      "end_codepoint": 64
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "趙知禮字齊旦，天水隴西人也",
+      "reading": "字、籍，陳書同。",
+      "note": "字、籍，陳書同。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-xiaomu-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "38e_fh5_vwd",
+      "source_quote": "父孝穆，梁候官令",
+      "reading": "候官為縣，四庫南史寫侯官。陳書候官，父名相同。",
+      "note": "候官為縣，四庫南史寫侯官。陳書候官，父名相同。",
+      "paragraph_id": "c-nanshi-068-zhao-xiaomu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:textual_variant2-0",
+      "kind": "textual_variant",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "知禮涉獵文史，善書翰",
+      "reading": "陳書作善隸書。另就討元景仲，南史書記，陳書記室參軍。",
+      "note": "陳書作善隸書。另就討元景仲，南史書記，陳書記室參軍。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:source_review2-75",
+      "kind": "source_review",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "武帝征侯景，至白茅灣，上表于梁元帝及與王僧辯論軍事，其文並知禮所制",
+      "reading": "表與論軍事文字，作者均趙知禮，原傳未載文辭。",
+      "note": "表與論軍事文字，作者均趙知禮，原傳未載文辭。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "start_codepoint": 75,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:chronology2-109",
+      "kind": "chronology",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "及景平，授中書侍郎，封始平縣子",
+      "reading": "陳書補邑三百戶，中間尚任從事中郎、黃門侍郎、衛尉卿。",
+      "note": "陳書補邑三百戶，中間尚任從事中郎、黃門侍郎、衛尉卿。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "start_codepoint": 109,
+      "end_codepoint": 124,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:chronology2-125",
+      "kind": "chronology",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "陳受命，位散騎常侍、太府卿，權知領軍事",
+      "reading": "557受命後官，陳書區分通直後遷散騎常侍，守太府卿。",
+      "note": "557受命後官，陳書區分通直後遷散騎常侍，守太府卿。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p002",
+      "start_codepoint": 125,
+      "end_codepoint": 144,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "天嘉元年，進爵為伯。王琳平，授吳州刺史",
+      "reading": "560，陳書補增邑通前七百戶，督吳州諸軍事。",
+      "note": "560，陳書補增邑通前七百戶，督吳州諸軍事。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:textual_variant3-43",
+      "kind": "textual_variant",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "再遷右將軍，領前軍將軍",
+      "reading": "嘉靖、四庫同右將軍，陳書正文右衛將軍。",
+      "note": "嘉靖、四庫同右將軍，陳書正文右衛將軍。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "start_codepoint": 43,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:chronology3-55",
+      "kind": "chronology",
+      "person_id": "83h_l6y_3qt",
+      "source_quote": "卒，贈侍中，諡曰忠",
+      "reading": "陳書承天嘉元年後的六年（565），時年四十七，諡忠。",
+      "note": "陳書承天嘉元年後的六年（565），時年四十七，諡忠。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "start_codepoint": 55,
+      "end_codepoint": 64,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-zhao-zhili-complete:textual_variant3-65",
+      "kind": "textual_variant",
+      "person_id": "72e_zvv_vdz",
+      "source_quote": "子元恭嗣",
+      "reading": "南史通行、四庫、嘉靖元；陳書允，殿本校及陳書四庫考證均注明。僅承嗣。",
+      "note": "南史通行、四庫、嘉靖元；陳書允，殿本校及陳書四庫考證均注明。僅承嗣。",
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "start_codepoint": 65,
+      "end_codepoint": 69,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2118478,
+    "raw_path": "source-evidence/chenshu023-shenwanglu/nan068-ws2118478.wikitext",
+    "sha256": "eee12be51650a1931449dd8eece82b3e0bb1d69c93cbc2edc764bbce6e22b540",
+    "source_index": {
+      "lines": [
+        1,
+        11
+      ],
+      "raw": [
+        "{{Textquality|50%}}",
+        "{{header2|title=[[../]]",
+        "|section=卷六十八 列傳第五十八",
+        "|author=李延壽",
+        "|times=唐",
+        "|previous=[[../卷67|卷六十七]]",
+        "|next=[[../卷69|卷六十九]]",
+        "|type=",
+        "|from=",
+        "|notes='''趙知禮 蔡景曆 宗元饒 韓子高 華皎 劉師知 謝岐 毛喜 沈君理 陸山才'''}}",
+        "== 趙知禮 =="
+      ],
+      "registered_pending": [
+        {
+          "title": "蔡景曆",
+          "body_line": 17,
+          "heading_line": 16,
+          "heading_raw": "== 蔡景曆 =="
+        },
+        {
+          "title": "宗元饒",
+          "body_line": 54,
+          "heading_line": 53,
+          "heading_raw": "== 宗元饒 =="
+        },
+        {
+          "title": "韓子高",
+          "body_line": 59,
+          "heading_line": 58,
+          "heading_raw": "== 韓子高 =="
+        },
+        {
+          "title": "華皎",
+          "body_line": 70,
+          "heading_line": 69,
+          "heading_raw": "== 華皎 =="
+        },
+        {
+          "title": "劉師知",
+          "body_line": 81,
+          "heading_line": 80,
+          "heading_raw": "== 劉師知 =="
+        },
+        {
+          "title": "謝岐",
+          "body_line": 94,
+          "heading_line": 93,
+          "heading_raw": "== 謝岐 =="
+        },
+        {
+          "title": "毛喜",
+          "body_line": 101,
+          "heading_line": 100,
+          "heading_raw": "== 毛喜 =="
+        },
+        {
+          "title": "沈君理",
+          "body_line": 122,
+          "heading_line": 121,
+          "heading_raw": "== 沈君理 =="
+        },
+        {
+          "title": "陸山才",
+          "body_line": 137,
+          "heading_line": 136,
+          "heading_raw": "== 陸山才 =="
+        }
+      ]
+    },
+    "scope_decision": "固定通行本有十分題。趙孝穆具名與官，錄父輩附片。趙元恭只見承嗣，元／允另作異文。四庫目錄另明蔡徵附卷，續核。",
+    "inspected_sections": [
+      {
+        "first_line": 12,
+        "last_line": 12,
+        "start_codepoint": 0,
+        "end_codepoint": 14
+      },
+      {
+        "first_line": 12,
+        "last_line": 12,
+        "start_codepoint": 14,
+        "end_codepoint": 23
+      },
+      {
+        "first_line": 12,
+        "last_line": 12,
+        "start_codepoint": 23,
+        "end_codepoint": 168
+      },
+      {
+        "first_line": 14,
+        "last_line": 14,
+        "start_codepoint": 0,
+        "end_codepoint": 70
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "83h_l6y_3qt",
+      "related_person_id": "38e_fh5_vwd",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 12,
+      "paragraph_id": "c-nanshi-068-zhao-xiaomu-complete:p001",
+      "quote": "父孝穆",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "83h_l6y_3qt",
+      "related_person_id": "72e_zvv_vdz",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 14,
+      "paragraph_id": "c-nanshi-068-zhao-zhili-complete:p003",
+      "quote": "子元恭嗣",
+      "start_codepoint": 65,
+      "end_codepoint": 69
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 14,
+      "reading": "姓名、父、侯官。",
+      "quote": "趙知禮字齊旦天水隴西人也父孝穆梁侯官令",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 14,
+      "reading": "書翰。",
+      "quote": "知禮渉獵文史善書翰",
+      "start_codepoint": 21,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 14,
+      "reading": "始平封。",
+      "quote": "及景平授中書侍郎封始平縣子",
+      "start_codepoint": 113,
+      "end_codepoint": 126
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 14,
+      "reading": "右將軍、諡、元恭。",
+      "quote": "再遷右將軍領前軍卒贈侍中諡曰忠子元恭嗣",
+      "start_codepoint": 185,
+      "end_codepoint": 204
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 11,
+      "reading": "姓名、父、候官。",
+      "quote": "趙知禮字齊旦，天水隴西人也。父孝穆，梁候官令",
+      "start_codepoint": 2,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 13,
+      "reading": "隸書。",
+      "quote": "知禮涉獵文史，善隸書",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 13,
+      "reading": "記室參軍。",
+      "quote": "高祖之討元景仲也，或薦之，引為記室參軍",
+      "start_codepoint": 13,
+      "end_codepoint": 32
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 13,
+      "reading": "代制文書。",
+      "quote": "軍至白茅灣，上表於梁元帝及與王僧辯論述軍事，其文並知禮所製",
+      "start_codepoint": 132,
+      "end_codepoint": 161
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 15,
+      "reading": "初封。",
+      "quote": "授中書侍郎，封始平縣子，邑三百戶",
+      "start_codepoint": 6,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 15,
+      "reading": "守太府卿。",
+      "quote": "守太府卿，權知領軍事",
+      "start_codepoint": 78,
+      "end_codepoint": 88
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 15,
+      "reading": "560進爵。",
+      "quote": "{{YL|天嘉元年}}，進爵為伯，增邑通前七百戶",
+      "start_codepoint": 89,
+      "end_codepoint": 113
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 15,
+      "reading": "吳州。",
+      "quote": "王琳平，授持節、督吳州諸軍事、明威將軍、吳州刺史",
+      "start_codepoint": 114,
+      "end_codepoint": 138
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 17,
+      "reading": "右衛將軍。",
+      "quote": "秩滿，為明威將軍、太子右衛率。遷右衛將軍，領前軍將軍",
+      "start_codepoint": 25,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 17,
+      "reading": "天嘉六年，卒歲、諡、允恭。",
+      "quote": "六年卒，時年四十七。詔贈侍中，諡曰忠。子允恭嗣",
+      "start_codepoint": 52,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
+      "revision": 2261985,
+      "sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
+      "line": 17,
+      "reading": "校允元。",
+      "quote": "殿本考證云「允」《南史》作「元」",
+      "start_codepoint": 86,
+      "end_codepoint": 102
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/chenshu016-siku-ws750778.wikitext",
+      "revision": 750778,
+      "sha256": "16bd3a66c6bc8834de8a846d8905e16660eee90b78caf323445df65e1f9d7043",
+      "line": 11,
+      "reading": "右衛、年、諡、允。",
+      "quote": "遷右衛將軍領前軍將軍六年卒時年四十七詔贈侍中諡曰忠子允恭嗣",
+      "start_codepoint": 310,
+      "end_codepoint": 339
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/chenshu016-siku-ws750778.wikitext",
+      "revision": 750778,
+      "sha256": "16bd3a66c6bc8834de8a846d8905e16660eee90b78caf323445df65e1f9d7043",
+      "line": 18,
+      "reading": "校允元。",
+      "quote": "趙知禮傳子允恭嗣○允南史作元",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第10冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf",
+    "sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      88,
+      89
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf"
+  }
+}

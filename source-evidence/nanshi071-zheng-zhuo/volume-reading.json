@@ -1,0 +1,444 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "title": "《陳書》卷三十三 儒林",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261988"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 47,
+      "half": "右",
+      "received_line": 127,
+      "quote": "鄭灼字茂昭",
+      "reading": "鄭灼傳首、仕職、夢中皇侃及夜抄。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=47",
+      "crop_box": [
+        613,
+        209,
+        974,
+        943
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "da50fe8ecde8b08bd66730e193936b306de8ef64444ab144bcd496b7bbd82c3d",
+      "crop_sha256": "7ec3ef0afa6f505e5bcf4fc034aa6088797459a131e37feef7f780b85d2a99d0",
+      "local_crop_filename": "pdf-47-lineage-career-and-dream.jpg"
+    },
+    {
+      "pdf_page": 47,
+      "half": "左",
+      "received_line": 131,
+      "quote": "時有晉陵張崖",
+      "reading": "瓜時、四人總引。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=47",
+      "crop_box": [
+        475,
+        224,
+        591,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "da50fe8ecde8b08bd66730e193936b306de8ef64444ab144bcd496b7bbd82c3d",
+      "crop_sha256": "9469820192a2a48f94456dee15f0f92839087eddc93057a55248f3f2d16f61a0",
+      "local_crop_filename": "pdf-47-habits-and-following-accounts.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "鄭灼",
+      "raw_spans": [
+        {
+          "first_line": 127,
+          "last_line": 127,
+          "start_codepoint": 0,
+          "end_codepoint": 91,
+          "opening": "鄭灼字茂昭，東陽信安人也",
+          "closing": "，後兼國子博士，未拜卒。"
+        },
+        {
+          "first_line": 129,
+          "last_line": 129,
+          "start_codepoint": 0,
+          "end_codepoint": 102,
+          "opening": "灼性精勤，尤明三禮。少時",
+          "closing": "，起便讀誦，其篤志如此。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-zheng-zhuo-complete:p001",
+        "c-nanshi-071-zheng-zhuo-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "z3m_k8y_jgq",
+      "reading": "梁承聖（552至555）間。陳書另載同期先為通直散騎侍郎兼國子博士，後兼舍人。",
+      "received_line": 127,
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "quote": "承聖中，為兼中書通事舍人",
+      "start_codepoint": 50,
+      "end_codepoint": 62
+    },
+    {
+      "person_id": "z3m_k8y_jgq",
+      "reading": "兩書均記末任未拜。陳書明太建十三年（581）卒，六十八。",
+      "received_line": 127,
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "quote": "後兼國子博士，未拜卒",
+      "start_codepoint": 80,
+      "end_codepoint": 90
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "z3m_k8y_jgq",
+      "source_quote": "鄭灼字茂昭，東陽信安人也。",
+      "reading": "陳書同字、籍，並載祖惠、父季徽。",
+      "note": "陳書同字、籍，並載祖惠、父季徽。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:source_review1-22",
+      "kind": "source_review",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "少受業於皇侃",
+      "reading": "師承出兩書，前有皇侃獨傳。",
+      "note": "師承出兩書，前有皇侃獨傳。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:chronology1-50",
+      "kind": "chronology",
+      "person_id": "z3m_k8y_jgq",
+      "source_quote": "承聖中，為兼中書通事舍人",
+      "reading": "梁承聖（552至555）間。陳書另載同期先為通直散騎侍郎兼國子博士，後兼舍人。",
+      "note": "梁承聖（552至555）間。陳書另載同期先為通直散騎侍郎兼國子博士，後兼舍人。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:chronology1-80",
+      "kind": "chronology",
+      "person_id": "z3m_k8y_jgq",
+      "source_quote": "後兼國子博士，未拜卒",
+      "reading": "兩書均記末任未拜。陳書明太建十三年（581）卒，六十八。",
+      "note": "兩書均記末任未拜。陳書明太建十三年（581）卒，六十八。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p001",
+      "start_codepoint": 80,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:source_review2-27",
+      "kind": "source_review",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "鄭郎開口。",
+      "reading": "記鄭灼少時所夢，語者在夢中為皇侃。",
+      "note": "記鄭灼少時所夢，語者在夢中為皇侃。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p002",
+      "start_codepoint": 27,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:textual_variant2-51",
+      "kind": "textual_variant",
+      "person_id": "z3m_k8y_jgq",
+      "source_quote": "抄義疏以日繼夜，筆豪盡",
+      "reading": "通行南史作豪，四庫及陳書作毫。",
+      "note": "通行南史作豪，四庫及陳書作毫。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p002",
+      "start_codepoint": 51,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-complete:source_review2-79",
+      "kind": "source_review",
+      "person_id": "z3m_k8y_jgq",
+      "source_quote": "若瓜時，輒偃臥以瓜鎮心",
+      "reading": "兩本同寫瓜時、鎮心，四庫用字形模板。",
+      "note": "兩本同寫瓜時、鎮心，四庫用字形模板。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p002",
+      "start_codepoint": 79,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-following-accounts:source_review1-4",
+      "kind": "source_review",
+      "person_id": "z7u_ghf_pm4",
+      "source_quote": "張崖",
+      "reading": "同段並舉，四人各從其下附傳。",
+      "note": "同段並舉，四人各從其下附傳。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-following-accounts:p001",
+      "start_codepoint": 4,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-following-accounts:source_review1-9",
+      "kind": "source_review",
+      "person_id": "5bv_7zc_pex",
+      "source_quote": "陸詡",
+      "reading": "同段並舉，四人各從其下附傳。",
+      "note": "同段並舉，四人各從其下附傳。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-following-accounts:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-following-accounts:source_review1-14",
+      "kind": "source_review",
+      "person_id": "frq_3vq_785",
+      "source_quote": "沈德威",
+      "reading": "同段並舉，四人各從其下附傳。",
+      "note": "同段並舉，四人各從其下附傳。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-following-accounts:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-zheng-zhuo-following-accounts:source_review1-20",
+      "kind": "source_review",
+      "person_id": "izj_rge_465",
+      "source_quote": "賀德基",
+      "reading": "同段並舉，四人各從其下附傳。",
+      "note": "同段並舉，四人各從其下附傳。",
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-following-accounts:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "context_sections": [
+    {
+      "title": "張崖等四人引語",
+      "chapter_path": "corpus/nanshi/071-zheng-zhuo-following-accounts.json",
+      "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+      "raw_spans": [
+        {
+          "first_line": 131,
+          "last_line": 131,
+          "start_codepoint": 0,
+          "end_codepoint": 31,
+          "opening": "時有晉陵張崖、吳郡陸詡、",
+          "closing": "稽賀德基，俱以禮學自命。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-zheng-zhuo-following-accounts:p001"
+      ],
+      "reason": "總引四人，逐名標記，共用同一原段。"
+    }
+  ],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-qi-gun/volume-reading.json",
+    "scope_decision": "鄭灼目次傳 n127、129。n131 單為四人共同引語，同於陳書，另入原段供下批附傳引用。",
+    "inspected_sections": [
+      {
+        "first_line": 127,
+        "last_line": 127,
+        "start_codepoint": 0,
+        "end_codepoint": 91
+      },
+      {
+        "first_line": 129,
+        "last_line": 129,
+        "start_codepoint": 0,
+        "end_codepoint": 102
+      },
+      {
+        "first_line": 131,
+        "last_line": 131,
+        "start_codepoint": 0,
+        "end_codepoint": 31,
+        "opening": "時有晉陵張崖、吳郡陸詡、",
+        "closing": "稽賀德基，俱以禮學自命。"
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "aic_zin_ukj",
+      "circumstance": "鄭灼所夢",
+      "received_line": 129,
+      "paragraph_id": "c-nanshi-071-zheng-zhuo-complete:p002",
+      "quote": "鄭郎開口。",
+      "start_codepoint": 27,
+      "end_codepoint": 32
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "字、地。",
+      "quote": "鄭灼字茂昭東陽信安人也",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "師承。",
+      "quote": "少受業於皇侃",
+      "start_codepoint": 20,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "卒。",
+      "quote": "未拜卒",
+      "start_codepoint": 74,
+      "end_codepoint": 77
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "四庫筆毫。",
+      "quote": "筆毫盡每削用之",
+      "start_codepoint": 124,
+      "end_codepoint": 131
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "瓜字形。",
+      "quote": "若{{SKchar|2201}}時輙偃臥以{{SKchar|2201}}鎮心",
+      "start_codepoint": 140,
+      "end_codepoint": 178
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 33,
+      "reading": "四傳總引。",
+      "quote": "時有晉陵張崖呉郡陸詡呉興沈徳威㑹稽賀徳基俱以禮學自命",
+      "start_codepoint": 187,
+      "end_codepoint": 213
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 51,
+      "reading": "陳書詳世系。",
+      "quote": "祖惠，梁衡陽太守。父季徽，通直散騎侍郎、建安令。",
+      "start_codepoint": 15,
+      "end_codepoint": 39
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 53,
+      "reading": "陳書另載中大通五年（533）初仕。",
+      "quote": "梁中大通五年，釋褐奉朝請。",
+      "start_codepoint": 20,
+      "end_codepoint": 33
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 53,
+      "reading": "承聖先授。",
+      "quote": "承聖中，除通直散騎侍郎，兼國子博士。",
+      "start_codepoint": 87,
+      "end_codepoint": 105
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 53,
+      "reading": "581卒六十八。",
+      "quote": "未拜，太建十三年卒，時年六十八。",
+      "start_codepoint": 162,
+      "end_codepoint": 178
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 55,
+      "reading": "毫。",
+      "quote": "抄義疏以日繼夜，筆毫盡，每削用之。",
+      "start_codepoint": 52,
+      "end_codepoint": 69
+    },
+    {
+      "path": "sources/chenshu/chenshu033-ws2261988.wikitext",
+      "revision": 2261988,
+      "sha256": "87af95c96e4aaa9cc439b42a1597751b4281fec39e845e967fb0ca1bff6a0c1f",
+      "line": 57,
+      "reading": "同段並舉。",
+      "quote": "時有晉陵張崖、吳郡陸詡、吳興沈德威、會稽賀德基，俱以禮學自命。",
+      "start_codepoint": 2,
+      "end_codepoint": 33
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      47
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

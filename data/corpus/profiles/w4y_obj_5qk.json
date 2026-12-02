@@ -6,7 +6,9 @@
   "identity_note": "傅邵（傅琰祖，南史作劭），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "邵"
+    "邵",
+    "劭",
+    "彥先"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +47,50 @@
       "chapter_id": "c-nanqishu-053-local-officials-complete",
       "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
       "work_title": "南齊書"
+    },
+    {
+      "number": 70,
+      "category": "",
+      "title": "南史卷七十·傅劭",
+      "paragraph_id": "c-nanshi-070-fu-shao-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "祖劭字彥先，員外散騎侍郎。",
+      "paragraph_ids": [
+        "c-nanshi-070-fu-shao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-070-fu-shao-complete:p001:m0001",
+        "c-nanshi-070-fu-shao-complete:p001:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-070-fu-shao-complete:p001:m0001": "c-nanshi-070-fu-shao-complete:p001",
+        "c-nanshi-070-fu-shao-complete:p001:m0003": "c-nanshi-070-fu-shao-complete:p001"
+      },
+      "mention_id": "c-nanshi-070-fu-shao-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-070-fu-shao-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-070-fu-shao-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-fu-shao-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-070-fu-shao-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-070",
+      "chapter_id": "c-nanshi-070-fu-shao-complete",
+      "source_id": "s-nanshi-070-fu-shao-complete-ws1748901",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -61,7 +107,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1501803",
         "revision_id": 1501803,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -72,6 +118,33 @@
         "raw_file_sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
         "collation_witnesses": [
           "source-evidence/nanqi053-roll/local-officials-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-070-fu-shao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-070",
+      "source_id": "s-nanshi-070-fu-shao-complete-ws1748901",
+      "source": {
+        "title": "南史卷七十·傅劭",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748901",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748901",
+        "revision_id": 1748901,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十·傅劭",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+        "raw_file_sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi070-fu-yan/volume-reading.json"
         ]
       }
     }
@@ -125,6 +198,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-053-local-officials-complete",
       "source_id": "s-nanqishu-053-local-officials-complete-ws1501803"
+    },
+    {
+      "id": "c-nanshi-070-fu-shao-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "w4y_obj_5qk",
+      "source_quote": "祖劭字彥先，員外散騎侍郎。",
+      "reading": "南史通行、四庫作劭。南齊書作邵、員外郎。",
+      "note": "南史通行、四庫作劭。南齊書作邵、員外郎。",
+      "paragraph_id": "c-nanshi-070-fu-shao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-fu-shao-complete",
+      "source_id": "s-nanshi-070-fu-shao-complete-ws1748901"
     }
   ],
   "person_ids": [

@@ -54,6 +54,41 @@
       "chapter_id": "c-liangshu-050-futing-roll",
       "source_id": "s-liangshu-050-futing-roll-ws1514482",
       "work_title": "梁書"
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "南史卷七十一·伏知命",
+      "paragraph_id": "c-nanshi-071-fu-zhiming-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "子知命，以其父宦途不進，怨朝廷，後遂盡心侯景。襲郢州，圍巴陵，軍中書檄皆其文也。言及西台，莫不劇筆。及景篡位，為中書舍人，權傾內外。景敗，被送江陵，於獄幽死。",
+      "paragraph_ids": [
+        "c-nanshi-071-fu-zhiming-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-071-fu-zhiming-complete:p001:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-071-fu-zhiming-complete:p001:m0001": "c-nanshi-071-fu-zhiming-complete:p001"
+      },
+      "mention_id": "c-nanshi-071-fu-zhiming-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-071-fu-zhiming-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-071-fu-zhiming-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-071",
+      "chapter_id": "c-nanshi-071-fu-zhiming-complete",
+      "source_id": "s-nanshi-071-fu-zhiming-complete-ws1532354",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -82,6 +117,33 @@
         "transcription_layout": "wikisource_mixed_indented_prose",
         "collation_witnesses": [
           "source-evidence/liangshu050-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-071-fu-zhiming-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-071",
+      "source_id": "s-nanshi-071-fu-zhiming-complete-ws1532354",
+      "source": {
+        "title": "南史卷七十一·伏知命",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532354",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532354",
+        "revision_id": 1532354,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十一·伏知命",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+        "raw_file_sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi071-fu-ting/volume-reading.json"
         ]
       }
     }
@@ -120,6 +182,50 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-071-fu-zhiming-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "2ub_8lo_ffx",
+      "source_quote": "子知命，以其父宦途不進",
+      "reading": "伏挺子。梁書另存隨邵陵王掌書記以及後投景。",
+      "note": "伏挺子。梁書另存隨邵陵王掌書記以及後投景。",
+      "paragraph_id": "c-nanshi-071-fu-zhiming-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-071-fu-zhiming-complete",
+      "source_id": "s-nanshi-071-fu-zhiming-complete-ws1532354"
+    },
+    {
+      "id": "c-nanshi-071-fu-zhiming-complete:chronology1-50",
+      "kind": "chronology",
+      "person_id": "2ub_8lo_ffx",
+      "source_quote": "及景篡位，為中書舍人",
+      "reading": "景篡位在551年。此句以景為篡位者，以伏知命為舍人。",
+      "note": "景篡位在551年。此句以景為篡位者，以伏知命為舍人。",
+      "paragraph_id": "c-nanshi-071-fu-zhiming-complete:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 60,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-071-fu-zhiming-complete",
+      "source_id": "s-nanshi-071-fu-zhiming-complete-ws1532354"
+    },
+    {
+      "id": "c-nanshi-071-fu-zhiming-complete:chronology1-66",
+      "kind": "chronology",
+      "person_id": "2ub_8lo_ffx",
+      "source_quote": "景敗，被送江陵，於獄幽死。",
+      "reading": "侯景敗於552，知命被送江陵後死於獄。未具卒月日。",
+      "note": "侯景敗於552，知命被送江陵後死於獄。未具卒月日。",
+      "paragraph_id": "c-nanshi-071-fu-zhiming-complete:p001",
+      "start_codepoint": 66,
+      "end_codepoint": 79,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-071-fu-zhiming-complete",
+      "source_id": "s-nanshi-071-fu-zhiming-complete-ws1532354"
+    }
+  ],
   "person_ids": [
     "2ub_8lo_ffx"
   ],

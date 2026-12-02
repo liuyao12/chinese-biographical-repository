@@ -1,0 +1,410 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "title": "《宋書》卷六十五 杜驥",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2110981"
+    },
+    {
+      "path": "sources/songshu/song002-ws2583201.wikitext",
+      "title": "《宋書》卷二 武帝紀",
+      "revision": 2583201,
+      "sha256": "d0c99a237e28ac17b388a7493198df1411773c7f9331cb73dca1a7457acf4f45",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2583201"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 6,
+      "half": "右",
+      "received_line": 39,
+      "quote": "兄坦頗涉史傳",
+      "reading": "此半葉接杜驥家世後書杜坦全段，末欄「上默然」後回敘杜驥。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=6",
+      "crop_box": [
+        619,
+        224,
+        1175,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "be0d9ae2702000f6314ba2fcf6188e5e0940bb4c106fefb64005edfc20a9475c",
+      "crop_sha256": "34e51899f3d5b41bd87b2d0b92d0b48849776c12133e9702b4b39b4f2b1d2195",
+      "local_crop_filename": "pdf-6-du-tan-full-and-dialogue.jpg"
+    },
+    {
+      "pdf_page": 6,
+      "half": "右",
+      "received_line": 39,
+      "quote": "亡曾祖因晉氏喪亂，播遷涼土",
+      "reading": "嘉靖本亡高祖，通行固定本亡曾祖。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=6",
+      "crop_box": [
+        739,
+        225,
+        855,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "be0d9ae2702000f6314ba2fcf6188e5e0940bb4c106fefb64005edfc20a9475c",
+      "crop_sha256": "bf3a392caa81b8baa2227c29bc73221e505bfcb497e172107c86ed6839f3dc57",
+      "local_crop_filename": "pdf-6-du-tan-ancestor-variant.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "杜坦",
+      "raw_spans": [
+        {
+          "first_line": 39,
+          "last_line": 39,
+          "start_codepoint": 0,
+          "end_codepoint": 236,
+          "opening": "兄坦頗涉史傳，宋武帝平長",
+          "closing": "臣恐未必能也。」上默然。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-du-tan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "lrk_b1a_pmb",
+      "reading": "宋書武帝紀義熙十三年（417）八月克長安，九月劉裕至，杜坦南還從本傳。",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "宋武帝平長安，隨從南還",
+      "start_codepoint": 7,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "lrk_b1a_pmb",
+      "reading": "宋書杜驥傳同官。前段杜驥元嘉二十四年（447）徵左軍，杜坦代刺史。",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "元嘉中，位青、冀二州刺史",
+      "start_codepoint": 19,
+      "end_codepoint": 31
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-070-du-tan-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "lrk_b1a_pmb",
+      "source_quote": "兄坦頗涉史傳",
+      "reading": "接杜驥，題與正文均記兄。",
+      "note": "接杜驥，題與正文均記兄。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-du-tan-complete:chronology1-7",
+      "kind": "chronology",
+      "person_id": "lrk_b1a_pmb",
+      "source_quote": "宋武帝平長安，隨從南還",
+      "reading": "宋書武帝紀義熙十三年（417）八月克長安，九月劉裕至，杜坦南還從本傳。",
+      "note": "宋書武帝紀義熙十三年（417）八月克長安，九月劉裕至，杜坦南還從本傳。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 7,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-du-tan-complete:chronology1-19",
+      "kind": "chronology",
+      "person_id": "lrk_b1a_pmb",
+      "source_quote": "元嘉中，位青、冀二州刺史",
+      "reading": "宋書杜驥傳同官。前段杜驥元嘉二十四年（447）徵左軍，杜坦代刺史。",
+      "note": "宋書杜驥傳同官。前段杜驥元嘉二十四年（447）徵左軍，杜坦代刺史。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-du-tan-complete:source_review1-32",
+      "kind": "source_review",
+      "person_id": "lrk_b1a_pmb",
+      "source_quote": "晚度北人，南朝常以傖荒遇之，雖復人才可施，每爲清途所隔",
+      "reading": "此為史家敘起談話的因由，對讀宋書晚渡北人、清塗。",
+      "note": "此為史家敘起談話的因由，對讀宋書晚渡北人、清塗。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 59,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-du-tan-complete:source_review1-80",
+      "kind": "source_review",
+      "person_id": "6tp_ke1_h68",
+      "source_quote": "金日磾忠孝淳深，漢朝莫及，恨今世無復此輩人。",
+      "reading": "文帝語中的西漢人物金日磾。",
+      "note": "文帝語中的西漢人物金日磾。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 80,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-du-tan-complete:textual_variant1-168",
+      "kind": "textual_variant",
+      "person_id": "lrk_b1a_pmb",
+      "source_quote": "亡曾祖因晉氏喪亂，播遷涼土",
+      "reading": "通行及宋書曾祖，四庫及嘉靖高祖，異讀牽涉遷河西的世次。",
+      "note": "通行及宋書曾祖，四庫及嘉靖高祖，異讀牽涉遷河西的世次。",
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "start_codepoint": 168,
+      "end_codepoint": 181,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-du-ji/volume-reading.json",
+    "headings": [
+      {
+        "title": "杜坦",
+        "line": 37,
+        "quote": "==驥兄 坦=="
+      }
+    ],
+    "scope_decision": "第39行杜坦本傳止於上默然。41、43、45行已覆入杜驥。杜琬另有分題。",
+    "inspected_sections": [
+      {
+        "first_line": 39,
+        "last_line": 39,
+        "start_codepoint": 0,
+        "end_codepoint": 236
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "wzi_nu7_s0v",
+      "related_person_id": "lrk_b1a_pmb",
+      "relationship": "elder_brother",
+      "source_term": "兄",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "兄坦",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "3bh_k4m_fg4",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "金日磾忠孝淳深，漢朝莫及，恨今世無復此輩人。",
+      "start_codepoint": 80,
+      "end_codepoint": 102
+    },
+    {
+      "speaker_person_id": "lrk_b1a_pmb",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "日磾之美，誠如聖詔，假使出乎今世，養馬不暇，豈辦見知。",
+      "start_codepoint": 107,
+      "end_codepoint": 134
+    },
+    {
+      "speaker_person_id": "3bh_k4m_fg4",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "卿何量朝廷之薄也。",
+      "start_codepoint": 141,
+      "end_codepoint": 150
+    },
+    {
+      "speaker_person_id": "lrk_b1a_pmb",
+      "received_line": 39,
+      "paragraph_id": "c-nanshi-070-du-tan-complete:p001",
+      "quote": "請以臣言之，臣本中華高族，亡曾祖因晉氏喪亂，播遷涼土，直以南度不早，便以荒傖賜隔。日磾胡人，身爲牧圉，便超入內侍，齒列名賢。聖朝雖復拔才，臣恐未必能也。",
+      "start_codepoint": 155,
+      "end_codepoint": 231
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 17,
+      "reading": "杜坦首事。",
+      "quote": "兄坦頗渉史傳宋武帝平長安隨從南還元嘉中位青冀二州刺史",
+      "start_codepoint": 43,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 17,
+      "reading": "北入南朝。",
+      "quote": "晚度北入南朝常以傖荒遇之",
+      "start_codepoint": 69,
+      "end_codepoint": 81
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 17,
+      "reading": "文帝回語。",
+      "quote": "卿何量朝廷之薄也",
+      "start_codepoint": 155,
+      "end_codepoint": 163
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 17,
+      "reading": "四庫高祖。",
+      "quote": "亡高祖因晉氏喪亂播遷涼土",
+      "start_codepoint": 176,
+      "end_codepoint": 188
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 17,
+      "reading": "杜坦末語及文帝反應。",
+      "quote": "聖朝雖復㧞才臣恐未必能也上黙然",
+      "start_codepoint": 217,
+      "end_codepoint": 232
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "系杜驥之兄。",
+      "quote": "兄坦，頗涉史傳。高祖征長安，席卷隨從南還",
+      "start_codepoint": 0,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "補官職。",
+      "quote": "歷後軍將軍，龍驤將軍，青、冀二州刺史，南平王鑠右將軍司馬",
+      "start_codepoint": 32,
+      "end_codepoint": 60
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "宋書所載文帝與杜坦對話。",
+      "quote": "金日磾忠孝淳深，漢朝莫及，恨今世無復如此輩人。",
+      "start_codepoint": 108,
+      "end_codepoint": 131
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "宋書所載文帝與杜坦對話。",
+      "quote": "日磾之美，誠如聖詔。假使生乎今世，養馬不暇，豈辦見知。",
+      "start_codepoint": 136,
+      "end_codepoint": 163
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "宋書所載文帝與杜坦對話。",
+      "quote": "卿何量朝廷之薄也。",
+      "start_codepoint": 170,
+      "end_codepoint": 179
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "宋書所載文帝與杜坦對話。",
+      "quote": "請以臣言之。臣本中華高族，亡曾祖晉氏喪亂，播遷涼土，世葉相承，不殞其舊。直以南度不早，便以荒傖賜隔。日磾胡人，身為牧圉，便超入內侍，齒列名賢。聖朝雖復拔才，臣恐未必能也。",
+      "start_codepoint": 184,
+      "end_codepoint": 269
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 32,
+      "reading": "宋書曾祖。",
+      "quote": "亡曾祖晉氏喪亂，播遷涼土",
+      "start_codepoint": 197,
+      "end_codepoint": 209
+    },
+    {
+      "path": "source-evidence/song050-complete/external/song065-ws2110981.wikitext",
+      "revision": 2110981,
+      "sha256": "ece8802ea984976d8238ebb03b04996a5a38da721e51a723724ba3490e74725f",
+      "line": 38,
+      "reading": "447兄代任。",
+      "quote": "二十四年，徵左軍將軍，兄坦代為刺史",
+      "start_codepoint": 92,
+      "end_codepoint": 109
+    },
+    {
+      "path": "sources/songshu/song002-ws2583201.wikitext",
+      "revision": 2583201,
+      "sha256": "d0c99a237e28ac17b388a7493198df1411773c7f9331cb73dca1a7457acf4f45",
+      "line": 116,
+      "reading": "義熙十三年。",
+      "quote": "王鎮惡剋長安，生擒泓。九月，公至長安",
+      "start_codepoint": 94,
+      "end_codepoint": 112
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      6
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}
