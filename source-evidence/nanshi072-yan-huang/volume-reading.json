@@ -1,0 +1,382 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "title": "《陳書》卷三十四顏晃",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132783"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 76,
+      "half": "右",
+      "received_line": 310,
+      "quote": "猶當少於宮中學士",
+      "reading": "卷內顏晃本條起、庾信問答及兩代仕履。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=76",
+      "crop_box": [
+        622,
+        224,
+        945,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1051
+      ],
+      "raster_sha256": "17976c4847335897bac53cdcc3ce38dbb25d868ce759fca619f996e561d5841b",
+      "crop_sha256": "057aa99773b452a5da4b9cb6636ca2eac42603c07ecf93502174622d82fdbabd",
+      "local_crop_filename": "pdf-76-yan-huang-name-debate-and-offices.jpg"
+    },
+    {
+      "pdf_page": 76,
+      "half": "左",
+      "received_line": 314,
+      "quote": "有集二十卷",
+      "reading": "表奏與文集，接岑之敬。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=76",
+      "crop_box": [
+        512,
+        226,
+        593,
+        962
+      ],
+      "raster_size": [
+        1200,
+        1051
+      ],
+      "raster_sha256": "17976c4847335897bac53cdcc3ce38dbb25d868ce759fca619f996e561d5841b",
+      "crop_sha256": "949daed3a162bce61d3a0785a478d95a093e0775ed1583571d80e0e0e45843ea",
+      "local_crop_filename": "pdf-76-yan-huang-catalogue.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "顏晃",
+      "raw_spans": [
+        {
+          "first_line": 310,
+          "last_line": 310,
+          "start_codepoint": 0,
+          "end_codepoint": 91,
+          "opening": "顏晃字元明，琅邪臨沂人也",
+          "closing": "中學士。」當時以爲善對。"
+        },
+        {
+          "first_line": 312,
+          "last_line": 312,
+          "start_codepoint": 0,
+          "end_codepoint": 55,
+          "opening": "侯景之亂，奔荊州。承聖初",
+          "closing": "卒，贈司農卿，諡曰貞子。"
+        },
+        {
+          "first_line": 314,
+          "last_line": 314,
+          "start_codepoint": 0,
+          "end_codepoint": 45,
+          "opening": "晃家世單門，傍無戚援，而",
+          "closing": "，便得事理。有集二十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-yan-huang-complete:p001",
+        "c-nanshi-072-yan-huang-complete:p002",
+        "c-nanshi-072-yan-huang-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "mih_m74_p3h",
+      "reading": "梁承聖（552至554）初，陳書同。",
+      "received_line": 312,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "quote": "承聖初，除中書侍郎",
+      "start_codepoint": 9,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "mih_m74_p3h",
+      "reading": "天嘉始於560，陳書同，明言掌詔誥。",
+      "received_line": 312,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "quote": "陳天嘉初，累遷員外散騎常侍，兼中書舍人",
+      "start_codepoint": 19,
+      "end_codepoint": 38
+    },
+    {
+      "person_id": "mih_m74_p3h",
+      "reading": "南史未出卒年、齡。陳書系天嘉三年（562）卒，年五十三，贈官、諡同。",
+      "received_line": 312,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "quote": "卒，贈司農卿，諡曰貞子",
+      "start_codepoint": 43,
+      "end_codepoint": 54
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-yan-huang-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "mih_m74_p3h",
+      "source_quote": "顏晃字元明，琅邪臨沂人也",
+      "reading": "陳書同姓名、字、籍貫。",
+      "note": "陳書同姓名、字、籍貫。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:source_review1-24",
+      "kind": "source_review",
+      "person_id": "81y_7i5_frc",
+      "source_quote": "解褐梁邵陵王兼記室參軍",
+      "reading": "梁邵陵王為蕭綸，記室任官者顏晃。",
+      "note": "梁邵陵王為蕭綸，記室任官者顏晃。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:source_review1-36",
+      "kind": "source_review",
+      "person_id": "4ke_lzs_ogb",
+      "source_quote": "時東宮學士庾信使府中",
+      "reading": "陳書言「嘗使于府中」，問與答分繫。",
+      "note": "陳書言「嘗使于府中」，問與答分繫。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:chronology2-9",
+      "kind": "chronology",
+      "person_id": "mih_m74_p3h",
+      "source_quote": "承聖初，除中書侍郎",
+      "reading": "梁承聖（552至554）初，陳書同。",
+      "note": "梁承聖（552至554）初，陳書同。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "start_codepoint": 9,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:chronology2-19",
+      "kind": "chronology",
+      "person_id": "mih_m74_p3h",
+      "source_quote": "陳天嘉初，累遷員外散騎常侍，兼中書舍人",
+      "reading": "天嘉始於560，陳書同，明言掌詔誥。",
+      "note": "天嘉始於560，陳書同，明言掌詔誥。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "start_codepoint": 19,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:chronology2-43",
+      "kind": "chronology",
+      "person_id": "mih_m74_p3h",
+      "source_quote": "卒，贈司農卿，諡曰貞子",
+      "reading": "南史未出卒年、齡。陳書系天嘉三年（562）卒，年五十三，贈官、諡同。",
+      "note": "南史未出卒年、齡。陳書系天嘉三年（562）卒，年五十三，贈官、諡同。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p002",
+      "start_codepoint": 43,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yan-huang-complete:source_review3-39",
+      "kind": "source_review",
+      "person_id": "mih_m74_p3h",
+      "source_quote": "有集二十卷",
+      "reading": "南史、陳書同卷數。陳書另著永定二年甘露頌。",
+      "note": "南史、陳書同卷數。陳書另著永定二年甘露頌。",
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p003",
+      "start_codepoint": 39,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json",
+    "scope_decision": "覆顏晃三段。與庾信問答、梁陳兩段仕歷及陳書卒年、年齒一併核對。",
+    "inspected_sections": [
+      {
+        "first_line": 310,
+        "last_line": 310,
+        "start_codepoint": 0,
+        "end_codepoint": 91
+      },
+      {
+        "first_line": 312,
+        "last_line": 312,
+        "start_codepoint": 0,
+        "end_codepoint": 55
+      },
+      {
+        "first_line": 314,
+        "last_line": 314,
+        "start_codepoint": 0,
+        "end_codepoint": 45
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "4ke_lzs_ogb",
+      "recipient_person_id": "mih_m74_p3h",
+      "received_line": 310,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p001",
+      "quote": "此府兼記室幾人？",
+      "start_codepoint": 61,
+      "end_codepoint": 69
+    },
+    {
+      "speaker_person_id": "mih_m74_p3h",
+      "recipient_person_id": "4ke_lzs_ogb",
+      "received_line": 310,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p001",
+      "quote": "猶當少於宮中學士。",
+      "start_codepoint": 74,
+      "end_codepoint": 83
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "mih_m74_p3h",
+      "title": "文集",
+      "received_line": 314,
+      "paragraph_id": "c-nanshi-072-yan-huang-complete:p003",
+      "quote": "有集二十卷",
+      "start_codepoint": 39,
+      "end_codepoint": 44
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-069-fu-zai-complete",
+      "chapter_path": "corpus/nanshi/069-fu-zai-complete.json",
+      "paragraph_id": "c-nanshi-069-fu-zai-complete:p002",
+      "reading": "王琳敗後，顏晃事陳文帝，與本傳天嘉初掌詔誥相符，暫依既有同人識別。",
+      "quote": "時陳文帝使顏晃賜瑒雜物",
+      "start_codepoint": 109,
+      "end_codepoint": 120
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 34,
+      "reading": "名、字、里。",
+      "quote": "顔晃字元明琅邪臨沂人也",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 34,
+      "reading": "對答。",
+      "quote": "此府兼記室㡬人晃曰猶當少於宫中學士",
+      "start_codepoint": 52,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 34,
+      "reading": "贈官、諡。",
+      "quote": "贈司農卿諡曰貞子",
+      "start_codepoint": 111,
+      "end_codepoint": 119
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 21,
+      "reading": "姓名、字、地。",
+      "quote": "顏晃字元明，琅邪臨沂人也。",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 23,
+      "reading": "梁官。",
+      "quote": "承聖初，除中書侍郎。",
+      "start_codepoint": 12,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 25,
+      "reading": "永定二年（558）另有甘露頌。",
+      "quote": "永定二年，高祖幸大莊嚴寺，其夜甘露降，晃獻甘露頌",
+      "start_codepoint": 2,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 25,
+      "reading": "承接天嘉初，三年（562）卒。",
+      "quote": "三年卒，時年五十三。詔贈司農卿，謚曰貞子",
+      "start_codepoint": 60,
+      "end_codepoint": 80
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 27,
+      "reading": "文集。",
+      "quote": "有集二十卷",
+      "start_codepoint": 47,
+      "end_codepoint": 52
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      76
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

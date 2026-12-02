@@ -1,0 +1,597 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "title": "《梁書》卷四十九文學",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650"
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-zao/external/tongjian146-ws803186.wikitext",
+      "title": "《資治通鑑》卷一百四十六梁紀",
+      "revision": 803186,
+      "sha256": "901903edc949a1ba8d82a769d038ccd9dc95d6a3102d12c9cfcc253c7ed56cfc",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803186"
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-chi/external/shipin-middle-ws2549654.wikitext",
+      "title": "《詩品》卷中",
+      "revision": 2549654,
+      "sha256": "6e85f54a52d222b148ceb4d291f02927702a8ce71641d8095d210a7ed5352f52",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2549654"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 57,
+      "half": "右",
+      "received_line": 32,
+      "quote": "天監四年",
+      "reading": "四年北侵，前段勸進、連珠與責躬詩。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=57",
+      "crop_box": [
+        805,
+        211,
+        1150,
+        925
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "212facc73942ee7e8c55645cd7b732c13fb25688f5950ecaee4228d991da5f96",
+      "crop_sha256": "cc7664731cd1f45d4047a885260418ad2abb4541d638a17c52c2627ffac0faac",
+      "local_crop_filename": "pdf-57-qiu-chi-offices.jpg"
+    },
+    {
+      "pdf_page": 57,
+      "half": "右",
+      "received_line": 34,
+      "quote": "而秀於敬子",
+      "reading": "司空從事中郎；詩評雖取賤文通，而秀於敬子。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=57",
+      "crop_box": [
+        628,
+        210,
+        819,
+        933
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "212facc73942ee7e8c55645cd7b732c13fb25688f5950ecaee4228d991da5f96",
+      "crop_sha256": "88cfa852584358a6a05062099d8a01fa1ec4bddb869a7f4b456b4a7267078d1b",
+      "local_crop_filename": "pdf-57-qiu-chi-poetry.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "丘遲",
+      "raw_spans": [
+        {
+          "first_line": 30,
+          "last_line": 30,
+          "start_codepoint": 0,
+          "end_codepoint": 140,
+          "opening": "遲字希-{範}-，八歳便",
+          "closing": "乃獻責躬詩，上優辭答之。"
+        },
+        {
+          "first_line": 32,
+          "last_line": 32,
+          "start_codepoint": 0,
+          "end_codepoint": 99,
+          "opening": "後出爲永嘉太守，在郡不稱",
+          "closing": "，遷司空從事中郎，卒官。"
+        },
+        {
+          "first_line": 34,
+          "last_line": 34,
+          "start_codepoint": 0,
+          "end_codepoint": 76,
+          "opening": "遲辭采麗逸，時有-{鍾}",
+          "closing": "秀於敬子。」其見稱如此。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-qiu-chi-complete:p001",
+        "c-nanshi-072-qiu-chi-complete:p002",
+        "c-nanshi-072-qiu-chi-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "ax0_dwk_ohy_A",
+      "reading": "兩傳皆八歲能作文。",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "八歳便屬文",
+      "start_codepoint": 5,
+      "end_codepoint": 10
+    },
+    {
+      "person_id": "ax0_dwk_ohy_A",
+      "reading": "梁朝建立前，梁書稱平京邑，霸府開。",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "梁武帝平建鄴，引爲驃騎主簿",
+      "start_codepoint": 51,
+      "end_codepoint": 64
+    },
+    {
+      "person_id": "ax0_dwk_ohy_A",
+      "reading": "梁書明記天監三年（504）。",
+      "received_line": 32,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "quote": "後出爲永嘉太守",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "person_id": "0yz_k25_rt5",
+      "reading": "天監四年（505）北伐，丘遲為記室。",
+      "received_line": 32,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "quote": "天監四年，中軍將軍臨川王宏北侵魏",
+      "start_codepoint": 29,
+      "end_codepoint": 45
+    },
+    {
+      "person_id": "b59_d2b_609",
+      "reading": "南史61 p013至p015載書正文。通鑑卷146載天監五年（506）三月庚寅降。",
+      "received_line": 32,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "quote": "遲以書喻之，伯之遂降。",
+      "start_codepoint": 70,
+      "end_codepoint": 81
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "靈鞠常謂",
+      "reading": "原分題與前篇 n26 同明丘遲為丘靈鞠子；梁書傳首同。",
+      "note": "原分題與前篇 n26 同明丘遲為丘靈鞠子；梁書傳首同。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:chronology1-5",
+      "kind": "chronology",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "八歳便屬文",
+      "reading": "兩傳皆八歲能作文。",
+      "note": "兩傳皆八歲能作文。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 5,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:source_review1-22",
+      "kind": "source_review",
+      "person_id": "aa6_83c_juy_CDAABA",
+      "source_quote": "黃門郎謝超宗、征士何點並見而異之。",
+      "reading": "兩傳同敘謝超宗與何點。",
+      "note": "兩傳同敘謝超宗與何點。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:chronology1-51",
+      "kind": "chronology",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "梁武帝平建鄴，引爲驃騎主簿",
+      "reading": "梁朝建立前，梁書稱平京邑，霸府開。",
+      "note": "梁朝建立前，梁書稱平京邑，霸府開。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 51,
+      "end_codepoint": 64,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:textual_variant1-84",
+      "kind": "textual_variant",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "及踐阼，遷中書郎，待詔文德殿。",
+      "reading": "梁武帝即位在502年。梁書先拜散騎侍郎，再遷中書侍郎，亦待詔文德殿。",
+      "note": "梁武帝即位在502年。梁書先拜散騎侍郎，再遷中書侍郎，亦待詔文德殿。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 84,
+      "end_codepoint": 99,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:source_review1-120",
+      "kind": "source_review",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "坐事免，乃獻責躬詩，上優辭答之。",
+      "reading": "南史記獻詩及答，未引詩辭與答辭。",
+      "note": "南史記獻詩及答，未引詩辭與答辭。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "start_codepoint": 120,
+      "end_codepoint": 136,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "後出爲永嘉太守",
+      "reading": "梁書明記天監三年（504）。",
+      "note": "梁書明記天監三年（504）。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:chronology2-29",
+      "kind": "chronology",
+      "person_id": "0yz_k25_rt5",
+      "source_quote": "天監四年，中軍將軍臨川王宏北侵魏",
+      "reading": "天監四年（505）北伐，丘遲為記室。",
+      "note": "天監四年（505）北伐，丘遲為記室。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "start_codepoint": 29,
+      "end_codepoint": 45,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:chronology2-70",
+      "kind": "chronology",
+      "person_id": "b59_d2b_609",
+      "source_quote": "遲以書喻之，伯之遂降。",
+      "reading": "南史61 p013至p015載書正文。通鑑卷146載天監五年（506）三月庚寅降。",
+      "note": "南史61 p013至p015載書正文。通鑑卷146載天監五年（506）三月庚寅降。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "start_codepoint": 70,
+      "end_codepoint": 81,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:textual_variant2-81",
+      "kind": "textual_variant",
+      "person_id": "ax0_dwk_ohy_A",
+      "source_quote": "還拜中書侍郎，遷司空從事中郎，卒官。",
+      "reading": "嘉靖、四庫同。梁書還拜中書郎、遷司徒從事中郎，天監七年（508）卒官，年四十五。",
+      "note": "嘉靖、四庫同。梁書還拜中書郎、遷司徒從事中郎，天監七年（508）卒官，年四十五。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p002",
+      "start_codepoint": 81,
+      "end_codepoint": 99,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-chi-complete:source_review3-41",
+      "kind": "source_review",
+      "person_id": "h1m_ql2_slz",
+      "source_quote": "雖取賤文通，而秀於敬子。",
+      "reading": "嘉靖、四庫同。詩品卷中作故當淺於江淹，而秀於任昉。文通是江淹字，南史敬子原稱保留。",
+      "note": "嘉靖、四庫同。詩品卷中作故當淺於江淹，而秀於任昉。文通是江淹字，南史敬子原稱保留。",
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p003",
+      "start_codepoint": 41,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "h1m_ql2_slz",
+      "reading": "南史詩評「敬子」與詩品並列任昉；保留異文，無由此處另繫名為敬子者。",
+      "received_line": 34,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p003",
+      "quote": "而秀於敬子",
+      "start_codepoint": 47,
+      "end_codepoint": 52
+    }
+  ],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json",
+    "scope_decision": "依原分題覆丘遲三段。前篇 n26「子遲」與本篇繫回丘靈鞠，詩評三人的比較按各見證分錄。",
+    "inspected_sections": [
+      {
+        "first_line": 30,
+        "last_line": 30,
+        "start_codepoint": 0,
+        "end_codepoint": 140
+      },
+      {
+        "first_line": 32,
+        "last_line": 32,
+        "start_codepoint": 0,
+        "end_codepoint": 99
+      },
+      {
+        "first_line": 34,
+        "last_line": 34,
+        "start_codepoint": 0,
+        "end_codepoint": 76
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "ax0_dwk_ohy",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "氣骨似我",
+      "start_codepoint": 16,
+      "end_codepoint": 20
+    },
+    {
+      "speaker_person_id": "h1m_ql2_slz",
+      "received_line": 34,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p003",
+      "quote": "范雲婉轉清便，如流風回雪。遲點綴映媚，似落花依草。雖取賤文通，而秀於敬子。",
+      "start_codepoint": 16,
+      "end_codepoint": 53
+    }
+  ],
+  "kinship_readings": [
+    {
+      "subject_person_id": "ax0_dwk_ohy_A",
+      "related_person_id": "ax0_dwk_ohy",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "靈鞠常謂",
+      "start_codepoint": 11,
+      "end_codepoint": 15
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "fo7_f8v_rmf",
+      "title": "連珠",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "連珠",
+      "start_codepoint": 102,
+      "end_codepoint": 104
+    },
+    {
+      "person_id": "ax0_dwk_ohy_A",
+      "title": "責躬詩",
+      "received_line": 30,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p001",
+      "quote": "責躬詩",
+      "start_codepoint": 126,
+      "end_codepoint": 129
+    },
+    {
+      "person_id": "h1m_ql2_slz",
+      "title": "詩評",
+      "received_line": 34,
+      "paragraph_id": "c-nanshi-072-qiu-chi-complete:p003",
+      "quote": "詩評",
+      "start_codepoint": 11,
+      "end_codepoint": 13
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-qiuchi-complete",
+      "chapter_path": "corpus/liangshu/049-qiuchi-complete.json",
+      "paragraph_id": "c-liangshu-049-qiuchi-complete:p001",
+      "reading": "父名。",
+      "quote": "父靈鞠",
+      "start_codepoint": 13,
+      "end_codepoint": 16
+    },
+    {
+      "chapter_id": "c-liangshu-049-qiuchi-complete",
+      "chapter_path": "corpus/liangshu/049-qiuchi-complete.json",
+      "paragraph_id": "c-liangshu-049-qiuchi-complete:p002",
+      "reading": "梁書卒年及年齡。",
+      "quote": "七年，卒官，時年四十五。",
+      "start_codepoint": 292,
+      "end_codepoint": 304
+    },
+    {
+      "chapter_id": "c-nanshi-061-chen-bozhi-complete",
+      "chapter_path": "corpus/nanshi/061-chen-bozhi-complete.json",
+      "paragraph_id": "c-nanshi-061-chen-bozhi-complete:p012",
+      "reading": "同一書，該見證作巨集。",
+      "quote": "巨集命記室丘遲私與之書曰",
+      "start_codepoint": 84,
+      "end_codepoint": 96
+    },
+    {
+      "chapter_id": "c-nanshi-061-chen-bozhi-complete",
+      "chapter_path": "corpus/nanshi/061-chen-bozhi-complete.json",
+      "paragraph_id": "c-nanshi-061-chen-bozhi-complete:p013",
+      "reading": "書首，正文延至 p015。",
+      "quote": "陳將軍足下",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "chapter_id": "c-nanshi-061-chen-bozhi-complete",
+      "chapter_path": "corpus/nanshi/061-chen-bozhi-complete.json",
+      "paragraph_id": "c-nanshi-061-chen-bozhi-complete:p015",
+      "reading": "通鑑用良圖。",
+      "quote": "想早勵良規，自求多福。",
+      "start_codepoint": 72,
+      "end_codepoint": 83
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 19,
+      "reading": "字、年、父語。",
+      "quote": "遲字希範八歳便屬文靈鞠常謂氣骨似我",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 19,
+      "reading": "初梁官。",
+      "quote": "及踐阼遷中書郎",
+      "start_codepoint": 72,
+      "end_codepoint": 79
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 19,
+      "reading": "司空。",
+      "quote": "遷司空從事中郎卒官",
+      "start_codepoint": 196,
+      "end_codepoint": 205
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 19,
+      "reading": "詩評原稱。",
+      "quote": "雖取賤文通而秀於敬子",
+      "start_codepoint": 239,
+      "end_codepoint": 249
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 21,
+      "reading": "父。",
+      "quote": "父靈鞠",
+      "start_codepoint": 15,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 23,
+      "reading": "即位先後官。",
+      "quote": "高祖踐阼，拜散騎侍郎，俄遷中書侍郎",
+      "start_codepoint": 142,
+      "end_codepoint": 159
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 23,
+      "reading": "三年。",
+      "quote": "{{YL|天監三年}}，出爲永嘉太守",
+      "start_codepoint": 197,
+      "end_codepoint": 215
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 23,
+      "reading": "司徒及卒年。",
+      "quote": "還拜中書郎，遷司徒從事中郎。七年，卒官，時年四十五。",
+      "start_codepoint": 287,
+      "end_codepoint": 313
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-zao/external/tongjian146-ws803186.wikitext",
+      "revision": 803186,
+      "sha256": "901903edc949a1ba8d82a769d038ccd9dc95d6a3102d12c9cfcc253c7ed56cfc",
+      "line": 78,
+      "reading": "506年條。",
+      "quote": "天監五年（丙戌，公元五零六年）",
+      "start_codepoint": 7,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-zao/external/tongjian146-ws803186.wikitext",
+      "revision": 803186,
+      "sha256": "901903edc949a1ba8d82a769d038ccd9dc95d6a3102d12c9cfcc253c7ed56cfc",
+      "line": 102,
+      "reading": "三月起。",
+      "quote": "三月，丙寅朔",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-zao/external/tongjian146-ws803186.wikitext",
+      "revision": 803186,
+      "sha256": "901903edc949a1ba8d82a769d038ccd9dc95d6a3102d12c9cfcc253c7ed56cfc",
+      "line": 110,
+      "reading": "遣書。",
+      "quote": "臨川王宏使記室吳興丘遲為書遺陳伯之",
+      "start_codepoint": 0,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi051-xiao-zao/external/tongjian146-ws803186.wikitext",
+      "revision": 803186,
+      "sha256": "901903edc949a1ba8d82a769d038ccd9dc95d6a3102d12c9cfcc253c7ed56cfc",
+      "line": 110,
+      "reading": "降日。",
+      "quote": "庚寅，伯之自壽陽梁城擁眾八千來降",
+      "start_codepoint": 126,
+      "end_codepoint": 142
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-chi/external/shipin-middle-ws2549654.wikitext",
+      "revision": 2549654,
+      "sha256": "6e85f54a52d222b148ceb4d291f02927702a8ce71641d8095d210a7ed5352f52",
+      "line": 84,
+      "reading": "清便宛轉與邱詩。",
+      "quote": "范詩清便宛轉，如流風回雪。邱詩點綴映媚，似落花依草。",
+      "start_codepoint": 0,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-chi/external/shipin-middle-ws2549654.wikitext",
+      "revision": 2549654,
+      "sha256": "6e85f54a52d222b148ceb4d291f02927702a8ce71641d8095d210a7ed5352f52",
+      "line": 84,
+      "reading": "兩位被比較詩人。",
+      "quote": "故當淺於[[作者:江淹|江淹]]，而秀於[[作者:任昉|任昉]]。",
+      "start_codepoint": 26,
+      "end_codepoint": 59
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      57
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

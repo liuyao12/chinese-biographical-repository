@@ -1,0 +1,2730 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi072-close/external/zhuangzi-tiandao-ws11117699.wikitext",
+      "title": "《莊子》〈天道〉",
+      "revision": 11117699,
+      "sha256": "3f63cf76d7e664d57628c8819f05fac80a08fb08b63a699756d1feaa43c0a68a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=11117699"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 79,
+      "half": "左",
+      "received_line": 372,
+      "quote": "文章者，蓋情性之風標",
+      "reading": "阮卓終，另起論後以文章為題。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=79",
+      "crop_box": [
+        52,
+        207,
+        108,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "bf65e05193e48d60bb05d9a85b0131fab0e81f00ad346bc92d43c299bbdedbc4",
+      "crop_sha256": "e766bcc8117f10680190fe63b47c25a285bec6431f0a4991ef6483c36a56b73e",
+      "local_crop_filename": "pdf-79-literature-appraisal-opening.jpg"
+    },
+    {
+      "pdf_page": 80,
+      "half": "右",
+      "received_line": 372,
+      "quote": "然則立身之道，可無務乎",
+      "reading": "評曰續文、輪扁、丘靈鞠及卷末結語。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=80",
+      "crop_box": [
+        803,
+        218,
+        1151,
+        950
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "9790fc0f7cf900c012d1c759ec59e2ecd38b8f3ee6559eb1063f4e1b9fda69db",
+      "crop_sha256": "a3193d8187a0bfb358616e431f223d888051e5830b05bc3cb996dbcd62ead1d0",
+      "local_crop_filename": "pdf-80-literature-appraisal-ending.jpg"
+    }
+  ],
+  "boundaries": [],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-literature-appraisal:source_review1-144",
+      "kind": "source_review",
+      "person_id": "ax0_dwk_ohy",
+      "source_quote": "至若丘靈鞠等",
+      "reading": "以丘靈鞠代稱全卷文士，回指卷內首傳。",
+      "note": "以丘靈鞠代稱全卷文士，回指卷內首傳。",
+      "paragraph_id": "c-nanshi-072-literature-appraisal:p001",
+      "start_codepoint": 144,
+      "end_codepoint": 150,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "context_sections": [
+    {
+      "title": "論",
+      "chapter_path": "corpus/nanshi/072-literature-appraisal.json",
+      "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+      "raw_spans": [
+        {
+          "first_line": 372,
+          "last_line": 372,
+          "start_codepoint": 0,
+          "end_codepoint": 187,
+          "opening": "論曰：文章者，蓋情性之風",
+          "closing": "然則立身之道，可無務乎。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-literature-appraisal:p001"
+      ],
+      "reason": "卷末史論，與文學序對讀。"
+    }
+  ],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json",
+    "inspected_sections": [
+      {
+        "first_line": 372,
+        "last_line": 372,
+        "start_codepoint": 0,
+        "end_codepoint": 187,
+        "opening": "論曰：文章者，蓋情性之風",
+        "closing": "然則立身之道，可無務乎。"
+      }
+    ],
+    "review_file_checksums": {
+      "source-evidence/nanshi072-ruan-zhuo/volume-reading.json": "5a0e22f075f0386abf2cd024c3f595f7680c1d55ea1191839849d6bf9a0b0859",
+      "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json": "f05e503650cf467d3659683c20967905eabc4b18b72aaa3dc3fef721688a1f01",
+      "source-evidence/nanshi072-xu-bo-yang/volume-reading.json": "42f2449a20a350f20a6241353b7d6120681b8068c5a055aae54240603548d25c",
+      "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json": "cc003572b1a5b2856e9b99614e7c97d8c86f37a5ed0deb13099e89e92f385249",
+      "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json": "4697ee68ed644e1682836eb59906b6aeb9a35dfb5e0e4edbb085ab6d575b2a59",
+      "source-evidence/nanshi072-yan-huang/volume-reading.json": "57924891606be42bf4b5e1c8d6fde599024dfb15b6c939ec6779cd47fb223c71",
+      "source-evidence/nanshi072-du-zhi-wei/volume-reading.json": "91568ee0f5bbf3189d94f029e033b782c76b002f92ca50632049e64625360963",
+      "source-evidence/nanshi072-ji-shao-yu/volume-reading.json": "94bec649ea3910227b522ef3994021d6ce90606cb9bcbf1ebaed566c4eb917a9",
+      "source-evidence/nanshi072-yan-xie/volume-reading.json": "c9fca4e56e3421ad51564de0e93aad9547eed77c9c81223ae447ebffc4d26a43",
+      "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json": "43d3c3bf81e7c50a3f8a334ca4f57cc48057c63aa2faaf8892d3118aa0fb3393",
+      "source-evidence/nanshi072-wang-zi-yun/volume-reading.json": "a934ec35940c53243bf9c4462cad80deef045ee6643c5a8f33391b9049b7decc",
+      "source-evidence/nanshi072-he-zi-lang/volume-reading.json": "9efcd892f4116c59122fc233360b4da5385deb0732d1bafb66806c68cfc2dcae",
+      "source-evidence/nanshi072-he-si-cheng/volume-reading.json": "e42b6b97081b2841600bb22e19c0acf2c05a4ec7522fef3952b81fed12ebcc80",
+      "source-evidence/nanshi072-liu-xie/volume-reading.json": "0dc34d6a4f3d82de4dfb972c1493359ec056a0084facbcca9cb43360efa615cb",
+      "source-evidence/nanshi072-jiang-hong/volume-reading.json": "f8ce35c77c205114ad4d7b5d35c946e87183adf9fad0e1721f117d552cf3d704",
+      "source-evidence/nanshi072-wu-jun/volume-reading.json": "579badc3930da1cf3616b7c6217b31beab0531b64e1b989ee5c9aab9a8543728",
+      "source-evidence/nanshi072-zhou-xingsi/volume-reading.json": "1e7a27d28210d695849f942512b12a6faaab5a8de31aac1852821129fa86f6b8",
+      "source-evidence/nanshi072-zhong-yu/volume-reading.json": "03ee66534915f479d53de04cf34f47c7d231147e69139fdc46cd4b360bbe059a",
+      "source-evidence/nanshi072-zhong-wan/volume-reading.json": "5459dc6a5522cd491b8cc5336579e4e319ac60eb035bd024266b0cc950ba6721",
+      "source-evidence/nanshi072-zhong-rong/volume-reading.json": "6d6d9ec70336a78426e2ea195d405de424b3a08b500cfc0177f30d69669c77a2",
+      "source-evidence/nanshi072-liu-huan/volume-reading.json": "f80584ab66586a55c5a3e600809005590ddd5ed345adf2c340c989e941b4883a",
+      "source-evidence/nanshi072-liu-tao/volume-reading.json": "cbde41c2876f094da2e8fde8bd6aa0fc6fc8f35cd20d03646ed54b9c8d731d8b",
+      "source-evidence/nanshi072-liu-zhao/volume-reading.json": "40935d0a00b2bd4bf41132cd91d9b5b75d816fcee5b20c1420bd2ddc5bcea123",
+      "source-evidence/nanshi072-yuan-jun/volume-reading.json": "6126521d61c9980373b6d91a5c170881895440ad220ca6ae9bc3deb8641fbd04",
+      "source-evidence/nanshi072-jia-xijing/volume-reading.json": "fa293eb4b6406fc4a3b6e8a8300e8283edaf232bf481bae7482d055d4a305d02",
+      "source-evidence/nanshi072-lai-yi/volume-reading.json": "8c4a0941eac61bace74c19e0b32667c0ffc71ed9de98b28c15e42434fdb424d1",
+      "source-evidence/nanshi072-zu-hao/volume-reading.json": "7c7f12f253397baded711da39f26d4ccca2ca9026ee1cfcfe55c57cf97f17564",
+      "source-evidence/nanshi072-zu-gengzhi/volume-reading.json": "2fb41a0555a2f38ff511d23820b15cc623778c9ef051545d49aca07b5d719178",
+      "source-evidence/nanshi072-zu-chongzhi/volume-reading.json": "377ed9f02d49141cd38d8070e7c00f39bfb7887b090adbb38b6cd839b00ff2c8",
+      "source-evidence/nanshi072-cui-weizu/volume-reading.json": "efb4f2998901327175774bddadb8e52fe2942346ecc04a7e52a2411db06bfbd9",
+      "source-evidence/nanshi072-wang-zhishen/volume-reading.json": "db5ed1bf020aa3b343285aa5ccb6c321d9d256524cd0a229c84dd4686ae8ce0e",
+      "source-evidence/nanshi072-sun-shen/volume-reading.json": "23dd5f6d20746cfbcf2c2b5f2281751e79e3c69046af9ceec89b6c51d48433f7",
+      "source-evidence/nanshi072-yuan-zhongming/volume-reading.json": "287752af869919a00e84206fd44f7d78af05cb65b0054292f4de0c5551244355",
+      "source-evidence/nanshi072-sima-xian/volume-reading.json": "b8e113af6dcf3f336bc15b5de7d38637063c23bebd05b2be97ff96d4a9b8474d",
+      "source-evidence/nanshi072-yu-he/volume-reading.json": "b111934412fca619d950585a37a86c0644af464a7e1cf70aae1b1f375db1885b",
+      "source-evidence/nanshi072-yu-tongzhi/volume-reading.json": "e6e3cd5252098ef78f89bd73fa1aaa857b408d8696c67029a935e54de8fc028a",
+      "source-evidence/nanshi072-kong-huan/volume-reading.json": "601e9aeaf3f1f6c0d7714288013c1eff587f93219985b6f8dcb381dcc27a8460",
+      "source-evidence/nanshi072-kong-guang/volume-reading.json": "74563d4461fb1929e0f76d0b488bc1f376bbed7f4fe328d6b6ed8d3b6e968b19",
+      "source-evidence/nanshi072-qiu-juyuan/volume-reading.json": "3b2d38380f28212ebba55537906304d8e2d5fc2000ae3f7e6e6e3b3f2d96a14b",
+      "source-evidence/nanshi072-sun-bao/volume-reading.json": "111c22718ded1696ee8b01d786bbfa66067e4d4635da2edf7f0f92e27af764b0",
+      "source-evidence/nanshi072-gao-shuang/volume-reading.json": "c02b2f84b27e2cb4b453275d7ea2d9686c087da0caa518a229c4dfa922de6ebd",
+      "source-evidence/nanshi072-yuan-gu/volume-reading.json": "c7ab1fc9fafe0d1dc0795d0cef927e05866801c8b2c9db5725ca7b73039d61e2",
+      "source-evidence/nanshi072-zhuge-xu/volume-reading.json": "58956c5c87316317d02f8e2ca8f2cb9a9b8f48ed9a44aa1eade10fc6ad7fd57b",
+      "source-evidence/nanshi072-bian-bin/volume-reading.json": "4eaae25f2985f60878367055887acdeed3fc8ad17564a065401555ebb49d7abd",
+      "source-evidence/nanshi072-tan-daoluan/volume-reading.json": "c8de53b27676af955b9d29b0127134e8fc0f518b0b6f1a08c247a0c758f2acc7",
+      "source-evidence/nanshi072-wu-maiyuan/volume-reading.json": "d42bd06d9f9e3142e9dfceb22c81ceca80805dd9106036163321b048e7ef7d12",
+      "source-evidence/nanshi072-xiong-xiang/volume-reading.json": "28f8534391a439c5b0d67193abc2a2b9b88aae0894ee409a756e7dd6ca0b98ed",
+      "source-evidence/nanshi072-tan-chao/volume-reading.json": "f40da71873393fac6f31aafc4a0e4f2c6cfc08a7497d67fd77bc61cc796564d8",
+      "source-evidence/nanshi072-qiu-zhongfu/volume-reading.json": "1b3408ca71994cd5c85eb2ba7d096a4e7dfe7754c6e5d0528e25f66b3b43b10f",
+      "source-evidence/nanshi072-qiu-chi/volume-reading.json": "efa080c31e54e13be676395a0be34eeb141295fc97534d645f05ac7a221c3bc7",
+      "source-evidence/nanshi072-qiu-lingju/volume-reading.json": "9deec8ac7ad0cfc51538b1f4cf45d5706ebdedb7cb3749928d505abe48df31be"
+    },
+    "unit_counts": {
+      "headed_account": 51,
+      "embedded_account": 41
+    },
+    "received_heading_count": 51,
+    "verified_text_spans": [
+      {
+        "line": 14,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 340,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 18,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 11,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          },
+          {
+            "start_codepoint": 11,
+            "end_codepoint": 26,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          },
+          {
+            "start_codepoint": 26,
+            "end_codepoint": 35,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 20,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 64,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 22,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 246,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 24,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 112,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 26,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 178,
+            "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 30,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 140,
+            "review": "source-evidence/nanshi072-qiu-chi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 32,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 99,
+            "review": "source-evidence/nanshi072-qiu-chi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 34,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 76,
+            "review": "source-evidence/nanshi072-qiu-chi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 38,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 144,
+            "review": "source-evidence/nanshi072-qiu-zhongfu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 40,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 170,
+            "review": "source-evidence/nanshi072-qiu-zhongfu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 42,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 141,
+            "review": "source-evidence/nanshi072-qiu-zhongfu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 46,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 13,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 13,
+            "end_codepoint": 27,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 27,
+            "end_codepoint": 39,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 39,
+            "end_codepoint": 165,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 48,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 61,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 50,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 99,
+            "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 54,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 175,
+            "review": "source-evidence/nanshi072-xiong-xiang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 58,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 121,
+            "review": "source-evidence/nanshi072-wu-maiyuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 62,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 34,
+            "review": "source-evidence/nanshi072-tan-daoluan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 66,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 13,
+            "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+          },
+          {
+            "start_codepoint": 13,
+            "end_codepoint": 21,
+            "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+          },
+          {
+            "start_codepoint": 21,
+            "end_codepoint": 100,
+            "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 68,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 342,
+            "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 70,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 726,
+            "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 74,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 51,
+            "review": "source-evidence/nanshi072-zhuge-xu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 78,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 53,
+            "review": "source-evidence/nanshi072-yuan-gu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 82,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 141,
+            "review": "source-evidence/nanshi072-gao-shuang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 86,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 96,
+            "review": "source-evidence/nanshi072-gao-shuang/volume-reading.json"
+          },
+          {
+            "start_codepoint": 96,
+            "end_codepoint": 101,
+            "review": "source-evidence/nanshi072-sun-bao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 101,
+            "end_codepoint": 109,
+            "review": "source-evidence/nanshi072-sun-bao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 109,
+            "end_codepoint": 131,
+            "review": "source-evidence/nanshi072-sun-bao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 90,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 86,
+            "review": "source-evidence/nanshi072-qiu-juyuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 92,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 129,
+            "review": "source-evidence/nanshi072-qiu-juyuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 94,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 114,
+            "review": "source-evidence/nanshi072-qiu-juyuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 98,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 86,
+            "review": "source-evidence/nanshi072-kong-guang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 102,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 201,
+            "review": "source-evidence/nanshi072-kong-huan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 106,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 27,
+            "review": "source-evidence/nanshi072-yu-tongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 110,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 48,
+            "review": "source-evidence/nanshi072-yu-he/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 114,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 36,
+            "review": "source-evidence/nanshi072-sima-xian/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 118,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 37,
+            "review": "source-evidence/nanshi072-yuan-zhongming/volume-reading.json"
+          },
+          {
+            "start_codepoint": 37,
+            "end_codepoint": 64,
+            "review": "source-evidence/nanshi072-yuan-zhongming/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 122,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 26,
+            "review": "source-evidence/nanshi072-sun-shen/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 126,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 59,
+            "review": "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 128,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 242,
+            "review": "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 130,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 37,
+            "review": "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 134,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 15,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 15,
+            "end_codepoint": 28,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 28,
+            "end_codepoint": 42,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 42,
+            "end_codepoint": 84,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 84,
+            "end_codepoint": 165,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 136,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 38,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 138,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 40,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 140,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 113,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 142,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 73,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 144,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 87,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 146,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 139,
+            "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 150,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 59,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          },
+          {
+            "start_codepoint": 59,
+            "end_codepoint": 68,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          },
+          {
+            "start_codepoint": 68,
+            "end_codepoint": 76,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          },
+          {
+            "start_codepoint": 76,
+            "end_codepoint": 84,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 152,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 42,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 154,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 65,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 156,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 404,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 158,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 72,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 160,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 135,
+            "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 164,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 100,
+            "review": "source-evidence/nanshi072-zu-gengzhi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 168,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 40,
+            "review": "source-evidence/nanshi072-zu-hao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 170,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 335,
+            "review": "source-evidence/nanshi072-zu-hao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 174,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 60,
+            "review": "source-evidence/nanshi072-lai-yi/volume-reading.json"
+          },
+          {
+            "start_codepoint": 60,
+            "end_codepoint": 73,
+            "review": "source-evidence/nanshi072-lai-yi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 178,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 11,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 11,
+            "end_codepoint": 20,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 20,
+            "end_codepoint": 113,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 113,
+            "end_codepoint": 203,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 180,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 57,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 182,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 138,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 138,
+            "end_codepoint": 200,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 184,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 119,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 119,
+            "end_codepoint": 140,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 140,
+            "end_codepoint": 165,
+            "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 188,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 259,
+            "review": "source-evidence/nanshi072-yuan-jun/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 192,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 21,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 21,
+            "end_codepoint": 52,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 52,
+            "end_codepoint": 64,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 194,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 44,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 196,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 21,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          },
+          {
+            "start_codepoint": 21,
+            "end_codepoint": 189,
+            "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 200,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 32,
+            "review": "source-evidence/nanshi072-liu-tao/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 204,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 66,
+            "review": "source-evidence/nanshi072-liu-huan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 208,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 25,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          },
+          {
+            "start_codepoint": 25,
+            "end_codepoint": 34,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 210,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 277,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 212,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 209,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 214,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 154,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 216,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 131,
+            "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 220,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 18,
+            "review": "source-evidence/nanshi072-zhong-wan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 224,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 10,
+            "review": "source-evidence/nanshi072-zhong-yu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 228,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 105,
+            "review": "source-evidence/nanshi072-zhou-xingsi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 230,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 304,
+            "review": "source-evidence/nanshi072-zhou-xingsi/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 234,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 149,
+            "review": "source-evidence/nanshi072-wu-jun/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 236,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 130,
+            "review": "source-evidence/nanshi072-wu-jun/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 238,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 52,
+            "review": "source-evidence/nanshi072-wu-jun/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 242,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 21,
+            "review": "source-evidence/nanshi072-jiang-hong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 246,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 12,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 12,
+            "end_codepoint": 20,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 20,
+            "end_codepoint": 70,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 248,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 78,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 250,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 231,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 252,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 70,
+            "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 256,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 13,
+            "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+          },
+          {
+            "start_codepoint": 13,
+            "end_codepoint": 69,
+            "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 258,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 66,
+            "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 260,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 369,
+            "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 262,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 65,
+            "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 266,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 70,
+            "review": "source-evidence/nanshi072-he-zi-lang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 270,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 12,
+            "review": "source-evidence/nanshi072-wang-zi-yun/volume-reading.json"
+          },
+          {
+            "start_codepoint": 12,
+            "end_codepoint": 88,
+            "review": "source-evidence/nanshi072-wang-zi-yun/volume-reading.json"
+          },
+          {
+            "start_codepoint": 88,
+            "end_codepoint": 103,
+            "review": "source-evidence/nanshi072-wang-zi-yun/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 274,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 12,
+            "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+          },
+          {
+            "start_codepoint": 12,
+            "end_codepoint": 24,
+            "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+          },
+          {
+            "start_codepoint": 24,
+            "end_codepoint": 46,
+            "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 276,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 200,
+            "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 278,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 115,
+            "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 282,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 21,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 21,
+            "end_codepoint": 108,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 284,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 27,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 27,
+            "end_codepoint": 41,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 41,
+            "end_codepoint": 60,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 60,
+            "end_codepoint": 80,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 80,
+            "end_codepoint": 88,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 88,
+            "end_codepoint": 95,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 95,
+            "end_codepoint": 103,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 103,
+            "end_codepoint": 110,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 110,
+            "end_codepoint": 124,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          },
+          {
+            "start_codepoint": 124,
+            "end_codepoint": 172,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 286,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 128,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 288,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 45,
+            "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 292,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 129,
+            "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 294,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 14,
+            "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 14,
+            "end_codepoint": 36,
+            "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+          },
+          {
+            "start_codepoint": 36,
+            "end_codepoint": 135,
+            "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 296,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 52,
+            "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 300,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 25,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          },
+          {
+            "start_codepoint": 25,
+            "end_codepoint": 33,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          },
+          {
+            "start_codepoint": 33,
+            "end_codepoint": 79,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 302,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 236,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 304,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 56,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 306,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 115,
+            "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 310,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 91,
+            "review": "source-evidence/nanshi072-yan-huang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 312,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 55,
+            "review": "source-evidence/nanshi072-yan-huang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 314,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 45,
+            "review": "source-evidence/nanshi072-yan-huang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 318,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 14,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          },
+          {
+            "start_codepoint": 14,
+            "end_codepoint": 35,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 320,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 156,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 322,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 107,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 324,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 76,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 326,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 86,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 328,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 17,
+            "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 332,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 10,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          },
+          {
+            "start_codepoint": 10,
+            "end_codepoint": 22,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          },
+          {
+            "start_codepoint": 22,
+            "end_codepoint": 31,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 334,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 117,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 336,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 252,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 338,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 73,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 340,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 42,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 342,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 23,
+            "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 346,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 12,
+            "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+          },
+          {
+            "start_codepoint": 12,
+            "end_codepoint": 38,
+            "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 348,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 224,
+            "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 350,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 107,
+            "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 354,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 15,
+            "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+          },
+          {
+            "start_codepoint": 15,
+            "end_codepoint": 67,
+            "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+          },
+          {
+            "start_codepoint": 67,
+            "end_codepoint": 91,
+            "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 356,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 92,
+            "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 360,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 10,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          },
+          {
+            "start_codepoint": 10,
+            "end_codepoint": 19,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          },
+          {
+            "start_codepoint": 19,
+            "end_codepoint": 33,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 362,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 93,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 364,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 170,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 366,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 100,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 368,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 66,
+            "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+          }
+        ]
+      },
+      {
+        "line": 372,
+        "spans": [
+          {
+            "start_codepoint": 0,
+            "end_codepoint": 187,
+            "review": "source-evidence/nanshi072-close/volume-reading.json"
+          }
+        ]
+      }
+    ],
+    "inline_notes": [
+      {
+        "line": 26,
+        "start_codepoint": 15,
+        "end_codepoint": 59,
+        "sha256": "ede984c3a8e6e46b00a46508c81653770fdd5d90b85d1638055e3559220a4c6d",
+        "reading": "沈深與南齊書沈淵，注釋為避諱。",
+        "review_path": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+      },
+      {
+        "line": 54,
+        "start_codepoint": 14,
+        "end_codepoint": 138,
+        "sha256": "e7612f8c0eb3537405bc3f2bd899c8da86245d6313f2ea1c64347eb57c026e34",
+        "reading": "熊襄十代疑宋代，校注另述所通朝代。",
+        "review_path": "source-evidence/nanshi072-xiong-xiang/volume-reading.json"
+      },
+      {
+        "line": 68,
+        "start_codepoint": 225,
+        "end_codepoint": 268,
+        "sha256": "4ee35db23e8c83a2ccca347bc6c82bde6ee214659374da165c95b148b75eeb05",
+        "reading": "東宮「爲」據通志補。",
+        "review_path": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "line": 70,
+        "start_codepoint": 210,
+        "end_codepoint": 250,
+        "sha256": "00a36a44f9340f13652dc33951a3d033abd245ab269efd4124e08be0759062ea",
+        "reading": "於／之，從南齊書。",
+        "review_path": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "line": 70,
+        "start_codepoint": 463,
+        "end_codepoint": 562,
+        "sha256": "77647f642f02c7c5559222fb7833d759f770a7f520c1b1657f9b4175ba3e647d",
+        "reading": "好從太平御覽補，具／肴從通志改。",
+        "review_path": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "line": 70,
+        "start_codepoint": 593,
+        "end_codepoint": 658,
+        "sha256": "6748dcee3152dfaa6415ec966606565e0aa88c6063ba34aad2db635e327b5c3f",
+        "reading": "田居／田君，據何焯及韓翃韻說。",
+        "review_path": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "line": 102,
+        "start_codepoint": 97,
+        "end_codepoint": 190,
+        "sha256": "7923a860667b5a1e925100ecf31ea9aa5e420e8970cfaf81b871951d4401ca61",
+        "reading": "袁仲明對袁炳叔明，炳避諱與叔／仲辨析。",
+        "review_path": "source-evidence/nanshi072-kong-huan/volume-reading.json"
+      },
+      {
+        "line": 128,
+        "start_codepoint": 107,
+        "end_codepoint": 153,
+        "sha256": "5eb16c7f3a679e2e1cd560485355481d95955875d7b37e0574f2b0bd4d490d44",
+        "reading": "扶容／芙蓉據齊書、通志。",
+        "review_path": "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
+      },
+      {
+        "line": 150,
+        "start_codepoint": 20,
+        "end_codepoint": 58,
+        "sha256": "c95ca1f10706fb0045fa97f528a232761219f77c8f3619c8e87d9031ab1ee930",
+        "reading": "里貫遒／薊，據兩史分讀。",
+        "review_path": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "line": 156,
+        "start_codepoint": 38,
+        "end_codepoint": 88,
+        "sha256": "77f914f7046b5e041c2c050acff6d27e0deee9dd281010ca7732dd8dd4867fc9",
+        "reading": "機杼／機巧。",
+        "review_path": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "line": 156,
+        "start_codepoint": 151,
+        "end_codepoint": 270,
+        "sha256": "86034035bd881873fab512bff9afcec0b3a16bfc27969401eb2fbb47c8b99557",
+        "reading": "馬均／馬鈞據杜夔傳裴注所引傅玄。",
+        "review_path": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "line": 178,
+        "start_codepoint": 28,
+        "end_codepoint": 112,
+        "sha256": "06a8d5da4dab810426851c9cf9fa2eac3250b56162e21eb6cd51592d8f3b8364",
+        "reading": "賈淵／賈深／賈希鏡、弼之／弼。",
+        "review_path": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "line": 182,
+        "start_codepoint": 41,
+        "end_codepoint": 120,
+        "sha256": "d43fc4cfa8859d97b5d76d76f412de572e0969db112f384016a5f4a6362a5998",
+        "reading": "泰元／太元、書史／書吏。",
+        "review_path": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "line": 184,
+        "start_codepoint": 11,
+        "end_codepoint": 87,
+        "sha256": "797b0dcb4b7a25b654c6d82d563b5d2aeca09969142ac042f266ff21d5ed5ae1",
+        "reading": "建元／建武，承永明次序。",
+        "review_path": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "line": 188,
+        "start_codepoint": 104,
+        "end_codepoint": 204,
+        "sha256": "1d8681b6fb43d7623ae0c49dac61be9feff3b77d22d03e3f1951755fdaabf6c9",
+        "reading": "官箴／言箴，梁書及類書。",
+        "review_path": "source-evidence/nanshi072-yuan-jun/volume-reading.json"
+      },
+      {
+        "line": 196,
+        "start_codepoint": 60,
+        "end_codepoint": 183,
+        "sha256": "80be8918b92b8bc697d5baa87d578edc0ad16ff33fe6eec3740bbb82f0070843",
+        "reading": "後漢注一百三十／一百八十，幼童傳一／十。",
+        "review_path": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+      },
+      {
+        "line": 214,
+        "start_codepoint": 32,
+        "end_codepoint": 110,
+        "sha256": "c26071f153a8aacd7baa1936937b44d7aceb27b98d095006ce4b2f9abb8158de",
+        "reading": "何胤若邪／秦望，對兩篇梁書。",
+        "review_path": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+      },
+      {
+        "line": 260,
+        "start_codepoint": 111,
+        "end_codepoint": 229,
+        "sha256": "cccbfc22ede1453728862c9e0265bd76af4cb7ab2ec17a4e4b8c17d61fe94226",
+        "reading": "樓護／婁護及漢書、西京雜記敘事。",
+        "review_path": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+      },
+      {
+        "line": 278,
+        "start_codepoint": 4,
+        "end_codepoint": 43,
+        "sha256": "5f0d889b23ee2acb9cafd015366d1d4998cd09cc4ab3260181f037caba12a4e7",
+        "reading": "太清二年／三年，從梁書。",
+        "review_path": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+      },
+      {
+        "line": 302,
+        "start_codepoint": 21,
+        "end_codepoint": 171,
+        "sha256": "3fbcfd5c43ff98307c74d623847166b645605db38c3f80e6cf65a434fc26193e",
+        "reading": "中大通／中大同，徐勉卒年及武帝紀。",
+        "review_path": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+      },
+      {
+        "line": 322,
+        "start_codepoint": 65,
+        "end_codepoint": 101,
+        "sha256": "759eca8dded53ac006a99f0381d38569d6963e44b10413ea512e8a36829235e1",
+        "reading": "請字據陳書補。",
+        "review_path": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+      },
+      {
+        "line": 336,
+        "start_codepoint": 92,
+        "end_codepoint": 209,
+        "sha256": "8297d78513ba258f292fa091cb95a65b2fa507f4cf4a5fea54901baad8616a34",
+        "reading": "劉棻／劉恭、卒／被殺，兼通鑑。",
+        "review_path": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+      },
+      {
+        "line": 348,
+        "start_codepoint": 179,
+        "end_codepoint": 211,
+        "sha256": "868338fd47daf682e157d2a4dfb97c8199d8e778e2ac5a31b7d436fde8db525a",
+        "reading": "動／勒，與陳書對讀。",
+        "review_path": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+      },
+      {
+        "line": 354,
+        "start_codepoint": 18,
+        "end_codepoint": 51,
+        "sha256": "04406b0589e79b36998f5c7392ee03ef88340253e411e02601dcaeaa3c734eff",
+        "reading": "張善之／蓋之。",
+        "review_path": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+      },
+      {
+        "line": 364,
+        "start_codepoint": 5,
+        "end_codepoint": 81,
+        "sha256": "eff3f62ef85854d3e177a2c311d6f9d261a5e125532ea8fdb0f7d5ea5a040615",
+        "reading": "天嘉／天康，以陳書與陳伯固封王定先後。",
+        "review_path": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+      }
+    ],
+    "verified_note_spans": {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "note_count": 13,
+      "lines": [
+        {
+          "line": 47,
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        },
+        {
+          "line": 48,
+          "start_codepoint": 0,
+          "end_codepoint": 26
+        },
+        {
+          "line": 49,
+          "start_codepoint": 0,
+          "end_codepoint": 18
+        },
+        {
+          "line": 50,
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        },
+        {
+          "line": 51,
+          "start_codepoint": 0,
+          "end_codepoint": 46
+        },
+        {
+          "line": 52,
+          "start_codepoint": 0,
+          "end_codepoint": 24
+        },
+        {
+          "line": 53,
+          "start_codepoint": 0,
+          "end_codepoint": 20
+        },
+        {
+          "line": 54,
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        },
+        {
+          "line": 55,
+          "start_codepoint": 0,
+          "end_codepoint": 24
+        },
+        {
+          "line": 56,
+          "start_codepoint": 0,
+          "end_codepoint": 24
+        },
+        {
+          "line": 57,
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        },
+        {
+          "line": 58,
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        }
+      ]
+    },
+    "complete_items": [
+      {
+        "title": "丘靈鞠",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+      },
+      {
+        "title": "丘系",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+      },
+      {
+        "title": "丘道真",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+      },
+      {
+        "title": "丘遲",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-qiu-chi/volume-reading.json"
+      },
+      {
+        "title": "丘仲孚",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-qiu-zhongfu/volume-reading.json"
+      },
+      {
+        "title": "檀超",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+      },
+      {
+        "title": "檀嶷之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+      },
+      {
+        "title": "檀道彪",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-tan-chao/volume-reading.json"
+      },
+      {
+        "title": "熊襄",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-xiong-xiang/volume-reading.json"
+      },
+      {
+        "title": "吳邁遠",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-wu-maiyuan/volume-reading.json"
+      },
+      {
+        "title": "檀道鸞",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-tan-daoluan/volume-reading.json"
+      },
+      {
+        "title": "卞彬",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "title": "卞嗣之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "title": "卞延之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-bian-bin/volume-reading.json"
+      },
+      {
+        "title": "諸葛勗",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhuge-xu/volume-reading.json"
+      },
+      {
+        "title": "袁嘏",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yuan-gu/volume-reading.json"
+      },
+      {
+        "title": "高爽",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-gao-shuang/volume-reading.json"
+      },
+      {
+        "title": "孫抱",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-sun-bao/volume-reading.json"
+      },
+      {
+        "title": "孫廉",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-sun-bao/volume-reading.json"
+      },
+      {
+        "title": "丘巨源",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-qiu-juyuan/volume-reading.json"
+      },
+      {
+        "title": "孔廣",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-kong-guang/volume-reading.json"
+      },
+      {
+        "title": "孔逭",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-kong-huan/volume-reading.json"
+      },
+      {
+        "title": "虞通之",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yu-tongzhi/volume-reading.json"
+      },
+      {
+        "title": "虞龢",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yu-he/volume-reading.json"
+      },
+      {
+        "title": "司馬憲",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-sima-xian/volume-reading.json"
+      },
+      {
+        "title": "袁仲明",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yuan-zhongming/volume-reading.json"
+      },
+      {
+        "title": "卞鑠",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-yuan-zhongming/volume-reading.json"
+      },
+      {
+        "title": "孫詵",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-sun-shen/volume-reading.json"
+      },
+      {
+        "title": "王智深",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
+      },
+      {
+        "title": "崔慰祖",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+      },
+      {
+        "title": "崔慶緒",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+      },
+      {
+        "title": "崔慰祖母",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-cui-weizu/volume-reading.json"
+      },
+      {
+        "title": "祖沖之",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "title": "祖台之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "title": "祖昌",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "title": "祖朔之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zu-chongzhi/volume-reading.json"
+      },
+      {
+        "title": "祖暅之",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zu-gengzhi/volume-reading.json"
+      },
+      {
+        "title": "祖皓",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zu-hao/volume-reading.json"
+      },
+      {
+        "title": "來嶷",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-lai-yi/volume-reading.json"
+      },
+      {
+        "title": "來法敏",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-lai-yi/volume-reading.json"
+      },
+      {
+        "title": "賈希鏡",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "title": "賈弼之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "title": "賈匪之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "title": "賈棲長",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-jia-xijing/volume-reading.json"
+      },
+      {
+        "title": "袁峻",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yuan-jun/volume-reading.json"
+      },
+      {
+        "title": "劉昭",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+      },
+      {
+        "title": "劉伯龍",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+      },
+      {
+        "title": "劉彪",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+      },
+      {
+        "title": "劉肜",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-liu-zhao/volume-reading.json"
+      },
+      {
+        "title": "劉絛",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-liu-tao/volume-reading.json"
+      },
+      {
+        "title": "劉緩",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-liu-huan/volume-reading.json"
+      },
+      {
+        "title": "鍾嶸",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+      },
+      {
+        "title": "鍾蹈",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zhong-rong/volume-reading.json"
+      },
+      {
+        "title": "鍾岏",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhong-wan/volume-reading.json"
+      },
+      {
+        "title": "鍾嶼",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhong-yu/volume-reading.json"
+      },
+      {
+        "title": "周興嗣",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhou-xingsi/volume-reading.json"
+      },
+      {
+        "title": "吳均",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-wu-jun/volume-reading.json"
+      },
+      {
+        "title": "江洪",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-jiang-hong/volume-reading.json"
+      },
+      {
+        "title": "劉勰",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+      },
+      {
+        "title": "劉尚",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-liu-xie/volume-reading.json"
+      },
+      {
+        "title": "何思澄",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+      },
+      {
+        "title": "何敬叔",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-he-si-cheng/volume-reading.json"
+      },
+      {
+        "title": "何子朗",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-he-zi-lang/volume-reading.json"
+      },
+      {
+        "title": "王子雲",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-wang-zi-yun/volume-reading.json"
+      },
+      {
+        "title": "費昶",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-wang-zi-yun/volume-reading.json"
+      },
+      {
+        "title": "任孝恭",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+      },
+      {
+        "title": "任農夫",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+      },
+      {
+        "title": "任候伯",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-ren-xiao-gong/volume-reading.json"
+      },
+      {
+        "title": "顏協",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+      },
+      {
+        "title": "顏見遠",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+      },
+      {
+        "title": "范懷約",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+      },
+      {
+        "title": "謝善勳",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+      },
+      {
+        "title": "韋仲",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-yan-xie/volume-reading.json"
+      },
+      {
+        "title": "紀少瑜",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+      },
+      {
+        "title": "鮑皦",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+      },
+      {
+        "title": "杜之偉",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+      },
+      {
+        "title": "杜規",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-du-zhi-wei/volume-reading.json"
+      },
+      {
+        "title": "顏晃",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-yan-huang/volume-reading.json"
+      },
+      {
+        "title": "岑之敬",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+      },
+      {
+        "title": "岑善紆",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+      },
+      {
+        "title": "岑德潤",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-cen-zhi-jing/volume-reading.json"
+      },
+      {
+        "title": "何之元",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+      },
+      {
+        "title": "何僧達",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+      },
+      {
+        "title": "何法勝",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-he-zhi-yuan/volume-reading.json"
+      },
+      {
+        "title": "徐伯陽",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+      },
+      {
+        "title": "徐僧權",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
+      },
+      {
+        "title": "張正見",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+      },
+      {
+        "title": "張善之",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+      },
+      {
+        "title": "張修禮",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-zhang-zheng-jian/volume-reading.json"
+      },
+      {
+        "title": "阮卓",
+        "kind": "headed_account",
+        "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+      },
+      {
+        "title": "阮詮",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+      },
+      {
+        "title": "阮問道",
+        "kind": "embedded_account",
+        "review": "source-evidence/nanshi072-ruan-zhuo/volume-reading.json"
+      }
+    ],
+    "document_boundaries": [
+      {
+        "path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "first_line": 1,
+        "last_line": 11,
+        "reason": "卷首、凡例及合行目次。"
+      },
+      {
+        "path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "first_line": 12,
+        "last_line": 12,
+        "reason": "序"
+      },
+      {
+        "path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "first_line": 370,
+        "last_line": 370,
+        "reason": "論"
+      },
+      {
+        "path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "first_line": 374,
+        "last_line": 374,
+        "reason": "校勘記"
+      },
+      {
+        "path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "first_line": 375,
+        "last_line": 381,
+        "reason": "出注與卷末。"
+      },
+      {
+        "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+        "first_line": 45,
+        "last_line": 46,
+        "reason": "四庫正文尾錨與考證題。"
+      },
+      {
+        "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+        "first_line": 66,
+        "last_line": 67,
+        "reason": "四庫考證尾錨與頁腳。"
+      }
+    ]
+  },
+  "appraisal_allusions": [
+    {
+      "paragraph_id": "c-nanshi-072-literature-appraisal:p001",
+      "reading": "所引輪扁約舉莊子天道「得之於手而應於心，口不能言」事。",
+      "quote": "輪扁之言，未或能盡",
+      "start_codepoint": 110,
+      "end_codepoint": 119
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 39,
+      "reading": "史論首句。",
+      "quote": "論曰文章者盖情性之風標神明之律呂也",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 39,
+      "reading": "通行未或能盡。",
+      "quote": "輪扁之言或未能盡",
+      "start_codepoint": 92,
+      "end_codepoint": 100
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 39,
+      "reading": "史論收句。",
+      "quote": "然則立身之道可無務乎",
+      "start_codepoint": 146,
+      "end_codepoint": 156
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 47,
+      "reading": "卷首序憲／獻。",
+      "quote": "憲監本訛獻今改正",
+      "start_codepoint": 19,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 48,
+      "reading": "沈淵／沈深，王儉亦有徐異。",
+      "quote": "一本淵作深儉注云一作徐",
+      "start_codepoint": 15,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 49,
+      "reading": "丘遲遲／達。",
+      "quote": "遲監本訛達今改正",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 50,
+      "reading": "卞彬傳迮／迂。",
+      "quote": "迮監本作迂今从閣本",
+      "start_codepoint": 18,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 51,
+      "reading": "崔慰祖火／人。",
+      "quote": "火監本訛人从南本改正",
+      "start_codepoint": 11,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 51,
+      "reading": "從事之事。",
+      "quote": "南本脱事字今以監本為是",
+      "start_codepoint": 35,
+      "end_codepoint": 46
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 52,
+      "reading": "考證統於何思澄傳，正文在費昶。",
+      "quote": "鼓吹監本誤取次今改从閣本",
+      "start_codepoint": 12,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 53,
+      "reading": "任孝恭傳奉／舉。",
+      "quote": "奉監本訛舉今改正",
+      "start_codepoint": 12,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 54,
+      "reading": "雲法師師／諦。",
+      "quote": "師監本訛諦今从閣本改正",
+      "start_codepoint": 16,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 55,
+      "reading": "顏協祖含／舍。",
+      "quote": "含監本訛舍今改从南本",
+      "start_codepoint": 14,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 56,
+      "reading": "杜之偉傳儀體／儀禮。",
+      "quote": "體一本作禮",
+      "start_codepoint": 19,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 57,
+      "reading": "岑德潤所任王國原字。",
+      "quote": "呉興監本誤英與今改从閣本",
+      "start_codepoint": 15,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 58,
+      "reading": "史論立身／少。",
+      "quote": "身監本誤少今从南本改正",
+      "start_codepoint": 16,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-close/external/zhuangzi-tiandao-ws11117699.wikitext",
+      "revision": 11117699,
+      "sha256": "3f63cf76d7e664d57628c8819f05fac80a08fb08b63a699756d1feaa43c0a68a",
+      "line": 28,
+      "reading": "輪扁語的敘事來源。",
+      "quote": "桓公讀書於堂上，輪扁斲輪於堂下",
+      "start_codepoint": 0,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi072-close/external/zhuangzi-tiandao-ws11117699.wikitext",
+      "revision": 11117699,
+      "sha256": "3f63cf76d7e664d57628c8819f05fac80a08fb08b63a699756d1feaa43c0a68a",
+      "line": 28,
+      "reading": "史論所用義。",
+      "quote": "得之於手而應於心，口不能言",
+      "start_codepoint": 163,
+      "end_codepoint": 176
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      79,
+      80
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

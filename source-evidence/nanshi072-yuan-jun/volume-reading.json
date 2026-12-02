@@ -1,0 +1,329 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "title": "《梁書》卷四十九文學",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 67,
+      "half": "左",
+      "received_line": 188,
+      "quote": "天監六年，峻乃擬揚雄官箴奏之",
+      "reading": "八世孫、讀書、天監六年及嘉靖言箴。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=67",
+      "crop_box": [
+        154,
+        219,
+        495,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "06a7cc96a014df849ea81737f1f0e35b91413453eafdcd456615801bee73b6db",
+      "crop_sha256": "99d4c8ac67cb7e791f0120a2019be854d884f66058d1d14866e314a485532576",
+      "local_crop_filename": "pdf-67-yuan-jun-lineage-and-writing.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "袁峻",
+      "raw_spans": [
+        {
+          "first_line": 188,
+          "last_line": 188,
+          "start_codepoint": 0,
+          "end_codepoint": 259,
+          "opening": "袁峻字孝高，陳郡陽夏人，",
+          "closing": "倕各制新闕銘-{云}-。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-yuan-jun-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "zdi_10w_h3j",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "reading": "梁天監六年（507）奏箴。",
+      "quote": "天監六年，峻乃擬揚雄官箴奏之",
+      "start_codepoint": 90,
+      "end_codepoint": 104
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "袁峻字孝高，陳郡陽夏人",
+      "reading": "梁書同名、字、里。",
+      "note": "梁書同名、字、里。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-12",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "魏郎中令渙之八世孫也。",
+      "reading": "渙即曹魏郎中令袁渙，梁書同。八世宗屬明繫，未由此補中間人名。",
+      "note": "渙即曹魏郎中令袁渙，梁書同。八世宗屬明繫，未由此補中間人名。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-47",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "自課日五十紙，紙數不登則不止。",
+      "reading": "日抄五十紙，梁書同數。",
+      "note": "日抄五十紙，梁書同數。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-90",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "天監六年，峻乃擬揚雄官箴奏之",
+      "reading": "天監六年（507）。嘉靖、四庫作言箴，通行校注據梁書等作官箴。",
+      "note": "天監六年（507）。嘉靖、四庫作言箴，通行校注據梁書等作官箴。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 90,
+      "end_codepoint": 104,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-113",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "除員外郎，散騎侍郎，直文德學士省",
+      "reading": "梁書作除員外散騎侍郎。兩史俱記直文德學士省。",
+      "note": "梁書作除員外散騎侍郎。兩史俱記直文德學士省。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 113,
+      "end_codepoint": 129,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-130",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "抄史記、漢書各爲二十卷。",
+      "reading": "梁書同二書，各二十卷。",
+      "note": "梁書同二書，各二十卷。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 130,
+      "end_codepoint": 142,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-yuan-jun-complete:source_review1-142",
+      "kind": "source_review",
+      "person_id": "zdi_10w_h3j",
+      "source_quote": "又奉敕與陸倕各制新闕銘云。",
+      "reading": "袁峻與陸倕各製新闕銘，無正文引。",
+      "note": "袁峻與陸倕各製新闕銘，無正文引。",
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "start_codepoint": 142,
+      "end_codepoint": 155,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-jia-xijing/volume-reading.json",
+    "scope_decision": "袁峻 n188，袁渙八世孫與梁書同，官箴異文及著述各依見證。",
+    "inspected_sections": [
+      {
+        "first_line": 188,
+        "last_line": 188,
+        "start_codepoint": 0,
+        "end_codepoint": 259
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "zdi_10w_h3j",
+      "related_person_id": "ae2_620_2bc",
+      "relationship": "ancestor",
+      "source_term": "八世孫",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "魏郎中令渙之八世孫",
+      "start_codepoint": 12,
+      "end_codepoint": 21
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "5bd_a4e_ad6",
+      "title": "官箴",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "揚雄官箴",
+      "start_codepoint": 98,
+      "end_codepoint": 102
+    },
+    {
+      "person_id": "zdi_10w_h3j",
+      "title": "史記抄",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "抄史記",
+      "start_codepoint": 130,
+      "end_codepoint": 133
+    },
+    {
+      "person_id": "zdi_10w_h3j",
+      "title": "漢書抄",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "漢書各爲二十卷",
+      "start_codepoint": 134,
+      "end_codepoint": 141
+    },
+    {
+      "person_id": "zdi_10w_h3j",
+      "title": "新闕銘",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "各制新闕銘",
+      "start_codepoint": 148,
+      "end_codepoint": 153
+    },
+    {
+      "person_id": "war_qdw_fs5",
+      "title": "新闕銘",
+      "received_line": 188,
+      "paragraph_id": "c-nanshi-072-yuan-jun-complete:p001",
+      "quote": "與陸倕各制新闕銘",
+      "start_codepoint": 145,
+      "end_codepoint": 153
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-yuanjun-complete",
+      "chapter_path": "corpus/liangshu/049-yuanjun-complete.json",
+      "paragraph_id": "c-liangshu-049-yuanjun-complete:p001",
+      "reading": "袁渙八世孫。",
+      "quote": "魏郎中令渙之八世孫也。",
+      "start_codepoint": 12,
+      "end_codepoint": 23
+    },
+    {
+      "chapter_id": "c-liangshu-049-yuanjun-complete",
+      "chapter_path": "corpus/liangshu/049-yuanjun-complete.json",
+      "paragraph_id": "c-liangshu-049-yuanjun-complete:p001",
+      "reading": "梁書官箴。",
+      "quote": "六年，峻乃擬揚雄《官箴》奏之。",
+      "start_codepoint": 156,
+      "end_codepoint": 171
+    },
+    {
+      "chapter_id": "c-liangshu-049-yuanjun-complete",
+      "chapter_path": "corpus/liangshu/049-yuanjun-complete.json",
+      "paragraph_id": "c-liangshu-049-yuanjun-complete:p001",
+      "reading": "各製。",
+      "quote": "又奉敕與陸倕各制《新闕銘》",
+      "start_codepoint": 211,
+      "end_codepoint": 224
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 26,
+      "reading": "姓名、籍與八世孫。",
+      "quote": "袁峻字孝髙陳郡陽夏人魏郎中令渙之八世孫也",
+      "start_codepoint": 316,
+      "end_codepoint": 336
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 26,
+      "reading": "507，言箴。",
+      "quote": "{{YL|天監六年}}峻乃擬揚雄言箴奏之",
+      "start_codepoint": 392,
+      "end_codepoint": 412
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 35,
+      "reading": "八世。",
+      "quote": "魏郎中令渙之八世孫也",
+      "start_codepoint": 14,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 35,
+      "reading": "官箴。",
+      "quote": "六年，峻乃擬揚雄《官箴》奏之",
+      "start_codepoint": 158,
+      "end_codepoint": 172
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 35,
+      "reading": "二十卷。",
+      "quote": "抄《[[史記]]》、《[[漢書]]》各爲二十卷",
+      "start_codepoint": 197,
+      "end_codepoint": 220
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      67
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

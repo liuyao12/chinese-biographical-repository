@@ -1,0 +1,494 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "title": "《梁書》卷五十三良吏",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1339157"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 57,
+      "half": "左",
+      "received_line": 38,
+      "quote": "靈鞠從孫也",
+      "reading": "從孫、國子生、王儉語、於湖與太守呂文顯。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=57",
+      "crop_box": [
+        52,
+        211,
+        586,
+        933
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "212facc73942ee7e8c55645cd7b732c13fb25688f5950ecaee4228d991da5f96",
+      "crop_sha256": "1659e6957598ce10fed568405484b85f1188ea6a85d86cb60d7d07b3c9733998",
+      "local_crop_filename": "pdf-57-qiu-kin-and-county.jpg"
+    },
+    {
+      "pdf_page": 58,
+      "half": "右",
+      "received_line": 42,
+      "quote": "尚書具事雜儀",
+      "reading": "山陰令、雙闕、豫章內史、卒贈及三種著述。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=58",
+      "crop_box": [
+        733,
+        203,
+        1153,
+        938
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "dd9dd7603a06c0e56df8a2347499517243b9de2a928ba8904e64578a5a9a9c85",
+      "crop_sha256": "9212eb3b16feb4566dae0ed0f61207e7e872e6876c4552cd293f7042c7ed4c9a",
+      "local_crop_filename": "pdf-58-qiu-zhongfu-works.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "丘仲孚",
+      "raw_spans": [
+        {
+          "first_line": 38,
+          "last_line": 38,
+          "start_codepoint": 0,
+          "end_codepoint": 144,
+          "opening": "仲孚字公信，靈鞠從孫也。",
+          "closing": "陵詆屬縣，仲孚獨不爲屈。"
+        },
+        {
+          "first_line": 40,
+          "last_line": 40,
+          "start_codepoint": 0,
+          "end_codepoint": 170,
+          "opening": "明帝即位，爲曲阿令，會稽",
+          "closing": "收，竊逃還都，會赦不問。"
+        },
+        {
+          "first_line": 42,
+          "last_line": 42,
+          "start_codepoint": 0,
+          "end_codepoint": 141,
+          "opening": "梁武帝踐阼，復爲山陰令。",
+          "closing": "又撰尚書具事雜儀行於世。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-qiu-zhongfu-complete:p001",
+        "c-nanshi-072-qiu-zhongfu-complete:p002",
+        "c-nanshi-072-qiu-zhongfu-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "6fg_b2c_5fm",
+      "reading": "南齊永明（483至493）初，兩傳同。",
+      "received_line": 38,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "quote": "齊永明初，爲國子生。",
+      "start_codepoint": 37,
+      "end_codepoint": 47
+    },
+    {
+      "person_id": "6fg_b2c_5fm",
+      "reading": "南齊明帝即位於494年；梁書記起為烈武將軍、曲阿令。",
+      "received_line": 40,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "quote": "明帝即位，爲曲阿令",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    },
+    {
+      "person_id": "7a0_95e_c4a",
+      "reading": "南史45王敬則本傳繫永泰元年（498）。此役與前一任命分年。",
+      "received_line": 40,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "quote": "會稽太守王敬則反",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "6fg_b2c_5fm",
+      "reading": "梁武帝即位於502年；兩傳同敘復任。",
+      "received_line": 42,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "quote": "梁武帝踐阼，復爲山陰令。",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "仲孚字公信，靈鞠從孫也。",
+      "reading": "梁書卷53稱靈鞠為仲孚從祖，並繫吳興烏程。此處無仲孚父祖名。",
+      "note": "梁書卷53稱靈鞠為仲孚從祖，並繫吳興烏程。此處無仲孚父祖名。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:chronology1-37",
+      "kind": "chronology",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "齊永明初，爲國子生。",
+      "reading": "南齊永明（483至493）初，兩傳同。",
+      "note": "南齊永明（483至493）初，兩傳同。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "start_codepoint": 37,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:source_review1-52",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAEAA",
+      "source_quote": "東南之美，復見丘生。",
+      "reading": "王儉稱丘仲孚，梁書本傳無此語。",
+      "note": "王儉稱丘仲孚，梁書本傳無此語。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:source_review1-122",
+      "kind": "source_review",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "太守呂文顯當時幸臣",
+      "reading": "字形於湖、于湖各依見證。梁書補仲孚去職因父喪。",
+      "note": "字形於湖、于湖各依見證。梁書補仲孚去職因父喪。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "start_codepoint": 122,
+      "end_codepoint": 131,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "明帝即位，爲曲阿令",
+      "reading": "南齊明帝即位於494年；梁書記起為烈武將軍、曲阿令。",
+      "note": "南齊明帝即位於494年；梁書記起為烈武將軍、曲阿令。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:chronology2-10",
+      "kind": "chronology",
+      "person_id": "7a0_95e_c4a",
+      "source_quote": "會稽太守王敬則反",
+      "reading": "南史45王敬則本傳繫永泰元年（498）。此役與前一任命分年。",
+      "note": "南史45王敬則本傳繫永泰元年（498）。此役與前一任命分年。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "start_codepoint": 10,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:source_review2-96",
+      "kind": "source_review",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "二傅、沈、劉，不如一丘。",
+      "reading": "二傅是傅琰父子，傅琰子翽見南史70。沈是沈憲，劉是劉玄明。",
+      "note": "二傅是傅琰父子，傅琰子翽見南史70。沈是沈憲，劉是劉玄明。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "start_codepoint": 96,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "梁武帝踐阼，復爲山陰令。",
+      "reading": "梁武帝即位於502年；兩傳同敘復任。",
+      "note": "梁武帝即位於502年；兩傳同敘復任。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-zhongfu-complete:source_review3-78",
+      "kind": "source_review",
+      "person_id": "6fg_b2c_5fm",
+      "source_quote": "頃之卒，贈給事黃門侍郎。",
+      "reading": "梁書豫章任內卒，年四十八，另有贈官詔。所據兩傳無卒年。",
+      "note": "梁書豫章任內卒，年四十八，另有贈官詔。所據兩傳無卒年。",
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "start_codepoint": 78,
+      "end_codepoint": 90,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-qiu-chi/volume-reading.json",
+    "scope_decision": "覆丘仲孚三段。從孫與從祖作互文。百姓謠所稱二傅、沈、劉依原文分繫。",
+    "inspected_sections": [
+      {
+        "first_line": 38,
+        "last_line": 38,
+        "start_codepoint": 0,
+        "end_codepoint": 144
+      },
+      {
+        "first_line": 40,
+        "last_line": 40,
+        "start_codepoint": 0,
+        "end_codepoint": 170
+      },
+      {
+        "first_line": 42,
+        "last_line": 42,
+        "start_codepoint": 0,
+        "end_codepoint": 141
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "ax0_dwk_ohy",
+      "related_person_id": "6fg_b2c_5fm",
+      "relationship": "clan_grandnephew",
+      "source_term": "從孫",
+      "received_line": 38,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "quote": "靈鞠從孫也",
+      "start_codepoint": 6,
+      "end_codepoint": 11
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "7r6_k52_qji_ABAAAAEAA",
+      "received_line": 38,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p001",
+      "quote": "東南之美，復見丘生。",
+      "start_codepoint": 52,
+      "end_codepoint": 62
+    },
+    {
+      "speaker_role": "山陰百姓",
+      "received_line": 40,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p002",
+      "quote": "二傅、沈、劉，不如一丘。",
+      "start_codepoint": 96,
+      "end_codepoint": 108
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "6fg_b2c_5fm",
+      "title": "皇典",
+      "received_line": 42,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "quote": "皇典二十卷",
+      "start_codepoint": 116,
+      "end_codepoint": 121
+    },
+    {
+      "person_id": "6fg_b2c_5fm",
+      "title": "南宮故事",
+      "received_line": 42,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "quote": "南宮故事百卷",
+      "start_codepoint": 122,
+      "end_codepoint": 128
+    },
+    {
+      "person_id": "6fg_b2c_5fm",
+      "title": "尚書具事雜儀",
+      "received_line": 42,
+      "paragraph_id": "c-nanshi-072-qiu-zhongfu-complete:p003",
+      "quote": "尚書具事雜儀",
+      "start_codepoint": 131,
+      "end_codepoint": 137
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-045-wang-jingze-complete",
+      "chapter_path": "corpus/nanshi/045-wang-jingze-complete.json",
+      "paragraph_id": "c-nanshi-045-wang-jingze-complete:p015",
+      "reading": "王敬則本傳記事紀年。",
+      "quote": "永泰元年帝疾屢經危殆",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "chapter_id": "c-nanshi-045-wang-jingze-complete",
+      "chapter_path": "corpus/nanshi/045-wang-jingze-complete.json",
+      "paragraph_id": "c-nanshi-045-wang-jingze-complete:p018",
+      "reading": "同役地名。",
+      "quote": "築壘於曲阿長岡",
+      "start_codepoint": 27,
+      "end_codepoint": 34
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 20,
+      "reading": "同字、親屬。",
+      "quote": "仲孚字公信靈鞠從孫也",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 20,
+      "reading": "同言。",
+      "quote": "王儉曰東南之羙復見丘生",
+      "start_codepoint": 42,
+      "end_codepoint": 53
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 20,
+      "reading": "山陰謠。",
+      "quote": "百姓謡曰二傅沈劉不如一丘",
+      "start_codepoint": 194,
+      "end_codepoint": 206
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 20,
+      "reading": "卒及贈官。",
+      "quote": "頃之卒贈給事黄門侍郎",
+      "start_codepoint": 335,
+      "end_codepoint": 345
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 20,
+      "reading": "三部著述。",
+      "quote": "皇典二十卷南宫故事百卷又撰尚書具事雜儀",
+      "start_codepoint": 367,
+      "end_codepoint": 386
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 45,
+      "reading": "姓、字、地。",
+      "quote": "丘仲孚字公信，吳興烏程人也。",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 45,
+      "reading": "從祖及千里駒評語。",
+      "quote": "從祖靈鞠有人倫之鑒，常稱爲千里駒也",
+      "start_codepoint": 20,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 47,
+      "reading": "曲阿官。",
+      "quote": "明帝卽位，起爲烈武將軍、曲阿令。",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 47,
+      "reading": "謠中四人。",
+      "quote": "前世傅琰父子、沈憲、劉玄明，相繼宰山陰",
+      "start_codepoint": 164,
+      "end_codepoint": 183
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 51,
+      "reading": "卒年齡。",
+      "quote": "頃之，卒，時年四十八。",
+      "start_codepoint": 122,
+      "end_codepoint": 133
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 51,
+      "reading": "贈官詔。",
+      "quote": "可贈給事黃門侍郎。",
+      "start_codepoint": 179,
+      "end_codepoint": 188
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang053-ws1339157.wikitext",
+      "revision": 1339157,
+      "sha256": "9c6500bf9182062d38765ddf1e51673f30ae0ad2f68e67aea0b0a338f7d663f8",
+      "line": 53,
+      "reading": "著述。",
+      "quote": "撰《皇典》二十卷、《南宮故事》百卷，又撰《尚書具事雜儀》",
+      "start_codepoint": 8,
+      "end_codepoint": 36
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      57,
+      58
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

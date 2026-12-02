@@ -1,0 +1,273 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "title": "《通志》卷一百七十六四庫本",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784458"
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/song014-ws1748377.wikitext",
+      "title": "《宋書》卷十四禮志",
+      "revision": 1748377,
+      "sha256": "38db3a072a8114c34a91c9070f82862ab2cebe6b3bef3bce4988bcdfb62fa199",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748377"
+    },
+    {
+      "path": "source-evidence/nanshi072-sun-shen/external/quansong056-ws13522930.wikitext",
+      "title": "《全宋文》卷五十六",
+      "revision": 13522930,
+      "sha256": "6cb61968107a1e4ce5edda376468533271dab0a082e347c3dfdb66ea94a20cac",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=13522930"
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/songshu084-ws2068534.wikitext",
+      "title": "《宋書》卷八十四鄧琬傳",
+      "revision": 2068534,
+      "sha256": "f5349b5cd81dfb498950a5a7e825d0dac17e518ae6df1b66dd11967d1efefa0b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2068534"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 62,
+      "half": "左",
+      "received_line": 122,
+      "quote": "詵字休群",
+      "reading": "孫詵字、籍、愛文賞泉石、末官。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        69,
+        215,
+        211,
+        937
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "83e983f6e6d2dee4fcb638ef83133f655736a74ee9c2d21657bb145be579beb4",
+      "local_crop_filename": "pdf-62-sun-shen-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孫詵",
+      "raw_spans": [
+        {
+          "first_line": 122,
+          "last_line": 122,
+          "start_codepoint": 0,
+          "end_codepoint": 26,
+          "opening": "詵字休群，太原中都人，愛",
+          "closing": "尤賞泉石。卒于御史中丞。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-sun-shen-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "14h_oaj_vm3",
+      "received_line": 122,
+      "paragraph_id": "c-nanshi-072-sun-shen-complete:p001",
+      "reading": "南史記末官。宋書卷14載泰始五年（469）十一月兼太常丞孫詵議禮。全宋文繫為同一人的後期官。",
+      "quote": "卒于御史中丞。",
+      "start_codepoint": 19,
+      "end_codepoint": 26
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-sun-shen-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "14h_oaj_vm3",
+      "source_quote": "詵字休群，太原中都人",
+      "reading": "本傳 n102 有姓。全宋文小傳同字、里，並繫宋書卷92安北諮議參軍。",
+      "note": "本傳 n102 有姓。全宋文小傳同字、里，並繫宋書卷92安北諮議參軍。",
+      "paragraph_id": "c-nanshi-072-sun-shen-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sun-shen-complete:textual_variant1-11",
+      "kind": "textual_variant",
+      "person_id": "14h_oaj_vm3",
+      "source_quote": "愛文，尤賞泉石",
+      "reading": "南史通行、嘉靖、四庫大致同，通志增作愛文章、尤好賞。",
+      "note": "南史通行、嘉靖、四庫大致同，通志增作愛文章、尤好賞。",
+      "paragraph_id": "c-nanshi-072-sun-shen-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sun-shen-complete:chronology1-19",
+      "kind": "chronology",
+      "person_id": "14h_oaj_vm3",
+      "source_quote": "卒于御史中丞。",
+      "reading": "南史記末官。宋書卷14載泰始五年（469）十一月兼太常丞孫詵議禮。全宋文繫為同一人的後期官。",
+      "note": "南史記末官。宋書卷14載泰始五年（469）十一月兼太常丞孫詵議禮。全宋文繫為同一人的後期官。",
+      "paragraph_id": "c-nanshi-072-sun-shen-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "14h_oaj_vm3",
+      "received_line": 122,
+      "paragraph_id": "c-nanshi-072-sun-shen-complete:p001",
+      "reading": "宋書卷84義嘉朝有後軍府記室參軍孫詵被授中書侍郎，該處無字、籍或其後履歷，保為同名旁證。",
+      "quote": "詵字休群",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-yuan-zhongming/volume-reading.json",
+    "scope_decision": "覆孫詵全題，據宋紀及全宋文詳校任官、存待考同名。",
+    "inspected_sections": [
+      {
+        "first_line": 122,
+        "last_line": 122,
+        "start_codepoint": 0,
+        "end_codepoint": 26
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-kong-huan-complete",
+      "chapter_path": "corpus/nanshi/072-kong-huan-complete.json",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "reading": "姓名原行。",
+      "quote": "孫詵等，皆有學行",
+      "start_codepoint": 90,
+      "end_codepoint": 98
+    },
+    {
+      "chapter_id": "c-songshu-092-xunli-xunxing",
+      "chapter_path": "corpus/songshu/092-xunli-xunxing.json",
+      "paragraph_id": "c-songshu-092-xunli-xunxing:p006",
+      "reading": "其他一官，與陸法真同府。",
+      "quote": "羊希與安北諮議參軍孫詵書曰",
+      "start_codepoint": 29,
+      "end_codepoint": 42
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "字、籍、名行、末官。",
+      "quote": "詵字休群太原中都人愛文尤賞泉石卒于御史中丞",
+      "start_codepoint": 568,
+      "end_codepoint": 589
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 29,
+      "reading": "羣，愛文章，尤好賞。",
+      "quote": "詵字休羣太原中都人愛文章尤好賞泉石卒於御史中丞",
+      "start_codepoint": 642,
+      "end_codepoint": 665
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/song014-ws1748377.wikitext",
+      "revision": 1748377,
+      "sha256": "38db3a072a8114c34a91c9070f82862ab2cebe6b3bef3bce4988bcdfb62fa199",
+      "line": 61,
+      "reading": "469十一月。",
+      "quote": "明帝泰始五年十一月",
+      "start_codepoint": 0,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/song014-ws1748377.wikitext",
+      "revision": 1748377,
+      "sha256": "38db3a072a8114c34a91c9070f82862ab2cebe6b3bef3bce4988bcdfb62fa199",
+      "line": 61,
+      "reading": "官、名、議。",
+      "quote": "兼太常丞孫詵議以為",
+      "start_codepoint": 655,
+      "end_codepoint": 664
+    },
+    {
+      "path": "source-evidence/nanshi072-sun-shen/external/quansong056-ws13522930.wikitext",
+      "revision": 13522930,
+      "sha256": "6cb61968107a1e4ce5edda376468533271dab0a082e347c3dfdb66ea94a20cac",
+      "line": 23,
+      "reading": "同字里與先任。",
+      "quote": "詵字休群，太原中都人，大明中為劉秀之安北諮議參軍。",
+      "start_codepoint": 2,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi072-sun-shen/external/quansong056-ws13522930.wikitext",
+      "revision": 13522930,
+      "sha256": "6cb61968107a1e4ce5edda376468533271dab0a082e347c3dfdb66ea94a20cac",
+      "line": 23,
+      "reading": "輯錄者會合兩官。",
+      "quote": "泰始中兼太常丞，累遷至御史中丞。",
+      "start_codepoint": 27,
+      "end_codepoint": 43
+    },
+    {
+      "path": "source-evidence/nanshi072-sun-shen/external/quansong056-ws13522930.wikitext",
+      "revision": 13522930,
+      "sha256": "6cb61968107a1e4ce5edda376468533271dab0a082e347c3dfdb66ea94a20cac",
+      "line": 31,
+      "reading": "原文出處。",
+      "quote": "兼太常丞孫詵議，又見《通典》五十八",
+      "start_codepoint": 131,
+      "end_codepoint": 148
+    },
+    {
+      "path": "source-evidence/nanshi019-xietiao/songshu084-ws2068534.wikitext",
+      "revision": 2068534,
+      "sha256": "f5349b5cd81dfb498950a5a7e825d0dac17e518ae6df1b66dd11967d1efefa0b",
+      "line": 29,
+      "reading": "義嘉朝同名。",
+      "quote": "後軍府記室參軍孫詵",
+      "start_codepoint": 495,
+      "end_codepoint": 504
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

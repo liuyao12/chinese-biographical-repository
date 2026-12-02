@@ -1,0 +1,379 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/nanqi46-ws1511897.wikitext",
+      "title": "《南齊書》卷四十六王秀之傳",
+      "revision": 1511897,
+      "sha256": "d109243a343e069b8ce98cb0607567b69305574aa59ecc8776b9ea70ca0fd537",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511897"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi049-ws2261984.wikitext",
+      "title": "《南齊書》卷四十九王繢傳",
+      "revision": 2261984,
+      "sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261984"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 62,
+      "half": "右",
+      "received_line": 102,
+      "quote": "制東都賦",
+      "reading": "東都賦，謝瀹訪會稽接下頁左。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        625,
+        207,
+        726,
+        931
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "39682291287456a5f4ab9ecdad0ad954a4de7c256bd8374b8d1e83a3bc866559",
+      "local_crop_filename": "pdf-62-kong-huan-works-and-xie.jpg"
+    },
+    {
+      "pdf_page": 62,
+      "half": "左",
+      "received_line": 102,
+      "quote": "終於衞軍武陵王東曹掾",
+      "reading": "謝莊之問、三吳決錄、武陵東曹及轉敘五人。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        412,
+        214,
+        591,
+        937
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "675897f9f73136fa9c30e33ca46435d129a8d426f935e01bc7e5a8d828e4dfe1",
+      "local_crop_filename": "pdf-62-kong-huan-book-and-office.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔逭",
+      "raw_spans": [
+        {
+          "first_line": 102,
+          "last_line": 102,
+          "start_codepoint": 0,
+          "end_codepoint": 201,
+          "opening": "逭抗直有才藻，制東都賦，",
+          "closing": ">，皆有學行，與廣埒名。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-kong-huan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "50z_bd2_kbg",
+      "reading": "依南史卷26同見衞軍武陵王，卷43載齊武陵王蕭曄受拜衛將軍，於隆昌元年（494）薨。孔逭卒原文無年。",
+      "received_line": 102,
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "quote": "終於衞軍武陵王東曹掾。",
+      "start_codepoint": 61,
+      "end_codepoint": 72
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-kong-huan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "50z_bd2_kbg",
+      "source_quote": "逭抗直有才藻，制東都賦",
+      "reading": "南史 n94 會稽籍。齊書46同抗直；49載任陽羨縣令時事。",
+      "note": "南史 n94 會稽籍。齊書46同抗直；49載任陽羨縣令時事。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:kinship1-19",
+      "kind": "kinship",
+      "person_id": "aa6_83c_juy_DBABAC",
+      "source_quote": "陳郡謝瀹年少時遊會稽還，父莊問",
+      "reading": "說話者謝莊，其子謝瀹是聽話者，南史卷20同瀹字義潔。",
+      "note": "說話者謝莊，其子謝瀹是聽話者，南史卷20同瀹字義潔。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:source_review1-36",
+      "kind": "source_review",
+      "person_id": "jva_i72_nx8",
+      "source_quote": "入東何見，見孔逭不？",
+      "reading": "謝莊問謝瀹，孔逭是所問人物。",
+      "note": "謝莊問謝瀹，孔逭是所問人物。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:source_review1-52",
+      "kind": "source_review",
+      "person_id": "50z_bd2_kbg",
+      "source_quote": "著三呉決錄，不傳。",
+      "reading": "齊書卷46同書名及未傳。",
+      "note": "齊書卷46同書名及未傳。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:chronology1-61",
+      "kind": "chronology",
+      "person_id": "i1v_ajd_qr0",
+      "source_quote": "終於衞軍武陵王東曹掾。",
+      "reading": "依南史卷26同見衞軍武陵王，卷43載齊武陵王蕭曄受拜衛將軍，於隆昌元年（494）薨。孔逭卒原文無年。",
+      "note": "依南史卷26同見衞軍武陵王，卷43載齊武陵王蕭曄受拜衛將軍，於隆昌元年（494）薨。孔逭卒原文無年。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 61,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:textual_variant1-86",
+      "kind": "textual_variant",
+      "person_id": "70y_xst_660",
+      "source_quote": "袁仲明",
+      "reading": "參南齊書卷52袁炳字叔明，同陳郡且撰晉書未成。此處保存仲明，避諱說錄原注，詳下分題。",
+      "note": "參南齊書卷52袁炳字叔明，同陳郡且撰晉書未成。此處保存仲明，避諱說錄原注，詳下分題。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 89,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-kong-guang/volume-reading.json",
+    "scope_decision": "覆孔逭全題，回引南齊書衛軍掾及陽羨令，保留蕭曄參照判斷。",
+    "inspected_sections": [
+      {
+        "first_line": 102,
+        "last_line": 102,
+        "start_codepoint": 0,
+        "end_codepoint": 201
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "aa6_83c_juy_DBABAC",
+      "related_person_id": "jva_i72_nx8",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 102,
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "quote": "父莊問",
+      "start_codepoint": 31,
+      "end_codepoint": 34
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "jva_i72_nx8",
+      "addressee_person_id": "aa6_83c_juy_DBABAC",
+      "received_line": 102,
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "quote": "入東何見，見孔逭不？",
+      "start_codepoint": 36,
+      "end_codepoint": 46
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "50z_bd2_kbg",
+      "title": "東都賦",
+      "received_line": 102,
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "quote": "東都賦",
+      "start_codepoint": 8,
+      "end_codepoint": 11
+    },
+    {
+      "person_id": "50z_bd2_kbg",
+      "title": "三吳決錄",
+      "received_line": 102,
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "quote": "三呉決錄",
+      "start_codepoint": 53,
+      "end_codepoint": 57
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-qiu-juyuan-complete",
+      "chapter_path": "corpus/nanshi/072-qiu-juyuan-complete.json",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "reading": "籍貫原處。",
+      "quote": "時又有會稽孔廣、孔逭皆才學知名。",
+      "start_codepoint": 86,
+      "end_codepoint": 102
+    },
+    {
+      "chapter_id": "c-nanshi-020-xielan-xieju-wangyun",
+      "chapter_path": "corpus/nanshi/020-xielan-xieju-wangyun.json",
+      "paragraph_id": "c-nanshi-020-xielan-xieju-wangyun:p001",
+      "reading": "謝瀹本人。",
+      "quote": "顥弟瀹字義潔",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "chapter_id": "c-nanshi-026-yuanang-complete",
+      "chapter_path": "corpus/nanshi/026-yuanang-complete.json",
+      "paragraph_id": "c-nanshi-026-yuanang-complete:p003",
+      "reading": "同府用衛軍武陵王稱。",
+      "quote": "後為衛軍武陵王長史",
+      "start_codepoint": 42,
+      "end_codepoint": 51
+    },
+    {
+      "chapter_id": "c-nanshi-043-xiaoye-complete",
+      "chapter_path": "corpus/nanshi/043-xiaoye-complete.json",
+      "paragraph_id": "c-nanshi-043-xiaoye-complete:p012",
+      "reading": "武陵王蕭曄官。",
+      "quote": "武帝臨崩遺詔為衛將軍",
+      "start_codepoint": 31,
+      "end_codepoint": 41
+    },
+    {
+      "chapter_id": "c-nanshi-043-xiaoye-complete",
+      "chapter_path": "corpus/nanshi/043-xiaoye-complete.json",
+      "paragraph_id": "c-nanshi-043-xiaoye-complete:p013",
+      "reading": "武陵王卒年。",
+      "quote": "隆昌元年薨",
+      "start_codepoint": 47,
+      "end_codepoint": 52
+    }
+  ],
+  "embedded_editorial_notes": [
+    {
+      "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+      "revision": 1749825,
+      "line": 102,
+      "start_codepoint": 97,
+      "end_codepoint": 190,
+      "sha256": "7923a860667b5a1e925100ecf31ea9aa5e420e8970cfaf81b871951d4401ca61",
+      "reading": "保存張森楷辨袁仲明與袁炳叔明及避唐諱之說，待核袁炳分題。"
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "抗直、東都賦。",
+      "quote": "逭抗直有才藻製東都賦",
+      "start_codepoint": 333,
+      "end_codepoint": 343
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "謝莊問。",
+      "quote": "父荘問入東何見見孔逭不",
+      "start_codepoint": 374,
+      "end_codepoint": 385
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "卒字、書、官。",
+      "quote": "著三呉決録不傳卒於衛軍武陵王東曹掾",
+      "start_codepoint": 389,
+      "end_codepoint": 406
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "續列五人。",
+      "quote": "虞通之虞龢司馬憲袁仲明孫詵等皆有學行與廣埒名",
+      "start_codepoint": 409,
+      "end_codepoint": 431
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/nanqi46-ws1511897.wikitext",
+      "revision": 1511897,
+      "sha256": "d109243a343e069b8ce98cb0607567b69305574aa59ecc8776b9ea70ca0fd537",
+      "line": 23,
+      "reading": "衛軍府、書及未傳。",
+      "quote": "時衞軍掾孔逭亦抗直，著《三吳決錄》，不傳。",
+      "start_codepoint": 156,
+      "end_codepoint": 177
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi049-ws2261984.wikitext",
+      "revision": 2261984,
+      "sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa",
+      "line": 47,
+      "reading": "縣名。",
+      "quote": "輙錄郡吏陳伯喜付陽羨獄",
+      "start_codepoint": 9,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi049-ws2261984.wikitext",
+      "revision": 2261984,
+      "sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa",
+      "line": 47,
+      "reading": "孔逭任縣令和抗直事。",
+      "quote": "縣令孔逭不知何罪，不受繢教",
+      "start_codepoint": 25,
+      "end_codepoint": 38
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

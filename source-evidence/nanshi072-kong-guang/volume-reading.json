@@ -1,0 +1,258 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "title": "《通志》卷一百七十六四庫本",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784458"
+    },
+    {
+      "path": "source-evidence/nanshi047-yu-wanzhi/external/qi034-ws1514487.wikitext",
+      "title": "《南齊書》卷三十四庾杲之傳",
+      "revision": 1514487,
+      "sha256": "c9c958070fff227bd14143a4ac7275ae1b53565c6f1eb27f29283b021955213e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514487"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 62,
+      "half": "右",
+      "received_line": 98,
+      "quote": "孔廣使吾成輕薄祭酒",
+      "reading": "兩孔合稱接右葉、字淹源、王儉與張緒評語。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        676,
+        212,
+        876,
+        942
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "6223fd1253588c555fa2497b503ab472e8980c4a2ded47be383fa2c414e1ffd1",
+      "local_crop_filename": "pdf-62-kong-guang-accounts.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔廣",
+      "raw_spans": [
+        {
+          "first_line": 98,
+          "last_line": 98,
+          "start_codepoint": 0,
+          "end_codepoint": 86,
+          "opening": "廣字淹源，美容止，善吐論",
+          "closing": "祭酒。」仕至揚州中從事。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-kong-guang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-kong-guang-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "115_398_a05",
+      "source_quote": "廣字淹源，美容止，善吐論。",
+      "reading": "會稽籍在 n94 兩孔合稱。四庫同字。",
+      "note": "會稽籍在 n94 兩孔合稱。四庫同字。",
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-guang-complete:source_review1-27",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAEAA",
+      "source_quote": "廣來使人廢簿領，匠不須來，來則莫聽去。",
+      "reading": "王儉言孔廣。匠字見嘉靖本、四庫及通志，照原錄。",
+      "note": "王儉言孔廣。匠字見嘉靖本、四庫及通志，照原錄。",
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-guang-complete:source_review1-59",
+      "kind": "source_review",
+      "person_id": "aa6_83c_juy_DBABA",
+      "source_quote": "孔廣使吾成輕薄祭酒。",
+      "reading": "張緒評。南史31有任國子祭酒多處，此次會語未有確年。",
+      "note": "張緒評。南史31有任國子祭酒多處，此次會語未有確年。",
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 69,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-kong-guang-complete:source_review1-70",
+      "kind": "source_review",
+      "person_id": "115_398_a05",
+      "source_quote": "仕至揚州中從事。",
+      "reading": "南史作揚州中從事，齊書作歷州治中而卒。兩傳未載任年、卒期。",
+      "note": "南史作揚州中從事，齊書作歷州治中而卒。兩傳未載任年、卒期。",
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "start_codepoint": 70,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-qiu-juyuan/volume-reading.json",
+    "scope_decision": "覆孔廣全題，揚州中從事與南齊書州治中異文各自存據。",
+    "inspected_sections": [
+      {
+        "first_line": 98,
+        "last_line": 98,
+        "start_codepoint": 0,
+        "end_codepoint": 86
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "7r6_k52_qji_ABAAAAEAA",
+      "received_line": 98,
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "quote": "廣來使人廢簿領，匠不須來，來則莫聽去。",
+      "start_codepoint": 27,
+      "end_codepoint": 46
+    },
+    {
+      "speaker_person_id": "aa6_83c_juy_DBABA",
+      "received_line": 98,
+      "paragraph_id": "c-nanshi-072-kong-guang-complete:p001",
+      "quote": "孔廣使吾成輕薄祭酒。",
+      "start_codepoint": 59,
+      "end_codepoint": 69
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-qiu-juyuan-complete",
+      "chapter_path": "corpus/nanshi/072-qiu-juyuan-complete.json",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "reading": "同段籍貫。",
+      "quote": "時又有會稽孔廣、孔逭皆才學知名。",
+      "start_codepoint": 86,
+      "end_codepoint": 102
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangxu-complete",
+      "chapter_path": "corpus/nanshi/031-zhangxu-complete.json",
+      "paragraph_id": "c-nanshi-031-zhangxu-complete:p007",
+      "reading": "齊武帝即位時已任祭酒。",
+      "quote": "武帝即位轉吏部尚書祭酒如故",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    },
+    {
+      "chapter_id": "c-nanshi-031-zhangxu-complete",
+      "chapter_path": "corpus/nanshi/031-zhangxu-complete.json",
+      "paragraph_id": "c-nanshi-031-zhangxu-complete:p011",
+      "reading": "後又領祭酒。",
+      "quote": "子良竟不拜以緒領國子祭酒",
+      "start_codepoint": 36,
+      "end_codepoint": 48
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "字與論辯。",
+      "quote": "廣字淹源美容止善吐論",
+      "start_codepoint": 272,
+      "end_codepoint": 282
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "匠。",
+      "quote": "匠不湏来来則莫聼去",
+      "start_codepoint": 299,
+      "end_codepoint": 308
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "張緒語、孔廣末官。",
+      "quote": "孔廣使吾成輕薄祭酒仕至揚州中從事",
+      "start_codepoint": 317,
+      "end_codepoint": 333
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 29,
+      "reading": "匠。",
+      "quote": "匠不須來來則莫聽去",
+      "start_codepoint": 359,
+      "end_codepoint": 368
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 29,
+      "reading": "通志轉錄毎數云，南史每歎。",
+      "quote": "毎數云孔廣使吾成輕薄祭酒",
+      "start_codepoint": 374,
+      "end_codepoint": 386
+    },
+    {
+      "path": "source-evidence/nanshi047-yu-wanzhi/external/qi034-ws1514487.wikitext",
+      "revision": 1514487,
+      "sha256": "c9c958070fff227bd14143a4ac7275ae1b53565c6f1eb27f29283b021955213e",
+      "line": 70,
+      "reading": "同名、字，另記官州治中及卒。",
+      "quote": "孔廣，字淹源，亦美姿制。歷州治中，卒。",
+      "start_codepoint": 5,
+      "end_codepoint": 24
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

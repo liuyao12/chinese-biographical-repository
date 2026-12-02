@@ -1,0 +1,620 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "title": "《梁書》卷四十九文學",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650"
+    },
+    {
+      "path": "source-evidence/liangshu049-he/external/siku-ws762728.wikitext",
+      "title": "《梁書》卷四十九四庫本",
+      "revision": 762728,
+      "sha256": "f58d0c6ffb73b323545fa0b74b73cacbde7ac83b919c12952a30d5b89a302bd3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=762728"
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi003-fixed.wikitext",
+      "title": "《南齊書》卷三武帝紀",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2312008"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "title": "《隋書》卷三十三經籍志",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2436650"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 67,
+      "half": "左",
+      "received_line": 192,
+      "quote": "祖伯龍",
+      "reading": "本名、宣卿、平原高唐、九世孫及祖父居憂。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=67",
+      "crop_box": [
+        74,
+        217,
+        182,
+        941
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "06a7cc96a014df849ea81737f1f0e35b91413453eafdcd456615801bee73b6db",
+      "crop_sha256": "6e7dbb30ce01fe2a8e92d017f8e208c814d9c9424c864bcc9db2edcf03282b02",
+      "local_crop_filename": "pdf-67-liu-zhao-grandfather.jpg"
+    },
+    {
+      "pdf_page": 68,
+      "half": "右",
+      "received_line": 196,
+      "quote": "集注後漢一百三十卷，幼童傳一卷",
+      "reading": "父官、江淹、臨川王、伯父注晉紀及嘉靖一百八十卷、幼童傳一卷。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=68",
+      "crop_box": [
+        889,
+        220,
+        1163,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1069
+      ],
+      "raster_sha256": "7b0225b8bc1c4cc202f7f5fea61a02887615bd4be9a5fcd4bd13b15a84954547",
+      "crop_sha256": "d34ad253a4f4ef3f2b7bf9c39fe6a1ac3f1f551db7af3fb461e54c50603c8e55",
+      "local_crop_filename": "pdf-68-liu-zhao-offices-and-catalogue.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉昭",
+      "raw_spans": [
+        {
+          "first_line": 192,
+          "last_line": 192,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "劉昭字宣卿，平原高唐人，",
+          "closing": "唐人，晉太尉寔九世孫也。"
+        },
+        {
+          "first_line": 194,
+          "last_line": 194,
+          "start_codepoint": 0,
+          "end_codepoint": 44,
+          "opening": "昭幼清警，通老、莊義。及",
+          "closing": "中，累遷中軍臨川王記室。"
+        },
+        {
+          "first_line": 196,
+          "last_line": 196,
+          "start_codepoint": 21,
+          "end_codepoint": 189,
+          "opening": "至昭集後漢同異以注范曄後",
+          "closing": "</ref>，文集十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-liu-zhao-complete:p001",
+        "c-nanshi-072-liu-zhao-complete:p002",
+        "c-nanshi-072-liu-zhao-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉伯龍",
+      "raw_spans": [
+        {
+          "first_line": 192,
+          "last_line": 192,
+          "start_codepoint": 21,
+          "end_codepoint": 52,
+          "opening": "祖伯龍，居父憂以孝聞，宋",
+          "closing": "王並往吊慰，官至少府卿。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-liu-bolong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉彪",
+      "raw_spans": [
+        {
+          "first_line": 192,
+          "last_line": 192,
+          "start_codepoint": 52,
+          "end_codepoint": 64,
+          "opening": "父彪，齊征虜晉安王記室。",
+          "closing": "父彪，齊征虜晉安王記室。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-liu-biao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "劉肜",
+      "raw_spans": [
+        {
+          "first_line": 196,
+          "last_line": 196,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "初，昭伯父肜集眾家晉書注",
+          "closing": "晉書注干寶晉紀爲四十卷，"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-liu-rong-zhao-uncle-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "0yz_k25_rt5",
+      "reading": "臨川王蕭宏，梁書在此前補宣惠豫章王府。",
+      "received_line": 194,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p002",
+      "quote": "梁天監中，累遷中軍臨川王記室。",
+      "start_codepoint": 29,
+      "end_codepoint": 44
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:kinship1-12",
+      "kind": "kinship",
+      "person_id": "3dg_9pp_6w4",
+      "source_quote": "晉太尉寔九世孫也。",
+      "reading": "梁書作實，指平原劉寔。同敘九世孫，未具中間世系。",
+      "note": "梁書作實，指平原劉寔。同敘九世孫，未具中間世系。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-bolong-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "h6q_x9n_2m9",
+      "source_quote": "祖伯龍，居父憂以孝聞",
+      "reading": "祖劉伯龍。宋武帝遣往吊，兩傳同，伯龍父未出名。",
+      "note": "祖劉伯龍。宋武帝遣往吊，兩傳同，伯龍父未出名。",
+      "paragraph_id": "c-nanshi-072-liu-bolong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-biao-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "kfb_5wn_h50",
+      "source_quote": "父彪，齊征虜晉安王記室。",
+      "reading": "兩傳同。南齊武帝紀永明五年（487）征虜將軍晉安王子懋，同時期同王號同將軍號。劉彪受任無確歲日。",
+      "note": "兩傳同。南齊武帝紀永明五年（487）征虜將軍晉安王子懋，同時期同王號同將軍號。劉彪受任無確歲日。",
+      "paragraph_id": "c-nanshi-072-liu-biao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:kinship2-20",
+      "kind": "kinship",
+      "person_id": "d13_e54_8ba",
+      "source_quote": "外兄江淹早相稱賞。",
+      "reading": "兩傳同稱外兄。可知姻親代序，未出哪一親。",
+      "note": "兩傳同稱外兄。可知姻親代序，未出哪一親。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p002",
+      "start_codepoint": 20,
+      "end_codepoint": 29,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:chronology2-29",
+      "kind": "chronology",
+      "person_id": "0yz_k25_rt5",
+      "source_quote": "梁天監中，累遷中軍臨川王記室。",
+      "reading": "臨川王蕭宏，梁書在此前補宣惠豫章王府。",
+      "note": "臨川王蕭宏，梁書在此前補宣惠豫章王府。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p002",
+      "start_codepoint": 29,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-rong-zhao-uncle-complete:kinship1-2",
+      "kind": "kinship",
+      "person_id": "5mh_o8w_68y",
+      "source_quote": "昭伯父肜集眾家晉書注干寶晉紀爲四十卷",
+      "reading": "劉昭伯父劉肜為注者，干寶撰晉紀。梁書同四十卷。",
+      "note": "劉昭伯父劉肜為注者，干寶撰晉紀。梁書同四十卷。",
+      "paragraph_id": "c-nanshi-072-liu-rong-zhao-uncle-complete:p001",
+      "start_codepoint": 2,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:source_review3-7",
+      "kind": "source_review",
+      "person_id": "3dg_9pp_6w4",
+      "source_quote": "以注范曄後漢，世稱博悉。",
+      "reading": "范曄為所注書作者，劉昭為注者。",
+      "note": "范曄為所注書作者，劉昭為注者。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "start_codepoint": 7,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:source_review3-19",
+      "kind": "source_review",
+      "person_id": "3dg_9pp_6w4",
+      "source_quote": "卒於剡令。",
+      "reading": "梁書同卒官，兩傳無確年。",
+      "note": "梁書同卒官，兩傳無確年。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "start_codepoint": 19,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-zhao-complete:textual_variant3-24",
+      "kind": "textual_variant",
+      "person_id": "3dg_9pp_6w4",
+      "source_quote": "集注後漢一百三十卷，幼童傳一卷",
+      "reading": "嘉靖、四庫南史作一百八十及一卷，梁書作一百八十及十卷。通行南史按今本與王鳴盛說改一百三十，隋志另記後漢書一百二十五卷，幼童傳十卷。",
+      "note": "嘉靖、四庫南史作一百八十及一卷，梁書作一百八十及十卷。通行南史按今本與王鳴盛說改一百三十，隋志另記後漢書一百二十五卷，幼童傳十卷。",
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "start_codepoint": 24,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-yuan-jun/volume-reading.json",
+    "scope_decision": "劉昭 n192 至 n196，祖伯龍、父彪、伯父肜分附。書目依各見證保存卷數，兩子下分題。",
+    "inspected_sections": [
+      {
+        "first_line": 192,
+        "last_line": 192,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      },
+      {
+        "first_line": 192,
+        "last_line": 192,
+        "start_codepoint": 21,
+        "end_codepoint": 52
+      },
+      {
+        "first_line": 192,
+        "last_line": 192,
+        "start_codepoint": 52,
+        "end_codepoint": 64
+      },
+      {
+        "first_line": 194,
+        "last_line": 194,
+        "start_codepoint": 0,
+        "end_codepoint": 44
+      },
+      {
+        "first_line": 196,
+        "last_line": 196,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      },
+      {
+        "first_line": 196,
+        "last_line": 196,
+        "start_codepoint": 21,
+        "end_codepoint": 189
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "ohv_l50_sf5",
+      "relationship": "ancestor",
+      "source_term": "九世孫",
+      "received_line": 192,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p001",
+      "quote": "晉太尉寔九世孫",
+      "start_codepoint": 12,
+      "end_codepoint": 19
+    },
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "h6q_x9n_2m9",
+      "relationship": "grandfather",
+      "source_term": "祖",
+      "received_line": 192,
+      "paragraph_id": "c-nanshi-072-liu-bolong-complete:p001",
+      "quote": "祖伯龍",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "kfb_5wn_h50",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 192,
+      "paragraph_id": "c-nanshi-072-liu-biao-complete:p001",
+      "quote": "父彪",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    },
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "d13_e54_8ba",
+      "relationship": "older_maternal_relative",
+      "source_term": "外兄",
+      "received_line": 194,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p002",
+      "quote": "外兄江淹",
+      "start_codepoint": 20,
+      "end_codepoint": 24
+    },
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "5mh_o8w_68y",
+      "relationship": "paternal_elder_uncle",
+      "source_term": "伯父",
+      "received_line": 196,
+      "paragraph_id": "c-nanshi-072-liu-rong-zhao-uncle-complete:p001",
+      "quote": "昭伯父肜",
+      "start_codepoint": 2,
+      "end_codepoint": 6
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "5mh_o8w_68y",
+      "title": "晉紀注",
+      "received_line": 196,
+      "paragraph_id": "c-nanshi-072-liu-rong-zhao-uncle-complete:p001",
+      "quote": "注干寶晉紀爲四十卷",
+      "start_codepoint": 11,
+      "end_codepoint": 20
+    },
+    {
+      "person_id": "3dg_9pp_6w4",
+      "title": "集注後漢",
+      "received_line": 196,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "quote": "集注後漢一百三十卷",
+      "start_codepoint": 24,
+      "end_codepoint": 33
+    },
+    {
+      "person_id": "3dg_9pp_6w4",
+      "title": "幼童傳",
+      "received_line": 196,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "quote": "幼童傳一卷",
+      "start_codepoint": 34,
+      "end_codepoint": 39
+    },
+    {
+      "person_id": "3dg_9pp_6w4",
+      "title": "文集",
+      "received_line": 196,
+      "paragraph_id": "c-nanshi-072-liu-zhao-complete:p003",
+      "quote": "文集十卷",
+      "start_codepoint": 40,
+      "end_codepoint": 44
+    }
+  ],
+  "embedded_editorial_notes": [
+    {
+      "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+      "revision": 1749825,
+      "line": 196,
+      "start_codepoint": 60,
+      "end_codepoint": 183,
+      "sha256": "80be8918b92b8bc697d5baa87d578edc0ad16ff33fe6eec3740bbb82f0070843"
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p001",
+      "reading": "九世孫。",
+      "quote": "晉太尉實九世孫也",
+      "start_codepoint": 12,
+      "end_codepoint": 20
+    },
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p001",
+      "reading": "父官。",
+      "quote": "父彪，齊征虜晉安王記室",
+      "start_codepoint": 52,
+      "end_codepoint": 63
+    },
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p002",
+      "reading": "親稱。",
+      "quote": "外兄江淹早相稱賞",
+      "start_codepoint": 26,
+      "end_codepoint": 34
+    },
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p002",
+      "reading": "梁書數。",
+      "quote": "《集注後漢》一百八十卷，《幼童傳》十卷",
+      "start_codepoint": 140,
+      "end_codepoint": 159
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "寔、地、九世。",
+      "quote": "劉昭字宣卿平原髙唐人晉太尉寔九世孫也",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "祖伯龍。",
+      "quote": "祖伯龍居父憂以孝聞",
+      "start_codepoint": 20,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "父官。",
+      "quote": "父彪齊征虜晉安王記室",
+      "start_codepoint": 47,
+      "end_codepoint": 57
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "一百八十卷及一卷、十卷。",
+      "quote": "集注後漢一百八十卷㓜童傳一卷文集十卷",
+      "start_codepoint": 133,
+      "end_codepoint": 151
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 55,
+      "reading": "實，九世。",
+      "quote": "晉太尉實九世孫也",
+      "start_codepoint": 14,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 55,
+      "reading": "父官。",
+      "quote": "父彪，齊征虜晉安王記室",
+      "start_codepoint": 54,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 57,
+      "reading": "外兄。",
+      "quote": "外兄江淹早相稱賞",
+      "start_codepoint": 42,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 57,
+      "reading": "著述卷數。",
+      "quote": "《集注後漢》一百八十卷，《幼童傳》十卷",
+      "start_codepoint": 188,
+      "end_codepoint": 207
+    },
+    {
+      "path": "source-evidence/liangshu049-he/external/siku-ws762728.wikitext",
+      "revision": 762728,
+      "sha256": "f58d0c6ffb73b323545fa0b74b73cacbde7ac83b919c12952a30d5b89a302bd3",
+      "line": 19,
+      "reading": "同梁書卷數。",
+      "quote": "集注後漢一百八十巻㓜童{{SKchar|2652}}十卷",
+      "start_codepoint": 166,
+      "end_codepoint": 194
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi003-fixed.wikitext",
+      "revision": 2312008,
+      "sha256": "5b1fac37e3721143a6e72eb508ed9df94804678ec11ddd83e7568d637f02db8b",
+      "line": 112,
+      "reading": "永明五年該王爵、將軍號。",
+      "quote": "征虜將軍晉安王子懋為南兖州刺史",
+      "start_codepoint": 92,
+      "end_codepoint": 107
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "line": 68,
+      "reading": "另載一百二十五卷。",
+      "quote": "《後漢書》一百二十五卷范曄本，梁剡令劉昭注。",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "line": 1049,
+      "reading": "十卷。",
+      "quote": "《幼童傳》十卷劉昭撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      67,
+      68
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

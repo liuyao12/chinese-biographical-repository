@@ -1,0 +1,553 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang044-ws2376749.wikitext",
+      "title": "《梁書》卷四十四尋陽王大心",
+      "revision": 2376749,
+      "sha256": "297f209a385e25e5127b86b5529cee3cb92e603135eee46656ac12d53c801401",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2376749"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 74,
+      "half": "左",
+      "received_line": 292,
+      "quote": "紀少瑜字幼瑒",
+      "reading": "本傳起，上頁記字、里及本姓。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=74",
+      "crop_box": [
+        49,
+        211,
+        104,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "dce1c30301f0f68e145825d211291b5199b41403433e2617a93f02e8bb7c73bc",
+      "crop_sha256": "67035e87a86d3d02de109a543ab0cd9b011ea9a0a29862fca2bbd62a066bb998",
+      "local_crop_filename": "pdf-74-ji-shao-yu-origin.jpg"
+    },
+    {
+      "pdf_page": 75,
+      "half": "右",
+      "received_line": 294,
+      "quote": "博士東海鮑皦雅相欽悅",
+      "reading": "少瑜求學、鮑皦代講請託、任仕。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=75",
+      "crop_box": [
+        631,
+        217,
+        1151,
+        938
+      ],
+      "raster_size": [
+        1200,
+        1052
+      ],
+      "raster_sha256": "4fb0032eed5a7f8fd908e0b3e4520312689b6a6a7335b0fa4cec025a6dc89eff",
+      "crop_sha256": "1f58bcbcda26c3f6190fd0f182f686df83ad69684541e8292c18f95c64577aee",
+      "local_crop_filename": "pdf-75-ji-shao-yu-learning-and-offices.jpg"
+    },
+    {
+      "pdf_page": 75,
+      "half": "左",
+      "received_line": 296,
+      "quote": "後除武陵王記室參軍，卒",
+      "reading": "末職和卒。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=75",
+      "crop_box": [
+        532,
+        227,
+        590,
+        934
+      ],
+      "raster_size": [
+        1200,
+        1052
+      ],
+      "raster_sha256": "4fb0032eed5a7f8fd908e0b3e4520312689b6a6a7335b0fa4cec025a6dc89eff",
+      "crop_sha256": "a9a3e782c87f1e9c49d69307cf1fde624b74b4e300a83f511eb63371a5af8732",
+      "local_crop_filename": "pdf-75-ji-shao-yu-close.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "紀少瑜",
+      "raw_spans": [
+        {
+          "first_line": 292,
+          "last_line": 292,
+          "start_codepoint": 0,
+          "end_codepoint": 129,
+          "opening": "紀少瑜字幼瑒，丹陽秣陵人",
+          "closing": "其善者。」其文因此遒進。"
+        },
+        {
+          "first_line": 294,
+          "last_line": 294,
+          "start_codepoint": 0,
+          "end_codepoint": 14,
+          "opening": "年十九，始遊太學，備探六",
+          "closing": "九，始遊太學，備探六經，"
+        },
+        {
+          "first_line": 294,
+          "last_line": 294,
+          "start_codepoint": 36,
+          "end_codepoint": 135,
+          "opening": "少瑜既妙玄言，善談吐，辯",
+          "closing": "求學士，武帝以少瑜充行。"
+        },
+        {
+          "first_line": 296,
+          "last_line": 296,
+          "start_codepoint": 0,
+          "end_codepoint": 52,
+          "opening": "少瑜美容貌，工草書，吏部",
+          "closing": "後除武陵王記室參軍，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-ji-shao-yu-complete:p001",
+        "c-nanshi-072-ji-shao-yu-complete:p002",
+        "c-nanshi-072-ji-shao-yu-complete:p003",
+        "c-nanshi-072-ji-shao-yu-complete:p004"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "鮑皦",
+      "raw_spans": [
+        {
+          "first_line": 294,
+          "last_line": 294,
+          "start_codepoint": 14,
+          "end_codepoint": 36,
+          "opening": "博士東海鮑皦雅相欽悅。時",
+          "closing": "。時皦有疾，請少瑜代講。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-bao-jiao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "c40_hvt_bto",
+      "reading": "年齒十三，無絕對年。",
+      "received_line": 292,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "quote": "年十三，能屬文",
+      "start_codepoint": 45,
+      "end_codepoint": 52
+    },
+    {
+      "person_id": "c40_hvt_bto",
+      "reading": "年齒十九，無絕對年。",
+      "received_line": 294,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p002",
+      "quote": "年十九，始遊太學",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    },
+    {
+      "person_id": "rtd_v0b_nyn_E",
+      "reading": "蕭大心封當陽公，梁書繫其大同元年（535）出刺郢州、大同七年（541）被徵，非少瑜任職確年。",
+      "received_line": 294,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "quote": "當陽公爲郢州，以爲功曹參軍",
+      "start_codepoint": 41,
+      "end_codepoint": 54
+    },
+    {
+      "person_id": "c40_hvt_bto",
+      "reading": "梁大同七年（541），其後受使往邵陵王蕭綸處。",
+      "received_line": 294,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "quote": "大同七年，始引爲東宮學士",
+      "start_codepoint": 67,
+      "end_codepoint": 79
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "紀少瑜字幼瑒，丹陽秣陵人也",
+      "reading": "嘉靖、四庫及通行同字、郡縣。",
+      "note": "嘉靖、四庫及通行同字、郡縣。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "本姓呉，養于紀氏，因而命族",
+      "reading": "原姓呉，紀氏撫養後從姓。兩方父母姓名、養的具體關係付闕。",
+      "note": "原姓呉，紀氏撫養後從姓。兩方父母姓名、養的具體關係付闕。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review1-36",
+      "kind": "source_review",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "常慕王安期之爲人",
+      "reading": "《晉書》太原王承與南史梁王暕子王承字皆安期。此句無時地官爵，兩人待辨。",
+      "note": "《晉書》太原王承與南史梁王暕子王承字皆安期。此句無時地官爵，兩人待辨。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:chronology1-45",
+      "kind": "chronology",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "年十三，能屬文",
+      "reading": "年齒十三，無絕對年。",
+      "note": "年齒十三，無絕對年。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 45,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review1-53",
+      "kind": "source_review",
+      "person_id": "59d_72d_924_AAA",
+      "source_quote": "初爲京華樂，王僧孺見而賞之",
+      "reading": "京華樂依本文連讀；王僧孺品評的文作。",
+      "note": "京華樂依本文連讀；王僧孺品評的文作。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 53,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review1-83",
+      "kind": "source_review",
+      "person_id": "war_qdw_fs5",
+      "source_quote": "少瑜嘗夢陸倕以一束青鏤管筆授之",
+      "reading": "原文標夢，不作現實授受。",
+      "note": "原文標夢，不作現實授受。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "start_codepoint": 83,
+      "end_codepoint": 98,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "年十九，始遊太學",
+      "reading": "年齒十九，無絕對年。",
+      "note": "年齒十九，無絕對年。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-bao-jiao-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "mae_fzr_m2m",
+      "source_quote": "博士東海鮑皦雅相欽悅",
+      "reading": "東海太學博士，後因疾請紀少瑜代講。",
+      "note": "東海太學博士，後因疾請紀少瑜代講。",
+      "paragraph_id": "c-nanshi-072-bao-jiao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review3-16",
+      "kind": "source_review",
+      "person_id": "rtd_v0b_nyn",
+      "source_quote": "爲晉安國中尉，即梁簡文也",
+      "reading": "晉安王即後來的梁簡文帝蕭綱，中尉是紀少瑜所任。",
+      "note": "晉安王即後來的梁簡文帝蕭綱，中尉是紀少瑜所任。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "start_codepoint": 16,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review3-34",
+      "kind": "source_review",
+      "person_id": "rtd_v0b_nyn_A",
+      "source_quote": "後侍宣城王讀",
+      "reading": "宣城王為梁蕭大器。",
+      "note": "宣城王為梁蕭大器。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "start_codepoint": 34,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:chronology3-41",
+      "kind": "chronology",
+      "person_id": "rtd_v0b_nyn_E",
+      "source_quote": "當陽公爲郢州，以爲功曹參軍",
+      "reading": "蕭大心封當陽公，梁書繫其大同元年（535）出刺郢州、大同七年（541）被徵，非少瑜任職確年。",
+      "note": "蕭大心封當陽公，梁書繫其大同元年（535）出刺郢州、大同七年（541）被徵，非少瑜任職確年。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "start_codepoint": 41,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:chronology3-67",
+      "kind": "chronology",
+      "person_id": "c40_hvt_bto",
+      "source_quote": "大同七年，始引爲東宮學士",
+      "reading": "梁大同七年（541），其後受使往邵陵王蕭綸處。",
+      "note": "梁大同七年（541），其後受使往邵陵王蕭綸處。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p003",
+      "start_codepoint": 67,
+      "end_codepoint": 79,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-ji-shao-yu-complete:source_review4-40",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf_D",
+      "source_quote": "後除武陵王記室參軍，卒",
+      "reading": "武陵王為梁蕭紀，卒無明年。",
+      "note": "武陵王為梁蕭紀，卒無明年。",
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p004",
+      "start_codepoint": 40,
+      "end_codepoint": 51,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-yan-xie/volume-reading.json",
+    "scope_decision": "覆紀少瑜與鮑皦所附，紀氏養姓及鮑皦代講為不同事，夢中陸倕、王僧孺與到溉引語分繫。王安期兩位候選均具字號。",
+    "inspected_sections": [
+      {
+        "first_line": 292,
+        "last_line": 292,
+        "start_codepoint": 0,
+        "end_codepoint": 129
+      },
+      {
+        "first_line": 294,
+        "last_line": 294,
+        "start_codepoint": 0,
+        "end_codepoint": 14
+      },
+      {
+        "first_line": 294,
+        "last_line": 294,
+        "start_codepoint": 14,
+        "end_codepoint": 36
+      },
+      {
+        "first_line": 294,
+        "last_line": 294,
+        "start_codepoint": 36,
+        "end_codepoint": 135
+      },
+      {
+        "first_line": 296,
+        "last_line": 296,
+        "start_codepoint": 0,
+        "end_codepoint": 52
+      }
+    ]
+  },
+  "unresolved_identity_readings": [
+    {
+      "candidate_person_ids": [
+        "a8f_ec8_e74_AAA",
+        "7r6_k52_qji_ABAAAAEAABA"
+      ],
+      "reading": "異代同名同字。原傳只言慕其爲人，兩條分列，所指待考。",
+      "received_line": 292,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "quote": "王安期",
+      "start_codepoint": 38,
+      "end_codepoint": 41
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "59d_72d_924_AAA",
+      "received_line": 292,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "quote": "此子才藻新拔，方有高名。",
+      "start_codepoint": 70,
+      "end_codepoint": 82
+    },
+    {
+      "speaker_person_id": "war_qdw_fs5",
+      "kind": "dream_attribution",
+      "received_line": 292,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p001",
+      "quote": "我以此筆猶可用，卿自擇其善者。",
+      "start_codepoint": 102,
+      "end_codepoint": 117
+    },
+    {
+      "speaker_person_id": "6bo_qfq_pl9_ABB",
+      "received_line": 296,
+      "paragraph_id": "c-nanshi-072-ji-shao-yu-complete:p004",
+      "quote": "此人有大才而無貴仕。",
+      "start_codepoint": 20,
+      "end_codepoint": 30
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-jinshu-075-taiyuan-wang",
+      "chapter_path": "corpus/jinshu/075-taiyuan-wang.json",
+      "paragraph_id": "c-jinshu-075-taiyuan-wang:line018",
+      "reading": "晉王承字。",
+      "quote": "承字安期。",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "chapter_id": "c-nanshi-022-wangcheng-anqi",
+      "chapter_path": "corpus/nanshi/022-wangcheng-anqi.json",
+      "paragraph_id": "c-nanshi-022-wangcheng-anqi:p001",
+      "reading": "梁王承字。",
+      "quote": "承字安期，初為秘書郎",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 32,
+      "reading": "姓名、地、本姓。",
+      "quote": "紀少瑜字㓜瑒丹陽秣陵人也本姓呉飬於紀氏",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 32,
+      "reading": "王安期原稱。",
+      "quote": "常慕王安期之為人",
+      "start_codepoint": 31,
+      "end_codepoint": 39
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 32,
+      "reading": "鮑皦與代講。",
+      "quote": "博士東海鮑皦雅相欽悦時皦有疾請少瑜代講",
+      "start_codepoint": 114,
+      "end_codepoint": 133
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 32,
+      "reading": "大同七年。",
+      "quote": "{{YL|大同七年}}始引為東宫學士",
+      "start_codepoint": 203,
+      "end_codepoint": 221
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 32,
+      "reading": "四庫槀草，通行草書。",
+      "quote": "少瑜羙容貌工槀草",
+      "start_codepoint": 237,
+      "end_codepoint": 245
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang044-ws2376749.wikitext",
+      "revision": 2376749,
+      "sha256": "297f209a385e25e5127b86b5529cee3cb92e603135eee46656ac12d53c801401",
+      "line": 13,
+      "reading": "蕭大心封。",
+      "quote": "以皇孫封當陽公",
+      "start_codepoint": 33,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang044-ws2376749.wikitext",
+      "revision": 2376749,
+      "sha256": "297f209a385e25e5127b86b5529cee3cb92e603135eee46656ac12d53c801401",
+      "line": 13,
+      "reading": "大同元年。",
+      "quote": "{{YL|大同元年}}，出爲使持節",
+      "start_codepoint": 48,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang044-ws2376749.wikitext",
+      "revision": 2376749,
+      "sha256": "297f209a385e25e5127b86b5529cee3cb92e603135eee46656ac12d53c801401",
+      "line": 13,
+      "reading": "郢州。",
+      "quote": "輕車將軍、郢州刺史",
+      "start_codepoint": 80,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang044-ws2376749.wikitext",
+      "revision": 2376749,
+      "sha256": "297f209a385e25e5127b86b5529cee3cb92e603135eee46656ac12d53c801401",
+      "line": 13,
+      "reading": "大同七年徵入。",
+      "quote": "七年，征爲侍中、兼石頭戍軍事",
+      "start_codepoint": 150,
+      "end_codepoint": 164
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      74,
+      75
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

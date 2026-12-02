@@ -1,0 +1,619 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "title": "《南齊書》卷五十二文學",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371079"
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "title": "《宋書》卷九後廢帝紀",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2291130"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "左",
+      "received_line": 90,
+      "quote": "大明五年，敕助徐爰撰國史",
+      "reading": "蘭陵籍、丹陽孝廉、大明五年與徐爰。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        75,
+        214,
+        408,
+        930
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d576879e76ad44a4ecfb0679249348a7492a4cebf6cad187daa2619561fec428",
+      "crop_sha256": "115c7bad17c334a35350db2bd11465a7fbc81fccf5006f46944c732cd7062b45",
+      "local_crop_filename": "pdf-61-qiu-juyuan-origin-and-history.jpg"
+    },
+    {
+      "pdf_page": 62,
+      "half": "右",
+      "received_line": 94,
+      "quote": "甯飲建鄴水，不食武昌魚",
+      "reading": "書袁粲、寧飲建鄴水、吳興事及孔廣孔逭的轉語。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        828,
+        214,
+        1149,
+        927
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "7fa8b6493b83ec4e35c4db7d66dfe692031b0d0910973905a8e30c413b33c1ea",
+      "local_crop_filename": "pdf-62-qiu-juyuan-letter-and-jiangwai.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "丘巨源",
+      "raw_spans": [
+        {
+          "first_line": 90,
+          "last_line": 90,
+          "start_codepoint": 0,
+          "end_codepoint": 86,
+          "opening": "丘巨源，蘭陵蘭陵人也。少",
+          "closing": "景文鎮軍參軍。寧喪還家。"
+        },
+        {
+          "first_line": 92,
+          "last_line": 92,
+          "start_codepoint": 0,
+          "end_codepoint": 129,
+          "opening": "元徽初，桂陽王休范在尋陽",
+          "closing": "又望賞異，自此意常不滿。"
+        },
+        {
+          "first_line": 94,
+          "last_line": 94,
+          "start_codepoint": 0,
+          "end_codepoint": 114,
+          "opening": "後除武昌太守，拜竟，不樂",
+          "closing": "稽孔廣、孔逭皆才學知名。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-qiu-juyuan-complete:p001",
+        "c-nanshi-072-qiu-juyuan-complete:p002",
+        "c-nanshi-072-qiu-juyuan-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "efz_le3_dxz",
+      "reading": "宋孝武大明五年（461）。嘉靖、四庫同年，齊書通行轉錄作大明五人。",
+      "received_line": 90,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "quote": "大明五年，敕助徐爰撰國史。",
+      "start_codepoint": 26,
+      "end_codepoint": 39
+    },
+    {
+      "person_id": "efz_le3_dxz",
+      "reading": "此明帝為宋劉彧，465年即位。下段吳興之明帝為南齊蕭鸞。",
+      "received_line": 90,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "quote": "明帝即位，使參詔誥",
+      "start_codepoint": 52,
+      "end_codepoint": 61
+    },
+    {
+      "person_id": "fjv_3dz_w0m",
+      "reading": "宋書後廢帝紀元徽二年（474）五月載劉休範起兵。",
+      "received_line": 92,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+      "quote": "桂陽事起，使於中書省撰符檄",
+      "start_codepoint": 49,
+      "end_codepoint": 62
+    },
+    {
+      "person_id": "efz_le3_dxz",
+      "reading": "兩傳均繫向荊州發符於沈攸之事。",
+      "received_line": 92,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+      "quote": "沈攸之事，高帝又使爲尚書符荊州",
+      "start_codepoint": 99,
+      "end_codepoint": 114
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "丘巨源，蘭陵蘭陵人也。",
+      "reading": "齊書補宋初土斷先屬丹陽後屬蘭陵，與舉丹陽孝廉可相發明。與本卷丘靈鞠家世分錄。",
+      "note": "齊書補宋初土斷先屬丹陽後屬蘭陵，與舉丹陽孝廉可相發明。與本卷丘靈鞠家世分錄。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:chronology1-26",
+      "kind": "chronology",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "大明五年，敕助徐爰撰國史。",
+      "reading": "宋孝武大明五年（461）。嘉靖、四庫同年，齊書通行轉錄作大明五人。",
+      "note": "宋孝武大明五年（461）。嘉靖、四庫同年，齊書通行轉錄作大明五人。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "start_codepoint": 26,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:chronology1-52",
+      "kind": "chronology",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "明帝即位，使參詔誥",
+      "reading": "此明帝為宋劉彧，465年即位。下段吳興之明帝為南齊蕭鸞。",
+      "note": "此明帝為宋劉彧，465年即位。下段吳興之明帝為南齊蕭鸞。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:chronology2-49",
+      "kind": "chronology",
+      "person_id": "fjv_3dz_w0m",
+      "source_quote": "桂陽事起，使於中書省撰符檄",
+      "reading": "宋書後廢帝紀元徽二年（474）五月載劉休範起兵。",
+      "note": "宋書後廢帝紀元徽二年（474）五月載劉休範起兵。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+      "start_codepoint": 49,
+      "end_codepoint": 62,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:source_review2-84",
+      "kind": "source_review",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "與尚書令袁粲書自陳，竟不被申",
+      "reading": "齊書卷52載書全文，起 p021、迄 p027。書中稱三稔，未具寄日。",
+      "note": "齊書卷52載書全文，起 p021、迄 p027。書中稱三稔，未具寄日。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+      "start_codepoint": 84,
+      "end_codepoint": 98,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:chronology2-99",
+      "kind": "chronology",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "沈攸之事，高帝又使爲尚書符荊州",
+      "reading": "兩傳均繫向荊州發符於沈攸之事。",
+      "note": "兩傳均繫向荊州發符於沈攸之事。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+      "start_codepoint": 99,
+      "end_codepoint": 114,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:textual_variant3-31",
+      "kind": "textual_variant",
+      "person_id": "efz_le3_dxz",
+      "source_quote": "甯飲建鄴水，不食武昌魚",
+      "reading": "嘉靖、四庫建鄴，齊書通行作建業。",
+      "note": "嘉靖、四庫建鄴，齊書通行作建業。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "start_codepoint": 31,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:source_review3-63",
+      "kind": "source_review",
+      "person_id": "w4m_9tw_147",
+      "source_quote": "明帝爲呉興，巨源作秋胡詩，有譏刺語，以事見殺。",
+      "reading": "此明帝為南齊蕭鸞。齊書作高宗為吳興，未見確年。",
+      "note": "此明帝為南齊蕭鸞。齊書作高宗為吳興，未見確年。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "start_codepoint": 63,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-qiu-juyuan-complete:source_review3-86",
+      "kind": "source_review",
+      "person_id": "115_398_a05",
+      "source_quote": "時又有會稽孔廣、孔逭皆才學知名。",
+      "reading": "合敘兩人，後各有引段。此處既無確定親稱，也無二人與巨源交遊語。",
+      "note": "合敘兩人，後各有引段。此處既無確定親稱，也無二人與巨源交遊語。",
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "start_codepoint": 86,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-sun-bao/volume-reading.json",
+    "scope_decision": "覆丘巨源 n90、92、94。n94 末的孔廣與孔逭合稱留原段，供兩分題後續回引。",
+    "inspected_sections": [
+      {
+        "first_line": 90,
+        "last_line": 90,
+        "start_codepoint": 0,
+        "end_codepoint": 86
+      },
+      {
+        "first_line": 92,
+        "last_line": 92,
+        "start_codepoint": 0,
+        "end_codepoint": 129
+      },
+      {
+        "first_line": 94,
+        "last_line": 94,
+        "start_codepoint": 0,
+        "end_codepoint": 114
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "efz_le3_dxz",
+      "received_line": 94,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "quote": "甯飲建鄴水，不食武昌魚",
+      "start_codepoint": 31,
+      "end_codepoint": 42
+    },
+    {
+      "speaker_person_id": "efz_le3_dxz",
+      "received_line": 94,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "quote": "臣年已老，甯死於建鄴。",
+      "start_codepoint": 44,
+      "end_codepoint": 55
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "efz_le3_dxz",
+      "title": "國史",
+      "received_line": 90,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p001",
+      "quote": "助徐爰撰國史",
+      "start_codepoint": 32,
+      "end_codepoint": 38
+    },
+    {
+      "person_id": "efz_le3_dxz",
+      "title": "秋胡詩",
+      "received_line": 94,
+      "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p003",
+      "quote": "作秋胡詩",
+      "start_codepoint": 71,
+      "end_codepoint": 75
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p018",
+      "reading": "兩地敘次。",
+      "quote": "宋初土斷屬丹陽，後屬蘭陵。",
+      "start_codepoint": 13,
+      "end_codepoint": 26
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p020",
+      "reading": "書由此起。",
+      "quote": "乃與尚書令袁粲書曰",
+      "start_codepoint": 14,
+      "end_codepoint": 23
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p025",
+      "reading": "巨源書述吳邁遠案，補本卷吳邁遠分題的平行見證。",
+      "quote": "而吳邁遠族誅之",
+      "start_codepoint": 39,
+      "end_codepoint": 46
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p026",
+      "reading": "承上吳邁遠。",
+      "quote": "且邁遠置辭",
+      "start_codepoint": 2,
+      "end_codepoint": 7
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p029",
+      "reading": "此為齊武帝蕭賾。",
+      "quote": "世祖問之",
+      "start_codepoint": 50,
+      "end_codepoint": 54
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p030",
+      "reading": "此為齊明帝蕭鸞。",
+      "quote": "高宗爲吳興",
+      "start_codepoint": 35,
+      "end_codepoint": 40
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p021",
+      "start_codepoint": 0,
+      "end_codepoint": 122,
+      "range_sha256": "63c9e712df43864c36fb820fc45526aeac51bf950cf50c1e8acb8fb955666b33",
+      "opening": "　　民信理推心，闇於量事，庶謂丹誠感",
+      "closing": "東文，固非胥祝之倫伍，巫匠之流匹矣。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p022",
+      "start_codepoint": 0,
+      "end_codepoint": 87,
+      "range_sha256": "17307e7c2b62178b0af32c09d70bd6ccedc339ab894cf17846ea87c4643a064b",
+      "opening": "　　去昔奇兵，變起呼吸，雖凶渠卽勦，",
+      "closing": "而民不惑，人畏而民不畏，其一可論也。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p023",
+      "start_codepoint": 0,
+      "end_codepoint": 86,
+      "range_sha256": "aa1bb9b1d8a1e5dd67e1829b0f170f122ec4ae0a997ff077a6e8987b4e7f3a09",
+      "opening": "　　臨機新亭，獨能抽刃斬賊者，唯有張",
+      "closing": "禍，請問海內，此膽何如？其二可論也。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p024",
+      "start_codepoint": 0,
+      "end_codepoint": 107,
+      "range_sha256": "f044a4c5bfd03b126dd554f66ca41c9822f097ef6bcd1ebbeaaa7082661e806b",
+      "opening": "　　又爾時顛沛，普喚文士，黃門中書，",
+      "closing": "見委者，則民宜以才賜列，其三可論也。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p025",
+      "start_codepoint": 0,
+      "end_codepoint": 81,
+      "range_sha256": "7f27cb9ca1a5729874878473b33c90a5b95a0514c6a620f5028e22326e4e70e9",
+      "opening": "　　竊見桂陽賊賞不赦之條凡二十五人，",
+      "closing": "，則武人超越而文人埋沒，其四可論也。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p026",
+      "start_codepoint": 0,
+      "end_codepoint": 71,
+      "range_sha256": "d2aa4b886140bb8e7e4f078808bc06b238ae343c1db2cf5d75cb78761ef26a5c",
+      "opening": "　　且邁遠置辭，無乃侵慢，民作符檄，",
+      "closing": "市，嬰孩脯膾，伊可熟念，其五可論也。"
+    },
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p027",
+      "start_codepoint": 0,
+      "end_codepoint": 205,
+      "range_sha256": "89b31e73bd534dc5c2ac3c09ccc103006f0461db6de6aa94821246bd0b3400de",
+      "opening": "　　往年戎旅，萬有餘甲，十分之中，九",
+      "closing": "如此，瞻例如彼，旣非草木，何能弭聲？"
+    }
+  ],
+  "linked_documents": [
+    {
+      "title": "丘巨源與袁粲書",
+      "author_person_id": "efz_le3_dxz",
+      "addressee_person_id": "ez7_i28_72u",
+      "mention": {
+        "received_line": 92,
+        "paragraph_id": "c-nanshi-072-qiu-juyuan-complete:p002",
+        "quote": "與尚書令袁粲書自陳",
+        "start_codepoint": 84,
+        "end_codepoint": 93
+      },
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "paragraph_ids": [
+        "c-nanqishu-052-early-literature-complete:p021",
+        "c-nanqishu-052-early-literature-complete:p022",
+        "c-nanqishu-052-early-literature-complete:p023",
+        "c-nanqishu-052-early-literature-complete:p024",
+        "c-nanqishu-052-early-literature-complete:p025",
+        "c-nanqishu-052-early-literature-complete:p026",
+        "c-nanqishu-052-early-literature-complete:p027"
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "五年。",
+      "quote": "{{YL|大明五年}}敇助徐爰撰國史",
+      "start_codepoint": 24,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "建鄴。",
+      "quote": "寜飲建鄴水不食武昌魚",
+      "start_codepoint": 214,
+      "end_codepoint": 224
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "南齊明帝。",
+      "quote": "明帝為呉興巨源作秋胡詩",
+      "start_codepoint": 239,
+      "end_codepoint": 250
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "本卷接兩孔。",
+      "quote": "時又有㑹稽孔廣孔逭皆才學知名",
+      "start_codepoint": 258,
+      "end_codepoint": 272
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 49,
+      "reading": "此轉錄作五人。",
+      "quote": "大明五人，敕助徐爰撰國史",
+      "start_codepoint": 43,
+      "end_codepoint": 55
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 51,
+      "reading": "撰檄、除官。",
+      "quote": "使於中書省撰符檄，事平，除奉朝請。",
+      "start_codepoint": 55,
+      "end_codepoint": 72
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 53,
+      "reading": "書首引。",
+      "quote": "乃與尚書令袁粲書曰",
+      "start_codepoint": 14,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 63,
+      "reading": "書所記吳邁遠。",
+      "quote": "而吳邁遠族誅之",
+      "start_codepoint": 40,
+      "end_codepoint": 47
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 71,
+      "reading": "建業。",
+      "quote": "寧飲建業水，不食武昌魚",
+      "start_codepoint": 65,
+      "end_codepoint": 76
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 73,
+      "reading": "吳興、秋胡詩。",
+      "quote": "高宗爲吳興，巨源作《秋胡詩》",
+      "start_codepoint": 35,
+      "end_codepoint": 49
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 47,
+      "reading": "474。",
+      "quote": "==元徽二年==",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 56,
+      "reading": "原行繫五月。",
+      "quote": "太尉、江州刺史桂陽王休範舉兵反",
+      "start_codepoint": 80,
+      "end_codepoint": 95
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 56,
+      "reading": "書敘同事。",
+      "quote": "越騎校尉張敬兒斬休範",
+      "start_codepoint": 198,
+      "end_codepoint": 208
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      61,
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

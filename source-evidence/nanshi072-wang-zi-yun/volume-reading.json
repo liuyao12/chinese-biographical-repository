@@ -1,0 +1,370 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "title": "《隋書》卷三十五經籍志",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606663"
+    },
+    {
+      "path": "source-evidence/nanshi072-wang-zi-yun/external/quansanguo030-ws2526362.wikitext",
+      "title": "《全三國文》卷三十卞蘭",
+      "revision": 2526362,
+      "sha256": "afcf6fe317acc4d1469cfaaf5c1dd9e88bea853621359d4018caa41f3b9450c1",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2526362"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 73,
+      "half": "右",
+      "received_line": 270,
+      "quote": "昔郎惲博物，卞蘭巧辭",
+      "reading": "王子雲、費昶、詔引人、賜絹與自弔文。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=73",
+      "crop_box": [
+        738,
+        207,
+        1009,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "d8ba593af8b1b07a84b4fa4a97d049ffe8a80ed51f4736b348778701f219e5bb",
+      "crop_sha256": "6dd1839a92411dc260fa7a3b2916f9b10e65a8950e934f2939e7ac72ec3100d5",
+      "local_crop_filename": "pdf-73-wang-zi-yun-and-fei-chang.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "王子雲",
+      "raw_spans": [
+        {
+          "first_line": 270,
+          "last_line": 270,
+          "start_codepoint": 0,
+          "end_codepoint": 12,
+          "opening": "王子-{雲}-，太原人，",
+          "closing": "王子-{雲}-，太原人，"
+        },
+        {
+          "first_line": 270,
+          "last_line": 270,
+          "start_codepoint": 88,
+          "end_codepoint": 103,
+          "opening": "子-{雲}-嘗爲自吊文，",
+          "closing": "雲}-嘗爲自吊文，甚美。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-wang-zi-yun-complete:p001",
+        "c-nanshi-072-wang-zi-yun-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "費昶",
+      "raw_spans": [
+        {
+          "first_line": 270,
+          "last_line": 270,
+          "start_codepoint": 12,
+          "end_codepoint": 88,
+          "opening": "及江夏費昶，並爲閭-{里",
+          "closing": "實惟勸善。可賜絹十匹。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-fei-chang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-wang-zi-yun-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "pux_aea_9uo",
+      "source_quote": "王子雲，太原人",
+      "reading": "前何思澄傳名列天監十五年選撰遍略的五人，與此太原文士暫從同人。本卷沒有給出名字拆分或更早世系。",
+      "note": "前何思澄傳名列天監十五年選撰遍略的五人，與此太原文士暫從同人。本卷沒有給出名字拆分或更早世系。",
+      "paragraph_id": "c-nanshi-072-wang-zi-yun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wang-zi-yun-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "pux_aea_9uo",
+      "source_quote": "子雲嘗爲自吊文，甚美。",
+      "reading": "轉回王子雲作自吊文。嘉靖、四庫弔。",
+      "note": "轉回王子雲作自吊文。嘉靖、四庫弔。",
+      "paragraph_id": "c-nanshi-072-wang-zi-yun-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-1",
+      "kind": "source_review",
+      "person_id": "fux_3j8_931",
+      "source_quote": "江夏費昶，並爲閭里才子",
+      "reading": "江夏人，與王子雲並稱。隋志以梁新田令著錄費昶集。",
+      "note": "江夏人，與王子雲並稱。隋志以梁新田令著錄費昶集。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-13",
+      "kind": "source_review",
+      "person_id": "fux_3j8_931",
+      "source_quote": "昶善爲樂府，又作鼓吹曲",
+      "reading": "費昶為作者，兩類作品分錄。",
+      "note": "費昶為作者，兩類作品分錄。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-25",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "武帝重之，敕曰",
+      "reading": "梁武帝蕭衍，詔賞費昶才意。",
+      "note": "梁武帝蕭衍，詔賞費昶才意。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-45",
+      "kind": "source_review",
+      "person_id": "1cb_ufp_awq",
+      "source_quote": "郎惲博物",
+      "reading": "嘉靖、四庫與通行均同。詔引古人，未能確定時代及其他身份。",
+      "note": "嘉靖、四庫與通行均同。詔引古人，未能確定時代及其他身份。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 45,
+      "end_codepoint": 49,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-50",
+      "kind": "source_review",
+      "person_id": "xdq_unf_gf4",
+      "source_quote": "卞蘭巧辭",
+      "reading": "暫同曹魏能賦之卞蘭。《全三國文》收贊述太子賦，與此引典可考。",
+      "note": "暫同曹魏能賦之卞蘭。《全三國文》收贊述太子賦，與此引典可考。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 50,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-fei-chang-complete:source_review1-65",
+      "kind": "source_review",
+      "person_id": "fux_3j8_931",
+      "source_quote": "可賜絹十匹",
+      "reading": "記詔中賜絹十匹，無確年。",
+      "note": "記詔中賜絹十匹，無確年。",
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 65,
+      "end_codepoint": 70,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-he-zi-lang/volume-reading.json",
+    "scope_decision": "覆王子雲與所附費昶。首句並稱二才子，以下樂府與詔並繫費昶，末又歸王子雲。鄰文參修五人中見王子雲。",
+    "inspected_sections": [
+      {
+        "first_line": 270,
+        "last_line": 270,
+        "start_codepoint": 0,
+        "end_codepoint": 12
+      },
+      {
+        "first_line": 270,
+        "last_line": 270,
+        "start_codepoint": 12,
+        "end_codepoint": 88
+      },
+      {
+        "first_line": 270,
+        "last_line": 270,
+        "start_codepoint": 88,
+        "end_codepoint": 103
+      }
+    ]
+  },
+  "works_cited": [
+    {
+      "person_id": "pux_aea_9uo",
+      "title": "自吊文",
+      "received_line": 270,
+      "paragraph_id": "c-nanshi-072-wang-zi-yun-complete:p002",
+      "quote": "爲自吊文",
+      "start_codepoint": 3,
+      "end_codepoint": 7
+    },
+    {
+      "person_id": "fux_3j8_931",
+      "title": "樂府",
+      "received_line": 270,
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "quote": "善爲樂府",
+      "start_codepoint": 14,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "fux_3j8_931",
+      "title": "鼓吹曲",
+      "received_line": 270,
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "quote": "作鼓吹曲",
+      "start_codepoint": 20,
+      "end_codepoint": 24
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "fo7_f8v_rmf",
+      "recipient_person_id": "fux_3j8_931",
+      "received_line": 270,
+      "paragraph_id": "c-nanshi-072-fei-chang-complete:p001",
+      "start_codepoint": 34,
+      "end_codepoint": 71,
+      "opening": "才意新拔，有足嘉異。昔郎惲博物，卞蘭",
+      "closing": "辭。束帛之賜，實惟勸善。可賜絹十匹。",
+      "range_sha256": "ae6057ca103bc9cf8d9812c3662855bb1f3731d9893552f628517e29bdcc2f9e"
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-he-si-cheng-complete",
+      "chapter_path": "corpus/nanshi/072-he-si-cheng-complete.json",
+      "paragraph_id": "c-nanshi-072-he-si-cheng-complete:p003",
+      "reading": "何思澄傳列王子雲與修，紀年天監十五年（516）。",
+      "quote": "顧協、劉杳、王子雲、鍾嶼等五人以應選",
+      "start_codepoint": 28,
+      "end_codepoint": 46
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 29,
+      "reading": "兩人及里。",
+      "quote": "王子雲太原人及江夏費昶並為閭里才子",
+      "start_codepoint": 446,
+      "end_codepoint": 463
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 29,
+      "reading": "作品與分界。",
+      "quote": "昶善為樂府又作鼓吹曲",
+      "start_codepoint": 463,
+      "end_codepoint": 473
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 29,
+      "reading": "詔引人。",
+      "quote": "昔郎惲博物卞蘭巧辭",
+      "start_codepoint": 487,
+      "end_codepoint": 496
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 29,
+      "reading": "賜費昶、轉述王子雲。",
+      "quote": "可賜絹十匹子雲嘗為自弔文甚美",
+      "start_codepoint": 504,
+      "end_codepoint": 518
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "line": 743,
+      "reading": "官、文集卷數。",
+      "quote": "梁新田令《費昶集》三卷",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi072-wang-zi-yun/external/quansanguo030-ws2526362.wikitext",
+      "revision": 2526362,
+      "sha256": "afcf6fe317acc4d1469cfaaf5c1dd9e88bea853621359d4018caa41f3b9450c1",
+      "line": 205,
+      "reading": "作者。",
+      "quote": "==卞蘭==",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "path": "source-evidence/nanshi072-wang-zi-yun/external/quansanguo030-ws2526362.wikitext",
+      "revision": 2526362,
+      "sha256": "afcf6fe317acc4d1469cfaaf5c1dd9e88bea853621359d4018caa41f3b9450c1",
+      "line": 207,
+      "reading": "卞蘭族屬。",
+      "quote": "蘭，卞后弟秉子。",
+      "start_codepoint": 1,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi072-wang-zi-yun/external/quansanguo030-ws2526362.wikitext",
+      "revision": 2526362,
+      "sha256": "afcf6fe317acc4d1469cfaaf5c1dd9e88bea853621359d4018caa41f3b9450c1",
+      "line": 209,
+      "reading": "存文出處。",
+      "quote": "贊述太子賦",
+      "start_codepoint": 3,
+      "end_codepoint": 8
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      73
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

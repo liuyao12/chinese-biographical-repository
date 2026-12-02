@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "沈淵",
-    "淵"
+    "淵",
+    "沈深",
+    "深"
   ],
   "titles": [],
   "addresses": [],
@@ -90,6 +92,50 @@
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
       "work_title": "南齊書"
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "南史卷七十二·丘靈鞠",
+      "paragraph_id": "c-nanshi-072-qiu-lingju-complete:p005",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "靈鞠好飲酒，臧否人物，在沈深座，見王儉詩，深曰：「王令文章大進。」靈鞠曰：「何如我未進時。」此言達儉。靈鞠宋時文名甚盛，入齊頗減，蓬發弛縱無形儀，不事家業。王儉謂人曰：「丘公仕宦不進，才亦退矣。」位長沙王車騎長史，卒。著江左文章",
+      "paragraph_ids": [
+        "c-nanshi-072-qiu-lingju-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-072-qiu-lingju-complete:p005:m0012",
+        "c-nanshi-072-qiu-lingju-complete:p005:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-072-qiu-lingju-complete:p005:m0012": "c-nanshi-072-qiu-lingju-complete:p005",
+        "c-nanshi-072-qiu-lingju-complete:p005:m0021": "c-nanshi-072-qiu-lingju-complete:p005"
+      },
+      "mention_id": "c-nanshi-072-qiu-lingju-complete:p005:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-072-qiu-lingju-complete:p005:m0012",
+          "mention_ids": [
+            "c-nanshi-072-qiu-lingju-complete:p005:m0012"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-072-qiu-lingju-complete:p005:m0021",
+          "mention_ids": [
+            "c-nanshi-072-qiu-lingju-complete:p005:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "chapter_id": "c-nanshi-072-qiu-lingju-complete",
+      "source_id": "s-nanshi-072-qiu-lingju-complete-ws1749825",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -132,7 +178,7 @@
         "url": "https://zh.wikisource.org/w/index.php?oldid=1762878",
         "revision_id": 1762878,
         "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
+        "accessed_on": "2026-11-22",
         "review_status": "text_checked",
         "image_verified": false,
         "rights": "古代原文；數位轉錄依維基文庫授權。",
@@ -145,6 +191,33 @@
           "source-evidence/nanqi054-roll/recluses-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-072-qiu-lingju-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "source_id": "s-nanshi-072-qiu-lingju-complete-ws1749825",
+      "source": {
+        "title": "南史卷七十二·丘靈鞠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "revision_id": 1749825,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十二·丘靈鞠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "raw_file_sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi072-qiu-lingju/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -153,6 +226,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-072-qiu-lingju-complete:textual_variant5-11",
+      "kind": "textual_variant",
+      "person_id": "r80_ijz_5vy",
+      "source_quote": "在沈深座",
+      "reading": "通行南史及嘉靖深，四庫南史與齊書淵。先前所標齊書同一唱詩場景。",
+      "note": "通行南史及嘉靖深，四庫南史與齊書淵。先前所標齊書同一唱詩場景。",
+      "paragraph_id": "c-nanshi-072-qiu-lingju-complete:p005",
+      "start_codepoint": 11,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-072-qiu-lingju-complete",
+      "source_id": "s-nanshi-072-qiu-lingju-complete-ws1749825"
+    }
+  ],
   "person_ids": [
     "r80_ijz_5vy"
   ],
