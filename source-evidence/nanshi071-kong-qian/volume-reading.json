@@ -1,0 +1,370 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 39,
+      "half": "左",
+      "received_line": 79,
+      "quote": "講説並數十徧",
+      "reading": "孔僉、師何胤、十徧與博士三任。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=39",
+      "crop_box": [
+        213,
+        195,
+        455,
+        947
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "20df3febfb9e8b3ef336e91b79490d5ad2e0f282f003fb62b3a024615de20473",
+      "crop_sha256": "733cb5548be36dee01ea343ca307d91f64f858b302996de3768186f544aeab32",
+      "local_crop_filename": "pdf-39-qian-career-and-lectures.jpg"
+    },
+    {
+      "pdf_page": 39,
+      "half": "左",
+      "received_line": 81,
+      "quote": "僉兄子元素",
+      "reading": "墨黏處保影，清楚讀元素與其親稱。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=39",
+      "crop_box": [
+        142,
+        195,
+        275,
+        944
+      ],
+      "raster_size": [
+        1200,
+        1047
+      ],
+      "raster_sha256": "20df3febfb9e8b3ef336e91b79490d5ad2e0f282f003fb62b3a024615de20473",
+      "crop_sha256": "65174b1afb2e7fa93b99ca80b39913786ed9e1f9b9bbf27ad579c31a0f1d6f0b",
+      "local_crop_filename": "pdf-39-sons-and-nephew.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔僉",
+      "raw_spans": [
+        {
+          "first_line": 79,
+          "last_line": 79,
+          "start_codepoint": 0,
+          "end_codepoint": 83,
+          "opening": "孔僉，會稽山陰人，少師事",
+          "closing": "縣無績。太清亂，卒於家。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-kong-qian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孔淑玄",
+      "raw_spans": [
+        {
+          "first_line": 81,
+          "last_line": 81,
+          "start_codepoint": 0,
+          "end_codepoint": 16,
+          "opening": "子淑玄，頗涉文學，官至太",
+          "closing": "頗涉文學，官至太學博士。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-kong-shuxuan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孔元素",
+      "raw_spans": [
+        {
+          "first_line": 81,
+          "last_line": 81,
+          "start_codepoint": 16,
+          "end_codepoint": 33,
+          "opening": "僉兄子元素又善三禮，有盛",
+          "closing": "又善三禮，有盛名，早卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-kong-yuansu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "nmx_ecn_72m",
+      "reading": "南史、梁書同。太清（547至549）亂，傳未具確年。",
+      "received_line": 79,
+      "paragraph_id": "c-nanshi-071-kong-qian-complete:p001",
+      "quote": "太清亂，卒於家。",
+      "start_codepoint": 75,
+      "end_codepoint": 83
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-kong-qian-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "nmx_ecn_72m",
+      "source_quote": "孔僉，會稽山陰人，少師事何胤",
+      "reading": "兩傳同郡縣及師承。卷內崔靈恩一傳另稱助教孔僉好崔學。",
+      "note": "兩傳同郡縣及師承。卷內崔靈恩一傳另稱助教孔僉好崔學。",
+      "paragraph_id": "c-nanshi-071-kong-qian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-qian-complete:textual_variant1-30",
+      "kind": "textual_variant",
+      "person_id": "nmx_ecn_72m",
+      "source_quote": "講說並數十遍，生徒亦數百人。",
+      "reading": "通行南史、梁書作遍；四庫南史篇，嘉靖字形從彳作徧。",
+      "note": "通行南史、梁書作遍；四庫南史篇，嘉靖字形從彳作徧。",
+      "paragraph_id": "c-nanshi-071-kong-qian-complete:p001",
+      "start_codepoint": 30,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-qian-complete:source_review1-44",
+      "kind": "source_review",
+      "person_id": "nmx_ecn_72m",
+      "source_quote": "三為五經博士，後為海鹽、山陰二縣令",
+      "reading": "梁書另記國子助教和尚書祠部郎，二縣同。",
+      "note": "梁書另記國子助教和尚書祠部郎，二縣同。",
+      "paragraph_id": "c-nanshi-071-kong-qian-complete:p001",
+      "start_codepoint": 44,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-qian-complete:chronology1-75",
+      "kind": "chronology",
+      "person_id": "nmx_ecn_72m",
+      "source_quote": "太清亂，卒於家。",
+      "reading": "南史、梁書同。太清（547至549）亂，傳未具確年。",
+      "note": "南史、梁書同。太清（547至549）亂，傳未具確年。",
+      "paragraph_id": "c-nanshi-071-kong-qian-complete:p001",
+      "start_codepoint": 75,
+      "end_codepoint": 83,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-shuxuan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "zds_3ev_rfq",
+      "source_quote": "子淑玄，頗涉文學，官至太學博士。",
+      "reading": "孔僉子。四庫南史淑，梁書通行與四庫俶，官同。嘉靖此名墨黏，保影。",
+      "note": "孔僉子。四庫南史淑，梁書通行與四庫俶，官同。嘉靖此名墨黏，保影。",
+      "paragraph_id": "c-nanshi-071-kong-shuxuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-kong-yuansu-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "0ax_t2a_u1d",
+      "source_quote": "僉兄子元素又善三禮，有盛名，早卒。",
+      "reading": "元素是孔僉之兄的兒子，與淑玄為從父兄弟。其父只稱僉兄，未詳名。",
+      "note": "元素是孔僉之兄的兒子，與淑玄為從父兄弟。其父只稱僉兄，未詳名。",
+      "paragraph_id": "c-nanshi-071-kong-yuansu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-cui-lingen/volume-reading.json",
+    "scope_decision": "孔僉起 n79。n81 分子淑玄與兄子元素，兩人各有學業與官或卒，依原碼分界。兄未具名，其親等仍保。",
+    "inspected_sections": [
+      {
+        "first_line": 79,
+        "last_line": 79,
+        "start_codepoint": 0,
+        "end_codepoint": 83
+      },
+      {
+        "first_line": 81,
+        "last_line": 81,
+        "start_codepoint": 0,
+        "end_codepoint": 16
+      },
+      {
+        "first_line": 81,
+        "last_line": 81,
+        "start_codepoint": 16,
+        "end_codepoint": 33
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "zds_3ev_rfq",
+      "related_person_id": "nmx_ecn_72m",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 81,
+      "paragraph_id": "c-nanshi-071-kong-shuxuan-complete:p001",
+      "quote": "子淑玄",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "0ax_t2a_u1d",
+      "related_person_id": "nmx_ecn_72m",
+      "relationship": "paternal_uncle",
+      "source_term": "兄子",
+      "received_line": 81,
+      "paragraph_id": "c-nanshi-071-kong-yuansu-complete:p001",
+      "quote": "僉兄子元素",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 27,
+      "reading": "四庫篇。",
+      "quote": "講説並数十篇生徒亦数百人",
+      "start_codepoint": 39,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 27,
+      "reading": "太清亂卒。",
+      "quote": "太清亂卒於家",
+      "start_codepoint": 77,
+      "end_codepoint": 83
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 27,
+      "reading": "淑、太學。",
+      "quote": "子淑{{SKchar|2593}}頗渉文學官至太學博士",
+      "start_codepoint": 83,
+      "end_codepoint": 110
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 27,
+      "reading": "兄子。",
+      "quote": "僉兄子元素又善三禮有盛名早卒",
+      "start_codepoint": 110,
+      "end_codepoint": 124
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 104,
+      "reading": "前段崔氏與孔僉。",
+      "quote": "助教孔僉尤好其學",
+      "start_codepoint": 126,
+      "end_codepoint": 134
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 110,
+      "reading": "籍貫與師。",
+      "quote": "孔僉，會稽山陰人。少師事何胤",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 110,
+      "reading": "遍。",
+      "quote": "講說並數十遍，生徒亦數百人。",
+      "start_codepoint": 48,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 110,
+      "reading": "學官。",
+      "quote": "歷官國子助教，三爲《五經》博士，遷尚書祠部郎",
+      "start_codepoint": 62,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 112,
+      "reading": "俶玄。",
+      "quote": "子俶玄，頗涉文學，官至太學博士。",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 112,
+      "reading": "兄子。",
+      "quote": "僉兄子元素，又善《三禮》，有盛名，早卒。",
+      "start_codepoint": 18,
+      "end_codepoint": 38
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      39
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

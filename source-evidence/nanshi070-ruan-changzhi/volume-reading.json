@@ -1,0 +1,678 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "title": "《宋書》卷九十二 阮長之",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2195614"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 10,
+      "half": "左",
+      "received_line": 99,
+      "quote": "阮長之字景茂一字善業",
+      "reading": "嘉靖本兩字與祖父官。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=10",
+      "crop_box": [
+        320,
+        235,
+        533,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "292f3fb68c4e74adcd9cf67953fbf77353cefd5618b7cb40f1fc90a66a89537b",
+      "crop_sha256": "56555de99f350ea79cc688a581e262c6a7b3b1c75c678eb1278f3c764d5a7f8a",
+      "local_crop_filename": "pdf-10-ruan-family.jpg"
+    },
+    {
+      "pdf_page": 10,
+      "half": "左",
+      "received_line": 105,
+      "quote": "元嘉十一年除臨海太守",
+      "reading": "含王弘引薦及母亡等。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=10",
+      "crop_box": [
+        177,
+        235,
+        380,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "292f3fb68c4e74adcd9cf67953fbf77353cefd5618b7cb40f1fc90a66a89537b",
+      "crop_sha256": "3544b8476bb381b3d3905f4529992341304af627ef4ca29e5f5c833fdb2544cf",
+      "local_crop_filename": "pdf-10-ruan-offices.jpg"
+    },
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 107,
+      "quote": "一生不侮暗室",
+      "reading": "兩句話與師門接在同葉。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        883,
+        227,
+        1135,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1b80319b226eaa55b5e481014e340574286b7adcd720ab0a0c1513b2feb793a4",
+      "crop_sha256": "23a210898ccd8abd379e977572c1e242307fc224f5fde13feb569940449555a7",
+      "local_crop_filename": "pdf-11-ruan-speeches.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "阮長之",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 0,
+          "end_codepoint": 19,
+          "opening": "阮長之字景茂，一字善業，",
+          "closing": "一字善業，陳留尉氏人也。"
+        },
+        {
+          "first_line": 101,
+          "last_line": 101,
+          "start_codepoint": 0,
+          "end_codepoint": 38,
+          "opening": "長之年十五喪父，有孝性，",
+          "closing": "。閒居篤學，未嘗有惰容。"
+        },
+        {
+          "first_line": 103,
+          "last_line": 103,
+          "start_codepoint": 0,
+          "end_codepoint": 54,
+          "opening": "初爲諸府參軍，母老，求補",
+          "closing": "知重，引爲車騎從事中郎。"
+        },
+        {
+          "first_line": 105,
+          "last_line": 105,
+          "start_codepoint": 0,
+          "end_codepoint": 34,
+          "opening": "元嘉十一年，除臨海太守，",
+          "closing": "時，母亡，葬畢不勝憂卒。"
+        },
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 0,
+          "end_codepoint": 123,
+          "opening": "時郡田祿以芒種爲斷，此前",
+          "closing": "下以闇夜人不知，不受列。"
+        },
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 123,
+          "end_codepoint": 191,
+          "opening": "長之固遣送曰：「一生不侮",
+          "closing": "大用，豈直以清苦見惜。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-ruanshimen-parent:p002",
+        "c-nanshi-070-ruanshimen-parent:p003",
+        "c-nanshi-070-ruanshimen-parent:p004",
+        "c-nanshi-070-ruanshimen-parent:p005",
+        "c-nanshi-070-ruanshimen-parent:p006",
+        "c-nanshi-070-ruanshimen-parent:p001"
+      ],
+      "paragraph_slices": {
+        "c-nanshi-070-ruanshimen-parent:p001": [
+          {
+            "start": 0,
+            "end": 68
+          }
+        ]
+      }
+    },
+    {
+      "title": "阮裕",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 19,
+          "end_codepoint": 30,
+          "opening": "祖思曠，金紫光祿大夫。",
+          "closing": "祖思曠，金紫光祿大夫。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-ruanshimen-parent:p007"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "阮普",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 30,
+          "end_codepoint": 40,
+          "opening": "父普，驃騎諮議參軍。",
+          "closing": "父普，驃騎諮議參軍。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-ruanshimen-parent:p008"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "阮師門",
+      "raw_spans": [
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 191,
+          "end_codepoint": 199,
+          "opening": "子師門，原鄕令。",
+          "closing": "子師門，原鄕令。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-ruanshimen-parent:p001"
+      ],
+      "paragraph_slices": {
+        "c-nanshi-070-ruanshimen-parent:p001": [
+          {
+            "start": 68,
+            "end": 76
+          }
+        ]
+      }
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "qkt_yf2_rsg",
+      "reading": "十五原為年齡，未用以推定父卒年。",
+      "received_line": 101,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p003",
+      "quote": "長之年十五喪父",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "person_id": "qkt_yf2_rsg",
+      "reading": "元嘉十一年（434），宋書上一任元嘉九年授臨川內史而未就。",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "quote": "元嘉十一年，除臨海太守",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "person_id": "qkt_yf2_rsg",
+      "reading": "宋書卒繫元嘉十四年（437），年五十九。保留南史母亡後因憂而卒的敘次。",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "quote": "至郡少時，母亡，葬畢不勝憂卒。",
+      "start_codepoint": 19,
+      "end_codepoint": 34
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "阮長之字景茂，一字善業，陳留尉氏人也。",
+      "reading": "通行南史、四庫及嘉靖景茂、一字善業，宋書僅作茂景。",
+      "note": "通行南史、四庫及嘉靖景茂、一字善業，宋書僅作茂景。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:kinship2-0",
+      "kind": "kinship",
+      "person_id": "03n_n2r_8rt",
+      "source_quote": "祖思曠，金紫光祿大夫。",
+      "reading": "祖思曠是阮裕，晉書卷四十九字思曠，金紫光祿大夫亦合，且阮裕子普官同。",
+      "note": "祖思曠是阮裕，晉書卷四十九字思曠，金紫光祿大夫亦合，且阮裕子普官同。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p007",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:kinship3-0",
+      "kind": "kinship",
+      "person_id": "03n_n2r_8rt_C",
+      "source_quote": "父普，驃騎諮議參軍。",
+      "reading": "阮長之父。晉書稱阮裕第三子普，驃騎諮議參軍。",
+      "note": "阮長之父。晉書稱阮裕第三子普，驃騎諮議參軍。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p008",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology4-0",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "長之年十五喪父",
+      "reading": "十五原為年齡，未用以推定父卒年。",
+      "note": "十五原為年齡，未用以推定父卒年。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review5-7",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "母老，求補襄垣令，督郵無禮鞭之，去職。",
+      "reading": "宋書同段另列此前後任官。母無具名。",
+      "note": "宋書同段另列此前後任官。母無具名。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p004",
+      "start_codepoint": 7,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review5-33",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAA",
+      "source_quote": "時王弘爲江州，雅相知重，引爲車騎從事中郎。",
+      "reading": "作王弘在江州時延引，宋書同。",
+      "note": "作王弘在江州時延引，宋書同。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p004",
+      "start_codepoint": 33,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology6-0",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "元嘉十一年，除臨海太守",
+      "reading": "元嘉十一年（434），宋書上一任元嘉九年授臨川內史而未就。",
+      "note": "元嘉十一年（434），宋書上一任元嘉九年授臨川內史而未就。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology6-19",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "至郡少時，母亡，葬畢不勝憂卒。",
+      "reading": "宋書卒繫元嘉十四年（437），年五十九。保留南史母亡後因憂而卒的敘次。",
+      "note": "宋書卒繫元嘉十四年（437），年五十九。保留南史母亡後因憂而卒的敘次。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "start_codepoint": 19,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review7-39",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "長之去武昌郡，代人未至，以芒種前一日解印綬。",
+      "reading": "宋書校注引南史諸本定為前一日，同段補芒種後去官由前任得秩祿。",
+      "note": "宋書校注引南史諸本定為前一日，同段補芒種後去官由前任得秩祿。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p006",
+      "start_codepoint": 39,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review8-8",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "一生不侮暗室。",
+      "reading": "阮長之語，宋書用闇室。",
+      "note": "阮長之語，宋書用闇室。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review8-52",
+      "kind": "source_review",
+      "person_id": "3bh_k4m_fg4",
+      "source_quote": "景茂方堪大用，豈直以清苦見惜。",
+      "reading": "宋文帝惜其才之語，宋書本傳無此句。",
+      "note": "宋文帝惜其才之語，宋書本傳無此句。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "start_codepoint": 52,
+      "end_codepoint": 67,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:kinship8-68",
+      "kind": "kinship",
+      "person_id": "qkt_yf2_rsg_A",
+      "source_quote": "子師門，原鄕令。",
+      "reading": "阮長之子。宋書另成一行，同記原鄉令。",
+      "note": "阮長之子。宋書另成一行，同記原鄉令。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "start_codepoint": 68,
+      "end_codepoint": 76,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-tan-hezhi/volume-reading.json",
+    "headings": [
+      {
+        "line": 97,
+        "quote": "=阮長之="
+      }
+    ],
+    "scope_decision": "本傳第99–107行。祖裕（以字思曠）、父普、子師門各具官職，列附傳。第107行末依既有 c-nanshi-070-ruanshimen-parent:p001 原段設切片，兩段答語與師門均留原座標。第109行接王歆之奏議。",
+    "inspected_sections": [
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 0,
+        "end_codepoint": 19
+      },
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 19,
+        "end_codepoint": 30
+      },
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 30,
+        "end_codepoint": 40
+      },
+      {
+        "first_line": 101,
+        "last_line": 101,
+        "start_codepoint": 0,
+        "end_codepoint": 38
+      },
+      {
+        "first_line": 103,
+        "last_line": 103,
+        "start_codepoint": 0,
+        "end_codepoint": 54
+      },
+      {
+        "first_line": 105,
+        "last_line": 105,
+        "start_codepoint": 0,
+        "end_codepoint": 34
+      },
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 0,
+        "end_codepoint": 123
+      },
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 123,
+        "end_codepoint": 191
+      },
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 191,
+        "end_codepoint": 199
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "qkt_yf2_rsg",
+      "related_person_id": "03n_n2r_8rt",
+      "relationship": "grandfather",
+      "source_term": "祖",
+      "received_line": 99,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p007",
+      "quote": "祖思曠",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "qkt_yf2_rsg",
+      "related_person_id": "03n_n2r_8rt_C",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 99,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p008",
+      "quote": "父普",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    },
+    {
+      "subject_person_id": "qkt_yf2_rsg",
+      "related_person_id": "qkt_yf2_rsg_A",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "quote": "子師門",
+      "start_codepoint": 68,
+      "end_codepoint": 71
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "qkt_yf2_rsg",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "quote": "一生不侮暗室。",
+      "start_codepoint": 8,
+      "end_codepoint": 15
+    },
+    {
+      "speaker_person_id": "3bh_k4m_fg4",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "quote": "景茂方堪大用，豈直以清苦見惜。",
+      "start_codepoint": 52,
+      "end_codepoint": 67
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/jinshu/049-ruanyu.json",
+      "chapter_id": "c-jinshu-049-ruanyu",
+      "paragraph_id": "c-jinshu-049-ruanyu:p001",
+      "quote": "裕字思曠。",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "chapter_path": "corpus/jinshu/049-ruanyu.json",
+      "chapter_id": "c-jinshu-049-ruanyu",
+      "paragraph_id": "c-jinshu-049-ruanyu:p004",
+      "quote": "復以爲金紫光祿大夫",
+      "start_codepoint": 21,
+      "end_codepoint": 30
+    },
+    {
+      "chapter_path": "corpus/jinshu/049-ruanyu-family.json",
+      "chapter_id": "c-jinshu-049-ruanyu-family",
+      "paragraph_id": "c-jinshu-049-ruanyu-family:p003",
+      "quote": "普，驃騎諮議參軍。",
+      "start_codepoint": 12,
+      "end_codepoint": 21
+    },
+    {
+      "chapter_path": "corpus/songshu/092-ruanchangzhi.json",
+      "chapter_id": "c-songshu-092-ruanchangzhi",
+      "paragraph_id": "c-songshu-092-ruanchangzhi:p001",
+      "quote": "阮長之字茂景，陳留尉氏人也。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "chapter_path": "corpus/songshu/092-ruanchangzhi.json",
+      "chapter_id": "c-songshu-092-ruanchangzhi",
+      "paragraph_id": "c-songshu-092-ruanchangzhi:p002",
+      "quote": "十四年，卒，時年五十九。",
+      "start_codepoint": 222,
+      "end_codepoint": 234
+    },
+    {
+      "chapter_path": "corpus/songshu/092-ruanchangzhi.json",
+      "chapter_id": "c-songshu-092-ruanchangzhi",
+      "paragraph_id": "c-songshu-092-ruanchangzhi:p003",
+      "quote": "一生不侮闇室。",
+      "start_codepoint": 155,
+      "end_codepoint": 162
+    },
+    {
+      "chapter_path": "corpus/songshu/092-ruanshimen.json",
+      "chapter_id": "c-songshu-092-ruanshimen",
+      "paragraph_id": "c-songshu-092-ruanshimen:p001",
+      "quote": "子師門，原鄉令。",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "兩字、祖父及官。",
+      "quote": "阮長之字景茂一字善業陳留尉氏人也祖思曠金紫光祿大夫父普驃騎諮議參軍",
+      "start_codepoint": 2,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "承元嘉十一年，傳文省卒年。",
+      "quote": "除臨海太守在官常擁敗絮至郡少時母亡葬畢不勝憂卒",
+      "start_codepoint": 137,
+      "end_codepoint": 160
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "文帝語後補子師門。",
+      "quote": "景茂方堪大用豈直以清苦見惜子師門原鄉令",
+      "start_codepoint": 306,
+      "end_codepoint": 325
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 47,
+      "reading": "字作茂景。",
+      "quote": "阮長之字茂景，陳留尉氏人也。祖思曠，金紫光祿大夫。父普，驃騎諮議參軍。",
+      "start_codepoint": 0,
+      "end_codepoint": 35
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 49,
+      "reading": "九年（432）未赴臨川。",
+      "quote": "元嘉九年，遷臨川內史，以南土卑濕，母年老，非所宜，辭不就。",
+      "start_codepoint": 167,
+      "end_codepoint": 196
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 49,
+      "reading": "十一年（434）復除，十四年（437）卒。",
+      "quote": "十一年，復除臨海太守。至郡少時而母亡，葬畢，不勝憂，十四年，卒，時年五十九。",
+      "start_codepoint": 196,
+      "end_codepoint": 234
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 51,
+      "reading": "宋書補芒種後，南史較略。",
+      "quote": "此後去官者，則一年秩祿皆入前人。",
+      "start_codepoint": 126,
+      "end_codepoint": 142
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 51,
+      "reading": "闇室對暗室。",
+      "quote": "一生不侮闇室。",
+      "start_codepoint": 420,
+      "end_codepoint": 427
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 53,
+      "reading": "與南史原鄕互核。",
+      "quote": "子師門，原鄉令。",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      10,
+      11
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

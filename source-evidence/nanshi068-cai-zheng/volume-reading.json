@@ -1,0 +1,703 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "title": "《南史》卷六十八四庫本",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613834"
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "title": "《陳書》卷二十九 蔡徵",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511159"
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen006-ws2312453.wikitext",
+      "title": "《陳書》卷六 後主紀",
+      "revision": 2312453,
+      "sha256": "d50f690e0b512e3ef82570e6c46181f467ec324bbbef7262521160a997ef0261",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2312453"
+    },
+    {
+      "path": "source-evidence/nanshi065-chen-huiji/external/tongjian177-ws1960991.wikitext",
+      "title": "《資治通鑑》卷一七七",
+      "revision": 1960991,
+      "sha256": "439262b1142053d14279201a7b6231454f49aa246c51bda007a706e412765a1c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1960991"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 91,
+      "half": "右",
+      "received_line": 43,
+      "quote": "征本名覽，景曆以其有王祥之性",
+      "reading": "六歲褚翔、七歲母憂、繼母及本名覽。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        614,
+        244,
+        937,
+        964
+      ],
+      "raster_size": [
+        1200,
+        1078
+      ],
+      "raster_sha256": "2a72bd329f414749fb4c2cf8ccb74c862ab15a5acee01f9797a624c6205143be",
+      "crop_sha256": "b39f19dfa39adee72f33f6b785ecede102a6b4bf75fe0345b3a60728e7d48514",
+      "local_crop_filename": "pdf-91-cai-zhengs-childhood-and-renaming.jpg"
+    },
+    {
+      "pdf_page": 91,
+      "half": "左",
+      "received_line": 47,
+      "quote": "禎明三年，隋軍濟江",
+      "reading": "前敘臺獄及東宮官，印本年作二。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        48,
+        236,
+        586,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1078
+      ],
+      "raster_sha256": "2a72bd329f414749fb4c2cf8ccb74c862ab15a5acee01f9797a624c6205143be",
+      "crop_sha256": "1ee8103f17d4d880caf33cbddd9e2be0479b88acde4c834046e78a3737fb8a7a",
+      "local_crop_filename": "pdf-91-cai-zhengs-offices-and-chen-fall.jpg"
+    },
+    {
+      "pdf_page": 92,
+      "half": "右",
+      "received_line": 51,
+      "quote": "子翼，位司徒屬。入隋，為東宮學士",
+      "reading": "父歷隋戶部、給事郎，子翼司徒屬及東宮學士。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=92",
+      "crop_box": [
+        670,
+        223,
+        831,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1069
+      ],
+      "raster_sha256": "42d2ca1b0987022140ba823821fa751e6a610f42db4dd2de2b22cdd842083613",
+      "crop_sha256": "a39e5abda800d5dafab97ce413541bee871ea58bdac5a8aca861f01680a45b8e",
+      "local_crop_filename": "pdf-92-cai-zhengs-sui-appointments-and-cai-yi.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蔡征",
+      "raw_spans": [
+        {
+          "first_line": 43,
+          "last_line": 43,
+          "start_codepoint": 0,
+          "end_codepoint": 93,
+          "opening": "征字希祥，幼聰敏，精識強",
+          "closing": "其有王祥之性，更名字焉。"
+        },
+        {
+          "first_line": 45,
+          "last_line": 45,
+          "start_codepoint": 0,
+          "end_codepoint": 239,
+          "opening": "陳武帝為南徐州，召補迎主",
+          "closing": "將誅之，左右致諫，獲免。"
+        },
+        {
+          "first_line": 47,
+          "last_line": 47,
+          "start_codepoint": 0,
+          "end_codepoint": 90,
+          "opening": "禎明三年，隋軍濟江，後主",
+          "closing": "戰事。陳亡，隨例入長安。"
+        },
+        {
+          "first_line": 49,
+          "last_line": 49,
+          "start_codepoint": 0,
+          "end_codepoint": 147,
+          "opening": "征美容儀，有口辯，多所詳",
+          "closing": "」征不修廉隅，皆此類也。"
+        },
+        {
+          "first_line": 51,
+          "last_line": 51,
+          "start_codepoint": 0,
+          "end_codepoint": 48,
+          "opening": "隋文帝聞其敏贍，召見顧問",
+          "closing": "部儀曹郎，轉給事郎，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-068-cai-zheng-complete:p001",
+        "c-nanshi-068-cai-zheng-complete:p002",
+        "c-nanshi-068-cai-zheng-complete:p003",
+        "c-nanshi-068-cai-zheng-complete:p004",
+        "c-nanshi-068-cai-zheng-complete:p005"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "蔡翼",
+      "raw_spans": [
+        {
+          "first_line": 51,
+          "last_line": 51,
+          "start_codepoint": 48,
+          "end_codepoint": 65,
+          "opening": "子翼，位司徒屬。入隋，為",
+          "closing": "徒屬。入隋，為東宮學士。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-068-cai-yi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "jyx_72x_8t2_AAA",
+      "reading": "歲數六。陳書衍字仲舉之疑與梁書世舉校。",
+      "received_line": 43,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "quote": "年六歲，詣梁吏部尚書河南褚翔",
+      "start_codepoint": 14,
+      "end_codepoint": 28
+    },
+    {
+      "person_id": "8lp_83k_z2j",
+      "reading": "陳書同。原母無名，隨後另見繼母。",
+      "received_line": 43,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "quote": "七歲丁母憂，居喪如成人禮",
+      "start_codepoint": 34,
+      "end_codepoint": 46
+    },
+    {
+      "person_id": "8lp_83k_z2j",
+      "reading": "陳書置梁承聖初、陳霸先鎮南徐。",
+      "received_line": 45,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p002",
+      "quote": "召補迎主簿，尋授太學博士",
+      "start_codepoint": 8,
+      "end_codepoint": 20
+    },
+    {
+      "person_id": "8lp_83k_z2j",
+      "reading": "本傳承父爵；陳書補父憂及服闋。",
+      "received_line": 45,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p002",
+      "quote": "兼東宮領直，襲封新豐侯",
+      "start_codepoint": 33,
+      "end_codepoint": 44
+    },
+    {
+      "person_id": "8lp_83k_z2j",
+      "reading": "589。嘉靖、四庫南史禎明二年，通行南史、陳書三年；後主紀與通鑑均589正月。",
+      "received_line": 47,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p003",
+      "quote": "禎明三年，隋軍濟江，後主以征有幹用，令權知中領軍事",
+      "start_codepoint": 0,
+      "end_codepoint": 25
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "征字希祥，幼聰敏，精識強記",
+      "reading": "南史作征，嘉靖、四庫及陳書作徵；字希祥。",
+      "note": "南史作征，嘉靖、四庫及陳書作徵；字希祥。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:chronology1-14",
+      "kind": "chronology",
+      "person_id": "jyx_72x_8t2_AAA",
+      "source_quote": "年六歲，詣梁吏部尚書河南褚翔",
+      "reading": "歲數六。陳書衍字仲舉之疑與梁書世舉校。",
+      "note": "歲數六。陳書衍字仲舉之疑與梁書世舉校。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:chronology1-34",
+      "kind": "chronology",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "七歲丁母憂，居喪如成人禮",
+      "reading": "陳書同。原母無名，隨後另見繼母。",
+      "note": "陳書同。原母無名，隨後另見繼母。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "start_codepoint": 34,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:kinship1-47",
+      "kind": "kinship",
+      "person_id": "i1f_wxa_rmi",
+      "source_quote": "繼母劉氏，性悍忌，視之不以道",
+      "reading": "父本傳載妻兄、妻弟，缺明文可繫劉氏。原記事為蔡征供侍。",
+      "note": "父本傳載妻兄、妻弟，缺明文可繫劉氏。原記事為蔡征供侍。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:source_review1-73",
+      "kind": "source_review",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "征本名覽，景曆以其有王祥之性，更名字焉",
+      "reading": "名覽改徵，王祥是所比孝行人物。陳書明更名徵字希祥。",
+      "note": "名覽改徵，王祥是所比孝行人物。陳書明更名徵字希祥。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "start_codepoint": 73,
+      "end_codepoint": 92,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:chronology2-8",
+      "kind": "chronology",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "召補迎主簿，尋授太學博士",
+      "reading": "陳書置梁承聖初、陳霸先鎮南徐。",
+      "note": "陳書置梁承聖初、陳霸先鎮南徐。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p002",
+      "start_codepoint": 8,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:chronology2-33",
+      "kind": "chronology",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "兼東宮領直，襲封新豐侯",
+      "reading": "本傳承父爵；陳書補父憂及服闋。",
+      "note": "本傳承父爵；陳書補父憂及服闋。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p002",
+      "start_codepoint": 33,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:textual_variant2-65",
+      "kind": "textual_variant",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "尋授左戶尚書，與僕射江總知撰五禮事",
+      "reading": "南史左戶，陳書左民；陳書至德二年（584）前置廷尉卿。",
+      "note": "南史左戶，陳書左民；陳書至德二年（584）前置廷尉卿。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p002",
+      "start_codepoint": 65,
+      "end_codepoint": 82,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "禎明三年，隋軍濟江，後主以征有幹用，令權知中領軍事",
+      "reading": "589。嘉靖、四庫南史禎明二年，通行南史、陳書三年；後主紀與通鑑均589正月。",
+      "note": "589。嘉靖、四庫南史禎明二年，通行南史、陳書三年；後主紀與通鑑均589正月。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:textual_variant3-63",
+      "kind": "textual_variant",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "敕征守宮城西北大營，尋令督眾軍戰事",
+      "reading": "南史與陳書同。通鑑又記守朱雀航及賀若弼欲令作降箋，並留不同時敘。",
+      "note": "南史與陳書同。通鑑又記守朱雀航及賀若弼欲令作降箋，並留不同時敘。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p003",
+      "start_codepoint": 63,
+      "end_codepoint": 80,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:source_review4-90",
+      "kind": "source_review",
+      "person_id": "icd_mkz_d9n_A",
+      "source_quote": "鼓吹軍樂，有功乃授，蔡征不自量揆，紊我朝章",
+      "reading": "後主論蔡征借鼓吹之語，兩書具全文。",
+      "note": "後主論蔡征借鼓吹之語，兩書具全文。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p004",
+      "start_codepoint": 90,
+      "end_codepoint": 111,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-zheng-complete:textual_variant5-32",
+      "kind": "textual_variant",
+      "person_id": "8lp_83k_z2j",
+      "source_quote": "曆尚書戶部儀曹郎，轉給事郎，卒",
+      "reading": "南史戶，陳書民部。陳書依南史補郎，記卒年六十七，未書卒年干支。",
+      "note": "南史戶，陳書民部。陳書依南史補郎，記卒年六十七，未書卒年干支。",
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p005",
+      "start_codepoint": 32,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-068-cai-yi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "qel_xrs_1dh",
+      "source_quote": "子翼，位司徒屬。入隋，為東宮學士",
+      "reading": "蔡翼為子，陳書另有治尚書、德教學士。",
+      "note": "蔡翼為子，陳書另有治尚書、德教學士。",
+      "paragraph_id": "c-nanshi-068-cai-yi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2118478,
+    "raw_path": "source-evidence/chenshu023-shenwanglu/nan068-ws2118478.wikitext",
+    "sha256": "eee12be51650a1931449dd8eece82b3e0bb1d69c93cbc2edc764bbce6e22b540",
+    "previous_review": "source-evidence/nanshi068-cai-jingli/volume-reading.json",
+    "headings": [],
+    "scope_decision": "蔡征為蔡景曆子，n43–51具獨立行履，四庫目錄列子徵。《陳書》卷二十九立傳。蔡翼獨附子與官履於n51末。繼母劉氏關係明記，妻弟、妻兄或出於哪段婚姻無原文可定。",
+    "inspected_sections": [
+      {
+        "first_line": 43,
+        "last_line": 43,
+        "start_codepoint": 0,
+        "end_codepoint": 93
+      },
+      {
+        "first_line": 45,
+        "last_line": 45,
+        "start_codepoint": 0,
+        "end_codepoint": 239
+      },
+      {
+        "first_line": 47,
+        "last_line": 47,
+        "start_codepoint": 0,
+        "end_codepoint": 90
+      },
+      {
+        "first_line": 49,
+        "last_line": 49,
+        "start_codepoint": 0,
+        "end_codepoint": 147
+      },
+      {
+        "first_line": 51,
+        "last_line": 51,
+        "start_codepoint": 0,
+        "end_codepoint": 48
+      },
+      {
+        "first_line": 51,
+        "last_line": 51,
+        "start_codepoint": 48,
+        "end_codepoint": 65
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "8lp_83k_z2j",
+      "related_person_id": "i1f_wxa_rmi",
+      "relationship": "stepmother",
+      "source_term": "繼母",
+      "received_line": 43,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p001",
+      "quote": "繼母劉氏",
+      "start_codepoint": 47,
+      "end_codepoint": 51
+    },
+    {
+      "subject_person_id": "8lp_83k_z2j",
+      "related_person_id": "qel_xrs_1dh",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-068-cai-yi-complete:p001",
+      "quote": "子翼",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "icd_mkz_d9n_A",
+      "received_line": 47,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p003",
+      "quote": "事寧有以相報",
+      "start_codepoint": 46,
+      "end_codepoint": 52
+    },
+    {
+      "speaker_person_id": "icd_mkz_d9n_A",
+      "received_line": 49,
+      "paragraph_id": "c-nanshi-068-cai-zheng-complete:p004",
+      "quote": "鼓吹軍樂，有功乃授，蔡征不自量揆，紊我朝章。然其父景曆既有締構之功，宜且如啟，拜訖即追還。",
+      "start_codepoint": 90,
+      "end_codepoint": 135
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 10,
+      "reading": "四庫目錄附子。",
+      "quote": "蔡景歴子徵",
+      "start_codepoint": 8,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 15,
+      "reading": "覽改徵。",
+      "quote": "徵本名覧景歴以其有王祥之性更名字焉",
+      "start_codepoint": 979,
+      "end_codepoint": 996
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 15,
+      "reading": "二年。",
+      "quote": "{{YL|禎明二年}}隋軍濟江",
+      "start_codepoint": 1197,
+      "end_codepoint": 1212
+    },
+    {
+      "path": "source-evidence/nanshi068-zhao-zhili/external/nanshi068-siku-ws613834.wikitext",
+      "revision": 613834,
+      "sha256": "87ce816cb8fb264bc6d4d6cca45daa3b7c1138a6e16b7b84ea510aa130b76870",
+      "line": 15,
+      "reading": "戶部、蔡翼官。",
+      "quote": "歴尚書戸部儀曹郎轉給事郎卒子翼位司徒屬入隋為東宫學士",
+      "start_codepoint": 1425,
+      "end_codepoint": 1451
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 54,
+      "reading": "名、字及父。",
+      "quote": "蔡徵字希祥，侍中、中撫軍將軍景歷子也",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 54,
+      "reading": "六歲。",
+      "quote": "年六歲，詣梁吏部尚書河南褚翔",
+      "start_codepoint": 30,
+      "end_codepoint": 44
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 54,
+      "reading": "七歲與繼母。",
+      "quote": "七歲，丁母憂，居喪如成人禮。繼母劉氏",
+      "start_codepoint": 58,
+      "end_codepoint": 76
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 54,
+      "reading": "覽改徵。",
+      "quote": "徵本名覽，景歷以為有王祥之性，更名徵，字希祥",
+      "start_codepoint": 97,
+      "end_codepoint": 119
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 56,
+      "reading": "初官年。",
+      "quote": "梁承聖初，高祖為南徐州刺史，召補迎主簿，尋授太學博士",
+      "start_codepoint": 2,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 56,
+      "reading": "父憂、襲爵。",
+      "quote": "丁父憂去職，服闋，襲封新豐縣侯",
+      "start_codepoint": 113,
+      "end_codepoint": 128
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 58,
+      "reading": "584廷尉。",
+      "quote": "{{YL|至德二年}}，遷廷尉卿，尋為吏部郎",
+      "start_codepoint": 2,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 58,
+      "reading": "左民。",
+      "quote": "左民尚書，與僕射江總知撰五禮事",
+      "start_codepoint": 43,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 60,
+      "reading": "三年。",
+      "quote": "{{YL|禎明三年}}，隋軍濟江，後主以徵有幹用，權知中領軍",
+      "start_codepoint": 2,
+      "end_codepoint": 32
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 60,
+      "reading": "西北大營。",
+      "quote": "敕徵守宮城西北大營，尋令督眾軍戰事",
+      "start_codepoint": 69,
+      "end_codepoint": 86
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 62,
+      "reading": "借鼓吹諭。",
+      "quote": "鼓吹軍樂，有功乃授，蔡徵不自量揆，紊我朝章",
+      "start_codepoint": 91,
+      "end_codepoint": 112
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 62,
+      "reading": "民部、給事郎校、卒歲。",
+      "quote": "歷尚書民部儀曹郎，轉給事〔郎〕，〔五〕卒，時年六十七",
+      "start_codepoint": 181,
+      "end_codepoint": 207
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 62,
+      "reading": "子治尚書及仕履。",
+      "quote": "子翼，治尚書，官至司徒屬、德教學士。入隋，為東宮學士",
+      "start_codepoint": 208,
+      "end_codepoint": 234
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 75,
+      "reading": "褚翔字校。",
+      "quote": "按褚翔梁書有傳，其字為「世舉」，非「仲舉」",
+      "start_codepoint": 20,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
+      "revision": 1511159,
+      "sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
+      "line": 77,
+      "reading": "郎補據。",
+      "quote": "轉給事〔郎〕　據南史補",
+      "start_codepoint": 4,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/chenshu017-wangyuan/chen006-ws2312453.wikitext",
+      "revision": 2312453,
+      "sha256": "d50f690e0b512e3ef82570e6c46181f467ec324bbbef7262521160a997ef0261",
+      "line": 114,
+      "reading": "陳亡記事年。",
+      "quote": "三年春正月乙丑朔，霧氣四塞。是日，隋總管賀若弼自北道廣陵濟京口",
+      "start_codepoint": 2,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/nanshi065-chen-huiji/external/tongjian177-ws1960991.wikitext",
+      "revision": 1960991,
+      "sha256": "439262b1142053d14279201a7b6231454f49aa246c51bda007a706e412765a1c",
+      "line": 38,
+      "reading": "守地。",
+      "quote": "領軍蔡征守朱雀航，聞擒虎將至，眾懼而潰",
+      "start_codepoint": 115,
+      "end_codepoint": 134
+    },
+    {
+      "path": "source-evidence/nanshi065-chen-huiji/external/tongjian177-ws1960991.wikitext",
+      "revision": 1960991,
+      "sha256": "439262b1142053d14279201a7b6231454f49aa246c51bda007a706e412765a1c",
+      "line": 42,
+      "reading": "欲令作降箋。",
+      "quote": "欲令蔡征為叔寶作降箋，命乘騾車歸己，事不果",
+      "start_codepoint": 174,
+      "end_codepoint": 195
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第10冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf",
+    "sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      91,
+      92
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf"
+  }
+}

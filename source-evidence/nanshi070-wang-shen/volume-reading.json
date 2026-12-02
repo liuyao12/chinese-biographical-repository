@@ -1,0 +1,237 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "title": "《南齊書》卷五十三 循吏",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1501803"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 13,
+      "half": "右",
+      "received_line": 129,
+      "quote": "沈字彥流東海人",
+      "reading": "五吏並列，王沈自字籍迄故吏營棺。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=13",
+      "crop_box": [
+        845,
+        236,
+        1175,
+        963
+      ],
+      "raster_size": [
+        1200,
+        1062
+      ],
+      "raster_sha256": "cf2c09dbed837109a79c9762e4a337595166a6d5a1520bd66249940cc0434bfc",
+      "crop_sha256": "e2f095ad4f158d27a9dcfb4d19d6444e9c1bbc2c4974c2fa29f94e20c01e755d",
+      "local_crop_filename": "pdf-13-wang-shen-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "王沈",
+      "raw_spans": [
+        {
+          "first_line": 129,
+          "last_line": 129,
+          "start_codepoint": 0,
+          "end_codepoint": 130,
+          "opening": "時長沙太守王沈、新蔡太守",
+          "closing": "沈憲傳，敬叔見子思澄傳。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-shen-donghai-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "jfo_vr9_2rp",
+      "source_quote": "時長沙太守王沈、新蔡太守劉聞慰",
+      "reading": "王沈和劉聞慰各為太守。劉懷慰為其改名，南齊書本傳記世祖即位後改。",
+      "note": "王沈和劉聞慰各為太守。劉懷慰為其改名，南齊書本傳記世祖即位後改。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:textual_variant1-51",
+      "kind": "textual_variant",
+      "person_id": "jfo_vr9_2rp",
+      "source_quote": "沈字彥流，東海人",
+      "reading": "通行南史作沈，四庫同節字形作沉。字彥流，東海人，與魏晉字處道之王沈分開。",
+      "note": "通行南史作沈，四庫同節字形作沉。字彥流，東海人，與魏晉字處道之王沈分開。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 51,
+      "end_codepoint": 59,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:source_review1-60",
+      "kind": "source_review",
+      "person_id": "jfo_vr9_2rp",
+      "source_quote": "曆錢唐、山陰、秣陵令，南平、長沙太守",
+      "reading": "五任以傳序排，不附未獲見證之任年。",
+      "note": "五任以傳序排，不附未獲見證之任年。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:source_review1-94",
+      "kind": "source_review",
+      "person_id": "jfo_vr9_2rp",
+      "source_quote": "死之日無宅可憩，故吏爲營棺柩。",
+      "reading": "卒年未詳，故吏營棺柩為本傳治聲敘事其一。",
+      "note": "卒年未詳，故吏營棺柩為本傳治聲敘事其一。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 94,
+      "end_codepoint": 109,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:source_review1-115",
+      "kind": "source_review",
+      "person_id": "i5x_yue_zx8",
+      "source_quote": "仲起見沈憲傳",
+      "reading": "南齊書卷五十三沈憲傳附丘仲起，晉平職合。",
+      "note": "南齊書卷五十三沈憲傳附丘仲起，晉平職合。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 115,
+      "end_codepoint": 121,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-shen-donghai-complete:source_review1-122",
+      "kind": "source_review",
+      "person_id": "zm5_vta_85l",
+      "source_quote": "敬叔見子思澄傳",
+      "reading": "何思澄的父子證在梁書及南史相關傳，本段為互見指示。",
+      "note": "何思澄的父子證在梁書及南史相關傳，本段為互見指示。",
+      "paragraph_id": "c-nanshi-070-wang-shen-donghai-complete:p001",
+      "start_codepoint": 122,
+      "end_codepoint": 129,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-fu-yan/volume-reading.json",
+    "headings": [],
+    "scope_decision": "第129行先列同時五吏，再敘王沈仕卒，結尾兼記聞慰、仲起、敬叔的他傳。王沈成附傳，首尾合存；丘寂之下行自有分題。",
+    "inspected_sections": [
+      {
+        "first_line": 129,
+        "last_line": 129,
+        "start_codepoint": 0,
+        "end_codepoint": 130
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/nanqishu/053-local-officials-complete.json",
+      "chapter_id": "c-nanqishu-053-local-officials-complete",
+      "paragraph_id": "c-nanqishu-053-local-officials-complete:p018",
+      "quote": "懷慰本名聞慰",
+      "start_codepoint": 2,
+      "end_codepoint": 8
+    },
+    {
+      "chapter_path": "corpus/nanqishu/053-local-officials-complete.json",
+      "chapter_id": "c-nanqishu-053-local-officials-complete",
+      "paragraph_id": "c-nanqishu-053-local-officials-complete:p030",
+      "quote": "憲同郡丘仲起，先是爲晉平郡",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "五吏同列，沈作沉。",
+      "quote": "時長沙太守王沉新蔡太守劉聞慰晉平太守丘仲起長城縣令何敬叔故鄣縣令丘寂之",
+      "start_codepoint": 314,
+      "end_codepoint": 349
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "與通行本籍貫官序合。",
+      "quote": "沉字彦流東海人歴錢唐山隂秣陵令南平長沙太守",
+      "start_codepoint": 358,
+      "end_codepoint": 379
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 22,
+      "reading": "卒后故吏營棺柩。",
+      "quote": "死之日無宅可憩故吏為營棺柩",
+      "start_codepoint": 392,
+      "end_codepoint": 405
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 54,
+      "reading": "聞慰、懷慰為改名。",
+      "quote": "懷慰本名聞慰，世祖卽位，以與舅氏名同，勑改之。",
+      "start_codepoint": 2,
+      "end_codepoint": 25
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 80,
+      "reading": "沈憲傳附丘仲起及晉平。",
+      "quote": "憲同郡丘仲起，先是爲晉平郡，清廉自立。",
+      "start_codepoint": 2,
+      "end_codepoint": 21
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      13
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

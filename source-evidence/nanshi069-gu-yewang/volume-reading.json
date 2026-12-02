@@ -1,0 +1,778 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "title": "《南史》卷六十九四庫本",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613837"
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "title": "《陳書》卷三十 顧野王",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511158"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 112,
+      "half": "右",
+      "received_line": 85,
+      "quote": "顧野王字希馮，吳郡吳人也",
+      "reading": "顧子喬、顧烜，日賦、建安地記、畫古賢與王褒贊。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=112",
+      "crop_box": [
+        613,
+        235,
+        1169,
+        979
+      ],
+      "raster_size": [
+        1200,
+        1083
+      ],
+      "raster_sha256": "21304544dbc7bccc3655cb9dba602b5339663ebc5d6211f11a24364710abee5c",
+      "crop_sha256": "a7085defd64435988c982d17233cebb0db174d418bef6c14ce2206d33177a3ad",
+      "local_crop_filename": "pdf-112-gu-yewang-opening.jpg"
+    },
+    {
+      "pdf_page": 112,
+      "half": "右",
+      "received_line": 89,
+      "quote": "及侯景之亂，野王丁父憂",
+      "reading": "奔喪後募鄉黨。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=112",
+      "crop_box": [
+        613,
+        235,
+        732,
+        979
+      ],
+      "raster_size": [
+        1200,
+        1083
+      ],
+      "raster_sha256": "21304544dbc7bccc3655cb9dba602b5339663ebc5d6211f11a24364710abee5c",
+      "crop_sha256": "4261b01d32522b8a866fc8c8b402f90e1328d1cc884b3034d2a0fb905ba3cfe5",
+      "local_crop_filename": "pdf-112-gu-yewang-mourning.jpg"
+    },
+    {
+      "pdf_page": 112,
+      "half": "左",
+      "received_line": 93,
+      "quote": "所撰玉篇三十卷，輿地志三十卷",
+      "reading": "撰史、贈官、玉篇等七種及未就兩種。",
+      "pdf_sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf#page=112",
+      "crop_box": [
+        92,
+        234,
+        589,
+        980
+      ],
+      "raster_size": [
+        1200,
+        1083
+      ],
+      "raster_sha256": "21304544dbc7bccc3655cb9dba602b5339663ebc5d6211f11a24364710abee5c",
+      "crop_sha256": "32a5aa4a1f1034abb74ea3bf1ef6346ba14cefdada7f35cde9e4a5eafec59548",
+      "local_crop_filename": "pdf-112-gu-yewang-offices-and-works.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "顧野王",
+      "raw_spans": [
+        {
+          "first_line": 85,
+          "last_line": 85,
+          "start_codepoint": 0,
+          "end_codepoint": 13,
+          "opening": "顧野王字希馮，吳郡吳人也",
+          "closing": "野王字希馮，吳郡吳人也。"
+        },
+        {
+          "first_line": 87,
+          "last_line": 87,
+          "start_codepoint": 0,
+          "end_codepoint": 155,
+          "opening": "野王幼好學，七歲讀五經，",
+          "closing": "王褒書贊，時人稱為二絕。"
+        },
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 0,
+          "end_codepoint": 88,
+          "opening": "及侯景之亂，野王丁父憂，",
+          "closing": "不壯之。城陷，逃歸會稽。"
+        },
+        {
+          "first_line": 91,
+          "last_line": 91,
+          "start_codepoint": 0,
+          "end_codepoint": 66,
+          "opening": "陳天嘉中，敕補撰史學士。",
+          "closing": "卒，贈秘書監，右衛將軍。"
+        },
+        {
+          "first_line": 93,
+          "last_line": 93,
+          "start_codepoint": 0,
+          "end_codepoint": 124,
+          "opening": "野王少以篤學至性知名，在",
+          "closing": "未就而卒。有文集二十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-069-gu-yewang-complete:p001",
+        "c-nanshi-069-gu-yewang-complete:p002",
+        "c-nanshi-069-gu-yewang-complete:p003",
+        "c-nanshi-069-gu-yewang-complete:p004",
+        "c-nanshi-069-gu-yewang-complete:p005"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "顧子喬",
+      "raw_spans": [
+        {
+          "first_line": 85,
+          "last_line": 85,
+          "start_codepoint": 13,
+          "end_codepoint": 29,
+          "opening": "祖子喬，梁東中郎武陵王府",
+          "closing": "梁東中郎武陵王府參軍事。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-069-gu-ziqiao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "顧烜",
+      "raw_spans": [
+        {
+          "first_line": 85,
+          "last_line": 85,
+          "start_codepoint": 29,
+          "end_codepoint": 53,
+          "opening": "父烜，信威臨賀王記室，兼",
+          "closing": "本郡五官掾，以儒術知名。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-069-gu-xuan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "c4v_fmr_lhx",
+      "reading": "陳書補大同四年（538）先為太學博士，遷中領軍臨賀王府記室參軍。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "quote": "為臨賀王府記室",
+      "start_codepoint": 86,
+      "end_codepoint": 93
+    },
+    {
+      "person_id": "c4v_fmr_lhx",
+      "reading": "陳書增募數百人，城陷後先往會稽，後與劉歸義守東陽並監海鹽縣。",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p003",
+      "quote": "及侯景之亂，野王丁父憂，歸本郡，乃召募鄉黨",
+      "start_codepoint": 0,
+      "end_codepoint": 21
+    },
+    {
+      "person_id": "c4v_fmr_lhx",
+      "reading": "陳書具天嘉元年（560），後加招遠。另見光大元年（567）鄱陽府、太建二年（570）國子博士。",
+      "received_line": 91,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "quote": "陳天嘉中，敕補撰史學士",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "person_id": "c4v_fmr_lhx",
+      "reading": "陳書太建六年（574），兼東宮通事舍人。",
+      "received_line": 91,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "quote": "太建中，為太子率更令，尋領大著作",
+      "start_codepoint": 12,
+      "end_codepoint": 28
+    },
+    {
+      "person_id": "c4v_fmr_lhx",
+      "reading": "陳書太建十三年（581）卒、年六十三，贈秘書監。至德二年（584）加贈右衛將軍。",
+      "received_line": 91,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "quote": "卒，贈秘書監，右衛將軍",
+      "start_codepoint": 54,
+      "end_codepoint": 65
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "顧野王字希馮，吳郡吳人也",
+      "reading": "陳書、四庫及嘉靖同。",
+      "note": "陳書、四庫及嘉靖同。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-ziqiao-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "pma_5kt_fll",
+      "source_quote": "祖子喬，梁東中郎武陵王府參軍事",
+      "reading": "四庫、嘉靖作東中，通行及陳書俱有郎。",
+      "note": "四庫、嘉靖作東中，通行及陳書俱有郎。",
+      "paragraph_id": "c-nanshi-069-gu-ziqiao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-xuan-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "esk_1sv_0g7",
+      "source_quote": "父烜，信威臨賀王記室，兼本郡五官掾",
+      "reading": "陳書同，並記以儒術知名。",
+      "note": "陳書同，並記以儒術知名。",
+      "paragraph_id": "c-nanshi-069-gu-xuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review2-6",
+      "kind": "source_review",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "七歲讀五經，略知大旨。九歲能屬文。嘗制日賦",
+      "reading": "七歲讀經、九歲作文及日賦，傳載作事和朱異反應。",
+      "note": "七歲讀經、九歲作文及日賦，傳載作事和朱異反應。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "start_codepoint": 6,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review2-37",
+      "kind": "source_review",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "十二，隨父之建安，撰建安地記二篇",
+      "reading": "撰者顧野王，陳書補年字。",
+      "note": "撰者顧野王，陳書補年字。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "start_codepoint": 37,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:chronology2-86",
+      "kind": "chronology",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "為臨賀王府記室",
+      "reading": "陳書補大同四年（538）先為太學博士，遷中領軍臨賀王府記室參軍。",
+      "note": "陳書補大同四年（538）先為太學博士，遷中領軍臨賀王府記室參軍。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "start_codepoint": 86,
+      "end_codepoint": 93,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review2-135",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAEAAAAA",
+      "source_quote": "令野王畫古賢，命王褒書贊，時人稱為二絕",
+      "reading": "顧畫、王書贊。宣城王蕭大器為揚州刺史，陳書校成／城。",
+      "note": "顧畫、王書贊。宣城王蕭大器為揚州刺史，陳書校成／城。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "start_codepoint": 135,
+      "end_codepoint": 154,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "及侯景之亂，野王丁父憂，歸本郡，乃召募鄉黨",
+      "reading": "陳書增募數百人，城陷後先往會稽，後與劉歸義守東陽並監海鹽縣。",
+      "note": "陳書增募數百人，城陷後先往會稽，後與劉歸義守東陽並監海鹽縣。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:textual_variant3-40",
+      "kind": "textual_variant",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "又居喪過毀，殆不勝哀",
+      "reading": "南史通行及四庫哀，嘉靖與陳書衣。",
+      "note": "南史通行及四庫哀，嘉靖與陳書衣。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p003",
+      "start_codepoint": 40,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:chronology4-0",
+      "kind": "chronology",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "陳天嘉中，敕補撰史學士",
+      "reading": "陳書具天嘉元年（560），後加招遠。另見光大元年（567）鄱陽府、太建二年（570）國子博士。",
+      "note": "陳書具天嘉元年（560），後加招遠。另見光大元年（567）鄱陽府、太建二年（570）國子博士。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:chronology4-12",
+      "kind": "chronology",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "太建中，為太子率更令，尋領大著作",
+      "reading": "陳書太建六年（574），兼東宮通事舍人。",
+      "note": "陳書太建六年（574），兼東宮通事舍人。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "start_codepoint": 12,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:chronology4-54",
+      "kind": "chronology",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "卒，贈秘書監，右衛將軍",
+      "reading": "陳書太建十三年（581）卒、年六十三，贈秘書監。至德二年（584）加贈右衛將軍。",
+      "note": "陳書太建十三年（581）卒、年六十三，贈秘書監。至德二年（584）加贈右衛將軍。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p004",
+      "start_codepoint": 54,
+      "end_codepoint": 65,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review5-41",
+      "kind": "source_review",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "所撰玉篇三十卷，輿地志三十卷，符瑞圖十卷，顧氏譜傳十卷，分野樞要一卷，續洞冥記一卷，玄象表一卷，並行于時",
+      "reading": "南史此七書「並行于時」。陳書固定本玉篇題前有著字，續洞冥紀作紀。四庫作續洞㝠記，玄字用模。",
+      "note": "南史此七書「並行于時」。陳書固定本玉篇題前有著字，續洞冥紀作紀。四庫作續洞㝠記，玄字用模。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p005",
+      "start_codepoint": 41,
+      "end_codepoint": 93,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-069-gu-yewang-complete:source_review5-94",
+      "kind": "source_review",
+      "person_id": "c4v_fmr_lhx",
+      "source_quote": "又撰通史要略一百卷，國史紀傳二百卷，未就而卒",
+      "reading": "兩部未竟。通行國史紀傳，四庫國史記傳。文集二十卷另記。",
+      "note": "兩部未竟。通行國史紀傳，四庫國史記傳。文集二十卷另記。",
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p005",
+      "start_codepoint": 94,
+      "end_codepoint": 116,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748898,
+    "raw_path": "sources/nanshi/nanshi069-ws1748898.wikitext",
+    "sha256": "995cf2af83b718520114252b90b1541708b1ad8291733bf75ddac0211069bfe6",
+    "previous_review": "source-evidence/nanshi069-zhang-hua/volume-reading.json",
+    "headings": [
+      {
+        "title": "顧野王",
+        "line": 83,
+        "quote": "== 顧野王 =="
+      }
+    ],
+    "scope_decision": "顧野王五原行，祖子喬及父烜官歷各附片。陳書獨見第三弟充國及撫其孤，另作平行見證。蕭濟有分題續覆。",
+    "inspected_sections": [
+      {
+        "first_line": 85,
+        "last_line": 85,
+        "start_codepoint": 0,
+        "end_codepoint": 13
+      },
+      {
+        "first_line": 85,
+        "last_line": 85,
+        "start_codepoint": 13,
+        "end_codepoint": 29
+      },
+      {
+        "first_line": 85,
+        "last_line": 85,
+        "start_codepoint": 29,
+        "end_codepoint": 53
+      },
+      {
+        "first_line": 87,
+        "last_line": 87,
+        "start_codepoint": 0,
+        "end_codepoint": 155
+      },
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 0,
+        "end_codepoint": 88
+      },
+      {
+        "first_line": 91,
+        "last_line": 91,
+        "start_codepoint": 0,
+        "end_codepoint": 66
+      },
+      {
+        "first_line": 93,
+        "last_line": 93,
+        "start_codepoint": 0,
+        "end_codepoint": 124
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "c4v_fmr_lhx",
+      "related_person_id": "pma_5kt_fll",
+      "relationship": "grandfather",
+      "source_term": "祖",
+      "received_line": 85,
+      "paragraph_id": "c-nanshi-069-gu-ziqiao-complete:p001",
+      "quote": "祖子喬",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "c4v_fmr_lhx",
+      "related_person_id": "esk_1sv_0g7",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 85,
+      "paragraph_id": "c-nanshi-069-gu-xuan-complete:p001",
+      "quote": "父烜",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "works_cited": [
+    {
+      "author_person_id": "c4v_fmr_lhx",
+      "history_of_transmission": "傳只見撰年齡序及朱異所賞。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "quote": "制日賦",
+      "start_codepoint": 24,
+      "end_codepoint": 27
+    },
+    {
+      "author_person_id": "c4v_fmr_lhx",
+      "history_of_transmission": "隨父之建安時撰。",
+      "received_line": 87,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p002",
+      "quote": "撰建安地記二篇",
+      "start_codepoint": 46,
+      "end_codepoint": 53
+    },
+    {
+      "author_person_id": "c4v_fmr_lhx",
+      "history_of_transmission": "此七種見本傳所載書名卷數。",
+      "received_line": 93,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p005",
+      "quote": "所撰玉篇三十卷，輿地志三十卷，符瑞圖十卷，顧氏譜傳十卷，分野樞要一卷，續洞冥記一卷，玄象表一卷，並行于時",
+      "start_codepoint": 41,
+      "end_codepoint": 93
+    },
+    {
+      "author_person_id": "c4v_fmr_lhx",
+      "history_of_transmission": "兩種未竟。",
+      "received_line": 93,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p005",
+      "quote": "又撰通史要略一百卷，國史紀傳二百卷，未就而卒",
+      "start_codepoint": 94,
+      "end_codepoint": 116
+    },
+    {
+      "author_person_id": "c4v_fmr_lhx",
+      "history_of_transmission": "傳另列文集。",
+      "received_line": 93,
+      "paragraph_id": "c-nanshi-069-gu-yewang-complete:p005",
+      "quote": "有文集二十卷",
+      "start_codepoint": 117,
+      "end_codepoint": 123
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "祖、父與官。",
+      "quote": "顧野王字希馮吳郡吳人也祖子喬梁東中武陵王府參軍事父烜信威臨賀王記室",
+      "start_codepoint": 749,
+      "end_codepoint": 782
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "日賦與建安地記。",
+      "quote": "嘗制日賦領軍朱异見而竒之十二隨父之建安撰建安地記二篇",
+      "start_codepoint": 812,
+      "end_codepoint": 838
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "繪畫與書贊。",
+      "quote": "令野王畫古賢命王褒書贊時人稱為二絶",
+      "start_codepoint": 907,
+      "end_codepoint": 924
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "哀字。",
+      "quote": "又居喪過毁殆不勝哀",
+      "start_codepoint": 957,
+      "end_codepoint": 966
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "年號。",
+      "quote": "陳天嘉中敕補撰史學士太建中為太子率更令",
+      "start_codepoint": 995,
+      "end_codepoint": 1014
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "原傳列行世七種。",
+      "quote": "所撰玉篇三十卷輿地志三十卷符瑞圖十卷顧氏譜傳十卷分野樞要一卷續洞㝠記一卷{{SKchar|2593}}象表一卷",
+      "start_codepoint": 1083,
+      "end_codepoint": 1138
+    },
+    {
+      "path": "source-evidence/nanshi069-shen-jiong/external/nanshi069-siku-ws613837.wikitext",
+      "revision": 613837,
+      "sha256": "803140f764a3cd365cb678a76d7bb3b9a05d2d19f65aa29b853949509fdb10c3",
+      "line": 15,
+      "reading": "未竟兩種與集。",
+      "quote": "又撰通史要畧一百卷國史記傳二百卷未就而卒有文集二十卷",
+      "start_codepoint": 1142,
+      "end_codepoint": 1168
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 38,
+      "reading": "字籍。",
+      "quote": "顧野王字希馮，吳郡吳人也",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 38,
+      "reading": "祖與父官。",
+      "quote": "祖子喬，梁東中郎武陵王府參軍事。父烜，信威臨賀王記室，兼本郡五官掾",
+      "start_codepoint": 15,
+      "end_codepoint": 48
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 40,
+      "reading": "年十二。",
+      "quote": "年十二，隨父之建安，撰《建安地記》二篇",
+      "start_codepoint": 40,
+      "end_codepoint": 59
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 40,
+      "reading": "538及後遷。",
+      "quote": "梁{{YL|大同四年}}，除太學博士。遷中領軍臨賀王府記室參軍",
+      "start_codepoint": 92,
+      "end_codepoint": 123
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 40,
+      "reading": "舊作成，有校。",
+      "quote": "宣（成）〔城〕王為揚州刺史，",
+      "start_codepoint": 124,
+      "end_codepoint": 138
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 40,
+      "reading": "顧野王作畫、王褒書贊。",
+      "quote": "乃令野王畫古賢，命王褒書贊，時人稱為二絕",
+      "start_codepoint": 211,
+      "end_codepoint": 231
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 42,
+      "reading": "衣。",
+      "quote": "又居喪過毀，殆不勝衣",
+      "start_codepoint": 46,
+      "end_codepoint": 56
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 42,
+      "reading": "兩地及劉歸義。",
+      "quote": "野王逃會稽，尋往東陽，與劉歸義合軍據城拒賊",
+      "start_codepoint": 90,
+      "end_codepoint": 111
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 42,
+      "reading": "曾監海鹽縣。",
+      "quote": "侯景平，太尉王僧辯深嘉之，使監海鹽縣",
+      "start_codepoint": 112,
+      "end_codepoint": 130
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 44,
+      "reading": "560。",
+      "quote": "{{YL|天嘉元年}}，敕補撰史學士，尋加招遠將軍",
+      "start_codepoint": 32,
+      "end_codepoint": 57
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 44,
+      "reading": "567。",
+      "quote": "{{YL|光大元年}}，除鎮東鄱陽王諮議參軍",
+      "start_codepoint": 58,
+      "end_codepoint": 80
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 44,
+      "reading": "570。",
+      "quote": "{{YL|太建二年}}，遷國子博士",
+      "start_codepoint": 81,
+      "end_codepoint": 98
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 44,
+      "reading": "574。",
+      "quote": "六年，除太子率更令，尋領大著作，掌國史，知梁史事，兼東宮通事舍人",
+      "start_codepoint": 118,
+      "end_codepoint": 150
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 44,
+      "reading": "581卒63，584加贈。",
+      "quote": "十三年卒，時年六十三。詔贈祕書監。{{YL|至德二年}}，又贈右衛將軍",
+      "start_codepoint": 209,
+      "end_codepoint": 244
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 46,
+      "reading": "陳書另有弟顧充國及其遺孤。",
+      "quote": "第三弟充國早卒，野王撫養孤幼，恩義甚厚",
+      "start_codepoint": 44,
+      "end_codepoint": 63
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 46,
+      "reading": "書名卷數，含著及紀。",
+      "quote": "《著玉篇》三十卷，《輿地志》三十卷，《符瑞圖》十卷，《顧氏譜傳》十卷，《分野樞要》一卷，《續洞冥紀》一卷，《玄象表》一卷",
+      "start_codepoint": 67,
+      "end_codepoint": 127
+    },
+    {
+      "path": "source-evidence/nanshi042-xiaozixian/external/chenshu-ws1511158.wikitext",
+      "revision": 1511158,
+      "sha256": "a7a236625eab5fd095014059d58a156713a96402aaba94c04aef2e9e304abb31",
+      "line": 46,
+      "reading": "未竟與文集。",
+      "quote": "又撰《通史要略》一百卷，《國史紀傳》二百卷，未就而卒。有文集二十卷",
+      "start_codepoint": 133,
+      "end_codepoint": 166
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第10冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf",
+    "sha256": "37f7939baf5f9b4cca319fc5f65b341b8fdb985838aab61536661a44638bf529",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      112
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21942_%E5%8D%97%E5%8F%B2_%E7%AC%AC10%E5%86%8A.pdf"
+  }
+}

@@ -9,7 +9,8 @@
     "阮長之",
     "長之",
     "景茂",
-    "茂景"
+    "茂景",
+    "善業"
   ],
   "titles": [
     {
@@ -630,25 +631,73 @@
       "number": 70,
       "category": "",
       "title": "阮師門父與本傳敘事銜接",
-      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
-      "count": 2,
-      "raw_count": 2,
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p002",
+      "count": 7,
+      "raw_count": 7,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "長之固遣送曰：「一生不侮暗室。」前後所蒞官，皆有風政，爲後人所思。宋世言善政者咸稱之。文帝深惜之，曰：「景茂方堪大用，豈直以清苦見惜。」子師門，原鄕令。",
+      "quote": "阮長之字景茂，一字善業，陳留尉氏人也。",
       "paragraph_ids": [
-        "c-nanshi-070-ruanshimen-parent:p001"
+        "c-nanshi-070-ruanshimen-parent:p001",
+        "c-nanshi-070-ruanshimen-parent:p002",
+        "c-nanshi-070-ruanshimen-parent:p003",
+        "c-nanshi-070-ruanshimen-parent:p006"
       ],
       "mention_ids": [
+        "c-nanshi-070-ruanshimen-parent:p002:m0000",
+        "c-nanshi-070-ruanshimen-parent:p002:m0004",
+        "c-nanshi-070-ruanshimen-parent:p002:m0009",
+        "c-nanshi-070-ruanshimen-parent:p003:m0000",
+        "c-nanshi-070-ruanshimen-parent:p006:m0039",
         "c-nanshi-070-ruanshimen-parent:p001:m0000",
         "c-nanshi-070-ruanshimen-parent:p001:m0052"
       ],
       "mention_paragraph_ids": {
+        "c-nanshi-070-ruanshimen-parent:p002:m0000": "c-nanshi-070-ruanshimen-parent:p002",
+        "c-nanshi-070-ruanshimen-parent:p002:m0004": "c-nanshi-070-ruanshimen-parent:p002",
+        "c-nanshi-070-ruanshimen-parent:p002:m0009": "c-nanshi-070-ruanshimen-parent:p002",
+        "c-nanshi-070-ruanshimen-parent:p003:m0000": "c-nanshi-070-ruanshimen-parent:p003",
+        "c-nanshi-070-ruanshimen-parent:p006:m0039": "c-nanshi-070-ruanshimen-parent:p006",
         "c-nanshi-070-ruanshimen-parent:p001:m0000": "c-nanshi-070-ruanshimen-parent:p001",
         "c-nanshi-070-ruanshimen-parent:p001:m0052": "c-nanshi-070-ruanshimen-parent:p001"
       },
-      "mention_id": "c-nanshi-070-ruanshimen-parent:p001:m0000",
+      "mention_id": "c-nanshi-070-ruanshimen-parent:p002:m0000",
       "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p002:m0000",
+          "mention_ids": [
+            "c-nanshi-070-ruanshimen-parent:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p002:m0004",
+          "mention_ids": [
+            "c-nanshi-070-ruanshimen-parent:p002:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p002:m0009",
+          "mention_ids": [
+            "c-nanshi-070-ruanshimen-parent:p002:m0009"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p003:m0000",
+          "mention_ids": [
+            "c-nanshi-070-ruanshimen-parent:p003:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p006:m0039",
+          "mention_ids": [
+            "c-nanshi-070-ruanshimen-parent:p006:m0039"
+          ],
+          "kind": "paragraph"
+        },
         {
           "canonical_mention_id": "c-nanshi-070-ruanshimen-parent:p001:m0000",
           "mention_ids": [
@@ -766,7 +815,10 @@
         "extent": "阮師門父與本傳敘事銜接",
         "text_scope": "partial_chapter",
         "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
-        "raw_file_sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc"
+        "raw_file_sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+        "collation_witnesses": [
+          "source-evidence/nanshi070-ruan-changzhi/volume-reading.json"
+        ]
       }
     },
     {
@@ -960,6 +1012,104 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "阮長之字景茂，一字善業，陳留尉氏人也。",
+      "reading": "通行南史、四庫及嘉靖景茂、一字善業，宋書僅作茂景。",
+      "note": "通行南史、四庫及嘉靖景茂、一字善業，宋書僅作茂景。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology4-0",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "長之年十五喪父",
+      "reading": "十五原為年齡，未用以推定父卒年。",
+      "note": "十五原為年齡，未用以推定父卒年。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review5-7",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "母老，求補襄垣令，督郵無禮鞭之，去職。",
+      "reading": "宋書同段另列此前後任官。母無具名。",
+      "note": "宋書同段另列此前後任官。母無具名。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p004",
+      "start_codepoint": 7,
+      "end_codepoint": 26,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology6-0",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "元嘉十一年，除臨海太守",
+      "reading": "元嘉十一年（434），宋書上一任元嘉九年授臨川內史而未就。",
+      "note": "元嘉十一年（434），宋書上一任元嘉九年授臨川內史而未就。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:chronology6-19",
+      "kind": "chronology",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "至郡少時，母亡，葬畢不勝憂卒。",
+      "reading": "宋書卒繫元嘉十四年（437），年五十九。保留南史母亡後因憂而卒的敘次。",
+      "note": "宋書卒繫元嘉十四年（437），年五十九。保留南史母亡後因憂而卒的敘次。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p005",
+      "start_codepoint": 19,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review7-39",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "長之去武昌郡，代人未至，以芒種前一日解印綬。",
+      "reading": "宋書校注引南史諸本定為前一日，同段補芒種後去官由前任得秩祿。",
+      "note": "宋書校注引南史諸本定為前一日，同段補芒種後去官由前任得秩祿。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p006",
+      "start_codepoint": 39,
+      "end_codepoint": 61,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
+    {
+      "id": "c-nanshi-070-ruanshimen-parent:source_review8-8",
+      "kind": "source_review",
+      "person_id": "qkt_yf2_rsg",
+      "source_quote": "一生不侮暗室。",
+      "reading": "阮長之語，宋書用闇室。",
+      "note": "阮長之語，宋書用闇室。",
+      "paragraph_id": "c-nanshi-070-ruanshimen-parent:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-070-ruanshimen-parent",
+      "source_id": "s-nanshi-070-ruanshimen-parent-ws1748901"
+    },
     {
       "id": "c-songshu-092-ruanchangzhi:received_sentence1-0",
       "kind": "received_sentence",

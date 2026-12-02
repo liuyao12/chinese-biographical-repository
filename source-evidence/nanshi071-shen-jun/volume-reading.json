@@ -1,0 +1,499 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 40,
+      "half": "右",
+      "received_line": 85,
+      "quote": "與舅太史叔明師事宗人沈麟士",
+      "reading": "起及親師，陸倕荐書前段。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=40",
+      "crop_box": [
+        620,
+        205,
+        1024,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1052
+      ],
+      "raster_sha256": "ce44d9988e210eab82ac9e4a9f45e1dcf6554282dd84bc26ef216abf16a6c9c9",
+      "crop_sha256": "4f6998a047b9faa3eeb1732b40d1cd6a1611099ad40cc8c2276195432a350702",
+      "local_crop_filename": "pdf-40-shen-family-and-letter.jpg"
+    },
+    {
+      "pdf_page": 40,
+      "half": "左",
+      "received_line": 89,
+      "quote": "太史叔明吳興烏程人",
+      "reading": "荐書後段、張及與孔子雲、叔明傳及江州。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=40",
+      "crop_box": [
+        61,
+        207,
+        583,
+        962
+      ],
+      "raster_size": [
+        1200,
+        1052
+      ],
+      "raster_sha256": "ce44d9988e210eab82ac9e4a9f45e1dcf6554282dd84bc26ef216abf16a6c9c9",
+      "crop_sha256": "e212e4d995fdb357fc07e505c51c61dcd638ca526001f2e47746e6861036e83c",
+      "local_crop_filename": "pdf-40-students-and-shuming.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "沈峻",
+      "raw_spans": [
+        {
+          "first_line": 85,
+          "last_line": 85,
+          "start_codepoint": 0,
+          "end_codepoint": 316,
+          "opening": "沈峻字士嵩，吳興武康人也",
+          "closing": "舍人。出為武康令，卒官。"
+        },
+        {
+          "first_line": 87,
+          "last_line": 87,
+          "start_codepoint": 0,
+          "end_codepoint": 32,
+          "opening": "傳峻業者，又有吳郡張及、",
+          "closing": "至五經博士、尚書祠部郎。"
+        },
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 207,
+          "end_codepoint": 212,
+          "opening": "峻子文阿。",
+          "closing": "峻子文阿。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-shen-jun-complete:p001",
+        "c-nanshi-071-shen-jun-complete:p002",
+        "c-nanshi-071-shen-jun-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "太史叔明",
+      "raw_spans": [
+        {
+          "first_line": 89,
+          "last_line": 89,
+          "start_codepoint": 0,
+          "end_codepoint": 207,
+          "opening": "太史叔明，吳興烏程人，吳",
+          "closing": "等州地區。</ref>。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-taishi-shuming-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-071-shen-jun-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "z4g_849_f56",
+      "source_quote": "沈峻字士嵩，吳興武康人也。",
+      "reading": "與梁書同字、地。",
+      "note": "與梁書同字、地。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:kinship1-23",
+      "kind": "kinship",
+      "person_id": "z4g_849_f56",
+      "source_quote": "與舅太史叔明師事宗人沈麟士",
+      "reading": "太史叔明是沈峻舅；同拜沈麟士為師。南齊書傳作沈驎士。",
+      "note": "太史叔明是沈峻舅；同拜沈麟士為師。南齊書傳作沈驎士。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:source_review1-176",
+      "kind": "source_review",
+      "person_id": "ywo_33w_stx",
+      "source_quote": "群儒劉岩、沈宏、沈熊之徒，並執經下坐",
+      "reading": "陸倕書列三位受業者。沈宏另有齊北使同名者，按各見證保全。",
+      "note": "陸倕書列三位受業者。沈宏另有齊北使同名者，按各見證保全。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 176,
+      "end_codepoint": 194,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:source_review1-245",
+      "kind": "source_review",
+      "person_id": "z4g_849_f56",
+      "source_quote": "奏峻兼五經博士，于館講授",
+      "reading": "徐勉納陸倕薦言。卷首序把沈峻列天監四年（505）五經博士。",
+      "note": "徐勉納陸倕薦言。卷首序把沈峻列天監四年（505）五經博士。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 245,
+      "end_codepoint": 257,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:textual_variant1-278",
+      "kind": "textual_variant",
+      "person_id": "ppr_or5_s7b",
+      "source_quote": "乃啟峻及孔子驅補西省學士，助撰錄。",
+      "reading": "賀琛所撰《梁官》，參與者沈峻及孔子驅（梁書孔子袪）。",
+      "note": "賀琛所撰《梁官》，參與者沈峻及孔子驅（梁書孔子袪）。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 278,
+      "end_codepoint": 295,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:source_review1-307",
+      "kind": "source_review",
+      "person_id": "z4g_849_f56",
+      "source_quote": "出為武康令，卒官。",
+      "reading": "末任武康令，梁書同；兩傳無卒年。",
+      "note": "末任武康令，梁書同；兩傳無卒年。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "start_codepoint": 307,
+      "end_codepoint": 316,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:source_review2-7",
+      "kind": "source_review",
+      "person_id": "7qm_xmn_r5x",
+      "source_quote": "吳郡張及、會稽孔子雲，官皆至五經博士、尚書祠部郎。",
+      "reading": "兩人各標，所至官職為一並述。",
+      "note": "兩人各標，所至官職為一並述。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-taishi-shuming-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "llc_pxz_mxc",
+      "source_quote": "吳太史慈後也。",
+      "reading": "所稱太史慈為孫吳太史慈，無中間世次。",
+      "note": "所稱太史慈為孫吳太史慈，無中間世次。",
+      "paragraph_id": "c-nanshi-071-taishi-shuming-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-taishi-shuming-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "llc_pxz_mxc",
+      "source_quote": "每講說，聽者常五百餘人。",
+      "reading": "兩傳同五百餘，繼為助教。",
+      "note": "兩傳同五百餘，繼為助教。",
+      "paragraph_id": "c-nanshi-071-taishi-shuming-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-taishi-shuming-complete:source_review1-58",
+      "kind": "source_review",
+      "person_id": "81y_7i5_frc",
+      "source_quote": "邵陵王綸好其學，及出為江州，擕叔明之鎮。",
+      "reading": "蕭綸攜叔明到江州，再到郢州。",
+      "note": "蕭綸攜叔明到江州，再到郢州。",
+      "paragraph_id": "c-nanshi-071-taishi-shuming-complete:p001",
+      "start_codepoint": 58,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-taishi-shuming-complete:textual_variant1-93",
+      "kind": "textual_variant",
+      "person_id": "llc_pxz_mxc",
+      "source_quote": "故江外人士皆傳其學",
+      "reading": "通行本據梁書改江外；四庫及嘉靖作江州。",
+      "note": "通行本據梁書改江外；四庫及嘉靖作江州。",
+      "paragraph_id": "c-nanshi-071-taishi-shuming-complete:p001",
+      "start_codepoint": 93,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-shen-jun-complete:kinship3-0",
+      "kind": "kinship",
+      "person_id": "jbw_f5q_ccw",
+      "source_quote": "峻子文阿。",
+      "reading": "連下文阿一傳。梁書亦明父子。",
+      "note": "連下文阿一傳。梁書亦明父子。",
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "h00_ip7_fof",
+      "other_person_id": "ow2_whv_jf3",
+      "reading": "本篇沈宏從沈峻受業，另有齊北使沈宏。此處無生年、地或歷官可繫同一。",
+      "received_line": 85,
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "quote": "劉岩、沈宏、沈熊",
+      "start_codepoint": 178,
+      "end_codepoint": 186
+    }
+  ],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-lu-guang/volume-reading.json",
+    "scope_decision": "沈峻起 n85，n87 兩弟子共一句而各編人名，無各自敘事。太史叔明 n89 是獨立附傳。該行末「峻子文阿」是沈氏接句，歸沈峻傳，王朝事蹟從 n91 續讀。",
+    "inspected_sections": [
+      {
+        "first_line": 85,
+        "last_line": 85,
+        "start_codepoint": 0,
+        "end_codepoint": 316
+      },
+      {
+        "first_line": 87,
+        "last_line": 87,
+        "start_codepoint": 0,
+        "end_codepoint": 32
+      },
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 0,
+        "end_codepoint": 207
+      },
+      {
+        "first_line": 89,
+        "last_line": 89,
+        "start_codepoint": 207,
+        "end_codepoint": 212
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "z4g_849_f56",
+      "related_person_id": "llc_pxz_mxc",
+      "relationship": "maternal_uncle",
+      "source_term": "舅",
+      "received_line": 85,
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+      "quote": "舅太史叔明",
+      "start_codepoint": 24,
+      "end_codepoint": 29
+    },
+    {
+      "subject_person_id": "llc_pxz_mxc",
+      "related_person_id": "s52_ysc_gyl",
+      "relationship": "descendant",
+      "source_term": "後",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-071-taishi-shuming-complete:p001",
+      "quote": "太史慈後",
+      "start_codepoint": 12,
+      "end_codepoint": 16
+    },
+    {
+      "subject_person_id": "jbw_f5q_ccw",
+      "related_person_id": "z4g_849_f56",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 89,
+      "paragraph_id": "c-nanshi-071-shen-jun-complete:p003",
+      "quote": "峻子文阿",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "documents": [
+    {
+      "title": "陸倕薦沈峻書",
+      "speaker_person_id": "war_qdw_fs5",
+      "recipient_person_id": "r9i_hp1_yo6",
+      "spans": [
+        {
+          "received_line": 85,
+          "paragraph_id": "c-nanshi-071-shen-jun-complete:p001",
+          "start_codepoint": 96,
+          "end_codepoint": 240,
+          "opening": "凡聖賢所講之書，必以周官立義，則周官",
+          "closing": "一學，周而復始，使聖人正典廢而更興。",
+          "range_sha256": "852ae79ec4bdb355dd664f4cf777ed2b95436828b3cd090e944627ea20457b53"
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "字、地。",
+      "quote": "沈峻字士嵩呉興武康人也",
+      "start_codepoint": 106,
+      "end_codepoint": 117
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "叔明、麟士。",
+      "quote": "與舅太史叔明師事宗人沈麟士",
+      "start_codepoint": 125,
+      "end_codepoint": 138
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "四庫岩字寫嵒。",
+      "quote": "群儒劉嵒沈宏沈熊之徒",
+      "start_codepoint": 255,
+      "end_codepoint": 265
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "從學者。",
+      "quote": "傳峻業者又有呉郡張及㑹稽孔子雲",
+      "start_codepoint": 372,
+      "end_codepoint": 387
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 28,
+      "reading": "江州。",
+      "quote": "故江州人士皆傳其學",
+      "start_codepoint": 502,
+      "end_codepoint": 511
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 118,
+      "reading": "親屬及師承。",
+      "quote": "與舅太史叔明師事宗人沈麟士門下積年。",
+      "start_codepoint": 24,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 118,
+      "reading": "梁書薦信開語，比南史引多。",
+      "quote": "《五經》博士庾季達須換，計公家必欲詳擇其人。",
+      "start_codepoint": 129,
+      "end_codepoint": 151
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 118,
+      "reading": "子袪。",
+      "quote": "乃啓峻及孔子袪補西省學士，助撰錄。",
+      "start_codepoint": 377,
+      "end_codepoint": 394
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 120,
+      "reading": "父子。",
+      "quote": "子文阿，傳父業，尤明《左氏傳》。",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 120,
+      "reading": "二弟子。",
+      "quote": "吳郡張及、會稽孔子雲，官皆至《五經》博士、尚書祠部郎。",
+      "start_codepoint": 42,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 122,
+      "reading": "江外。",
+      "quote": "江外人士皆傳其學焉。",
+      "start_codepoint": 116,
+      "end_codepoint": 126
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 122,
+      "reading": "梁書作大同十三年及七十三。南史無卒年，紀元按梁書原寫保全。",
+      "quote": "{{YL|大同十三年}}，卒，時年七十三。",
+      "start_codepoint": 126,
+      "end_codepoint": 147
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      40
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -9,7 +9,8 @@
     "婺華",
     "觀音",
     "沈氏",
-    "沈皇后"
+    "沈皇后",
+    "君理女"
   ],
   "titles": [],
   "addresses": [],
@@ -357,6 +358,41 @@
       "book_id": "b-nanshi-065",
       "chapter_id": "c-nanshi-065-chen-yin-houzhu-complete",
       "source_id": "s-nanshi-065-chen-yin-houzhu-complete-ws2359936",
+      "work_title": "南史"
+    },
+    {
+      "number": 68,
+      "category": "",
+      "title": "南史卷六十八·沈君理",
+      "paragraph_id": "c-nanshi-068-shen-junli-complete:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "太建中，歷位太子詹事，吏部尚書。宣帝以君理女為皇太子妃，賜爵望蔡縣侯，位侍中、尚書右僕射。卒，贈翊左將軍、開府儀同三司，諡曰貞憲。君理弟君高、君公。",
+      "paragraph_ids": [
+        "c-nanshi-068-shen-junli-complete:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-068-shen-junli-complete:p005:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-068-shen-junli-complete:p005:m0019": "c-nanshi-068-shen-junli-complete:p005"
+      },
+      "mention_id": "c-nanshi-068-shen-junli-complete:p005:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-068-shen-junli-complete:p005:m0019",
+          "mention_ids": [
+            "c-nanshi-068-shen-junli-complete:p005:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-068",
+      "chapter_id": "c-nanshi-068-shen-junli-complete",
+      "source_id": "s-nanshi-068-shen-junli-complete-ws2118478",
       "work_title": "南史"
     }
   ],
@@ -743,6 +779,33 @@
         "transcription_layout": null,
         "collation_witnesses": [
           "source-evidence/nanshi065-houzhu-early-sons/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-068-shen-junli-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-068",
+      "source_id": "s-nanshi-068-shen-junli-complete-ws2118478",
+      "source": {
+        "title": "南史卷六十八·沈君理",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118478",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2118478",
+        "revision_id": 2118478,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷六十八·沈君理",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/chenshu023-shenwanglu/nan068-ws2118478.wikitext",
+        "raw_file_sha256": "eee12be51650a1931449dd8eece82b3e0bb1d69c93cbc2edc764bbce6e22b540",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi068-shen-junli/volume-reading.json"
         ]
       }
     }
@@ -1218,6 +1281,22 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-shenwuhua-ws2060595"
+    }
+  ],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-068-shen-junli-complete:chronology5-16",
+      "kind": "chronology",
+      "person_id": "9wm_vgh_vz1_AAA",
+      "source_quote": "宣帝以君理女為皇太子妃，賜爵望蔡縣侯",
+      "reading": "女沈婺華，望蔡爵給父。南史本傳泛稱太建中；宣帝紀569七月辛卯、陳書本傳570、陳書后傳571而校記從569。",
+      "note": "女沈婺華，望蔡爵給父。南史本傳泛稱太建中；宣帝紀569七月辛卯、陳書本傳570、陳書后傳571而校記從569。",
+      "paragraph_id": "c-nanshi-068-shen-junli-complete:p005",
+      "start_codepoint": 16,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-068-shen-junli-complete",
+      "source_id": "s-nanshi-068-shen-junli-complete-ws2118478"
     }
   ],
   "person_references": [

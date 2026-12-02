@@ -1,0 +1,634 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "title": "《南史》卷七十四庫本",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754421"
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "title": "《宋書》卷九十二 良吏與王歆之",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2195614"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 109,
+      "quote": "兼散騎常侍王歆之等上言",
+      "reading": "葉中往左，至何道的箇別治績。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        628,
+        235,
+        960,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1b80319b226eaa55b5e481014e340574286b7adcd720ab0a0c1513b2feb793a4",
+      "crop_sha256": "9768fc4dc9b4b96c1515a2eb0b708394eb4f4bea3f60b50f444ae11fecc92ecd",
+      "local_crop_filename": "pdf-11-wang-xinzhi-memorial.jpg"
+    },
+    {
+      "pdf_page": 11,
+      "half": "左",
+      "received_line": 109,
+      "quote": "歆之字叔道河東人",
+      "reading": "左葉起結奏，再敘歆之、愆期和歆之卒官。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        457,
+        239,
+        583,
+        919
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1b80319b226eaa55b5e481014e340574286b7adcd720ab0a0c1513b2feb793a4",
+      "crop_sha256": "b591be0c1d6c04877876f8a82cae39f58a60c2f077b34d3aae564921cf10ed93",
+      "local_crop_filename": "pdf-11-wang-xinzhi-end.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "王歆之",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 0,
+          "end_codepoint": 27,
+          "opening": "元嘉初，文帝遣大使巡行四",
+          "closing": "散騎常侍王歆之等上言：「"
+        },
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 128,
+          "end_codepoint": 154,
+          "opening": "應加褒賚，以勸於後。」各",
+          "closing": "賜。歆之字叔道，河東人。"
+        },
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 170,
+          "end_codepoint": 186,
+          "opening": "歆之位左戶尚書、光祿大夫",
+          "closing": "戶尚書、光祿大夫，卒官。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p001",
+        "c-nanshi-070-wang-xinzhi-complete:p002",
+        "c-nanshi-070-wang-xinzhi-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "李元德",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 27,
+          "end_codepoint": 52,
+          "opening": "宣威將軍、陳南頓二郡太守",
+          "closing": "元德清勤均平，奸盜止息。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p004"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "魏恭子",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 52,
+          "end_codepoint": 79,
+          "opening": "彭城內史魏恭子廉惜修慎，",
+          "closing": "私，安約守儉，久而彌固。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p005"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "成浦",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 79,
+          "end_codepoint": 95,
+          "opening": "前宋縣令成浦爲政寬濟，遺",
+          "closing": "成浦爲政寬濟，遺詠在人。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p006"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "李熙國",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 95,
+          "end_codepoint": 112,
+          "opening": "前鮦陽令李熙國在事有方，",
+          "closing": "熙國在事有方，人思其政。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p007"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "何道",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 112,
+          "end_codepoint": 128,
+          "opening": "故山桑令何道自少清廉，白",
+          "closing": "何道自少清廉，白首彌厲。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p008"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "王愆期",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 154,
+          "end_codepoint": 170,
+          "opening": "曾祖愆期有名晉世，官至南",
+          "closing": "有名晉世，官至南蠻校尉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-070-wang-xinzhi-complete:p009"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "bd2_8y8_397",
+      "reading": "南史與宋書良吏傳均元嘉初。宋書裴松之傳記元嘉三年王歆之使徐州，供同一時期巡行制度對讀。",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p001",
+      "quote": "元嘉初，文帝遣大使巡行四方",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "bd2_8y8_397",
+      "source_quote": "元嘉初，文帝遣大使巡行四方",
+      "reading": "南史與宋書良吏傳均元嘉初。宋書裴松之傳記元嘉三年王歆之使徐州，供同一時期巡行制度對讀。",
+      "note": "南史與宋書良吏傳均元嘉初。宋書裴松之傳記元嘉三年王歆之使徐州，供同一時期巡行制度對讀。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review1-14",
+      "kind": "source_review",
+      "person_id": "bd2_8y8_397",
+      "source_quote": "兼散騎常侍王歆之等上言",
+      "reading": "聯名奏。宋書良吏傳並名孔默之。",
+      "note": "聯名奏。宋書良吏傳並名孔默之。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review4-0",
+      "kind": "source_review",
+      "person_id": "r33_ldy_qhx",
+      "source_quote": "宣威將軍、陳南頓二郡太守李元德清勤均平，奸盜止息。",
+      "reading": "陳、南頓兩郡，李元德官與治績。宋書另載進號寧朔將軍。",
+      "note": "陳、南頓兩郡，李元德官與治績。宋書另載進號寧朔將軍。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:textual_variant5-0",
+      "kind": "textual_variant",
+      "person_id": "nqv_wp1_qxs",
+      "source_quote": "彭城內史魏恭子廉惜修慎，在公忘私，安約守儉，久而彌固。",
+      "reading": "宋書點魏恭子為姓名，廉恪對廉惜。宋書賜絹五十匹、穀五百斛。",
+      "note": "宋書點魏恭子為姓名，廉恪對廉惜。宋書賜絹五十匹、穀五百斛。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review6-0",
+      "kind": "source_review",
+      "person_id": "wyy_60g_333",
+      "source_quote": "前宋縣令成浦爲政寬濟，遺詠在人。",
+      "reading": "「宋縣」為縣名。宋書作治政、遺詠在民。",
+      "note": "「宋縣」為縣名。宋書作治政、遺詠在民。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review7-0",
+      "kind": "source_review",
+      "person_id": "wdk_9mv_iba",
+      "source_quote": "前鮦陽令李熙國在事有方，人思其政。",
+      "reading": "宋書作民思其政。",
+      "note": "宋書作民思其政。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p007",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:textual_variant8-0",
+      "kind": "textual_variant",
+      "person_id": "8vt_pms_6c3",
+      "source_quote": "故山桑令何道自少清廉，白首彌厲。",
+      "reading": "南史有故，宋書少故。兩本皆言自少至白首。",
+      "note": "南史有故，宋書少故。兩本皆言自少至白首。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p008",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "bd2_8y8_397",
+      "source_quote": "應加褒賚，以勸於後。」各被褒賜。",
+      "reading": "奏語至後句收合，宋書分見元德進號和四人賜物。",
+      "note": "奏語至後句收合，宋書分見元德進號和四人賜物。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:source_review2-16",
+      "kind": "source_review",
+      "person_id": "bd2_8y8_397",
+      "source_quote": "歆之字叔道，河東人。",
+      "reading": "字、籍均與宋書王歆之傳合。",
+      "note": "字、籍均與宋書王歆之傳合。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p002",
+      "start_codepoint": 16,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:kinship9-0",
+      "kind": "kinship",
+      "person_id": "dhx_wp0_d3a",
+      "source_quote": "曾祖愆期有名晉世，官至南蠻校尉。",
+      "reading": "王歆之曾祖。宋書第65行另列祖尋之、父肇之。",
+      "note": "王歆之曾祖。宋書第65行另列祖尋之、父肇之。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p009",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-070-wang-xinzhi-complete:textual_variant3-0",
+      "kind": "textual_variant",
+      "person_id": "bd2_8y8_397",
+      "source_quote": "歆之位左戶尚書、光祿大夫，卒官。",
+      "reading": "南史作左戶尚書，宋書作左民尚書。卒官同。",
+      "note": "南史作左戶尚書，宋書作左民尚書。卒官同。",
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1748901,
+    "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+    "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+    "previous_review": "source-evidence/nanshi070-ruan-changzhi/volume-reading.json",
+    "headings": [],
+    "scope_decision": "第109行另入王歆之，先載其等上言，後載籍、字、仕卒。五吏各有具名、所任及治績，奏內各列附傳。曾祖愆期單敘晉世官歷。奏文依同一底本分段索引，正文未重抄。",
+    "inspected_sections": [
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 0,
+        "end_codepoint": 27
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 27,
+        "end_codepoint": 52
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 52,
+        "end_codepoint": 79
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 79,
+        "end_codepoint": 95
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 95,
+        "end_codepoint": 112
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 112,
+        "end_codepoint": 128
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 128,
+        "end_codepoint": 154
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 154,
+        "end_codepoint": 170
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 170,
+        "end_codepoint": 186
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "bd2_8y8_397",
+      "related_person_id": "dhx_wp0_d3a",
+      "relationship": "great_grandfather",
+      "source_term": "曾祖",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p009",
+      "quote": "曾祖愆期",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "quotation_readings": [
+    {
+      "speaker_person_id": "bd2_8y8_397",
+      "speaker_scope": "王歆之等聯奏",
+      "fragments": [
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p004",
+          "quote": "宣威將軍、陳南頓二郡太守李元德清勤均平，奸盜止息。",
+          "start_codepoint": 0,
+          "end_codepoint": 25
+        },
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p005",
+          "quote": "彭城內史魏恭子廉惜修慎，在公忘私，安約守儉，久而彌固。",
+          "start_codepoint": 0,
+          "end_codepoint": 27
+        },
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p006",
+          "quote": "前宋縣令成浦爲政寬濟，遺詠在人。",
+          "start_codepoint": 0,
+          "end_codepoint": 16
+        },
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p007",
+          "quote": "前鮦陽令李熙國在事有方，人思其政。",
+          "start_codepoint": 0,
+          "end_codepoint": 17
+        },
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p008",
+          "quote": "故山桑令何道自少清廉，白首彌厲。",
+          "start_codepoint": 0,
+          "end_codepoint": 16
+        },
+        {
+          "received_line": 109,
+          "paragraph_id": "c-nanshi-070-wang-xinzhi-complete:p002",
+          "quote": "應加褒賚，以勸於後。",
+          "start_codepoint": 0,
+          "end_codepoint": 10
+        }
+      ]
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/songshu/092-xunli-xunxing.json",
+      "chapter_id": "c-songshu-092-xunli-xunxing",
+      "paragraph_id": "c-songshu-092-xunli-xunxing:p001",
+      "quote": "兼散騎常侍孔默之、王歆之等上言",
+      "start_codepoint": 14,
+      "end_codepoint": 29
+    },
+    {
+      "chapter_path": "corpus/songshu/092-xunli-xunxing.json",
+      "chapter_id": "c-songshu-092-xunli-xunxing",
+      "paragraph_id": "c-songshu-092-xunli-xunxing:p001",
+      "quote": "乃進元德號寧朔將軍，恭子賜絹五十匹，穀五百斛，浦、熙國、道各賜絹三十匹，穀二百斛。",
+      "start_codepoint": 147,
+      "end_codepoint": 188
+    },
+    {
+      "chapter_path": "corpus/songshu/092-wangxinzhi.json",
+      "chapter_id": "c-songshu-092-wangxinzhi",
+      "paragraph_id": "c-songshu-092-wangxinzhi:p001",
+      "quote": "曾祖愆期，有名晉世，官至南蠻校尉。",
+      "start_codepoint": 12,
+      "end_codepoint": 29
+    },
+    {
+      "chapter_path": "corpus/songshu/092-wangxinzhi.json",
+      "chapter_id": "c-songshu-092-wangxinzhi",
+      "paragraph_id": "c-songshu-092-wangxinzhi:p002",
+      "quote": "歷顯官左民尚書，光祿大夫，卒官。",
+      "start_codepoint": 8,
+      "end_codepoint": 24
+    },
+    {
+      "chapter_path": "corpus/songshu/064-peisongzhi.json",
+      "chapter_id": "c-songshu-064-peisongzhi",
+      "paragraph_id": "c-songshu-064-peisongzhi:p004",
+      "quote": "撫軍參軍王歆之使徐州",
+      "start_codepoint": 98,
+      "end_codepoint": 108
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "四庫接阮長之子師門之後。",
+      "quote": "兼散騎常侍王歆之等上言",
+      "start_codepoint": 337,
+      "end_codepoint": 348
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "惜字同通行本。",
+      "quote": "彭城内史魏恭子亷惜脩慎在公忘私",
+      "start_codepoint": 370,
+      "end_codepoint": 385
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "四庫同記字籍與曾祖。",
+      "quote": "歆之字叔道河東人曾祖愆期有名晉世官至南蠻校尉",
+      "start_codepoint": 448,
+      "end_codepoint": 470
+    },
+    {
+      "path": "source-evidence/nanshi070-ji-han/external/nanshi070-siku-ws754421.wikitext",
+      "revision": 754421,
+      "sha256": "8ce3034bb4b06f4e164ed92f837b422ab151b8f1ad61e8a1c3fdbce453f101ff",
+      "line": 20,
+      "reading": "歆位對通行本歆之位，戶與宋書民。",
+      "quote": "歆位左戸尚書光祿大夫卒官",
+      "start_codepoint": 470,
+      "end_codepoint": 482
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 62,
+      "reading": "多見孔默之。",
+      "quote": "兼散騎常侍孔默之、王歆之等上言",
+      "start_codepoint": 14,
+      "end_codepoint": 29
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 62,
+      "reading": "恪字異於南史惜。",
+      "quote": "彭城內史魏恭子，廉恪修慎，在公忘私",
+      "start_codepoint": 57,
+      "end_codepoint": 74
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 62,
+      "reading": "五人褒賞詳情。",
+      "quote": "乃進元德號寧朔將軍，恭子賜絹五十匹，穀五百斛，浦、熙國、道各賜絹三十匹，穀二百斛。",
+      "start_codepoint": 147,
+      "end_codepoint": 188
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 65,
+      "reading": "字、籍、曾祖。",
+      "quote": "王歆之字叔道，河東人也。曾祖愆期，有名晉世，官至南蠻校尉。",
+      "start_codepoint": 0,
+      "end_codepoint": 29
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 65,
+      "reading": "宋書獨見祖、父。",
+      "quote": "祖尋之，光祿大夫。父肇之，豫章公相。",
+      "start_codepoint": 29,
+      "end_codepoint": 47
+    },
+    {
+      "path": "sources/songshu/songshu092-ws2195614.wikitext",
+      "revision": 2195614,
+      "sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
+      "line": 67,
+      "reading": "宋書作左民尚書。",
+      "quote": "歷顯官左民尚書，光祿大夫，卒官。",
+      "start_codepoint": 8,
+      "end_codepoint": 24
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      11
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

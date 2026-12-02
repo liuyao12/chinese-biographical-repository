@@ -1,0 +1,460 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/sui032-ws7904811.wikitext",
+      "title": "《隋書》卷三十二 經籍志",
+      "revision": 7904811,
+      "sha256": "cedd7d8e6fec362ee3be49a9db3b4dfaa5ab18ad72121ddd8a31d056c15b9f10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=7904811"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 43,
+      "half": "右",
+      "received_line": 107,
+      "quote": "青州刺史皇象九世孫也",
+      "reading": "姓名、祖皇象、賀瑒及五十卷。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=43",
+      "crop_box": [
+        618,
+        189,
+        805,
+        939
+      ],
+      "raster_size": [
+        1200,
+        1031
+      ],
+      "raster_sha256": "b109676b53ada05afa2eb267d9d6ae581a2a22b4e47319e1892961efc8043cc3",
+      "crop_sha256": "4e4bdc7bc98ac05feec87445d2e1707b7305381d475fbced454b48637d065761",
+      "local_crop_filename": "pdf-43-lineage-study-and-book.jpg"
+    },
+    {
+      "pdf_page": 43,
+      "half": "左",
+      "received_line": 109,
+      "quote": "因感心疾卒",
+      "reading": "壽光殿、母憂、卒及兩書。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=43",
+      "crop_box": [
+        375,
+        187,
+        591,
+        939
+      ],
+      "raster_size": [
+        1200,
+        1031
+      ],
+      "raster_sha256": "b109676b53ada05afa2eb267d9d6ae581a2a22b4e47319e1892961efc8043cc3",
+      "crop_sha256": "14eef30b2663009179c28d7687672d7593e2365caf310f2b7a96248a5df02707",
+      "local_crop_filename": "pdf-43-palace-death-and-books.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "皇侃",
+      "raw_spans": [
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 0,
+          "end_codepoint": 7,
+          "opening": "皇侃，吳郡人，",
+          "closing": "皇侃，吳郡人，"
+        },
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 18,
+          "end_codepoint": 113,
+          "opening": "少好學，師事賀瑒，精力專",
+          "closing": "帝善之，加員外散騎侍郎。"
+        },
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 0,
+          "end_codepoint": 72,
+          "opening": "侃性至孝，常日限誦孝經二",
+          "closing": "義，見重于世，學者傳焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-huang-kan-complete:p001",
+        "c-nanshi-071-huang-kan-complete:p002",
+        "c-nanshi-071-huang-kan-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "皇象",
+      "raw_spans": [
+        {
+          "first_line": 107,
+          "last_line": 107,
+          "start_codepoint": 7,
+          "end_codepoint": 18,
+          "opening": "青州刺史皇象九世孫也。",
+          "closing": "青州刺史皇象九世孫也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-huang-xiang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "aic_zin_ukj",
+      "reading": "梁書大同十一年（545）卒於夏首，時年五十八。",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "quote": "及至，因感心疾卒。",
+      "start_codepoint": 43,
+      "end_codepoint": 52
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-huang-kan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "皇侃，吳郡人",
+      "reading": "兩傳同籍，祖皇象之籍按三國志裴注作廣陵江都。",
+      "note": "兩傳同籍，祖皇象之籍按三國志裴注作廣陵江都。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-xiang-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "y01_t69_8dt",
+      "source_quote": "青州刺史皇象九世孫也。",
+      "reading": "兩書同稱九世孫。三國志注見皇象字休明，未明中間世次。",
+      "note": "兩書同稱九世孫。三國志注見皇象字休明，未明中間世次。",
+      "paragraph_id": "c-nanshi-071-huang-xiang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "tjy_d2k_ebv",
+      "source_quote": "少好學，師事賀瑒，精力專門，盡通其業",
+      "reading": "賀瑒為師；兼國子助教，依傳。",
+      "note": "賀瑒為師；兼國子助教，依傳。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:textual_variant2-49",
+      "kind": "textual_variant",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "撰禮記講疏五十卷。",
+      "reading": "南史、梁書皆五十；隋志同名書載九十九，另有《禮記義疏》四十八。形式與卷數各依其目。",
+      "note": "南史、梁書皆五十；隋志同名書載九十九，另有《禮記義疏》四十八。形式與卷數各依其目。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p002",
+      "start_codepoint": 49,
+      "end_codepoint": 58,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:source_review2-81",
+      "kind": "source_review",
+      "person_id": "fo7_f8v_rmf",
+      "source_quote": "梁武帝善之，加員外散騎侍郎",
+      "reading": "說禮記義之後加官，梁書有兼助教如故。",
+      "note": "說禮記義之後加官，梁書有兼助教如故。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p002",
+      "start_codepoint": 81,
+      "end_codepoint": 94,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:source_review3-5",
+      "kind": "source_review",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "常日限誦孝經二十遍，以擬觀世音經",
+      "reading": "常日誦數及所擬兩傳同。",
+      "note": "常日誦數及所擬兩傳同。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "start_codepoint": 5,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:kinship3-22",
+      "kind": "kinship",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "丁母憂還鄉里",
+      "reading": "母未具名，梁書內文另敘解職。",
+      "note": "母未具名，梁書內文另敘解職。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "start_codepoint": 22,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:chronology3-43",
+      "kind": "chronology",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "及至，因感心疾卒。",
+      "reading": "梁書大同十一年（545）卒於夏首，時年五十八。",
+      "note": "梁書大同十一年（545）卒於夏首，時年五十八。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "start_codepoint": 43,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-huang-kan-complete:source_review3-52",
+      "kind": "source_review",
+      "person_id": "aic_zin_ukj",
+      "source_quote": "所撰論語義、禮記義，見重于世",
+      "reading": "梁書載《論語義》十卷，隋志作《論語義疏》十卷。",
+      "note": "梁書載《論語義》十卷，隋志作《論語義疏》十卷。",
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "start_codepoint": 52,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-kong-ziqu/volume-reading.json",
+    "scope_decision": "皇侃目次傳 n107 到 n109。n107 分皇象官及親稱；賀瑒及邵陵王在皇侃學宦敘事內。",
+    "inspected_sections": [
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 0,
+        "end_codepoint": 7
+      },
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 7,
+        "end_codepoint": 18
+      },
+      {
+        "first_line": 107,
+        "last_line": 107,
+        "start_codepoint": 18,
+        "end_codepoint": 113
+      },
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 0,
+        "end_codepoint": 72
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "aic_zin_ukj",
+      "related_person_id": "y01_t69_8dt",
+      "relationship": "ninth_generation_ancestor",
+      "source_term": "九世孫",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-071-huang-xiang-complete:p001",
+      "quote": "皇象九世孫",
+      "start_codepoint": 4,
+      "end_codepoint": 9
+    },
+    {
+      "subject_person_id": "aic_zin_ukj",
+      "related_person_id": null,
+      "relationship": "mother",
+      "source_term": "母憂",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "quote": "丁母憂",
+      "start_codepoint": 22,
+      "end_codepoint": 25
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "aic_zin_ukj",
+      "title": "禮記講疏",
+      "received_line": 107,
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p002",
+      "quote": "禮記講疏五十卷",
+      "start_codepoint": 50,
+      "end_codepoint": 57
+    },
+    {
+      "person_id": "aic_zin_ukj",
+      "title": "論語義",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "quote": "論語義",
+      "start_codepoint": 54,
+      "end_codepoint": 57
+    },
+    {
+      "person_id": "aic_zin_ukj",
+      "title": "禮記義",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-071-huang-kan-complete:p003",
+      "quote": "禮記義",
+      "start_codepoint": 58,
+      "end_codepoint": 61
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "吳郡、皇象。",
+      "quote": "皇侃呉郡人青州刺史皇象九世孫也",
+      "start_codepoint": 190,
+      "end_codepoint": 205
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "五十。",
+      "quote": "撰禮記講疏五十卷",
+      "start_codepoint": 244,
+      "end_codepoint": 252
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 30,
+      "reading": "卒與二書。",
+      "quote": "因感心疾卒所撰論語義禮記義見重於世",
+      "start_codepoint": 322,
+      "end_codepoint": 339
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 126,
+      "reading": "九世孫。",
+      "quote": "皇侃，吳郡人，青州刺史皇象九世孫也。",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 126,
+      "reading": "五十。",
+      "quote": "撰《禮記講疏》五十卷",
+      "start_codepoint": 84,
+      "end_codepoint": 94
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 126,
+      "reading": "545年、夏首、五十八。",
+      "quote": "{{YL|大同十一年}}，卒於夏首，時年五十八。",
+      "start_codepoint": 197,
+      "end_codepoint": 221
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 126,
+      "reading": "十卷。",
+      "quote": "所撰《論語義》十卷，與《禮記義》並見重於世",
+      "start_codepoint": 221,
+      "end_codepoint": 242
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/sui032-ws7904811.wikitext",
+      "revision": 7904811,
+      "sha256": "cedd7d8e6fec362ee3be49a9db3b4dfaa5ab18ad72121ddd8a31d056c15b9f10",
+      "line": 490,
+      "reading": "九十九。",
+      "quote": "《禮記講疏》九十九卷皇侃撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/sui032-ws7904811.wikitext",
+      "revision": 7904811,
+      "sha256": "cedd7d8e6fec362ee3be49a9db3b4dfaa5ab18ad72121ddd8a31d056c15b9f10",
+      "line": 492,
+      "reading": "四十八。",
+      "quote": "《禮記義疏》四十八卷皇侃撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/jin075-xun-rui-and-song/sui032-ws7904811.wikitext",
+      "revision": 7904811,
+      "sha256": "cedd7d8e6fec362ee3be49a9db3b4dfaa5ab18ad72121ddd8a31d056c15b9f10",
+      "line": 994,
+      "reading": "十卷。",
+      "quote": "《論語義疏》十卷皇侃撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/sanguozhi/063-zhaoda.json",
+      "chapter_id": "c-sanguozhi-063-zhaoda",
+      "paragraph_id": "c-sanguozhi-063-zhaoda:line043-pei01-01",
+      "reading": "三國志裴注引《吳錄》皇象名、字和籍，並敘書藝。",
+      "quote": "皇象字休明，廣陵江都人。",
+      "start_codepoint": 6,
+      "end_codepoint": 18
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      43
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

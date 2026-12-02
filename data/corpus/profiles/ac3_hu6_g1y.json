@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "司馬端",
-    "端"
+    "端",
+    "敬文"
   ],
   "titles": [
     {
@@ -148,6 +149,59 @@
       "chapter_id": "c-nanqishu-045-daosheng-complete",
       "source_id": "s-nanqishu-045-daosheng-complete-ws2273185",
       "work_title": "南齊書"
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "南史卷七十一·司馬端",
+      "paragraph_id": "c-nanshi-071-sima-duan-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "父端字敬文，齊奉朝請，始安王遙光使掌文記。遙光之敗，曹武入城見之，端曰：「身蒙始安厚恩，君宜見殺。」武叱令速去。答曰：「死生命也，君見事不捷，便以義師為賊。」武舍之去，尋兵至見殺。",
+      "paragraph_ids": [
+        "c-nanshi-071-sima-duan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-071-sima-duan-complete:p001:m0001",
+        "c-nanshi-071-sima-duan-complete:p001:m0003",
+        "c-nanshi-071-sima-duan-complete:p001:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-071-sima-duan-complete:p001:m0001": "c-nanshi-071-sima-duan-complete:p001",
+        "c-nanshi-071-sima-duan-complete:p001:m0003": "c-nanshi-071-sima-duan-complete:p001",
+        "c-nanshi-071-sima-duan-complete:p001:m0033": "c-nanshi-071-sima-duan-complete:p001"
+      },
+      "mention_id": "c-nanshi-071-sima-duan-complete:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-071-sima-duan-complete:p001:m0001",
+          "mention_ids": [
+            "c-nanshi-071-sima-duan-complete:p001:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-071-sima-duan-complete:p001:m0003",
+          "mention_ids": [
+            "c-nanshi-071-sima-duan-complete:p001:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-071-sima-duan-complete:p001:m0033",
+          "mention_ids": [
+            "c-nanshi-071-sima-duan-complete:p001:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-071",
+      "chapter_id": "c-nanshi-071-sima-duan-complete",
+      "source_id": "s-nanshi-071-sima-duan-complete-ws1532354",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -204,6 +258,33 @@
           "source-evidence/nanshi041-xiaoyaoguang/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-071-sima-duan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-071",
+      "source_id": "s-nanshi-071-sima-duan-complete-ws1532354",
+      "source": {
+        "title": "南史卷七十一·司馬端",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532354",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532354",
+        "revision_id": 1532354,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十一·司馬端",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+        "raw_file_sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi071-sima-jun/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -226,6 +307,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-041-xiaoyaoguang-complete",
       "source_id": "s-nanshi-041-xiaoyaoguang-complete-ws754402"
+    },
+    {
+      "id": "c-nanshi-071-sima-duan-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "ac3_hu6_g1y",
+      "source_quote": "父端字敬文，齊奉朝請",
+      "reading": "梁書同父及官，南史獨載字。齊書河內，同遙光掌書記。",
+      "note": "梁書同父及官，南史獨載字。齊書河內，同遙光掌書記。",
+      "paragraph_id": "c-nanshi-071-sima-duan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-071-sima-duan-complete",
+      "source_id": "s-nanshi-071-sima-duan-complete-ws1532354"
+    },
+    {
+      "id": "c-nanshi-071-sima-duan-complete:chronology1-21",
+      "kind": "chronology",
+      "person_id": "ac3_hu6_g1y",
+      "source_quote": "遙光之敗",
+      "reading": "始安王遙光之事在南齊永元元年（499），端見殺。",
+      "note": "始安王遙光之事在南齊永元元年（499），端見殺。",
+      "paragraph_id": "c-nanshi-071-sima-duan-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 25,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-071-sima-duan-complete",
+      "source_id": "s-nanshi-071-sima-duan-complete-ws1532354"
     }
   ],
   "person_ids": [

@@ -1,0 +1,390 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 38,
+      "half": "左",
+      "received_line": 67,
+      "quote": "卞華字昭岳",
+      "reading": "昭岳、宛句及六世祖、給事中父。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=38",
+      "crop_box": [
+        308,
+        192,
+        424,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1041
+      ],
+      "raster_sha256": "9f01d50d983805c546b11992930fc9ee4b3bc17611c95825b8974f7def6d8ce1",
+      "crop_sha256": "f1d622187e31f4c23c43577f8a7fa88c1809bb88c708906ff710879320e23594",
+      "local_crop_filename": "pdf-38-name-and-family.jpg"
+    },
+    {
+      "pdf_page": 38,
+      "half": "左",
+      "received_line": 69,
+      "quote": "鍾律絶學至華乃通焉",
+      "reading": "末官至吳令，無卒字。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=38",
+      "crop_box": [
+        40,
+        192,
+        371,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1041
+      ],
+      "raster_sha256": "9f01d50d983805c546b11992930fc9ee4b3bc17611c95825b8974f7def6d8ce1",
+      "crop_sha256": "6c8be4820209e7248eae30238b6dd04c398ce8b823fb0b0b2a04f61884e0cc09",
+      "local_crop_filename": "pdf-38-education-roles-and-final-line.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "卞華",
+      "raw_spans": [
+        {
+          "first_line": 67,
+          "last_line": 67,
+          "start_codepoint": 0,
+          "end_codepoint": 12,
+          "opening": "卞華字昭岳，濟陰宛句人，",
+          "closing": "卞華字昭岳，濟陰宛句人，"
+        },
+        {
+          "first_line": 69,
+          "last_line": 69,
+          "start_codepoint": 0,
+          "end_codepoint": 116,
+          "opening": "華幼孤貧好學，年十四，召",
+          "closing": "位尚書儀曹郎，吳令，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-bian-hua-complete:p001",
+        "c-nanshi-071-bian-hua-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "卞壼",
+      "raw_spans": [
+        {
+          "first_line": 67,
+          "last_line": 67,
+          "start_codepoint": 12,
+          "end_codepoint": 23,
+          "opening": "晉驃騎將軍壼六世孫也。",
+          "closing": "晉驃騎將軍壼六世孫也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-bian-hu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "卞倫之",
+      "raw_spans": [
+        {
+          "first_line": 67,
+          "last_line": 67,
+          "start_codepoint": 23,
+          "end_codepoint": 32,
+          "opening": "父倫之，齊給事中。",
+          "closing": "父倫之，齊給事中。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-bian-lunzhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "lfp_2k5_7vl",
+      "reading": "梁天監（502至519）中。梁書另敘天監初為臨川王參軍，然後轉安成王功曹，王為蕭秀。",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "quote": "梁天監中，為安成王功曹參軍，兼五經博士",
+      "start_codepoint": 45,
+      "end_codepoint": 64
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-bian-hua-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "卞華字昭岳，濟陰宛句人",
+      "reading": "南史四庫與嘉靖昭岳、宛句；梁書字昭丘、冤句。",
+      "note": "南史四庫與嘉靖昭岳、宛句；梁書字昭丘、冤句。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hu-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "4z4_ujq_8yo",
+      "source_quote": "晉驃騎將軍壼六世孫也。",
+      "reading": "按《晉書》卷七十濟陰冤句卞壼及驃騎追贈，梁書忠貞公。中間世系未見於本傳。",
+      "note": "按《晉書》卷七十濟陰冤句卞壼及驃騎追贈，梁書忠貞公。中間世系未見於本傳。",
+      "paragraph_id": "c-nanshi-071-bian-hu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-lunzhi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "wae_e5q_6xa",
+      "source_quote": "父倫之，齊給事中。",
+      "reading": "卞倫之為卞華父，梁書同官。",
+      "note": "卞倫之為卞華父，梁書同官。",
+      "paragraph_id": "c-nanshi-071-bian-lunzhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hua-complete:source_review2-7",
+      "kind": "source_review",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "年十四，召補國子生，通周易。",
+      "reading": "十四已通周易，隨後遍習五經。",
+      "note": "十四已通周易，隨後遍習五經。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "start_codepoint": 7,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hua-complete:source_review2-29",
+      "kind": "source_review",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "與平原明山賓、會稽賀瑒同業友善。",
+      "reading": "同業者按兩人姓名、籍貫相連。",
+      "note": "同業者按兩人姓名、籍貫相連。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "start_codepoint": 29,
+      "end_codepoint": 45,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hua-complete:chronology2-45",
+      "kind": "chronology",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "梁天監中，為安成王功曹參軍，兼五經博士",
+      "reading": "梁天監（502至519）中。梁書另敘天監初為臨川王參軍，然後轉安成王功曹，王為蕭秀。",
+      "note": "梁天監（502至519）中。梁書另敘天監初為臨川王參軍，然後轉安成王功曹，王為蕭秀。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "start_codepoint": 45,
+      "end_codepoint": 64,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hua-complete:source_review2-88",
+      "kind": "source_review",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "江左以來，鍾律絕學，至華乃通焉。",
+      "reading": "梁書作鐘律，兩傳均以卞華承鍾律。",
+      "note": "梁書作鐘律，兩傳均以卞華承鍾律。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "start_codepoint": 88,
+      "end_codepoint": 104,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-bian-hua-complete:textual_variant2-104",
+      "kind": "textual_variant",
+      "person_id": "lfp_2k5_7vl",
+      "source_quote": "位尚書儀曹郎，吳令，卒。",
+      "reading": "通行南史、梁書均終於吳令；四庫、嘉靖只敘官至吳令，無卒字。",
+      "note": "通行南史、梁書均終於吳令；四庫、嘉靖只敘官至吳令，無卒字。",
+      "paragraph_id": "c-nanshi-071-bian-hua-complete:p002",
+      "start_codepoint": 104,
+      "end_codepoint": 116,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-sima-jun/volume-reading.json",
+    "scope_decision": "卞華主傳起 n67，敘至 n69。n67 另分有官及譜系的六世祖壼及父倫之。 n69 明、賀為同學，安成王為府主，均在卞華傳中。",
+    "inspected_sections": [
+      {
+        "first_line": 67,
+        "last_line": 67,
+        "start_codepoint": 0,
+        "end_codepoint": 12
+      },
+      {
+        "first_line": 67,
+        "last_line": 67,
+        "start_codepoint": 12,
+        "end_codepoint": 23
+      },
+      {
+        "first_line": 67,
+        "last_line": 67,
+        "start_codepoint": 23,
+        "end_codepoint": 32
+      },
+      {
+        "first_line": 69,
+        "last_line": 69,
+        "start_codepoint": 0,
+        "end_codepoint": 116
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "lfp_2k5_7vl",
+      "related_person_id": "4z4_ujq_8yo",
+      "relationship": "sixth_generation_ancestor",
+      "source_term": "六世孫",
+      "received_line": 67,
+      "paragraph_id": "c-nanshi-071-bian-hu-complete:p001",
+      "quote": "壼六世孫",
+      "start_codepoint": 5,
+      "end_codepoint": 9
+    },
+    {
+      "subject_person_id": "lfp_2k5_7vl",
+      "related_person_id": "wae_e5q_6xa",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 67,
+      "paragraph_id": "c-nanshi-071-bian-lunzhi-complete:p001",
+      "quote": "父倫之",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 25,
+      "reading": "昭岳、宛句。",
+      "quote": "卞華字昭岳濟隂宛句人",
+      "start_codepoint": 1205,
+      "end_codepoint": 1215
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 25,
+      "reading": "六世祖及父。",
+      "quote": "晉驃騎將軍壼六世孫也父倫之齊給事中",
+      "start_codepoint": 1215,
+      "end_codepoint": 1232
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 25,
+      "reading": "四庫到令，無卒。",
+      "quote": "鍾律絶學至華乃通焉位尚書儀曹郎呉令",
+      "start_codepoint": 1309,
+      "end_codepoint": 1326
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 98,
+      "reading": "昭丘、冤句。",
+      "quote": "卞華字昭丘，濟陰冤句人也。",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 98,
+      "reading": "並載忠貞公。",
+      "quote": "晉驃騎將軍忠貞公壼六世孫。父倫之，給事中。",
+      "start_codepoint": 15,
+      "end_codepoint": 36
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 102,
+      "reading": "前任與次第。",
+      "quote": "天監初，遷臨川王參軍事，兼國子助教，轉安成王功曹參軍，兼《五經》博士",
+      "start_codepoint": 24,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 102,
+      "reading": "鐘律；仕終。",
+      "quote": "江左以來，鐘律絕學，至華乃通焉。遷尚書儀曹郎，出爲吳令，卒。",
+      "start_codepoint": 82,
+      "end_codepoint": 112
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/jinshu/070-bianhu.json",
+      "chapter_id": "c-jinshu-070-bianhu",
+      "paragraph_id": "c-jinshu-070-bianhu:p001",
+      "reading": "卞壼原傳姓名及籍。",
+      "quote": "卞壼字望之，濟陰冤句人也。",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      38
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

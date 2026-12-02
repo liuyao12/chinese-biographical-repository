@@ -1,0 +1,540 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "title": "《南史》卷七十一四庫本",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754422"
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "title": "《梁書》卷四十八 儒林",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1442756"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 35,
+      "half": "右",
+      "received_line": 51,
+      "quote": "為廣漢王國右常侍",
+      "reading": "嚴植之首、守喪、康樂令。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=35",
+      "crop_box": [
+        618,
+        214,
+        931,
+        950
+      ],
+      "raster_size": [
+        1200,
+        1023
+      ],
+      "raster_sha256": "a5a9420b70a3df3154b14151251c277cdede94916d3096f0dbcd0fd828b6eeef",
+      "crop_sha256": "62cecbe49d78265df1a92dce1ff9cbe6587ab7e56f000f1e0710cfc3a4384e1a",
+      "local_crop_filename": "pdf-35-title-prince-and-county.jpg"
+    },
+    {
+      "pdf_page": 35,
+      "half": "左",
+      "received_line": 53,
+      "quote": "五經博士",
+      "reading": "主凶禮、五館及卒於館。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=35",
+      "crop_box": [
+        197,
+        212,
+        577,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1023
+      ],
+      "raster_sha256": "a5a9420b70a3df3154b14151251c277cdede94916d3096f0dbcd0fd828b6eeef",
+      "crop_sha256": "495af3908981cddf75c5d6182972ab8f691a79ad9681a1695d71810134068340",
+      "local_crop_filename": "pdf-35-academies-and-death.jpg"
+    },
+    {
+      "pdf_page": 36,
+      "half": "右",
+      "received_line": 55,
+      "quote": "凶禮儀注四百七十九卷",
+      "reading": "卷數在卷面跨直行處。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=36",
+      "crop_box": [
+        1058,
+        212,
+        1162,
+        937
+      ],
+      "raster_size": [
+        1200,
+        1033
+      ],
+      "raster_sha256": "4ccde127c042353a6556ea91acbe792a4f1303a2bf4b6a6e9b6614b821accd90",
+      "crop_sha256": "dcfb03a0c7ad930b3c53d564d7c89c7977b1860a8935545e58be38a9a6dd46d3",
+      "local_crop_filename": "pdf-36-book-and-count.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "嚴植之",
+      "raw_spans": [
+        {
+          "first_line": 49,
+          "last_line": 49,
+          "start_codepoint": 0,
+          "end_codepoint": 81,
+          "opening": "嚴植之字孝源，建平秭歸人",
+          "closing": "遭父憂，因菜食二十三載。"
+        },
+        {
+          "first_line": 51,
+          "last_line": 51,
+          "start_codepoint": 0,
+          "end_codepoint": 76,
+          "opening": "仕齊為廣漢王國右常侍，仍",
+          "closing": "植之在縣清白，人吏稱之。"
+        },
+        {
+          "first_line": 53,
+          "last_line": 53,
+          "start_codepoint": 0,
+          "end_codepoint": 143,
+          "opening": "梁天監二年，詔求通儒修五",
+          "closing": "，生徒為市宅，乃得成喪。"
+        },
+        {
+          "first_line": 55,
+          "last_line": 55,
+          "start_codepoint": 0,
+          "end_codepoint": 164,
+          "opening": "植之性慈仁，好行陰德，在",
+          "closing": "撰凶禮儀注四百七十九卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-071-yan-zhizhi-complete:p001",
+        "c-nanshi-071-yan-zhizhi-complete:p002",
+        "c-nanshi-071-yan-zhizhi-complete:p003",
+        "c-nanshi-071-yan-zhizhi-complete:p004"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "kix_r92_2ed_J",
+      "reading": "蕭子峻初封廣漢，後改衡陽。依卷四十四永泰元年（498）見殺；本傳因前官，仍以廣漢王稱。",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p002",
+      "quote": "為廣漢王國右常侍，仍侍王讀。及王誅",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "person_id": "epk_m44_bi8",
+      "reading": "天監二年（503）典凶禮。徐勉表亦載任掌。",
+      "received_line": 53,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "quote": "梁天監二年，詔求通儒修五禮，有司奏植之主凶禮。",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "person_id": "epk_m44_bi8",
+      "reading": "天監四年（505）五館、兼博士。",
+      "received_line": 53,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "quote": "四年，初置五經博士，各開館教授，以植之兼五經博士。",
+      "start_codepoint": 23,
+      "end_codepoint": 48
+    },
+    {
+      "person_id": "epk_m44_bi8",
+      "reading": "梁書另系天監六年（507）遷中撫軍記室參軍，七年（508）卒於館，五十二。",
+      "received_line": 53,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "quote": "遷中撫記室參軍，猶兼博士。卒於館。",
+      "start_codepoint": 91,
+      "end_codepoint": 108
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "嚴植之字孝源，建平秭歸人也。",
+      "reading": "梁書傳首同，另載祖欽官；南齊書劉瓛傳弟子嚴植沿既有候選繫。",
+      "note": "梁書傳首同，另載祖欽官；南齊書劉瓛傳弟子嚴植沿既有候選繫。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:kinship1-68",
+      "kind": "kinship",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "少遭父憂，因菜食二十三載。",
+      "reading": "父未具名；梁書再敘得病後止。",
+      "note": "父未具名；梁書再敘得病後止。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p001",
+      "start_codepoint": 68,
+      "end_codepoint": 81,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:chronology2-2",
+      "kind": "chronology",
+      "person_id": "kix_r92_2ed_J",
+      "source_quote": "為廣漢王國右常侍，仍侍王讀。及王誅",
+      "reading": "蕭子峻初封廣漢，後改衡陽。依卷四十四永泰元年（498）見殺；本傳因前官，仍以廣漢王稱。",
+      "note": "蕭子峻初封廣漢，後改衡陽。依卷四十四永泰元年（498）見殺；本傳因前官，仍以廣漢王稱。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p002",
+      "start_codepoint": 2,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:source_review2-26",
+      "kind": "source_review",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "植之獨奔哭，手營殯斂",
+      "reading": "南齊書卷五十五載同王侍讀嚴桓之亦哭王，兩字異名，按各自來源存。",
+      "note": "南齊書卷五十五載同王侍讀嚴桓之亦哭王，兩字異名，按各自來源存。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p002",
+      "start_codepoint": 26,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:textual_variant2-58",
+      "kind": "textual_variant",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "後為康樂令",
+      "reading": "南史令，梁書康樂侯相；各留本稱。",
+      "note": "南史令，梁書康樂侯相；各留本稱。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p002",
+      "start_codepoint": 58,
+      "end_codepoint": 63,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "梁天監二年，詔求通儒修五禮，有司奏植之主凶禮。",
+      "reading": "天監二年（503）典凶禮。徐勉表亦載任掌。",
+      "note": "天監二年（503）典凶禮。徐勉表亦載任掌。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:chronology3-23",
+      "kind": "chronology",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "四年，初置五經博士，各開館教授，以植之兼五經博士。",
+      "reading": "天監四年（505）五館、兼博士。",
+      "note": "天監四年（505）五館、兼博士。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "start_codepoint": 23,
+      "end_codepoint": 48,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:chronology3-91",
+      "kind": "chronology",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "遷中撫記室參軍，猶兼博士。卒於館。",
+      "reading": "梁書另系天監六年（507）遷中撫軍記室參軍，七年（508）卒於館，五十二。",
+      "note": "梁書另系天監六年（507）遷中撫軍記室參軍，七年（508）卒於館，五十二。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p003",
+      "start_codepoint": 91,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:source_review4-47",
+      "kind": "source_review",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "六日而死，為棺斂殯之",
+      "reading": "山行所見者未能答姓名，六日卒；與下黃氏兩事。",
+      "note": "山行所見者未能答姓名，六日卒；與下黃氏兩事。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p004",
+      "start_codepoint": 47,
+      "end_codepoint": 57,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:source_review4-86",
+      "kind": "source_review",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "姓黃，家本荊州，為人傭賃。疾篤，船主將發，棄之於岸",
+      "reading": "荊州傭人只稱黃姓，治一年愈，兩本同所述。",
+      "note": "荊州傭人只稱黃姓，治一年愈，兩本同所述。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p004",
+      "start_codepoint": 86,
+      "end_codepoint": 111,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-071-yan-zhizhi-complete:source_review4-151",
+      "kind": "source_review",
+      "person_id": "epk_m44_bi8",
+      "source_quote": "所撰凶禮儀注四百七十九卷。",
+      "reading": "書名與卷數兩史同。",
+      "note": "書名與卷數兩史同。",
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p004",
+      "start_codepoint": 151,
+      "end_codepoint": 164,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "epk_m44_bi8",
+      "other_person_id": "bgf_87v_3ll",
+      "reading": "南齊書孝義江泌段作嚴桓之。侍讀、哭同王高度相近，姓名不同，先保兩見證原標供待考。",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p002",
+      "quote": "及王誅，國人莫敢視，植之獨奔哭",
+      "start_codepoint": 16,
+      "end_codepoint": 31
+    }
+  ],
+  "volume_scope": {
+    "revision": 1532354,
+    "raw_path": "sources/nanshi/nanshi071-ws1532354.wikitext",
+    "sha256": "cf6d6e50afaf5d9a07ecda4d0ac26726278c41d8b1fbe961c6196f1006289a8b",
+    "previous_review": "source-evidence/nanshi071-he-tongzhi/volume-reading.json",
+    "scope_decision": "嚴植之目次傳起 n49，正文全至 n55。末段兩事, 以嚴植之救治為共同敘事，受治者一無名者一僅黃氏。黃氏嵌入語、兩人不同身份及結局各有原文錨。祖欽只見梁書對校。",
+    "inspected_sections": [
+      {
+        "first_line": 49,
+        "last_line": 49,
+        "start_codepoint": 0,
+        "end_codepoint": 81
+      },
+      {
+        "first_line": 51,
+        "last_line": 51,
+        "start_codepoint": 0,
+        "end_codepoint": 76
+      },
+      {
+        "first_line": 53,
+        "last_line": 53,
+        "start_codepoint": 0,
+        "end_codepoint": 143
+      },
+      {
+        "first_line": 55,
+        "last_line": 55,
+        "start_codepoint": 0,
+        "end_codepoint": 164
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "epk_m44_bi8",
+      "related_person_id": null,
+      "relationship": "father",
+      "source_term": "父憂",
+      "received_line": 49,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p001",
+      "quote": "少遭父憂",
+      "start_codepoint": 68,
+      "end_codepoint": 72
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": null,
+      "source_speaker": "姓黃的荊州傭人",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p004",
+      "quote": "姓黃，家本荊州，為人傭賃。疾篤，船主將發，棄之於岸",
+      "start_codepoint": 86,
+      "end_codepoint": 111
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "epk_m44_bi8",
+      "title": "凶禮儀注",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-071-yan-zhizhi-complete:p004",
+      "quote": "凶禮儀注四百七十九卷",
+      "start_codepoint": 153,
+      "end_codepoint": 163
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "姓名字與地。",
+      "quote": "嚴植之字孝源建平秭歸人也",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "廣漢王、右常侍、侍讀。",
+      "quote": "仕齊為廣漢王國右常侍仍侍王讀及王誅",
+      "start_codepoint": 80,
+      "end_codepoint": 97
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "二年主凶。",
+      "quote": "梁{{YL|天監二年}}詔求通儒修五禮有司奏植之主凶禮",
+      "start_codepoint": 143,
+      "end_codepoint": 170
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "四年兼博士。",
+      "quote": "四年初置五經博士各開館教授以植之兼五經博士",
+      "start_codepoint": 170,
+      "end_codepoint": 191
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "中撫、卒館，不繫年。",
+      "quote": "中撫記室參軍猶兼博士卒於館",
+      "start_codepoint": 228,
+      "end_codepoint": 241
+    },
+    {
+      "path": "source-evidence/nanshi071-fu-manrong/external/nanshi071-siku-ws754422.wikitext",
+      "revision": 754422,
+      "sha256": "8b2866cee911025b562f2efbe6dee78b189bf7aa482286f4ac814ebb09e2ae54",
+      "line": 24,
+      "reading": "書與卷數。",
+      "quote": "所撰凶禮儀注四百七十九卷",
+      "start_codepoint": 392,
+      "end_codepoint": 404
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 70,
+      "reading": "梁書獨載祖。",
+      "quote": "祖欽，宋通直散騎常侍。",
+      "start_codepoint": 16,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 74,
+      "reading": "永明（483至493）間起家。",
+      "quote": "齊永明中，始起家爲廬陵王國侍郎，遷廣漢王國右常侍。",
+      "start_codepoint": 2,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 74,
+      "reading": "侯相。",
+      "quote": "尋爲康樂侯相，在縣清白，民吏稱之。",
+      "start_codepoint": 82,
+      "end_codepoint": 99
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 74,
+      "reading": "507遷、508年卒，五十二。",
+      "quote": "六年，遷中撫軍記室參軍，猶兼博士。七年，卒于館，時年五十二。",
+      "start_codepoint": 197,
+      "end_codepoint": 227
+    },
+    {
+      "path": "source-evidence/nanshi057-fan-zhen-xu/external/liang048-ws1442756.wikitext",
+      "revision": 1442756,
+      "sha256": "a0145b8d1b749d402046eef7e36b5c407f12f8d2e857071e596581d54d542a10",
+      "line": 76,
+      "reading": "卷數一致。",
+      "quote": "撰《凶禮儀注》四百七十九卷。",
+      "start_codepoint": 175,
+      "end_codepoint": 189
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_path": "corpus/nanshi/044-xiao-zijun-complete.json",
+      "chapter_id": "c-nanshi-044-xiao-zijun-complete",
+      "paragraph_id": "c-nanshi-044-xiao-zijun-complete:p001",
+      "reading": "子峻廣漢封及誅年。",
+      "quote": "永明七年封廣漢郡王建武中改封永泰元年見殺",
+      "start_codepoint": 17,
+      "end_codepoint": 37
+    },
+    {
+      "chapter_path": "corpus/nanqishu/055-filial-complete.json",
+      "chapter_id": "c-nanqishu-055-filial-complete",
+      "paragraph_id": "c-nanqishu-055-filial-complete:p035",
+      "reading": "嚴桓之異名同王。",
+      "quote": "時廣漢王侍讀嚴桓之亦哭王盡哀",
+      "start_codepoint": 88,
+      "end_codepoint": 102
+    },
+    {
+      "chapter_path": "corpus/nanshi/060-xu-mian-complete.json",
+      "chapter_id": "c-nanshi-060-xu-mian-complete",
+      "paragraph_id": "c-nanshi-060-xu-mian-complete:p012",
+      "reading": "徐勉表的官、任。",
+      "quote": "中軍騎兵參軍嚴植之掌凶禮",
+      "start_codepoint": 425,
+      "end_codepoint": 437
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      35,
+      36
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}
