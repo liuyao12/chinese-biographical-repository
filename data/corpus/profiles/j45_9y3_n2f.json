@@ -6,7 +6,9 @@
   "identity_note": "與龔貴嬪居望仙閣。",
   "review": "ai_provisional",
   "names": [
-    "孔貴嬪"
+    "孔貴嬪",
+    "孔貴人",
+    "孔氏"
   ],
   "titles": [
     {
@@ -230,6 +232,50 @@
       "chapter_id": "c-nanshi-065-chen-yin-houzhu-complete",
       "source_id": "s-nanshi-065-chen-yin-houzhu-complete-ws2359936",
       "work_title": "南史"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "南史卷七十七·孔範",
+      "paragraph_id": "c-nanshi-077-kong-fan-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "，尤見親愛。後主性愚狠，惡聞過失，每有惡事，范必曲為文飾，稱揚讚美。時孔貴人絕愛幸，范與孔氏結為兄妹，寵遇優渥，言聽計從。朝廷公卿咸畏范，範因驕矜，以為文武才能舉朝莫及。從容白後主曰：「外間諸將，起自行伍，匹夫敵耳。深見遠慮，豈其所知。」後主以問施文慶，文慶畏範，益以為然。自",
+      "paragraph_ids": [
+        "c-nanshi-077-kong-fan-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-077-kong-fan-complete:p002:m0095",
+        "c-nanshi-077-kong-fan-complete:p002:m0104"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-077-kong-fan-complete:p002:m0095": "c-nanshi-077-kong-fan-complete:p002",
+        "c-nanshi-077-kong-fan-complete:p002:m0104": "c-nanshi-077-kong-fan-complete:p002"
+      },
+      "mention_id": "c-nanshi-077-kong-fan-complete:p002:m0095",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-077-kong-fan-complete:p002:m0095",
+          "mention_ids": [
+            "c-nanshi-077-kong-fan-complete:p002:m0095"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-077-kong-fan-complete:p002:m0104",
+          "mention_ids": [
+            "c-nanshi-077-kong-fan-complete:p002:m0104"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -355,6 +401,33 @@
           "source-evidence/nanshi065-houzhu-early-sons/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272",
+      "source": {
+        "title": "南史卷七十七·孔範",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "revision_id": 2124272,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十七·孔範",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+        "raw_file_sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi077-kong-fan/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -363,6 +436,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-077-kong-fan-complete:kinship2-102",
+      "kind": "kinship",
+      "person_id": "j45_9y3_n2f",
+      "source_quote": "范與孔氏結為兄妹",
+      "reading": "陳後主孔貴人。關係據「結為兄妹」，本段未書出生親屬。",
+      "note": "陳後主孔貴人。關係據「結為兄妹」，本段未書出生親屬。",
+      "paragraph_id": "c-nanshi-077-kong-fan-complete:p002",
+      "start_codepoint": 102,
+      "end_codepoint": 110,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272"
+    }
+  ],
   "person_ids": [
     "j45_9y3_n2f"
   ],

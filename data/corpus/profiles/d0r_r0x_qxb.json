@@ -54,6 +54,59 @@
       "chapter_id": "c-nanqishu-059-western-polities-complete",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
       "work_title": "南齊書"
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·楊難當至楊文弘",
+      "paragraph_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "楊難當自立為秦王，宋文帝遣裴方明討之，難當奔魏。其兄子文德又聚眾葭蘆，宋因授以爵位。魏又攻之，文德奔漢中。從弟僧嗣又自立，復戍葭蘆，卒。文德弟文度立，以弟文弘為白水太守，屯武興。宋世以為武都王。武興之國自於此矣。",
+      "paragraph_ids": [
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027",
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0047",
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0068"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0047": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+        "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0068": "c-nanshi-079-wu-xing-earlier-kings-complete:p001"
+      },
+      "mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027",
+          "mention_ids": [
+            "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0047",
+          "mention_ids": [
+            "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0047"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0068",
+          "mention_ids": [
+            "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0068"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-wu-xing-earlier-kings-complete",
+      "source_id": "s-nanshi-079-wu-xing-earlier-kings-complete-ws2638633",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -83,18 +136,116 @@
           "source-evidence/nanqi059-roll/western-polities-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-079-wu-xing-earlier-kings-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-wu-xing-earlier-kings-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·楊難當至楊文弘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·楊難當至楊文弘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-wu-xing/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan079wuxing-wen-du-brother",
+      "subject_person_id": "pey_i12_x0q",
+      "object_person_id": "d0r_r0x_qxb",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-wu-xing-earlier-kings-complete",
+          "source_id": "s-nanshi-079-wu-xing-earlier-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+          "quote": "楊難當自立為秦王，宋文帝遣裴方明討之，難當奔魏。其兄子文德又聚眾葭蘆，宋因授以爵位。魏又攻之，文德奔漢中。從弟僧嗣又自立，復戍葭蘆，卒。文德弟文度立，以弟文弘為白水太守，屯武興。宋世以為武都王。武興之國自於此矣。",
+          "subject_person_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0071",
+          "object_person_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "d0r_r0x_qxb": "楊文德（楊難當從兄子）"
+    "d0r_r0x_qxb": "楊文德（楊難當從兄子）",
+    "pey_i12_x0q": "楊文慶（齊書名，宋書、南史作文度）"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-079-wu-xing-earlier-kings-complete:kinship1-24",
+      "kind": "kinship",
+      "person_id": "d0r_r0x_qxb",
+      "source_quote": "其兄子文德又聚眾葭蘆",
+      "reading": "南史、梁書作兄子；南齊書正文另稱從兄子。葭蘆、茄盧並留。",
+      "note": "南史、梁書作兄子；南齊書正文另稱從兄子。葭蘆、茄盧並留。",
+      "paragraph_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 34,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-wu-xing-earlier-kings-complete",
+      "source_id": "s-nanshi-079-wu-xing-earlier-kings-complete-ws2638633"
+    }
+  ],
   "person_ids": [
     "d0r_r0x_qxb"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan079wuxing-wen-du-brother",
+      "subject_person_id": "pey_i12_x0q",
+      "object_person_id": "d0r_r0x_qxb",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-wu-xing-earlier-kings-complete",
+          "source_id": "s-nanshi-079-wu-xing-earlier-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001",
+          "quote": "楊難當自立為秦王，宋文帝遣裴方明討之，難當奔魏。其兄子文德又聚眾葭蘆，宋因授以爵位。魏又攻之，文德奔漢中。從弟僧嗣又自立，復戍葭蘆，卒。文德弟文度立，以弟文弘為白水太守，屯武興。宋世以為武都王。武興之國自於此矣。",
+          "subject_person_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0071",
+          "object_person_mention_id": "c-nanshi-079-wu-xing-earlier-kings-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [
     {

@@ -8,7 +8,67 @@
   "names": [
     "八滑"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-079-ba-hua-and-ban-yong-complete-1-22",
+      "title": "後部親漢侯",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "person_id": "h8q_tj4_cxf",
+      "attestations": [
+        {
+          "id": "th-nanshi-079-ba-hua-and-ban-yong-complete-1-22:a",
+          "paragraph_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+          "start": 22,
+          "end": 27,
+          "surface": "後部親漢侯",
+          "person_mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "work_id": "w-nanshi",
+              "book_id": "b-nanshi-079",
+              "chapter_id": "c-nanshi-079-ba-hua-and-ban-yong-complete",
+              "source_id": "s-nanshi-079-ba-hua-and-ban-yong-complete-ws2638633",
+              "paragraph_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+              "quote": "漢永建元年，八滑從班勇擊北虜有功，勇上八滑為後部親漢侯。",
+              "person_mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-ba-hua-and-ban-yong-complete",
+          "source_id": "s-nanshi-079-ba-hua-and-ban-yong-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+          "quote": "漢永建元年，八滑從班勇擊北虜有功，勇上八滑為後部親漢侯。",
+          "person_mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -45,6 +105,50 @@
       "chapter_id": "c-liangshu-030-peiziye",
       "source_id": "s-liang030-ws1508510",
       "work_title": "梁書"
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·八滑、班勇",
+      "paragraph_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "漢永建元年，八滑從班勇擊北虜有功，勇上八滑為後部親漢侯。",
+      "paragraph_ids": [
+        "c-nanshi-079-ba-hua-and-ban-yong-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006",
+        "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+        "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0019": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001"
+      },
+      "mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006",
+          "mention_ids": [
+            "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0019",
+          "mention_ids": [
+            "c-nanshi-079-ba-hua-and-ban-yong-complete:p001:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-ba-hua-and-ban-yong-complete",
+      "source_id": "s-nanshi-079-ba-hua-and-ban-yong-complete-ws2638633",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -80,6 +184,33 @@
         },
         "extent": "裴子野完整本傳8段1836字，止於顧協傳前；不是卷三十全卷。"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-079-ba-hua-and-ban-yong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-ba-hua-and-ban-yong-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·八滑、班勇",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·八滑、班勇",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-gao-chang-hua/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -88,6 +219,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-079-ba-hua-and-ban-yong-complete:chronology1-1",
+      "kind": "chronology",
+      "person_id": "h8q_tj4_cxf",
+      "source_quote": "永建元年，八滑從班勇擊北虜有功",
+      "reading": "126年。南史梁書均以八滑充人物，班勇以上其為後部親漢侯。",
+      "note": "126年。南史梁書均以八滑充人物，班勇以上其為後部親漢侯。",
+      "paragraph_id": "c-nanshi-079-ba-hua-and-ban-yong-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 16,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-ba-hua-and-ban-yong-complete",
+      "source_id": "s-nanshi-079-ba-hua-and-ban-yong-complete-ws2638633"
+    }
+  ],
   "person_ids": [
     "h8q_tj4_cxf"
   ],

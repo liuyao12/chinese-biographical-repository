@@ -21,131 +21,131 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 太公（漢王父稱） | [《史記・高祖本紀》][3381] | [JSON](yqp_nlb_p1p.json) |
-| `A` | 高祖 | [《史記・高祖本紀》][3381] | [JSON](yqp_nlb_p1p_A.json) |
-| `AA` | 孝惠（本卷稱呼） | [《史記・呂后本紀》][3382] | [JSON](yqp_nlb_p1p_AA.json) |
-| `AB` | 劉肥 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_AB.json) |
-| `ABA` | 齊哀王（本卷未名） | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABA.json) |
-| `ABB` | 卬（膠西王） | [《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_ABB.json) |
-| `ABBA` | 膠西王太子德 | [《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_ABBA.json) |
-| `ABC` | 興居（齊悼惠王子） | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABC.json) |
-| `ABD` | 辟光（濟南王） | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABD.json) |
-| `ABE` | 雄渠（膠東王） | [《史記・齊悼惠王世家》][3408]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_ABE.json) |
-| `ABF` | 章（城陽景王） | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABF.json) |
-| `ABFA` | 喜（城陽共王） | [《史記・齊悼惠王世家》][3408]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_ABFA.json) |
-| `ABFAA` | 延校勘建未定 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAA.json) |
-| `ABFAAA` | 義 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAAA.json) |
-| `ABFAAAA` | 武城陽惠王 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAAAA.json) |
-| `ABFAAAAA` | 順 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAAAAA.json) |
-| `ABFAAAAAA` | 恢城陽戴王 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAAAAAA.json) |
-| `ABFAAAAAAA` | 景城陽末王 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABFAAAAAAA.json) |
-| `ABFAB` | 劉福 | [《史記・東越列傳》][3470]、[《史記・建元以來侯者年表》][3949]、[《史記・建元已來王子侯者年表》][3950] | [JSON](yqp_nlb_p1p_ABFAB.json) |
-| `ABFAC` | 劉齒 | [《史記・建元已來王子侯者年表》][3950] | [JSON](yqp_nlb_p1p_ABFAC.json) |
-| `ABG` | 賢（菑川王） | [《史記・齊悼惠王世家》][3408]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_ABG.json) |
-| `ABH` | 志（濟北王，後王菑川） | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABH.json) |
-| `ABHA` | 建菑川靖王 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABHA.json) |
-| `ABHAA` | 遺 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABHAA.json) |
-| `ABHAAA` | 終古 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABHAAA.json) |
-| `ABHAAAA` | 尚菑川孝王 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABHAAAA.json) |
-| `ABHAAAAA` | 橫 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABHAAAAA.json) |
-| `ABI` | 齊孝王將閭 | [《史記・齊悼惠王世家》][3408] | [JSON](yqp_nlb_p1p_ABI.json) |
-| `AC` | 恒（高祖子） | [《史記・孝文本紀》][3383] | [JSON](yqp_nlb_p1p_AC.json) |
-| `ACA` | 孝景帝 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACA.json) |
-| `ACAA` | 孝武皇帝 | [《史記・孝武本紀》][3385] | [JSON](yqp_nlb_p1p_ACAA.json) |
-| `ACAAA` | 閎（齊王） | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAAA.json) |
-| `ACAAB` | 旦 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAAB.json) |
-| `ACAABA` | 安定侯子 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAABA.json) |
-| `ACAABB` | 建 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAABB.json) |
-| `ACAAC` | 胥 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAAC.json) |
-| `ACAACA` | 朝陽侯子 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAACA.json) |
-| `ACAACB` | 平曲侯子 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAACB.json) |
-| `ACAACC` | 南利侯子 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAACC.json) |
-| `ACAACD` | 弘 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAACD.json) |
-| `ACAAD` | 據 | [《史記・田叔列傳》][3460] | [JSON](yqp_nlb_p1p_ACAAD.json) |
-| `ACAAE` | 昭帝 | [《史記・三王世家》][3416] | [JSON](yqp_nlb_p1p_ACAAE.json) |
+| `根` | 太公（漢王父稱） | [《史記・高祖本紀》][3565] | [JSON](yqp_nlb_p1p.json) |
+| `A` | 高祖 | [《史記・高祖本紀》][3565] | [JSON](yqp_nlb_p1p_A.json) |
+| `AA` | 孝惠（本卷稱呼） | [《史記・呂后本紀》][3566] | [JSON](yqp_nlb_p1p_AA.json) |
+| `AB` | 劉肥 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_AB.json) |
+| `ABA` | 齊哀王（本卷未名） | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABA.json) |
+| `ABB` | 卬（膠西王） | [《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_ABB.json) |
+| `ABBA` | 膠西王太子德 | [《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_ABBA.json) |
+| `ABC` | 興居（齊悼惠王子） | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABC.json) |
+| `ABD` | 辟光（濟南王） | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABD.json) |
+| `ABE` | 雄渠（膠東王） | [《史記・齊悼惠王世家》][3592]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_ABE.json) |
+| `ABF` | 章（城陽景王） | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABF.json) |
+| `ABFA` | 喜（城陽共王） | [《史記・齊悼惠王世家》][3592]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_ABFA.json) |
+| `ABFAA` | 延校勘建未定 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAA.json) |
+| `ABFAAA` | 義 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAAA.json) |
+| `ABFAAAA` | 武城陽惠王 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAAAA.json) |
+| `ABFAAAAA` | 順 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAAAAA.json) |
+| `ABFAAAAAA` | 恢城陽戴王 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAAAAAA.json) |
+| `ABFAAAAAAA` | 景城陽末王 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABFAAAAAAA.json) |
+| `ABFAB` | 劉福 | [《史記・東越列傳》][3654]、[《史記・建元以來侯者年表》][4133]、[《史記・建元已來王子侯者年表》][4134] | [JSON](yqp_nlb_p1p_ABFAB.json) |
+| `ABFAC` | 劉齒 | [《史記・建元已來王子侯者年表》][4134] | [JSON](yqp_nlb_p1p_ABFAC.json) |
+| `ABG` | 賢（菑川王） | [《史記・齊悼惠王世家》][3592]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_ABG.json) |
+| `ABH` | 志（濟北王，後王菑川） | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABH.json) |
+| `ABHA` | 建菑川靖王 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABHA.json) |
+| `ABHAA` | 遺 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABHAA.json) |
+| `ABHAAA` | 終古 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABHAAA.json) |
+| `ABHAAAA` | 尚菑川孝王 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABHAAAA.json) |
+| `ABHAAAAA` | 橫 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABHAAAAA.json) |
+| `ABI` | 齊孝王將閭 | [《史記・齊悼惠王世家》][3592] | [JSON](yqp_nlb_p1p_ABI.json) |
+| `AC` | 恒（高祖子） | [《史記・孝文本紀》][3567] | [JSON](yqp_nlb_p1p_AC.json) |
+| `ACA` | 孝景帝 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACA.json) |
+| `ACAA` | 孝武皇帝 | [《史記・孝武本紀》][3569] | [JSON](yqp_nlb_p1p_ACAA.json) |
+| `ACAAA` | 閎（齊王） | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAAA.json) |
+| `ACAAB` | 旦 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAAB.json) |
+| `ACAABA` | 安定侯子 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAABA.json) |
+| `ACAABB` | 建 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAABB.json) |
+| `ACAAC` | 胥 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAAC.json) |
+| `ACAACA` | 朝陽侯子 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAACA.json) |
+| `ACAACB` | 平曲侯子 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAACB.json) |
+| `ACAACC` | 南利侯子 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAACC.json) |
+| `ACAACD` | 弘 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAACD.json) |
+| `ACAAD` | 據 | [《史記・田叔列傳》][3644] | [JSON](yqp_nlb_p1p_ACAAD.json) |
+| `ACAAE` | 昭帝 | [《史記・三王世家》][3600] | [JSON](yqp_nlb_p1p_ACAAE.json) |
 | `ACAAF` | 昌邑哀王髆 | [《漢書・武五子傳》][114] | [JSON](yqp_nlb_p1p_ACAAF.json) |
 | `ACAAFA` | 賀（海昬侯） | [《漢書・武五子傳》][114] | [JSON](yqp_nlb_p1p_ACAAFA.json) |
-| `ACAB` | 德 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAB.json) |
-| `ACABA` | 不害 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACABA.json) |
-| `ACABAA` | 基 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACABAA.json) |
-| `ACABAAA` | 授 | [《史記・五宗世家》][3415]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_ACABAAA.json) |
-| `ACAC` | 閼于 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAC.json) |
-| `ACAD` | 發 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAD.json) |
-| `ACADA` | 庸 | [《史記・五宗世家》][3415]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_ACADA.json) |
-| `ACADAA` | 鮒鮈 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACADAA.json) |
-| `ACAE` | 乘 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAE.json) |
-| `ACAF` | 趙王彭祖 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAF.json) |
-| `ACAG` | 舜（景帝子） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAG.json) |
-| `ACAGA` | 棁 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAGA.json) |
-| `ACAGB` | 平 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAGB.json) |
-| `ACAGC` | 商 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAGC.json) |
-| `ACAGCA` | 安世 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAGCA.json) |
-| `ACAH` | 栗太子（本卷未名） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAH.json) |
-| `ACAI` | 勝（景帝子） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAI.json) |
-| `ACAIA` | 昌 | [《史記・五宗世家》][3415]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_ACAIA.json) |
-| `ACAIAA` | 昆侈 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAIAA.json) |
-| `ACAJ` | 越（景帝子） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAJ.json) |
-| `ACAJA` | 齊 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAJA.json) |
-| `ACAK` | 非（汝南王） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAK.json) |
-| `ACAKA` | 建 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAKA.json) |
-| `ACAL` | 餘（淮陽王） | [《史記・田叔列傳》][3460] | [JSON](yqp_nlb_p1p_ACAL.json) |
-| `ACALA` | 光 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACALA.json) |
-| `ACAM` | 寄（景帝子） | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAM.json) |
-| `ACAMA` | 賢 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAMA.json) |
-| `ACAMAA` | 膠東慶 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAMAA.json) |
-| `ACAMB` | 六安慶 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAMB.json) |
-| `ACAN` | 端 | [《史記・五宗世家》][3415] | [JSON](yqp_nlb_p1p_ACAN.json) |
-| `ACB` | 梁懷王 | [《史記・屈原賈生列傳》][3440] | [JSON](yqp_nlb_p1p_ACB.json) |
-| `ACC` | 參 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACC.json) |
-| `ACCA` | 登 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACCA.json) |
-| `ACCAA` | 義 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACCAA.json) |
-| `ACD` | 勝 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACD.json) |
-| `ACE` | 孝文帝女公主 | [《史記・絳侯周勃世家》][3413] | [JSON](yqp_nlb_p1p_ACE.json) |
-| `ACF` | 嫖（長公主） | [《史記・外戚世家》][3405] | [JSON](yqp_nlb_p1p_ACF.json) |
-| `ACG` | 梁孝王武 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACG.json) |
-| `ACGA` | 買 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGA.json) |
-| `ACGAA` | 襄 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGAA.json) |
-| `ACGAAA` | 無傷 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGAAA.json) |
-| `ACGB` | 明 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGB.json) |
-| `ACGC` | 彭離 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGC.json) |
-| `ACGD` | 定 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGD.json) |
-| `ACGE` | 不識 | [《史記・梁孝王世家》][3414] | [JSON](yqp_nlb_p1p_ACGE.json) |
-| `AD` | 恢（高祖子） | [《史記・呂后本紀》][3382] | [JSON](yqp_nlb_p1p_AD.json) |
-| `AE` | 友（高祖子） | [《史記・呂后本紀》][3382] | [JSON](yqp_nlb_p1p_AE.json) |
-| `AEA` | 遂（趙幽王子） | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_AEA.json) |
-| `AEB` | 辟彊（趙幽王子） | [《史記・孝文本紀》][3383]、[《史記・楚元王世家》][3406]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_AEB.json) |
-| `AEBA` | 福 | [《史記・楚元王世家》][3406]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_AEBA.json) |
-| `AF` | 長（高祖子） | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AF.json) |
-| `AFA` | 淮南王安 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFA.json) |
-| `AFAA` | 陵（淮南王女） | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFAA.json) |
-| `AFAB` | 不害 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFAB.json) |
-| `AFABA` | 建（不害子） | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFABA.json) |
-| `AFAC` | 淮南太子遷 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFAC.json) |
-| `AFB` | 濟北王勃 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFB.json) |
-| `AFC` | 衡山王賜 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFC.json) |
-| `AFCA` | 爽（衡山太子） | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFCA.json) |
-| `AFCB` | 孝（衡山王子） | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFCB.json) |
-| `AFCC` | 無采 | [《史記・淮南衡山列傳》][3474] | [JSON](yqp_nlb_p1p_AFCC.json) |
-| `AFD` | 東城侯良 | [《史記・淮南衡山列傳》][3474]、[《史記・惠景間侯者年表》][3948] | [JSON](yqp_nlb_p1p_AFD.json) |
-| `AG` | 建（高祖子） | [《史記・高祖本紀》][3381]、[《史記・呂后本紀》][3382]、[《史記・漢興以來諸侯王年表》][3946] | [JSON](yqp_nlb_p1p_AG.json) |
-| `AH` | 如意（高祖子） | [《史記・呂后本紀》][3382] | [JSON](yqp_nlb_p1p_AH.json) |
-| `AI` | 魯元（本卷稱呼） | [《史記・呂后本紀》][3382] | [JSON](yqp_nlb_p1p_AI.json) |
-| `B` | 伯 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_B.json) |
-| `BA` | 信羹頡侯 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_BA.json) |
-| `C` | 仲 | [《史記・高祖本紀》][3381]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_C.json) |
-| `CA` | 劉濞 | [《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_CA.json) |
-| `CAA` | 吳太子被殺未名 | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_CAA.json) |
-| `CAB` | 吳王少子未名 | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_CAB.json) |
-| `CAD` | 子華 | [《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_CAD.json) |
-| `CAE` | 駒（吳王太子；《史記》作子駒） | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_CAE.json) |
-| `D` | 劉交 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_D.json) |
-| `DA` | 藝（楚元王子） | [《史記・孝景本紀》][3384] | [JSON](yqp_nlb_p1p_DA.json) |
-| `DB` | 禮（楚元王子） | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_DB.json) |
-| `DBA` | 道 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_DBA.json) |
-| `DBAA` | 注 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_DBAA.json) |
-| `DBAAA` | 純 | [《史記・楚元王世家》][3406] | [JSON](yqp_nlb_p1p_DBAAA.json) |
-| `DC` | 郢 | [《史記・儒林列傳》][3477] | [JSON](yqp_nlb_p1p_DC.json) |
-| `DCA` | 戊（楚王） | [《史記・吳王濞列傳》][3462] | [JSON](yqp_nlb_p1p_DCA.json) |
+| `ACAB` | 德 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAB.json) |
+| `ACABA` | 不害 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACABA.json) |
+| `ACABAA` | 基 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACABAA.json) |
+| `ACABAAA` | 授 | [《史記・五宗世家》][3599]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_ACABAAA.json) |
+| `ACAC` | 閼于 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAC.json) |
+| `ACAD` | 發 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAD.json) |
+| `ACADA` | 庸 | [《史記・五宗世家》][3599]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_ACADA.json) |
+| `ACADAA` | 鮒鮈 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACADAA.json) |
+| `ACAE` | 乘 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAE.json) |
+| `ACAF` | 趙王彭祖 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAF.json) |
+| `ACAG` | 舜（景帝子） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAG.json) |
+| `ACAGA` | 棁 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAGA.json) |
+| `ACAGB` | 平 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAGB.json) |
+| `ACAGC` | 商 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAGC.json) |
+| `ACAGCA` | 安世 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAGCA.json) |
+| `ACAH` | 栗太子（本卷未名） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAH.json) |
+| `ACAI` | 勝（景帝子） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAI.json) |
+| `ACAIA` | 昌 | [《史記・五宗世家》][3599]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_ACAIA.json) |
+| `ACAIAA` | 昆侈 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAIAA.json) |
+| `ACAJ` | 越（景帝子） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAJ.json) |
+| `ACAJA` | 齊 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAJA.json) |
+| `ACAK` | 非（汝南王） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAK.json) |
+| `ACAKA` | 建 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAKA.json) |
+| `ACAL` | 餘（淮陽王） | [《史記・田叔列傳》][3644] | [JSON](yqp_nlb_p1p_ACAL.json) |
+| `ACALA` | 光 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACALA.json) |
+| `ACAM` | 寄（景帝子） | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAM.json) |
+| `ACAMA` | 賢 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAMA.json) |
+| `ACAMAA` | 膠東慶 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAMAA.json) |
+| `ACAMB` | 六安慶 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAMB.json) |
+| `ACAN` | 端 | [《史記・五宗世家》][3599] | [JSON](yqp_nlb_p1p_ACAN.json) |
+| `ACB` | 梁懷王 | [《史記・屈原賈生列傳》][3624] | [JSON](yqp_nlb_p1p_ACB.json) |
+| `ACC` | 參 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACC.json) |
+| `ACCA` | 登 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACCA.json) |
+| `ACCAA` | 義 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACCAA.json) |
+| `ACD` | 勝 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACD.json) |
+| `ACE` | 孝文帝女公主 | [《史記・絳侯周勃世家》][3597] | [JSON](yqp_nlb_p1p_ACE.json) |
+| `ACF` | 嫖（長公主） | [《史記・外戚世家》][3589] | [JSON](yqp_nlb_p1p_ACF.json) |
+| `ACG` | 梁孝王武 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACG.json) |
+| `ACGA` | 買 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGA.json) |
+| `ACGAA` | 襄 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGAA.json) |
+| `ACGAAA` | 無傷 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGAAA.json) |
+| `ACGB` | 明 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGB.json) |
+| `ACGC` | 彭離 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGC.json) |
+| `ACGD` | 定 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGD.json) |
+| `ACGE` | 不識 | [《史記・梁孝王世家》][3598] | [JSON](yqp_nlb_p1p_ACGE.json) |
+| `AD` | 恢（高祖子） | [《史記・呂后本紀》][3566] | [JSON](yqp_nlb_p1p_AD.json) |
+| `AE` | 友（高祖子） | [《史記・呂后本紀》][3566] | [JSON](yqp_nlb_p1p_AE.json) |
+| `AEA` | 遂（趙幽王子） | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_AEA.json) |
+| `AEB` | 辟彊（趙幽王子） | [《史記・孝文本紀》][3567]、[《史記・楚元王世家》][3590]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_AEB.json) |
+| `AEBA` | 福 | [《史記・楚元王世家》][3590]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_AEBA.json) |
+| `AF` | 長（高祖子） | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AF.json) |
+| `AFA` | 淮南王安 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFA.json) |
+| `AFAA` | 陵（淮南王女） | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFAA.json) |
+| `AFAB` | 不害 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFAB.json) |
+| `AFABA` | 建（不害子） | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFABA.json) |
+| `AFAC` | 淮南太子遷 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFAC.json) |
+| `AFB` | 濟北王勃 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFB.json) |
+| `AFC` | 衡山王賜 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFC.json) |
+| `AFCA` | 爽（衡山太子） | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFCA.json) |
+| `AFCB` | 孝（衡山王子） | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFCB.json) |
+| `AFCC` | 無采 | [《史記・淮南衡山列傳》][3658] | [JSON](yqp_nlb_p1p_AFCC.json) |
+| `AFD` | 東城侯良 | [《史記・淮南衡山列傳》][3658]、[《史記・惠景間侯者年表》][4132] | [JSON](yqp_nlb_p1p_AFD.json) |
+| `AG` | 建（高祖子） | [《史記・高祖本紀》][3565]、[《史記・呂后本紀》][3566]、[《史記・漢興以來諸侯王年表》][4130] | [JSON](yqp_nlb_p1p_AG.json) |
+| `AH` | 如意（高祖子） | [《史記・呂后本紀》][3566] | [JSON](yqp_nlb_p1p_AH.json) |
+| `AI` | 魯元（本卷稱呼） | [《史記・呂后本紀》][3566] | [JSON](yqp_nlb_p1p_AI.json) |
+| `B` | 伯 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_B.json) |
+| `BA` | 信羹頡侯 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_BA.json) |
+| `C` | 仲 | [《史記・高祖本紀》][3565]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_C.json) |
+| `CA` | 劉濞 | [《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_CA.json) |
+| `CAA` | 吳太子被殺未名 | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_CAA.json) |
+| `CAB` | 吳王少子未名 | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_CAB.json) |
+| `CAD` | 子華 | [《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_CAD.json) |
+| `CAE` | 駒（吳王太子；《史記》作子駒） | [《漢書・荊燕吳傳》][108]、[《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_CAE.json) |
+| `D` | 劉交 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_D.json) |
+| `DA` | 藝（楚元王子） | [《史記・孝景本紀》][3568] | [JSON](yqp_nlb_p1p_DA.json) |
+| `DB` | 禮（楚元王子） | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_DB.json) |
+| `DBA` | 道 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_DBA.json) |
+| `DBAA` | 注 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_DBAA.json) |
+| `DBAAA` | 純 | [《史記・楚元王世家》][3590] | [JSON](yqp_nlb_p1p_DBAAA.json) |
+| `DC` | 郢 | [《史記・儒林列傳》][3661] | [JSON](yqp_nlb_p1p_DC.json) |
+| `DCA` | 戊（楚王） | [《史記・吳王濞列傳》][3646] | [JSON](yqp_nlb_p1p_DCA.json) |
 
 </details>
 
@@ -153,8 +153,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 石碏（衛諫臣） | [《史記・衛康叔世家》][3393] | [JSON](yt0_0mx_ah5.json) |
-| `A` | 石厚 | [《春秋左傳注疏・卷2》][3938] | [JSON](yt0_0mx_ah5_A.json) |
+| `根` | 石碏（衛諫臣） | [《史記・衛康叔世家》][3577] | [JSON](yt0_0mx_ah5.json) |
+| `A` | 石厚 | [《春秋左傳注疏・卷2》][4122] | [JSON](yt0_0mx_ah5_A.json) |
 
 </details>
 
@@ -162,8 +162,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 趙破奴（匈奴列傳第44段） | [《史記・匈奴列傳》][3466] | [JSON](z0l_1wp_de1.json) |
-| `A` | 安國（趙破奴子） | [《史記・衛將軍驃騎列傳》][3467] | [JSON](z0l_1wp_de1_A.json) |
+| `根` | 趙破奴（匈奴列傳第44段） | [《史記・匈奴列傳》][3650] | [JSON](z0l_1wp_de1.json) |
+| `A` | 安國（趙破奴子） | [《史記・衛將軍驃騎列傳》][3651] | [JSON](z0l_1wp_de1_A.json) |
 
 </details>
 
@@ -180,8 +180,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 孫孺 | [《三國志・宗室傳》][3258] | [JSON](z5z_p09_02j.json) |
-| `A` | 孫香〔字文陽〕 | [《三國志・宗室傳》][3258] | [JSON](z5z_p09_02j_A.json) |
+| `根` | 孫孺 | [《三國志・宗室傳》][3442] | [JSON](z5z_p09_02j.json) |
+| `A` | 孫香〔字文陽〕 | [《三國志・宗室傳》][3442] | [JSON](z5z_p09_02j_A.json) |
 
 </details>
 
@@ -198,8 +198,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 卜商 | [《史記・仲尼弟子列傳》][3423] | [JSON](z8l_wje_08d.json) |
-| `A` | 卜商之子 | [《史記・仲尼弟子列傳》][3423] | [JSON](z8l_wje_08d_A.json) |
+| `根` | 卜商 | [《史記・仲尼弟子列傳》][3607] | [JSON](z8l_wje_08d.json) |
+| `A` | 卜商之子 | [《史記・仲尼弟子列傳》][3607] | [JSON](z8l_wje_08d_A.json) |
 
 </details>
 
@@ -219,8 +219,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 路人 | [《史記・朝鮮列傳》][3471] | [JSON](z9d_qn5_wg8.json) |
-| `A` | 最 | [《史記・建元以來侯者年表》][3949] | [JSON](z9d_qn5_wg8_A.json) |
+| `根` | 路人 | [《史記・朝鮮列傳》][3655] | [JSON](z9d_qn5_wg8.json) |
+| `A` | 最 | [《史記・建元以來侯者年表》][4133] | [JSON](z9d_qn5_wg8_A.json) |
 
 </details>
 
@@ -228,9 +228,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 崔輯 | [《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][3872] | [JSON](z9e_8iy_7ah.json) |
-| `A` | 崔攸之 | [《北史・崔光 崔亮》][9]、[《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][3872] | [JSON](z9e_8iy_7ah_A.json) |
-| `B` | 崔目連 | [《北史・崔光 崔亮》][9]、[《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][3872] | [JSON](z9e_8iy_7ah_B.json) |
+| `根` | 崔輯 | [《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][4056] | [JSON](z9e_8iy_7ah.json) |
+| `A` | 崔攸之 | [《北史・崔光 崔亮》][9]、[《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][4056] | [JSON](z9e_8iy_7ah_A.json) |
+| `B` | 崔目連 | [《北史・崔光 崔亮》][9]、[《魏書・燕鳳 許謙 張衮 崔玄伯 鄧淵》][4056] | [JSON](z9e_8iy_7ah_B.json) |
 | `C` | 崔修之 | [《北史・崔光 崔亮》][9] | [JSON](z9e_8iy_7ah_C.json) |
 
 </details>
@@ -239,8 +239,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 陳文公 | [《史記・田敬仲完世家》][3402] | [JSON](zan_qcc_jy5.json) |
-| `A` | 陳厲公他 | [《史記・田敬仲完世家》][3402] | [JSON](zan_qcc_jy5_A.json) |
+| `根` | 陳文公 | [《史記・田敬仲完世家》][3586] | [JSON](zan_qcc_jy5.json) |
+| `A` | 陳厲公他 | [《史記・田敬仲完世家》][3586] | [JSON](zan_qcc_jy5_A.json) |
 
 </details>
 
@@ -248,7 +248,7 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 馬援 | [《三國志・徐胡二王傳》][3223] | [JSON](zba_hzr_ebw.json) |
+| `根` | 馬援 | [《三國志・徐胡二王傳》][3407] | [JSON](zba_hzr_ebw.json) |
 | `A` | 漢明德馬皇后（伏波將軍馬援小女） | [《後漢書・皇后紀》][122] | [JSON](zba_hzr_ebw_A.json) |
 
 </details>
@@ -267,9 +267,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 伍奢 | [《史記・楚世家》][3396] | [JSON](zk0_g6b_nbq.json) |
-| `A` | 伍尚 | [《史記・楚世家》][3396] | [JSON](zk0_g6b_nbq_A.json) |
-| `B` | 伍胥 | [《史記・楚世家》][3396] | [JSON](zk0_g6b_nbq_B.json) |
+| `根` | 伍奢 | [《史記・楚世家》][3580] | [JSON](zk0_g6b_nbq.json) |
+| `A` | 伍尚 | [《史記・楚世家》][3580] | [JSON](zk0_g6b_nbq_A.json) |
+| `B` | 伍胥 | [《史記・楚世家》][3580] | [JSON](zk0_g6b_nbq_B.json) |
 
 </details>
 
@@ -277,8 +277,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 先軫（重耳五士） | [《史記・晉世家》][3395] | [JSON](zql_k3t_8ro.json) |
-| `A` | 先縠（右行將） | [《史記・晉世家》][3395] | [JSON](zql_k3t_8ro_A.json) |
+| `根` | 先軫（重耳五士） | [《史記・晉世家》][3579] | [JSON](zql_k3t_8ro.json) |
+| `A` | 先縠（右行將） | [《史記・晉世家》][3579] | [JSON](zql_k3t_8ro_A.json) |
 
 </details>
 
@@ -286,9 +286,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 張負 | [《史記・陳丞相世家》][3412] | [JSON](zrx_2ip_d1p.json) |
-| `*A` | 張氏女 | [《史記・陳丞相世家》][3412] | [JSON](zrx_2ip_d1p_%2AA.json) |
-| `A` | 張仲 | [《史記・陳丞相世家》][3412] | [JSON](zrx_2ip_d1p_A.json) |
+| `根` | 張負 | [《史記・陳丞相世家》][3596] | [JSON](zrx_2ip_d1p.json) |
+| `*A` | 張氏女 | [《史記・陳丞相世家》][3596] | [JSON](zrx_2ip_d1p_%2AA.json) |
+| `A` | 張仲 | [《史記・陳丞相世家》][3596] | [JSON](zrx_2ip_d1p_A.json) |
 
 </details>
 
@@ -296,9 +296,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 孟懷玉 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3636] | [JSON](zuf_v5v_18s.json) |
-| `A` | 孟元（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3634]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3641] | [JSON](zuf_v5v_18s_A.json) |
-| `B` | 孟慧熙（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3634] | [JSON](zuf_v5v_18s_B.json) |
+| `根` | 孟懷玉 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3820] | [JSON](zuf_v5v_18s.json) |
+| `A` | 孟元（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3818]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3825] | [JSON](zuf_v5v_18s_A.json) |
+| `B` | 孟慧熙（孟懷玉子） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][3818] | [JSON](zuf_v5v_18s_B.json) |
 
 </details>
 
@@ -306,8 +306,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 齊宣公 | [《史記・田敬仲完世家》][3402] | [JSON](zwr_jel_e3l.json) |
-| `A` | 康公貸 | [《史記・田敬仲完世家》][3402] | [JSON](zwr_jel_e3l_A.json) |
+| `根` | 齊宣公 | [《史記・田敬仲完世家》][3586] | [JSON](zwr_jel_e3l.json) |
+| `A` | 康公貸 | [《史記・田敬仲完世家》][3586] | [JSON](zwr_jel_e3l_A.json) |
 
 </details>
 
@@ -315,8 +315,8 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 宇文述（宇文化及父） | [《隋書・列傳第50 序言 宇文化及 王充》][3852] | [JSON](zyu_yrx_2pz.json) |
-| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][29]、[《隋書・列傳第50 序言 宇文化及 王充》][3852] | [JSON](zyu_yrx_2pz_A.json) |
+| `根` | 宇文述（宇文化及父） | [《隋書・列傳第50 序言 宇文化及 王充》][4036] | [JSON](zyu_yrx_2pz.json) |
+| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][29]、[《隋書・列傳第50 序言 宇文化及 王充》][4036] | [JSON](zyu_yrx_2pz_A.json) |
 
 </details>
 
@@ -354,42 +354,42 @@
 [2563]: https://zh.wikisource.org/w/index.php?oldid=1748895
 [2564]: https://zh.wikisource.org/w/index.php?oldid=1748895
 [2670]: https://zh.wikisource.org/w/index.php?oldid=1748897
-[3223]: https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_027.txt
-[3258]: https://zh.wikisource.org/w/index.php?oldid=12758417
-[3381]: https://zh.wikisource.org/w/index.php?title=史記/卷008&oldid=2440965
-[3382]: https://zh.wikisource.org/w/index.php?title=史記/卷009&oldid=2087062
-[3383]: https://zh.wikisource.org/w/index.php?title=史記/卷010&oldid=2599229
-[3384]: https://zh.wikisource.org/w/index.php?title=史記/卷011&oldid=2520527
-[3385]: https://zh.wikisource.org/w/index.php?title=史記/卷012&oldid=8733061
-[3393]: https://zh.wikisource.org/w/index.php?title=史記/卷037&oldid=5977124
-[3395]: https://zh.wikisource.org/w/index.php?title=史記/卷039&oldid=2588534
-[3396]: https://zh.wikisource.org/w/index.php?title=史記/卷040&oldid=8736796
-[3402]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
-[3405]: https://zh.wikisource.org/w/index.php?title=史記/卷049&oldid=7903610
-[3406]: https://zh.wikisource.org/w/index.php?title=史記/卷050&oldid=8737728
-[3408]: https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113
-[3412]: https://zh.wikisource.org/w/index.php?title=史記/卷056&oldid=1961615
-[3413]: https://zh.wikisource.org/w/index.php?title=史記/卷057&oldid=1569360
-[3414]: https://zh.wikisource.org/w/index.php?title=史記/卷058&oldid=8735555
-[3415]: https://zh.wikisource.org/w/index.php?title=史記/卷059&oldid=2621125
-[3416]: https://zh.wikisource.org/w/index.php?title=史記/卷060&oldid=7909290
-[3423]: https://zh.wikisource.org/w/index.php?title=史記/卷067&oldid=7869003
-[3440]: https://zh.wikisource.org/w/index.php?title=史記/卷084&oldid=1568305
-[3460]: https://zh.wikisource.org/w/index.php?title=史記/卷104&oldid=8739534
-[3462]: https://zh.wikisource.org/w/index.php?title=史記/卷106&oldid=405869
-[3466]: https://zh.wikisource.org/w/index.php?title=史記/卷110&oldid=8735645
-[3467]: https://zh.wikisource.org/w/index.php?title=史記/卷111&oldid=8730225
-[3470]: https://zh.wikisource.org/w/index.php?title=史記/卷114&oldid=8735633
-[3471]: https://zh.wikisource.org/w/index.php?title=史記/卷115&oldid=439220
-[3474]: https://zh.wikisource.org/w/index.php?title=史記/卷118&oldid=7904122
-[3477]: https://zh.wikisource.org/w/index.php?title=史記/卷121&oldid=8735621
-[3634]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[3636]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[3641]: https://zh.wikisource.org/w/index.php?oldid=2190557
-[3852]: https://zh.wikisource.org/w/index.php?oldid=2180348
-[3872]: https://zh.wikisource.org/w/index.php?title=魏書/卷24&oldid=2021236
-[3938]: https://zh.wikisource.org/w/index.php?oldid=2689999
-[3946]: https://zh.wikisource.org/w/index.php?title=史記/卷017&oldid=2607010
-[3948]: https://zh.wikisource.org/w/index.php?title=史記/卷019&oldid=6359260
-[3949]: https://zh.wikisource.org/w/index.php?title=史記/卷020&oldid=2607036
-[3950]: https://zh.wikisource.org/w/index.php?title=史記/卷021&oldid=2607037
+[3407]: https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_027.txt
+[3442]: https://zh.wikisource.org/w/index.php?oldid=12758417
+[3565]: https://zh.wikisource.org/w/index.php?title=史記/卷008&oldid=2440965
+[3566]: https://zh.wikisource.org/w/index.php?title=史記/卷009&oldid=2087062
+[3567]: https://zh.wikisource.org/w/index.php?title=史記/卷010&oldid=2599229
+[3568]: https://zh.wikisource.org/w/index.php?title=史記/卷011&oldid=2520527
+[3569]: https://zh.wikisource.org/w/index.php?title=史記/卷012&oldid=8733061
+[3577]: https://zh.wikisource.org/w/index.php?title=史記/卷037&oldid=5977124
+[3579]: https://zh.wikisource.org/w/index.php?title=史記/卷039&oldid=2588534
+[3580]: https://zh.wikisource.org/w/index.php?title=史記/卷040&oldid=8736796
+[3586]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
+[3589]: https://zh.wikisource.org/w/index.php?title=史記/卷049&oldid=7903610
+[3590]: https://zh.wikisource.org/w/index.php?title=史記/卷050&oldid=8737728
+[3592]: https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113
+[3596]: https://zh.wikisource.org/w/index.php?title=史記/卷056&oldid=1961615
+[3597]: https://zh.wikisource.org/w/index.php?title=史記/卷057&oldid=1569360
+[3598]: https://zh.wikisource.org/w/index.php?title=史記/卷058&oldid=8735555
+[3599]: https://zh.wikisource.org/w/index.php?title=史記/卷059&oldid=2621125
+[3600]: https://zh.wikisource.org/w/index.php?title=史記/卷060&oldid=7909290
+[3607]: https://zh.wikisource.org/w/index.php?title=史記/卷067&oldid=7869003
+[3624]: https://zh.wikisource.org/w/index.php?title=史記/卷084&oldid=1568305
+[3644]: https://zh.wikisource.org/w/index.php?title=史記/卷104&oldid=8739534
+[3646]: https://zh.wikisource.org/w/index.php?title=史記/卷106&oldid=405869
+[3650]: https://zh.wikisource.org/w/index.php?title=史記/卷110&oldid=8735645
+[3651]: https://zh.wikisource.org/w/index.php?title=史記/卷111&oldid=8730225
+[3654]: https://zh.wikisource.org/w/index.php?title=史記/卷114&oldid=8735633
+[3655]: https://zh.wikisource.org/w/index.php?title=史記/卷115&oldid=439220
+[3658]: https://zh.wikisource.org/w/index.php?title=史記/卷118&oldid=7904122
+[3661]: https://zh.wikisource.org/w/index.php?title=史記/卷121&oldid=8735621
+[3818]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[3820]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[3825]: https://zh.wikisource.org/w/index.php?oldid=2190557
+[4036]: https://zh.wikisource.org/w/index.php?oldid=2180348
+[4056]: https://zh.wikisource.org/w/index.php?title=魏書/卷24&oldid=2021236
+[4122]: https://zh.wikisource.org/w/index.php?oldid=2689999
+[4130]: https://zh.wikisource.org/w/index.php?title=史記/卷017&oldid=2607010
+[4132]: https://zh.wikisource.org/w/index.php?title=史記/卷019&oldid=6359260
+[4133]: https://zh.wikisource.org/w/index.php?title=史記/卷020&oldid=2607036
+[4134]: https://zh.wikisource.org/w/index.php?title=史記/卷021&oldid=2607037

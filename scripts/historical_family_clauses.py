@@ -19,6 +19,12 @@ def explicit_shouyang_valid(a,paragraphs):
             return (q['source_term']==o['surface']+'哀'+s['surface']+'少孤収養'
                     and s['start']==o['end']+1 and t[s['end']:end]=='少孤収養'
                     and t[end:].startswith('與諸子同使與'))
+        if b['kind'] == 'named_fostered_as_own_son':
+            return (
+                t[o['end']:s['start']] == '求媚於賊，乃養其党'
+                and t[s['end']:end] == '以為己子，' + s['surface'][-1] + '亦父事之'
+                and t[end:].startswith('。')
+            )
         if b['kind']=='named_mother_received_child_shouyang':
             at=o['end']+len('為司空時納');embedded=next((m for m in ms.values()if m['start']==at and m['end']==at+len(s['surface'])),None)
             return (q['source_term']==o['surface']+'為司空時納'+s['surface']+'母并収養'+s['surface']

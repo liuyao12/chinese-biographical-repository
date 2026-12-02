@@ -6,7 +6,9 @@
   "identity_note": "欽卒，子觀嗣。",
   "review": "ai_provisional",
   "names": [
-    "觀"
+    "觀",
+    "沈瓘",
+    "瓘"
   ],
   "titles": [
     {
@@ -103,6 +105,54 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-077-kong-fan-complete-6-24",
+      "title": "御史中丞",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "itp_cr4_7pm_BA",
+      "attestations": [
+        {
+          "id": "th-nanshi-077-kong-fan-complete-6-24:a",
+          "paragraph_id": "c-nanshi-077-kong-fan-complete:p006",
+          "start": 24,
+          "end": 28,
+          "surface": "御史中丞",
+          "person_mention_id": "c-nanshi-077-kong-fan-complete:p006:m0028",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-077",
+          "chapter_id": "c-nanshi-077-kong-fan-complete",
+          "source_id": "s-nanshi-077-kong-fan-complete-ws2124272",
+          "paragraph_id": "c-nanshi-077-kong-fan-complete:p006",
+          "quote": "初，晉王廣所戮陳五佞人，範與散騎常侍王瑳、王儀、御史中丞沈瓘，過惡未彰，故免。及至長安，事並露，隋文帝以其奸佞諂惑，並暴其過惡，名為四罪人，流之遠裔，以謝吳、越之人。",
+          "person_mention_id": "c-nanshi-077-kong-fan-complete:p006:m0028"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
       "period": "未定 → 未定"
     }
   ],
@@ -211,6 +261,76 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-shenmiaorong",
       "source_id": "s-nanshi-012-shenmiaorong-ws2060595",
+      "work_title": "南史"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "南史卷七十七·孔範",
+      "paragraph_id": "c-nanshi-077-kong-fan-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "初，晉王廣所戮陳五佞人，範與散騎常侍王瑳、王儀、御史中丞沈瓘，過惡未彰，故免。及至長安，事並露，隋文帝以其奸佞諂惑，並暴其過惡，名為四罪人，流之遠裔，以謝吳、越之人。",
+      "paragraph_ids": [
+        "c-nanshi-077-kong-fan-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-077-kong-fan-complete:p006:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-077-kong-fan-complete:p006:m0028": "c-nanshi-077-kong-fan-complete:p006"
+      },
+      "mention_id": "c-nanshi-077-kong-fan-complete:p006:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-077-kong-fan-complete:p006:m0028",
+          "mention_ids": [
+            "c-nanshi-077-kong-fan-complete:p006:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272",
+      "work_title": "南史"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "南史卷七十七·沈瓘",
+      "paragraph_id": "c-nanshi-077-shen-guan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "瓘險慘苛酷，發言邪諂，故同罪焉。",
+      "paragraph_ids": [
+        "c-nanshi-077-shen-guan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-077-shen-guan-complete:p001:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-077-shen-guan-complete:p001:m0000": "c-nanshi-077-shen-guan-complete:p001"
+      },
+      "mention_id": "c-nanshi-077-shen-guan-complete:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-077-shen-guan-complete:p001:m0000",
+          "mention_ids": [
+            "c-nanshi-077-shen-guan-complete:p001:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "chapter_id": "c-nanshi-077-shen-guan-complete",
+      "source_id": "s-nanshi-077-shen-guan-complete-ws2124272",
       "work_title": "南史"
     }
   ],
@@ -356,6 +476,60 @@
         },
         "section_locator": "文沈皇后及兄欽、姪觀"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272",
+      "source": {
+        "title": "南史卷七十七·孔範",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "revision_id": 2124272,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十七·孔範",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+        "raw_file_sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi077-kong-fan/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-077-shen-guan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "source_id": "s-nanshi-077-shen-guan-complete-ws2124272",
+      "source": {
+        "title": "南史卷七十七·沈瓘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "revision_id": 2124272,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十七·沈瓘",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+        "raw_file_sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi077-kong-fan/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -447,6 +621,36 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-077-kong-fan-complete:textual_variant6-24",
+      "kind": "textual_variant",
+      "person_id": "itp_cr4_7pm_BA",
+      "source_quote": "御史中丞沈瓘",
+      "reading": "通鑑同瓘，隋書作觀；陳書后妃卷沈欽子觀官至御史中丞，依時代、全官及隋紀對讀。",
+      "note": "通鑑同瓘，隋書作觀；陳書后妃卷沈欽子觀官至御史中丞，依時代、全官及隋紀對讀。",
+      "paragraph_id": "c-nanshi-077-kong-fan-complete:p006",
+      "start_codepoint": 24,
+      "end_codepoint": 30,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-077-kong-fan-complete",
+      "source_id": "s-nanshi-077-kong-fan-complete-ws2124272"
+    },
+    {
+      "id": "c-nanshi-077-shen-guan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "itp_cr4_7pm_BA",
+      "source_quote": "瓘險慘苛酷，發言邪諂，故同罪焉",
+      "reading": "史文人物評語及與孔範同流，未載後卒。",
+      "note": "史文人物評語及與孔範同流，未載後卒。",
+      "paragraph_id": "c-nanshi-077-shen-guan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-077-shen-guan-complete",
+      "source_id": "s-nanshi-077-shen-guan-complete-ws2124272"
+    }
+  ],
   "person_ids": [
     "itp_cr4_7pm_BA"
   ],

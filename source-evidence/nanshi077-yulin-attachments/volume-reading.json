@@ -1,0 +1,476 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "title": "《南史》四庫本卷七十七鬱林附傳",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754426"
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "title": "《南齊書》卷四鬱林王",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1767523"
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "title": "《資治通鑑》卷一百三十九鬱林諸附",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803181"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 63,
+      "half": "全",
+      "received_line": 118,
+      "quote": "龍駒以奄人本給安陸侯",
+      "reading": "嘉靖另起龍駒，並見後閤舍人、惠懷未行；後接曹道剛與徐僧亮。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=63",
+      "crop_box": [
+        43,
+        210,
+        1127,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "db60406cd8763b4e5683ee752626241c65306f4a67dcf0b383538138193c2746",
+      "crop_sha256": "da046e76e03cb34b0dbc9f95a31c700d5573c8875cb0cba8bc8ac3b613313294",
+      "local_crop_filename": "pdf-63-xu-long-ju-and-cao-start.jpg"
+    },
+    {
+      "pdf_page": 64,
+      "half": "右",
+      "received_line": 120,
+      "quote": "及道剛死",
+      "reading": "韓護末敘、張融與劉繪評語連見。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=64",
+      "crop_box": [
+        856,
+        225,
+        1138,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1087e5044f51910c6e11210ed4fe882e5f859164eb73857bcb0965889cc5c573",
+      "crop_sha256": "84ef7e21b1ff437c99dc1ec2a903d0b6132da82e304beb3b6ec468c21ade4c45",
+      "local_crop_filename": "pdf-64-han-hu-and-cao-end.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "徐龍駒",
+      "raw_spans": [
+        {
+          "first_line": 118,
+          "last_line": 118,
+          "start_codepoint": 0,
+          "end_codepoint": 146,
+          "opening": "龍駒以奄人本給安陸侯，後",
+          "closing": "帝請誅之，懇至，乃見許。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-xu-long-ju-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "曹道剛",
+      "raw_spans": [
+        {
+          "first_line": 120,
+          "last_line": 120,
+          "start_codepoint": 0,
+          "end_codepoint": 44,
+          "opening": "曹道剛，廢帝之日直合省，",
+          "closing": "，洞胸死，因進宮內廢帝。"
+        },
+        {
+          "first_line": 120,
+          "last_line": 120,
+          "start_codepoint": 75,
+          "end_codepoint": 118,
+          "opening": "道剛字景昭，彭城人，性質",
+          "closing": "，以為歡樂。道剛輒避之。"
+        },
+        {
+          "first_line": 120,
+          "last_line": 120,
+          "start_codepoint": 205,
+          "end_codepoint": 269,
+          "opening": "及道剛死，張融謂劉繪曰：",
+          "closing": "之哉，此道剛所以死也。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-cao-dao-gang-complete:p001",
+        "c-nanshi-077-cao-dao-gang-complete:p002",
+        "c-nanshi-077-cao-dao-gang-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "徐僧亮",
+      "raw_spans": [
+        {
+          "first_line": 120,
+          "last_line": 120,
+          "start_codepoint": 44,
+          "end_codepoint": 75,
+          "opening": "直後徐僧亮甚怒，大言於眾",
+          "closing": "，今日應死報。」又見殺。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-xu-seng-liang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "韓護",
+      "raw_spans": [
+        {
+          "first_line": 120,
+          "last_line": 120,
+          "start_codepoint": 118,
+          "end_codepoint": 205,
+          "opening": "益州人韓護善騎馬，帝嘗呼",
+          "closing": "殺之。」既而遣人刺殺護。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-han-hu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-077-xu-long-ju-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "cyf_0mx_7y2",
+      "source_quote": "龍駒以奄人本給安陸侯",
+      "reading": "前段見姓名徐龍駒，齊書全稱同；本卷只稱舊主安陸侯，未重出名。",
+      "note": "前段見姓名徐龍駒，齊書全稱同；本卷只稱舊主安陸侯，未重出名。",
+      "paragraph_id": "c-nanshi-077-xu-long-ju-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-xu-long-ju-complete:source_review1-42",
+      "kind": "source_review",
+      "person_id": "cyf_0mx_7y2",
+      "source_quote": "位羽林監、後合舍人、黃門署令、淮陵太守",
+      "reading": "南史通行作後合，嘉靖、四庫、齊書本紀相應為後閤。",
+      "note": "南史通行作後合，嘉靖、四庫、齊書本紀相應為後閤。",
+      "paragraph_id": "c-nanshi-077-xu-long-ju-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-xu-long-ju-complete:chronology1-123",
+      "kind": "chronology",
+      "person_id": "cyf_0mx_7y2",
+      "source_quote": "封惠懷縣男，事未行",
+      "reading": "封事未行，南史接明帝請誅；齊書與通鑑列於隆昌元年（494）鬱林被廢之前。",
+      "note": "封事未行，南史接明帝請誅；齊書與通鑑列於隆昌元年（494）鬱林被廢之前。",
+      "paragraph_id": "c-nanshi-077-xu-long-ju-complete:p001",
+      "start_codepoint": 123,
+      "end_codepoint": 132,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-cao-dao-gang-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "ox9_gi5_4mm",
+      "source_quote": "曹道剛，廢帝之日直合省",
+      "reading": "廢鬱林王之日，《南齊書》本紀繫隆昌元年（494）七月壬辰，通鑑同。",
+      "note": "廢鬱林王之日，《南齊書》本紀繫隆昌元年（494）七月壬辰，通鑑同。",
+      "paragraph_id": "c-nanshi-077-cao-dao-gang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-cao-dao-gang-complete:identity2-0",
+      "kind": "identity",
+      "person_id": "ox9_gi5_4mm",
+      "source_quote": "道剛字景昭，彭城人，性質直",
+      "reading": "名、字、籍里及史述。",
+      "note": "名、字、籍里及史述。",
+      "paragraph_id": "c-nanshi-077-cao-dao-gang-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-cao-dao-gang-complete:source_review3-13",
+      "kind": "source_review",
+      "person_id": "d50_8f5_wul_AAABAC",
+      "source_quote": "道剛似不為諂，亦復不免也",
+      "reading": "張融評語；下文答話歸劉繪。",
+      "note": "張融評語；下文答話歸劉繪。",
+      "paragraph_id": "c-nanshi-077-cao-dao-gang-complete:p003",
+      "start_codepoint": 13,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-xu-seng-liang-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "jwi_tar_qj2",
+      "source_quote": "直後徐僧亮甚怒",
+      "reading": "通鑑同日按直後載徐僧亮，作盛怒。",
+      "note": "通鑑同日按直後載徐僧亮，作盛怒。",
+      "paragraph_id": "c-nanshi-077-xu-seng-liang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-han-hu-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "p2u_t68_31c",
+      "source_quote": "益州人韓護善騎馬",
+      "reading": "單敘籍里與入園事，無親氏證。",
+      "note": "單敘籍里與入園事，無親氏證。",
+      "paragraph_id": "c-nanshi-077-han-hu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-han-hu-complete:chronology1-79",
+      "kind": "chronology",
+      "person_id": "p2u_t68_31c",
+      "source_quote": "既而遣人刺殺護",
+      "reading": "此事繫鬱林在位，原段無年齒或專日。",
+      "note": "此事繫鬱林在位，原段無年齒或專日。",
+      "paragraph_id": "c-nanshi-077-han-hu-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2124272,
+    "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+    "sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+    "previous_review": "source-evidence/nanshi077-du-wen-qian/volume-reading.json",
+    "scope_decision": "徐龍駒完整獨段，曹道剛同段分出直後徐僧亮和益州韓護的各自簡敘。末段張融、劉繪談道剛仍歸曹片。",
+    "inspected_sections": [
+      {
+        "first_line": 118,
+        "last_line": 118,
+        "start_codepoint": 0,
+        "end_codepoint": 146
+      },
+      {
+        "first_line": 120,
+        "last_line": 120,
+        "start_codepoint": 0,
+        "end_codepoint": 44
+      },
+      {
+        "first_line": 120,
+        "last_line": 120,
+        "start_codepoint": 44,
+        "end_codepoint": 75
+      },
+      {
+        "first_line": 120,
+        "last_line": 120,
+        "start_codepoint": 75,
+        "end_codepoint": 118
+      },
+      {
+        "first_line": 120,
+        "last_line": 120,
+        "start_codepoint": 118,
+        "end_codepoint": 205
+      },
+      {
+        "first_line": 120,
+        "last_line": 120,
+        "start_codepoint": 205,
+        "end_codepoint": 269
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "d50_8f5_wul_AAABAC",
+      "paragraph_id": "c-nanshi-077-cao-dao-gang-complete:p003",
+      "quote": "道剛似不為諂，亦復不免也。",
+      "start_codepoint": 13,
+      "end_codepoint": 26
+    },
+    {
+      "speaker_person_id": "e2r_5iw_ui0_AA",
+      "paragraph_id": "c-nanshi-077-cao-dao-gang-complete:p003",
+      "quote": "夫徑寸之珠，非不寶也，而蚌之所病，云何不療之哉，此道剛所以死也。",
+      "start_codepoint": 31,
+      "end_codepoint": 63
+    },
+    {
+      "speaker_person_id": "jwi_tar_qj2",
+      "paragraph_id": "c-nanshi-077-xu-seng-liang-complete:p001",
+      "quote": "吾等荷恩，今日應死報。",
+      "start_codepoint": 15,
+      "end_codepoint": 26
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "龍駒先給安陸。",
+      "quote": "龍駒以奄人本給安陸侯",
+      "start_codepoint": 1370,
+      "end_codepoint": 1380
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "後閤及諸末官。",
+      "quote": "後閤舎人黄門署令淮陵太守",
+      "start_codepoint": 1410,
+      "end_codepoint": 1422
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "封而未行。",
+      "quote": "封恵懐縣男事未行",
+      "start_codepoint": 1472,
+      "end_codepoint": 1480
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "道剛字、郡。",
+      "quote": "道剛字景昭彭城人性質直",
+      "start_codepoint": 1550,
+      "end_codepoint": 1561
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "徐僧亮。",
+      "quote": "直後徐僧亮甚怒",
+      "start_codepoint": 1526,
+      "end_codepoint": 1533
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "韓護。",
+      "quote": "益州人韓䕶善騎馬",
+      "start_codepoint": 1586,
+      "end_codepoint": 1594
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "line": 35,
+      "reading": "姓名及後閤。",
+      "quote": "龍駒尤親幸，為後閤舍人",
+      "start_codepoint": 425,
+      "end_codepoint": 436
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "line": 37,
+      "reading": "龍駒死的先後。",
+      "quote": "先啟誅龍駒，次誅奉叔及珍之",
+      "start_codepoint": 38,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "line": 39,
+      "reading": "隆昌元年七月壬辰。",
+      "quote": "二十二日壬辰，使蕭諶、坦之等於省誅曹道剛、朱隆之等",
+      "start_codepoint": 0,
+      "end_codepoint": 25
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 32,
+      "reading": "先見龍駒卒事。",
+      "quote": "鸞又啟誅徐龍駒，帝亦不能違",
+      "start_codepoint": 150,
+      "end_codepoint": 163
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 96,
+      "reading": "道剛與朱隆之同日。",
+      "quote": "壬辰，鸞使蕭諶先入宮，遇曹道剛及中書舍人朱隆之",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 96,
+      "reading": "盛、甚字異。",
+      "quote": "直後徐僧亮盛怒",
+      "start_codepoint": 28,
+      "end_codepoint": 35
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      63,
+      64
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

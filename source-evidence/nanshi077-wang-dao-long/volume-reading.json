@@ -1,0 +1,274 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "title": "《南史》四庫本卷七十七王道隆",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754426"
+    },
+    {
+      "path": "source-evidence/nan023-wangyun/ws2195835.wikitext",
+      "title": "《宋書》卷九十四王道隆",
+      "revision": 2195835,
+      "sha256": "c5213df8f1d2136c1d54ed0ee9845b8622e0230b1f343c319e9ea9ddd6220c34",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2195835"
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "title": "《宋書》卷九元徽二年",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2291130"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 56,
+      "half": "全",
+      "received_line": 65,
+      "quote": "休範奄至新亭見殺",
+      "reading": "嘉靖道隆由右葉左欄下接左葉；道迄、元徽二年及休範句均見。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=56",
+      "crop_box": [
+        247,
+        192,
+        692,
+        950
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "ba36fe016ed926da8259c78fa7f422c8eeb14908f38a7d1353d1b2657c3b9741",
+      "crop_sha256": "56d58634bc90e1d0cbdab57b7d6f2b34553b00140022083e07ee1aa3b37fb0af",
+      "local_crop_filename": "pdf-56-dao-long.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "王道隆",
+      "raw_spans": [
+        {
+          "first_line": 65,
+          "last_line": 65,
+          "start_codepoint": 0,
+          "end_codepoint": 153,
+          "opening": "王道隆，吳興烏程人。兄道",
+          "closing": "為名。休範奄至新亭見殺。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-wang-dao-long-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "t3u_ekc_eeo",
+      "source_quote": "王道隆，吳興烏程人",
+      "reading": "宋書籍里同。",
+      "note": "宋書籍里同。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "xtn_o4p_k10",
+      "source_quote": "兄道迄涉學善書",
+      "reading": "道迄是道隆兄。宋書接載始興王濬用為世子師及補中書令史。",
+      "note": "道迄是道隆兄。宋書接載始興王濬用為世子師及補中書令史。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:chronology1-54",
+      "kind": "chronology",
+      "person_id": "t3u_ekc_eeo",
+      "source_quote": "泰始二年，兼中書通事舍人",
+      "reading": "466年。宋書本傳同。",
+      "note": "466年。宋書本傳同。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 54,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:chronology1-116",
+      "kind": "chronology",
+      "person_id": "fjv_3dz_w0m",
+      "source_quote": "元徽二年，桂陽王休範舉兵",
+      "reading": "474年，宋書本紀詳五月。",
+      "note": "474年，宋書本紀詳五月。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 116,
+      "end_codepoint": 128,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:chronology1-144",
+      "kind": "chronology",
+      "person_id": "fjv_3dz_w0m",
+      "source_quote": "休範奄至新亭見殺",
+      "reading": "本句明出休範。宋書本紀分記新亭斬休範、王道隆奔走遇害，兩件皆在元徽二年五月壬辰紀事。",
+      "note": "本句明出休範。宋書本紀分記新亭斬休範、王道隆奔走遇害，兩件皆在元徽二年五月壬辰紀事。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 144,
+      "end_codepoint": 152,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-wang-dao-long-complete:source_review1-129",
+      "kind": "source_review",
+      "person_id": "t3u_ekc_eeo",
+      "source_quote": "乃以討佃夫、道隆及楊運長為名",
+      "reading": "宋書本傳另敘道隆戰死、贈官與子法貞襲爵；此段只記被討名目。",
+      "note": "宋書本傳另敘道隆戰死、贈官與子法貞襲爵；此段只記被討名目。",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "start_codepoint": 129,
+      "end_codepoint": 143,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2124272,
+    "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+    "sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+    "previous_review": "source-evidence/nanshi077-ruan-attachments/volume-reading.json",
+    "scope_decision": "王道隆分題全段入簿。兄道迄在本卷只具善書聲譽及王韶之稱譽，隨主傳保留；宋書另有任職。末句所敘為休範。",
+    "inspected_sections": [
+      {
+        "first_line": 65,
+        "last_line": 65,
+        "start_codepoint": 0,
+        "end_codepoint": 153
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "yfa_tz5_3ge",
+      "paragraph_id": "c-nanshi-077-wang-dao-long-complete:p001",
+      "quote": "有子弟如王道迄，無所少。",
+      "start_codepoint": 35,
+      "end_codepoint": 47
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 17,
+      "reading": "籍里與兄。",
+      "quote": "王道隆呉興烏程人兄道迄渉學善書",
+      "start_codepoint": 1639,
+      "end_codepoint": 1654
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 17,
+      "reading": "休範見殺。",
+      "quote": "休範奄至新亭見殺",
+      "start_codepoint": 1773,
+      "end_codepoint": 1781
+    },
+    {
+      "path": "source-evidence/nan023-wangyun/ws2195835.wikitext",
+      "revision": 2195835,
+      "sha256": "c5213df8f1d2136c1d54ed0ee9845b8622e0230b1f343c319e9ea9ddd6220c34",
+      "line": 103,
+      "reading": "道迄早年仕職。",
+      "quote": "始興王濬以為世子師。以書補中書令史",
+      "start_codepoint": 49,
+      "end_codepoint": 66
+    },
+    {
+      "path": "source-evidence/nan023-wangyun/ws2195835.wikitext",
+      "revision": 2195835,
+      "sha256": "c5213df8f1d2136c1d54ed0ee9845b8622e0230b1f343c319e9ea9ddd6220c34",
+      "line": 105,
+      "reading": "道隆與南史同年。",
+      "quote": "泰始二年，兼中書通事舍人",
+      "start_codepoint": 77,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/nan023-wangyun/ws2195835.wikitext",
+      "revision": 2195835,
+      "sha256": "c5213df8f1d2136c1d54ed0ee9845b8622e0230b1f343c319e9ea9ddd6220c34",
+      "line": 107,
+      "reading": "另記道隆死。",
+      "quote": "遂為賊兵及，見殺",
+      "start_codepoint": 168,
+      "end_codepoint": 176
+    },
+    {
+      "path": "source-evidence/nan023-wangyun/ws2195835.wikitext",
+      "revision": 2195835,
+      "sha256": "c5213df8f1d2136c1d54ed0ee9845b8622e0230b1f343c319e9ea9ddd6220c34",
+      "line": 107,
+      "reading": "宋書獨載子及承襲。",
+      "quote": "子法貞嗣。齊受禪，國除",
+      "start_codepoint": 196,
+      "end_codepoint": 207
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 56,
+      "reading": "新亭日次。",
+      "quote": "壬辰，賊奄至，攻新亭壘",
+      "start_codepoint": 177,
+      "end_codepoint": 188
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 56,
+      "reading": "休範死。",
+      "quote": "越騎校尉張敬兒斬休範",
+      "start_codepoint": 198,
+      "end_codepoint": 208
+    },
+    {
+      "path": "source-evidence/nanshi039-liumian/external/song009-ws2291130.wikitext",
+      "revision": 2291130,
+      "sha256": "77905a64ba40fa7dfeefa904505079a9fce26cf1fa10af7795bfac2dc5e6a09b",
+      "line": 56,
+      "reading": "道隆另死。",
+      "quote": "右軍將軍王道隆奔走遇害",
+      "start_codepoint": 280,
+      "end_codepoint": 291
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      56
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

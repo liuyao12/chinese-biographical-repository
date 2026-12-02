@@ -1,0 +1,392 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "title": "《南史》四庫本卷八十",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613882"
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "title": "《陳書》卷三十五陳寶應",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1512989"
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "title": "《陳書》卷三世祖紀",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2361318"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 142,
+      "half": "右",
+      "received_line": 178,
+      "quote": "陳寶應，晉安候官人也",
+      "reading": "右半正文作侯官，接父羽及賓化侯蕭雲。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=142",
+      "crop_box": [
+        602,
+        208,
+        949,
+        983
+      ],
+      "raster_size": [
+        1200,
+        1085
+      ],
+      "raster_sha256": "de5ecc37b7a9827b3f1bb883c7f07ca70da25179c7a8c1c82ec93716ea0460b7",
+      "crop_sha256": "2ae5c4612df347babf56f3db3eca409187ad5e9741a9385434c13d8f78f98876",
+      "local_crop_filename": "pdf-142-chen-bao-ying-and-chen-yu.jpg"
+    },
+    {
+      "pdf_page": 142,
+      "half": "左",
+      "received_line": 180,
+      "quote": "紹泰二年，封候官縣侯",
+      "reading": "左半印見紹泰三年、侯官；通行據陳書改二。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=142",
+      "crop_box": [
+        133,
+        251,
+        575,
+        980
+      ],
+      "raster_size": [
+        1200,
+        1085
+      ],
+      "raster_sha256": "de5ecc37b7a9827b3f1bb883c7f07ca70da25179c7a8c1c82ec93716ea0460b7",
+      "crop_sha256": "307d432c534e92db6e1484255ebd77c68361b6fd35284c028365f4ab9231eac8",
+      "local_crop_filename": "pdf-142-chen-bao-ying-grant.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "陳寶應",
+      "raw_spans": [
+        {
+          "first_line": 178,
+          "last_line": 178,
+          "start_codepoint": 0,
+          "end_codepoint": 40,
+          "opening": "陳寶應，晉安候官人也，世",
+          "closing": "豪。寶應性反復，多變詐。"
+        },
+        {
+          "first_line": 178,
+          "last_line": 178,
+          "start_codepoint": 116,
+          "end_codepoint": 145,
+          "opening": "時東境饑饉，會稽尤甚，死",
+          "closing": "而晉安獨豐沃，士眾強盛。"
+        },
+        {
+          "first_line": 180,
+          "last_line": 180,
+          "start_codepoint": 38,
+          "end_codepoint": 142,
+          "opening": "紹泰二年，封候官縣侯<r",
+          "closing": "宗正錄其本系，編為宗室。"
+        },
+        {
+          "first_line": 182,
+          "last_line": 182,
+          "start_codepoint": 0,
+          "end_codepoint": 116,
+          "opening": "寶應娶留異女為妻，侯安都",
+          "closing": "眾潰。執送都，斬建康市。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-chen-bao-ying-complete:p001",
+        "c-nanshi-080-chen-bao-ying-complete:p002",
+        "c-nanshi-080-chen-bao-ying-complete:p003",
+        "c-nanshi-080-chen-bao-ying-complete:p004"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "陳羽",
+      "raw_spans": [
+        {
+          "first_line": 178,
+          "last_line": 178,
+          "start_codepoint": 40,
+          "end_codepoint": 116,
+          "opening": "梁時晉安數反，累殺郡將，",
+          "closing": "，但主郡事，令寶應典兵。"
+        },
+        {
+          "first_line": 180,
+          "last_line": 180,
+          "start_codepoint": 0,
+          "end_codepoint": 38,
+          "opening": "侯景平，元帝因以羽為晉安",
+          "closing": "求傳郡于寶應，武帝許之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-chen-yu-complete:p001",
+        "c-nanshi-080-chen-yu-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-080-chen-bao-ying-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "4lk_u7e_70b_A",
+      "source_quote": "陳寶應，晉安候官人也",
+      "reading": "四庫及嘉靖作侯官，通行南史與陳書此固定本文作候官。",
+      "note": "四庫及嘉靖作侯官，通行南史與陳書此固定本文作候官。",
+      "paragraph_id": "c-nanshi-080-chen-bao-ying-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-yu-complete:source_review1-47",
+      "kind": "source_review",
+      "person_id": "i5e_ax5_a88",
+      "source_quote": "晉安太守賓化侯蕭雲以郡讓羽",
+      "reading": "陳書同載。郡事由老羽主持，兵委寶應。",
+      "note": "陳書同載。郡事由老羽主持，兵委寶應。",
+      "paragraph_id": "c-nanshi-080-chen-yu-complete:p001",
+      "start_codepoint": 47,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-yu-complete:source_review2-21",
+      "kind": "source_review",
+      "person_id": "4lk_u7e_70b",
+      "source_quote": "羽請歸老，求傳郡于寶應",
+      "reading": "陳武帝輔政時准。陳書先記紹泰元年授寶應晉安太守。",
+      "note": "陳武帝輔政時准。陳書先記紹泰元年授寶應晉安太守。",
+      "paragraph_id": "c-nanshi-080-chen-yu-complete:p002",
+      "start_codepoint": 21,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-bao-ying-complete:chronology3-0",
+      "kind": "chronology",
+      "person_id": "4lk_u7e_70b_A",
+      "source_quote": "紹泰二年，封候官縣侯",
+      "reading": "嘉靖及四庫作紹泰三年。通行本據陳書改二年（556）；陳書以紹泰元年為前一授官的紀年。",
+      "note": "嘉靖及四庫作紹泰三年。通行本據陳書改二年（556）；陳書以紹泰元年為前一授官的紀年。",
+      "paragraph_id": "c-nanshi-080-chen-bao-ying-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-bao-ying-complete:source_review3-28",
+      "kind": "source_review",
+      "person_id": "5ye_fwj_neh",
+      "source_quote": "文帝即位，加其父光祿大夫，仍命宗正錄其本系，編為宗室",
+      "reading": "父指陳羽。附宗籍為當時安排，未以此推論更遠的血緣世次。陳書續記子女加封爵。",
+      "note": "父指陳羽。附宗籍為當時安排，未以此推論更遠的血緣世次。陳書續記子女加封爵。",
+      "paragraph_id": "c-nanshi-080-chen-bao-ying-complete:p003",
+      "start_codepoint": 28,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-bao-ying-complete:kinship4-0",
+      "kind": "kinship",
+      "person_id": "kxw_7wo_eq4",
+      "source_quote": "寶應娶留異女為妻",
+      "reading": "南史、陳書及四庫記留異女，個人名未載。",
+      "note": "南史、陳書及四庫記留異女，個人名未載。",
+      "paragraph_id": "c-nanshi-080-chen-bao-ying-complete:p004",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-chen-bao-ying-complete:chronology4-102",
+      "kind": "chronology",
+      "person_id": "4lk_u7e_70b_A",
+      "source_quote": "寶應眾潰。執送都，斬建康市",
+      "reading": "陳書紀天嘉五年（564）十一月己丑繫章昭達破建安及並擒寶應、留異。傳言送都及處刑，未明同日。",
+      "note": "陳書紀天嘉五年（564）十一月己丑繫章昭達破建安及並擒寶應、留異。傳言送都及處刑，未明同日。",
+      "paragraph_id": "c-nanshi-080-chen-bao-ying-complete:p004",
+      "start_codepoint": 102,
+      "end_codepoint": 115,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2296332,
+    "raw_path": "sources/nanshi/nanshi080-ws2296332.wikitext",
+    "sha256": "b5109e8d820c3a59a773aff34a634389e466d50cee4b26b0ee8baae9486cf784",
+    "previous_review": "source-evidence/nanshi080-liu-yi/volume-reading.json",
+    "scope_decision": "陳寶應從籍貫、封侯到絕籍送都；父陳羽從晉安郡事至讓任另核兩片，父子及留氏婚親分別繫原句。",
+    "inspected_sections": [
+      {
+        "first_line": 178,
+        "last_line": 178,
+        "start_codepoint": 0,
+        "end_codepoint": 40
+      },
+      {
+        "first_line": 178,
+        "last_line": 178,
+        "start_codepoint": 40,
+        "end_codepoint": 116
+      },
+      {
+        "first_line": 178,
+        "last_line": 178,
+        "start_codepoint": 116,
+        "end_codepoint": 145
+      },
+      {
+        "first_line": 180,
+        "last_line": 180,
+        "start_codepoint": 0,
+        "end_codepoint": 38
+      },
+      {
+        "first_line": 180,
+        "last_line": 180,
+        "start_codepoint": 38,
+        "end_codepoint": 142
+      },
+      {
+        "first_line": 182,
+        "last_line": 182,
+        "start_codepoint": 0,
+        "end_codepoint": 116
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 18,
+      "reading": "四庫侯官及父羽。",
+      "quote": "陳寳應晉安侯官人也世為閩中四姓父羽",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 18,
+      "reading": "四庫三年及侯官。",
+      "quote": "紹泰三年封侯官縣侯",
+      "start_codepoint": 156,
+      "end_codepoint": 165
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 18,
+      "reading": "同見親稱。",
+      "quote": "寳應娶留異女為妻",
+      "start_codepoint": 202,
+      "end_codepoint": 210
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 56,
+      "reading": "固定本文作候官。",
+      "quote": "陳寶應，晉安候官人也。世為閩中四姓。父羽",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 58,
+      "reading": "蕭雲爵號。",
+      "quote": "賓化侯蕭雲以郡讓羽",
+      "start_codepoint": 12,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 60,
+      "reading": "元年授晉安。",
+      "quote": "{{YL|紹泰元年}}，授壯武將軍、晉安太守",
+      "start_codepoint": 24,
+      "end_codepoint": 46
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 60,
+      "reading": "承紹泰，封侯二年。",
+      "quote": "二年，封候官縣侯",
+      "start_codepoint": 56,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 62,
+      "reading": "陳書明記婚配。",
+      "quote": "寶應娶留異女為妻",
+      "start_codepoint": 2,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 84,
+      "reading": "陳書詳被送數。",
+      "quote": "并其子弟二十人送都，斬于建康市",
+      "start_codepoint": 106,
+      "end_codepoint": 121
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "line": 129,
+      "reading": "天嘉五年十一月，繫於建安被擒。",
+      "quote": "己丑，章昭達破陳寶應于建安，擒寶應、留異",
+      "start_codepoint": 22,
+      "end_codepoint": 42
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      142
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

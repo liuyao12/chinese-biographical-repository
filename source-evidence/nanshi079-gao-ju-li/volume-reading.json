@@ -1,0 +1,946 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "title": "《南史》四庫本卷七十九",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613878"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "title": "《宋書》卷九十七高句驪",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638628"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/nanqishu058-ws2638629.wikitext",
+      "title": "《南齊書》卷五十八高麗",
+      "revision": 2638629,
+      "sha256": "b313a1306cbb63a8c2926e3d1424d0ff99995cf4a2272d4bb3ac86e01c5a7dfc",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638629"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "title": "《梁書》卷五十四高句驪",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2642025"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 94,
+      "half": "左",
+      "received_line": 15,
+      "quote": "東夷之國朝鮮為大",
+      "reading": "夷貊下卷題與東夷序。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        31,
+        226,
+        596,
+        953
+      ],
+      "raster_size": [
+        1200,
+        1055
+      ],
+      "raster_sha256": "12f5b43677deb468979b382d18bdaa0f20c829cb793d95c05b45c3e7d7d974a7",
+      "crop_sha256": "ee4ffb983d03fec6f1005784119b9c478846d56ecf256d9a27b7f319bac37330",
+      "local_crop_filename": "pdf-94-eastern-preface.jpg"
+    },
+    {
+      "pdf_page": 95,
+      "half": "全",
+      "received_line": 19,
+      "quote": "其王都於丸都山下",
+      "reading": "嘉靖作九都，置官及服俗夾行可核。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=95",
+      "crop_box": [
+        34,
+        213,
+        1162,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1056
+      ],
+      "raster_sha256": "1134b7b08cc88bdad21b1cdf581d6092d45a8290f30d38db3b5d881a63bde773",
+      "crop_sha256": "f3d90ff26912566cde726979d3352ca01b6542c64f44bf737d52109935e1ef75",
+      "local_crop_filename": "pdf-95-gao-ju-li-country.jpg"
+    },
+    {
+      "pdf_page": 96,
+      "half": "全",
+      "received_line": 21,
+      "quote": "宋武帝踐阼加璉征東大將軍",
+      "reading": "嘉靖鎮東。續馮弘、肅慎矢砮及高雲下相承。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        33,
+        212,
+        1166,
+        958
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "dd632e6c2e65da9327d1ae386726b3057b34a53e5b8cd4decee9a618117620d6",
+      "crop_sha256": "318e191c31891bc639c13429fc5336ec910bd4411ca333909457830d1fbfa630",
+      "local_crop_filename": "pdf-96-gao-ju-li-kings.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "高句麗",
+      "raw_spans": [
+        {
+          "first_line": 19,
+          "last_line": 19,
+          "start_codepoint": 0,
+          "end_codepoint": 775,
+          "opening": "　　高句麗，在遼東之東千",
+          "closing": "戰鬥，沃沮、東濊皆屬焉。"
+        },
+        {
+          "first_line": 21,
+          "last_line": 21,
+          "start_codepoint": 0,
+          "end_codepoint": 209,
+          "opening": "　　晉安帝{{YL|義熙",
+          "closing": "朱邵伯、王邵子等慰勞之。"
+        },
+        {
+          "first_line": 25,
+          "last_line": 25,
+          "start_codepoint": 0,
+          "end_codepoint": 28,
+          "opening": "　　璉每歲遣使。十六年，",
+          "closing": "魏，詔璉送馬，獻八百匹。"
+        },
+        {
+          "first_line": 27,
+          "last_line": 27,
+          "start_codepoint": 0,
+          "end_codepoint": 113,
+          "opening": "　　孝武{{YL|孝建二",
+          "closing": "曆齊並授爵位，百餘歲死。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-gao-ju-li-complete:p001",
+        "c-nanshi-079-gao-ju-li-complete:p002",
+        "c-nanshi-079-gao-ju-li-complete:p003",
+        "c-nanshi-079-gao-ju-li-complete:p004"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "馮弘奔高句麗",
+      "raw_spans": [
+        {
+          "first_line": 23,
+          "last_line": 23,
+          "start_codepoint": 0,
+          "end_codepoint": 127,
+          "opening": "　　{{YL|元嘉十五年",
+          "closing": "違其意，白駒等下獄見原。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-feng-hong-in-gao-ju-li-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "高句麗高雲至成王位承繼",
+      "raw_spans": [
+        {
+          "first_line": 27,
+          "last_line": 27,
+          "start_codepoint": 113,
+          "end_codepoint": 261,
+          "opening": "子雲立，齊隆昌中，以為使",
+          "closing": "麗王」三字。</ref>"
+        },
+        {
+          "first_line": 29,
+          "last_line": 29,
+          "start_codepoint": 0,
+          "end_codepoint": 201,
+          "opening": "　　梁武帝即位，進雲車騎",
+          "closing": "延卒，詔其子成襲延爵位。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-gao-yun-succession-complete:p001",
+        "c-nanshi-079-gao-yun-succession-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology2-3",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "義熙九年，高麗王高璉遣長史高翼奉表",
+      "reading": "413年。宋書同，赭白馬及使持節等各在原敘。",
+      "note": "413年。宋書同，赭白馬及使持節等各在原敘。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p002",
+      "start_codepoint": 3,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:textual_variant2-55",
+      "kind": "textual_variant",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "宋武帝踐阼，加璉征東大將軍",
+      "reading": "420年。嘉靖、四庫作鎮東；通行校依宋書征東。同詔百濟王餘映是鎮東。",
+      "note": "420年。嘉靖、四庫作鎮東；通行校依宋書征東。同詔百濟王餘映是鎮東。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p002",
+      "start_codepoint": 55,
+      "end_codepoint": 68,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology2-75",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "三年，加璉散騎常侍，增督平州諸軍事",
+      "reading": "承永初三年（422），宋書同。",
+      "note": "承永初三年（422），宋書同。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p002",
+      "start_codepoint": 75,
+      "end_codepoint": 92,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology2-95",
+      "kind": "chronology",
+      "person_id": "s1w_a7c_hyd",
+      "source_quote": "景平二年，璉遣長史馬婁等來獻方物",
+      "reading": "424年，宋書具慰使正謁者朱邵伯與副謁者王邵子。",
+      "note": "424年，宋書具慰使正謁者朱邵伯與副謁者王邵子。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p002",
+      "start_codepoint": 95,
+      "end_codepoint": 111,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "q70_mu7_b06",
+      "source_quote": "元嘉十五年，馮弘為魏所攻，敗奔高麗北豐城",
+      "reading": "438年所紀為這次攻逐及迎接敘事。宋書同記本年，早先北燕納質、徙眾等另有來源。",
+      "note": "438年所紀為這次攻逐及迎接敘事。宋書同記本年，早先北燕納質、徙眾等另有來源。",
+      "paragraph_id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:source_review1-56",
+      "kind": "source_review",
+      "person_id": "o3s_v32_ul1",
+      "source_quote": "孫漱、高仇等襲殺之",
+      "reading": "馮弘被殺，王白駒等繼而反擊，生禽孫漱並殺高仇。",
+      "note": "馮弘被殺，王白駒等繼而反擊，生禽孫漱並殺高仇。",
+      "paragraph_id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:p001",
+      "start_codepoint": 56,
+      "end_codepoint": 65,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:source_review1-110",
+      "kind": "source_review",
+      "person_id": "faz_gfm_ofi",
+      "source_quote": "白駒等下獄見原",
+      "reading": "高璉遣執白駒等，南朝下獄與後來赦免同錄。",
+      "note": "高璉遣執白駒等，南朝下獄與後來赦免同錄。",
+      "paragraph_id": "c-nanshi-079-feng-hong-in-gao-ju-li-complete:p001",
+      "start_codepoint": 110,
+      "end_codepoint": 117,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology3-6",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "十六年，文帝欲侵魏，詔璉送馬，獻八百匹",
+      "reading": "承元嘉十六（439），宋書同。",
+      "note": "承元嘉十六（439），宋書同。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p003",
+      "start_codepoint": 6,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology4-2",
+      "kind": "chronology",
+      "person_id": "r4s_j6l_2mh",
+      "source_quote": "孝建二年，璉遣長史董騰奉表",
+      "reading": "455年，致哀並獻。",
+      "note": "455年，致哀並獻。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p004",
+      "start_codepoint": 2,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology4-27",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "大明二年，又獻肅慎氏楛矢石砮",
+      "reading": "南史、嘉靖、四庫繫458，宋書列傳將楛矢石砮繫於大明三年（459）。",
+      "note": "南史、嘉靖、四庫繫458，宋書列傳將楛矢石砮繫於大明三年（459）。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p004",
+      "start_codepoint": 27,
+      "end_codepoint": 41,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology4-42",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "七年，詔進璉為車騎大將軍、開府儀同三司",
+      "reading": "承大明七年（463），宋書存長詔。",
+      "note": "承大明七年（463），宋書存長詔。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p004",
+      "start_codepoint": 42,
+      "end_codepoint": 61,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-ju-li-complete:chronology4-85",
+      "kind": "chronology",
+      "person_id": "cr0_fch_0al",
+      "source_quote": "曆齊並授爵位，百餘歲死",
+      "reading": "高璉歷齊受爵，卒年百餘歲為史文，齊書同敘後王於隆昌初。",
+      "note": "高璉歷齊受爵，卒年百餘歲為史文，齊書同敘後王於隆昌初。",
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p004",
+      "start_codepoint": 85,
+      "end_codepoint": 96,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-yun-succession-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "6m7_e1c_du1",
+      "source_quote": "子雲立，齊隆昌中",
+      "reading": "通行及梁書稱璉之子雲；齊書載高雲隆昌元年（494）受官。",
+      "note": "通行及梁書稱璉之子雲；齊書載高雲隆昌元年（494）受官。",
+      "paragraph_id": "c-nanshi-079-gao-yun-succession-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-yun-succession-complete:chronology2-14",
+      "kind": "chronology",
+      "person_id": "6m7_e1c_du1",
+      "source_quote": "天監七年，詔為撫東大將軍、開府儀同三司",
+      "reading": "508年。梁書亦載詔。",
+      "note": "508年。梁書亦載詔。",
+      "paragraph_id": "c-nanshi-079-gao-yun-succession-complete:p002",
+      "start_codepoint": 14,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-yun-succession-complete:chronology2-62",
+      "kind": "chronology",
+      "person_id": "6m7_e1c_du1",
+      "source_quote": "十七年，雲死，子安立",
+      "reading": "承天監十七年（518），接普通元年（520）敕安襲爵。",
+      "note": "承天監十七年（518），接普通元年（520）敕安襲爵。",
+      "paragraph_id": "c-nanshi-079-gao-yun-succession-complete:p002",
+      "start_codepoint": 62,
+      "end_codepoint": 72,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-yun-succession-complete:kinship2-102",
+      "kind": "kinship",
+      "person_id": "d0j_mc8_pet",
+      "source_quote": "七年，安卒，子延立",
+      "reading": "承普通七年（526）。安、延父子據南史與梁書原文。",
+      "note": "承普通七年（526）。安、延父子據南史與梁書原文。",
+      "paragraph_id": "c-nanshi-079-gao-yun-succession-complete:p002",
+      "start_codepoint": 102,
+      "end_codepoint": 111,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-gao-yun-succession-complete:chronology2-147",
+      "kind": "chronology",
+      "person_id": "ejx_iev_wk7",
+      "source_quote": "太清二年，延卒，詔其子成襲延爵位",
+      "reading": "548年。梁書也記其子襲爵，名成出南史。",
+      "note": "548年。梁書也記其子襲爵，名成出南史。",
+      "paragraph_id": "c-nanshi-079-gao-yun-succession-complete:p002",
+      "start_codepoint": 147,
+      "end_codepoint": 163,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "context_sections": [
+    {
+      "title": "東夷序",
+      "chapter_path": "corpus/nanshi/079-eastern-countries-preface.json",
+      "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+      "raw_spans": [
+        {
+          "first_line": 15,
+          "last_line": 15,
+          "start_codepoint": 0,
+          "end_codepoint": 121,
+          "opening": "　　東夷之國，朝鮮為大，",
+          "closing": "其言元本尤悉，故並錄焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-eastern-countries-preface:p001"
+      ],
+      "reason": "卷首東夷諸國通序。"
+    }
+  ],
+  "volume_scope": {
+    "revision": 2638633,
+    "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+    "sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+    "source_index": {
+      "lines": [
+        3,
+        10,
+        13,
+        17
+      ],
+      "raw": [
+        "| section  = 卷七十九 列傳第六十九 '''夷貊'''下",
+        "| notes    = '''東夷 西戎 蠻 西域諸國 蠕蠕'''",
+        "==東夷==",
+        "===朝鮮==="
+      ],
+      "registered_pending": [
+        {
+          "title": "百濟",
+          "body_line": 32,
+          "heading_line": 31,
+          "heading_raw": "====百濟===="
+        },
+        {
+          "title": "新羅",
+          "body_line": 41,
+          "heading_line": 40,
+          "heading_raw": "====新羅===="
+        },
+        {
+          "title": "倭國",
+          "body_line": 46,
+          "heading_line": 45,
+          "heading_raw": "===倭國==="
+        },
+        {
+          "title": "扶桑國",
+          "body_line": 57,
+          "heading_line": 56,
+          "heading_raw": "===扶桑國==="
+        },
+        {
+          "title": "河南國",
+          "body_line": 66,
+          "heading_line": 65,
+          "heading_raw": "===河南國==="
+        },
+        {
+          "title": "宕昌國",
+          "body_line": 73,
+          "heading_line": 72,
+          "heading_raw": "===宕昌國==="
+        },
+        {
+          "title": "鄧至國",
+          "body_line": 76,
+          "heading_line": 75,
+          "heading_raw": "===鄧至國==="
+        },
+        {
+          "title": "武興國",
+          "body_line": 79,
+          "heading_line": 78,
+          "heading_raw": "===武興國==="
+        },
+        {
+          "title": "蠻",
+          "body_line": 85,
+          "heading_line": 83,
+          "heading_raw": "==蠻=="
+        },
+        {
+          "title": "高昌國",
+          "body_line": 108,
+          "heading_line": 107,
+          "heading_raw": "===高昌國==="
+        },
+        {
+          "title": "滑國",
+          "body_line": 115,
+          "heading_line": 114,
+          "heading_raw": "===滑國==="
+        },
+        {
+          "title": "白題國",
+          "body_line": 122,
+          "heading_line": 121,
+          "heading_raw": "===白題國==="
+        },
+        {
+          "title": "龜茲國",
+          "body_line": 125,
+          "heading_line": 124,
+          "heading_raw": "===龜茲國==="
+        },
+        {
+          "title": "于闐國",
+          "body_line": 128,
+          "heading_line": 127,
+          "heading_raw": "===-{于}-闐國==="
+        },
+        {
+          "title": "渴盤陀國",
+          "body_line": 131,
+          "heading_line": 130,
+          "heading_raw": "===渴盤陀國==="
+        },
+        {
+          "title": "末國",
+          "body_line": 134,
+          "heading_line": 133,
+          "heading_raw": "===末國==="
+        },
+        {
+          "title": "波斯國",
+          "body_line": 137,
+          "heading_line": 136,
+          "heading_raw": "===波斯國==="
+        },
+        {
+          "title": "蠕蠕",
+          "body_line": 141,
+          "heading_line": 139,
+          "heading_raw": "==蠕蠕=="
+        }
+      ],
+      "received_headings": [
+        {
+          "heading_line": 18,
+          "title": "高句麗"
+        },
+        {
+          "heading_line": 31,
+          "title": "百濟"
+        },
+        {
+          "heading_line": 40,
+          "title": "新羅"
+        },
+        {
+          "heading_line": 45,
+          "title": "倭國"
+        },
+        {
+          "heading_line": 56,
+          "title": "扶桑國"
+        },
+        {
+          "heading_line": 65,
+          "title": "河南國"
+        },
+        {
+          "heading_line": 72,
+          "title": "宕昌國"
+        },
+        {
+          "heading_line": 75,
+          "title": "鄧至國"
+        },
+        {
+          "heading_line": 78,
+          "title": "武興國"
+        },
+        {
+          "heading_line": 83,
+          "title": "蠻"
+        },
+        {
+          "heading_line": 107,
+          "title": "高昌國"
+        },
+        {
+          "heading_line": 114,
+          "title": "滑國"
+        },
+        {
+          "heading_line": 121,
+          "title": "白題國"
+        },
+        {
+          "heading_line": 124,
+          "title": "龜茲國"
+        },
+        {
+          "heading_line": 127,
+          "title": "-{于}-闐國"
+        },
+        {
+          "heading_line": 130,
+          "title": "渴盤陀國"
+        },
+        {
+          "heading_line": 133,
+          "title": "末國"
+        },
+        {
+          "heading_line": 136,
+          "title": "波斯國"
+        },
+        {
+          "heading_line": 139,
+          "title": "蠕蠕"
+        }
+      ]
+    },
+    "scope_decision": "十九章級題入簿。東夷、朝鮮、西戎、西域總題逐一定位；南史蠻段另有兩個粗體分題，續覆該段時逐一收錄。",
+    "inspected_sections": [
+      {
+        "first_line": 15,
+        "last_line": 15,
+        "start_codepoint": 0,
+        "end_codepoint": 121,
+        "opening": "　　東夷之國，朝鮮為大，",
+        "closing": "其言元本尤悉，故並錄焉。"
+      },
+      {
+        "first_line": 19,
+        "last_line": 19,
+        "start_codepoint": 0,
+        "end_codepoint": 775
+      },
+      {
+        "first_line": 21,
+        "last_line": 21,
+        "start_codepoint": 0,
+        "end_codepoint": 209
+      },
+      {
+        "first_line": 23,
+        "last_line": 23,
+        "start_codepoint": 0,
+        "end_codepoint": 127
+      },
+      {
+        "first_line": 25,
+        "last_line": 25,
+        "start_codepoint": 0,
+        "end_codepoint": 28
+      },
+      {
+        "first_line": 27,
+        "last_line": 27,
+        "start_codepoint": 0,
+        "end_codepoint": 113
+      },
+      {
+        "first_line": 27,
+        "last_line": 27,
+        "start_codepoint": 113,
+        "end_codepoint": 261
+      },
+      {
+        "first_line": 29,
+        "last_line": 29,
+        "start_codepoint": 0,
+        "end_codepoint": 201
+      }
+    ]
+  },
+  "source_only_readings": [
+    {
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p001",
+      "note": "嘉靖、四庫九都，通行校從梁書丸都，梁書無山。",
+      "quote": "其王都於丸都山下",
+      "start_codepoint": 62,
+      "end_codepoint": 70
+    },
+    {
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p001",
+      "note": "嘉靖及四庫正文大立屋，通行從魏志、梁書乙。",
+      "quote": "于所居之左立大屋",
+      "start_codepoint": 112,
+      "end_codepoint": 120
+    },
+    {
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p001",
+      "note": "四庫正文帛衣先人，通行依梁書等作皁。官名是否連稱按各本原句。",
+      "quote": "使者、皁衣、先人",
+      "start_codepoint": 164,
+      "end_codepoint": 172
+    },
+    {
+      "paragraph_id": "c-nanshi-079-gao-ju-li-complete:p001",
+      "note": "傳各本五部。梁書雚作灌的異體或別字；通行注指出慎為避梁諱。",
+      "quote": "消奴部、絕奴部、慎奴部、灌奴部、桂婁部",
+      "start_codepoint": 205,
+      "end_codepoint": 224
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 11,
+      "reading": "卷目四題；下行四庫北狄錨。",
+      "quote": "東夷　　西戎　　蠻　　西域諸國",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 13,
+      "reading": "東夷序。",
+      "quote": "東夷之國朝鮮為大得箕子之化",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫九都，通行丸都。",
+      "quote": "其王都於九都山下",
+      "start_codepoint": 52,
+      "end_codepoint": 60
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫大立屋。",
+      "quote": "於所居之左大立屋",
+      "start_codepoint": 93,
+      "end_codepoint": 101
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫作帛。",
+      "quote": "優台使者帛衣先人",
+      "start_codepoint": 131,
+      "end_codepoint": 139
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫、嘉靖鎮東。",
+      "quote": "宋武帝踐阼加璉鎮東大將軍",
+      "start_codepoint": 458,
+      "end_codepoint": 470
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫二年。",
+      "quote": "大明二年}}又獻肅慎氏楛矢石砮",
+      "start_codepoint": 720,
+      "end_codepoint": 735
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 14,
+      "reading": "四庫有子成。",
+      "quote": "延卒詔其子成襲延爵位",
+      "start_codepoint": 967,
+      "end_codepoint": 977
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 97,
+      "reading": "413年。",
+      "quote": "遣長史高翼奉表獻赭白馬",
+      "start_codepoint": 30,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 97,
+      "reading": "高璉征東與百濟餘映鎮東，同詔分寫。",
+      "quote": "璉可征東大將軍，映可鎮東大將軍",
+      "start_codepoint": 149,
+      "end_codepoint": 164
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 97,
+      "reading": "少帝出使，宋書分正副。",
+      "quote": "謁者朱邵伯、副謁者王邵子",
+      "start_codepoint": 321,
+      "end_codepoint": 333
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 99,
+      "reading": "438年。",
+      "quote": "十五年，復為索虜所攻，弘敗走，奔高驪北豐城",
+      "start_codepoint": 158,
+      "end_codepoint": 179
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 99,
+      "reading": "生擒孫漱，另敘高仇死及下獄。",
+      "quote": "白駒等率所領七千餘人掩討漱等，生禽漱",
+      "start_codepoint": 228,
+      "end_codepoint": 246
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 101,
+      "reading": "宋書三年（459），南史二年（458）。",
+      "quote": "大明三年}}，又獻肅慎氏楛矢石砮",
+      "start_codepoint": 66,
+      "end_codepoint": 82
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 101,
+      "reading": "大明七年（463）。",
+      "quote": "可車騎大將軍、開府儀同三司",
+      "start_codepoint": 164,
+      "end_codepoint": 177
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/nanqishu058-ws2638629.wikitext",
+      "revision": 2638629,
+      "sha256": "b313a1306cbb63a8c2926e3d1424d0ff99995cf4a2272d4bb3ac86e01c5a7dfc",
+      "line": 43,
+      "reading": "齊本隆昌元年（494）見受官，先後關係照原書。",
+      "quote": "高璉年百餘歲卒。隆昌元年，以高麗王樂浪公高雲",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 105,
+      "reading": "首敘早期王統，南史稱見北史。",
+      "quote": "高句驪者，其先出自東明",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 107,
+      "reading": "丸都無山字。",
+      "quote": "其王都於丸都之下",
+      "start_codepoint": 21,
+      "end_codepoint": 29
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 107,
+      "reading": "南史灌奴部，梁書雚。",
+      "quote": "絕奴部、慎奴部、雚奴部、桂婁部",
+      "start_codepoint": 168,
+      "end_codepoint": 183
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 113,
+      "reading": "承天監十七年（518）。",
+      "quote": "十七年，雲死，子安立",
+      "start_codepoint": 349,
+      "end_codepoint": 359
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 113,
+      "reading": "承普通七年（526）。",
+      "quote": "七年，安卒，子延立",
+      "start_codepoint": 390,
+      "end_codepoint": 399
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 113,
+      "reading": "548年，梁書此句不具成名。",
+      "quote": "太清二年，延卒，詔以其子襲延爵位",
+      "start_codepoint": 435,
+      "end_codepoint": 451
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      94,
+      95,
+      96
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "title": "《南史》四庫本卷七十九",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613878"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "title": "《宋書》卷九十七百濟",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638628"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/nanqishu058-ws2638629.wikitext",
+      "title": "《南齊書》卷五十八百濟",
+      "revision": 2638629,
+      "sha256": "b313a1306cbb63a8c2926e3d1424d0ff99995cf4a2272d4bb3ac86e01c5a7dfc",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638629"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "title": "《梁書》卷五十四百濟、新羅",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2642025"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 97,
+      "half": "全",
+      "received_line": 34,
+      "quote": "晉義熙十二年",
+      "reading": "嘉靖十二年。二王段分見子慶、牟都、牟大及普通時餘隆。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=97",
+      "crop_box": [
+        31,
+        218,
+        1167,
+        948
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "230c8801390c4b086aae16ddbbd5f0eed7c3d199512299b07e33f0ab1ef306fd",
+      "crop_sha256": "de09ef1ca921b2cf619fef119c2a167874af85a4d4e52cbb5eede2d4ac57150e",
+      "local_crop_filename": "pdf-97-baekje-kings.jpg"
+    },
+    {
+      "pdf_page": 98,
+      "half": "全",
+      "received_line": 41,
+      "quote": "在百濟東南五千餘里",
+      "reading": "嘉靖新羅作五十餘里、王名泰。右見百濟綏東將軍及侯景囚使。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=98",
+      "crop_box": [
+        31,
+        213,
+        1168,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "b25fd66cf35478e7837076b78c065dbd89cfe7bf09579a9588be70715c6afd62",
+      "crop_sha256": "a7177226168f1bb4a61ce1b8eeeaf53f8e8c18054657923d0283670684940625",
+      "local_crop_filename": "pdf-98-silla-and-baekje-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "百濟",
+      "raw_spans": [
+        {
+          "first_line": 32,
+          "last_line": 32,
+          "start_codepoint": 0,
+          "end_codepoint": 134,
+          "opening": "　　百濟者，其先東夷有三",
+          "closing": "平二郡地矣，自置百濟郡。"
+        },
+        {
+          "first_line": 36,
+          "last_line": 36,
+          "start_codepoint": 0,
+          "end_codepoint": 109,
+          "opening": "　　號所都城曰固麻，謂邑",
+          "closing": "秦、韓之遺俗-{云}-。"
+        },
+        {
+          "first_line": 38,
+          "last_line": 38,
+          "start_codepoint": 0,
+          "end_codepoint": 83,
+          "opening": "　　中大通六年、大同七年",
+          "closing": "，囚執之，景平乃得還國。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-baekje-complete:p001",
+        "c-nanshi-079-baekje-complete:p002",
+        "c-nanshi-079-baekje-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "百濟餘映至慶",
+      "raw_spans": [
+        {
+          "first_line": 34,
+          "last_line": 34,
+          "start_codepoint": 0,
+          "end_codepoint": 248,
+          "opening": "　　晉義熙十二年，以百濟",
+          "closing": "帝泰始七年，又遣使貢獻。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-baekje-earlier-kings-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "百濟牟都至明",
+      "raw_spans": [
+        {
+          "first_line": 34,
+          "last_line": 34,
+          "start_codepoint": 248,
+          "end_codepoint": 419,
+          "opening": "慶死，立子牟都。都死，立",
+          "closing": "軍事、綏東將軍、百濟王。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-baekje-later-kings-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "新羅",
+      "raw_spans": [
+        {
+          "first_line": 41,
+          "last_line": 41,
+          "start_codepoint": 0,
+          "end_codepoint": 169,
+          "opening": "　　新羅，其先事詳《[[",
+          "closing": "一「使」字。</ref>"
+        },
+        {
+          "first_line": 43,
+          "last_line": 43,
+          "start_codepoint": 0,
+          "end_codepoint": 178,
+          "opening": "　　其俗呼城曰健牟羅，其",
+          "closing": "信。語言待百濟而後通焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-silla-complete:p001",
+        "c-nanshi-079-silla-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "49y_fgc_d32",
+      "source_quote": "晉義熙十二年，以百濟王餘映為使持節",
+      "reading": "嘉靖與通行及宋書作義熙十二年（416），四庫十三年（417）；宋武帝受禪進鎮東大將軍另錄。",
+      "note": "嘉靖與通行及宋書作義熙十二年（416），四庫十三年（417）；宋武帝受禪進鎮東大將軍另錄。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:chronology1-49",
+      "kind": "chronology",
+      "person_id": "92g_dlm_wjx",
+      "source_quote": "少帝景平二年，映遣長史張威詣闕貢獻",
+      "reading": "424年，由餘映遣張威，宋書同。",
+      "note": "424年，由餘映遣張威，宋書同。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 49,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:chronology1-67",
+      "kind": "chronology",
+      "person_id": "iip_8m4_md0",
+      "source_quote": "元嘉二年，文帝詔兼謁者閭丘恩子、兼副謁者丁敬子等往宣旨慰勞",
+      "reading": "425年，宋使百濟，一兼謁者、一兼副謁者。",
+      "note": "425年，宋使百濟，一兼謁者、一兼副謁者。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 67,
+      "end_codepoint": 96,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:chronology1-108",
+      "kind": "chronology",
+      "person_id": "ujn_me0_o1l",
+      "source_quote": "七年，百濟王余毗復修貢職，以映爵號授之",
+      "reading": "承元嘉七年（430）；餘映至餘毗只記前號授，未明親屬。",
+      "note": "承元嘉七年（430）；餘映至餘毗只記前號授，未明親屬。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 108,
+      "end_codepoint": 127,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:source_review1-140",
+      "kind": "source_review",
+      "person_id": "2ci_3ym_awy",
+      "source_quote": "私假台使馮野夫西河太守",
+      "reading": "承元嘉二十七年（450），私假者餘毗；朝廷見允者按原文的所請物品。",
+      "note": "承元嘉二十七年（450），私假者餘毗；朝廷見允者按原文的所請物品。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 140,
+      "end_codepoint": 151,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:kinship1-169",
+      "kind": "kinship",
+      "person_id": "spt_6cg_c0h",
+      "source_quote": "毗死，子慶代立",
+      "reading": "宋、梁兩書同；大明元年（457）慶遣使求除授。",
+      "note": "宋、梁兩書同；大明元年（457）慶遣使求除授。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 169,
+      "end_codepoint": 176,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-earlier-kings-complete:chronology1-194",
+      "kind": "chronology",
+      "person_id": "6dl_1cs_ob8",
+      "source_quote": "二年，慶遣上表，言行冠軍將軍、右賢王余紀十一人忠勤",
+      "reading": "承大明二年（458），宋書載姓名、假行與實授全列，南史只出作首領銜的餘紀。",
+      "note": "承大明二年（458），宋書載姓名、假行與實授全列，南史只出作首領銜的餘紀。",
+      "paragraph_id": "c-nanshi-079-baekje-earlier-kings-complete:p001",
+      "start_codepoint": 194,
+      "end_codepoint": 219,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "54i_377_f12",
+      "source_quote": "慶死，立子牟都",
+      "reading": "梁書同。承前句泰始七年（471）使貢，慶卒本句無確日。",
+      "note": "梁書同。承前句泰始七年（471）使貢，慶卒本句無確日。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:kinship1-8",
+      "kind": "kinship",
+      "person_id": "bjc_2ax_nyf",
+      "source_quote": "都死，立子牟大",
+      "reading": "南史及梁書作父子，梁書名牟太；南齊書孫副策文作亡祖父牟都，衝突各留。",
+      "note": "南史及梁書作父子，梁書名牟太；南齊書孫副策文作亡祖父牟都，衝突各留。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:chronology1-41",
+      "kind": "chronology",
+      "person_id": "bjc_2ax_nyf",
+      "source_quote": "梁天監元年，進大號征東將軍",
+      "reading": "502年，上承牟大，梁書明作進太號；南齊書永明間另有牟大冊與表事。",
+      "note": "502年，上承牟大，梁書明作進太號；南齊書永明間另有牟大冊與表事。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 54,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:chronology1-74",
+      "kind": "chronology",
+      "person_id": "mz1_4b6_6gu",
+      "source_quote": "普通二年，王餘隆始復遣使奉表",
+      "reading": "521年使及授甯東大將軍，梁書同。原文未明餘隆與牟大的親屬。",
+      "note": "521年使及授甯東大將軍，梁書同。原文未明餘隆與牟大的親屬。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 74,
+      "end_codepoint": 88,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:chronology1-139",
+      "kind": "chronology",
+      "person_id": "mz1_4b6_6gu",
+      "source_quote": "五年，隆死，詔復以其子明為持節",
+      "reading": "南史、梁書將兩事並繫普通五年（524）。武寧王誌石載寧東大將軍百濟斯麻王於癸卯五月七日壬辰卒（523）。將誌載卒日與史書冊子同段的紀年並列。",
+      "note": "南史、梁書將兩事並繫普通五年（524）。武寧王誌石載寧東大將軍百濟斯麻王於癸卯五月七日壬辰卒（523）。將誌載卒日與史書冊子同段的紀年並列。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 139,
+      "end_codepoint": 154,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-baekje-complete:chronology3-41",
+      "kind": "chronology",
+      "person_id": "5d1_8jg_amy",
+      "source_quote": "太清三年，遣使貢獻",
+      "reading": "549年使至建康見荒毀，侯景囚之。梁書見平景後還國。",
+      "note": "549年使至建康見荒毀，侯景囚之。梁書見平景後還國。",
+      "paragraph_id": "c-nanshi-079-baekje-complete:p003",
+      "start_codepoint": 41,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-silla-complete:textual_variant1-73",
+      "kind": "textual_variant",
+      "person_id": "qfa_bb0_fca",
+      "source_quote": "王姓募名泰",
+      "reading": "嘉靖、四庫、通行作泰，梁書、閣本等作秦。普通二年（521）新羅隨百濟使。",
+      "note": "嘉靖、四庫、通行作泰，梁書、閣本等作秦。普通二年（521）新羅隨百濟使。",
+      "paragraph_id": "c-nanshi-079-silla-complete:p001",
+      "start_codepoint": 73,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2638633,
+    "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+    "sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+    "previous_review": "source-evidence/nanshi079-gao-ju-li/volume-reading.json",
+    "scope_decision": "百濟、新羅兩正題及百濟早晚兩段的王統起訖都收錄。各時使貢、除授、私假、親屬分按其原記事，續校誌石與傳記的卒年層。",
+    "inspected_sections": [
+      {
+        "first_line": 32,
+        "last_line": 32,
+        "start_codepoint": 0,
+        "end_codepoint": 134
+      },
+      {
+        "first_line": 34,
+        "last_line": 34,
+        "start_codepoint": 0,
+        "end_codepoint": 248
+      },
+      {
+        "first_line": 34,
+        "last_line": 34,
+        "start_codepoint": 248,
+        "end_codepoint": 419
+      },
+      {
+        "first_line": 36,
+        "last_line": 36,
+        "start_codepoint": 0,
+        "end_codepoint": 109
+      },
+      {
+        "first_line": 38,
+        "last_line": 38,
+        "start_codepoint": 0,
+        "end_codepoint": 83
+      },
+      {
+        "first_line": 41,
+        "last_line": 41,
+        "start_codepoint": 0,
+        "end_codepoint": 169
+      },
+      {
+        "first_line": 43,
+        "last_line": 43,
+        "start_codepoint": 0,
+        "end_codepoint": 178
+      }
+    ]
+  },
+  "supplemental_witness_readings": [
+    {
+      "path": "source-evidence/nanshi079-baekje-silla/external/muryeong-epitaph-nikh.json",
+      "source_url": "https://db.history.go.kr/ancient/level.do?levelId=gskh_002_0020_0010_0020",
+      "sha256": "1dc5f08b53fbf949f601f74e104451fb1fccd213da6dc279c74cff37669d4e59",
+      "note": "百濟斯麻王武寧王誌石獨立於南史、梁書。癸卯五月為523年。"
+    }
+  ],
+  "source_only_readings": [
+    {
+      "paragraph_id": "c-nanshi-079-baekje-complete:p002",
+      "note": "南史梁書同數，各依子弟宗族分據。",
+      "quote": "其國土有二十二簷魯",
+      "start_codepoint": 23,
+      "end_codepoint": 32
+    },
+    {
+      "paragraph_id": "c-nanshi-079-silla-complete:p001",
+      "note": "通行與梁書作五千，嘉靖和四庫作五十。原文距離各錄。",
+      "quote": "在百濟東南五千餘里",
+      "start_codepoint": 12,
+      "end_codepoint": 21
+    },
+    {
+      "paragraph_id": "c-nanshi-079-silla-complete:p002",
+      "note": "南史作吉，梁書告；按原文保存各讀。",
+      "quote": "壹吉支",
+      "start_codepoint": 93,
+      "end_codepoint": 96
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 15,
+      "reading": "四庫十三年（417）。",
+      "quote": "晉{{YL|義熙十三年}}以百濟王餘映",
+      "start_codepoint": 111,
+      "end_codepoint": 130
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 15,
+      "reading": "四庫兩代父子。",
+      "quote": "慶死立子牟都都死立子牟大",
+      "start_codepoint": 356,
+      "end_codepoint": 368
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 15,
+      "reading": "四庫將隆卒、子明承授並繫普通五年。",
+      "quote": "五年隆死詔復以其子明",
+      "start_codepoint": 486,
+      "end_codepoint": 496
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 16,
+      "reading": "四庫及嘉靖五十，梁書及通行五千。",
+      "quote": "在百濟東南五十餘里",
+      "start_codepoint": 10,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 16,
+      "reading": "四庫泰，並無覆寫使字。",
+      "quote": "王姓募名泰始使隨百濟奉獻方物",
+      "start_codepoint": 68,
+      "end_codepoint": 82
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 46,
+      "reading": "四庫考證附泰、秦別本。",
+      "quote": "泰閣本作秦",
+      "start_codepoint": 31,
+      "end_codepoint": 36
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 106,
+      "reading": "十二年（416），正文餘映。",
+      "quote": "{{YL|義熙十二年}}，以百濟王餘映",
+      "start_codepoint": 0,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 106,
+      "reading": "兩使正副，元嘉二年。",
+      "quote": "今遣兼謁者閭丘恩子、兼副謁者丁敬子",
+      "start_codepoint": 247,
+      "end_codepoint": 264
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 106,
+      "reading": "250年馮野夫受百濟王私假；有待察的晉宋官稱按書，不轉為宋除授。",
+      "quote": "私假臺使馮野夫西河太守",
+      "start_codepoint": 319,
+      "end_codepoint": 330
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 106,
+      "reading": "借前稱與朝廷除授分錄，宋書有十一名長列。",
+      "quote": "仍以行冠軍將軍右賢王餘紀為冠軍將軍",
+      "start_codepoint": 443,
+      "end_codepoint": 460
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/nanqishu058-ws2638629.wikitext",
+      "revision": 2638629,
+      "sha256": "b313a1306cbb63a8c2926e3d1424d0ff99995cf4a2272d4bb3ac86e01c5a7dfc",
+      "line": 45,
+      "reading": "齊書策文直稱祖父；南史、梁書敘為前王之子。",
+      "quote": "使兼謁者僕射孫副策命大襲亡祖父牟都為百濟王",
+      "start_codepoint": 456,
+      "end_codepoint": 477
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 116,
+      "reading": "梁書作牟太。",
+      "quote": "慶死，子牟都立。都死，立子牟太",
+      "start_codepoint": 165,
+      "end_codepoint": 180
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 116,
+      "reading": "521年復使，受寧東大將軍。",
+      "quote": "普通二年，王餘隆始復遣使奉表",
+      "start_codepoint": 239,
+      "end_codepoint": 253
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 116,
+      "reading": "隆卒及子明授爵同繫普通五年。",
+      "quote": "五年，隆死，詔復以其子明爲持節",
+      "start_codepoint": 360,
+      "end_codepoint": 375
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 118,
+      "reading": "549年使事始末。",
+      "quote": "太清三年，不知京師寇賊",
+      "start_codepoint": 146,
+      "end_codepoint": 157
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 121,
+      "reading": "梁書及通行南史五千。",
+      "quote": "在百濟東南五千餘-{里}-",
+      "start_codepoint": 165,
+      "end_codepoint": 178
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 121,
+      "reading": "王名秦，並使使。",
+      "quote": "王募名秦，始使使隨百濟奉獻方物",
+      "start_codepoint": 229,
+      "end_codepoint": 244
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/liang054-ws2642025.wikitext",
+      "revision": 2642025,
+      "sha256": "57f4055fbd4d8cc2aefd53f25143ddb2196e1ac0cd1a9c26e6d1ba4bf48041fe",
+      "line": 123,
+      "reading": "梁書告與南史吉別。",
+      "quote": "壹告支",
+      "start_codepoint": 92,
+      "end_codepoint": 95
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      97,
+      98
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

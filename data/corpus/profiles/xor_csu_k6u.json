@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "id": "xor_csu_k6u",
+  "canonical_person_id": "xor_csu_k6u",
+  "label": "楊智慧（梁大同時武興王）",
+  "identity_note": "楊智慧（梁大同時武興王），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "智慧"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·楊集始、楊紹先與楊智慧",
+      "paragraph_id": "c-nanshi-079-wu-xing-later-kings-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "紹先死，子智慧立。大同元年，克復漢中，智慧遣使上表，求率四千戶歸梁，詔許焉，即以為東益州。",
+      "paragraph_ids": [
+        "c-nanshi-079-wu-xing-later-kings-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005",
+        "c-nanshi-079-wu-xing-later-kings-complete:p003:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005": "c-nanshi-079-wu-xing-later-kings-complete:p003",
+        "c-nanshi-079-wu-xing-later-kings-complete:p003:m0019": "c-nanshi-079-wu-xing-later-kings-complete:p003"
+      },
+      "mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005",
+          "mention_ids": [
+            "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0019",
+          "mention_ids": [
+            "c-nanshi-079-wu-xing-later-kings-complete:p003:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-wu-xing-later-kings-complete",
+      "source_id": "s-nanshi-079-wu-xing-later-kings-complete-ws2638633",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-079-wu-xing-later-kings-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-wu-xing-later-kings-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·楊集始、楊紹先與楊智慧",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·楊集始、楊紹先與楊智慧",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-wu-xing/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan079wuxing-zhi-hui-father",
+      "subject_person_id": "xor_csu_k6u",
+      "object_person_id": "f4a_mlz_eig",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-wu-xing-later-kings-complete",
+          "source_id": "s-nanshi-079-wu-xing-later-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-wu-xing-later-kings-complete:p003",
+          "quote": "紹先死，子智慧立。大同元年，克復漢中，智慧遣使上表，求率四千戶歸梁，詔許焉，即以為東益州。",
+          "subject_person_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005",
+          "object_person_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "f4a_mlz_eig": "楊紹先（武興王，楊集始子）",
+    "xor_csu_k6u": "楊智慧（梁大同時武興王）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-079-wu-xing-later-kings-complete:chronology3-9",
+      "kind": "chronology",
+      "person_id": "xor_csu_k6u",
+      "source_quote": "大同元年，克復漢中，智慧遣使上表，求率四千戶歸梁",
+      "reading": "535年，梁書數同；受東益州只記事別，不增長官完整官名。",
+      "note": "535年，梁書數同；受東益州只記事別，不增長官完整官名。",
+      "paragraph_id": "c-nanshi-079-wu-xing-later-kings-complete:p003",
+      "start_codepoint": 9,
+      "end_codepoint": 33,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-wu-xing-later-kings-complete",
+      "source_id": "s-nanshi-079-wu-xing-later-kings-complete-ws2638633"
+    }
+  ],
+  "person_ids": [
+    "xor_csu_k6u"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan079wuxing-zhi-hui-father",
+      "subject_person_id": "xor_csu_k6u",
+      "object_person_id": "f4a_mlz_eig",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-wu-xing-later-kings-complete",
+          "source_id": "s-nanshi-079-wu-xing-later-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-wu-xing-later-kings-complete:p003",
+          "quote": "紹先死，子智慧立。大同元年，克復漢中，智慧遣使上表，求率四千戶歸梁，詔許焉，即以為東益州。",
+          "subject_person_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0005",
+          "object_person_mention_id": "c-nanshi-079-wu-xing-later-kings-complete:p003:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

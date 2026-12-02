@@ -1,0 +1,379 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "title": "《南史》四庫本卷八十",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613882"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "title": "《梁書》卷五十六侯景",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1531129"
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "title": "《資治通鑑》卷一六四",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2310031"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 137,
+      "half": "右",
+      "received_line": 133,
+      "quote": "初，郭元建以有禮于皇太子妃",
+      "reading": "侯景正文尾言郭元建將降，侯子鑒語之，接下王偉。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=137",
+      "crop_box": [
+        922,
+        221,
+        1158,
+        983
+      ],
+      "raster_size": [
+        1200,
+        1078
+      ],
+      "raster_sha256": "bc93734bbc0d9c978fee30d8475b77ca75b79947e2b5f269aab3ea10d8972bfc",
+      "crop_sha256": "bfad13f7c5185a8b860506f714748e2b385ba1674c470414646b1613619358b7",
+      "local_crop_filename": "pdf-137-guo-yuan-jian-coda.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "東陽李瞻",
+      "raw_spans": [
+        {
+          "first_line": 95,
+          "last_line": 95,
+          "start_codepoint": 174,
+          "end_codepoint": 234,
+          "opening": "東陽人李瞻起兵，為賊所執",
+          "closing": "自若，見其膽者乃如升焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-li-zhan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "郭元建與哀太子妃",
+      "raw_spans": [
+        {
+          "first_line": 103,
+          "last_line": 103,
+          "start_codepoint": 215,
+          "end_codepoint": 250,
+          "opening": "景以哀太子妃賜郭元建，元",
+          "closing": "降為人妾。」竟不與相見。"
+        },
+        {
+          "first_line": 133,
+          "last_line": 133,
+          "start_codepoint": 420,
+          "end_codepoint": 458,
+          "opening": "初，郭元建以有禮于皇太子",
+          "closing": "也，不足自全。」乃奔齊。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-guo-yuan-jian-and-princess-complete:p001",
+        "c-nanshi-080-guo-yuan-jian-and-princess-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "元頵與李占",
+      "raw_spans": [
+        {
+          "first_line": 103,
+          "last_line": 103,
+          "start_codepoint": 250,
+          "end_codepoint": 282,
+          "opening": "景司空劉神茂、儀同尹思合",
+          "closing": "桑幹王元頵等據東陽歸順。"
+        },
+        {
+          "first_line": 113,
+          "last_line": 113,
+          "start_codepoint": 0,
+          "end_codepoint": 48,
+          "opening": "十二月，謝答仁、李慶等軍",
+          "closing": "截其手足徇之，經日乃死。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-yuan-jun-and-li-zhan-complete:p001",
+        "c-nanshi-080-yuan-jun-and-li-zhan-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-080-li-zhan-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "sr5_efo_lj8",
+      "source_quote": "東陽人李瞻起兵，為賊所執",
+      "reading": "四庫同名同籍。與後段守建德的李占分見。",
+      "note": "四庫同名同籍。與後段守建德的李占分見。",
+      "paragraph_id": "c-nanshi-080-li-zhan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "8xa_58a_df5",
+      "source_quote": "景以哀太子妃賜郭元建",
+      "reading": "哀太子為蕭大器。梁書作哀太子妃，通鑑簡稱太子妃並增聽使入道。姓名未載。",
+      "note": "哀太子為蕭大器。梁書作哀太子妃，通鑑簡稱太子妃並增聽使入道。姓名未載。",
+      "paragraph_id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:source_review1-29",
+      "kind": "source_review",
+      "person_id": "7it_4ae_6gm",
+      "source_quote": "竟不與相見",
+      "reading": "其拒後仍稱皇太子妃。原行133以此承說欲降；原傳未記婚納。",
+      "note": "其拒後仍稱皇太子妃。原行133以此承說欲降；原傳未記婚納。",
+      "paragraph_id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:p001",
+      "start_codepoint": 29,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:source_review2-34",
+      "kind": "source_review",
+      "person_id": "7it_4ae_6gm",
+      "source_quote": "乃奔齊",
+      "reading": "本段侯子鑒勸止後的奔齊，與拒受太子妃分時。",
+      "note": "本段侯子鑒勸止後的奔齊，與拒受太子妃分時。",
+      "paragraph_id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:p002",
+      "start_codepoint": 34,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:textual_variant1-20",
+      "kind": "textual_variant",
+      "person_id": "goh_gdt_xop",
+      "source_quote": "桑幹王元頵等據東陽歸順",
+      "reading": "梁書作桑乾王；通鑑在大寶二年（551）十月明為應江陵。另以頵及李佔守建德。",
+      "note": "梁書作桑乾王；通鑑在大寶二年（551）十月明為應江陵。另以頵及李佔守建德。",
+      "paragraph_id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:textual_variant2-4",
+      "kind": "textual_variant",
+      "person_id": "11t_f60_ue5",
+      "source_quote": "謝答仁、李慶等軍至建德",
+      "reading": "梁書與通行南史作李慶；通鑑作李慶緒。《南史》七十四另見廣漢郪同名，該人時、籍另存。",
+      "note": "梁書與通行南史作李慶；通鑑作李慶緒。《南史》七十四另見廣漢郪同名，該人時、籍另存。",
+      "paragraph_id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:p002",
+      "start_codepoint": 4,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:chronology2-28",
+      "kind": "chronology",
+      "person_id": "w2t_9zp_jo4",
+      "source_quote": "執頵、占送京口",
+      "reading": "南史送京口，梁書送景，通鑑大寶二年（551）十二月丁未送建康。",
+      "note": "南史送京口，梁書送景，通鑑大寶二年（551）十二月丁未送建康。",
+      "paragraph_id": "c-nanshi-080-yuan-jun-and-li-zhan-complete:p002",
+      "start_codepoint": 28,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2296332,
+    "raw_path": "sources/nanshi/nanshi080-ws2296332.wikitext",
+    "sha256": "b5109e8d820c3a59a773aff34a634389e466d50cee4b26b0ee8baae9486cf784",
+    "previous_review": "source-evidence/nanshi080-hou-jing-attachments/volume-reading.json",
+    "scope_decision": "侯景本傳東陽李瞻、郭元建拒受太子妃及其後事、元頵李占據建德三段覆核。兩個李的行事及年代分錄。",
+    "inspected_sections": [
+      {
+        "first_line": 95,
+        "last_line": 95,
+        "start_codepoint": 174,
+        "end_codepoint": 234
+      },
+      {
+        "first_line": 103,
+        "last_line": 103,
+        "start_codepoint": 215,
+        "end_codepoint": 250
+      },
+      {
+        "first_line": 103,
+        "last_line": 103,
+        "start_codepoint": 250,
+        "end_codepoint": 282
+      },
+      {
+        "first_line": 113,
+        "last_line": 113,
+        "start_codepoint": 0,
+        "end_codepoint": 48
+      },
+      {
+        "first_line": 133,
+        "last_line": 133,
+        "start_codepoint": 420,
+        "end_codepoint": 458
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "7it_4ae_6gm",
+      "paragraph_id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:p001",
+      "quote": "豈有皇太子妃而降為人妾。",
+      "start_codepoint": 16,
+      "end_codepoint": 28
+    },
+    {
+      "speaker_person_id": "xx3_79p_5q3",
+      "paragraph_id": "c-nanshi-080-guo-yuan-jian-and-princess-complete:p002",
+      "quote": "此小惠也，不足自全。",
+      "start_codepoint": 23,
+      "end_codepoint": 33
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "東陽李瞻。",
+      "quote": "東陽人李瞻起兵為賊所執",
+      "start_codepoint": 7423,
+      "end_codepoint": 7434
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "明稱哀太子妃。",
+      "quote": "景以哀太子妃賜郭元建",
+      "start_codepoint": 8193,
+      "end_codepoint": 8203
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "四庫作乾。",
+      "quote": "桑乾王元頵等據東陽歸順",
+      "start_codepoint": 8238,
+      "end_codepoint": 8249
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "四庫隨南史作京口。",
+      "quote": "執頵占送京口",
+      "start_codepoint": 9189,
+      "end_codepoint": 9195
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 217,
+      "reading": "同明哀太子妃。",
+      "quote": "景以哀太子妃賜郭元建",
+      "start_codepoint": 2,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 223,
+      "reading": "詳建德遣將。",
+      "quote": "仍遣元頵及別將李占、趙惠朗下據建德江口",
+      "start_codepoint": 45,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 235,
+      "reading": "梁書送景。",
+      "quote": "執頵、占送景",
+      "start_codepoint": 29,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "line": 95,
+      "reading": "通鑑續言入道。",
+      "quote": "竟不與相見，聽使入道",
+      "start_codepoint": 71,
+      "end_codepoint": 81
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "line": 109,
+      "reading": "此前先作李佔。",
+      "quote": "遣頵及別將李佔下據建德江口",
+      "start_codepoint": 65,
+      "end_codepoint": 78
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "line": 125,
+      "reading": "通鑑李慶緒及紀日、建康。",
+      "quote": "十二月，丁未，謝答仁、李慶緒攻建德，擒元頵、李占送建康",
+      "start_codepoint": 0,
+      "end_codepoint": 27
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      137
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

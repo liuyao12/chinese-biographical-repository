@@ -1,0 +1,376 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "title": "《南史》四庫本卷七十七陸驗、徐驎",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754426"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "title": "《梁書》卷五十六侯景傳",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1531129"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian161-ws803201.wikitext",
+      "title": "《資治通鑑》卷一百六十一陸驗、徐驎",
+      "revision": 803201,
+      "sha256": "ccedfeec64d1277380dbacfdd94c50baaa158c4228f56475ae85904e1e1dada8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803201"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 68,
+      "half": "左",
+      "received_line": 144,
+      "quote": "陸驗、徐驎，並吳郡吳人",
+      "reading": "合題及吳郡吳人、郁吉卿、朱異。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=68",
+      "crop_box": [
+        46,
+        224,
+        383,
+        943
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "a2a948818e71c58862ba10f700a4e95a58be5a52c5922bd91fdaadd306d8a3e5",
+      "crop_sha256": "c2458c7ff46f073f9a15b08165025d428c1732e6669e11a994e1985d1ecaa681",
+      "local_crop_filename": "pdf-68-lu-and-xu.jpg"
+    },
+    {
+      "pdf_page": 69,
+      "half": "右",
+      "received_line": 146,
+      "quote": "驎素為邵陵王綸所憾",
+      "reading": "陸驗末官與追贈，徐驎的太清二年末敘。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=69",
+      "crop_box": [
+        706,
+        221,
+        1156,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1049
+      ],
+      "raster_sha256": "37eb9d37d05fee17b2905f9735d1f86afbe0939ad69b5a3813ea9531c0ca50ff",
+      "crop_sha256": "587730f02290ed904cf4c7ce4249da7f0da5239293445f2494b1d5e291b63418",
+      "local_crop_filename": "pdf-69-lu-xu-endings.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "陸驗",
+      "raw_spans": [
+        {
+          "first_line": 144,
+          "last_line": 144,
+          "start_codepoint": 0,
+          "end_codepoint": 3,
+          "opening": "陸驗、",
+          "closing": "陸驗、"
+        },
+        {
+          "first_line": 144,
+          "last_line": 144,
+          "start_codepoint": 6,
+          "end_codepoint": 344,
+          "opening": "並吳郡吳人。驗少而貧苦，",
+          "closing": "。遠近聞其死，莫不快之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-lu-yan-complete:p001",
+        "c-nanshi-077-lu-yan-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "徐驎",
+      "raw_spans": [
+        {
+          "first_line": 144,
+          "last_line": 144,
+          "start_codepoint": 3,
+          "end_codepoint": 6,
+          "opening": "徐驎，",
+          "closing": "徐驎，"
+        },
+        {
+          "first_line": 146,
+          "last_line": 146,
+          "start_codepoint": 0,
+          "end_codepoint": 20,
+          "opening": "驎素為邵陵王綸所憾，太清",
+          "closing": "憾，太清二年，為綸所殺。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-xu-lin-complete:p001",
+        "c-nanshi-077-xu-lin-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-077-lu-yan-complete:identity2-17",
+      "kind": "identity",
+      "person_id": "rg3_pal_zao",
+      "source_quote": "邑人郁吉卿者甚富",
+      "reading": "陸驗的同邑人，正文敘貸錢米資本。",
+      "note": "陸驗的同邑人，正文敘貸錢米資本。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 17,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-yan-complete:identity2-62",
+      "kind": "identity",
+      "person_id": "4nv_kdx_8z9",
+      "source_quote": "朱異，其邑子也",
+      "reading": "與陸驗同邑，後文稱字彥和。",
+      "note": "與陸驗同邑，後文稱字彥和。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 62,
+      "end_codepoint": 69,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-yan-complete:textual_variant2-83",
+      "kind": "textual_variant",
+      "person_id": "alx_w6x_0q2",
+      "source_quote": "與徐驎兩人遞為少府丞、太市令",
+      "reading": "四庫此處作徐鱗、大市令。通鑑見兩人迭少府丞，梁書另載徐驎兼少府卿。",
+      "note": "四庫此處作徐鱗、大市令。通鑑見兩人迭少府丞，梁書另載徐驎兼少府卿。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 83,
+      "end_codepoint": 97,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-yan-complete:source_review2-124",
+      "kind": "source_review",
+      "person_id": "zqh_xq5_7gs",
+      "source_quote": "故閭里咸謂驗為生犀",
+      "reading": "生犀為陸驗一人的里中稱呼。三蠹在後文合指陸驗、徐驎、朱異。",
+      "note": "生犀為陸驗一人的里中稱呼。三蠹在後文合指陸驗、徐驎、朱異。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 124,
+      "end_codepoint": 133,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-yan-complete:identity2-162",
+      "kind": "identity",
+      "person_id": "7lj_8ce_gkl",
+      "source_quote": "司農卿傅岐，梗直士也",
+      "reading": "通鑑同官同話，以下朱異回言及傅岐再言各自保留。",
+      "note": "通鑑同官同話，以下朱異回言及傅岐再言各自保留。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 162,
+      "end_codepoint": 172,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-yan-complete:chronology2-311",
+      "kind": "chronology",
+      "person_id": "zqh_xq5_7gs",
+      "source_quote": "仕至太子右衛率，卒，贈右衛將軍",
+      "reading": "梁書侯景傳與通鑑當太清二年軍事仍稱太子右衛率。南史續敘卒、贈，卒年未詳。",
+      "note": "梁書侯景傳與通鑑當太清二年軍事仍稱太子右衛率。南史續敘卒、贈，卒年未詳。",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "start_codepoint": 311,
+      "end_codepoint": 326,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-xu-lin-complete:chronology2-10",
+      "kind": "chronology",
+      "person_id": "alx_w6x_0q2",
+      "source_quote": "太清二年，為綸所殺",
+      "reading": "548年；綸即邵陵王蕭綸，原段無月日。",
+      "note": "548年；綸即邵陵王蕭綸，原段無月日。",
+      "paragraph_id": "c-nanshi-077-xu-lin-complete:p002",
+      "start_codepoint": 10,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2124272,
+    "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+    "sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+    "previous_review": "source-evidence/nanshi077-zhou-shi-zhen/volume-reading.json",
+    "scope_decision": "陸驗與徐驎合起，徐驎的題名位置和末獨敘各入徐傳，共同地望、交代官與三蠹原段留陸片。朱異、傅岐只作傳內對讀。",
+    "inspected_sections": [
+      {
+        "first_line": 144,
+        "last_line": 144,
+        "start_codepoint": 0,
+        "end_codepoint": 3
+      },
+      {
+        "first_line": 144,
+        "last_line": 144,
+        "start_codepoint": 3,
+        "end_codepoint": 6
+      },
+      {
+        "first_line": 144,
+        "last_line": 144,
+        "start_codepoint": 6,
+        "end_codepoint": 344
+      },
+      {
+        "first_line": 146,
+        "last_line": 146,
+        "start_codepoint": 0,
+        "end_codepoint": 20
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "7lj_8ce_gkl",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "quote": "卿任參國鈞，榮寵如此，比日所聞，鄙穢狼藉，若使聖主發悟，欲免得乎？",
+      "start_codepoint": 179,
+      "end_codepoint": 212
+    },
+    {
+      "speaker_person_id": "4nv_kdx_8z9",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "quote": "外間謗讟，知之久矣，心苟無媿，何恤人言。",
+      "start_codepoint": 217,
+      "end_codepoint": 237
+    },
+    {
+      "speaker_person_id": "7lj_8ce_gkl",
+      "paragraph_id": "c-nanshi-077-lu-yan-complete:p002",
+      "quote": "朱彥和將死矣，恃諂以求容，肆辯以拒諫，聞難而不懼，知惡而不改。天奪其鑒，其能久乎。",
+      "start_codepoint": 244,
+      "end_codepoint": 285
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 24,
+      "reading": "首稱驎與同籍。",
+      "quote": "陸驗徐驎並呉郡呉人",
+      "start_codepoint": 2,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 24,
+      "reading": "同段後字鱗，大市。",
+      "quote": "與徐鱗兩人遞為少府丞大市令",
+      "start_codepoint": 89,
+      "end_codepoint": 102
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 24,
+      "reading": "徐驎卒年。",
+      "quote": "{{YL|太清二年}}為綸所殺",
+      "start_codepoint": 303,
+      "end_codepoint": 318
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 73,
+      "reading": "末期兩稱官。",
+      "quote": "太子右衛率陸驗、兼少府卿徐驎",
+      "start_codepoint": 322,
+      "end_codepoint": 336
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 117,
+      "reading": "侯景敘詞，兩人同列。",
+      "quote": "陸驗、徐驎典司穀帛",
+      "start_codepoint": 71,
+      "end_codepoint": 80
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian161-ws803201.wikitext",
+      "revision": 803201,
+      "sha256": "ccedfeec64d1277380dbacfdd94c50baaa158c4228f56475ae85904e1e1dada8",
+      "line": 69,
+      "reading": "同籍。",
+      "quote": "驎、驗，吳郡人",
+      "start_codepoint": 67,
+      "end_codepoint": 74
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian161-ws803201.wikitext",
+      "revision": 803201,
+      "sha256": "ccedfeec64d1277380dbacfdd94c50baaa158c4228f56475ae85904e1e1dada8",
+      "line": 69,
+      "reading": "兩人迭官。",
+      "quote": "驎、驗迭為少府丞",
+      "start_codepoint": 82,
+      "end_codepoint": 90
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian161-ws803201.wikitext",
+      "revision": 803201,
+      "sha256": "ccedfeec64d1277380dbacfdd94c50baaa158c4228f56475ae85904e1e1dada8",
+      "line": 69,
+      "reading": "合稱由敘事確定。",
+      "quote": "異尤與之暱，世人謂之「三蠹」",
+      "start_codepoint": 102,
+      "end_codepoint": 116
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian161-ws803201.wikitext",
+      "revision": 803201,
+      "sha256": "ccedfeec64d1277380dbacfdd94c50baaa158c4228f56475ae85904e1e1dada8",
+      "line": 71,
+      "reading": "傅岐及下文對答。",
+      "quote": "司農卿傅岐，鯁直士也",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      68,
+      69
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

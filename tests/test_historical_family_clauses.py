@@ -38,3 +38,23 @@ class HistoricalFamilyClauses(unittest.TestCase):
 
  def test_unbound_plural_after_single_child_clause_rejected(self):
   a,ps=fixture(1);p=ps['synthetic-p'][1];at=a['qualifiers']['source_clause_binding']['end'];p['text']=p['text'][:at]+'及某'+p['text'][at:];a['evidence'][0]['quote']=p['text'];self.assertFalse(valid(a,ps))
+
+
+ def test_named_fostered_as_own_son(self):
+  assertion, paragraphs = fixture(0)
+  paragraph = paragraphs['synthetic-p'][1]
+  clause = '乙求媚於賊，乃養其党甲丙以為己子，丙亦父事之'
+  text = clause + '。'
+  child, other = paragraph['mentions']
+  child_start = text.index('甲丙')
+  child.update(surface='甲丙', start=child_start, end=child_start + 2)
+  other.update(start=0, end=1)
+  binding = dict(kind='named_fostered_as_own_son', start=0, end=len(clause))
+  assertion['qualifiers'].update(source_term=clause, source_clause_binding=binding)
+  paragraph['text'] = assertion['evidence'][0]['quote'] = text
+  self.assertTrue(valid(assertion, paragraphs))
+  for original, replacement in [('其党', '其弟'), ('為己子', '非己子'), ('丙亦父事之', '丙未父事之')]:
+   malformed = clause.replace(original, replacement)
+   assertion['qualifiers']['source_term'] = malformed
+   paragraph['text'] = assertion['evidence'][0]['quote'] = malformed + '。'
+   self.assertFalse(valid(assertion, paragraphs))
