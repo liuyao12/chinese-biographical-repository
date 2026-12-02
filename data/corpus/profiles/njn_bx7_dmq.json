@@ -55,6 +55,69 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·蔡曇智、何氏兄弟",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "先是有蔡曇智，鄉里號蔡曾子，廬江何伯璵兄弟，鄉里號為何展禽，並為高士沈顗所重。常云：「聞蔡曇智之風，怯夫勇，鄙夫有立志。聞何伯璵之風，偽夫正，薄夫厚。」云。",
+      "paragraph_ids": [
+        "c-nanshi-073-cai-he-complete:p001",
+        "c-nanshi-073-cai-he-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-cai-he-complete:p001:m0016",
+        "c-nanshi-073-cai-he-complete:p001:m0061",
+        "c-nanshi-073-cai-he-complete:p002:m0000",
+        "c-nanshi-073-cai-he-complete:p002:m0047"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-cai-he-complete:p001:m0016": "c-nanshi-073-cai-he-complete:p001",
+        "c-nanshi-073-cai-he-complete:p001:m0061": "c-nanshi-073-cai-he-complete:p001",
+        "c-nanshi-073-cai-he-complete:p002:m0000": "c-nanshi-073-cai-he-complete:p002",
+        "c-nanshi-073-cai-he-complete:p002:m0047": "c-nanshi-073-cai-he-complete:p002"
+      },
+      "mention_id": "c-nanshi-073-cai-he-complete:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-cai-he-complete:p001:m0016",
+          "mention_ids": [
+            "c-nanshi-073-cai-he-complete:p001:m0016"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cai-he-complete:p001:m0061",
+          "mention_ids": [
+            "c-nanshi-073-cai-he-complete:p001:m0061"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cai-he-complete:p002:m0000",
+          "mention_ids": [
+            "c-nanshi-073-cai-he-complete:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-073-cai-he-complete:p002:m0047",
+          "mention_ids": [
+            "c-nanshi-073-cai-he-complete:p002:m0047"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-cai-he-complete",
+      "source_id": "s-nanshi-073-cai-he-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -84,6 +147,33 @@
           "source-evidence/nanqi055-roll/filial-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-073-cai-he-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-cai-he-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·蔡曇智、何氏兄弟",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·蔡曇智、何氏兄弟",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-cai-he/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -109,6 +199,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "共同養孤兄子而卒各有年代。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073caihe-brother",
+      "subject_person_id": "keo_nlx_f0g",
+      "object_person_id": "njn_bx7_dmq",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cai-he-complete",
+          "source_id": "s-nanshi-073-cai-he-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+          "quote": "伯璵與弟幼璵俱厲節操，養孤兄子，及長為婚，推家業盡與之。安貧枯槁，誨人不倦，郡守下車莫不修謁。伯璵卒，幼璵末好佛法，翦落長齋，持行精苦，梁初卒。兄弟年八十餘。",
+          "subject_person_mention_id": "c-nanshi-073-cai-he-complete:p002:m0004",
+          "object_person_mention_id": "c-nanshi-073-cai-he-complete:p002:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文具名及弟稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -148,6 +264,48 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598"
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "廬江何伯璵兄弟，鄉里號為何展禽",
+      "reading": "兄弟承下段何幼璵，廬江為郡望，何展禽是鄉號。",
+      "note": "兄弟承下段何幼璵，廬江為郡望，何展禽是鄉號。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 29,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cai-he-complete",
+      "source_id": "s-nanshi-073-cai-he-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:kinship2-0",
+      "kind": "kinship",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "伯璵與弟幼璵俱厲節操，養孤兄子",
+      "reading": "幼璵是伯璵弟。所養為孤兄子，兄及其子皆未名。",
+      "note": "幼璵是伯璵弟。所養為孤兄子，兄及其子皆未名。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cai-he-complete",
+      "source_id": "s-nanshi-073-cai-he-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-073-cai-he-complete:chronology2-47",
+      "kind": "chronology",
+      "person_id": "njn_bx7_dmq",
+      "source_quote": "伯璵卒",
+      "reading": "南史未記卒年；齊書本條獨具永明十一年。",
+      "note": "南史未記卒年；齊書本條獨具永明十一年。",
+      "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+      "start_codepoint": 47,
+      "end_codepoint": 50,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-cai-he-complete",
+      "source_id": "s-nanshi-073-cai-he-complete-ws1554284"
     }
   ],
   "person_ids": [
@@ -179,6 +337,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073caihe-brother",
+      "subject_person_id": "keo_nlx_f0g",
+      "object_person_id": "njn_bx7_dmq",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "弟"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cai-he-complete",
+          "source_id": "s-nanshi-073-cai-he-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+          "quote": "伯璵與弟幼璵俱厲節操，養孤兄子，及長為婚，推家業盡與之。安貧枯槁，誨人不倦，郡守下車莫不修謁。伯璵卒，幼璵末好佛法，翦落長齋，持行精苦，梁初卒。兄弟年八十餘。",
+          "subject_person_mention_id": "c-nanshi-073-cai-he-complete:p002:m0004",
+          "object_person_mention_id": "c-nanshi-073-cai-he-complete:p002:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文具名及弟稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],
@@ -204,6 +388,35 @@
           "paragraph_id": "c-nanqishu-055-filial-complete:p025",
           "quote": "　　又有何伯璵，弟幼璵，俱厲節操。養孤兄子，及長爲婚，推家業盡與之。安貧枯槁，誨人不倦，鄉里呼爲人師。郡守下車，莫不修謁。永明十一年，伯璵卒。幼璵少好佛法，翦落長齋，持行精苦。梁初卒。兄弟年竝八十餘。",
           "person_mention_id": "c-nanqishu-055-filial-complete:p025:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "le-nan073caihe-elder",
+      "person_id": "njn_bx7_dmq",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+        "start": 49,
+        "end": 50,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-cai-he-complete",
+          "source_id": "s-nanshi-073-cai-he-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-cai-he-complete:p002",
+          "quote": "伯璵與弟幼璵俱厲節操，養孤兄子，及長為婚，推家業盡與之。安貧枯槁，誨人不倦，郡守下車莫不修謁。伯璵卒，幼璵末好佛法，翦落長齋，持行精苦，梁初卒。兄弟年八十餘。",
+          "person_mention_id": "c-nanshi-073-cai-he-complete:p002:m0000"
         }
       ],
       "status": "source_attested",

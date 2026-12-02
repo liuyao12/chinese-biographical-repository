@@ -1,0 +1,271 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
+      "title": "《世說新語》德行",
+      "revision": 2567459,
+      "sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567459"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 86,
+      "half": "左",
+      "received_line": 37,
+      "quote": "母好食槍底飯",
+      "reading": "嘉靖本文作鍋。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=86",
+      "crop_box": [
+        58,
+        220,
+        165,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "03f08439c38a4c53eddd1ac3bd5ca706a29a22d88b867c0e7ac5a98acc57a77b",
+      "crop_sha256": "edbd7579775e5400d9839b2b69af8a635fa8a5398fb50aadda53291660af6ac7",
+      "local_crop_filename": "pdf-86-chen-yi-mother-and-rice.jpg"
+    },
+    {
+      "pdf_page": 87,
+      "half": "右",
+      "received_line": 37,
+      "quote": "母豁然即明",
+      "reading": "攜焦飯、亂後回鄉及母復明。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=87",
+      "crop_box": [
+        980,
+        202,
+        1166,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "0074427fb9dce955bca2b0dece3ffd06d9805f96910aee8311157b694159abef",
+      "crop_sha256": "2353b28e87ea8f2932eb70db4fb29282a526988509f8c3aff8d5036ded568205",
+      "local_crop_filename": "pdf-87-chen-yi-war-and-return.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "陳遺",
+      "raw_spans": [
+        {
+          "first_line": 37,
+          "last_line": 37,
+          "start_codepoint": 0,
+          "end_codepoint": 104,
+          "opening": "又宋初吳郡人陳遺，少為郡",
+          "closing": "，再拜號咽，母豁然即明。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-chen-yi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "971_htb_3di",
+      "reading": "南史繫孫恩亂、數升。世說袁府君赴滬瀆、數斗，注以袁山松對讀。晉書記隆安五年（401）袁山松死於扈瀆，南史此節未具年月。",
+      "received_line": 37,
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "quote": "後孫恩亂，聚得數升",
+      "start_codepoint": 41,
+      "end_codepoint": 50
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-chen-yi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "971_htb_3di",
+      "source_quote": "又宋初吳郡人陳遺，少為郡吏",
+      "reading": "宋初是編排所稱，後文孫恩事在東晉。世說作郡主簿，與南史同郡、同名、同事。",
+      "note": "宋初是編排所稱，後文孫恩事在東晉。世說作郡主簿，與南史同郡、同名、同事。",
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-yi-complete:textual_variant1-14",
+      "kind": "textual_variant",
+      "person_id": "6yp_4c8_dfi",
+      "source_quote": "母好食槍底飯",
+      "reading": "固定通行作槍，嘉靖及四庫鍋，世說作鐺底焦飯。",
+      "note": "固定通行作槍，嘉靖及四庫鍋，世說作鐺底焦飯。",
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-yi-complete:chronology1-41",
+      "kind": "chronology",
+      "person_id": "971_htb_3di",
+      "source_quote": "後孫恩亂，聚得數升",
+      "reading": "南史繫孫恩亂、數升。世說袁府君赴滬瀆、數斗，注以袁山松對讀。晉書記隆安五年（401）袁山松死於扈瀆，南史此節未具年月。",
+      "note": "南史繫孫恩亂、數升。世說袁府君赴滬瀆、數斗，注以袁山松對讀。晉書記隆安五年（401）袁山松死於扈瀆，南史此節未具年月。",
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-chen-yi-complete:source_review1-72",
+      "kind": "source_review",
+      "person_id": "6yp_4c8_dfi",
+      "source_quote": "母晝夜泣涕，目為失明，耳無所聞",
+      "reading": "南史加母失明耳聾及還見而復明，照傳述，世說收於焦飯得活。",
+      "note": "南史加母失明耳聾及還見而復明，照傳述，世說收於焦飯得活。",
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "start_codepoint": 72,
+      "end_codepoint": 87,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-pan-zong/volume-reading.json",
+    "scope_decision": "覆陳遺全段，世說的任官、從軍、戰地與南史母復明敘事依兩見證分存。",
+    "inspected_sections": [
+      {
+        "first_line": 37,
+        "last_line": 37,
+        "start_codepoint": 0,
+        "end_codepoint": 104
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "971_htb_3di",
+      "related_person_id": "6yp_4c8_dfi",
+      "relationship": "mother",
+      "source_term": "母",
+      "received_line": 37,
+      "paragraph_id": "c-nanshi-073-chen-yi-complete:p001",
+      "quote": "母好食槍底飯",
+      "start_codepoint": 14,
+      "end_codepoint": 20
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-jinshu-100-sunen",
+      "chapter_path": "corpus/jinshu/100-sunen.json",
+      "paragraph_id": "c-jinshu-100-sunen:p004",
+      "reading": "義熙前隆安五年孫恩扈瀆事，世說所述軍敗的對讀線索。",
+      "quote": "轉寇扈瀆，害袁山松",
+      "start_codepoint": 138,
+      "end_codepoint": 147
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "時段、郡與職。",
+      "quote": "又宋初呉郡人陳遺少為郡吏",
+      "start_codepoint": 460,
+      "end_codepoint": 472
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "鍋。",
+      "quote": "母好食鍋底飯",
+      "start_codepoint": 472,
+      "end_codepoint": 478
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "還見母復明。",
+      "quote": "母豁然即明",
+      "start_codepoint": 541,
+      "end_codepoint": 546
+    },
+    {
+      "path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
+      "revision": 2567459,
+      "sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
+      "line": 47,
+      "reading": "鐺底焦飯。",
+      "quote": "家至孝，母好食鐺底焦飯",
+      "start_codepoint": 44,
+      "end_codepoint": 55
+    },
+    {
+      "path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
+      "revision": 2567459,
+      "sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
+      "line": 47,
+      "reading": "官。",
+      "quote": "作郡主簿",
+      "start_codepoint": 72,
+      "end_codepoint": 76
+    },
+    {
+      "path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
+      "revision": 2567459,
+      "sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
+      "line": 47,
+      "reading": "斗／升。",
+      "quote": "聚斂得數-{斗}-焦飯",
+      "start_codepoint": 388,
+      "end_codepoint": 399
+    },
+    {
+      "path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
+      "revision": 2567459,
+      "sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
+      "line": 47,
+      "reading": "存戰地。",
+      "quote": "戰-{於}-{{ProperNoun|滬瀆}}，敗",
+      "start_codepoint": 411,
+      "end_codepoint": 436
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      86,
+      87
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

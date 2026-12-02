@@ -1,0 +1,368 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三卜天與子伯宗、伯興",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一卜天與附子",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi047-yu-cong/external/song008-ws2309997.wikitext",
+      "title": "《宋書》卷八明帝紀",
+      "revision": 2309997,
+      "sha256": "a4a72e52fc502f1fc8c275a54343ca8c594e57286f51496a6f18eb44425e8a05",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2309997"
+    },
+    {
+      "path": "source-evidence/nanshi026-yuan-can/external/song089-ws1748262.wikitext",
+      "title": "《宋書》卷八十九袁粲",
+      "revision": 1748262,
+      "sha256": "dced891c35ef98a89719789b4c3bfbdc65cf7437a68c450bf5fa72d4280dc439",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748262"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 90,
+      "half": "左",
+      "received_line": 69,
+      "quote": "子伯宗殿中將軍",
+      "reading": "伯宗官職與赭圻戰沒。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=90",
+      "crop_box": [
+        287,
+        213,
+        358,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "70a3c76bf27d394fec67e90f3123396e065d25221dd42058780aa51eddc557a9",
+      "crop_sha256": "7e0fb3e7f516a5e46f0531cca7ac6437e09eb94a9af9d5f822d69869c14818be",
+      "local_crop_filename": "pdf-90-bu-bo-zong-account.jpg"
+    },
+    {
+      "pdf_page": 90,
+      "half": "左",
+      "received_line": 69,
+      "quote": "伯宗弟伯興官至南平昌太守、直合",
+      "reading": "伯興名、官職及升明伏誅。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=90",
+      "crop_box": [
+        168,
+        213,
+        304,
+        959
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "70a3c76bf27d394fec67e90f3123396e065d25221dd42058780aa51eddc557a9",
+      "crop_sha256": "c5ee264cecd0f594cd24af86a0cfe67d2d9457473a877d83e77c6f1732dc8e03",
+      "local_crop_filename": "pdf-90-bu-bo-xing-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "卜伯宗",
+      "raw_spans": [
+        {
+          "first_line": 69,
+          "last_line": 69,
+          "start_codepoint": 0,
+          "end_codepoint": 26,
+          "opening": "子伯宗殿中將軍。明帝泰始",
+          "closing": "幢，擊南賊於赭圻，戰沒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-bu-bo-zong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "卜伯興",
+      "raw_spans": [
+        {
+          "first_line": 69,
+          "last_line": 69,
+          "start_codepoint": 26,
+          "end_codepoint": 61,
+          "opening": "伯宗弟伯興官至南平昌太守",
+          "closing": "明元年，與袁粲同謀伏誅。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-bu-bo-xing-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "gr5_h8x_t3z",
+      "reading": "赭圻戰事見明帝紀泰始二年（466）；殷孝祖之日原文未及伯宗。",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-073-bu-bo-zong-complete:p001",
+      "quote": "明帝泰始初領幢，擊南賊於赭圻，戰沒",
+      "start_codepoint": 8,
+      "end_codepoint": 25
+    },
+    {
+      "person_id": "i00_t56_vx4",
+      "reading": "順帝昇明元年（477），宋書與南史袁粲傳各錄。",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-073-bu-bo-xing-complete:p001",
+      "quote": "升明元年，與袁粲同謀伏誅",
+      "start_codepoint": 22,
+      "end_codepoint": 34
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-bu-bo-zong-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "gr5_h8x_t3z",
+      "source_quote": "子伯宗殿中將軍",
+      "reading": "承卜天與，宋書同。",
+      "note": "承卜天與，宋書同。",
+      "paragraph_id": "c-nanshi-073-bu-bo-zong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-bo-zong-complete:chronology1-8",
+      "kind": "chronology",
+      "person_id": "gr5_h8x_t3z",
+      "source_quote": "明帝泰始初領幢，擊南賊於赭圻，戰沒",
+      "reading": "赭圻戰事見明帝紀泰始二年（466）；殷孝祖之日原文未及伯宗。",
+      "note": "赭圻戰事見明帝紀泰始二年（466）；殷孝祖之日原文未及伯宗。",
+      "paragraph_id": "c-nanshi-073-bu-bo-zong-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-bo-xing-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "i00_t56_vx4",
+      "source_quote": "伯宗弟伯興官至南平昌太守、直合，領細仗隊主",
+      "reading": "直合四庫作直閤。宋書增前將軍，袁粲傳同此卜伯興。",
+      "note": "直合四庫作直閤。宋書增前將軍，袁粲傳同此卜伯興。",
+      "paragraph_id": "c-nanshi-073-bu-bo-xing-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-bo-xing-complete:chronology1-22",
+      "kind": "chronology",
+      "person_id": "i00_t56_vx4",
+      "source_quote": "升明元年，與袁粲同謀伏誅",
+      "reading": "順帝昇明元年（477），宋書與南史袁粲傳各錄。",
+      "note": "順帝昇明元年（477），宋書與南史袁粲傳各錄。",
+      "paragraph_id": "c-nanshi-073-bu-bo-xing-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-bu-tian-yu/volume-reading.json",
+    "scope_decision": "分段覆卜伯宗及其弟卜伯興，分繫赭圻與升明袁粲事。",
+    "inspected_sections": [
+      {
+        "first_line": 69,
+        "last_line": 69,
+        "start_codepoint": 0,
+        "end_codepoint": 26
+      },
+      {
+        "first_line": 69,
+        "last_line": 69,
+        "start_codepoint": 26,
+        "end_codepoint": 61
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "gr5_h8x_t3z",
+      "related_person_id": "0zd_on5_0vf",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-073-bu-bo-zong-complete:p001",
+      "quote": "子伯宗",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    },
+    {
+      "subject_person_id": "i00_t56_vx4",
+      "related_person_id": "gr5_h8x_t3z",
+      "relationship": "older_brother",
+      "source_term": "弟",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-073-bu-bo-xing-complete:p001",
+      "quote": "伯宗弟伯興",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "subject_person_id": "i00_t56_vx4",
+      "related_person_id": "0zd_on5_0vf",
+      "relationship": "father",
+      "source_term": "伯宗弟",
+      "reading": "承上子伯宗及下伯宗弟，兩傳同。",
+      "received_line": 69,
+      "paragraph_id": "c-nanshi-073-bu-bo-xing-complete:p001",
+      "quote": "伯宗弟伯興",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "伯宗受官、死亡。",
+      "quote": "子伯宗殿中將軍明帝泰始初領幢撃南賊於赭圻戰沒",
+      "start_codepoint": 253,
+      "end_codepoint": 275
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "伯興為伯宗弟，四庫作閤。",
+      "quote": "伯宗弟伯興官至南平昌太守直閤領細仗隊主",
+      "start_codepoint": 275,
+      "end_codepoint": 294
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "昇明原形。",
+      "quote": "{{YL|昇明元年}}與袁粲同謀伏誅",
+      "start_codepoint": 294,
+      "end_codepoint": 312
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 96,
+      "reading": "父子稱與官。",
+      "quote": "子伯宗，殿中將軍",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 96,
+      "reading": "兩傳繫初。",
+      "quote": "太宗泰始初，領幢，擊南賊於赭圻，戰沒",
+      "start_codepoint": 9,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 98,
+      "reading": "宋書增前將軍。",
+      "quote": "伯宗弟伯興，官至前將軍、南平昌太守",
+      "start_codepoint": 0,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 98,
+      "reading": "父系原屬及事年。",
+      "quote": "順帝昇明元年，與袁粲同謀，伏誅",
+      "start_codepoint": 26,
+      "end_codepoint": 41
+    },
+    {
+      "path": "source-evidence/nanshi047-yu-cong/external/song008-ws2309997.wikitext",
+      "revision": 2309997,
+      "sha256": "a4a72e52fc502f1fc8c275a54343ca8c594e57286f51496a6f18eb44425e8a05",
+      "line": 25,
+      "reading": "泰始二年戰事背景。",
+      "quote": "賊劉胡領眾四萬據赭圻",
+      "start_codepoint": 207,
+      "end_codepoint": 217
+    },
+    {
+      "path": "source-evidence/nanshi047-yu-cong/external/song008-ws2309997.wikitext",
+      "revision": 2309997,
+      "sha256": "a4a72e52fc502f1fc8c275a54343ca8c594e57286f51496a6f18eb44425e8a05",
+      "line": 27,
+      "reading": "該日為殷孝祖事，無卜伯宗名。",
+      "quote": "三月庚寅，撫軍將軍殷孝祖攻赭圻，死之",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi026-yuan-can/external/song089-ws1748262.wikitext",
+      "revision": 1748262,
+      "sha256": "dced891c35ef98a89719789b4c3bfbdc65cf7437a68c450bf5fa72d4280dc439",
+      "line": 26,
+      "reading": "袁粲事合證伯興。",
+      "quote": "彭文之、卜伯興等，並與粲合",
+      "start_codepoint": 207,
+      "end_codepoint": 220
+    },
+    {
+      "path": "source-evidence/nanshi026-yuan-can/external/song089-ws1748262.wikitext",
+      "revision": 1748262,
+      "sha256": "dced891c35ef98a89719789b4c3bfbdc65cf7437a68c450bf5fa72d4280dc439",
+      "line": 28,
+      "reading": "477 年事背景。",
+      "quote": "昇明元年，荊州刺史沈攸之舉兵",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      90
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

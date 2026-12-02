@@ -1,0 +1,402 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一吳逵",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "title": "《建康實錄》卷十二宋文帝",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1386915"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 85,
+      "half": "左",
+      "received_line": 33,
+      "quote": "吳逵，吳興烏程人也",
+      "reading": "姓名、籍貫及荒疫。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=85",
+      "crop_box": [
+        68,
+        225,
+        119,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "ce5b07aa667a96fd2622e06376cbe0c476307a875ba32fab615ccf7918345683",
+      "crop_sha256": "1d0e002d5573082e3e74c5ed97075ceaa41bb1ea01af725a89c084e27c3fcb34",
+      "local_crop_filename": "pdf-85-wu-kui-opening.jpg"
+    },
+    {
+      "pdf_page": 86,
+      "half": "右",
+      "received_line": 33,
+      "quote": "妻亦同逵此誠",
+      "reading": "夫妻、獸、葬、兩太守與察孝廉。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=86",
+      "crop_box": [
+        733,
+        219,
+        1152,
+        969
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "03f08439c38a4c53eddd1ac3bd5ca706a29a22d88b867c0e7ac5a98acc57a77b",
+      "crop_sha256": "cd958a2d259926b91bcad86100b0eeea09b5baf09e15aca581fa71e0c03a140d",
+      "local_crop_filename": "pdf-86-wu-kui-family-and-appointments.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳逵",
+      "raw_spans": [
+        {
+          "first_line": 33,
+          "last_line": 33,
+          "start_codepoint": 0,
+          "end_codepoint": 94,
+          "opening": "吳逵，吳興烏程人也。經荒",
+          "closing": "晝則傭賃，夜則伐木燒磚，"
+        },
+        {
+          "first_line": 33,
+          "last_line": 33,
+          "start_codepoint": 106,
+          "end_codepoint": 224,
+          "opening": "逵夜行遇猛獸，猛獸輒下道",
+          "closing": "寒，固辭不就。舉為孝廉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-wu-kui-complete:p001",
+        "c-nanshi-073-wu-kui-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "吳逵妻",
+      "raw_spans": [
+        {
+          "first_line": 33,
+          "last_line": 33,
+          "start_codepoint": 94,
+          "end_codepoint": 106,
+          "opening": "妻亦同逵此誠，無有懈倦。",
+          "closing": "妻亦同逵此誠，無有懈倦。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-wu-kui-wife-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "yfa_tz5_3ge",
+      "reading": "宋書王韶之傳景平元年（423）出守吳興。吳逵所受擢補及後察孝廉無確年。",
+      "received_line": 33,
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p002",
+      "quote": "太守王韶之擢補功曹史",
+      "start_codepoint": 92,
+      "end_codepoint": 102
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-wu-kui-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "1zj_4x2_q8w",
+      "source_quote": "吳逵，吳興烏程人也",
+      "reading": "宋書同郡縣，晉書省烏程。親族十三人及太守張崇之等均相合，沿用既有吳逵識別。",
+      "note": "宋書同郡縣，晉書省烏程。親族十三人及太守張崇之等均相合，沿用既有吳逵識別。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:textual_variant1-20",
+      "kind": "textual_variant",
+      "person_id": "1zj_4x2_q8w",
+      "source_quote": "父母兄嫂及群從小功之親男女死者十三人",
+      "reading": "三史均十三，宋書另有弟字，晉書作合門。可依各本群稱。",
+      "note": "三史均十三，宋書另有弟字，晉書作合門。可依各本群稱。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:source_review1-39",
+      "kind": "source_review",
+      "person_id": "1zj_4x2_q8w",
+      "source_quote": "逵時病困，鄰里以葦席裹之，埋於村側",
+      "reading": "宋書同述鄰里就其病處理，續作疾得瘳；晉書敘其喪皆裹葦席。所指範圍有異。",
+      "note": "宋書同述鄰里就其病處理，續作疾得瘳；晉書敘其喪皆裹葦席。所指範圍有異。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p001",
+      "start_codepoint": 39,
+      "end_codepoint": 56,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-wife-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "wio_wmr_fw8",
+      "source_quote": "妻亦同逵此誠，無有懈倦",
+      "reading": "南史明見妻同逵勞作。宋書、晉書皆存夫妻獲全。妻未具名。",
+      "note": "南史明見妻同逵勞作。宋書、晉書皆存夫妻獲全。妻未具名。",
+      "paragraph_id": "c-nanshi-073-wu-kui-wife-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:textual_variant2-0",
+      "kind": "textual_variant",
+      "person_id": "1zj_4x2_q8w",
+      "source_quote": "逵夜行遇猛獸，猛獸輒下道避之",
+      "reading": "宋書具指虎，晉書稱毒蟲猛獸；作傳述。",
+      "note": "宋書具指虎，晉書稱毒蟲猛獸；作傳述。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:source_review2-15",
+      "kind": "source_review",
+      "person_id": "1zj_4x2_q8w",
+      "source_quote": "期年中成七墓，葬十三棺",
+      "reading": "宋書、晉書與南史皆十三棺，建康實錄作十二棺；其校注明載異文。",
+      "note": "宋書、晉書與南史皆十三棺，建康實錄作十二棺；其校注明載異文。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p002",
+      "start_codepoint": 15,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:textual_variant2-82",
+      "kind": "textual_variant",
+      "person_id": "xn1_uh7_4yn",
+      "source_quote": "太守張崇之三加禮命",
+      "reading": "晉書作張崇，亦稱太守禮吳逵，宋書同張崇之，暫依同人。",
+      "note": "晉書作張崇，亦稱太守禮吳逵，宋書同張崇之，暫依同人。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p002",
+      "start_codepoint": 82,
+      "end_codepoint": 91,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wu-kui-complete:chronology2-92",
+      "kind": "chronology",
+      "person_id": "yfa_tz5_3ge",
+      "source_quote": "太守王韶之擢補功曹史",
+      "reading": "宋書王韶之傳景平元年（423）出守吳興。吳逵所受擢補及後察孝廉無確年。",
+      "note": "宋書王韶之傳景平元年（423）出守吳興。吳逵所受擢補及後察孝廉無確年。",
+      "paragraph_id": "c-nanshi-073-wu-kui-complete:p002",
+      "start_codepoint": 92,
+      "end_codepoint": 102,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-yan-shi-qi/volume-reading.json",
+    "scope_decision": "覆吳逵及其妻，宋書、晉書與南史的遭疫、共同治喪、獸異、察補各保原文。",
+    "inspected_sections": [
+      {
+        "first_line": 33,
+        "last_line": 33,
+        "start_codepoint": 0,
+        "end_codepoint": 94
+      },
+      {
+        "first_line": 33,
+        "last_line": 33,
+        "start_codepoint": 94,
+        "end_codepoint": 106
+      },
+      {
+        "first_line": 33,
+        "last_line": 33,
+        "start_codepoint": 106,
+        "end_codepoint": 224
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "1zj_4x2_q8w",
+      "related_person_id": "wio_wmr_fw8",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 33,
+      "paragraph_id": "c-nanshi-073-wu-kui-wife-complete:p001",
+      "quote": "妻亦同逵此誠",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-jinshu-088-wukui",
+      "chapter_path": "corpus/jinshu/088-wukui.json",
+      "paragraph_id": "c-jinshu-088-wukui:p001",
+      "reading": "晉書災荒數目。",
+      "quote": "合門死者十有三人",
+      "start_codepoint": 14,
+      "end_codepoint": 22
+    },
+    {
+      "chapter_id": "c-jinshu-088-wukui",
+      "chapter_path": "corpus/jinshu/088-wukui.json",
+      "paragraph_id": "c-jinshu-088-wukui:p001",
+      "reading": "張崇寫法及禮。",
+      "quote": "太守張崇義之，以羔雁之禮禮焉",
+      "start_codepoint": 111,
+      "end_codepoint": 125
+    },
+    {
+      "chapter_id": "c-songshu-060-wangshaozhi",
+      "chapter_path": "corpus/songshu/060-wangshaozhi.json",
+      "paragraph_id": "c-songshu-060-wangshaozhi:p004",
+      "reading": "王韶之守吳興始年。",
+      "quote": "景平元年，出為吳興太守",
+      "start_codepoint": 60,
+      "end_codepoint": 71
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "名字、郡縣。",
+      "quote": "呉逵呉興烏程人也",
+      "start_codepoint": 2,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "明記妻共同勞作。",
+      "quote": "妻亦同逵此誠無有懈倦",
+      "start_codepoint": 82,
+      "end_codepoint": 92
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 30,
+      "reading": "兩太守及薦、擢。",
+      "quote": "太守張崇之三加禮命太守王韶之擢補功曹史",
+      "start_codepoint": 188,
+      "end_codepoint": 207
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 44,
+      "reading": "有弟字。",
+      "quote": "父母兄弟嫂及羣從小功之親，男女死者十三人",
+      "start_codepoint": 20,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 44,
+      "reading": "虎。",
+      "quote": "逵夜行遇虎，虎輒下道避之",
+      "start_codepoint": 107,
+      "end_codepoint": 119
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 44,
+      "reading": "張崇之。",
+      "quote": "太守張崇之三加禮命，太守王韶之擢補功曹史",
+      "start_codepoint": 189,
+      "end_codepoint": 209
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 49,
+      "reading": "王韶之教在潘綜傳。",
+      "quote": "烏程吳逵義行純至，列墳成行",
+      "start_codepoint": 115,
+      "end_codepoint": 128
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "line": 73,
+      "reading": "元嘉三年（426）吳逵家疫一說。",
+      "quote": "三年，吳逵家疫",
+      "start_codepoint": 27,
+      "end_codepoint": 34
+    },
+    {
+      "path": "source-evidence/nanshi016-roll/external/jiankang-ws1386915.wikitext",
+      "revision": 1386915,
+      "sha256": "d1a6b401f8842560c5598b5907229a25225e57db36e6b3d022d7026e4e018608",
+      "line": 73,
+      "reading": "十二棺異讀，同七墳。",
+      "quote": "成七墳，十二棺",
+      "start_codepoint": 51,
+      "end_codepoint": 58
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      85,
+      86
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

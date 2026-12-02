@@ -1,0 +1,207 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本羊佩任",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 95,
+      "half": "左",
+      "received_line": 109,
+      "quote": "羊緝之女佩任者，烏程人",
+      "reading": "同頁另起，從羊緝之女至女表。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=95",
+      "crop_box": [
+        107,
+        211,
+        215,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "1ab055178a29a828bd6a65e39d3aba2bb3ba12f891ee4b034404dd207e48fc49",
+      "crop_sha256": "b02cb1f0c966ff3471805d5a9beb97786898533a5f7e55eeb3649741462021ad",
+      "local_crop_filename": "pdf-95-yang-pei-ren.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "羊佩任",
+      "raw_spans": [
+        {
+          "first_line": 109,
+          "last_line": 109,
+          "start_codepoint": 0,
+          "end_codepoint": 47,
+          "opening": "又時有羊緝之女佩任者，烏",
+          "closing": "亡，鄉里號曰：「女表」。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yang-pei-ren-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yang-pei-ren-complete:kinship1-3",
+      "kind": "kinship",
+      "person_id": "sco_yf7_f42",
+      "source_quote": "羊緝之女佩任者，烏程人",
+      "reading": "羊緝父、佩任女，籍烏程；與上條羊氏無明示親稱。",
+      "note": "羊緝父、佩任女，籍烏程；與上條羊氏無明示親稱。",
+      "paragraph_id": "c-nanshi-073-yang-pei-ren-complete:p001",
+      "start_codepoint": 3,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yang-pei-ren-complete:kinship1-15",
+      "kind": "kinship",
+      "person_id": "sco_yf7_f42",
+      "source_quote": "隨母還舅氏",
+      "reading": "母及舅家人皆未具名，母家依原文。",
+      "note": "母及舅家人皆未具名，母家依原文。",
+      "paragraph_id": "c-nanshi-073-yang-pei-ren-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yang-pei-ren-complete:chronology1-21",
+      "kind": "chronology",
+      "person_id": "sco_yf7_f42",
+      "source_quote": "母亡，晝夜號哭，不飲食三日而亡",
+      "reading": "三日為佩任喪母後相關時段，無絕對卒年。",
+      "note": "三日為佩任喪母後相關時段，無絕對卒年。",
+      "paragraph_id": "c-nanshi-073-yang-pei-ren-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yang-pei-ren-complete:source_review1-37",
+      "kind": "source_review",
+      "person_id": "sco_yf7_f42",
+      "source_quote": "鄉里號曰：「女表」",
+      "reading": "鄉里稱號，原文未載詔旌。",
+      "note": "鄉里稱號，原文未載詔旌。",
+      "paragraph_id": "c-nanshi-073-yang-pei-ren-complete:p001",
+      "start_codepoint": 37,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xiao-jiao-wife-yang/volume-reading.json",
+    "scope_decision": "覆羊佩任及父緝，隨母與舅氏、女表鄉稱各存。",
+    "inspected_sections": [
+      {
+        "first_line": 109,
+        "last_line": 109,
+        "start_codepoint": 0,
+        "end_codepoint": 47
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "sco_yf7_f42",
+      "related_person_id": "0n5_pft_xbc",
+      "relationship": "father",
+      "source_term": "之女",
+      "received_line": 109,
+      "paragraph_id": "c-nanshi-073-yang-pei-ren-complete:p001",
+      "quote": "羊緝之女佩任",
+      "start_codepoint": 3,
+      "end_codepoint": 9
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 18,
+      "reading": "四庫目以附於蕭矯妻羊。",
+      "quote": "羊緝之女佩任",
+      "start_codepoint": 85,
+      "end_codepoint": 91
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "佩任、父親、籍與舅氏。",
+      "quote": "羊緝之女佩任者烏程人随母還舅氏",
+      "start_codepoint": 73,
+      "end_codepoint": 88
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "日數與鄉號。",
+      "quote": "三日而亡鄉里號曰女表",
+      "start_codepoint": 97,
+      "end_codepoint": 107
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "同姓名、父名及籍。",
+      "quote": "羊緝之女佩任者烏程人",
+      "start_codepoint": 73,
+      "end_codepoint": 83
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "時日與鄉號。",
+      "quote": "三日而亡鄉里號曰女表",
+      "start_codepoint": 97,
+      "end_codepoint": 107
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      95
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

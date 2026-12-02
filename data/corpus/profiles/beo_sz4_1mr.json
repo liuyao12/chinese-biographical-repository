@@ -8,7 +8,56 @@
   "names": [
     "亮之"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-073-jiang-mi-complete-1-17",
+      "title": "員外郎",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "beo_sz4_1mr",
+      "attestations": [
+        {
+          "id": "th-nanshi-073-jiang-mi-complete-1-17:a",
+          "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+          "start": 17,
+          "end": 20,
+          "surface": "員外郎",
+          "person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-complete",
+          "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+          "quote": "江泌字士清，濟陽考城人也。父亮之，員外郎。泌少貧，晝日斫屧為業，夜讀書隨月光，光斜則握卷升屋，睡極墮地則更登。性行仁義，衣弊虱多，綿裹置壁上，恐虱饑死，乃復置衣中。數日間，終身無復虱。母亡後，以生闕供養，遇鮭不忍食。菜不食心，以其有生意，唯食老葉而已。母墓為野火所燒，依「新宮災，三日哭」。淚盡系之以血。",
+          "person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -45,6 +94,41 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·江泌",
+      "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "江泌字士清，濟陽考城人也。父亮之，員外郎。泌少貧，晝日斫屧為業，夜讀書隨月光，光斜則握卷升屋，睡極墮地則更登。性行仁義，衣弊虱多，綿裹置壁上，恐虱饑死，乃復置衣中。數日間，終身無復虱。母亡後，以生闕供養，遇鮭不忍食。菜不食心，以其有",
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-mi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-jiang-mi-complete:p001:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-jiang-mi-complete:p001:m0014": "c-nanshi-073-jiang-mi-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014",
+          "mention_ids": [
+            "c-nanshi-073-jiang-mi-complete:p001:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-jiang-mi-complete",
+      "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +156,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-jiang-mi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·江泌",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·江泌",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-jiang-mi/volume-reading.json"
         ]
       }
     }
@@ -102,6 +213,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangmi-father",
+      "subject_person_id": "iqu_kre_msh",
+      "object_person_id": "beo_sz4_1mr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-complete",
+          "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+          "quote": "江泌字士清，濟陽考城人也。父亮之，員外郎。泌少貧，晝日斫屧為業，夜讀書隨月光，光斜則握卷升屋，睡極墮地則更登。性行仁義，衣弊虱多，綿裹置壁上，恐虱饑死，乃復置衣中。數日間，終身無復虱。母亡後，以生闕供養，遇鮭不忍食。菜不食心，以其有生意，唯食老葉而已。母墓為野火所燒，依「新宮災，三日哭」。淚盡系之以血。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳原稱。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -110,6 +247,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-jiang-mi-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "beo_sz4_1mr",
+      "source_quote": "父亮之，員外郎",
+      "reading": "亮之為父，原官稱員外郎。",
+      "note": "亮之為父，原官稱員外郎。",
+      "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 20,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-jiang-mi-complete",
+      "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "beo_sz4_1mr"
   ],
@@ -136,6 +289,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "父員外郎。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangmi-father",
+      "subject_person_id": "iqu_kre_msh",
+      "object_person_id": "beo_sz4_1mr",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-complete",
+          "source_id": "s-nanshi-073-jiang-mi-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-complete:p001",
+          "quote": "江泌字士清，濟陽考城人也。父亮之，員外郎。泌少貧，晝日斫屧為業，夜讀書隨月光，光斜則握卷升屋，睡極墮地則更登。性行仁義，衣弊虱多，綿裹置壁上，恐虱饑死，乃復置衣中。數日間，終身無復虱。母亡後，以生闕供養，遇鮭不忍食。菜不食心，以其有生意，唯食老葉而已。母墓為野火所燒，依「新宮災，三日哭」。淚盡系之以血。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-073-jiang-mi-complete:p001:m0014"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳原稱。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

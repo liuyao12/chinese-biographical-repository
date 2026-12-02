@@ -1,0 +1,306 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一嚴世期",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 85,
+      "half": "左",
+      "received_line": 31,
+      "quote": "義行嚴氏之門",
+      "reading": "三戶、俞陽妻女、嚴潘諸人，元嘉四年榜門蠲租。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=85",
+      "crop_box": [
+        116,
+        206,
+        480,
+        955
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "ce5b07aa667a96fd2622e06376cbe0c476307a875ba32fab615ccf7918345683",
+      "crop_sha256": "34464eab201d66d1241475cfd55c04c2ba4a5ef30d737689743468a6cb539344",
+      "local_crop_filename": "pdf-85-yan-shi-qi-relief-and-recognition.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "嚴世期",
+      "raw_spans": [
+        {
+          "first_line": 31,
+          "last_line": 31,
+          "start_codepoint": 0,
+          "end_codepoint": 161,
+          "opening": "嚴世期，會稽山陰人也。性",
+          "closing": "復其身徭役，蠲租稅十年。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yan-shi-qi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "ls9_knq_rc3",
+      "reading": "宋元嘉四年（427）。宋書補山陰令何曼之表言。",
+      "received_line": 31,
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "quote": "宋元嘉四年，有司奏榜門",
+      "start_codepoint": 127,
+      "end_codepoint": 138
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "ls9_knq_rc3",
+      "source_quote": "嚴世期，會稽山陰人也",
+      "reading": "宋書同名同縣。",
+      "note": "宋書同名同縣。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:source_review1-15",
+      "kind": "source_review",
+      "person_id": "mx8_olb_ig2",
+      "source_quote": "同里張邁等三人妻各產子",
+      "reading": "宋山陰同里人，與前代張光子張邁分。兩史俱三戶，餘二人及孩子未具名。",
+      "note": "宋山陰同里人，與前代張光子張邁分。兩史俱三戶，餘二人及孩子未具名。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 15,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:kinship1-54",
+      "kind": "kinship",
+      "person_id": "6fs_6cy_hg2",
+      "source_quote": "同縣俞陽妻莊年九十，莊女蘭七十",
+      "reading": "同縣、俞陽妻莊及其女，年九十／七十。南史四庫女名闌，宋書蘭。",
+      "note": "同縣、俞陽妻莊及其女，年九十／七十。南史四庫女名闌，宋書蘭。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 54,
+      "end_codepoint": 69,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:textual_variant1-77",
+      "kind": "textual_variant",
+      "person_id": "ls9_knq_rc3",
+      "source_quote": "世期飴之二十年，死並殯葬",
+      "reading": "嘉靖、四庫與通行南史二十年，宋書二十餘年並作衣飴。",
+      "note": "嘉靖、四庫與通行南史二十年，宋書二十餘年並作衣飴。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 77,
+      "end_codepoint": 89,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:source_review1-90",
+      "kind": "source_review",
+      "person_id": "ls9_knq_rc3",
+      "source_quote": "宗親嚴弘、鄉人潘伯等十五人",
+      "reading": "合計十五人，原文只舉代表兩名，不假定其餘姓名。",
+      "note": "合計十五人，原文只舉代表兩名，不假定其餘姓名。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 90,
+      "end_codepoint": 103,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:chronology1-127",
+      "kind": "chronology",
+      "person_id": "ls9_knq_rc3",
+      "source_quote": "宋元嘉四年，有司奏榜門",
+      "reading": "宋元嘉四年（427）。宋書補山陰令何曼之表言。",
+      "note": "宋元嘉四年（427）。宋書補山陰令何曼之表言。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 127,
+      "end_codepoint": 138,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yan-shi-qi-complete:textual_variant1-141",
+      "kind": "textual_variant",
+      "person_id": "ls9_knq_rc3",
+      "source_quote": "義行嚴氏之門",
+      "reading": "南史及嘉靖作門，宋書作閭。其身徭役與蠲租十年分存。",
+      "note": "南史及嘉靖作門，宋書作閭。其身徭役與蠲租十年分存。",
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "start_codepoint": 141,
+      "end_codepoint": 147,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-guo-yuan-ping/volume-reading.json",
+    "scope_decision": "覆嚴世期全段。三戶、俞陽家與宗鄉賑濟分事，元嘉四年旌表與四庫用字並核。",
+    "inspected_sections": [
+      {
+        "first_line": 31,
+        "last_line": 31,
+        "start_codepoint": 0,
+        "end_codepoint": 161
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "6ve_lun_h1c",
+      "related_person_id": "6fs_6cy_hg2",
+      "relationship": "wife",
+      "source_term": "妻",
+      "received_line": 31,
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "quote": "俞陽妻莊",
+      "start_codepoint": 56,
+      "end_codepoint": 60
+    },
+    {
+      "subject_person_id": "6fs_6cy_hg2",
+      "related_person_id": "kru_5bg_svj",
+      "relationship": "daughter",
+      "source_term": "女",
+      "received_line": 31,
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "quote": "莊女蘭",
+      "start_codepoint": 64,
+      "end_codepoint": 67
+    },
+    {
+      "subject_person_id": "ls9_knq_rc3",
+      "related_person_id": "itz_p4t_ca3",
+      "relationship": "same_clan",
+      "source_term": "宗親",
+      "received_line": 31,
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "quote": "宗親嚴弘",
+      "start_codepoint": 90,
+      "end_codepoint": 94
+    }
+  ],
+  "documented_inscriptions": [
+    {
+      "by_authority": "有司奏榜門",
+      "subject_person_id": "ls9_knq_rc3",
+      "received_line": 31,
+      "paragraph_id": "c-nanshi-073-yan-shi-qi-complete:p001",
+      "quote": "義行嚴氏之門",
+      "start_codepoint": 141,
+      "end_codepoint": 147
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 29,
+      "reading": "妻名省字、闌。",
+      "quote": "同縣俞陽妻荘年九十荘女闌七十",
+      "start_codepoint": 48,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 29,
+      "reading": "二十。",
+      "quote": "世期飴之二十年",
+      "start_codepoint": 68,
+      "end_codepoint": 75
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 29,
+      "reading": "門。",
+      "quote": "義行嚴氏之門",
+      "start_codepoint": 156,
+      "end_codepoint": 162
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 41,
+      "reading": "同縣、歲數。",
+      "quote": "同縣俞陽妻莊年九十，莊女蘭七十",
+      "start_codepoint": 76,
+      "end_codepoint": 91
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 41,
+      "reading": "衣食與二十餘。",
+      "quote": "世期衣飴之二十餘年",
+      "start_codepoint": 103,
+      "end_codepoint": 112
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 41,
+      "reading": "宋書出表人。",
+      "quote": "山陰令何曼之表言之",
+      "start_codepoint": 156,
+      "end_codepoint": 165
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 41,
+      "reading": "閭異文。",
+      "quote": "義行嚴氏之閭",
+      "start_codepoint": 178,
+      "end_codepoint": 184
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      85
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

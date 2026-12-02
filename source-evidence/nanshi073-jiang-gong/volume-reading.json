@@ -1,0 +1,301 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本蔣恭",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一蔣恭",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 88,
+      "half": "左",
+      "received_line": 55,
+      "quote": "蔣恭，義興臨津人也",
+      "reading": "開篇至二人分辯前半。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=88",
+      "crop_box": [
+        46,
+        212,
+        279,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "e349960a0be572eab41211425f05df5ef99fa879d695bf0067a3acb02912b664",
+      "crop_sha256": "65d42bf20918e70f7a19ee38d88acc3afe83c5ddb0e1629f09845ccdfc7356cf",
+      "local_crop_filename": "pdf-88-jiang-gong-opening.jpg"
+    },
+    {
+      "pdf_page": 89,
+      "half": "右",
+      "received_line": 55,
+      "quote": "郡縣不能判",
+      "reading": "刻本此處作制，後承州議及兩縣令。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=89",
+      "crop_box": [
+        995,
+        215,
+        1161,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1068
+      ],
+      "raster_sha256": "03f231726283d1c69483da72fdd5531faaac8523a819a0ecf5ee98445bee3e9c",
+      "crop_sha256": "a21d5a3389c0ea2d2930081e4e887fadb5196946417437fdaeafc1bec947915e",
+      "local_crop_filename": "pdf-89-jiang-gong-adjudication.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "蔣恭",
+      "raw_spans": [
+        {
+          "first_line": 55,
+          "last_line": 55,
+          "start_codepoint": 0,
+          "end_codepoint": 210,
+          "opening": "蔣恭，義興臨津人也。元嘉",
+          "closing": "後除恭義成令，協義招令。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-gong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "stn_t30_ih3",
+      "reading": "元嘉中，起於晉陵蔣崇平一案。恭、協的官年原文未定。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "quote": "元嘉中，晉陵蔣崇平為劫見禽",
+      "start_codepoint": 10,
+      "end_codepoint": 23
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "hbr_3kb_5ti",
+      "source_quote": "蔣恭，義興臨津人也",
+      "reading": "宋書同郡縣。",
+      "note": "宋書同郡縣。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:chronology1-10",
+      "kind": "chronology",
+      "person_id": "stn_t30_ih3",
+      "source_quote": "元嘉中，晉陵蔣崇平為劫見禽",
+      "reading": "元嘉中，起於晉陵蔣崇平一案。恭、協的官年原文未定。",
+      "note": "元嘉中，起於晉陵蔣崇平一案。恭、協的官年原文未定。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:kinship1-26",
+      "kind": "kinship",
+      "person_id": "nw9_hu3_duk",
+      "source_quote": "恭妻弟吳晞張",
+      "reading": "恭妻未名，妻弟姓吳。晞張家妻息姓名皆闕，宋書記五口。",
+      "note": "恭妻未名，妻弟姓吳。晞張家妻息姓名皆闕，宋書記五口。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 26,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:kinship1-64",
+      "kind": "kinship",
+      "person_id": "ny1_2xp_biy",
+      "source_quote": "禽收恭及兄協付獄科罪",
+      "reading": "協為恭兄，共被收繫。",
+      "note": "協為恭兄，共被收繫。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 64,
+      "end_codepoint": 74,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:textual_variant1-139",
+      "kind": "textual_variant",
+      "person_id": "hbr_3kb_5ti",
+      "source_quote": "郡縣不能判",
+      "reading": "通行從宋書等作判，四庫與嘉靖作制。",
+      "note": "通行從宋書等作判，四庫與嘉靖作制。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 139,
+      "end_codepoint": 144,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:source_review1-150",
+      "kind": "source_review",
+      "person_id": "ny1_2xp_biy",
+      "source_quote": "州議以為並不合罪",
+      "reading": "宋書載州議理由及遣還民伍。",
+      "note": "宋書載州議理由及遣還民伍。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 150,
+      "end_codepoint": 158,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-gong-complete:source_review1-159",
+      "kind": "source_review",
+      "person_id": "hbr_3kb_5ti",
+      "source_quote": "後除恭義成令，協義招令",
+      "reading": "義成、義招分屬恭、協；宋書校記作義怡者已存。",
+      "note": "義成、義招分屬恭、協；宋書校記作義怡者已存。",
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "start_codepoint": 159,
+      "end_codepoint": 170,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wang-peng/volume-reading.json",
+    "scope_decision": "覆蔣恭與蔣協兄弟同案，親稱、雙方陳辭、州議及授官分記。",
+    "inspected_sections": [
+      {
+        "first_line": 55,
+        "last_line": 55,
+        "start_codepoint": 0,
+        "end_codepoint": 210
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "hbr_3kb_5ti",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "quote": "恭列晞張妻息是婦之親，親今有罪，恭身甘分，求免兄協。",
+      "start_codepoint": 93,
+      "end_codepoint": 119
+    },
+    {
+      "speaker_person_id": "ny1_2xp_biy",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-073-jiang-gong-complete:p001",
+      "quote": "協列是戶主，求免弟恭。",
+      "start_codepoint": 119,
+      "end_codepoint": 130
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "四庫字形。",
+      "quote": "蒋恭義興臨津人也",
+      "start_codepoint": 2,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "妻弟。",
+      "quote": "恭妻弟呉晞張為侣",
+      "start_codepoint": 24,
+      "end_codepoint": 32
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "四庫制，通行判。",
+      "quote": "郡縣不能制依事上詳",
+      "start_codepoint": 120,
+      "end_codepoint": 129
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 35,
+      "reading": "兩人職不同。",
+      "quote": "後除恭義成令協義招令",
+      "start_codepoint": 137,
+      "end_codepoint": 147
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 74,
+      "reading": "宋書增五口。",
+      "quote": "妻息五口避水移寄恭家",
+      "start_codepoint": 47,
+      "end_codepoint": 57
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 74,
+      "reading": "判字及爭代。",
+      "quote": "兄弟二人，爭求受罪，郡縣不能判，依事上詳",
+      "start_codepoint": 146,
+      "end_codepoint": 166
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 74,
+      "reading": "還復民伍並兩任；義招校改。",
+      "quote": "勒縣遣之，還復民伍。乃除恭義成令，協義招令",
+      "start_codepoint": 368,
+      "end_codepoint": 389
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      88,
+      89
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -8,7 +8,56 @@
   "names": [
     "悆"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-073-jiang-mi-of-yan-complete-1-9",
+      "title": "黃門郎",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "2xv_3xv_rgm",
+      "attestations": [
+        {
+          "id": "th-nanshi-073-jiang-mi-of-yan-complete-1-9:a",
+          "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+          "start": 9,
+          "end": 12,
+          "surface": "黃門郎",
+          "person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+          "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+          "quote": "族人兗州中從事泌，黃門郎悆子也，與泌同名，世謂泌為「孝泌」以別之。",
+          "person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -45,6 +94,41 @@
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
       "work_title": "南齊書"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·江泌（江悆子）",
+      "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "族人兗州中從事泌，黃門郎悆子也，與泌同名，世謂泌為「孝泌」以別之。",
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-mi-of-yan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012": "c-nanshi-073-jiang-mi-of-yan-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012",
+          "mention_ids": [
+            "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+      "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +156,33 @@
         "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
         "collation_witnesses": [
           "source-evidence/nanqi055-roll/filial-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·江泌（江悆子）",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·江泌（江悆子）",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-jiang-mi-of-yan/volume-reading.json"
         ]
       }
     }
@@ -102,6 +213,32 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangmiofyan-father",
+      "subject_person_id": "bs4_lug_1qm",
+      "object_person_id": "2xv_3xv_rgm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+          "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+          "quote": "族人兗州中從事泌，黃門郎悆子也，與泌同名，世謂泌為「孝泌」以別之。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0007",
+          "object_person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此泌的父為悆，依此別士清。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -110,6 +247,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-073-jiang-mi-of-yan-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "2xv_3xv_rgm",
+      "source_quote": "黃門郎悆子也",
+      "reading": "悆為同名中從事江泌的父，任黃門郎。士清的父是亮之。",
+      "note": "悆為同名中從事江泌的父，任黃門郎。士清的父是亮之。",
+      "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+      "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284"
+    }
+  ],
   "person_ids": [
     "2xv_3xv_rgm"
   ],
@@ -136,6 +289,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "此為孝江泌的同名族人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073jiangmiofyan-father",
+      "subject_person_id": "bs4_lug_1qm",
+      "object_person_id": "2xv_3xv_rgm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-jiang-mi-of-yan-complete",
+          "source_id": "s-nanshi-073-jiang-mi-of-yan-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+          "quote": "族人兗州中從事泌，黃門郎悆子也，與泌同名，世謂泌為「孝泌」以別之。",
+          "subject_person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0007",
+          "object_person_mention_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "此泌的父為悆，依此別士清。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

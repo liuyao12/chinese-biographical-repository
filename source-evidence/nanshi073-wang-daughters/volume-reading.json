@@ -1,0 +1,232 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本永興王氏女",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五韓係伯附永興王氏女",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 96,
+      "half": "左",
+      "received_line": 119,
+      "quote": "永興概中裏王氏女年五歲",
+      "reading": "父死與名娥，年紀位置。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=96",
+      "crop_box": [
+        208,
+        210,
+        382,
+        965
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "29f42ca6411da53842920ec77a0fe87c287fe65a6caf06fbd4fdd875ec163833",
+      "crop_sha256": "f9512f59bd82f21bb1ca7b94520e0ebb210eaa56013c5550b47bdf643e4b1b8e",
+      "local_crop_filename": "pdf-96-wang-daughters-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "永興王氏女",
+      "raw_spans": [
+        {
+          "first_line": 119,
+          "last_line": 119,
+          "start_codepoint": 0,
+          "end_codepoint": 61,
+          "opening": "又永興概中裏王氏女年五歲",
+          "closing": "左目即開，時人稱為孝感。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-wang-daughters-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-wang-daughters-complete:chronology1-1",
+      "kind": "chronology",
+      "person_id": "jsn_kyr_dde",
+      "source_quote": "永興概中裏王氏女年五歲",
+      "reading": "五歲繫初疾，名未載，地為永興概中里。",
+      "note": "五歲繫初疾，名未載，地為永興概中里。",
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wang-daughters-complete:textual_variant1-26",
+      "kind": "textual_variant",
+      "person_id": "jsn_kyr_dde",
+      "source_quote": "年二十父死",
+      "reading": "南史、通志只稱父死，齊書父母死，保留所記事別。二十是王氏女年齡。",
+      "note": "南史、通志只稱父死，齊書父母死，保留所記事別。二十是王氏女年齡。",
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "start_codepoint": 26,
+      "end_codepoint": 31,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-wang-daughters-complete:kinship1-42",
+      "kind": "kinship",
+      "person_id": "2v6_ovr_kcc",
+      "source_quote": "小妹娥舐其血",
+      "reading": "娥為其小妹。南史、南齊書所傳「左目即開」為孝義敘事，與家世別記。",
+      "note": "娥為其小妹。南史、南齊書所傳「左目即開」為孝義敘事，與家世別記。",
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 48,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-chen-three-daughters/volume-reading.json",
+    "scope_decision": "覆永興概中里王氏女及小妹娥，兩史異於父母死。",
+    "inspected_sections": [
+      {
+        "first_line": 119,
+        "last_line": 119,
+        "start_codepoint": 0,
+        "end_codepoint": 61
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "jsn_kyr_dde",
+      "related_person_id": "2v6_ovr_kcc",
+      "relationship": "younger_sister",
+      "source_term": "小妹",
+      "received_line": 119,
+      "paragraph_id": "c-nanshi-073-wang-daughters-complete:p001",
+      "quote": "小妹娥",
+      "start_codepoint": 42,
+      "end_codepoint": 45
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "地、五歲。",
+      "quote": "又永興概中里王氏女年五嵗",
+      "start_codepoint": 494,
+      "end_codepoint": 506
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "南史只稱父。",
+      "quote": "性至孝年二十父死",
+      "start_codepoint": 513,
+      "end_codepoint": 521
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 45,
+      "reading": "小妹名娥。",
+      "quote": "小妹娥舐其血左目即開",
+      "start_codepoint": 529,
+      "end_codepoint": 539
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "通志從父。",
+      "quote": "性至孝年二十父死臨尸一呌",
+      "start_codepoint": 472,
+      "end_codepoint": 484
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 83,
+      "reading": "妹名，字形異。",
+      "quote": "小妹娥䑛其血左目即開",
+      "start_codepoint": 488,
+      "end_codepoint": 498
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 77,
+      "reading": "齊書父母，時連書。",
+      "quote": "性至孝，年二十，父母死",
+      "start_codepoint": 29,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 77,
+      "reading": "姊妹與字。",
+      "quote": "小妹娥舐其血，左目即開",
+      "start_codepoint": 51,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 77,
+      "reading": "齊書補行政反應。",
+      "quote": "縣令何曇秀不以聞",
+      "start_codepoint": 70,
+      "end_codepoint": 78
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      96
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三庾持",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "title": "《陳書》卷三十四庾持",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132783"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 106,
+      "half": "右",
+      "received_line": 205,
+      "quote": "坐杖殺人免封",
+      "reading": "元德至集十卷，臨安令句印本作免，無補出的封字。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=106",
+      "crop_box": [
+        770,
+        207,
+        1157,
+        959
+      ],
+      "raster_size": [
+        1200,
+        1064
+      ],
+      "raster_sha256": "664f524094a513fbe64a8744aac2a2c021b2dc7eba32e2e4ca4b3d4ff2dfdad2",
+      "crop_sha256": "4026f635c6359e0c3b91ca6863edf0775d12c6c4ef006c07b3c34dc5cb01acc2",
+      "local_crop_filename": "pdf-106-yu-chi-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "庾持",
+      "raw_spans": [
+        {
+          "first_line": 205,
+          "last_line": 205,
+          "start_codepoint": 0,
+          "end_codepoint": 266,
+          "opening": "持字元德<ref>持字元",
+          "closing": "士亦以此譏之。有集十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yu-chi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yu-chi-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "持字元德",
+      "reading": "南史三見證元德，陳書允德。上有子持，下接本名及字。",
+      "note": "南史三見證元德，陳書允德。上有子持，下接本名及字。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:kinship1-12",
+      "kind": "kinship",
+      "person_id": "w2c_6w6_x5r",
+      "source_quote": "父憂，居喪過禮",
+      "reading": "父承上段沙彌，陳書本傳名父〔沙〕彌。",
+      "note": "父承上段沙彌，陳書本傳名父〔沙〕彌。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:textual_variant1-25",
+      "kind": "textual_variant",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "仕梁為尚書左戶郎，後兼建康監",
+      "reading": "南史如是，陳書具兼尚書郎而真及兼建康令，存不同官名。",
+      "note": "南史如是，陳書具兼尚書郎而真及兼建康令，存不同官名。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:source_review1-40",
+      "kind": "source_review",
+      "person_id": "5ye_fwj_neh",
+      "source_quote": "陳文帝為吳興太守，以為郡丞，兼掌書翰",
+      "reading": "吳興太守是陳文帝，庾持為郡丞。按本文為陳文帝稱，任在受禪前。",
+      "note": "吳興太守是陳文帝，庾持為郡丞。按本文為陳文帝稱，任在受禪前。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 40,
+      "end_codepoint": 58,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:chronology1-59",
+      "kind": "chronology",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "天嘉初，為尚書左丞，封崇德縣子",
+      "reading": "左丞及封爵屬天嘉初，目下無確年月。陳書邑三百戶。",
+      "note": "左丞及封爵屬天嘉初，目下無確年月。陳書邑三百戶。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 74,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:source_review1-86",
+      "kind": "source_review",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "受其餉遺，文帝怒之，因坐免",
+      "reading": "坐免承拜封時受餉事，未寫免封。",
+      "note": "坐免承拜封時受餉事，未寫免封。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 99,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:textual_variant1-106",
+      "kind": "textual_variant",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "坐杖殺人免封",
+      "reading": "另在臨安令事，封字從陳書；四庫、嘉靖作免而已。",
+      "note": "另在臨安令事，封字從陳書；四庫、嘉靖作免而已。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 106,
+      "end_codepoint": 112,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:chronology1-122",
+      "kind": "chronology",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "曆鹽官令，秘書監，知國史事",
+      "reading": "陳書另確繫祕書監知國史於光大元年（567）。",
+      "note": "陳書另確繫祕書監知國史於光大元年（567）。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 122,
+      "end_codepoint": 135,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:chronology1-136",
+      "kind": "chronology",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "又為少府卿，遷太中大夫，領步兵校尉，卒",
+      "reading": "南史只載末官及卒，陳書太建元年（569）、年六十二及追贈。",
+      "note": "南史只載末官及卒，陳書太建元年（569）、年六十二及追贈。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 136,
+      "end_codepoint": 155,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-chi-complete:source_review1-156",
+      "kind": "source_review",
+      "person_id": "8ah_n5b_fre",
+      "source_quote": "持善字書，每屬辭，好為奇字",
+      "reading": "兩史同述好用奇字，及有集十卷。未見集名。",
+      "note": "兩史同述好用奇字，及有集十卷。未見集名。",
+      "paragraph_id": "c-nanshi-073-yu-chi-complete:p001",
+      "start_codepoint": 156,
+      "end_codepoint": 169,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-yu-sha-mi/volume-reading.json",
+    "scope_decision": "庾持至有集十卷，父與官爵、卒歲各依並行文本。卷末校記另綜核。",
+    "inspected_sections": [
+      {
+        "first_line": 205,
+        "last_line": 205,
+        "start_codepoint": 0,
+        "end_codepoint": 266
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-073-yu-sha-mi-complete",
+      "chapter_path": "corpus/nanshi/073-yu-sha-mi-complete.json",
+      "paragraph_id": "c-nanshi-073-yu-sha-mi-complete:p001",
+      "reading": "上段收以子持。",
+      "quote": "後卒于長城令。子持。",
+      "start_codepoint": 332,
+      "end_codepoint": 342
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 62,
+      "reading": "元德字與父憂。",
+      "quote": "持字元徳少孤性至孝父憂居䘮過禮",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 62,
+      "reading": "免後無封字。",
+      "quote": "後為臨安令坐杖殺人免還為給事黄門侍郎",
+      "start_codepoint": 83,
+      "end_codepoint": 101
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 62,
+      "reading": "集卷數。",
+      "quote": "有集十卷",
+      "start_codepoint": 146,
+      "end_codepoint": 150
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 37,
+      "reading": "允德及本貫。",
+      "quote": "庾持字允德，〔九〕潁川鄢陵人也",
+      "start_codepoint": 2,
+      "end_codepoint": 17
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 37,
+      "reading": "具兩代。",
+      "quote": "祖佩玉，宋長沙內史。父〔沙〕彌，〔一０〕梁長城令",
+      "start_codepoint": 18,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 39,
+      "reading": "監、令異。",
+      "quote": "兼建康令",
+      "start_codepoint": 80,
+      "end_codepoint": 84
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 39,
+      "reading": "爵與封邑。",
+      "quote": "封崇德縣子，邑三百戶",
+      "start_codepoint": 211,
+      "end_codepoint": 221
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 39,
+      "reading": "免封有字，與前因坐免分。",
+      "quote": "除臨安令，坐杖殺縣民免封",
+      "start_codepoint": 260,
+      "end_codepoint": 272
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 39,
+      "reading": "光大元年即567年。",
+      "quote": "{{YL|光大元年}}，遷祕書監，知國史事",
+      "start_codepoint": 305,
+      "end_codepoint": 326
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 39,
+      "reading": "卒年、歲數、贈官為陳書所詳。",
+      "quote": "{{YL|太建元年}}卒，時年六十二。詔贈光祿大夫",
+      "start_codepoint": 350,
+      "end_codepoint": 375
+    },
+    {
+      "path": "source-evidence/nanshi027-kong-huan/external/chen34-ws2132783.wikitext",
+      "revision": 2132783,
+      "sha256": "b7d3ed560769d4d00951a7b7e3cc1355b33ff9f50353caf5dd27146ae08dedd1",
+      "line": 41,
+      "reading": "卷數同。",
+      "quote": "有集十卷",
+      "start_codepoint": 24,
+      "end_codepoint": 28
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      106
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本公孫僧遠",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五公孫僧遠",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 97,
+      "half": "左",
+      "received_line": 127,
+      "quote": "公孫僧遠，會稽剡人也",
+      "reading": "事父母伯父、兄弟有異字、十二部使及二十三人旌表。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=97",
+      "crop_box": [
+        213,
+        212,
+        541,
+        962
+      ],
+      "raster_size": [
+        1200,
+        1053
+      ],
+      "raster_sha256": "cdccf44d77ff2b136b3b3914d5264895c64b4a7a64624daac4ec82a07161c340",
+      "crop_sha256": "a31d7479de78b6aa305b14882e5deab2e2edb8f871e1209b075ae1e99ad23052",
+      "local_crop_filename": "pdf-97-gongsun-seng-yuan-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "公孫僧遠",
+      "raw_spans": [
+        {
+          "first_line": 127,
+          "last_line": 127,
+          "start_codepoint": 0,
+          "end_codepoint": 233,
+          "opening": "公孫僧遠，會稽剡人也。居",
+          "closing": "人，詔並表門閭，蠲租稅。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-gongsun-seng-yuan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "8m1_kyq_1g3",
+      "reading": "南齊書、通志明載建元三年（481）表之，表列合計二十三人。",
+      "received_line": 127,
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "quote": "表列僧遠等二十三人，詔並表門閭，蠲租稅",
+      "start_codepoint": 115,
+      "end_codepoint": 134
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "8m1_kyq_1g3",
+      "source_quote": "公孫僧遠，會稽剡人也",
+      "reading": "公孫為複姓，南齊書同。",
+      "note": "公孫為複姓，南齊書同。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "8m1_kyq_1g3",
+      "source_quote": "居父喪至孝，事母及伯父甚謹",
+      "reading": "父、母、伯父俱未載姓名，父喪與奉養母、伯分記。",
+      "note": "父、母、伯父俱未載姓名，父喪與奉養母、伯分記。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:textual_variant1-41",
+      "kind": "textual_variant",
+      "person_id": "8m1_kyq_1g3",
+      "source_quote": "弟亡，貧無以葬",
+      "reading": "嘉靖、四庫、通志作兄弟亡，通行本據南齊書去兄。其下兄姊未婚嫁仍保留。",
+      "note": "嘉靖、四庫、通志作兄弟亡，通行本據南齊書去兄。其下兄姊未婚嫁仍保留。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 48,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:kinship1-73",
+      "kind": "kinship",
+      "person_id": "8m1_kyq_1g3",
+      "source_quote": "兄姊未婚嫁，乃自賣為之成禮",
+      "reading": "兄與姊未具名，與已亡弟分開。",
+      "note": "兄與姊未具名，與已亡弟分開。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 73,
+      "end_codepoint": 86,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:textual_variant1-98",
+      "kind": "textual_variant",
+      "person_id": "ubq_uyz_xpm",
+      "source_quote": "遣兼散騎常侍虞炎等十二部使行天下",
+      "reading": "三字行天下從南齊書補，通志同；十二部使為分部，未據說各有一人。",
+      "note": "三字行天下從南齊書補，通志同；十二部使為分部，未據說各有一人。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 98,
+      "end_codepoint": 114,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gongsun-seng-yuan-complete:chronology1-115",
+      "kind": "chronology",
+      "person_id": "8m1_kyq_1g3",
+      "source_quote": "表列僧遠等二十三人，詔並表門閭，蠲租稅",
+      "reading": "南齊書、通志明載建元三年（481）表之，表列合計二十三人。",
+      "note": "南齊書、通志明載建元三年（481）表之，表列合計二十三人。",
+      "paragraph_id": "c-nanshi-073-gongsun-seng-yuan-complete:p001",
+      "start_codepoint": 115,
+      "end_codepoint": 134,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-fan-fa-xun-wife-chu/volume-reading.json",
+    "scope_decision": "覆公孫僧遠本傳，諸親長幼依原文，齊書補建元三年表旌。",
+    "inspected_sections": [
+      {
+        "first_line": 127,
+        "last_line": 127,
+        "start_codepoint": 0,
+        "end_codepoint": 233
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 46,
+      "reading": "複姓、地。",
+      "quote": "公孫僧逺㑹稽剡人也",
+      "start_codepoint": 2,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 46,
+      "reading": "四庫弟上有兄字。",
+      "quote": "兄弟亡貧無以",
+      "start_codepoint": 37,
+      "end_codepoint": 43
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 46,
+      "reading": "四庫使下無行天下。",
+      "quote": "遣兼散騎常侍虞炎等十二部使表列僧逺等二十三人",
+      "start_codepoint": 99,
+      "end_codepoint": 121
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 84,
+      "reading": "通志亦有兄。",
+      "quote": "兄弟亡貧無以葬",
+      "start_codepoint": 37,
+      "end_codepoint": 44
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 84,
+      "reading": "通志具補語與481。",
+      "quote": "十二部使行天下{{YL|建元三年}}炎等表列僧逺等二十三人",
+      "start_codepoint": 92,
+      "end_codepoint": 121
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 23,
+      "reading": "齊書無兄字。",
+      "quote": "弟亡，無以葬",
+      "start_codepoint": 45,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 23,
+      "reading": "後敘仍有兄、姊。",
+      "quote": "兄姊未婚嫁，乃自賣爲之成禮",
+      "start_codepoint": 74,
+      "end_codepoint": 87
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 23,
+      "reading": "齊書有行天下。",
+      "quote": "遣兼散騎常侍虞炎等十二部使行天下",
+      "start_codepoint": 98,
+      "end_codepoint": 114
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 23,
+      "reading": "表舉定年。",
+      "quote": "{{YL|建元三年|481年}}，表列僧遠等二十三人",
+      "start_codepoint": 115,
+      "end_codepoint": 141
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      97
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

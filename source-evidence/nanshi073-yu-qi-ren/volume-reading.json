@@ -1,0 +1,303 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本余齊人",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一余齊民",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi073-bu-tian-yu/external/cefu0210-siku-ws765804.wikitext",
+      "title": "《冊府元龜》四庫本卷二一〇",
+      "revision": 765804,
+      "sha256": "a6ea31d399056c1677301f0aa1be5c9c2e69274e1ff97da271d7e2b2611f05fa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=765804"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 91,
+      "half": "左",
+      "received_line": 75,
+      "quote": "余齊人，晉陵晉陵人也",
+      "reading": "人名、父名、應報、州縣上言；刻本重列晉陵。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        102,
+        220,
+        481,
+        961
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "68ba6a6e649fe43f80f02ed767de734231b8478dec9e398e53fdd1f05b147ccb",
+      "crop_sha256": "0ac5171c7f95ce84646e7b6e9d9d737a1346b13b4e28a829356d21a3916e9af9",
+      "local_crop_filename": "pdf-91-yu-qi-ren-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "余齊人",
+      "raw_spans": [
+        {
+          "first_line": 75,
+          "last_line": 75,
+          "start_codepoint": 0,
+          "end_codepoint": 213,
+          "opening": "余齊人<ref>余齊人　",
+          "closing": "，蠲租布，賜其母穀百斛。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yu-qi-ren-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "w0c_1ec_t66",
+      "reading": "458 父卒，南史及宋書俱明父名殖。",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "quote": "宋大明二年，父殖在家病亡",
+      "start_codepoint": 21,
+      "end_codepoint": 33
+    },
+    {
+      "person_id": "ic7_kvk_0hb",
+      "reading": "承同一行程；無精確卒日。",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "quote": "於是號叫殯所，須臾便絕",
+      "start_codepoint": 138,
+      "end_codepoint": 149
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yu-qi-ren-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "ic7_kvk_0hb",
+      "source_quote": "余齊人，晉陵晉陵人也",
+      "reading": "南史齊人，宋書、元龜齊民。校記釋避唐諱。嘉靖、宋書、通行南史重晉陵以郡縣，四庫只一次。",
+      "note": "南史齊人，宋書、元龜齊民。校記釋避唐諱。嘉靖、宋書、通行南史重晉陵以郡縣，四庫只一次。",
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qi-ren-complete:chronology1-21",
+      "kind": "chronology",
+      "person_id": "w0c_1ec_t66",
+      "source_quote": "宋大明二年，父殖在家病亡",
+      "reading": "458 父卒，南史及宋書俱明父名殖。",
+      "note": "458 父卒，南史及宋書俱明父名殖。",
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qi-ren-complete:kinship1-111",
+      "kind": "kinship",
+      "person_id": "ic7_kvk_0hb",
+      "source_quote": "母曰：「汝父臨終，恨不見汝。」",
+      "reading": "母未具名，原文母言與齊人答語分段。",
+      "note": "母未具名，原文母言與齊人答語分段。",
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "start_codepoint": 111,
+      "end_codepoint": 126,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qi-ren-complete:chronology1-138",
+      "kind": "chronology",
+      "person_id": "ic7_kvk_0hb",
+      "source_quote": "於是號叫殯所，須臾便絕",
+      "reading": "承同一行程；無精確卒日。",
+      "note": "承同一行程；無精確卒日。",
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "start_codepoint": 138,
+      "end_codepoint": 149,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qi-ren-complete:source_review1-158",
+      "kind": "source_review",
+      "person_id": "ic7_kvk_0hb",
+      "source_quote": "改其裏為孝義裏，蠲租布，賜其母穀百斛",
+      "reading": "宋書及元龜用里，另載有司奏文。",
+      "note": "宋書及元龜用里，另載有司奏文。",
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "start_codepoint": 158,
+      "end_codepoint": 176,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xu-zhao-xian/volume-reading.json",
+    "scope_decision": "覆余齊人及父殖，核齊人、齊民異字，大明二年與有司奏請旌賜分記。",
+    "inspected_sections": [
+      {
+        "first_line": 75,
+        "last_line": 75,
+        "start_codepoint": 0,
+        "end_codepoint": 213
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "ic7_kvk_0hb",
+      "related_person_id": "w0c_1ec_t66",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "quote": "父殖在家病亡",
+      "start_codepoint": 27,
+      "end_codepoint": 33
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_description": "余齊人母",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "quote": "汝父臨終，恨不見汝。",
+      "start_codepoint": 115,
+      "end_codepoint": 125
+    },
+    {
+      "speaker_person_id": "ic7_kvk_0hb",
+      "received_line": 75,
+      "paragraph_id": "c-nanshi-073-yu-qi-ren-complete:p001",
+      "quote": "相見何難。",
+      "start_codepoint": 132,
+      "end_codepoint": 137
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 39,
+      "reading": "四庫作齊人，晉陵只一次。",
+      "quote": "余齊人晉陵人也",
+      "start_codepoint": 2,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 39,
+      "reading": "父名與 458 年。",
+      "quote": "宋{{YL|大明二年}}父殖在家病亡",
+      "start_codepoint": 17,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 39,
+      "reading": "與通行南史同。",
+      "quote": "蠲租布賜其母榖百斛",
+      "start_codepoint": 137,
+      "end_codepoint": 146
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 110,
+      "reading": "宋書齊民、晉陵二出。",
+      "quote": "余齊民，晉陵晉陵人也",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 110,
+      "reading": "父名及年月。",
+      "quote": "父殖，大明二年，在家病亡",
+      "start_codepoint": 21,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 110,
+      "reading": "有司奏的原文一段。",
+      "quote": "旌閭表墓，允出在茲",
+      "start_codepoint": 280,
+      "end_codepoint": 289
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 110,
+      "reading": "里名與母賜。",
+      "quote": "改其里為孝義里，蠲租布，賜其母穀百斛",
+      "start_codepoint": 291,
+      "end_codepoint": 309
+    },
+    {
+      "path": "source-evidence/nanshi073-bu-tian-yu/external/cefu0210-siku-ws765804.wikitext",
+      "revision": 765804,
+      "sha256": "a6ea31d399056c1677301f0aa1be5c9c2e69274e1ff97da271d7e2b2611f05fa",
+      "line": 22,
+      "reading": "齊民、旌表紀年。",
+      "quote": "{{YL|大明二年}}改晉陵人余齊民所居之里為孝義里",
+      "start_codepoint": 2,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/nanshi073-bu-tian-yu/external/cefu0210-siku-ws765804.wikitext",
+      "revision": 765804,
+      "sha256": "a6ea31d399056c1677301f0aa1be5c9c2e69274e1ff97da271d7e2b2611f05fa",
+      "line": 22,
+      "reading": "准奏與母賜。",
+      "quote": "蠲租布錫其母榖百斛從之",
+      "start_codepoint": 248,
+      "end_codepoint": 259
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      91
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

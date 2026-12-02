@@ -1,0 +1,264 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本華寶",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五華寶",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "title": "《晉書》卷十安帝紀",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567072"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 99,
+      "half": "右",
+      "received_line": 141,
+      "quote": "寶年八歲",
+      "reading": "嘉靖正文省寶字；父語及年七十同段。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        933,
+        222,
+        1119,
+        960
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "85717e00ed39c4c48aae14032d5a24f947f0d179171c546eaebc4e9fcf4da9e2",
+      "local_crop_filename": "pdf-99-hua-bao-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "華寶",
+      "raw_spans": [
+        {
+          "first_line": 141,
+          "last_line": 141,
+          "start_codepoint": 0,
+          "end_codepoint": 103,
+          "opening": "華寶，晉陵無錫人也。父豪",
+          "closing": "寶輒號慟彌日，不忍答也。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-hua-bao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "tkt_zhe_g8q",
+      "reading": "晉書記義熙十四年（418）冬守軍敗走；齊書此節加豪歿，無確日。七十是寶仍未婚冠的年齡，無卒事。",
+      "received_line": 141,
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "quote": "長安陷，寶年至七十不婚冠",
+      "start_codepoint": 43,
+      "end_codepoint": 55
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-hua-bao-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "華寶，晉陵無錫人也",
+      "reading": "南齊書同地。",
+      "note": "南齊書同地。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "i5k_wnf_vn6",
+      "source_quote": "父豪，晉義熙末戍長安",
+      "reading": "名豪，事屬義熙末，齊書同。",
+      "note": "名豪，事屬義熙末，齊書同。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:textual_variant1-21",
+      "kind": "textual_variant",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "寶年八歲",
+      "reading": "嘉靖、四庫省寶字，通行據齊書補；八歲指華寶。",
+      "note": "嘉靖、四庫省寶字，通行據齊書補；八歲指華寶。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-hua-bao-complete:chronology1-43",
+      "kind": "chronology",
+      "person_id": "tkt_zhe_g8q",
+      "source_quote": "長安陷，寶年至七十不婚冠",
+      "reading": "晉書記義熙十四年（418）冬守軍敗走；齊書此節加豪歿，無確日。七十是寶仍未婚冠的年齡，無卒事。",
+      "note": "晉書記義熙十四年（418）冬守軍敗走；齊書此節加豪歿，無確日。七十是寶仍未婚冠的年齡，無卒事。",
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 55,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-sun-dan/volume-reading.json",
+    "scope_decision": "覆華寶與父華豪，長安陷前後、父語、八歲與七十原義分辨。",
+    "inspected_sections": [
+      {
+        "first_line": 141,
+        "last_line": 141,
+        "start_codepoint": 0,
+        "end_codepoint": 103
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "tkt_zhe_g8q",
+      "related_person_id": "i5k_wnf_vn6",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 141,
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "quote": "父豪，晉義熙末戍長安",
+      "start_codepoint": 10,
+      "end_codepoint": 20
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "i5k_wnf_vn6",
+      "received_line": 141,
+      "paragraph_id": "c-nanshi-073-hua-bao-complete:p001",
+      "quote": "須我還當為汝上頭。",
+      "start_codepoint": 33,
+      "end_codepoint": 42
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 50,
+      "reading": "省寶字。",
+      "quote": "父豪晉義熙末戍長安年八嵗",
+      "start_codepoint": 10,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 50,
+      "reading": "長安陷及七十。",
+      "quote": "長安陷寳年至七十不婚冠",
+      "start_codepoint": 35,
+      "end_codepoint": 46
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 41,
+      "reading": "原文名寶。",
+      "quote": "父豪，義熙末，戍長安，寶年八歲",
+      "start_codepoint": 12,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 41,
+      "reading": "齊書述父歿。",
+      "quote": "長安陷虜，豪歿",
+      "start_codepoint": 47,
+      "end_codepoint": 54
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 41,
+      "reading": "七十非卒年。",
+      "quote": "寶年至七十，不婚冠",
+      "start_codepoint": 55,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 341,
+      "reading": "承義熙十四年（418）。",
+      "quote": "十四年春正月",
+      "start_codepoint": 2,
+      "end_codepoint": 8
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 347,
+      "reading": "長安重失背景，紀未記華豪。",
+      "quote": "十一月，赫連勃勃大敗王師于青泥北",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 347,
+      "reading": "守軍敗走。",
+      "quote": "雍州刺史朱齡石焚長安宮殿，奔于潼關",
+      "start_codepoint": 19,
+      "end_codepoint": 36
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

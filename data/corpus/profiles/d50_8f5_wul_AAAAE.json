@@ -1818,6 +1818,41 @@
       "chapter_id": "c-nanshi-062-gu-xie-complete",
       "source_id": "s-nanshi-062-gu-xie-complete-ws2642929",
       "work_title": "南史"
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "南史卷七十三·顧昌衍",
+      "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "以篤行知名。昌衍吳人，居喪幾致滅性。王儉言之天子曰：「昌衍既有至行，且張永之甥，宜居禮闈，以光郎署。」乃以為尚書庫部郎。",
+      "paragraph_ids": [
+        "c-nanshi-073-gu-chang-yan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-073-gu-chang-yan-complete:p001:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-073-gu-chang-yan-complete:p001:m0049": "c-nanshi-073-gu-chang-yan-complete:p001"
+      },
+      "mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0049",
+          "mention_ids": [
+            "c-nanshi-073-gu-chang-yan-complete:p001:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "chapter_id": "c-nanshi-073-gu-chang-yan-complete",
+      "source_id": "s-nanshi-073-gu-chang-yan-complete-ws1554284",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -2737,6 +2772,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-073-gu-chang-yan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-073",
+      "source_id": "s-nanshi-073-gu-chang-yan-complete-ws1554284",
+      "source": {
+        "title": "南史卷七十三·顧昌衍",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1554284",
+        "revision_id": 1554284,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十三·顧昌衍",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+        "raw_file_sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi073-gu-jiang-three/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-050-yuanhuzhi-complete",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
@@ -3053,6 +3115,41 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan073gujiangthree-maternal-uncle",
+      "subject_person_id": "t9p_4u2_v3l",
+      "object_person_id": "d50_8f5_wul_AAAAE",
+      "predicate": "maternal_uncle",
+      "qualifiers": {
+        "source_term": "張永之甥",
+        "lineage": "maternal",
+        "generation_difference": -1,
+        "mother_person_id": null,
+        "source_clause_binding": {
+          "kind": "reported_nephew_recommendation",
+          "quote": "昌衍既有至行，且張永之甥",
+          "start_codepoint": 41,
+          "end_codepoint": 53
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-gu-chang-yan-complete",
+          "source_id": "s-nanshi-073-gu-chang-yan-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+          "quote": "時又有顧昌衍、江柔之、江軻並以篤行知名。昌衍吳人，居喪幾致滅性。王儉言之天子曰：「昌衍既有至行，且張永之甥，宜居禮闈，以光郎署。」乃以為尚書庫部郎。",
+          "subject_person_mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0041",
+          "object_person_mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0049"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王儉薦語稱張永之甥。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
@@ -3062,7 +3159,8 @@
     "d50_8f5_wul_AAAAEA": "張瑰（字祖逸）",
     "d50_8f5_wul_AAAAEAA": "張率（字士簡）",
     "d50_8f5_wul_AAACBB": "張沖（字思約，張柬子，出繼張敷）",
-    "saw_ycz_u38": "張永第四子（彭城失蹤，未著名）"
+    "saw_ycz_u38": "張永第四子（彭城失蹤，未著名）",
+    "t9p_4u2_v3l": "顧昌衍（吳人，尚書庫部郎）"
   },
   "dates": [],
   "name_components": [],
@@ -3655,6 +3753,41 @@
       ],
       "status": "source_attested",
       "interpretation_note": "張永敗還所失第四子。姓名與何年生俱無，未據失字判絕對卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073gujiangthree-maternal-uncle",
+      "subject_person_id": "t9p_4u2_v3l",
+      "object_person_id": "d50_8f5_wul_AAAAE",
+      "predicate": "maternal_uncle",
+      "qualifiers": {
+        "source_term": "張永之甥",
+        "lineage": "maternal",
+        "generation_difference": -1,
+        "mother_person_id": null,
+        "source_clause_binding": {
+          "kind": "reported_nephew_recommendation",
+          "quote": "昌衍既有至行，且張永之甥",
+          "start_codepoint": 41,
+          "end_codepoint": 53
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-gu-chang-yan-complete",
+          "source_id": "s-nanshi-073-gu-chang-yan-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+          "quote": "時又有顧昌衍、江柔之、江軻並以篤行知名。昌衍吳人，居喪幾致滅性。王儉言之天子曰：「昌衍既有至行，且張永之甥，宜居禮闈，以光郎署。」乃以為尚書庫部郎。",
+          "subject_person_mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0041",
+          "object_person_mention_id": "c-nanshi-073-gu-chang-yan-complete:p001:m0049"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王儉薦語稱張永之甥。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

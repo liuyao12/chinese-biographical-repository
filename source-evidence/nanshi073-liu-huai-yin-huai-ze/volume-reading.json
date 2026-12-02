@@ -1,0 +1,221 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本劉懷胤、懷則",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五華寶附劉氏兄弟",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 99,
+      "half": "右",
+      "received_line": 145,
+      "quote": "齊建元三年，並表門閭",
+      "reading": "另起劉氏兄弟姓、名、服喪與旌表。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        777,
+        219,
+        940,
+        958
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "d2a77c6501639d55dd02d15ee1144febf093b23d21a5f3ad8565dbf1b814467e",
+      "local_crop_filename": "pdf-99-liu-huai-siblings.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉懷胤、劉懷則",
+      "raw_spans": [
+        {
+          "first_line": 145,
+          "last_line": 145,
+          "start_codepoint": 0,
+          "end_codepoint": 39,
+          "opening": "又同郡劉懷胤與弟懷則，年",
+          "closing": "。齊建元三年，並表門閭。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "fq4_uem_vwl",
+      "reading": "481 年並表。",
+      "received_line": 145,
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "quote": "齊建元三年，並表門閭",
+      "start_codepoint": 28,
+      "end_codepoint": 38
+    },
+    {
+      "person_id": "jfy_foj_w8w",
+      "reading": "481 年並表。",
+      "received_line": 145,
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "quote": "齊建元三年，並表門閭",
+      "start_codepoint": 28,
+      "end_codepoint": 38
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "fq4_uem_vwl",
+      "source_quote": "又同郡劉懷胤與弟懷則",
+      "reading": "同郡承華寶晉陵，弟稱明確。四庫懷胤次字用嵌字，通志目作懷允。",
+      "note": "同郡承華寶晉陵，弟稱明確。四庫懷胤次字用嵌字，通志目作懷允。",
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:source_review1-11",
+      "kind": "source_review",
+      "person_id": "jfy_foj_w8w",
+      "source_quote": "年十歲遭父喪，不衣絮帛，不食鹽菜",
+      "reading": "同段連二兄弟記十歲，未各署歲數，不逕推為同齡或各得確年。",
+      "note": "同段連二兄弟記十歲，未各署歲數，不逕推為同齡或各得確年。",
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:chronology1-28",
+      "kind": "chronology",
+      "person_id": "fq4_uem_vwl",
+      "source_quote": "齊建元三年，並表門閭",
+      "reading": "南史、齊書同建元三年（481），兩人皆旌。",
+      "note": "南史、齊書同建元三年（481），兩人皆旌。",
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "start_codepoint": 28,
+      "end_codepoint": 38,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xue-tian-sheng/volume-reading.json",
+    "scope_decision": "覆劉懷胤、懷則同段，姓名異形、兄弟及建元三年，保留年齡語法。",
+    "inspected_sections": [
+      {
+        "first_line": 145,
+        "last_line": 145,
+        "start_codepoint": 0,
+        "end_codepoint": 39
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "fq4_uem_vwl",
+      "related_person_id": "jfy_foj_w8w",
+      "relationship": "younger_brother",
+      "source_term": "弟",
+      "received_line": 145,
+      "paragraph_id": "c-nanshi-073-liu-huai-yin-huai-ze-complete:p001",
+      "quote": "劉懷胤與弟懷則",
+      "start_codepoint": 3,
+      "end_codepoint": 10
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 50,
+      "reading": "四庫用嵌字。",
+      "quote": "劉懷{{SKchar|2596}}與弟懷則年十嵗遭父䘮",
+      "start_codepoint": 91,
+      "end_codepoint": 118
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 50,
+      "reading": "二人同旌。",
+      "quote": "齊{{YL|建元三年}}並表門閭",
+      "start_codepoint": 126,
+      "end_codepoint": 142
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 20,
+      "reading": "通志目次作懷允。",
+      "quote": "劉懷允懷允弟懷則",
+      "start_codepoint": 174,
+      "end_codepoint": 182
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 49,
+      "reading": "兩人與父喪。",
+      "quote": "同郡劉懷胤與弟懷則，年十歲，遭父喪",
+      "start_codepoint": 3,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 49,
+      "reading": "同為481。",
+      "quote": "{{YL|建元三年|481年}}，竝表門閭",
+      "start_codepoint": 31,
+      "end_codepoint": 52
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

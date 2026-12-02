@@ -54,6 +54,8 @@ def posthumous_gift_valid(holding, paragraphs, mentions, life_events=None):
         try: from scripts.coordinated_posthumous_gift import validate
         except ImportError: from coordinated_posthumous_gift import validate
         return validate(holding, paragraphs, mentions, life_events or {})
+    if basis.get('kind') == 'named_recipient_gift_after_previous_death':
+        return named_gift_after_previous_death(holding, paragraphs, mentions, life_events or {})
     if basis.get('kind') == 'jin098_huanwei_parallel_gifts':
         try: from scripts.jin098_huan_gifts import valid as huanwei_gift_valid
         except ImportError: from jin098_huan_gifts import valid as huanwei_gift_valid
@@ -185,6 +187,73 @@ def posthumous_gift_valid(holding, paragraphs, mentions, life_events=None):
 import re
 
 
+def named_gift_after_previous_death(holding, paragraphs, mentions, events):
+    """Validate an accession notice that names the previous paragraph's deceased recipient."""
+    try:
+        basis = holding['posthumous_basis']
+        if set(basis) != {'kind', 'source_term', 'death_event_id', 'recipient_mention_id',
+                          'issuer_mention_id', 'evidence'}:
+            return False
+        evidence, = basis['evidence']
+        attestation, = holding['attestations']
+        start = holding['effective_period']['start']
+        if (holding['mode'] != 'posthumous_grant' or holding['kind'] != 'office'
+                or holding['status'] != 'source_attested' or holding['evidence'] != [evidence]
+                or start != dict(status='source_event', event_type='posthumous_grant',
+                                 date_expression=None, evidence=[evidence])):
+            return False
+        chapter_id, paragraph = paragraphs[evidence['paragraph_id']]
+        recipient = mentions[basis['recipient_mention_id']]
+        issuer = mentions[basis['issuer_mention_id']]
+        text = paragraph['text']
+        if (recipient[:2] != (chapter_id, paragraph['id']) or issuer[:2] != recipient[:2]
+                or paragraph.get('text_layer') != 'received_chapter' or evidence['quote'] != text
+                or evidence['chapter_id'] != chapter_id or evidence['person_mention_id'] != recipient[2]['id']
+                or recipient[2]['kind'] != 'person' or issuer[2]['kind'] != 'person'
+                or recipient[2]['person_id'] != holding['person_id']
+                or issuer[2]['person_id'] == recipient[2]['person_id']):
+            return False
+        prefix = issuer[2]['surface'] + '即位，'
+        clause = basis['source_term']
+        subject = '贈' + recipient[2]['surface']
+        if (issuer[2]['start'] != 0 or not text.startswith(prefix + clause + '，')
+                or not clause.startswith(subject) or recipient[2]['start'] != len(prefix)+1
+                or recipient[2]['end'] != len(prefix)+len(subject)):
+            return False
+        titles = clause[len(subject):].split('、')
+        if (titles.count(holding['title']) != 1
+                or not all(re.fullmatch(r'[^贈，。；？！「」]{2,12}(?:將軍|刺史)', title) for title in titles)):
+            return False
+        title_start = len(prefix)+clause.index(holding['title'], len(subject))
+        if any(attestation.get(key) != value for key, value in {
+            'paragraph_id': paragraph['id'], 'person_mention_id': recipient[2]['id'],
+            'surface': holding['title'], 'start': title_start,
+            'end': title_start+len(holding['title']), 'usage': 'posthumous_usage',
+        }.items()):
+            return False
+        death = events[basis['death_event_id']]
+        death_anchor = death['source_anchor']
+        death_evidence, = death['evidence']
+        previous_id = death_anchor['paragraph_id']
+        previous_chapter, previous = paragraphs[previous_id]
+        order = [pid for pid, (cid, _) in paragraphs.items() if cid == chapter_id]
+        position = order.index(paragraph['id'])
+        a,b = death_anchor['start'], death_anchor['end']
+        return (position > 0 and order[position-1] == previous_id and previous_chapter == chapter_id
+                and previous['text_layer'] == 'received_chapter'
+                and death['event_type'] == 'death' and death['status'] == 'source_attested'
+                and death['person_id'] == holding['person_id'] and death_evidence['source_id'] == evidence['source_id']
+                and death_evidence['paragraph_id'] == previous_id and death_evidence['quote'] == previous['text']
+                and death_evidence['chapter_id'] == chapter_id
+                and mentions[death_evidence['person_mention_id']][:2] == (chapter_id, previous_id)
+                and mentions[death_evidence['person_mention_id']][2]['person_id'] == holding['person_id']
+                and 0 <= a < b <= len(previous['text'])
+                and previous['text'][a:b] == death_anchor['surface'] == death['source_term']
+                and bool(re.search(r'卒|薨|死|見殺', death['source_term'])))
+    except (KeyError, ValueError, TypeError, IndexError):
+        return False
+
+
 def biography_topic_gift_valid(holding, paragraphs, mentions, life_events):
     """編者明定傳主、死亡事件與贈號句；不按最近出現的帝、妃自動換受贈人。"""
     b = holding.get('posthumous_basis', {})
@@ -204,9 +273,10 @@ def biography_topic_gift_valid(holding, paragraphs, mentions, life_events):
             or topic[2].get('person_id') != holding.get('person_id')):
         return False
     death, grant, title = b.get('death_term'), b.get('grant_term'), holding.get('title')
+    date, death_verb = event.get('date_expression'), event.get('source_term')
     if (not isinstance(death, str) or not isinstance(grant, str) or not isinstance(title, str)
-            or not event.get('source_term') or event['source_term'] not in death
-            or not event.get('date_expression') or event['date_expression'] + event['source_term'] != death):
+            or not isinstance(date, str) or not date or not isinstance(death_verb, str) or not death_verb
+            or death not in (date + death_verb, date + '，' + death_verb)):
         return False
     for e in b['evidence']:
         hit = paragraphs.get(e.get('paragraph_id'))

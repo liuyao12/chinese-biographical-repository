@@ -1,0 +1,406 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本顧昌衍、江柔之、江軻",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "title": "《冊府元龜》四庫本卷七五三",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=767488"
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "title": "《梁書》卷三十六江革",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1506951"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 94,
+      "half": "右",
+      "received_line": 97,
+      "quote": "時又有顧昌衍、江柔之、江軻",
+      "reading": "三人並舉。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        616,
+        672,
+        680,
+        964
+      ],
+      "raster_size": [
+        1200,
+        1067
+      ],
+      "raster_sha256": "0678d8d7a6fd4b968ac29878053e527a69d5e0becf75c2f9825ffda605a15462",
+      "crop_sha256": "6410ba1bdecea81e65960f5ef11c5054daac5501ff9e393a7dab120e0a331782",
+      "local_crop_filename": "pdf-94-gu-jiang-group-opening.jpg"
+    },
+    {
+      "pdf_page": 94,
+      "half": "左",
+      "received_line": 97,
+      "quote": "且張永之甥",
+      "reading": "王儉薦語、庫部郎。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        456,
+        218,
+        593,
+        967
+      ],
+      "raster_size": [
+        1200,
+        1067
+      ],
+      "raster_sha256": "0678d8d7a6fd4b968ac29878053e527a69d5e0becf75c2f9825ffda605a15462",
+      "crop_sha256": "2814153cebf15f9cd4203fc059626d32f8066cfb1095d3b65bd8ed2b7c29dda0",
+      "local_crop_filename": "pdf-94-gu-chang-yan-recommendation.jpg"
+    },
+    {
+      "pdf_page": 94,
+      "half": "左",
+      "received_line": 97,
+      "quote": "柔之字叔遠",
+      "reading": "柔之字、江軻字及宗人概。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=94",
+      "crop_box": [
+        287,
+        216,
+        500,
+        964
+      ],
+      "raster_size": [
+        1200,
+        1067
+      ],
+      "raster_sha256": "0678d8d7a6fd4b968ac29878053e527a69d5e0becf75c2f9825ffda605a15462",
+      "crop_sha256": "ccae377544e3b7f9b7b2e83a64659556d55a41fca1ed075995459f412d9748d5",
+      "local_crop_filename": "pdf-94-jiang-rou-zhi-jiang-ke.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "顧昌衍",
+      "raw_spans": [
+        {
+          "first_line": 97,
+          "last_line": 97,
+          "start_codepoint": 0,
+          "end_codepoint": 74,
+          "opening": "時又有顧昌衍、江柔之、江",
+          "closing": "署。」乃以為尚書庫部郎。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-gu-chang-yan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "江柔之",
+      "raw_spans": [
+        {
+          "first_line": 97,
+          "last_line": 97,
+          "start_codepoint": 74,
+          "end_codepoint": 99,
+          "opening": "柔之、軻並濟陽人。柔之字",
+          "closing": "遠，孝悌通亮，亦至台郎。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-rou-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "江軻",
+      "raw_spans": [
+        {
+          "first_line": 97,
+          "last_line": 97,
+          "start_codepoint": 99,
+          "end_codepoint": 130,
+          "opening": "軻字伯倫，貞嚴有行。宗人",
+          "closing": "性豪侈，唯見軻則敬挹焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-ke-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-gu-chang-yan-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "t9p_4u2_v3l",
+      "source_quote": "時又有顧昌衍、江柔之、江軻並以篤行知名",
+      "reading": "三人並舉，以個人敘事分段；共同原句留首段。",
+      "note": "三人並舉，以個人敘事分段；共同原句留首段。",
+      "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gu-chang-yan-complete:kinship1-48",
+      "kind": "kinship",
+      "person_id": "t9p_4u2_v3l",
+      "source_quote": "且張永之甥",
+      "reading": "王儉薦語明言張永之甥，張永具既有字景雲宋臣識別。",
+      "note": "王儉薦語明言張永之甥，張永具既有字景雲宋臣識別。",
+      "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+      "start_codepoint": 48,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-gu-chang-yan-complete:textual_variant1-65",
+      "kind": "textual_variant",
+      "person_id": "t9p_4u2_v3l",
+      "source_quote": "乃以為尚書庫部郎",
+      "reading": "南史及通志庫部，元龜禮部。王儉薦與授官相承，無確年。",
+      "note": "南史及通志庫部，元龜禮部。王儉薦與授官相承，無確年。",
+      "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+      "start_codepoint": 65,
+      "end_codepoint": 73,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-rou-zhi-complete:source_review1-9",
+      "kind": "source_review",
+      "person_id": "uoj_vda_i9a",
+      "source_quote": "柔之字叔遠，孝悌通亮，亦至台郎",
+      "reading": "濟陽、孝行、尚書郎相合，暫沿江革父之 ID。梁書及元龜明稱倉部郎。",
+      "note": "濟陽、孝行、尚書郎相合，暫沿江革父之 ID。梁書及元龜明稱倉部郎。",
+      "paragraph_id": "c-nanshi-073-jiang-rou-zhi-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-ke-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "t8w_ctb_jgf",
+      "source_quote": "軻字伯倫，貞嚴有行",
+      "reading": "與江柔之同見濟陽及篤行，無直系親稱。",
+      "note": "與江柔之同見濟陽及篤行，無直系親稱。",
+      "paragraph_id": "c-nanshi-073-jiang-ke-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-ke-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "ctg_ei4_ruq",
+      "source_quote": "宗人江概位至侍中",
+      "reading": "僅江軻與江概宗人明載，按既有同名齊侍中暫繫；不造近親。",
+      "note": "僅江軻與江概宗人明載，按既有同名齊侍中暫繫；不造近親。",
+      "paragraph_id": "c-nanshi-073-jiang-ke-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-wang-xu-zhi/volume-reading.json",
+    "scope_decision": "覆顧昌衍、江柔之、江軻並見同一原行，各人事分段、引文共字保留。",
+    "inspected_sections": [
+      {
+        "first_line": 97,
+        "last_line": 97,
+        "start_codepoint": 0,
+        "end_codepoint": 74
+      },
+      {
+        "first_line": 97,
+        "last_line": 97,
+        "start_codepoint": 74,
+        "end_codepoint": 99
+      },
+      {
+        "first_line": 97,
+        "last_line": 97,
+        "start_codepoint": 99,
+        "end_codepoint": 130
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "t9p_4u2_v3l",
+      "related_person_id": "d50_8f5_wul_AAAAE",
+      "relationship": "maternal_uncle",
+      "source_term": "甥",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-073-gu-chang-yan-complete:p001",
+      "quote": "張永之甥",
+      "start_codepoint": 49,
+      "end_codepoint": 53
+    },
+    {
+      "subject_person_id": "t8w_ctb_jgf",
+      "related_person_id": "ctg_ei4_ruq",
+      "relationship": "same_clan",
+      "source_term": "宗人",
+      "received_line": 97,
+      "paragraph_id": "c-nanshi-073-jiang-ke-complete:p001",
+      "quote": "宗人江概位至侍中",
+      "start_codepoint": 10,
+      "end_codepoint": 18
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 18,
+      "reading": "四庫三附。",
+      "quote": "{{SK notes|顧昌衍江柔之江軻}}",
+      "start_codepoint": 17,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 43,
+      "reading": "甥及職。",
+      "quote": "且張永之甥宜居禮闈以光郎署乃以為尚書庫部郎",
+      "start_codepoint": 144,
+      "end_codepoint": 165
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 43,
+      "reading": "柔之字及官。",
+      "quote": "柔之字叔逺孝悌通亮亦至䑓郎",
+      "start_codepoint": 172,
+      "end_codepoint": 185
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 43,
+      "reading": "軻、概宗人。",
+      "quote": "軻字伯倫貞嚴有行宗人江槩位至侍中",
+      "start_codepoint": 185,
+      "end_codepoint": 201
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 82,
+      "reading": "庫部與籍貫。",
+      "quote": "乃以為尚書庫部郎柔之軻並濟陽人",
+      "start_codepoint": 158,
+      "end_codepoint": 173
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 82,
+      "reading": "概字同通行南史。",
+      "quote": "宗人江概位至侍中",
+      "start_codepoint": 194,
+      "end_codepoint": 202
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 14,
+      "reading": "同王儉薦語。",
+      "quote": "昌衍既有至行且張永之甥",
+      "start_codepoint": 19,
+      "end_codepoint": 30
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 14,
+      "reading": "元龜作禮部，南史本卷及通志庫部。",
+      "quote": "乃以為尚書禮部郎",
+      "start_codepoint": 38,
+      "end_codepoint": 46
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 82,
+      "reading": "江柔之同名職類。",
+      "quote": "江柔之為尚書倉部郎有孝行",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "line": 30,
+      "reading": "江革籍貫。",
+      "quote": "江革，字休映，濟陽考城人也",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi060-kong-xiuyuan/external/liang036-ws1506951.wikitext",
+      "revision": 1506951,
+      "sha256": "01c76f476962d0f95e69249d861fd133188235e1fb85e18ca99b4e9577ba231a",
+      "line": 30,
+      "reading": "江柔之父職及同德。",
+      "quote": "父柔之，齊尚書倉部郎，有孝行",
+      "start_codepoint": 27,
+      "end_codepoint": 41
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      94
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

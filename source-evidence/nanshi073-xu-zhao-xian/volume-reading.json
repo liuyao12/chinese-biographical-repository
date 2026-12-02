@@ -1,0 +1,317 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本許昭先",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一許昭先",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 91,
+      "half": "右",
+      "received_line": 73,
+      "quote": "許昭先，義興人也",
+      "reading": "許昭先至雍州刺史前半。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        615,
+        219,
+        1000,
+        958
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "68ba6a6e649fe43f80f02ed767de734231b8478dec9e398e53fdd1f05b147ccb",
+      "crop_sha256": "5e3bf68eb7849923e92c71243189a7c4cf12760d34d8beb8e548120e82ae99d0",
+      "local_crop_filename": "pdf-91-xu-zhao-xian-account.jpg"
+    },
+    {
+      "pdf_page": 91,
+      "half": "左",
+      "received_line": 73,
+      "quote": "補迎主簿，昭先以叔未仕，又固辭",
+      "reading": "兩項拒就俱存。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        466,
+        220,
+        593,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "68ba6a6e649fe43f80f02ed767de734231b8478dec9e398e53fdd1f05b147ccb",
+      "crop_sha256": "3ffc85d170006220502eb2a70cd0cdf41d7140df7821ecb66187c35d39df2a60",
+      "local_crop_filename": "pdf-91-xu-zhao-xian-appointments.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "許昭先",
+      "raw_spans": [
+        {
+          "first_line": 73,
+          "last_line": 73,
+          "start_codepoint": 0,
+          "end_codepoint": 216,
+          "opening": "許昭先，義興人也。叔父肇",
+          "closing": "，昭先以叔未仕，又固辭。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xu-zhao-xian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "aen_7ry_es2",
+      "source_quote": "許昭先，義興人也",
+      "reading": "宋書同人同郡。",
+      "note": "宋書同人同郡。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "kcg_c8f_5g3",
+      "source_quote": "叔父肇之坐事繫獄，七年不判",
+      "reading": "許肇之是叔父；七年是繫獄期間，無起訖年。",
+      "note": "許肇之是叔父；七年是繫獄期間，無起訖年。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:source_review1-23",
+      "kind": "source_review",
+      "person_id": "aen_7ry_es2",
+      "source_quote": "子侄二十許人，昭先家最貧薄",
+      "reading": "不知個別人數及姓名。",
+      "note": "不知個別人數及姓名。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 36,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:source_review1-88",
+      "kind": "source_review",
+      "person_id": "bc8_80d_613",
+      "source_quote": "尚書沈演之嘉其操行，肇之事由此得釋",
+      "reading": "兩史同記先後。",
+      "note": "兩史同記先後。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 88,
+      "end_codepoint": 105,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:kinship1-106",
+      "kind": "kinship",
+      "person_id": "aen_7ry_es2",
+      "source_quote": "昭先舅夫妻並疫病死亡",
+      "reading": "舅及其妻未名，與叔父另人。",
+      "note": "舅及其妻未名，與叔父另人。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 106,
+      "end_codepoint": 116,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:kinship1-134",
+      "kind": "kinship",
+      "person_id": "aen_7ry_es2",
+      "source_quote": "舅子三人並幼，贍護皆得成長",
+      "reading": "三人未具名。父母及所舅關係各按文義。",
+      "note": "三人未具名。父母及所舅關係各按文義。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 134,
+      "end_codepoint": 147,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:source_review1-178",
+      "kind": "source_review",
+      "person_id": "dlx_8sg_2no",
+      "source_quote": "雍州刺史劉真道板為征虜參軍，昭先以親老不就",
+      "reading": "劉真道為刺史，昭先辭參軍。兩人職分不混。",
+      "note": "劉真道為刺史，昭先辭參軍。兩人職分不混。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 178,
+      "end_codepoint": 199,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xu-zhao-xian-complete:textual_variant1-200",
+      "kind": "textual_variant",
+      "person_id": "aen_7ry_es2",
+      "source_quote": "補迎主簿，昭先以叔未仕，又固辭",
+      "reading": "嘉靖、四庫、通行南史作補迎。宋書作本邑補；邑名無載，未就。",
+      "note": "嘉靖、四庫、通行南史作補迎。宋書作本邑補；邑名無載，未就。",
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "start_codepoint": 200,
+      "end_codepoint": 215,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-bu-tian-sheng/volume-reading.json",
+    "scope_decision": "覆許昭先本傳，叔父、舅家與父母三組分記，宋書所載辟命和異字並核。",
+    "inspected_sections": [
+      {
+        "first_line": 73,
+        "last_line": 73,
+        "start_codepoint": 0,
+        "end_codepoint": 216
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "aen_7ry_es2",
+      "related_person_id": "kcg_c8f_5g3",
+      "relationship": "younger_paternal_uncle",
+      "source_term": "叔父",
+      "received_line": 73,
+      "paragraph_id": "c-nanshi-073-xu-zhao-xian-complete:p001",
+      "quote": "叔父肇之坐事繫獄",
+      "start_codepoint": 9,
+      "end_codepoint": 17
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "義興、叔父肇之、繫獄年數。",
+      "quote": "許昭先義興人也叔父肇之坐事繋獄七年不判",
+      "start_codepoint": 421,
+      "end_codepoint": 440
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "所辟。",
+      "quote": "雍州刺史劉真道板為征虜參軍",
+      "start_codepoint": 586,
+      "end_codepoint": 599
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "四庫補迎。",
+      "quote": "補迎主簿昭先以叔未仕又固辭",
+      "start_codepoint": 606,
+      "end_codepoint": 619
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 103,
+      "reading": "與南史同。",
+      "quote": "叔父肇之，坐事繫獄，七年不判",
+      "start_codepoint": 9,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 103,
+      "reading": "沈演之及釋事。",
+      "quote": "尚書沈演之嘉其操行，肇之事由此得釋",
+      "start_codepoint": 88,
+      "end_codepoint": 105
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 103,
+      "reading": "舅夫婦。",
+      "quote": "昭先舅夫妻並疫病死亡",
+      "start_codepoint": 106,
+      "end_codepoint": 116
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 103,
+      "reading": "宋書言本邑，不用迎。",
+      "quote": "本邑補主簿，昭先以叔未仕，又固辭",
+      "start_codepoint": 232,
+      "end_codepoint": 248
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 105,
+      "reading": "宋書位置在許昭先後，董陽已依南史卷內 n11 另覆。",
+      "quote": "元嘉初，西陽董陽五世同財",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 107,
+      "reading": "宋書附記事，本傳無對應姚吟。",
+      "quote": "會稽姚吟事親至孝，孝建初，揚州辟文學從事，不就",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      91
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

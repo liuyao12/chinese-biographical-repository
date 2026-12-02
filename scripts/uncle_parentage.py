@@ -360,6 +360,20 @@ def explicit_maternal_uncle_valid(assertion, paragraphs):
                           and p['text'][subject['end']:obj['start']] in ('', '，', '、')
                           and (nephew_end == len(p['text'])
                                or p['text'][nephew_end] in '，。；、' or printed_sui))
+        binding = q.get('source_clause_binding', {})
+        if binding.get('kind') == 'reported_nephew_recommendation':
+            text = p['text']
+            quote = subject['surface'] + '既有至行，且' + obj['surface'] + '之甥'
+            end = obj['end'] + len('之甥')
+            if not (binding == dict(kind='reported_nephew_recommendation', quote=quote,
+                                    start_codepoint=subject['start'], end_codepoint=end)
+                    and e['quote'] == text and q.get('source_term') == obj['surface'] + '之甥'
+                    and text[subject['start']:end] == quote and text.count(quote) == 1
+                    and text[subject['end']:obj['start']] == '既有至行，且'
+                    and text[subject['start'] - 1:subject['start']] == '「'
+                    and text[end:end + 1] in ('，', '。')):
+                return False
+            continue
         coordinated_ids = q.get('coordinated_uncle_mention_ids')
         if coordinated_ids is not None:
             if (not isinstance(coordinated_ids, list) or len(coordinated_ids) < 2

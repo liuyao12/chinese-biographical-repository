@@ -1,0 +1,99 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete",
+  "assertions": [
+    {
+      "id": "a-nan073fanfaxunwifechu-spouse",
+      "subject_person_id": "au4_pfo_8b8",
+      "object_person_id": "g48_bu5_shm",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete",
+          "source_id": "s-nanshi-073-fan-fa-xun-wife-chu-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001",
+          "quote": "又吳郡范法恂妻褚氏，亦勤苦執婦業。宋升明中，孫曇瓘謀反亡命，褚謂其子僧簡曰：「孫越州先姑之姊子，與汝父親則從母兄弟，交則義重古人，逃竄脫不免，汝宜收之。」曇瓘尋伏法，褚氏令僧簡往斂葬。年七十餘，永明中卒。僧簡在都聞病馳歸，未至，褚已卒，將殯舉屍不起，尋而僧簡至焉。",
+          "subject_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0003",
+          "object_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "范法恂妻褚氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073fanfaxunwifechu-mother",
+      "subject_person_id": "0e1_8o8_cdz",
+      "object_person_id": "g48_bu5_shm",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "其子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete",
+          "source_id": "s-nanshi-073-fan-fa-xun-wife-chu-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001",
+          "quote": "又吳郡范法恂妻褚氏，亦勤苦執婦業。宋升明中，孫曇瓘謀反亡命，褚謂其子僧簡曰：「孫越州先姑之姊子，與汝父親則從母兄弟，交則義重古人，逃竄脫不免，汝宜收之。」曇瓘尋伏法，褚氏令僧簡往斂葬。年七十餘，永明中卒。僧簡在都聞病馳歸，未至，褚已卒，將殯舉屍不起，尋而僧簡至焉。",
+          "subject_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0034",
+          "object_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "褚謂其子僧簡。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan073fanfaxunwifechu-maternal-cousin",
+      "subject_person_id": "jnj_p5y_7ss",
+      "object_person_id": "au4_pfo_8b8",
+      "predicate": "maternal_cousin",
+      "qualifiers": {
+        "source_term": "從母兄弟",
+        "kinship_structure": {
+          "lineage": "maternal",
+          "generation_difference": 0,
+          "collateral": true,
+          "maternal_path": "mother_sister_son",
+          "subject_relative_age": "unknown",
+          "distance": null,
+          "common_ancestor_person_id": null
+        },
+        "source_clause_binding": {
+          "kind": "wife_reports_maternal_cousins",
+          "start": 30,
+          "end": 57
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-073",
+          "chapter_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete",
+          "source_id": "s-nanshi-073-fan-fa-xun-wife-chu-complete-ws1554284",
+          "paragraph_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001",
+          "quote": "又吳郡范法恂妻褚氏，亦勤苦執婦業。宋升明中，孫曇瓘謀反亡命，褚謂其子僧簡曰：「孫越州先姑之姊子，與汝父親則從母兄弟，交則義重古人，逃竄脫不免，汝宜收之。」曇瓘尋伏法，褚氏令僧簡往斂葬。年七十餘，永明中卒。僧簡在都聞病馳歸，未至，褚已卒，將殯舉屍不起，尋而僧簡至焉。",
+          "subject_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0039",
+          "object_person_mention_id": "c-nanshi-073-fan-fa-xun-wife-chu-complete:p001:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "褚氏稱孫越州為先姑姊子，對己子以汝父指范法恂，明兩人姨表；長幼未具。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ]
+}

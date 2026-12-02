@@ -1,0 +1,291 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本鮮于文宗、鮮于文英",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 95,
+      "half": "左",
+      "received_line": 105,
+      "quote": "時又有鮮于文宗，漁陽人",
+      "reading": "兩人並載，姊文英以下連終喪明。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=95",
+      "crop_box": [
+        373,
+        210,
+        589,
+        954
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "1ab055178a29a828bd6a65e39d3aba2bb3ba12f891ee4b034404dd207e48fc49",
+      "crop_sha256": "65d9456c741778ca4c8f62b789a3e8d7a62351782b68b7f3ddadc4a75f5bb5e8",
+      "local_crop_filename": "pdf-95-xianyu-siblings.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "鮮于文宗",
+      "raw_spans": [
+        {
+          "first_line": 105,
+          "last_line": 105,
+          "start_codepoint": 0,
+          "end_codepoint": 41,
+          "opening": "時又有鮮于文宗，漁陽人，",
+          "closing": "時，對芋嗚咽，如此終身。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xianyu-wen-zong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "鮮于文英",
+      "raw_spans": [
+        {
+          "first_line": 105,
+          "last_line": 105,
+          "start_codepoint": 41,
+          "end_codepoint": 72,
+          "opening": "姊文英適荀氏，七日而夫亡",
+          "closing": "母卒，晝夜哭泣，遂喪明。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-xianyu-wen-ying-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "z5q_z79_rc5",
+      "reading": "七歲是喪父年齡，未載父名與絕對年。",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-073-xianyu-wen-zong-complete:p001",
+      "quote": "年七歲喪父",
+      "start_codepoint": 12,
+      "end_codepoint": 17
+    },
+    {
+      "person_id": "z5q_z79_rc5",
+      "reading": "明年承父卒，不附某一絕對年。",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-073-xianyu-wen-zong-complete:p001",
+      "quote": "父以種芋時亡，至明年芋時",
+      "start_codepoint": 18,
+      "end_codepoint": 30
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-xianyu-wen-zong-complete:source_review1-3",
+      "kind": "source_review",
+      "person_id": "z5q_z79_rc5",
+      "source_quote": "鮮于文宗，漁陽人",
+      "reading": "鮮于是複姓，四庫、通志同地。",
+      "note": "鮮于是複姓，四庫、通志同地。",
+      "paragraph_id": "c-nanshi-073-xianyu-wen-zong-complete:p001",
+      "start_codepoint": 3,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xianyu-wen-zong-complete:chronology1-12",
+      "kind": "chronology",
+      "person_id": "z5q_z79_rc5",
+      "source_quote": "年七歲喪父",
+      "reading": "七歲是喪父年齡，未載父名與絕對年。",
+      "note": "七歲是喪父年齡，未載父名與絕對年。",
+      "paragraph_id": "c-nanshi-073-xianyu-wen-zong-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xianyu-wen-zong-complete:chronology1-18",
+      "kind": "chronology",
+      "person_id": "z5q_z79_rc5",
+      "source_quote": "父以種芋時亡，至明年芋時",
+      "reading": "明年承父卒，不附某一絕對年。",
+      "note": "明年承父卒，不附某一絕對年。",
+      "paragraph_id": "c-nanshi-073-xianyu-wen-zong-complete:p001",
+      "start_codepoint": 18,
+      "end_codepoint": 30,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xianyu-wen-ying-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "7pb_xxo_7yu",
+      "source_quote": "姊文英適荀氏，七日而夫亡",
+      "reading": "文宗之姊；夫荀氏名不詳。七日承適夫，不是婚年或其自身年齡。",
+      "note": "文宗之姊；夫荀氏名不詳。七日承適夫，不是婚年或其自身年齡。",
+      "paragraph_id": "c-nanshi-073-xianyu-wen-ying-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-xianyu-wen-ying-complete:source_review1-18",
+      "kind": "source_review",
+      "person_id": "7pb_xxo_7yu",
+      "source_quote": "及母卒，晝夜哭泣，遂喪明",
+      "reading": "母未具名。傳文主語承文英，無確年及卒事。",
+      "note": "母未具名。傳文主語承文英，無確年及卒事。",
+      "paragraph_id": "c-nanshi-073-xianyu-wen-ying-complete:p001",
+      "start_codepoint": 18,
+      "end_codepoint": 30,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xiao-rui-ming/volume-reading.json",
+    "scope_decision": "覆鮮于文宗及姊文英，各記事分段，父母姊弟與荀氏夫保留原稱。",
+    "inspected_sections": [
+      {
+        "first_line": 105,
+        "last_line": 105,
+        "start_codepoint": 0,
+        "end_codepoint": 41
+      },
+      {
+        "first_line": 105,
+        "last_line": 105,
+        "start_codepoint": 41,
+        "end_codepoint": 72
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "z5q_z79_rc5",
+      "related_person_id": "7pb_xxo_7yu",
+      "relationship": "older_sister",
+      "source_term": "姊",
+      "received_line": 105,
+      "paragraph_id": "c-nanshi-073-xianyu-wen-ying-complete:p001",
+      "quote": "姊文英",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 18,
+      "reading": "四庫目兩人並列附名。",
+      "quote": "{{SK notes|鮮于文宗文宗姉文英}}",
+      "start_codepoint": 48,
+      "end_codepoint": 70
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 44,
+      "reading": "地望年齡。",
+      "quote": "鮮于文宗漁陽人年七嵗䘮父",
+      "start_codepoint": 228,
+      "end_codepoint": 240
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 44,
+      "reading": "姊名、夫家姓、七日。",
+      "quote": "姉文英適荀氏七日而夫亡",
+      "start_codepoint": 259,
+      "end_codepoint": 270
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 44,
+      "reading": "母亡以後。",
+      "quote": "及母卒晝夜哭泣遂䘮明",
+      "start_codepoint": 274,
+      "end_codepoint": 284
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 20,
+      "reading": "通志目亦列兩人。",
+      "quote": "{{SK notes|鮮于文宗　文宗姊文英}}",
+      "start_codepoint": 31,
+      "end_codepoint": 54
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 82,
+      "reading": "人名、地、齡。",
+      "quote": "鮮于文宗漁陽人年七嵗喪父",
+      "start_codepoint": 438,
+      "end_codepoint": 450
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 82,
+      "reading": "文英嫁荀氏。",
+      "quote": "姊文英適荀氏七日而夫亡",
+      "start_codepoint": 469,
+      "end_codepoint": 480
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 82,
+      "reading": "下場。",
+      "quote": "及母卒晝夜哭泣遂喪明",
+      "start_codepoint": 484,
+      "end_codepoint": 494
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      95
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

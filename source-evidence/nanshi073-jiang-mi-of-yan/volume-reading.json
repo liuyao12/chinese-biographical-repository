@@ -1,0 +1,183 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "title": "《南齊書》卷五十五同名江泌",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三同名江泌",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 104,
+      "half": "左",
+      "received_line": 195,
+      "quote": "族人兗州中從事泌，黃門郎悆子也",
+      "reading": "印本兩個泌及孝泌辨稱，止以別之。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=104",
+      "crop_box": [
+        258,
+        216,
+        367,
+        953
+      ],
+      "raster_size": [
+        1200,
+        1066
+      ],
+      "raster_sha256": "60b999470d541b9d3e84a5b8fd6490889ba0be45dbea522c5209d428be8cb0da",
+      "crop_sha256": "c312fed8296f2871ad3870e34bfd3e292fe5cd297b7bd6d36b063120bd51c4c3",
+      "local_crop_filename": "pdf-104-jiang-mi-of-yan-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "江泌（江悆子）",
+      "raw_spans": [
+        {
+          "first_line": 195,
+          "last_line": 195,
+          "start_codepoint": 74,
+          "end_codepoint": 107,
+          "opening": "族人兗州中從事泌，黃門郎",
+          "closing": "世謂泌為「孝泌」以別之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-jiang-mi-of-yan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-jiang-mi-of-yan-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "bs4_lug_1qm",
+      "source_quote": "族人兗州中從事泌",
+      "reading": "族人相稱而世系未明。官稱南史作兗州中從事，齊書作兖州治中。",
+      "note": "族人相稱而世系未明。官稱南史作兗州中從事，齊書作兖州治中。",
+      "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-mi-of-yan-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "2xv_3xv_rgm",
+      "source_quote": "黃門郎悆子也",
+      "reading": "悆為同名中從事江泌的父，任黃門郎。士清的父是亮之。",
+      "note": "悆為同名中從事江泌的父，任黃門郎。士清的父是亮之。",
+      "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-jiang-mi-of-yan-complete:identity1-16",
+      "kind": "identity",
+      "person_id": "iqu_kre_msh",
+      "source_quote": "與泌同名，世謂泌為「孝泌」以別之",
+      "reading": "與泌、世謂泌兩稱均指前傳士清。孝泌與齊書孝江泌是為別同名所加。",
+      "note": "與泌、世謂泌兩稱均指前傳士清。孝泌與齊書孝江泌是為別同名所加。",
+      "paragraph_id": "c-nanshi-073-jiang-mi-of-yan-complete:p001",
+      "start_codepoint": 16,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-jiang-mi/volume-reading.json",
+    "scope_decision": "自族人兗州中從事泌起，分兩個江泌的本名短稱及孝泌辨稱，另覆江悆父子。",
+    "inspected_sections": [
+      {
+        "first_line": 195,
+        "last_line": 195,
+        "start_codepoint": 74,
+        "end_codepoint": 107
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-055-filial-complete",
+      "chapter_path": "corpus/nanqishu/055-filial-complete.json",
+      "paragraph_id": "c-nanqishu-055-filial-complete:p036",
+      "reading": "兩個江泌的姓名分境及齊書治中官稱。",
+      "quote": "泌族人兖州治中泌，黃門郎悆子也",
+      "start_codepoint": 6,
+      "end_codepoint": 21
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 143,
+      "reading": "治中及其父。",
+      "quote": "泌族人兖州治中泌，黃門郎悆子也，與泌同名",
+      "start_codepoint": 6,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
+      "revision": 1545598,
+      "sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
+      "line": 143,
+      "reading": "孝江泌，通行南史只作孝泌。",
+      "quote": "世謂泌爲「孝江泌」以別之",
+      "start_codepoint": 27,
+      "end_codepoint": 39
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 59,
+      "reading": "中從事及其父。",
+      "quote": "族人兖州中從事泌黄門郎悆子也與泌同名",
+      "start_codepoint": 271,
+      "end_codepoint": 289
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 59,
+      "reading": "四庫同孝泌。",
+      "quote": "世謂泌為孝泌以别之",
+      "start_codepoint": 289,
+      "end_codepoint": 298
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      104
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

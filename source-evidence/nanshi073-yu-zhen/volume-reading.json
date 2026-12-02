@@ -1,0 +1,260 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本庾震",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七孝友",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "title": "《冊府元龜》四庫本卷七五三孝行",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=767488"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "title": "《南齊書》卷五十四劉虯",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1762878"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 99,
+      "half": "左",
+      "received_line": 151,
+      "quote": "南陽劉虯因此為撰孝子傳",
+      "reading": "庾震至劉虯撰書。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=99",
+      "crop_box": [
+        92,
+        221,
+        228,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "6fa9fc8f28018367d47dc5877fa19bfc6a62498e6440308698a765cd949f7196",
+      "crop_sha256": "edc0931193d96d5532d19209663001a1e11c686e6263e42e23862a19f2a1e1bb",
+      "local_crop_filename": "pdf-99-yu-zhen-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "庾震",
+      "raw_spans": [
+        {
+          "first_line": 151,
+          "last_line": 151,
+          "start_codepoint": 0,
+          "end_codepoint": 48,
+          "opening": "震字彥文，新野人。喪父母",
+          "closing": "南陽劉虯因此為撰孝子傳。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yu-zhen-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yu-zhen-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "22b_8ad_w90",
+      "source_quote": "震字彥文，新野人",
+      "reading": "上段總列庾震，元龜具姓。新野與作者南陽郡望各記。",
+      "note": "上段總列庾震，元龜具姓。新野與作者南陽郡望各記。",
+      "paragraph_id": "c-nanshi-073-yu-zhen-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-zhen-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "22b_8ad_w90",
+      "source_quote": "喪父母，居貧無以葬",
+      "reading": "父母俱未具名，亦無卒年。",
+      "note": "父母俱未具名，亦無卒年。",
+      "paragraph_id": "c-nanshi-073-yu-zhen-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-zhen-complete:source_review1-19",
+      "kind": "source_review",
+      "person_id": "22b_8ad_w90",
+      "source_quote": "賃書以營事，至手掌穿然後葬事獲濟",
+      "reading": "賃書與埋葬在同筆，通志作至于掌穿。",
+      "note": "賃書與埋葬在同筆，通志作至于掌穿。",
+      "paragraph_id": "c-nanshi-073-yu-zhen-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-zhen-complete:source_review1-36",
+      "kind": "source_review",
+      "person_id": "rp9_3uw_714",
+      "source_quote": "南陽劉虯因此為撰孝子傳",
+      "reading": "書名、作者按南史、通志及元龜；不繫同名他書，原段無卷數。",
+      "note": "書名、作者按南史、通志及元龜；不繫同名他書，原段無卷數。",
+      "paragraph_id": "c-nanshi-073-yu-zhen-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 47,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-zong-yuan-qing/volume-reading.json",
+    "scope_decision": "覆庾震獨段、父母與劉虯撰孝子傳，正文及旁證各定位。",
+    "inspected_sections": [
+      {
+        "first_line": 151,
+        "last_line": 151,
+        "start_codepoint": 0,
+        "end_codepoint": 48
+      }
+    ]
+  },
+  "works_cited": [
+    {
+      "person_id": "rp9_3uw_714",
+      "title": "孝子傳",
+      "received_line": 151,
+      "paragraph_id": "c-nanshi-073-yu-zhen-complete:p001",
+      "quote": "南陽劉虯因此為撰孝子傳",
+      "start_codepoint": 36,
+      "end_codepoint": 47
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-073-zong-yuan-qing-complete",
+      "chapter_path": "corpus/nanshi/073-zong-yuan-qing-complete.json",
+      "paragraph_id": "c-nanshi-073-zong-yuan-qing-complete:p001",
+      "reading": "庾震本姓與篇中合舉可定位。",
+      "quote": "宗元卿、庾震、朱文濟",
+      "start_codepoint": 3,
+      "end_codepoint": 13
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "南史四庫字與籍。",
+      "quote": "震字彦文新野人䘮父母",
+      "start_codepoint": 218,
+      "end_codepoint": 228
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 51,
+      "reading": "撰述。",
+      "quote": "南陽劉虬因此為撰孝子傳",
+      "start_codepoint": 276,
+      "end_codepoint": 287
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "前承庾震。",
+      "quote": "震字彦文新野人喪父母",
+      "start_codepoint": 363,
+      "end_codepoint": 373
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "至于掌穿，句法有異。",
+      "quote": "賃書以營事至于掌穿",
+      "start_codepoint": 378,
+      "end_codepoint": 387
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 87,
+      "reading": "撰述同。",
+      "quote": "南陽劉虬因此為撰孝子傳",
+      "start_codepoint": 393,
+      "end_codepoint": 404
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 52,
+      "reading": "具姓名、字、籍。",
+      "quote": "庾震字彦文新野人喪父母",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi049-liu-shanming/external/cefu0753-ws767488.wikitext",
+      "revision": 767488,
+      "sha256": "7bdb6e2e30cda7d6f3a8cc27d9636087a785fc77d023cbbdc8d6861699b7a5f6",
+      "line": 52,
+      "reading": "劉虯之書。",
+      "quote": "南陽劉虬因此為撰孝子傳",
+      "start_codepoint": 33,
+      "end_codepoint": 44
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 126,
+      "reading": "南陽劉虯的字與本貫。",
+      "quote": "劉虯字靈預，南陽涅陽人也",
+      "start_codepoint": 2,
+      "end_codepoint": 14
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      99
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

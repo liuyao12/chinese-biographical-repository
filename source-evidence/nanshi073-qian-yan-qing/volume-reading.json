@@ -1,0 +1,298 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本錢延慶",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一孫棘附錢延慶",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song085-ws2069101.wikitext",
+      "title": "《宋書》卷八十五謝莊等",
+      "revision": 2069101,
+      "sha256": "69128313de5d9e3a6bec92be7457d6749458b0c862ee563e22cd8e4dcb0392ea",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2069101"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 92,
+      "half": "右",
+      "received_line": 81,
+      "quote": "又明帝泰始二年，長城吳慶恩",
+      "reading": "紀年與吳姓。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=92",
+      "crop_box": [
+        610,
+        230,
+        683,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "4d2083109800dbbae93b4f31b20a59df8b89aa75202ccafb6876d65c4d4de5ba",
+      "crop_sha256": "aab5e32a8fb30023a91dfded7e2be6e656bbe4aa160bf9c8fe40acecf0097db8",
+      "local_crop_filename": "pdf-92-qian-yan-qing-opening.jpg"
+    },
+    {
+      "pdf_page": 92,
+      "half": "左",
+      "received_line": 81,
+      "quote": "吳興太守郗顒表不加罪，許之",
+      "reading": "庾浦埭、烏程獄及太守奏。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=92",
+      "crop_box": [
+        465,
+        214,
+        592,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "4d2083109800dbbae93b4f31b20a59df8b89aa75202ccafb6876d65c4d4de5ba",
+      "crop_sha256": "476a84318a4acfb74d387120fd98a75da88f611f26cfda68b895bfd53b285766",
+      "local_crop_filename": "pdf-92-qian-yan-qing-continuation.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "錢延慶",
+      "raw_spans": [
+        {
+          "first_line": 81,
+          "last_line": 81,
+          "start_codepoint": 0,
+          "end_codepoint": 161,
+          "opening": "又明帝泰始二年，長城吳慶",
+          "closing": "太守郗顒表不加罪，許之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-qian-yan-qing-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "1m4_b0a_37o",
+      "reading": "宋明帝泰始二年（466），兩史俱記。",
+      "received_line": 81,
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "quote": "又明帝泰始二年",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-qian-yan-qing-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "1m4_b0a_37o",
+      "source_quote": "又明帝泰始二年",
+      "reading": "宋明帝泰始二年（466），兩史俱記。",
+      "note": "宋明帝泰始二年（466），兩史俱記。",
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qian-yan-qing-complete:textual_variant1-8",
+      "kind": "textual_variant",
+      "person_id": "woh_skh_a5h",
+      "source_quote": "長城吳慶恩殺同郡錢仲期",
+      "reading": "嘉靖、四庫與通行南史作吳慶恩、同郡。宋書作奚慶思、同縣。長城隸吳興，保留兩讀。",
+      "note": "嘉靖、四庫與通行南史作吳慶恩、同郡。宋書作奚慶思、同縣。長城隸吳興，保留兩讀。",
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qian-yan-qing-complete:kinship1-20",
+      "kind": "kinship",
+      "person_id": "1m4_b0a_37o",
+      "source_quote": "子延慶屬役在都，聞父死馳還",
+      "reading": "子延慶承錢仲期，兩史父子同。",
+      "note": "子延慶承錢仲期，兩史父子同。",
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 33,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qian-yan-qing-complete:textual_variant1-34",
+      "kind": "textual_variant",
+      "person_id": "woh_skh_a5h",
+      "source_quote": "於庾浦埭逢慶恩",
+      "reading": "庾同嘉靖、四庫，宋書作庚浦埭、慶思。未據以改人名。",
+      "note": "庾同嘉靖、四庫，宋書作庚浦埭、慶思。未據以改人名。",
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "start_codepoint": 34,
+      "end_codepoint": 41,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-qian-yan-qing-complete:source_review1-53",
+      "kind": "source_review",
+      "person_id": "itr_u7r_f2l",
+      "source_quote": "吳興太守郗顒表不加罪，許之",
+      "reading": "兩史同人同官；宋書卷八十五另有同名郗顒無官銜，是否同人未證。",
+      "note": "兩史同人同官；宋書卷八十五另有同名郗顒無官銜，是否同人未證。",
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "start_codepoint": 53,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-xu-yuan-wife-xu/volume-reading.json",
+    "scope_decision": "覆錢延慶及父仲期，對讀吳慶恩、奚慶思、同郡同縣與埭名歧異。",
+    "inspected_sections": [
+      {
+        "first_line": 81,
+        "last_line": 81,
+        "start_codepoint": 0,
+        "end_codepoint": 161
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "1m4_b0a_37o",
+      "related_person_id": "92l_elo_ma2",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 81,
+      "paragraph_id": "c-nanshi-073-qian-yan-qing-complete:p001",
+      "quote": "錢仲期。子延慶",
+      "start_codepoint": 16,
+      "end_codepoint": 23
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 17,
+      "reading": "四庫目末標附名。",
+      "quote": "徐元妻許錢延慶",
+      "start_codepoint": 24,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 40,
+      "reading": "吳姓與同郡。",
+      "quote": "長城呉慶恩殺同郡錢仲期子延慶",
+      "start_codepoint": 245,
+      "end_codepoint": 259
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 40,
+      "reading": "四庫庾。",
+      "quote": "於庾浦埭逢慶恩",
+      "start_codepoint": 268,
+      "end_codepoint": 275
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 40,
+      "reading": "郗顒具官。",
+      "quote": "呉興太守郗顒表不加罪許之",
+      "start_codepoint": 284,
+      "end_codepoint": 296
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 117,
+      "reading": "同事，奚姓與同縣。",
+      "quote": "太宗泰始二年，長城奚慶思殺同縣錢仲期",
+      "start_codepoint": 0,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 117,
+      "reading": "父子確。",
+      "quote": "仲期子延慶屬役在都",
+      "start_codepoint": 56,
+      "end_codepoint": 65
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 117,
+      "reading": "宋書作庚。",
+      "quote": "馳還，於庚浦埭逢慶思",
+      "start_codepoint": 70,
+      "end_codepoint": 80
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 117,
+      "reading": "同姓官職與奏事。",
+      "quote": "吳興太守郗顒表不加罪，許之",
+      "start_codepoint": 138,
+      "end_codepoint": 151
+    },
+    {
+      "path": "source-evidence/nanshi019-xie-branches/song085-ws2069101.wikitext",
+      "revision": 2069101,
+      "sha256": "69128313de5d9e3a6bec92be7457d6749458b0c862ee563e22cd8e4dcb0392ea",
+      "line": 88,
+      "reading": "同名旁見，原段無吳興太守銜。",
+      "quote": "即問郗顒，方知虛託",
+      "start_codepoint": 154,
+      "end_codepoint": 163
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      92
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

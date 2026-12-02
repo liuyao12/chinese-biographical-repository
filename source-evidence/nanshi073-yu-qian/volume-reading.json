@@ -1,0 +1,302 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》卷七十三四庫本俞僉",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一張進之附俞僉",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "title": "《晉書》卷十安帝紀",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567072"
+    },
+    {
+      "path": "source-evidence/jin063-roll/external/j100-ws2614279.wikitext",
+      "title": "《晉書》卷一百孫恩",
+      "revision": 2614279,
+      "sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614279"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 87,
+      "half": "左",
+      "received_line": 45,
+      "quote": "永嘉太守司馬逸之被害",
+      "reading": "書名司馬逸之、六喪送致都及元嘉中卒。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=87",
+      "crop_box": [
+        280,
+        207,
+        455,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "0074427fb9dce955bca2b0dece3ffd06d9805f96910aee8311157b694159abef",
+      "crop_sha256": "e7ccd84005a0f41392091b0e5b7988204ad90a7dcd648f379baf03af324c72ec",
+      "local_crop_filename": "pdf-87-yu-qian-burials.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "俞僉",
+      "raw_spans": [
+        {
+          "first_line": 45,
+          "last_line": 45,
+          "start_codepoint": 0,
+          "end_codepoint": 120,
+          "opening": "又孫恩之亂，永嘉太守司馬",
+          "closing": "乃歸鄉里。元嘉中老病卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-yu-qian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "vou_1xe_a6e",
+      "reading": "晉書安帝紀將遇害事繫隆安三年（399）十一月，收殮及葬訖日期無載。",
+      "received_line": 45,
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "quote": "又孫恩之亂",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    },
+    {
+      "person_id": "vou_1xe_a6e",
+      "reading": "宋書同記元嘉中老病卒，沒有確年和享年。",
+      "received_line": 45,
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "quote": "元嘉中老病卒",
+      "start_codepoint": 60,
+      "end_codepoint": 66
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-yu-qian-complete:textual_variant1-6",
+      "kind": "textual_variant",
+      "person_id": "s1r_mkc_hnp",
+      "source_quote": "永嘉太守司馬逸之被害",
+      "reading": "宋書同作司馬逸之；晉書安帝紀司馬逸，孫恩傳謝逸。同官同亂同遇害，保留姓及名字歧讀，謝逸 ID 作候選。",
+      "note": "宋書同作司馬逸之；晉書安帝紀司馬逸，孫恩傳謝逸。同官同亂同遇害，保留姓及名字歧讀，謝逸 ID 作候選。",
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qian-complete:kinship1-17",
+      "kind": "kinship",
+      "person_id": "s1r_mkc_hnp",
+      "source_quote": "妻子並死",
+      "reading": "妻子未具名。",
+      "note": "妻子未具名。",
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qian-complete:source_review1-32",
+      "kind": "source_review",
+      "person_id": "vou_1xe_a6e",
+      "source_quote": "郡吏俞僉以家財冒難棺斂逸之等六喪送致都",
+      "reading": "俞僉為郡吏。六喪名數只有太守辨名；四庫送至都，宋書送致還都。",
+      "note": "俞僉為郡吏。六喪名數只有太守辨名；四庫送至都，宋書送致還都。",
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 51,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qian-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "vou_1xe_a6e",
+      "source_quote": "又孫恩之亂",
+      "reading": "晉書安帝紀將遇害事繫隆安三年（399）十一月，收殮及葬訖日期無載。",
+      "note": "晉書安帝紀將遇害事繫隆安三年（399）十一月，收殮及葬訖日期無載。",
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-yu-qian-complete:chronology1-60",
+      "kind": "chronology",
+      "person_id": "vou_1xe_a6e",
+      "source_quote": "元嘉中老病卒",
+      "reading": "宋書同記元嘉中老病卒，沒有確年和享年。",
+      "note": "宋書同記元嘉中老病卒，沒有確年和享年。",
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "start_codepoint": 60,
+      "end_codepoint": 66,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-zhang-jin-zhi/volume-reading.json",
+    "scope_decision": "覆俞僉殯葬本事，與宋書、晉書對讀太守三種姓名及兩段紀年。",
+    "inspected_sections": [
+      {
+        "first_line": 45,
+        "last_line": 45,
+        "start_codepoint": 0,
+        "end_codepoint": 120
+      }
+    ]
+  },
+  "identity_candidates": [
+    {
+      "person_id": "s1r_mkc_hnp",
+      "candidate_person_id": "0y7_bbf_qdj",
+      "status": "unresolved",
+      "reading": "同事件異姓，太守身份候選待證。",
+      "received_line": 45,
+      "paragraph_id": "c-nanshi-073-yu-qian-complete:p001",
+      "quote": "永嘉太守司馬逸之被害",
+      "start_codepoint": 6,
+      "end_codepoint": 16
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 13,
+      "reading": "同見張進之目下。",
+      "quote": "{{SK notes|俞僉張楚}}",
+      "start_codepoint": 40,
+      "end_codepoint": 57
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 31,
+      "reading": "太守姓名及家屬。",
+      "quote": "永嘉太守司馬逸之被害妻子並死",
+      "start_codepoint": 145,
+      "end_codepoint": 159
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 31,
+      "reading": "南史四庫送至都，通行送致都。",
+      "quote": "逸之等六䘮送至都",
+      "start_codepoint": 178,
+      "end_codepoint": 186
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 68,
+      "reading": "同名同官及家屬。",
+      "quote": "永嘉太守司馬逸之被害，妻子並死",
+      "start_codepoint": 5,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 68,
+      "reading": "送致還都的異文。",
+      "quote": "送致還都",
+      "start_codepoint": 47,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 68,
+      "reading": "俞僉卒時概記。",
+      "quote": "元嘉中，老病卒",
+      "start_codepoint": 59,
+      "end_codepoint": 66
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 47,
+      "reading": "399。",
+      "quote": "隆安三年",
+      "start_codepoint": 3,
+      "end_codepoint": 7
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 62,
+      "reading": "紀日適用該紀事。",
+      "quote": "十一月甲寅，妖賊孫恩陷會稽",
+      "start_codepoint": 2,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi020-langye-king-reading/jin010-ws2567072.wikitext",
+      "revision": 2567072,
+      "sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
+      "line": 62,
+      "reading": "紀作司馬逸。",
+      "quote": "永嘉太守司馬逸皆遇害",
+      "start_codepoint": 94,
+      "end_codepoint": 104
+    },
+    {
+      "path": "source-evidence/jin063-roll/external/j100-ws2614279.wikitext",
+      "revision": 2614279,
+      "sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
+      "line": 133,
+      "reading": "孫恩傳作謝逸。",
+      "quote": "永嘉太守謝逸",
+      "start_codepoint": 120,
+      "end_codepoint": 126
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      87
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

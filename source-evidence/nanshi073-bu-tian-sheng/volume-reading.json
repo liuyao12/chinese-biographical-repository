@@ -1,0 +1,308 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "title": "《南史》四庫本卷七十三卜天生",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754423"
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "title": "《宋書》卷九十一卜天生",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2199260"
+    },
+    {
+      "path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/song087-ws2069105.wikitext",
+      "title": "《宋書》卷八十七殷琰",
+      "revision": 2069105,
+      "sha256": "fadcba231c698835dbb4534f8b19d7f86feaa1b1210487af45e44edc9ee65704",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2069105"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 90,
+      "half": "左",
+      "received_line": 71,
+      "quote": "天與弟天生",
+      "reading": "明列卜天與弟及早年敘事。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=90",
+      "crop_box": [
+        43,
+        214,
+        215,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "70a3c76bf27d394fec67e90f3123396e065d25221dd42058780aa51eddc557a9",
+      "crop_sha256": "516dc710585e6a534b0aad778e59908bedc772e7ffeb28bcb09eda7a9f3622d7",
+      "local_crop_filename": "pdf-90-bu-tian-sheng-opening.jpg"
+    },
+    {
+      "pdf_page": 91,
+      "half": "右",
+      "received_line": 71,
+      "quote": "大明末，為弋陽太守",
+      "reading": "見任與被斬，下接許昭先。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=91",
+      "crop_box": [
+        997,
+        222,
+        1162,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "68ba6a6e649fe43f80f02ed767de734231b8478dec9e398e53fdd1f05b147ccb",
+      "crop_sha256": "d90458f4f5ee792be186c294a27e3f028ec9168c5e2e26cf649179970e1b5f04",
+      "local_crop_filename": "pdf-91-bu-tian-sheng-continuation.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "卜天生",
+      "raw_spans": [
+        {
+          "first_line": 71,
+          "last_line": 71,
+          "start_codepoint": 0,
+          "end_codepoint": 130,
+          "opening": "天與弟天生，少為隊將，十",
+          "closing": "泰始初，與殷琰同逆被斬。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-073-bu-tian-sheng-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "mu7_gy3_twc",
+      "reading": "大明末任弋陽，起訖年月付闕。",
+      "received_line": 71,
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "quote": "大明末，為弋陽太守",
+      "start_codepoint": 106,
+      "end_codepoint": 115
+    },
+    {
+      "person_id": "mu7_gy3_twc",
+      "reading": "南史與宋書孝義傳均為泰始初；宋書 n100 及殷琰本傳明言宿僧護。",
+      "received_line": 71,
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "quote": "明帝泰始初，與殷琰同逆被斬",
+      "start_codepoint": 116,
+      "end_codepoint": 129
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-073-bu-tian-sheng-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "mu7_gy3_twc",
+      "source_quote": "天與弟天生",
+      "reading": "卜天與弟，先見隊將。",
+      "note": "卜天與弟，先見隊將。",
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-tian-sheng-complete:source_review1-6",
+      "kind": "source_review",
+      "person_id": "mu7_gy3_twc",
+      "source_quote": "少為隊將，十人同火",
+      "reading": "宋書同錄十人同火。",
+      "note": "宋書同錄十人同火。",
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "start_codepoint": 6,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-tian-sheng-complete:source_review1-94",
+      "kind": "source_review",
+      "person_id": "mu7_gy3_twc",
+      "source_quote": "以兄死節，為孝武所留心",
+      "reading": "兄指天與。宋書續記西陽王參軍、龍驤將軍及從沈慶之攻廣陵。",
+      "note": "兄指天與。宋書續記西陽王參軍、龍驤將軍及從沈慶之攻廣陵。",
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "start_codepoint": 94,
+      "end_codepoint": 105,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-tian-sheng-complete:chronology1-106",
+      "kind": "chronology",
+      "person_id": "mu7_gy3_twc",
+      "source_quote": "大明末，為弋陽太守",
+      "reading": "大明末任弋陽，起訖年月付闕。",
+      "note": "大明末任弋陽，起訖年月付闕。",
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "start_codepoint": 106,
+      "end_codepoint": 115,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-073-bu-tian-sheng-complete:chronology1-116",
+      "kind": "chronology",
+      "person_id": "mu7_gy3_twc",
+      "source_quote": "明帝泰始初，與殷琰同逆被斬",
+      "reading": "南史與宋書孝義傳均為泰始初；宋書 n100 及殷琰本傳明言宿僧護。",
+      "note": "南史與宋書孝義傳均為泰始初；宋書 n100 及殷琰本傳明言宿僧護。",
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "start_codepoint": 116,
+      "end_codepoint": 129,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1554284,
+    "raw_path": "source-evidence/nanqi055-roll/external/nan073-ws1554284.wikitext",
+    "sha256": "f7f8b1f1733baccf30adf049b27645312e3bd8ae0c91f772b76ad5089122ef47",
+    "previous_review": "source-evidence/nanshi073-bu-sons/volume-reading.json",
+    "scope_decision": "覆卜天生全段，兄弟分明，廣陵及弋陽兩事見宋書，泰始初述卒。",
+    "inspected_sections": [
+      {
+        "first_line": 71,
+        "last_line": 71,
+        "start_codepoint": 0,
+        "end_codepoint": 130
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "mu7_gy3_twc",
+      "related_person_id": "0zd_on5_0vf",
+      "relationship": "older_brother",
+      "source_term": "弟",
+      "received_line": 71,
+      "paragraph_id": "c-nanshi-073-bu-tian-sheng-complete:p001",
+      "quote": "天與弟天生",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 16,
+      "reading": "四庫目列附傳。",
+      "quote": "天與弟天生",
+      "start_codepoint": 49,
+      "end_codepoint": 54
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "兄弟與初職。",
+      "quote": "天與弟天生少為隊將",
+      "start_codepoint": 312,
+      "end_codepoint": 321
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/nanshi073-siku-ws754423.wikitext",
+      "revision": 754423,
+      "sha256": "e97527842231621cff29c80f1536752a96f1f2e943efd1d3fcccc26782756197",
+      "line": 38,
+      "reading": "南史卒年記大界。",
+      "quote": "大明末為弋陽太守明帝泰始初與殷琰同逆被斬",
+      "start_codepoint": 401,
+      "end_codepoint": 421
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 100,
+      "reading": "兄弟與初職同。",
+      "quote": "天與弟天生，少為隊將",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 100,
+      "reading": "宋書獨有仕歷。",
+      "quote": "稍至西陽王子尚撫軍參軍，加龍驤將軍",
+      "start_codepoint": 140,
+      "end_codepoint": 157
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 100,
+      "reading": "沈慶之麾下。",
+      "quote": "隸沈慶之攻廣陵城",
+      "start_codepoint": 158,
+      "end_codepoint": 166
+    },
+    {
+      "path": "source-evidence/nanshi073-gong-ying/external/songshu091-ws2199260.wikitext",
+      "revision": 2199260,
+      "sha256": "a8328805925a7e52af7b25c277f77a5adfb22d5cf2cb718b525de23b162aa507",
+      "line": 100,
+      "reading": "宋書明斬者。",
+      "quote": "太宗泰始初，與殷琰同逆，邊城令宿僧護起義討斬之",
+      "start_codepoint": 267,
+      "end_codepoint": 290
+    },
+    {
+      "path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/song087-ws2069105.wikitext",
+      "revision": 2069105,
+      "sha256": "fadcba231c698835dbb4534f8b19d7f86feaa1b1210487af45e44edc9ee65704",
+      "line": 38,
+      "reading": "同郡與殷琰本事。",
+      "quote": "弋陽太守卜天生據郡同逆",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanshi039-yin-xiaozu-yin-yan/external/song087-ws2069105.wikitext",
+      "revision": 2069105,
+      "sha256": "fadcba231c698835dbb4534f8b19d7f86feaa1b1210487af45e44edc9ee65704",
+      "line": 38,
+      "reading": "旁傳重見。",
+      "quote": "邊城令宿僧護起義斬天生",
+      "start_codepoint": 22,
+      "end_codepoint": 33
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      90,
+      91
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}
