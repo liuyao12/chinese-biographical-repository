@@ -1786,6 +1786,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-074-xun-jiang-complete-1-11",
+      "title": "太保",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "yoo_ox0_545_FAAA",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-xun-jiang-complete-1-11:a",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+          "start": 11,
+          "end": 13,
+          "surface": "太保",
+          "person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xun-jiang-complete",
+          "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+          "quote": "荀匠字文師，潁陰人，晉太保勖九世孫也。祖瓊，年十五復父仇于成都巿，以孝聞。宋元嘉末度淮，逢武陵王舉義，為元凶追兵所殺，贈員外散騎侍郎。父法超，仕齊為安復令，卒官。匠號慟氣絕，身體皆冷，至夜乃蘇。既而奔喪，每宿江渚，商侶不忍聞其哭聲。",
+          "person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -3305,6 +3353,41 @@
       "chapter_id": "c-jinshu-060-xiexi",
       "source_id": "s-jinshu-060-xiexi-ws2413335",
       "work_title": "晉書"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·荀匠",
+      "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "荀匠字文師，潁陰人，晉太保勖九世孫也。祖瓊，年十五復父仇于成都巿，以孝聞。宋元嘉末度淮，逢武陵王舉義，為元凶追兵所殺，贈員外散騎侍郎。父法超，仕齊為安復令，卒官。匠號慟氣絕，身體皆冷，至夜乃蘇。既而奔喪，每宿江渚，商侶不忍聞其哭",
+      "paragraph_ids": [
+        "c-nanshi-074-xun-jiang-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-xun-jiang-complete:p001:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-xun-jiang-complete:p001:m0013": "c-nanshi-074-xun-jiang-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-074-xun-jiang-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+      "work_title": "南史"
     },
     {
       "number": 82,
@@ -15876,6 +15959,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·荀匠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·荀匠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-xun-jiang/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-sanguozhi-010-xunyu-xunyou-jiaxu",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-010",
@@ -19764,9 +19874,36 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan074xunjiang-勖",
+      "subject_person_id": "xmk_7tl_tza",
+      "object_person_id": "yoo_ox0_545_FAAA",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "九世孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xun-jiang-complete",
+          "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+          "quote": "荀匠字文師，潁陰人，晉太保勖九世孫也。祖瓊，年十五復父仇于成都巿，以孝聞。宋元嘉末度淮，逢武陵王舉義，為元凶追兵所殺，贈員外散騎侍郎。父法超，仕齊為安復令，卒官。匠號慟氣絕，身體皆冷，至夜乃蘇。既而奔喪，每宿江渚，商侶不忍聞其哭聲。",
+          "subject_person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據本傳稱謂，不添中介姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "xmk_7tl_tza": "荀匠〔文師，潁陰〕",
     "yoo_ox0_545_F": "荀爽",
     "yoo_ox0_545_FA": "荀棐",
     "yoo_ox0_545_FAA": "荀肸",
@@ -20147,6 +20284,20 @@
       "human_reviewed": false,
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "source_id": "s-jinshu-039-wangxun-feng"
+    },
+    {
+      "id": "c-nanshi-074-xun-jiang-complete:kinship1-10",
+      "kind": "kinship",
+      "person_id": "yoo_ox0_545_FAAA",
+      "source_quote": "晉太保勖九世孫也",
+      "reading": "荀勖依太保與世稱辨。九世依原文，中介世名未具。",
+      "note": "荀勖依太保與世稱辨。九世依原文，中介世名未具。",
+      "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 18,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368"
     }
   ],
   "person_references": [
@@ -20334,6 +20485,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan074xunjiang-勖",
+      "subject_person_id": "xmk_7tl_tza",
+      "object_person_id": "yoo_ox0_545_FAAA",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "九世孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xun-jiang-complete",
+          "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p001",
+          "quote": "荀匠字文師，潁陰人，晉太保勖九世孫也。祖瓊，年十五復父仇于成都巿，以孝聞。宋元嘉末度淮，逢武陵王舉義，為元凶追兵所殺，贈員外散騎侍郎。父法超，仕齊為安復令，卒官。匠號慟氣絕，身體皆冷，至夜乃蘇。既而奔喪，每宿江渚，商侶不忍聞其哭聲。",
+          "subject_person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-xun-jiang-complete:p001:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據本傳稱謂，不添中介姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "assembled_identity": {

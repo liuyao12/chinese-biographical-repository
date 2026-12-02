@@ -45,6 +45,51 @@
       "chapter_id": "c-jinshu-072-guopu",
       "source_id": "s-jinshu-072-guopu-ws2595548",
       "work_title": "晉書"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·劉凝之",
+      "paragraph_id": "c-nanshi-075-liu-ning-zhi-complete:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "凝之慕老萊、嚴子陵為人，推家財與弟及兄子，立屋於野外，非其力不食。州裏重其行，辟召一無所就。",
+      "paragraph_ids": [
+        "c-nanshi-075-liu-ning-zhi-complete:p002",
+        "c-nanshi-075-liu-ning-zhi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-liu-ning-zhi-complete:p002:m0003",
+        "c-nanshi-075-liu-ning-zhi-complete:p004:m0047"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-liu-ning-zhi-complete:p002:m0003": "c-nanshi-075-liu-ning-zhi-complete:p002",
+        "c-nanshi-075-liu-ning-zhi-complete:p004:m0047": "c-nanshi-075-liu-ning-zhi-complete:p004"
+      },
+      "mention_id": "c-nanshi-075-liu-ning-zhi-complete:p002:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-liu-ning-zhi-complete:p002:m0003",
+          "mention_ids": [
+            "c-nanshi-075-liu-ning-zhi-complete:p002:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-075-liu-ning-zhi-complete:p004:m0047",
+          "mention_ids": [
+            "c-nanshi-075-liu-ning-zhi-complete:p004:m0047"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-liu-ning-zhi-complete",
+      "source_id": "s-nanshi-075-liu-ning-zhi-complete-ws11123045",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -72,6 +117,33 @@
         "raw_file_sha256": "4fa157e9f49821ae870d4ba23cf9f1254be040fd709d9407ae6f515187a6fc44",
         "collation_witnesses": [
           "source-evidence/jin072-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-075-liu-ning-zhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-liu-ning-zhi-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·劉凝之",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·劉凝之",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-liu-ning-zhi/volume-reading.json"
         ]
       }
     }

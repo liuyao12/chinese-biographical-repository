@@ -60,6 +60,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-076-ma-shu-complete-4-45",
+      "title": "南徐州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "5ye_fwj_neh_A",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-ma-shu-complete-4-45:a",
+          "paragraph_id": "c-nanshi-076-ma-shu-complete:p004",
+          "start": 45,
+          "end": 50,
+          "surface": "南徐州刺史",
+          "person_mention_id": "c-nanshi-076-ma-shu-complete:p004:m0041",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ma-shu-complete",
+          "source_id": "s-nanshi-076-ma-shu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ma-shu-complete:p004",
+          "quote": "陳天嘉元年，文帝徵為度支尚書，辭不應命。時樞親故並居京口，每秋冬之際，時往遊焉。及鄱陽王為南徐州刺史，欽其高尚，鄙不能致，乃卑辭厚意，令使者邀之，樞固辭以疾。門人勸請，不得已乃行。王別築室以處之，樞惡其崇麗，乃于竹林間自營茅茨而居。每以王公饋餉，辭不獲已者，率十分受一。",
+          "person_mention_id": "c-nanshi-076-ma-shu-complete:p004:m0041"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -469,6 +517,41 @@
       "chapter_id": "c-nanshi-072-xu-bo-yang-complete",
       "source_id": "s-nanshi-072-xu-bo-yang-complete-ws1749825",
       "work_title": "南史"
+    },
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·馬樞",
+      "paragraph_id": "c-nanshi-076-ma-shu-complete:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "文帝徵為度支尚書，辭不應命。時樞親故並居京口，每秋冬之際，時往遊焉。及鄱陽王為南徐州刺史，欽其高尚，鄙不能致，乃卑辭厚意，令使者邀之，樞固辭以疾。門人勸請，不得已乃行。王別築室以處之，樞惡其崇麗，乃于竹林間自營茅茨而居。每以王公饋餉，辭不獲已者，率十分受一。",
+      "paragraph_ids": [
+        "c-nanshi-076-ma-shu-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-ma-shu-complete:p004:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-ma-shu-complete:p004:m0041": "c-nanshi-076-ma-shu-complete:p004"
+      },
+      "mention_id": "c-nanshi-076-ma-shu-complete:p004:m0041",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-ma-shu-complete:p004:m0041",
+          "mention_ids": [
+            "c-nanshi-076-ma-shu-complete:p004:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-ma-shu-complete",
+      "source_id": "s-nanshi-076-ma-shu-complete-ws1532396",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -805,6 +888,33 @@
           "source-evidence/nanshi072-xu-bo-yang/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-076-ma-shu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-ma-shu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·馬樞",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·馬樞",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-ma-shu/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -999,6 +1109,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-072-xu-bo-yang-complete",
       "source_id": "s-nanshi-072-xu-bo-yang-complete-ws1749825"
+    },
+    {
+      "id": "c-nanshi-076-ma-shu-complete:textual_variant4-67",
+      "kind": "textual_variant",
+      "person_id": "5ye_fwj_neh_A",
+      "source_quote": "令使者邀之",
+      "reading": "鄱陽王為陳伯山。通行據陳書補者，嘉靖與四庫只令使邀之。",
+      "note": "鄱陽王為陳伯山。通行據陳書補者，嘉靖與四庫只令使邀之。",
+      "paragraph_id": "c-nanshi-076-ma-shu-complete:p004",
+      "start_codepoint": 67,
+      "end_codepoint": 72,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-ma-shu-complete",
+      "source_id": "s-nanshi-076-ma-shu-complete-ws1532396"
     }
   ],
   "person_references": [

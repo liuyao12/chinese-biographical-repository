@@ -606,6 +606,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-075-gu-huan-complete-14-13",
+      "title": "司徒",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "ez7_i28_72u",
+      "attestations": [
+        {
+          "id": "th-nanshi-075-gu-huan-complete-14-13:a",
+          "paragraph_id": "c-nanshi-075-gu-huan-complete:p014",
+          "start": 13,
+          "end": 15,
+          "surface": "司徒",
+          "person_mention_id": "c-nanshi-075-gu-huan-complete:p014:m0015",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-gu-huan-complete",
+          "source_id": "s-nanshi-075-gu-huan-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-gu-huan-complete:p014",
+          "quote": "歡雖同二法，而意黨道教。宋司徒袁粲托為道人通公駁之。其略曰：",
+          "person_mention_id": "c-nanshi-075-gu-huan-complete:p014:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -3579,6 +3627,85 @@
       "book_id": "b-nanshi-073",
       "chapter_id": "c-nanshi-073-bu-bo-xing-complete",
       "source_id": "s-nanshi-073-bu-bo-xing-complete-ws1554284",
+      "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·陶季直",
+      "paragraph_id": "c-nanshi-074-tao-ji-zhi-complete:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "時劉彥節、袁粲以齊高帝權盛，將圖之。彥節素重季直，欲與謀。季直以袁、劉儒者，必致顛殞，固辭不赴。俄而彥節等敗。",
+      "paragraph_ids": [
+        "c-nanshi-074-tao-ji-zhi-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-tao-ji-zhi-complete:p004:m0005",
+        "c-nanshi-074-tao-ji-zhi-complete:p004:m0032"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-tao-ji-zhi-complete:p004:m0005": "c-nanshi-074-tao-ji-zhi-complete:p004",
+        "c-nanshi-074-tao-ji-zhi-complete:p004:m0032": "c-nanshi-074-tao-ji-zhi-complete:p004"
+      },
+      "mention_id": "c-nanshi-074-tao-ji-zhi-complete:p004:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-tao-ji-zhi-complete:p004:m0005",
+          "mention_ids": [
+            "c-nanshi-074-tao-ji-zhi-complete:p004:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-074-tao-ji-zhi-complete:p004:m0032",
+          "mention_ids": [
+            "c-nanshi-074-tao-ji-zhi-complete:p004:m0032"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-tao-ji-zhi-complete",
+      "source_id": "s-nanshi-074-tao-ji-zhi-complete-ws1532368",
+      "work_title": "南史"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·顧歡",
+      "paragraph_id": "c-nanshi-075-gu-huan-complete:p014",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "歡雖同二法，而意黨道教。宋司徒袁粲托為道人通公駁之。其略曰：",
+      "paragraph_ids": [
+        "c-nanshi-075-gu-huan-complete:p014"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-gu-huan-complete:p014:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-gu-huan-complete:p014:m0015": "c-nanshi-075-gu-huan-complete:p014"
+      },
+      "mention_id": "c-nanshi-075-gu-huan-complete:p014:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-gu-huan-complete:p014:m0015",
+          "mention_ids": [
+            "c-nanshi-075-gu-huan-complete:p014:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-gu-huan-complete",
+      "source_id": "s-nanshi-075-gu-huan-complete-ws11123045",
       "work_title": "南史"
     }
   ],
@@ -8410,6 +8537,60 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-074-tao-ji-zhi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-tao-ji-zhi-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·陶季直",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·陶季直",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-tao-ji-zhi/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-075-gu-huan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-gu-huan-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·顧歡",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·顧歡",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "wikisource_unindented_quote",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-gu-huan/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-songshu-052-yuanbao",
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
@@ -8995,6 +9176,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-060-fu-zhao-complete",
       "source_id": "s-nanshi-060-fu-zhao-complete-ws1495505"
+    },
+    {
+      "id": "c-nanshi-075-gu-huan-complete:identity14-12",
+      "kind": "identity",
+      "person_id": "ez7_i28_72u",
+      "source_quote": "宋司徒袁粲托為道人通公駁之",
+      "reading": "作者為袁粲；通公是其托名。駁文另有南齊書較長本。",
+      "note": "作者為袁粲；通公是其托名。駁文另有南齊書較長本。",
+      "paragraph_id": "c-nanshi-075-gu-huan-complete:p014",
+      "start_codepoint": 12,
+      "end_codepoint": 25,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-gu-huan-complete",
+      "source_id": "s-nanshi-075-gu-huan-complete-ws11123045"
+    },
+    {
+      "id": "c-nanshi-075-gu-huan-complete:textual_variant16-22",
+      "kind": "textual_variant",
+      "person_id": "ez7_i28_72u",
+      "source_quote": "孔、老教俗為本",
+      "reading": "南齊書作治世。通行校記認為教俗由避唐諱改。",
+      "note": "南齊書作治世。通行校記認為教俗由避唐諱改。",
+      "paragraph_id": "c-nanshi-075-gu-huan-complete:p016",
+      "start_codepoint": 22,
+      "end_codepoint": 29,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-gu-huan-complete",
+      "source_id": "s-nanshi-075-gu-huan-complete-ws11123045"
     }
   ],
   "person_references": [

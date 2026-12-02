@@ -3422,6 +3422,41 @@
       "work_title": "晉書"
     },
     {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·謝藺",
+      "paragraph_id": "c-nanshi-074-xie-lin-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "謝藺字希如，陳郡陽夏人，晉太傅安之八世孫也。父經，北中郎諮議參軍。藺五歲時，父未食，乳媼欲令先飯，藺終不進。舅阮孝緒聞之，歎曰：「此兒在家則曾子之流，事君則藺生之匹。」因名曰藺。稍授以經史，過目便能諷誦，孝緒每曰：「吾家陽元也。」及",
+      "paragraph_ids": [
+        "c-nanshi-074-xie-lin-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-xie-lin-complete:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-xie-lin-complete:p001:m0015": "c-nanshi-074-xie-lin-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-xie-lin-complete:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-xie-lin-complete:p001:m0015",
+          "mention_ids": [
+            "c-nanshi-074-xie-lin-complete:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-xie-lin-complete",
+      "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+      "work_title": "南史"
+    },
+    {
       "number": 75,
       "category": "",
       "title": "晉書卷七十五·韓伯",
@@ -12871,6 +12906,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-074-xie-lin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·謝藺",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·謝藺",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-xie-lin/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-shishuoxinyu-002-jin076-wangbiaozhi",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-002",
@@ -20060,6 +20122,33 @@
       "model": null
     },
     {
+      "id": "a-nan074xielin-ancestor",
+      "subject_person_id": "r31_t6e_80u",
+      "object_person_id": "aa6_83c_juy_B",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "八世孫",
+        "generation_distance": 8
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xie-lin-complete",
+          "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xie-lin-complete:p001",
+          "quote": "謝藺字希如，陳郡陽夏人，晉太傅安之八世孫也。父經，北中郎諮議參軍。藺五歲時，父未食，乳媼欲令先飯，藺終不進。舅阮孝緒聞之，歎曰：「此兒在家則曾子之流，事君則藺生之匹。」因名曰藺。稍授以經史，過目便能諷誦，孝緒每曰：「吾家陽元也。」及丁父憂，晝夜號慟，毀瘠骨立。母阮氏常自守視譬抑之。服闋，吏部尚書蕭子顯嘉其至行，擢為王府法曹行參軍。累遷外兵、記室參軍。",
+          "subject_person_mention_id": "c-nanshi-074-xie-lin-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-xie-lin-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "關係依謝藺本傳原段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
       "id": "a-song052-xiejingren-an-ju",
       "subject_person_id": "aa6_83c_juy_A",
       "object_person_id": "aa6_83c_juy_B",
@@ -20117,7 +20206,8 @@
     "aa6_83c_juy_CE": "謝道韞",
     "aa6_83c_juy_D": "謝萬",
     "aa6_83c_juy_E": "謝石",
-    "ph1_0cf_nxw": "謝澹"
+    "ph1_0cf_nxw": "謝澹",
+    "r31_t6e_80u": "謝藺〔字希如，陳郡陽夏〕"
   },
   "dates": [],
   "name_components": [
@@ -20199,6 +20289,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-065-chen-shuling-complete",
       "source_id": "s-nanshi-065-chen-shuling-complete-ws2359936"
+    },
+    {
+      "id": "c-nanshi-074-xie-lin-complete:kinship1-12",
+      "kind": "kinship",
+      "person_id": "aa6_83c_juy_B",
+      "source_quote": "晉太傅安之八世孫也",
+      "reading": "安為謝安。八世孫為原文祖系陳述，未具中間諸代。",
+      "note": "安為謝安。八世孫為原文祖系陳述，未具中間諸代。",
+      "paragraph_id": "c-nanshi-074-xie-lin-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 21,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-xie-lin-complete",
+      "source_id": "s-nanshi-074-xie-lin-complete-ws1532368"
     }
   ],
   "person_references": [
@@ -21775,6 +21879,33 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan074xielin-ancestor",
+      "subject_person_id": "r31_t6e_80u",
+      "object_person_id": "aa6_83c_juy_B",
+      "predicate": "ancestor",
+      "qualifiers": {
+        "source_term": "八世孫",
+        "generation_distance": 8
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xie-lin-complete",
+          "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xie-lin-complete:p001",
+          "quote": "謝藺字希如，陳郡陽夏人，晉太傅安之八世孫也。父經，北中郎諮議參軍。藺五歲時，父未食，乳媼欲令先飯，藺終不進。舅阮孝緒聞之，歎曰：「此兒在家則曾子之流，事君則藺生之匹。」因名曰藺。稍授以經史，過目便能諷誦，孝緒每曰：「吾家陽元也。」及丁父憂，晝夜號慟，毀瘠骨立。母阮氏常自守視譬抑之。服闋，吏部尚書蕭子顯嘉其至行，擢為王府法曹行參軍。累遷外兵、記室參軍。",
+          "subject_person_mention_id": "c-nanshi-074-xie-lin-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-xie-lin-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "關係依謝藺本傳原段。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     },
     {
       "id": "a-song052-xiejingren-an-ju",

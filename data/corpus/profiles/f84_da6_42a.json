@@ -235,6 +235,41 @@
       "work_title": "南史"
     },
     {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·孔佑",
+      "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "曾有鹿中箭來投佑，佑為之養創，愈然後去。太守王僧虔與張緒書曰：「孔佑，敬康曾孫也。行動幽祗，德標松桂，引為主簿，遂不可屈。此古之遺德也。」",
+      "paragraph_ids": [
+        "c-nanshi-075-kong-you-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-kong-you-complete:p001:m0082"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-kong-you-complete:p001:m0082": "c-nanshi-075-kong-you-complete:p001"
+      },
+      "mention_id": "c-nanshi-075-kong-you-complete:p001:m0082",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-kong-you-complete:p001:m0082",
+          "mention_ids": [
+            "c-nanshi-075-kong-you-complete:p001:m0082"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-kong-you-complete",
+      "source_id": "s-nanshi-075-kong-you-complete-ws11123045",
+      "work_title": "南史"
+    },
+    {
       "number": 76,
       "category": "",
       "title": "虞𩦎傳",
@@ -12647,6 +12682,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-075-kong-you-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-kong-you-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·孔佑",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·孔佑",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-kong-dao-hui/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-shishuoxinyu-009-jin076-yufei",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-009",
@@ -12802,11 +12864,38 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan075kongdaohui-great-grandfather",
+      "subject_person_id": "5wl_ngk_ews",
+      "object_person_id": "f84_da6_42a",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-kong-you-complete",
+          "source_id": "s-nanshi-075-kong-you-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+          "quote": "道徽父佑至行通神，隱於四明山，嘗見山谷中有數百斛錢，視之如瓦石不異。采樵者競取，入手即成沙礫。曾有鹿中箭來投佑，佑為之養創，愈然後去。太守王僧虔與張緒書曰：「孔佑，敬康曾孫也。行動幽祗，德標松桂，引為主簿，遂不可屈。此古之遺德也。」",
+          "subject_person_mention_id": "c-nanshi-075-kong-you-complete:p001:m0079",
+          "object_person_mention_id": "c-nanshi-075-kong-you-complete:p001:m0082"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王僧虔書具載曾孫，孔愉本傳補所指字。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "17u_uo0_rzg": "孔竺〔孔愉祖、吳豫章太守〕",
     "1bw_k4r_wxj": "孔恬",
+    "5wl_ngk_ews": "孔佑（孔道徽父，隱四明山）",
     "dlu_3ih_7m2": "孔潛〔孔愉曾祖、太子少傅〕",
     "f84_da6_42a": "孔愉",
     "f84_da6_42a_A": "孔誾（孔愉子、孔靖父）",
@@ -12842,6 +12931,20 @@
       "human_reviewed": false,
       "chapter_id": "c-jinshu-078-kongyu",
       "source_id": "s-jinshu-078-kongyu-ws1506266"
+    },
+    {
+      "id": "c-nanshi-075-kong-you-complete:kinship1-79",
+      "kind": "kinship",
+      "person_id": "f84_da6_42a",
+      "source_quote": "孔佑，敬康曾孫也",
+      "reading": "王僧虔書明稱曾孫，敬康按晉書孔愉字與會稽山陰相合；未補中間二代。",
+      "note": "王僧虔書明稱曾孫，敬康按晉書孔愉字與會稽山陰相合；未補中間二代。",
+      "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+      "start_codepoint": 79,
+      "end_codepoint": 87,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-kong-you-complete",
+      "source_id": "s-nanshi-075-kong-you-complete-ws11123045"
     }
   ],
   "person_ids": [
@@ -12975,6 +13078,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "孔靖先敘祖愉而後父誾。晉書孔愉傳另明三子訚汪安國。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075kongdaohui-great-grandfather",
+      "subject_person_id": "5wl_ngk_ews",
+      "object_person_id": "f84_da6_42a",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-kong-you-complete",
+          "source_id": "s-nanshi-075-kong-you-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-kong-you-complete:p001",
+          "quote": "道徽父佑至行通神，隱於四明山，嘗見山谷中有數百斛錢，視之如瓦石不異。采樵者競取，入手即成沙礫。曾有鹿中箭來投佑，佑為之養創，愈然後去。太守王僧虔與張緒書曰：「孔佑，敬康曾孫也。行動幽祗，德標松桂，引為主簿，遂不可屈。此古之遺德也。」",
+          "subject_person_mention_id": "c-nanshi-075-kong-you-complete:p001:m0079",
+          "object_person_mention_id": "c-nanshi-075-kong-you-complete:p001:m0082"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王僧虔書具載曾孫，孔愉本傳補所指字。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

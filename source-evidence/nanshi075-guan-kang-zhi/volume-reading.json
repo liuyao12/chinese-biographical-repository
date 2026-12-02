@@ -1,0 +1,447 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五關康之及雙之",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三關康之",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 16,
+      "half": "右",
+      "received_line": 128,
+      "quote": "弟雙之為臧質車騎參軍",
+      "reading": "從關康之另起至弟雙之、迎喪及臥病。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=16",
+      "crop_box": [
+        632,
+        220,
+        1111,
+        974
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "8b37cbc4f4b941ec7ed435012418773cf78f26b31b7d69d24814c1d26705d3cd",
+      "crop_sha256": "b246ebd60f8149ca2d44a8adce98e7aea0bbf01827595453aba842e506fd9070",
+      "local_crop_filename": "pdf-16-guan-kang-zhi-opening-and-brother.jpg"
+    },
+    {
+      "pdf_page": 16,
+      "half": "左",
+      "received_line": 130,
+      "quote": "又造禮論十卷",
+      "reading": "禮論十卷、遺詔以入玄宮，嘉靖太始，後接辛普明及樓惠明。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=16",
+      "crop_box": [
+        223,
+        228,
+        573,
+        972
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "8b37cbc4f4b941ec7ed435012418773cf78f26b31b7d69d24814c1d26705d3cd",
+      "crop_sha256": "cd83f159172d18818f6a5bdadad341e00a63a75c9d9de0aa48e4e57ff852e1be",
+      "local_crop_filename": "pdf-16-guan-kang-zhi-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "關康之",
+      "raw_spans": [
+        {
+          "first_line": 128,
+          "last_line": 128,
+          "start_codepoint": 0,
+          "end_codepoint": 262,
+          "opening": "關康之，字伯愉，河東楊人",
+          "closing": "就，棄絕人事，守志閒居。"
+        },
+        {
+          "first_line": 128,
+          "last_line": 128,
+          "start_codepoint": 289,
+          "end_codepoint": 326,
+          "opening": "康之時得病小差，牽以迎喪",
+          "closing": "。時有閑日，輒臥論文義。"
+        },
+        {
+          "first_line": 130,
+          "last_line": 130,
+          "start_codepoint": 0,
+          "end_codepoint": 158,
+          "opening": "宋孝武即位，遣大使巡行天",
+          "closing": "、東陽樓惠明皆以篤行聞。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-guan-kang-zhi-complete:p001",
+        "c-nanshi-075-guan-kang-zhi-complete:p002",
+        "c-nanshi-075-guan-kang-zhi-complete:p003"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "關雙之",
+      "raw_spans": [
+        {
+          "first_line": 128,
+          "last_line": 128,
+          "start_codepoint": 262,
+          "end_codepoint": 289,
+          "opening": "弟雙之為臧質車騎參軍，與",
+          "closing": "至赭圻，病卒，瘞于水濱。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-guan-shuang-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "關康之，字伯愉，河東楊人也",
+      "reading": "河東楊籍與京口寓居分錄。",
+      "note": "河東楊籍與京口寓居分錄。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:textual_variant1-14",
+      "kind": "textual_variant",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "世居京口，寓屬南平昌",
+      "reading": "通行據宋書屬，嘉靖與四庫作居。南平昌與京口的僑置關係見錢大昕考異。",
+      "note": "通行據宋書屬，嘉靖與四庫作居。南平昌與京口的僑置關係見錢大昕考異。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 24,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review1-35",
+      "kind": "source_review",
+      "person_id": "qes_zse_6hm",
+      "source_quote": "下邳趙繹以文義見稱，康之與友善",
+      "reading": "下邳是趙繹所出，與關康之友善。",
+      "note": "下邳是趙繹所出，與關康之友善。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 35,
+      "end_codepoint": 50,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review1-51",
+      "kind": "source_review",
+      "person_id": "ftg_rxy_day",
+      "source_quote": "特進顏延之等當時名士十許人入山候之",
+      "reading": "嘉靖與四庫均見十許。宋書簡述延之見而知之。",
+      "note": "嘉靖與四庫均見十許。宋書簡述延之見而知之。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 51,
+      "end_codepoint": 68,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review1-108",
+      "kind": "source_review",
+      "person_id": "ha8_qxe_86d",
+      "source_quote": "晉陵顧悅之難王弼易義四十餘條",
+      "reading": "顧悅之發難，關康之申王。王弼是被論的前代注家。",
+      "note": "顧悅之發難，關康之申王。王弼是被論的前代注家。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 108,
+      "end_codepoint": 122,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review1-151",
+      "kind": "source_review",
+      "person_id": "7ci_k2t_yqa",
+      "source_quote": "嘗就沙門支僧納學算",
+      "reading": "宋書正文算據南史及御覽補，是從學所業。",
+      "note": "宋書正文算據南史及御覽補，是從學所業。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+      "start_codepoint": 151,
+      "end_codepoint": 160,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:chronology2-8",
+      "kind": "chronology",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "牽以迎喪，因得虛勞病，寢頓二十餘年",
+      "reading": "迎弟雙之喪，二十餘年是病程約數。",
+      "note": "迎弟雙之喪，二十餘年是病程約數。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p002",
+      "start_codepoint": 8,
+      "end_codepoint": 25,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review3-14",
+      "kind": "source_review",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "使反，薦康之宜加徵聘，不見省",
+      "reading": "南史使者未名，宋書稱陸子真並載薦語。",
+      "note": "南史使者未名，宋書稱陸子真並載薦語。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+      "start_codepoint": 14,
+      "end_codepoint": 28,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review3-66",
+      "kind": "source_review",
+      "person_id": "47p_kjh_ez7",
+      "source_quote": "齊高帝為領軍時，素好此學",
+      "reading": "所學指前述左氏春秋，經本送關康之親點；下文禮論另為關自著。",
+      "note": "所學指前述左氏春秋，經本送關康之親點；下文禮論另為關自著。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+      "start_codepoint": 66,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:source_review3-92",
+      "kind": "source_review",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "又造禮論十卷",
+      "reading": "十卷卷數；高帝遺詔以入玄宮。",
+      "note": "十卷卷數；高帝遺詔以入玄宮。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+      "start_codepoint": 92,
+      "end_codepoint": 98,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:textual_variant3-116",
+      "kind": "textual_variant",
+      "person_id": "nbb_y6s_bfz_AA",
+      "source_quote": "康之以宋明帝泰始初與平原明僧紹俱征",
+      "reading": "四庫、嘉靖太始，通行與宋書泰始。二人俱徵而辭。",
+      "note": "四庫、嘉靖太始，通行與宋書泰始。二人俱徵而辭。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+      "start_codepoint": 116,
+      "end_codepoint": 133,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-kang-zhi-complete:chronology3-134",
+      "kind": "chronology",
+      "person_id": "2ds_6kw_g53",
+      "source_quote": "辭以疾",
+      "reading": "末事辭徵；宋書另載昇明元年（477）卒，年六十三。",
+      "note": "末事辭徵；宋書另載昇明元年（477）卒，年六十三。",
+      "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+      "start_codepoint": 134,
+      "end_codepoint": 137,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-shuang-zhi-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "nhw_4k1_uxr",
+      "source_quote": "弟雙之為臧質車騎參軍",
+      "reading": "篇主關康之之弟。官臧質車騎參軍，兩書同。",
+      "note": "篇主關康之之弟。官臧質車騎參軍，兩書同。",
+      "paragraph_id": "c-nanshi-075-guan-shuang-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guan-shuang-zhi-complete:chronology1-11",
+      "kind": "chronology",
+      "person_id": "nhw_4k1_uxr",
+      "source_quote": "與質俱下至赭圻，病卒，瘞于水濱",
+      "reading": "質即臧質，雙之病卒、瘞水濱；年月此文未具。",
+      "note": "質即臧質，雙之病卒、瘞水濱；年月此文未具。",
+      "paragraph_id": "c-nanshi-075-guan-shuang-zhi-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-zhu-bai-nian/volume-reading.json",
+    "scope_decision": "關康之本文二行多片。雙之有獨立任官與卒地，另以不重覆原片登記；辛普明、樓惠明另段待續。",
+    "inspected_sections": [
+      {
+        "first_line": 128,
+        "last_line": 128,
+        "start_codepoint": 0,
+        "end_codepoint": 262
+      },
+      {
+        "first_line": 128,
+        "last_line": 128,
+        "start_codepoint": 262,
+        "end_codepoint": 289
+      },
+      {
+        "first_line": 128,
+        "last_line": 128,
+        "start_codepoint": 289,
+        "end_codepoint": 326
+      },
+      {
+        "first_line": 130,
+        "last_line": 130,
+        "start_codepoint": 0,
+        "end_codepoint": 158
+      }
+    ]
+  },
+  "documents": [
+    {
+      "kind": "commentary",
+      "title": "毛詩義",
+      "author_person_id": "2ds_6kw_g53",
+      "spans": [
+        {
+          "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p001",
+          "quote": "又為毛詩義",
+          "start_codepoint": 135,
+          "end_codepoint": 140
+        }
+      ]
+    },
+    {
+      "kind": "treatise",
+      "title": "禮論",
+      "author_person_id": "2ds_6kw_g53",
+      "spans": [
+        {
+          "paragraph_id": "c-nanshi-075-guan-kang-zhi-complete:p003",
+          "quote": "又造禮論十卷",
+          "start_codepoint": 92,
+          "end_codepoint": 98
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "寓居。",
+      "quote": "關康之字伯愉河東楊人也世居京口寓居南平昌",
+      "start_codepoint": 2,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "雙字異體及弟病卒。",
+      "quote": "弟䨇之為臧質車騎參軍與質俱下至赭圻病卒",
+      "start_codepoint": 158,
+      "end_codepoint": 177
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "書與卷數。",
+      "quote": "又造禮論十卷",
+      "start_codepoint": 289,
+      "end_codepoint": 295
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 30,
+      "reading": "四庫太始。",
+      "quote": "康之以宋明帝太始初與平原明僧紹俱徵",
+      "start_codepoint": 323,
+      "end_codepoint": 340
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 193,
+      "reading": "寓屬。",
+      "quote": "關康之字伯愉，河東楊人。世居京口，寓屬南平昌",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 193,
+      "reading": "弟雙之，官及卒。",
+      "quote": "弟雙之爲臧質車騎參軍，與質倶下，至赭圻病卒",
+      "start_codepoint": 276,
+      "end_codepoint": 297
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 193,
+      "reading": "宋書泰始，另補徵官。",
+      "quote": "太宗泰始初，與平原明僧紹倶-{徴}-爲通直郎",
+      "start_codepoint": 432,
+      "end_codepoint": 454
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 193,
+      "reading": "宋書具477年、六十三歲。",
+      "quote": "順帝昇明元年，卒，時年六十三",
+      "start_codepoint": 460,
+      "end_codepoint": 474
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      16
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

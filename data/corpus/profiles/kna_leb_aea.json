@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "kna_leb_aea",
+  "canonical_person_id": "kna_leb_aea",
+  "label": "阮恕（阮孝緒子）",
+  "identity_note": "阮恕（阮孝緒子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "恕"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·阮孝緒",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p012",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "劉侯逝矣，吾其幾何。」其年十月卒，年五十八。梁簡文在東宮，隆恩厚贈，子恕等述先志不受。顧協以為恩異常均，議令恭受。門徒追論德行，諡曰文貞處士。所著七錄、削繁等一百八十一卷，並行於世。",
+      "paragraph_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p012"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069": "c-nanshi-076-ruan-xiao-xu-complete:p012"
+      },
+      "mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069",
+          "mention_ids": [
+            "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "work_title": "南史"
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·阮孝緒",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·阮孝緒",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-ruan-xiao-xu/volume-reading.json"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nan076ruanxiaoxu-ruan-son",
+      "subject_person_id": "kna_leb_aea",
+      "object_person_id": "372_tla_k26",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p012",
+          "quote": "大同二年正月，孝緒自筮卦，「吾壽與劉著作同年」。及劉杳卒，孝緒曰：「劉侯逝矣，吾其幾何。」其年十月卒，年五十八。梁簡文在東宮，隆恩厚贈，子恕等述先志不受。顧協以為恩異常均，議令恭受。門徒追論德行，諡曰文貞處士。所著七錄、削繁等一百八十一卷，並行於世。",
+          "subject_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069",
+          "object_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依同段原稱及具名端點。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "372_tla_k26": "阮孝緒",
+    "kna_leb_aea": "阮恕（阮孝緒子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-076-ruan-xiao-xu-complete:kinship12-68",
+      "kind": "kinship",
+      "person_id": "kna_leb_aea",
+      "source_quote": "子恕等述先志不受",
+      "reading": "子恕為孝緒子，等字不補其餘名。",
+      "note": "子恕為孝緒子，等字不補其餘名。",
+      "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p012",
+      "start_codepoint": 68,
+      "end_codepoint": 76,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+      "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396"
+    }
+  ],
+  "person_ids": [
+    "kna_leb_aea"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nan076ruanxiaoxu-ruan-son",
+      "subject_person_id": "kna_leb_aea",
+      "object_person_id": "372_tla_k26",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-ruan-xiao-xu-complete",
+          "source_id": "s-nanshi-076-ruan-xiao-xu-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-ruan-xiao-xu-complete:p012",
+          "quote": "大同二年正月，孝緒自筮卦，「吾壽與劉著作同年」。及劉杳卒，孝緒曰：「劉侯逝矣，吾其幾何。」其年十月卒，年五十八。梁簡文在東宮，隆恩厚贈，子恕等述先志不受。顧協以為恩異常均，議令恭受。門徒追論德行，諡曰文貞處士。所著七錄、削繁等一百八十一卷，並行於世。",
+          "subject_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0069",
+          "object_person_mention_id": "c-nanshi-076-ruan-xiao-xu-complete:p012:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依同段原稱及具名端點。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

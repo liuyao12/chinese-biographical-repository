@@ -110,6 +110,50 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·郭希林",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+      "paragraph_ids": [
+        "c-nanshi-075-guo-xi-lin-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-guo-xi-lin-complete:p001:m0000",
+        "c-nanshi-075-guo-xi-lin-complete:p001:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-guo-xi-lin-complete:p001:m0000": "c-nanshi-075-guo-xi-lin-complete:p001",
+        "c-nanshi-075-guo-xi-lin-complete:p001:m0020": "c-nanshi-075-guo-xi-lin-complete:p001"
+      },
+      "mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000",
+          "mention_ids": [
+            "c-nanshi-075-guo-xi-lin-complete:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0020",
+          "mention_ids": [
+            "c-nanshi-075-guo-xi-lin-complete:p001:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+      "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+      "work_title": "南史"
+    },
+    {
       "number": 93,
       "category": "",
       "title": "王弘之（武英殿本）",
@@ -200,6 +244,33 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·郭希林",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·郭希林",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-guo-xi-lin/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-093-recluses",
       "work_id": "w-songshu",
@@ -385,18 +456,186 @@
       }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan075guoxilin-great-grandfather",
+      "subject_person_id": "k8g_23w_bip",
+      "object_person_id": "67n_0lq_o3t",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+          "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+          "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+          "subject_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、宋書明載曾祖翻，未列中間父系。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075guoxilin-father",
+      "subject_person_id": "8km_r6e_l3d",
+      "object_person_id": "k8g_23w_bip",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+          "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+          "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+          "subject_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0037",
+          "object_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "子蒙為希林子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "67n_0lq_o3t": "郭翻",
+    "8km_r6e_l3d": "郭蒙〔郭希林子，劉宋隱士〕",
     "k8g_23w_bip": "郭希林"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "k8g_23w_bip",
+      "source_quote": "郭希林，武昌人也",
+      "reading": "南史稱武昌，宋書詳武昌武昌。",
+      "note": "南史稱武昌，宋書詳武昌武昌。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+      "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045"
+    },
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:chronology1-20",
+      "kind": "chronology",
+      "person_id": "k8g_23w_bip",
+      "source_quote": "希林少守家業，徵召一無所就，卒",
+      "reading": "南史徵召總稱，宋書記元嘉初及續徵諸職皆不就，十年（433）卒，年四十七。",
+      "note": "南史徵召總稱，宋書記元嘉初及續徵諸職皆不就，十年（433）卒，年四十七。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 35,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+      "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045"
+    }
+  ],
   "person_ids": [
     "k8g_23w_bip"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan075guoxilin-great-grandfather",
+      "subject_person_id": "k8g_23w_bip",
+      "object_person_id": "67n_0lq_o3t",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+          "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+          "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+          "subject_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0011"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "南史、宋書明載曾祖翻，未列中間父系。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075guoxilin-father",
+      "subject_person_id": "8km_r6e_l3d",
+      "object_person_id": "k8g_23w_bip",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+          "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+          "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+          "subject_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0037",
+          "object_person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "子蒙為希林子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-nan075guoxilin-death",
+      "person_id": "k8g_23w_bip",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+        "start": 34,
+        "end": 35,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-guo-xi-lin-complete",
+          "source_id": "s-nanshi-075-guo-xi-lin-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+          "quote": "郭希林，武昌人也。曾祖翻，晉世高尚不仕。希林少守家業，徵召一無所就，卒。子蒙亦隱居不仕。",
+          "person_mention_id": "c-nanshi-075-guo-xi-lin-complete:p001:m0000"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

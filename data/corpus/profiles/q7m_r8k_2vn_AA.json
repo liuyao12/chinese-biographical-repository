@@ -3400,6 +3400,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-076-shen-lin-shi-complete-6-4",
+      "title": "太守",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "q7m_r8k_2vn_AA",
+      "attestations": [
+        {
+          "id": "th-nanshi-076-shen-lin-shi-complete-6-4:a",
+          "paragraph_id": "c-nanshi-076-shen-lin-shi-complete:p006",
+          "start": 4,
+          "end": 6,
+          "surface": "太守",
+          "person_mention_id": "c-nanshi-076-shen-lin-shi-complete:p006:m0006",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-076",
+          "chapter_id": "c-nanshi-076-shen-lin-shi-complete",
+          "source_id": "s-nanshi-076-shen-lin-shi-complete-ws1532396",
+          "paragraph_id": "c-nanshi-076-shen-lin-shi-complete:p006",
+          "quote": "升明末，太守王奐，永明中，中書郎沈約並表薦之，征皆不就。乃與約書曰：「名者實之賓，本所不庶。中央無心，空勤南北。為惠反凶，將在於斯。」",
+          "person_mention_id": "c-nanshi-076-shen-lin-shi-complete:p006:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -5156,6 +5204,41 @@
       "work_title": "南史"
     },
     {
+      "number": 76,
+      "category": "",
+      "title": "南史卷七十六·沈麟士",
+      "paragraph_id": "c-nanshi-076-shen-lin-shi-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "升明末，太守王奐，永明中，中書郎沈約並表薦之，征皆不就。乃與約書曰：「名者實之賓，本所不庶。中央無心，空勤南北。為惠反凶，將在於斯。」",
+      "paragraph_ids": [
+        "c-nanshi-076-shen-lin-shi-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanshi-076-shen-lin-shi-complete:p006:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-076-shen-lin-shi-complete:p006:m0006": "c-nanshi-076-shen-lin-shi-complete:p006"
+      },
+      "mention_id": "c-nanshi-076-shen-lin-shi-complete:p006:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-076-shen-lin-shi-complete:p006:m0006",
+          "mention_ids": [
+            "c-nanshi-076-shen-lin-shi-complete:p006:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "chapter_id": "c-nanshi-076-shen-lin-shi-complete",
+      "source_id": "s-nanshi-076-shen-lin-shi-complete-ws1532396",
+      "work_title": "南史"
+    },
+    {
       "number": null,
       "category": "",
       "title": "王令媛墓誌",
@@ -6321,6 +6404,33 @@
         "transcription_layout": "songshu064_markup",
         "collation_witnesses": [
           "source-evidence/nanshi073-yue-yu-shen/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-076-shen-lin-shi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-076",
+      "source_id": "s-nanshi-076-shen-lin-shi-complete-ws1532396",
+      "source": {
+        "title": "南史卷七十六·沈麟士",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532396",
+        "revision_id": 1532396,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十六·沈麟士",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+        "raw_file_sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi076-shen-lin-shi/volume-reading.json"
         ]
       }
     },
@@ -9217,6 +9327,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-073-yue-yu-shen-complete",
       "source_id": "s-nanshi-073-yue-yu-shen-complete-ws1554284"
+    },
+    {
+      "id": "c-nanshi-076-shen-lin-shi-complete:chronology6-0",
+      "kind": "chronology",
+      "person_id": "q7m_r8k_2vn_AA",
+      "source_quote": "升明末，太守王奐",
+      "reading": "任吳興太守可對讀南齊書王奐本傳；升明末表薦。",
+      "note": "任吳興太守可對讀南齊書王奐本傳；升明末表薦。",
+      "paragraph_id": "c-nanshi-076-shen-lin-shi-complete:p006",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-076-shen-lin-shi-complete",
+      "source_id": "s-nanshi-076-shen-lin-shi-complete-ws1532396"
     }
   ],
   "person_references": [

@@ -1,0 +1,184 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五鍾山蔡氏",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "title": "《南齊書》卷五十四鍾山蔡氏",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1762878"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 26,
+      "half": "右",
+      "received_line": 200,
+      "quote": "會稽鍾山有人姓蔡，不知名",
+      "reading": "永明中起另段，蔡不具名；山中養鼠數千頭，後接京產高祖。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=26",
+      "crop_box": [
+        770,
+        226,
+        894,
+        969
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "cd03c85ccd3c779496b8fc683fd7612bf4126dceb47cec7d52ecf367c95adca0",
+      "crop_sha256": "2ae4dad211f4ea041675aff82daef087568bb0944f4669b31b8e737eaeeeb148",
+      "local_crop_filename": "pdf-26-zhong-shan-cai.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "鍾山蔡氏",
+      "raw_spans": [
+        {
+          "first_line": 200,
+          "last_line": 200,
+          "start_codepoint": 0,
+          "end_codepoint": 53,
+          "opening": "永明中，會稽鍾山有人姓蔡",
+          "closing": "，時謂之謫仙，不知所終。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-cai-zhong-shan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-cai-zhong-shan-complete:identity1-4",
+      "kind": "identity",
+      "person_id": "ow4_nm3_5ej",
+      "source_quote": "會稽鍾山有人姓蔡，不知名",
+      "reading": "會稽鍾山，蔡姓未具名，另與建康鍾山區別。",
+      "note": "會稽鍾山，蔡姓未具名，另與建康鍾山區別。",
+      "paragraph_id": "c-nanshi-075-cai-zhong-shan-complete:p001",
+      "start_codepoint": 4,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-cai-zhong-shan-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "ow4_nm3_5ej",
+      "source_quote": "永明中",
+      "reading": "與南齊書同為齊永明年間。未細定年份。",
+      "note": "與南齊書同為齊永明年間。未細定年份。",
+      "paragraph_id": "c-nanshi-075-cai-zhong-shan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 3,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-cai-zhong-shan-complete:textual_variant1-17",
+      "kind": "textual_variant",
+      "person_id": "ow4_nm3_5ej",
+      "source_quote": "隱山中，養鼠數千頭",
+      "reading": "嘉靖、四庫與通行同數千；南齊書數十。",
+      "note": "嘉靖、四庫與通行同數千；南齊書數十。",
+      "paragraph_id": "c-nanshi-075-cai-zhong-shan-complete:p001",
+      "start_codepoint": 17,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-cai-zhong-shan-complete:identity1-42",
+      "kind": "identity",
+      "person_id": "ow4_nm3_5ej",
+      "source_quote": "時謂之謫仙，不知所終",
+      "reading": "時人所稱謫仙，性命下落無載。",
+      "note": "時人所稱謫仙，性命下落無載。",
+      "paragraph_id": "c-nanshi-075-cai-zhong-shan-complete:p001",
+      "start_codepoint": 42,
+      "end_codepoint": 52,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-kong-dao-hui/volume-reading.json",
+    "scope_decision": "鍾山蔡氏另有時地、藏居、稱謫仙與不知所終，南齊書亦另段。無名仍據原語。",
+    "inspected_sections": [
+      {
+        "first_line": 200,
+        "last_line": 200,
+        "start_codepoint": 0,
+        "end_codepoint": 53
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "同行新段，數千。",
+      "quote": "永明中會稽鍾山有人姓蔡不知名隱山中養鼠數千頭",
+      "start_codepoint": 456,
+      "end_codepoint": 478
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 34,
+      "reading": "蔡氏終段及後文分界。",
+      "quote": "時謂之謫仙不知所終京産高祖子恭",
+      "start_codepoint": 490,
+      "end_codepoint": 505
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 168,
+      "reading": "數十。",
+      "quote": "永明中，會稽鍾山有人姓蔡，不知名。山中養鼠數十頭",
+      "start_codepoint": 2,
+      "end_codepoint": 26
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
+      "revision": 1762878,
+      "sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
+      "line": 168,
+      "reading": "終句。",
+      "quote": "時謂之「謫仙」。不知所終",
+      "start_codepoint": 42,
+      "end_codepoint": 54
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      26
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

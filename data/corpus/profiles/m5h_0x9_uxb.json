@@ -57,6 +57,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-074-wan-ling-daughter-complete-1-70",
+      "title": "太守",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "m5h_0x9_uxb",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-wan-ling-daughter-complete-1-70:a",
+          "paragraph_id": "c-nanshi-074-wan-ling-daughter-complete:p001",
+          "start": 70,
+          "end": 72,
+          "surface": "太守",
+          "person_mention_id": "c-nanshi-074-wan-ling-daughter-complete:p001:m0072",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-wan-ling-daughter-complete",
+          "source_id": "s-nanshi-074-wan-ling-daughter-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-wan-ling-daughter-complete:p001",
+          "quote": "又天監中，宣城宛陵女子與母同床眠，母為猛獸所取，女啼號隨挐猛獸，行數十里，獸毛盡落，獸乃置其母而去。女抱母猶有氣息，經時乃絕。鄉里言于郡縣，太守蕭琛表上，詔榜其門閭。",
+          "person_mention_id": "c-nanshi-074-wan-ling-daughter-complete:p001:m0072"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -499,6 +547,41 @@
       "chapter_id": "c-nanshi-057-shen-yue-complete",
       "source_id": "s-nanshi-057-shen-yue-complete-ws1484916",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·宛陵女子",
+      "paragraph_id": "c-nanshi-074-wan-ling-daughter-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "獸毛盡落，獸乃置其母而去。女抱母猶有氣息，經時乃絕。鄉里言于郡縣，太守蕭琛表上，詔榜其門閭。",
+      "paragraph_ids": [
+        "c-nanshi-074-wan-ling-daughter-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-wan-ling-daughter-complete:p001:m0072"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-wan-ling-daughter-complete:p001:m0072": "c-nanshi-074-wan-ling-daughter-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-wan-ling-daughter-complete:p001:m0072",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-wan-ling-daughter-complete:p001:m0072",
+          "mention_ids": [
+            "c-nanshi-074-wan-ling-daughter-complete:p001:m0072"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-wan-ling-daughter-complete",
+      "source_id": "s-nanshi-074-wan-ling-daughter-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -865,6 +948,33 @@
           "source-evidence/nanshi057-shen-yue/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-wan-ling-daughter-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-wan-ling-daughter-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·宛陵女子",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·宛陵女子",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-wan-ling-daughter/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -929,6 +1039,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-057-fan-zhen-complete",
       "source_id": "s-nanshi-057-fan-zhen-complete-ws1484916"
+    },
+    {
+      "id": "c-nanshi-074-wan-ling-daughter-complete:textual_variant1-70",
+      "kind": "textual_variant",
+      "person_id": "m5h_0x9_uxb",
+      "source_quote": "太守蕭琛表上，詔榜其門閭",
+      "reading": "蕭琛據梁書與元龜，四庫、通志、嘉靖作蕭琮。太守本傳天監元年始任，女子事未具年月。",
+      "note": "蕭琛據梁書與元龜，四庫、通志、嘉靖作蕭琮。太守本傳天監元年始任，女子事未具年月。",
+      "paragraph_id": "c-nanshi-074-wan-ling-daughter-complete:p001",
+      "start_codepoint": 70,
+      "end_codepoint": 82,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-wan-ling-daughter-complete",
+      "source_id": "s-nanshi-074-wan-ling-daughter-complete-ws1532368"
     }
   ],
   "person_ids": [

@@ -13,6 +13,41 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·翟法賜",
+      "paragraph_id": "c-nanshi-075-zhai-fa-ci-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "翟法賜，尋陽柴桑人也。曾祖湯，祖莊，父矯，並高尚不仕，逃避徵辟。法賜少守家業，立室廬山頂。喪親後，便不復還家，不食五穀，以獸皮及結草為衣，雖鄉親中表莫得見焉。徵辟一無所就。後家人至石室尋求，因復遠徙，違避徵聘，遁跡幽深，卒於岩石間。",
+      "paragraph_ids": [
+        "c-nanshi-075-zhai-fa-ci-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-zhai-fa-ci-complete:p001:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-zhai-fa-ci-complete:p001:m0016": "c-nanshi-075-zhai-fa-ci-complete:p001"
+      },
+      "mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0016",
+          "mention_ids": [
+            "c-nanshi-075-zhai-fa-ci-complete:p001:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-zhai-fa-ci-complete",
+      "source_id": "s-nanshi-075-zhai-fa-ci-complete-ws11123045",
+      "work_title": "南史"
+    },
+    {
       "number": 94,
       "category": "",
       "title": "晉書卷九十四·翟湯",
@@ -84,6 +119,33 @@
           "source-evidence/jin094-roll/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-075-zhai-fa-ci-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-zhai-fa-ci-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·翟法賜",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·翟法賜",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-zhai-fa-ci/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -112,10 +174,37 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-nan075zhaifaci-grandfather",
+      "subject_person_id": "apj_rlx_1d4",
+      "object_person_id": "p85_av8_8sf",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-zhai-fa-ci-complete",
+          "source_id": "s-nanshi-075-zhai-fa-ci-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-zhai-fa-ci-complete:p001",
+          "quote": "翟法賜，尋陽柴桑人也。曾祖湯，祖莊，父矯，並高尚不仕，逃避徵辟。法賜少守家業，立室廬山頂。喪親後，便不復還家，不食五穀，以獸皮及結草為衣，雖鄉親中表莫得見焉。徵辟一無所就。後家人至石室尋求，因復遠徙，違避徵聘，遁跡幽深，卒於岩石間。",
+          "subject_person_mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依翟法賜傳明稱，與宋書世次同。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "56z_fok_lyt": "翟湯",
+    "apj_rlx_1d4": "翟法賜",
     "p85_av8_8sf": "翟莊"
   },
   "dates": [],
@@ -162,6 +251,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "承湯傳，宋書卷九十三亦明。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan075zhaifaci-grandfather",
+      "subject_person_id": "apj_rlx_1d4",
+      "object_person_id": "p85_av8_8sf",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-zhai-fa-ci-complete",
+          "source_id": "s-nanshi-075-zhai-fa-ci-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-zhai-fa-ci-complete:p001",
+          "quote": "翟法賜，尋陽柴桑人也。曾祖湯，祖莊，父矯，並高尚不仕，逃避徵辟。法賜少守家業，立室廬山頂。喪親後，便不復還家，不食五穀，以獸皮及結草為衣，雖鄉親中表莫得見焉。徵辟一無所就。後家人至石室尋求，因復遠徙，違避徵聘，遁跡幽深，卒於岩石間。",
+          "subject_person_mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-075-zhai-fa-ci-complete:p001:m0016"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依翟法賜傳明稱，與宋書世次同。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

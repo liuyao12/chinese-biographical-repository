@@ -266,6 +266,41 @@
       "chapter_id": "c-nanshi-070-sun-qian-complete",
       "source_id": "s-nanshi-070-sun-qian-complete-ws1748901",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·荀匠",
+      "paragraph_id": "c-nanshi-074-xun-jiang-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "武帝詔遣中書舍人為其除服，擢為豫章王國左常侍。匠雖即吉而毀悴逾甚，外祖孫謙誡之曰：「主上以孝臨天下，汝行過古人，故擢汝此職。非唯君父之命難拒，故亦揚名後世，所顯豈獨汝身哉。」匠乃拜，竟以毀卒。",
+      "paragraph_ids": [
+        "c-nanshi-074-xun-jiang-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-xun-jiang-complete:p002:m0137"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-xun-jiang-complete:p002:m0137": "c-nanshi-074-xun-jiang-complete:p002"
+      },
+      "mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0137",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0137",
+          "mention_ids": [
+            "c-nanshi-074-xun-jiang-complete:p002:m0137"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -350,11 +385,66 @@
           "source-evidence/nanshi070-sun-qian/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·荀匠",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·荀匠",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-xun-jiang/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan074xunjiang-謙",
+      "subject_person_id": "xmk_7tl_tza",
+      "object_person_id": "sl7_0fk_96l",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "外祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xun-jiang-complete",
+          "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p002",
+          "quote": "喪還，匠迎于豫章，望舟投水，傍人赴救，僅而得全。及至，家貧不得時葬，居父憂並兄服，曆四年不出廬戶。自括發不復櫛沐，發皆禿落，哭無時。聲盡則系之以泣，目眥皆爛，形骸枯悴，皮骨裁連，雖家人不復識。郡縣以狀言，武帝詔遣中書舍人為其除服，擢為豫章王國左常侍。匠雖即吉而毀悴逾甚，外祖孫謙誡之曰：「主上以孝臨天下，汝行過古人，故擢汝此職。非唯君父之命難拒，故亦揚名後世，所顯豈獨汝身哉。」匠乃拜，竟以毀卒。",
+          "subject_person_mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0003",
+          "object_person_mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0137"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據本傳稱謂，不添中介姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "sl7_0fk_96l": "孫謙（字長遜，東莞莒人，梁光祿大夫）"
+    "sl7_0fk_96l": "孫謙（字長遜，東莞莒人，梁光祿大夫）",
+    "xmk_7tl_tza": "荀匠〔文師，潁陰〕"
   },
   "dates": [],
   "name_components": [],
@@ -512,12 +602,53 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-070-sun-qian-complete",
       "source_id": "s-nanshi-070-sun-qian-complete-ws1748901"
+    },
+    {
+      "id": "c-nanshi-074-xun-jiang-complete:kinship2-135",
+      "kind": "kinship",
+      "person_id": "sl7_0fk_96l",
+      "source_quote": "外祖孫謙誡之曰",
+      "reading": "外祖明文，孫謙為梁長遜；荀匠之母姓名未具。",
+      "note": "外祖明文，孫謙為梁長遜；荀匠之母姓名未具。",
+      "paragraph_id": "c-nanshi-074-xun-jiang-complete:p002",
+      "start_codepoint": 135,
+      "end_codepoint": 142,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-xun-jiang-complete",
+      "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368"
     }
   ],
   "person_ids": [
     "sl7_0fk_96l"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan074xunjiang-謙",
+      "subject_person_id": "xmk_7tl_tza",
+      "object_person_id": "sl7_0fk_96l",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "外祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xun-jiang-complete",
+          "source_id": "s-nanshi-074-xun-jiang-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xun-jiang-complete:p002",
+          "quote": "喪還，匠迎于豫章，望舟投水，傍人赴救，僅而得全。及至，家貧不得時葬，居父憂並兄服，曆四年不出廬戶。自括發不復櫛沐，發皆禿落，哭無時。聲盡則系之以泣，目眥皆爛，形骸枯悴，皮骨裁連，雖家人不復識。郡縣以狀言，武帝詔遣中書舍人為其除服，擢為豫章王國左常侍。匠雖即吉而毀悴逾甚，外祖孫謙誡之曰：「主上以孝臨天下，汝行過古人，故擢汝此職。非唯君父之命難拒，故亦揚名後世，所顯豈獨汝身哉。」匠乃拜，竟以毀卒。",
+          "subject_person_mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0003",
+          "object_person_mention_id": "c-nanshi-074-xun-jiang-complete:p002:m0137"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據本傳稱謂，不添中介姓名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -10,7 +10,56 @@
     "懷明",
     "沈懐明"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-074-shen-chong-su-complete-1-19",
+      "title": "兗州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "p2b_y03_lkx",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-shen-chong-su-complete-1-19:a",
+          "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+          "start": 19,
+          "end": 23,
+          "surface": "兗州刺史",
+          "person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+          "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+          "quote": "沈崇傃字思整，吳興武康人也。父懷明，宋兗州刺史。崇傃六歲丁父憂，哭踴過禮。及長，事所生母至孝，家貧，常傭書以養。天監二年，太守柳惲辟為主簿。崇傃從惲到郡，還迎其母，未至而母卒。崇傃以不及侍疾，將欲致死，水漿不入口，晝夜號哭，旬日殆將絕氣。兄弟謂曰：「殯葬未申，遽自毀滅，非全孝道也。」崇傃心悟，乃稍進食。母權瘞，去家數里，哀至輒之瘞所，不避雨雪。每倚墳哀慟，飛鳥翔集。夜恒有猛獸來望之，有聲狀如歎息者。家貧無以遷厝，乃行乞經年，始獲葬焉。既而廬於墓側，自以初行喪禮不備，復以葬後更行服三年。久食麥屑，不噉鹽酢，坐臥于單薦，因虛腫不能起。郡縣舉至孝。梁武聞，即遣中書舍人慰勉之，乃詔令釋服，擢補太子洗馬，旌其門閭。崇傃奉詔釋服，而涕泣如居喪。固辭不受官，乃除永寧令。自以祿不及養，哀思不自堪，未至縣，卒。",
+          "person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -100,6 +149,41 @@
       "chapter_id": "c-nanshi-040-dengwan-complete",
       "source_id": "s-nanshi-040-dengwan-complete-ws754401",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·沈崇傃",
+      "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "沈崇傃字思整，吳興武康人也。父懷明，宋兗州刺史。崇傃六歲丁父憂，哭踴過禮。及長，事所生母至孝，家貧，常傭書以養。天監二年，太守柳惲辟為主簿。崇傃從惲到郡，還迎其母，未至而母卒。崇傃以不及侍疾，將欲致死，水漿不入口，晝夜號哭，旬日殆將絕",
+      "paragraph_ids": [
+        "c-nanshi-074-shen-chong-su-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-shen-chong-su-complete:p001:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-shen-chong-su-complete:p001:m0015": "c-nanshi-074-shen-chong-su-complete:p001"
+      },
+      "mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015",
+          "mention_ids": [
+            "c-nanshi-074-shen-chong-su-complete:p001:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+      "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -157,18 +241,116 @@
           "source-evidence/nanshi040-dengwan/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·沈崇傃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·沈崇傃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-shen-chong-su/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan074shenchongsu-father",
+      "subject_person_id": "sxn_qq8_uqd",
+      "object_person_id": "p2b_y03_lkx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+          "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+          "quote": "沈崇傃字思整，吳興武康人也。父懷明，宋兗州刺史。崇傃六歲丁父憂，哭踴過禮。及長，事所生母至孝，家貧，常傭書以養。天監二年，太守柳惲辟為主簿。崇傃從惲到郡，還迎其母，未至而母卒。崇傃以不及侍疾，將欲致死，水漿不入口，晝夜號哭，旬日殆將絕氣。兄弟謂曰：「殯葬未申，遽自毀滅，非全孝道也。」崇傃心悟，乃稍進食。母權瘞，去家數里，哀至輒之瘞所，不避雨雪。每倚墳哀慟，飛鳥翔集。夜恒有猛獸來望之，有聲狀如歎息者。家貧無以遷厝，乃行乞經年，始獲葬焉。既而廬於墓側，自以初行喪禮不備，復以葬後更行服三年。久食麥屑，不噉鹽酢，坐臥于單薦，因虛腫不能起。郡縣舉至孝。梁武聞，即遣中書舍人慰勉之，乃詔令釋服，擢補太子洗馬，旌其門閭。崇傃奉詔釋服，而涕泣如居喪。固辭不受官，乃除永寧令。自以祿不及養，哀思不自堪，未至縣，卒。",
+          "subject_person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳父及所生母。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
-    "p2b_y03_lkx": "沈懷明（宋建威將軍）"
+    "p2b_y03_lkx": "沈懷明（宋建威將軍）",
+    "sxn_qq8_uqd": "沈崇傃〔字思整，吳興武康〕"
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-074-shen-chong-su-complete:kinship1-14",
+      "kind": "kinship",
+      "person_id": "p2b_y03_lkx",
+      "source_quote": "父懷明，宋兗州刺史",
+      "reading": "父懷明，宋明帝紀泰始七年任南兗州刺史，本傳略稱兗州。",
+      "note": "父懷明，宋明帝紀泰始七年任南兗州刺史，本傳略稱兗州。",
+      "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 23,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+      "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368"
+    }
+  ],
   "person_ids": [
     "p2b_y03_lkx"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan074shenchongsu-father",
+      "subject_person_id": "sxn_qq8_uqd",
+      "object_person_id": "p2b_y03_lkx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-shen-chong-su-complete",
+          "source_id": "s-nanshi-074-shen-chong-su-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-shen-chong-su-complete:p001",
+          "quote": "沈崇傃字思整，吳興武康人也。父懷明，宋兗州刺史。崇傃六歲丁父憂，哭踴過禮。及長，事所生母至孝，家貧，常傭書以養。天監二年，太守柳惲辟為主簿。崇傃從惲到郡，還迎其母，未至而母卒。崇傃以不及侍疾，將欲致死，水漿不入口，晝夜號哭，旬日殆將絕氣。兄弟謂曰：「殯葬未申，遽自毀滅，非全孝道也。」崇傃心悟，乃稍進食。母權瘞，去家數里，哀至輒之瘞所，不避雨雪。每倚墳哀慟，飛鳥翔集。夜恒有猛獸來望之，有聲狀如歎息者。家貧無以遷厝，乃行乞經年，始獲葬焉。既而廬於墓側，自以初行喪禮不備，復以葬後更行服三年。久食麥屑，不噉鹽酢，坐臥于單薦，因虛腫不能起。郡縣舉至孝。梁武聞，即遣中書舍人慰勉之，乃詔令釋服，擢補太子洗馬，旌其門閭。崇傃奉詔釋服，而涕泣如居喪。固辭不受官，乃除永寧令。自以祿不及養，哀思不自堪，未至縣，卒。",
+          "subject_person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-074-shen-chong-su-complete:p001:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳父及所生母。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

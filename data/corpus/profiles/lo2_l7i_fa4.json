@@ -154,6 +154,54 @@
       "model": null,
       "human_reviewed": false,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-nanshi-075-du-jing-chan-complete-3-14",
+      "title": "祠部尚書",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "lo2_l7i_fa4",
+      "attestations": [
+        {
+          "id": "th-nanshi-075-du-jing-chan-complete-3-14:a",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p003",
+          "start": 14,
+          "end": 18,
+          "surface": "祠部尚書",
+          "person_mention_id": "c-nanshi-075-du-jing-chan-complete:p003:m0018",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+          "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p003",
+          "quote": "永明十年，珪及光祿大夫陸澄、祠部尚書虞悰、太子右率沈約、司徒右長史張融表薦京產，徵為奉朝請，不至。於會稽日門山聚徒教授。建武初，征員外散騎侍郎。京產曰：「莊生持釣，豈為白璧所回。」辭疾不就，卒。",
+          "person_mention_id": "c-nanshi-075-du-jing-chan-complete:p003:m0018"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -783,6 +831,41 @@
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
       "work_title": "南齊書"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·杜京產",
+      "paragraph_id": "c-nanshi-075-du-jing-chan-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "永明十年，珪及光祿大夫陸澄、祠部尚書虞悰、太子右率沈約、司徒右長史張融表薦京產，徵為奉朝請，不至。於會稽日門山聚徒教授。建武初，征員外散騎侍郎。京產曰：「莊生持釣，豈為白璧所回。」辭疾不就，卒。",
+      "paragraph_ids": [
+        "c-nanshi-075-du-jing-chan-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-du-jing-chan-complete:p003:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-du-jing-chan-complete:p003:m0018": "c-nanshi-075-du-jing-chan-complete:p003"
+      },
+      "mention_id": "c-nanshi-075-du-jing-chan-complete:p003:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-du-jing-chan-complete:p003:m0018",
+          "mention_ids": [
+            "c-nanshi-075-du-jing-chan-complete:p003:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+      "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -1077,6 +1160,33 @@
         "transcription_layout": "nanshi047_siku",
         "collation_witnesses": [
           "source-evidence/nanshi047-yu-cong/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-075-du-jing-chan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-du-jing-chan-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·杜京產",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·杜京產",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-du-jing-chan/volume-reading.json"
         ]
       }
     }

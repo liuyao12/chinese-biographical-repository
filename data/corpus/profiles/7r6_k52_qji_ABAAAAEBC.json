@@ -13,7 +13,8 @@
     "王府君",
     "太守",
     "吾",
-    "王志"
+    "王志",
+    "王尹"
   ],
   "titles": [
     {
@@ -4412,6 +4413,54 @@
         }
       },
       "period": "西元510年（暫定） → 未定"
+    },
+    {
+      "id": "th-nanshi-074-ji-fen-complete-3-0",
+      "title": "丹陽尹",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "7r6_k52_qji_ABAAAAEBC",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-ji-fen-complete-3-0:a",
+          "paragraph_id": "c-nanshi-074-ji-fen-complete:p003",
+          "start": 0,
+          "end": 3,
+          "surface": "丹陽尹",
+          "person_mention_id": "c-nanshi-074-ji-fen-complete:p003:m0003",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-ji-fen-complete",
+          "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-ji-fen-complete:p003",
+          "quote": "丹陽尹王志求其在廷尉故事，並請鄉居，欲於歲首舉充純孝。翂曰：「異哉王尹，何量翂之薄，夫父辱子死，斯道固然，若翂有靦面目，當其此舉，則是因父買名，一何甚辱。」拒之而止。",
+          "person_mention_id": "c-nanshi-074-ji-fen-complete:p003:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -5649,6 +5698,50 @@
       "book_id": "b-nanshi-072",
       "chapter_id": "c-nanshi-072-wang-zhishen-complete",
       "source_id": "s-nanshi-072-wang-zhishen-complete-ws1749825",
+      "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·吉翂",
+      "paragraph_id": "c-nanshi-074-ji-fen-complete:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "丹陽尹王志求其在廷尉故事，並請鄉居，欲於歲首舉充純孝。翂曰：「異哉王尹，何量翂之薄，夫父辱子死，斯道固然，若翂有靦面目，當其此舉，則是因父買名，一何甚辱。」拒之而止。",
+      "paragraph_ids": [
+        "c-nanshi-074-ji-fen-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-ji-fen-complete:p003:m0003",
+        "c-nanshi-074-ji-fen-complete:p003:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-ji-fen-complete:p003:m0003": "c-nanshi-074-ji-fen-complete:p003",
+        "c-nanshi-074-ji-fen-complete:p003:m0033": "c-nanshi-074-ji-fen-complete:p003"
+      },
+      "mention_id": "c-nanshi-074-ji-fen-complete:p003:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-ji-fen-complete:p003:m0003",
+          "mention_ids": [
+            "c-nanshi-074-ji-fen-complete:p003:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-074-ji-fen-complete:p003:m0033",
+          "mention_ids": [
+            "c-nanshi-074-ji-fen-complete:p003:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
       "work_title": "南史"
     }
   ],
@@ -9095,6 +9188,33 @@
           "source-evidence/nanshi072-wang-zhishen/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·吉翂",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·吉翂",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-ji-fen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -11838,6 +11958,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-072-wang-zhishen-complete",
       "source_id": "s-nanshi-072-wang-zhishen-complete-ws1749825"
+    },
+    {
+      "id": "c-nanshi-074-ji-fen-complete:textual_variant3-0",
+      "kind": "textual_variant",
+      "person_id": "7r6_k52_qji_ABAAAAEBC",
+      "source_quote": "丹陽尹王志求其在廷尉故事，並請鄉居",
+      "reading": "梁書與通行作請，四庫、嘉靖作諸。王尹指王志。",
+      "note": "梁書與通行作請，四庫、嘉靖作諸。王尹指王志。",
+      "paragraph_id": "c-nanshi-074-ji-fen-complete:p003",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-ji-fen-complete",
+      "source_id": "s-nanshi-074-ji-fen-complete-ws1532368"
     }
   ],
   "person_references": [

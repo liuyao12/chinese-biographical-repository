@@ -1,0 +1,316 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "title": "《南史》四庫本卷七十四",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613854"
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "title": "《通志》四庫本卷一六七",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784434"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 107,
+      "half": "左",
+      "received_line": 9,
+      "quote": "悌兄松訴稱",
+      "reading": "張悌、兩兄與後母之語，卷葉續下一頁。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=107",
+      "crop_box": [
+        29,
+        234,
+        431,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1059
+      ],
+      "raster_sha256": "7d91888b25779ef3ba40b652c4dc9b16e5fcf467156fe1e0f9bff07b3ff6a411",
+      "crop_sha256": "20cbee3ea6c3bd3c46b36aec9d8d4cfc0bfb9ddf10ad1787cc40939697a77e11",
+      "local_crop_filename": "pdf-107-zhang-ti-account.jpg"
+    },
+    {
+      "pdf_page": 108,
+      "half": "右",
+      "received_line": 9,
+      "quote": "特降死，後不得為例",
+      "reading": "張悌末案語，後接陶季直。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=108",
+      "crop_box": [
+        1082,
+        228,
+        1159,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1072
+      ],
+      "raster_sha256": "b521afc36365b215d9d4b8a68511e9d13156664e3469a674d5a7dc3d1f29b2b1",
+      "crop_sha256": "279eb7b5208ed5ad8365bda9bb614da12d5b2d216e084bcdfca337a49ea55dd5",
+      "local_crop_filename": "pdf-108-zhang-ti-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "張悌",
+      "raw_spans": [
+        {
+          "first_line": 9,
+          "last_line": 9,
+          "start_codepoint": 0,
+          "end_codepoint": 248,
+          "opening": "又有建康人張悌，家貧無以",
+          "closing": "義，特降死，後不得為例。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-074-zhang-ti-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "ryz_6iu_17z",
+      "source_quote": "又有建康人張悌，家貧無以供養",
+      "reading": "建康人，據本案另建身份，與吳丞相同名有別。",
+      "note": "建康人，據本案另建身份，與吳丞相同名有別。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:source_review1-55",
+      "kind": "source_review",
+      "person_id": "ryz_6iu_17z",
+      "source_quote": "縣抵悌死罪",
+      "reading": "縣初抵死罪，與後特降死分讀。無執行死刑的記載。",
+      "note": "縣初抵死罪，與後特降死分讀。無執行死刑的記載。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 55,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:kinship1-61",
+      "kind": "kinship",
+      "person_id": "g4h_vbf_sjl",
+      "source_quote": "悌兄松訴稱：「與弟景是前母子，後母唯生悌",
+      "reading": "松、景同為前母子。後母唯生悌。兩母均未名。",
+      "note": "松、景同為前母子。後母唯生悌。兩母均未名。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 61,
+      "end_codepoint": 81,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:kinship1-95",
+      "kind": "kinship",
+      "person_id": "vng_evk_5g0",
+      "source_quote": "景又曰：「松是嫡長，後母唯生悌。若從法，母亦不全。」",
+      "reading": "景指松為嫡長；母指後母。",
+      "note": "景指松為嫡長；母指後母。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 95,
+      "end_codepoint": 121,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:textual_variant1-121",
+      "kind": "textual_variant",
+      "person_id": "vng_evk_5g0",
+      "source_quote": "亦請代死",
+      "reading": "代從通志補，四庫固定本作亦請死。",
+      "note": "代從通志補，四庫固定本作亦請死。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 121,
+      "end_codepoint": 125,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:textual_variant1-144",
+      "kind": "textual_variant",
+      "person_id": "cws_lr1_e1p",
+      "source_quote": "悌亦引分，乞全兩兄供養。",
+      "reading": "通行標在母又云的引語內，乞從通志補。四庫作悌亦引分全兩兄供飬，原碼無句讀。",
+      "note": "通行標在母又云的引語內，乞從通志補。四庫作悌亦引分全兩兄供飬，原碼無句讀。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 144,
+      "end_codepoint": 156,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-074-zhang-ti-complete:source_review1-157",
+      "kind": "source_review",
+      "person_id": "ryz_6iu_17z",
+      "source_quote": "縣以上讞，帝以為孝義，特降死，後不得為例",
+      "reading": "本案特降死，保留原敘帝稱。無具名或年月。",
+      "note": "本案特降死，保留原敘帝稱。無具名或年月。",
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "start_codepoint": 157,
+      "end_codepoint": 177,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1532368,
+    "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+    "sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+    "previous_review": "source-evidence/nanshi074-xu-pu-ji/volume-reading.json",
+    "scope_decision": "據收到獨段與四庫附目定此附傳，正文及並行見證各定位。",
+    "inspected_sections": [
+      {
+        "first_line": 9,
+        "last_line": 9,
+        "start_codepoint": 0,
+        "end_codepoint": 248
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "speaker_person_id": "g4h_vbf_sjl",
+      "quote": "與弟景是前母子，後母唯生悌，松長不能教誨，乞代悌死。",
+      "start_codepoint": 68,
+      "end_codepoint": 94
+    },
+    {
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "speaker_person_id": "vng_evk_5g0",
+      "quote": "松是嫡長，後母唯生悌。若從法，母亦不全。",
+      "start_codepoint": 100,
+      "end_codepoint": 120
+    },
+    {
+      "paragraph_id": "c-nanshi-074-zhang-ti-complete:p001",
+      "speaker_person_id": "cws_lr1_e1p",
+      "quote": "悌應死，豈以弟罪枉及諸兄。悌亦引分，乞全兩兄供養。",
+      "start_codepoint": 131,
+      "end_codepoint": 156
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 11,
+      "reading": "張悌具四庫附目。",
+      "quote": "{{SK anchor|滕曇恭}}{{SK notes|徐普濟張悌等}}",
+      "start_codepoint": 2,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "本案姓名、籍與起點。",
+      "quote": "又有建康人張悌家貧無以供飬",
+      "start_codepoint": 334,
+      "end_codepoint": 347
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "兄弟、前母與後母。",
+      "quote": "悌兄松訴稱與弟景是前母子後母唯生悌",
+      "start_codepoint": 385,
+      "end_codepoint": 402
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "四庫無代、乞字。",
+      "quote": "亦請死母又云悌應死豈以弟罪枉及諸兄悌亦引分全兩兄供飬",
+      "start_codepoint": 431,
+      "end_codepoint": 457
+    },
+    {
+      "path": "source-evidence/nanshi074-teng-tan-gong/external/nanshi074-siku-ws613854.wikitext",
+      "revision": 613854,
+      "sha256": "d096d3f4533148428a23163d6becce892a20d5cba64cce468526abb4acf9381b",
+      "line": 16,
+      "reading": "結案有所限。",
+      "quote": "縣以上讞帝以為孝義特降死後不得為例",
+      "start_codepoint": 457,
+      "end_codepoint": 474
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 24,
+      "reading": "通志具本項附目。",
+      "quote": "滕曇恭{{SK notes|徐普濟張悌}}",
+      "start_codepoint": 2,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 98,
+      "reading": "通志作惟。",
+      "quote": "悌兄松訴稱與弟景是前母子後母惟生悌",
+      "start_codepoint": 369,
+      "end_codepoint": 386
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 98,
+      "reading": "通志有代。",
+      "quote": "亦請代死母又云",
+      "start_codepoint": 416,
+      "end_codepoint": 423
+    },
+    {
+      "path": "source-evidence/nanshi073-zhang-chu/external/tongzhi167-siku-ws784434.wikitext",
+      "revision": 784434,
+      "sha256": "ee6065efeb4c8e2a3c1dd5ac7108315b3a084fe2a0630f57c1772254ec1eb00c",
+      "line": 98,
+      "reading": "通志有乞。標點各從所見。",
+      "quote": "悌亦引分乞全兩兄供養",
+      "start_codepoint": 434,
+      "end_codepoint": 444
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      107,
+      108
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

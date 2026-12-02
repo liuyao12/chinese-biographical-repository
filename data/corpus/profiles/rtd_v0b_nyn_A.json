@@ -73,6 +73,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "中大通四年 → 未定"
+    },
+    {
+      "id": "th-nanshi-074-xie-lin-complete-2-37",
+      "title": "宣城王",
+      "kind": "noble_rank",
+      "mode": "attestation",
+      "person_id": "rtd_v0b_nyn_A",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-xie-lin-complete-2-37:a",
+          "paragraph_id": "c-nanshi-074-xie-lin-complete:p002",
+          "start": 37,
+          "end": 40,
+          "surface": "宣城王",
+          "person_mention_id": "c-nanshi-074-xie-lin-complete:p002:m0037",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-xie-lin-complete",
+          "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-xie-lin-complete:p002",
+          "quote": "時甘露降士林館，藺獻頌，武帝嘉之。有詔使制北兗州刺史蕭楷德政碑。又奉詔令制宣城王奉述中庸頌。後為兼散騎常侍，使魏。會侯景入附，境上交兵，藺母既慮不得還，感氣而卒。及藺還，入境夜夢不祥，旦便投列馳歸。及至，號慟嘔血，氣絕久之，水漿不入口。每哭，眼耳口鼻皆血流，經月餘日，因夜臨而卒。所制詩賦碑頌數十篇。子貞。",
+          "person_mention_id": "c-nanshi-074-xie-lin-complete:p002:m0037"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -1027,6 +1075,41 @@
       "chapter_id": "c-nanshi-072-ji-shao-yu-complete",
       "source_id": "s-nanshi-072-ji-shao-yu-complete-ws1749825",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·謝藺",
+      "paragraph_id": "c-nanshi-074-xie-lin-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "露降士林館，藺獻頌，武帝嘉之。有詔使制北兗州刺史蕭楷德政碑。又奉詔令制宣城王奉述中庸頌。後為兼散騎常侍，使魏。會侯景入附，境上交兵，藺母既慮不得還，感氣而卒。及藺還，入境夜夢不祥，旦便投列馳歸。及至，號慟嘔血，氣絕久之，水漿不入口。每哭，眼耳口鼻皆血流，經月餘日，因夜臨而卒。",
+      "paragraph_ids": [
+        "c-nanshi-074-xie-lin-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-xie-lin-complete:p002:m0037"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-xie-lin-complete:p002:m0037": "c-nanshi-074-xie-lin-complete:p002"
+      },
+      "mention_id": "c-nanshi-074-xie-lin-complete:p002:m0037",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-xie-lin-complete:p002:m0037",
+          "mention_ids": [
+            "c-nanshi-074-xie-lin-complete:p002:m0037"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-xie-lin-complete",
+      "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -1737,6 +1820,33 @@
         "transcription_layout": "songshu064_markup",
         "collation_witnesses": [
           "source-evidence/nanshi072-ji-shao-yu/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-074-xie-lin-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-xie-lin-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·謝藺",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·謝藺",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-xie-lin/volume-reading.json"
         ]
       }
     }

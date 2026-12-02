@@ -12,7 +12,56 @@
     "士繢",
     "徐叟"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-074-yin-bu-hai-complete-3-64",
+      "title": "中庶子",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "b5c_v7o_svc_A",
+      "attestations": [
+        {
+          "id": "th-nanshi-074-yin-bu-hai-complete-3-64:a",
+          "paragraph_id": "c-nanshi-074-yin-bu-hai-complete:p003",
+          "start": 64,
+          "end": 67,
+          "surface": "中庶子",
+          "person_mention_id": "c-nanshi-074-yin-bu-hai-complete:p003:m0067",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-074",
+          "chapter_id": "c-nanshi-074-yin-bu-hai-complete",
+          "source_id": "s-nanshi-074-yin-bu-hai-complete-ws1532368",
+          "paragraph_id": "c-nanshi-074-yin-bu-hai-complete:p003",
+          "quote": "侯景之亂，不害從簡文入台。及台城陷，簡文在中書省，景帶甲將兵，入朝陛見，過謁簡文，衝突左右，甚不遜，侍衛者莫不驚恐辟易，唯不害與中庶子徐摛侍側不動。簡文為景所幽，遣人請不害與居處，景許之，不害供侍益謹。",
+          "person_mention_id": "c-nanshi-074-yin-bu-hai-complete:p003:m0067"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -516,6 +565,41 @@
       "chapter_id": "c-nanshi-071-qi-gun-complete",
       "source_id": "s-nanshi-071-qi-gun-complete-ws1532354",
       "work_title": "南史"
+    },
+    {
+      "number": 74,
+      "category": "",
+      "title": "南史卷七十四·殷不害",
+      "paragraph_id": "c-nanshi-074-yin-bu-hai-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "朝陛見，過謁簡文，衝突左右，甚不遜，侍衛者莫不驚恐辟易，唯不害與中庶子徐摛侍側不動。簡文為景所幽，遣人請不害與居處，景許之，不害供侍益謹。",
+      "paragraph_ids": [
+        "c-nanshi-074-yin-bu-hai-complete:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-074-yin-bu-hai-complete:p003:m0067"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-074-yin-bu-hai-complete:p003:m0067": "c-nanshi-074-yin-bu-hai-complete:p003"
+      },
+      "mention_id": "c-nanshi-074-yin-bu-hai-complete:p003:m0067",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-074-yin-bu-hai-complete:p003:m0067",
+          "mention_ids": [
+            "c-nanshi-074-yin-bu-hai-complete:p003:m0067"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "chapter_id": "c-nanshi-074-yin-bu-hai-complete",
+      "source_id": "s-nanshi-074-yin-bu-hai-complete-ws1532368",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -729,6 +813,33 @@
         "transcription_layout": "songshu064_markup",
         "collation_witnesses": [
           "source-evidence/nanshi071-qi-gun/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-074-yin-bu-hai-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-074",
+      "source_id": "s-nanshi-074-yin-bu-hai-complete-ws1532368",
+      "source": {
+        "title": "南史卷七十四·殷不害",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1532368",
+        "revision_id": 1532368,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十四·殷不害",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi074-ws1532368.wikitext",
+        "raw_file_sha256": "48a4972a2fb5654e3c41602203f6ff28da37d9a7b22dc2dbc47a3bc779c09c9e",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi074-yin-bu-hai/volume-reading.json"
         ]
       }
     }
@@ -1003,6 +1114,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-062-xu-chi-complete",
       "source_id": "s-nanshi-062-xu-chi-complete-ws2642929"
+    },
+    {
+      "id": "c-nanshi-074-yin-bu-hai-complete:source_review3-60",
+      "kind": "source_review",
+      "person_id": "b5c_v7o_svc_A",
+      "source_quote": "唯不害與中庶子徐摛侍側不動",
+      "reading": "陳書與南史同載二人侍側。",
+      "note": "陳書與南史同載二人侍側。",
+      "paragraph_id": "c-nanshi-074-yin-bu-hai-complete:p003",
+      "start_codepoint": 60,
+      "end_codepoint": 73,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-074-yin-bu-hai-complete",
+      "source_id": "s-nanshi-074-yin-bu-hai-complete-ws1532368"
     }
   ],
   "person_ids": [

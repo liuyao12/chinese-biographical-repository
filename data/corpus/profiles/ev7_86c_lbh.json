@@ -9,7 +9,56 @@
     "謝元",
     "元"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-075-lei-ci-zong-complete-2-85",
+      "title": "司徒參軍",
+      "kind": "office",
+      "mode": "attestation",
+      "person_id": "ev7_86c_lbh",
+      "attestations": [
+        {
+          "id": "th-nanshi-075-lei-ci-zong-complete-2-85:a",
+          "paragraph_id": "c-nanshi-075-lei-ci-zong-complete:p002",
+          "start": 85,
+          "end": 89,
+          "surface": "司徒參軍",
+          "person_mention_id": "c-nanshi-075-lei-ci-zong-complete:p002:m0089",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-075",
+          "chapter_id": "c-nanshi-075-lei-ci-zong-complete",
+          "source_id": "s-nanshi-075-lei-ci-zong-complete-ws11123045",
+          "paragraph_id": "c-nanshi-075-lei-ci-zong-complete:p002",
+          "quote": "宋元嘉十五年，徵至都，開館於雞籠山，聚徒教授，置生百餘人。會稽朱膺之、潁川庾蔚之並以儒學總監諸生。時國子學未立，上留意藝文，使丹陽尹何尚之立玄學，太子率更令何承天立史學，司徒參軍謝元立文學，凡四學並建。車駕數至次宗館，資給甚厚。久之，還廬山，公卿以下並設祖道。後又征詣都，為築室於鍾山西岩下，謂之招隱館，使為皇太子、諸王講喪服經。次宗不入公門，乃使自華林東門入延賢堂就業。二十五年，卒於鍾山。子肅之頗傳其業。",
+          "person_mention_id": "c-nanshi-075-lei-ci-zong-complete:p002:m0089"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所見原官稱，未載全任期。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -100,10 +149,72 @@
       "chapter_id": "c-songshu-064-hechengtian-complete",
       "source_id": "s-songshu-064-hechengtian-complete-ws1748217",
       "work_title": "宋書"
+    },
+    {
+      "number": 75,
+      "category": "",
+      "title": "南史卷七十五·雷次宗",
+      "paragraph_id": "c-nanshi-075-lei-ci-zong-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "立，上留意藝文，使丹陽尹何尚之立玄學，太子率更令何承天立史學，司徒參軍謝元立文學，凡四學並建。車駕數至次宗館，資給甚厚。久之，還廬山，公卿以下並設祖道。後又征詣都，為築室於鍾山西岩下，謂之招隱館，使為皇太子、諸王講喪服經。次宗不入公門，乃使自華林東門入延賢堂就業。二十五年，",
+      "paragraph_ids": [
+        "c-nanshi-075-lei-ci-zong-complete:p002"
+      ],
+      "mention_ids": [
+        "c-nanshi-075-lei-ci-zong-complete:p002:m0089"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-075-lei-ci-zong-complete:p002:m0089": "c-nanshi-075-lei-ci-zong-complete:p002"
+      },
+      "mention_id": "c-nanshi-075-lei-ci-zong-complete:p002:m0089",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-075-lei-ci-zong-complete:p002:m0089",
+          "mention_ids": [
+            "c-nanshi-075-lei-ci-zong-complete:p002:m0089"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "chapter_id": "c-nanshi-075-lei-ci-zong-complete",
+      "source_id": "s-nanshi-075-lei-ci-zong-complete-ws11123045",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-075-lei-ci-zong-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-075",
+      "source_id": "s-nanshi-075-lei-ci-zong-complete-ws11123045",
+      "source": {
+        "title": "南史卷七十五·雷次宗",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=11123045",
+        "revision_id": 11123045,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十五·雷次宗",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+        "raw_file_sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi075-lei-ci-zong/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-songshu-064-hechengtian-complete",
       "work_id": "w-songshu",
@@ -138,6 +249,20 @@
   "dates": [],
   "name_components": [],
   "source_reading_cases": [
+    {
+      "id": "c-nanshi-075-lei-ci-zong-complete:identity2-85",
+      "kind": "identity",
+      "person_id": "ev7_86c_lbh",
+      "source_quote": "司徒參軍謝元立文學",
+      "reading": "宋書、通鑑同作謝元。通鑑明為謝靈運從祖弟；四庫轉錄用玄異體，嘉靖形見玄。",
+      "note": "宋書、通鑑同作謝元。通鑑明為謝靈運從祖弟；四庫轉錄用玄異體，嘉靖形見玄。",
+      "paragraph_id": "c-nanshi-075-lei-ci-zong-complete:p002",
+      "start_codepoint": 85,
+      "end_codepoint": 94,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-075-lei-ci-zong-complete",
+      "source_id": "s-nanshi-075-lei-ci-zong-complete-ws11123045"
+    },
     {
       "id": "c-songshu-064-hechengtian-complete:identity21-63",
       "kind": "identity",

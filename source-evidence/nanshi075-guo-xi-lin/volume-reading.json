@@ -1,0 +1,221 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五郭希林",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三郭希林與子蒙",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "title": "《晉書》卷九十四郭翻",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=5854886"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 14,
+      "half": "右",
+      "received_line": 102,
+      "quote": "郭希林，武昌人也",
+      "reading": "郭希林武昌、曾祖翻、卒及子蒙，同葉續劉凝之。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=14",
+      "crop_box": [
+        839,
+        228,
+        952,
+        968
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "495e7bc323809c4b301a8e8f9621e18c6c807f973a6b91d5809e452c2768d203",
+      "crop_sha256": "df4bc053aa505ebb6fcc07bddf0d05a24fd24436c5d19270bbe14bb72af21b98",
+      "local_crop_filename": "pdf-14-guo-xi-lin.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "郭希林",
+      "raw_spans": [
+        {
+          "first_line": 102,
+          "last_line": 102,
+          "start_codepoint": 0,
+          "end_codepoint": 44,
+          "opening": "郭希林，武昌人也。曾祖翻",
+          "closing": "就，卒。子蒙亦隱居不仕。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-guo-xi-lin-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "k8g_23w_bip",
+      "source_quote": "郭希林，武昌人也",
+      "reading": "南史稱武昌，宋書詳武昌武昌。",
+      "note": "南史稱武昌，宋書詳武昌武昌。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:kinship1-9",
+      "kind": "kinship",
+      "person_id": "67n_0lq_o3t",
+      "source_quote": "曾祖翻，晉世高尚不仕",
+      "reading": "與宋書曾祖翻同，晉書有郭翻本傳；中間兩代姓名在此兩傳均未列。",
+      "note": "與宋書曾祖翻同，晉書有郭翻本傳；中間兩代姓名在此兩傳均未列。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:chronology1-20",
+      "kind": "chronology",
+      "person_id": "k8g_23w_bip",
+      "source_quote": "希林少守家業，徵召一無所就，卒",
+      "reading": "南史徵召總稱，宋書記元嘉初及續徵諸職皆不就，十年（433）卒，年四十七。",
+      "note": "南史徵召總稱，宋書記元嘉初及續徵諸職皆不就，十年（433）卒，年四十七。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-guo-xi-lin-complete:kinship1-36",
+      "kind": "kinship",
+      "person_id": "8km_r6e_l3d",
+      "source_quote": "子蒙亦隱居不仕",
+      "reading": "宋書另記泰始中蔡興宗辟而不就。史記漢人郭蒙另人。",
+      "note": "宋書另記泰始中蔡興宗辟而不就。史記漢人郭蒙另人。",
+      "paragraph_id": "c-nanshi-075-guo-xi-lin-complete:p001",
+      "start_codepoint": 36,
+      "end_codepoint": 43,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-lei-ci-zong/volume-reading.json",
+    "scope_decision": "郭希林一原行。子蒙在南史只記亦隱居不仕，保留在父傳同段，宋書另有具體被辟記事。",
+    "inspected_sections": [
+      {
+        "first_line": 102,
+        "last_line": 102,
+        "start_codepoint": 0,
+        "end_codepoint": 44
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 26,
+      "reading": "武昌及曾祖。",
+      "quote": "郭希林武昌人也曾祖翻晉世髙尚不仕",
+      "start_codepoint": 2,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 26,
+      "reading": "子蒙。",
+      "quote": "子蒙亦隱居不仕",
+      "start_codepoint": 31,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 157,
+      "reading": "本籍具郡縣。",
+      "quote": "郭希林，武昌武昌人也。曾祖翻，晉世髙尚不仕",
+      "start_codepoint": 0,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 157,
+      "reading": "元嘉十年為433年。",
+      "quote": "十年，卒，時年四十七",
+      "start_codepoint": 172,
+      "end_codepoint": 182
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 159,
+      "reading": "宋書另有徵辟細節。",
+      "quote": "子蒙，亦隱居不仕。泰始中，郢州刺史蔡興宗-{辟}-爲主簿，不就",
+      "start_codepoint": 0,
+      "end_codepoint": 31
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "line": 108,
+      "reading": "郭翻字及同籍。",
+      "quote": "郭翻，字長翔，武昌人也",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "line": 108,
+      "reading": "先人辭徵的獨立見證。",
+      "quote": "翻少有志操，辭州郡辟及賢良之舉",
+      "start_codepoint": 31,
+      "end_codepoint": 46
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      14
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

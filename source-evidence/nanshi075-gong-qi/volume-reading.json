@@ -1,0 +1,252 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五龔祈",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三龔祈",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "title": "《晉書》卷九十四龔玄之",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=5854886"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 15,
+      "half": "右",
+      "received_line": 114,
+      "quote": "龔祈字孟道，武陵漢壽人也",
+      "reading": "嘉靖蓋道、從祖玄之、父黎人、范述稱仙人，四十二歲。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=15",
+      "crop_box": [
+        889,
+        219,
+        1133,
+        950
+      ],
+      "raster_size": [
+        1200,
+        1060
+      ],
+      "raster_sha256": "8c75a2d73a0ed41b89569abb8dc446153b01a6a023c52bf0b39d2b44119bd06b",
+      "crop_sha256": "c7de066830d484e672d941d3a2e96ba1469ca0b82eeb4931f50fdf0fd82efcc0",
+      "local_crop_filename": "pdf-15-gong-qi.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "龔祈",
+      "raw_spans": [
+        {
+          "first_line": 114,
+          "last_line": 114,
+          "start_codepoint": 0,
+          "end_codepoint": 165,
+          "opening": "龔祈字孟道<ref>龔祈",
+          "closing": "言不及世事。卒年四十二。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-gong-qi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-gong-qi-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "r4o_ihi_ags",
+      "source_quote": "龔祈字孟道，武陵漢壽人也",
+      "reading": "通行據宋書孟道，嘉靖蓋道、四庫盖道，郡縣同。",
+      "note": "通行據宋書孟道，嘉靖蓋道、四庫盖道，郡縣同。",
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-gong-qi-complete:kinship1-13",
+      "kind": "kinship",
+      "person_id": "3ia_hpd_waz",
+      "source_quote": "從祖玄之，父黎人，並不應徵辟",
+      "reading": "玄之於本傳稱從祖，晉書另見龔玄之武陵漢壽人、字道玄。父名黎人在南史，宋書黎民。",
+      "note": "玄之於本傳稱從祖，晉書另見龔玄之武陵漢壽人、字道玄。父名黎人在南史，宋書黎民。",
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "start_codepoint": 13,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-gong-qi-complete:textual_variant1-39",
+      "kind": "textual_variant",
+      "person_id": "9hw_56y_6y9",
+      "source_quote": "中書郎範述見之歎曰",
+      "reading": "通行範，嘉靖、四庫、宋書范。同官同評，范述曾另有傳。",
+      "note": "通行範，嘉靖、四庫、宋書范。同官同評，范述曾另有傳。",
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "start_codepoint": 39,
+      "end_codepoint": 48,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-gong-qi-complete:source_review1-59",
+      "kind": "source_review",
+      "person_id": "r4o_ihi_ags",
+      "source_quote": "自少及長，徵辟一無所就",
+      "reading": "宋書補十四歲首舉與謝晦等辟召，皆未就。",
+      "note": "宋書補十四歲首舉與謝晦等辟召，皆未就。",
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "start_codepoint": 59,
+      "end_codepoint": 70,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-gong-qi-complete:chronology1-83",
+      "kind": "chronology",
+      "person_id": "r4o_ihi_ags",
+      "source_quote": "卒年四十二",
+      "reading": "四十二是卒齒，宋書補元嘉十七年（440），南史無年。",
+      "note": "四十二是卒齒，宋書補元嘉十七年（440），南史無年。",
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "start_codepoint": 83,
+      "end_codepoint": 88,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-liu-ning-zhi/volume-reading.json",
+    "scope_decision": "龔祈單段至四十二卒，並讀晉書玄之、宋書父名和表字，留從祖原稱。",
+    "inspected_sections": [
+      {
+        "first_line": 114,
+        "last_line": 114,
+        "start_codepoint": 0,
+        "end_codepoint": 165
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "paragraph_id": "c-nanshi-075-gong-qi-complete:p001",
+      "speaker_person_id": "9hw_56y_6y9",
+      "quote": "此荊楚之仙人也。",
+      "start_codepoint": 50,
+      "end_codepoint": 58
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 28,
+      "reading": "盖道。",
+      "quote": "龔祈字盖道武陵漢壽人也",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 28,
+      "reading": "從祖及黎人。",
+      "quote": "從祖{{SKchar|2593}}之父黎人",
+      "start_codepoint": 13,
+      "end_codepoint": 34
+    },
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 28,
+      "reading": "范、僊字。",
+      "quote": "中書郎范述見之歎曰此荆楚之僊人也",
+      "start_codepoint": 48,
+      "end_codepoint": 64
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 98,
+      "reading": "孟道、黎民。",
+      "quote": "龔祈字孟道，武陵漢壽人也。從祖玄之，父黎民",
+      "start_codepoint": 0,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 100,
+      "reading": "范述中書郎。",
+      "quote": "中書郎-{范}-述見而嘆曰：「此荊楚仙人也。」",
+      "start_codepoint": 69,
+      "end_codepoint": 92
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 100,
+      "reading": "440年與四十二。",
+      "quote": "元嘉十七年，卒，時年四十二",
+      "start_codepoint": 165,
+      "end_codepoint": 178
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "line": 172,
+      "reading": "同里從祖的本傳。",
+      "quote": "龔玄之，字道玄，武陵漢壽人也",
+      "start_codepoint": 2,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/jin094-roll/ws5854886.wikitext",
+      "revision": 5854886,
+      "sha256": "e392273c22b15392b11dc8bc8f8b7a6b5d6294a6e913c9bde9d57a61fb9c76ff",
+      "line": 172,
+      "reading": "龔玄之辭任的本傳見證。",
+      "quote": "州舉秀才，公府辟，不就",
+      "start_codepoint": 42,
+      "end_codepoint": 53
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      15
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

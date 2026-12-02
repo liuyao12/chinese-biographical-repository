@@ -1,0 +1,182 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "title": "《南史》四庫本卷七十五孔默之",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754424"
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "title": "《宋書》卷九十三孔淳之附孔默之",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755"
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/song69-ws2590015.wikitext",
+      "title": "《宋書》卷六十九范曄",
+      "revision": 2590015,
+      "sha256": "b913ee9f2e255e3f6e3658c383d53fbd5d110320ece37addfb555c9c06ae0d7a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2590015"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 75,
+      "quote": "默之儒學，注谷梁春秋",
+      "reading": "元嘉七年卒以下另記默之注穀梁與子熙先，左續周續之。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        749,
+        228,
+        849,
+        966
+      ],
+      "raster_size": [
+        1200,
+        1061
+      ],
+      "raster_sha256": "1ab08ebfdb5022a6d85a09521aea205e8d902e83815c6cd5468341c6ee4fffe9",
+      "crop_sha256": "3e0afbdd1627f15d4ff86b355be5b44fcb3db7ff1c3f376c11e12271bd3acf47",
+      "local_crop_filename": "pdf-11-kong-mo-zhi.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孔默之",
+      "raw_spans": [
+        {
+          "first_line": 75,
+          "last_line": 75,
+          "start_codepoint": 0,
+          "end_codepoint": 23,
+          "opening": "默之儒學，注谷梁春秋。默",
+          "closing": "默之子熙先，事在范曄傳。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-075-kong-mo-zhi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-075-kong-mo-zhi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "vhw_07a_wzm_AB",
+      "source_quote": "默之儒學，注谷梁春秋",
+      "reading": "前段稱淳之弟默之、廣州刺史，這裡另載其儒學、谷梁注。宋書穀梁、四庫榖梁各留原字。",
+      "note": "前段稱淳之弟默之、廣州刺史，這裡另載其儒學、谷梁注。宋書穀梁、四庫榖梁各留原字。",
+      "paragraph_id": "c-nanshi-075-kong-mo-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-075-kong-mo-zhi-complete:kinship1-11",
+      "kind": "kinship",
+      "person_id": "vhw_07a_wzm_ABA",
+      "source_quote": "默之子熙先，事在范曄傳",
+      "reading": "熙先為默之子；本卷明指范曄傳。宋書卷六十九並具默之任廣州與父子原文。",
+      "note": "熙先為默之子；本卷明指范曄傳。宋書卷六十九並具默之任廣州與父子原文。",
+      "paragraph_id": "c-nanshi-075-kong-mo-zhi-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 11123045,
+    "raw_path": "source-evidence/nanqi054-roll/external/nanshi075-ws11123045.wikitext",
+    "sha256": "8c6fe14d9167787359a311e570c7ca3f3edcb584b6939a2a80d4c9ac6dda6d01",
+    "previous_review": "source-evidence/nanshi075-kong-chun-zhi/volume-reading.json",
+    "scope_decision": "孔默之獨段注書，附兒子另傳指引。孔熙先本事在范曄傳，本卷存指引及父子。",
+    "inspected_sections": [
+      {
+        "first_line": 75,
+        "last_line": 75,
+        "start_codepoint": 0,
+        "end_codepoint": 23
+      }
+    ]
+  },
+  "documents": [
+    {
+      "kind": "commentary",
+      "title": "谷梁春秋注〔據正文題〕",
+      "author_person_id": "vhw_07a_wzm_AB",
+      "spans": [
+        {
+          "paragraph_id": "c-nanshi-075-kong-mo-zhi-complete:p001",
+          "quote": "注谷梁春秋",
+          "start_codepoint": 5,
+          "end_codepoint": 10
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi075-tao-qian/external/nanshi075-siku-ws754424.wikitext",
+      "revision": 754424,
+      "sha256": "2498b028cbf4da7537b9e9f115d7c5f540dcf5fb23e7182deb571f0a6e01e707",
+      "line": 21,
+      "reading": "榖梁、父子及附引。",
+      "quote": "黙之儒學注榖梁春秋黙之子熙先事在范曄傳",
+      "start_codepoint": 810,
+      "end_codepoint": 829
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 82,
+      "reading": "穀梁注。",
+      "quote": "默之儒學，注-{穀}-梁春秋",
+      "start_codepoint": 184,
+      "end_codepoint": 198
+    },
+    {
+      "path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
+      "revision": 1962755,
+      "sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
+      "line": 84,
+      "reading": "明載父子並另傳。",
+      "quote": "默之子熙先，事在-{范}-曄傳",
+      "start_codepoint": 0,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/song69-ws2590015.wikitext",
+      "revision": 2590015,
+      "sha256": "b913ee9f2e255e3f6e3658c383d53fbd5d110320ece37addfb555c9c06ae0d7a",
+      "line": 44,
+      "reading": "父默之及廣州任。",
+      "quote": "初熙先父默之為廣州刺史",
+      "start_codepoint": 44,
+      "end_codepoint": 55
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      11
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}
