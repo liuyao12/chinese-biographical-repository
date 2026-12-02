@@ -1,0 +1,451 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "title": "《南史》四庫本卷七十九",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613878"
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "title": "《宋書》卷九十七豫州蠻",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638628"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 106,
+      "half": "左",
+      "received_line": 97,
+      "quote": "西陽有巴水、蘄水、希水",
+      "reading": "嘉靖左半起豫州，並見劉臺與司馬黑石。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=106",
+      "crop_box": [
+        32,
+        222,
+        593,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1066
+      ],
+      "raster_sha256": "5a27fa4fa63b90fbe0838c3a1323ad7fc0a154c758472360b921ba50717c3026",
+      "crop_sha256": "8ec8beecde0043af45e8cf4a84fc8094c700fad4a32d946d118d0b5e70563538",
+      "local_crop_filename": "pdf-106-yu-zhou-opening.jpg"
+    },
+    {
+      "pdf_page": 107,
+      "half": "右",
+      "received_line": 101,
+      "quote": "成邪財死，子婆思襲爵",
+      "reading": "右半保兩則事件和田益之等職爵，後接西域序。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=107",
+      "crop_box": [
+        621,
+        221,
+        1168,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1d6c6cbd05d5da74e1d5fa1df60a214497c53177a7afa613274173ffdfdd5320",
+      "crop_sha256": "7a63f206e36d447b83e3721b3deab1c3fb3db071535a0893ea30239ed685049e",
+      "local_crop_filename": "pdf-107-yu-zhou-ending.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "豫州蠻",
+      "raw_spans": [
+        {
+          "first_line": 97,
+          "last_line": 97,
+          "start_codepoint": 0,
+          "end_codepoint": 90,
+          "opening": "　　'''豫州蠻'''，",
+          "closing": "南極江、漢，地方數千里。"
+        },
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 0,
+          "end_codepoint": 47,
+          "opening": "　　宋{{YL|元嘉二十",
+          "closing": "破大雷戍，略公私船入湖。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-yu-zhou-communities-complete:p001",
+        "c-nanshi-079-yu-zhou-communities-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "司馬黑石與文山羅",
+      "raw_spans": [
+        {
+          "first_line": 99,
+          "last_line": 99,
+          "start_codepoint": 47,
+          "end_codepoint": 271,
+          "opening": "有亡命司馬黑石逃在蠻中，",
+          "closing": "玄謨。孝武使于壽陽斬之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "田益之、成邪財與西陽",
+      "raw_spans": [
+        {
+          "first_line": 101,
+          "last_line": 101,
+          "start_codepoint": 0,
+          "end_codepoint": 127,
+          "opening": "　　明帝初即位，四方反叛",
+          "closing": "，子婆思襲爵-{云}-。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-079-xi-yang-leaders-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-079-yu-zhou-communities-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "b5n_vhe_ni0",
+      "source_quote": "豫州蠻，稟君後也",
+      "reading": "先世傳聞稱稟君，與宋書作廩君及本書另稱盤瓠的荊雍傳各按所見。",
+      "note": "先世傳聞稱稟君，與宋書作廩君及本書另稱盤瓠的荊雍傳各按所見。",
+      "paragraph_id": "c-nanshi-079-yu-zhou-communities-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-yu-zhou-communities-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "o3a_gkr_hwz",
+      "source_quote": "宋元嘉二十八年，西陽蠻殺南川令劉台",
+      "reading": "451年。嘉靖、四庫、宋書臺；宋書另記并其家口。",
+      "note": "451年。嘉靖、四庫、宋書臺；宋書另記并其家口。",
+      "paragraph_id": "c-nanshi-079-yu-zhou-communities-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 17,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:chronology1-31",
+      "kind": "chronology",
+      "person_id": "408_ce3_5d8",
+      "source_quote": "孝武大明四年，又遣慶之討西陽蠻",
+      "reading": "460年。此前元嘉二十九年（452）新蔡、大雷戍為另一次。",
+      "note": "460年。此前元嘉二十九年（452）新蔡、大雷戍為另一次。",
+      "paragraph_id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001",
+      "start_codepoint": 31,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:source_review1-62",
+      "kind": "source_review",
+      "person_id": "joa_7jo_o64",
+      "source_quote": "其一名智，黑石號曰太公，以為謀主",
+      "reading": "保留智與司馬黑石兩名，書中「太公」的施受可有不同斷法，暫留為原句。",
+      "note": "保留智與司馬黑石兩名，書中「太公」的施受可有不同斷法，暫留為原句。",
+      "paragraph_id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001",
+      "start_codepoint": 62,
+      "end_codepoint": 78,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:textual_variant1-99",
+      "kind": "textual_variant",
+      "person_id": "qaf_wgv_x0c",
+      "source_quote": "蠻文山羅等討禽續之",
+      "reading": "南史山，宋書小。原段續之號梁王。",
+      "note": "南史山，宋書小。原段續之號梁王。",
+      "paragraph_id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001",
+      "start_codepoint": 99,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:kinship1-116",
+      "kind": "kinship",
+      "person_id": "gi3_uzb_ido",
+      "source_quote": "山羅等相率斬世財父子六人",
+      "reading": "世財與子共為六人，諸子不具名；下文成邪財的父子另段。",
+      "note": "世財與子共為六人，諸子不具名；下文成邪財的父子另段。",
+      "paragraph_id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001",
+      "start_codepoint": 116,
+      "end_codepoint": 128,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:textual_variant1-155",
+      "kind": "textual_variant",
+      "person_id": "0lw_a1y_5dw",
+      "source_quote": "蠻乃執智、安陽二人，送詣玄謨",
+      "reading": "嘉靖及四庫同列二人。宋書本文於智後多黑石二字，校記據數及本史疑衍。兩史分見；司馬黑石後事無確證。",
+      "note": "嘉靖及四庫同列二人。宋書本文於智後多黑石二字，校記據數及本史疑衍。兩史分見；司馬黑石後事無確證。",
+      "paragraph_id": "c-nanshi-079-hei-shi-and-wen-shan-luo-complete:p001",
+      "start_codepoint": 155,
+      "end_codepoint": 169,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-xi-yang-leaders-complete:chronology1-11",
+      "kind": "chronology",
+      "person_id": "bso_w7a_6rc",
+      "source_quote": "及南賊敗於鵲尾，西陽蠻田益之、田義之、成邪財、田光興等起義",
+      "reading": "宋明帝初，以劉子勛之亂情節繫泰始二年（466）；本篇不明三位田氏親屬。",
+      "note": "宋明帝初，以劉子勛之亂情節繫泰始二年（466）；本篇不明三位田氏親屬。",
+      "paragraph_id": "c-nanshi-079-xi-yang-leaders-complete:p001",
+      "start_codepoint": 11,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-xi-yang-leaders-complete:source_review1-76",
+      "kind": "source_review",
+      "person_id": "yei_9ed_yir",
+      "source_quote": "以義之為宋安太守，光興為光城太守",
+      "reading": "本篇與宋書同任兩郡；宋書另稱田光興龍驤將軍。",
+      "note": "本篇與宋書同任兩郡；宋書另稱田光興龍驤將軍。",
+      "paragraph_id": "c-nanshi-079-xi-yang-leaders-complete:p001",
+      "start_codepoint": 76,
+      "end_codepoint": 92,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-xi-yang-leaders-complete:source_review1-93",
+      "kind": "source_review",
+      "person_id": "wve_hiy_grg",
+      "source_quote": "封益之邊城縣王，成邪財陽城縣王",
+      "reading": "兩冊分別，宋書載食邑四百一十一戶與三千戶，各依原文另存。",
+      "note": "兩冊分別，宋書載食邑四百一十一戶與三千戶，各依原文另存。",
+      "paragraph_id": "c-nanshi-079-xi-yang-leaders-complete:p001",
+      "start_codepoint": 93,
+      "end_codepoint": 108,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-079-xi-yang-leaders-complete:kinship1-109",
+      "kind": "kinship",
+      "person_id": "jzz_3ki_k4u",
+      "source_quote": "成邪財死，子婆思襲爵",
+      "reading": "父子明文。宋書另記婆思輔國將軍、武騎常侍。",
+      "note": "父子明文。宋書另記婆思輔國將軍、武騎常侍。",
+      "paragraph_id": "c-nanshi-079-xi-yang-leaders-complete:p001",
+      "start_codepoint": 109,
+      "end_codepoint": 119,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2638633,
+    "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+    "sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+    "previous_review": "source-evidence/nanshi079-jing-yong/volume-reading.json",
+    "scope_decision": "豫州粗體原題、地望及元嘉初事同段。司馬黑石至文山羅事件和田益之等起事各保完整引文，死者、爵位、親稱逐一核對。",
+    "inspected_sections": [
+      {
+        "first_line": 97,
+        "last_line": 97,
+        "start_codepoint": 0,
+        "end_codepoint": 90
+      },
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 0,
+        "end_codepoint": 47
+      },
+      {
+        "first_line": 99,
+        "last_line": 99,
+        "start_codepoint": 47,
+        "end_codepoint": 271
+      },
+      {
+        "first_line": 101,
+        "last_line": 101,
+        "start_codepoint": 0,
+        "end_codepoint": 127
+      }
+    ]
+  },
+  "source_only_readings": [
+    {
+      "paragraph_id": "c-nanshi-079-yu-zhou-communities-complete:p001",
+      "note": "四庫正文蘄，考證監本訛斬；嘉靖作斬，通行蘄。",
+      "quote": "西陽有巴水、蘄水、希水、赤亭水、西歸水",
+      "start_codepoint": 21,
+      "end_codepoint": 40
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 26,
+      "reading": "四庫及通行初稱稟君。",
+      "quote": "豫州蠻稟君後也",
+      "start_codepoint": 2,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 26,
+      "reading": "四庫臺，通行台。",
+      "quote": "西陽蠻殺南川令劉臺",
+      "start_codepoint": 79,
+      "end_codepoint": 88
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 26,
+      "reading": "四庫無原標點，依全句保留稱號歧解。",
+      "quote": "其一名智黑石號曰太公以為謀主",
+      "start_codepoint": 167,
+      "end_codepoint": 181
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 26,
+      "reading": "四庫二人為智、安陽。",
+      "quote": "蠻乃執智安陽二人",
+      "start_codepoint": 262,
+      "end_codepoint": 270
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 26,
+      "reading": "成邪財、婆思父子。",
+      "quote": "成邪財死子婆思襲爵",
+      "start_codepoint": 389,
+      "end_codepoint": 398
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 48,
+      "reading": "四庫考證附蘄、斬。",
+      "quote": "蘄監本訛斬今從閣本",
+      "start_codepoint": 26,
+      "end_codepoint": 35
+    },
+    {
+      "path": "source-evidence/nanshi079-gao-ju-li/external/nanshi079-siku-ws613878.wikitext",
+      "revision": 613878,
+      "sha256": "f111cf416a762203aaa7aca766f2d0a25416e5dc1cf8178d39845227553c73b4",
+      "line": 49,
+      "reading": "四庫考證附岨、屺。",
+      "quote": "岨監本訛屺今从閣本",
+      "start_codepoint": 9,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 156,
+      "reading": "元嘉二十八年（451），劉臺及家口見宋書。",
+      "quote": "西陽蠻殺南川令劉臺，并其家口",
+      "start_codepoint": 14,
+      "end_codepoint": 28
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 156,
+      "reading": "宋書作小，南史作山。",
+      "quote": "蠻文小羅等討禽續之，",
+      "start_codepoint": 177,
+      "end_codepoint": 187
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 156,
+      "reading": "宋書原末列黑石，校記舉南史判二字疑衍。",
+      "quote": "蠻乃執智黑石、安陽二人送詣玄謨，",
+      "start_codepoint": 268,
+      "end_codepoint": 284
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 158,
+      "reading": "明帝執政初的西陽情節。",
+      "quote": "西陽蠻田益之、田義之、成邪財、田光興等起義攻郢州",
+      "start_codepoint": 75,
+      "end_codepoint": 99
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 158,
+      "reading": "宋書補食邑數。",
+      "quote": "封益之邊城縣王，食邑四百一十一戶，成邪財陽城縣王，食邑三千戶",
+      "start_codepoint": 188,
+      "end_codepoint": 218
+    },
+    {
+      "path": "source-evidence/nanqi058-roll/external/song097-ws2638628.wikitext",
+      "revision": 2638628,
+      "sha256": "f50df443dc0e08edd2611e9ca4eee6e0c41b807035895e44943b54df66444b8c",
+      "line": 158,
+      "reading": "宋書續婆思軍號與常侍。",
+      "quote": "成邪財死，子婆思襲爵，為輔國將軍、武騎常侍",
+      "start_codepoint": 252,
+      "end_codepoint": 273
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      106,
+      107
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "title": "《南史》四庫本卷八十",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613882"
+    },
+    {
+      "path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+      "title": "《南史》卷七十六釋寶志本傳",
+      "revision": 1532396,
+      "sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1532396"
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "title": "《資治通鑑》卷一六四",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2310031"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 136,
+      "half": "右",
+      "received_line": 131,
+      "quote": "又大同中，太醫令朱耽",
+      "reading": "右半依次見字讖、始末兩日及朱耽夢事。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=136",
+      "crop_box": [
+        607,
+        224,
+        1144,
+        975
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "23b0d197d73dc76c050a5753424eddaf7884424b4ef187ed674159c3cd47c2bd",
+      "crop_sha256": "9015bde46959c5aa297e1e0b351937d446d9cdeea8e37f6f2af71fed588b6b4f",
+      "local_crop_filename": "pdf-136-hou-jing-name-omens.jpg"
+    },
+    {
+      "pdf_page": 136,
+      "half": "全",
+      "received_line": 133,
+      "quote": "及景將敗，有僧通道人者",
+      "reading": "靠中右出通道人，靠中左續其語；景陽山為地名。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=136",
+      "crop_box": [
+        318,
+        221,
+        706,
+        970
+      ],
+      "raster_size": [
+        1200,
+        1070
+      ],
+      "raster_sha256": "23b0d197d73dc76c050a5753424eddaf7884424b4ef187ed674159c3cd47c2bd",
+      "crop_sha256": "fcc3af01e4cb4f87b1904415125d07866448e3746319e56693a5f66291e57048",
+      "local_crop_filename": "pdf-136-tong-dao-ren.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "釋寶志語侯景",
+      "raw_spans": [
+        {
+          "first_line": 131,
+          "last_line": 131,
+          "start_codepoint": 0,
+          "end_codepoint": 122,
+          "opening": "天監中，沙門釋寶志曰：「",
+          "closing": "湘，景奔敗處。其言皆驗。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-shi-bao-zhi-hou-jing-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "侯景字讖與在位日數",
+      "raw_spans": [
+        {
+          "first_line": 131,
+          "last_line": 131,
+          "start_codepoint": 122,
+          "end_codepoint": 255,
+          "opening": "景常謂人曰：「侯字人邊作",
+          "closing": "宮殿足滿十旬，其言竟驗。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-hou-jing-name-omens-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "朱耽夢記",
+      "raw_spans": [
+        {
+          "first_line": 131,
+          "last_line": 131,
+          "start_codepoint": 255,
+          "end_codepoint": 319,
+          "opening": "又大同中，太醫令朱耽嘗直",
+          "closing": "而天子蒙塵，景登正殿焉。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-zhu-dan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "通道人",
+      "raw_spans": [
+        {
+          "first_line": 133,
+          "last_line": 133,
+          "start_codepoint": 0,
+          "end_codepoint": 156,
+          "opening": "及景將敗，有僧通道人者，",
+          "closing": "」僧通曰：「不鹹則爛。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-tong-dao-ren-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-080-shi-bao-zhi-hou-jing-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "bpy_73i_0yy",
+      "source_quote": "天監中，沙門釋寶志曰",
+      "reading": "卷七十六本傳載卒於天監十三年（514）。此時語為卷八十的追述；狗子小字、汝陰與汝南及三湘之牽合，是此段所述、所解。",
+      "note": "卷七十六本傳載卒於天監十三年（514）。此時語為卷八十的追述；狗子小字、汝陰與汝南及三湘之牽合，是此段所述、所解。",
+      "paragraph_id": "c-nanshi-080-shi-bao-zhi-hou-jing-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-hou-jing-name-omens-complete:chronology1-76",
+      "kind": "chronology",
+      "person_id": "5d1_8jg_amy",
+      "source_quote": "景以辛未年十一月十九日篡位，壬申年三月十九日敗，得一百二十日",
+      "reading": "辛未551、壬申552。段中一百二十日、宮殿十旬依敘者分別起迄；武帝所言百日屬轉述。通鑑以十一月己丑、三月丁亥繫即位及敗。",
+      "note": "辛未551、壬申552。段中一百二十日、宮殿十旬依敘者分別起迄；武帝所言百日屬轉述。通鑑以十一月己丑、三月丁亥繫即位及敗。",
+      "paragraph_id": "c-nanshi-080-hou-jing-name-omens-complete:p001",
+      "start_codepoint": 76,
+      "end_codepoint": 106,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhu-dan-complete:identity1-1",
+      "kind": "identity",
+      "person_id": "f8v_flf_rbi",
+      "source_quote": "大同中，太醫令朱耽嘗直禁省",
+      "reading": "只載梁大同中；原話敘夢，夢兆與後事由篇中相連。",
+      "note": "只載梁大同中；原話敘夢，夢兆與後事由篇中相連。",
+      "paragraph_id": "c-nanshi-080-zhu-dan-complete:p001",
+      "start_codepoint": 1,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-tong-dao-ren-complete:identity1-27",
+      "kind": "identity",
+      "person_id": "v13_mzy_fii",
+      "source_quote": "世間遊行已數十載，姓名鄉里，人莫能知",
+      "reading": "通道人與釋寶志分見；釋寶志有本傳及天監十三年卒。此段闍梨為稱謂，名字、鄉里均未載。",
+      "note": "通道人與釋寶志分見；釋寶志有本傳及天監十三年卒。此段闍梨為稱謂，名字、鄉里均未載。",
+      "paragraph_id": "c-nanshi-080-tong-dao-ren-complete:p001",
+      "start_codepoint": 27,
+      "end_codepoint": 45,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2296332,
+    "raw_path": "sources/nanshi/nanshi080-ws2296332.wikitext",
+    "sha256": "b5109e8d820c3a59a773aff34a634389e466d50cee4b26b0ee8baae9486cf784",
+    "previous_review": "source-evidence/nanshi080-chen-bao-ying/volume-reading.json",
+    "scope_decision": "侯景傳末四段異聞分片。寶志語、小人百日天子及敘者計日、朱耽夢、通道人各據原行；已進通道人句界而精確保留其後侯景死事原段。",
+    "inspected_sections": [
+      {
+        "first_line": 131,
+        "last_line": 131,
+        "start_codepoint": 0,
+        "end_codepoint": 122
+      },
+      {
+        "first_line": 131,
+        "last_line": 131,
+        "start_codepoint": 122,
+        "end_codepoint": 255
+      },
+      {
+        "first_line": 131,
+        "last_line": 131,
+        "start_codepoint": 255,
+        "end_codepoint": 319
+      },
+      {
+        "first_line": 133,
+        "last_line": 133,
+        "start_codepoint": 0,
+        "end_codepoint": 156
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "bpy_73i_0yy",
+      "paragraph_id": "c-nanshi-080-shi-bao-zhi-hou-jing-complete:p001",
+      "quote": "掘尾狗子自發狂，當死未死齧人傷，須臾之間自滅亡，起自汝陰死三湘。",
+      "start_codepoint": 12,
+      "end_codepoint": 44
+    },
+    {
+      "speaker_person_id": "bpy_73i_0yy",
+      "paragraph_id": "c-nanshi-080-shi-bao-zhi-hou-jing-complete:p001",
+      "quote": "山家小兒果攘臂，太極殿前作虎視。",
+      "start_codepoint": 49,
+      "end_codepoint": 65
+    },
+    {
+      "speaker_person_id": "5d1_8jg_amy",
+      "paragraph_id": "c-nanshi-080-hou-jing-name-omens-complete:p001",
+      "quote": "侯字人邊作主，下作人，此明是人主也。",
+      "start_codepoint": 7,
+      "end_codepoint": 25
+    },
+    {
+      "speaker_person_id": "f8v_flf_rbi",
+      "paragraph_id": "c-nanshi-080-zhu-dan-complete:p001",
+      "quote": "犬羊非佳物也，今據御座，將有變乎？",
+      "start_codepoint": 33,
+      "end_codepoint": 50
+    },
+    {
+      "speaker_person_id": "v13_mzy_fii",
+      "paragraph_id": "c-nanshi-080-tong-dao-ren-complete:p001",
+      "quote": "得奴已",
+      "start_codepoint": 99,
+      "end_codepoint": 102
+    },
+    {
+      "speaker_person_id": "v13_mzy_fii",
+      "paragraph_id": "c-nanshi-080-tong-dao-ren-complete:p001",
+      "quote": "不鹹則爛。",
+      "start_codepoint": 150,
+      "end_codepoint": 155
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "四庫寳誌，通行寶志。",
+      "quote": "天監中沙門釋寳誌曰掘尾狗子自發狂",
+      "start_codepoint": 10334,
+      "end_codepoint": 10350
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "四庫具字解。",
+      "quote": "小人百日天子",
+      "start_codepoint": 10477,
+      "end_codepoint": 10483
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "朱耽官。",
+      "quote": "太毉令朱耽嘗直禁省",
+      "start_codepoint": 10545,
+      "end_codepoint": 10554
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 13,
+      "reading": "通道人另起。",
+      "quote": "有僧通道人者",
+      "start_codepoint": 10598,
+      "end_codepoint": 10604
+    },
+    {
+      "path": "source-evidence/nanqi054-roll/external/nanshi076-ws1532396.wikitext",
+      "revision": 1532396,
+      "sha256": "28ca27a092502a93066bd1a5205eb433f49dc496566e83b539d8932b3e904a95",
+      "line": 107,
+      "reading": "寶志早於侯景入梁卒。",
+      "quote": "天監十三年卒",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "line": 115,
+      "reading": "551年十一月己丑。",
+      "quote": "己丑，豫章王棟禪位於景，景即皇帝位於南郊",
+      "start_codepoint": 18,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/nanshi053-xiao-huan-dong/external/tongjian164-ws2310031.wikitext",
+      "revision": 2310031,
+      "sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
+      "line": 159,
+      "reading": "552年三月丁亥，繫侯景敗。",
+      "quote": "丁亥，王僧辯進軍招提寺北",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      136
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

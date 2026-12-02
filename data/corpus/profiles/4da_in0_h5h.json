@@ -80,6 +80,51 @@
       "chapter_id": "c-songshu-041-chen-miaodeng",
       "source_id": "s-songshu-041-chen-miaodeng-ws2634831",
       "work_title": "宋書"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "南史卷七十七·阮佃夫",
+      "paragraph_id": "c-nanshi-077-ruan-dian-fu-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "景和末，明帝被拘於殿內，住在秘書省，為帝所疑，大禍將至。佃夫與王道隆、李道兒及帝左右琅邪淳于文祖謀共廢立。時直閣將軍柳光世亦與帝左右蘭陵繆方盛、丹陽周登之有密謀，未知所奉。登之與明帝有舊，方盛等乃使登之結佃夫，佃夫大悅。先是，帝立皇后，普暫撤諸王奄人，明帝左右錢藍生亦在例，事",
+      "paragraph_ids": [
+        "c-nanshi-077-ruan-dian-fu-complete:p001",
+        "c-nanshi-077-ruan-dian-fu-complete:p004"
+      ],
+      "mention_ids": [
+        "c-nanshi-077-ruan-dian-fu-complete:p001:m0070",
+        "c-nanshi-077-ruan-dian-fu-complete:p004:m0048"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-077-ruan-dian-fu-complete:p001:m0070": "c-nanshi-077-ruan-dian-fu-complete:p001",
+        "c-nanshi-077-ruan-dian-fu-complete:p004:m0048": "c-nanshi-077-ruan-dian-fu-complete:p004"
+      },
+      "mention_id": "c-nanshi-077-ruan-dian-fu-complete:p001:m0070",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-077-ruan-dian-fu-complete:p001:m0070",
+          "mention_ids": [
+            "c-nanshi-077-ruan-dian-fu-complete:p001:m0070"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-077-ruan-dian-fu-complete:p004:m0048",
+          "mention_ids": [
+            "c-nanshi-077-ruan-dian-fu-complete:p004:m0048"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "chapter_id": "c-nanshi-077-ruan-dian-fu-complete",
+      "source_id": "s-nanshi-077-ruan-dian-fu-complete-ws2124272",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -107,6 +152,33 @@
         "raw_file_sha256": "056a4790420554786f40b92b14255aeec0a0eb168722bfeda19ad5f78f6363d4",
         "collation_witnesses": [
           "source-evidence/nanshi011-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-077-ruan-dian-fu-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "source_id": "s-nanshi-077-ruan-dian-fu-complete-ws2124272",
+      "source": {
+        "title": "南史卷七十七·阮佃夫",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "revision_id": 2124272,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十七·阮佃夫",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+        "raw_file_sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi077-ruan-dian-fu/volume-reading.json"
         ]
       }
     },
@@ -143,6 +215,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-077-ruan-dian-fu-complete:textual_variant4-48",
+      "kind": "textual_variant",
+      "person_id": "4da_in0_h5h",
+      "source_quote": "李道兒新渝縣侯",
+      "reading": "宋書校記據南史改新塗為新渝，引州郡志佐證。",
+      "note": "宋書校記據南史改新塗為新渝，引州郡志佐證。",
+      "paragraph_id": "c-nanshi-077-ruan-dian-fu-complete:p004",
+      "start_codepoint": 48,
+      "end_codepoint": 55,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-077-ruan-dian-fu-complete",
+      "source_id": "s-nanshi-077-ruan-dian-fu-complete-ws2124272"
+    }
+  ],
   "person_ids": [
     "4da_in0_h5h"
   ],

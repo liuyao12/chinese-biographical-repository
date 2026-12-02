@@ -103,6 +103,50 @@
       "chapter_id": "c-nanqishu-059-western-polities-complete",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
       "work_title": "南齊書"
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·楊廣香至楊定",
+      "paragraph_id": "c-nanshi-079-yin-ping-kings-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "難當族弟廣香又攻殺文度，自立為陰平王、葭蘆鎮主。死，子炅立。炅死，子崇祖立。崇祖死，子孟孫立。",
+      "paragraph_ids": [
+        "c-nanshi-079-yin-ping-kings-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-yin-ping-kings-complete:p001:m0027",
+        "c-nanshi-079-yin-ping-kings-complete:p001:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-yin-ping-kings-complete:p001:m0027": "c-nanshi-079-yin-ping-kings-complete:p001",
+        "c-nanshi-079-yin-ping-kings-complete:p001:m0030": "c-nanshi-079-yin-ping-kings-complete:p001"
+      },
+      "mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027",
+          "mention_ids": [
+            "c-nanshi-079-yin-ping-kings-complete:p001:m0027"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0030",
+          "mention_ids": [
+            "c-nanshi-079-yin-ping-kings-complete:p001:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+      "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -130,6 +174,33 @@
         "raw_file_sha256": "ea18ba18e4cf4532645bb578a6b31fefd8209ff4084f464fa056086d0ef4bbeb",
         "collation_witnesses": [
           "source-evidence/nanqi059-roll/western-polities-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·楊廣香至楊定",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·楊廣香至楊定",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-wu-xing/volume-reading.json"
         ]
       }
     }
@@ -183,6 +254,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "崇祖受陰平王封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079wuxing-jiong-father",
+      "subject_person_id": "sl2_clv_v9l",
+      "object_person_id": "rdb_pcr_z28",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+          "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-yin-ping-kings-complete:p001",
+          "quote": "難當族弟廣香又攻殺文度，自立為陰平王、葭蘆鎮主。死，子炅立。炅死，子崇祖立。崇祖死，子孟孫立。",
+          "subject_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027",
+          "object_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079wuxing-chong-zu-father",
+      "subject_person_id": "q0k_mwe_s8r",
+      "object_person_id": "sl2_clv_v9l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+          "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-yin-ping-kings-complete:p001",
+          "quote": "難當族弟廣香又攻殺文度，自立為陰平王、葭蘆鎮主。死，子炅立。炅死，子崇祖立。崇祖死，子孟孫立。",
+          "subject_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0034",
+          "object_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -291,6 +414,58 @@
       ],
       "status": "source_attested",
       "interpretation_note": "崇祖受陰平王封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079wuxing-jiong-father",
+      "subject_person_id": "sl2_clv_v9l",
+      "object_person_id": "rdb_pcr_z28",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+          "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-yin-ping-kings-complete:p001",
+          "quote": "難當族弟廣香又攻殺文度，自立為陰平王、葭蘆鎮主。死，子炅立。炅死，子崇祖立。崇祖死，子孟孫立。",
+          "subject_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027",
+          "object_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079wuxing-chong-zu-father",
+      "subject_person_id": "q0k_mwe_s8r",
+      "object_person_id": "sl2_clv_v9l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-yin-ping-kings-complete",
+          "source_id": "s-nanshi-079-yin-ping-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-yin-ping-kings-complete:p001",
+          "quote": "難當族弟廣香又攻殺文度，自立為陰平王、葭蘆鎮主。死，子炅立。炅死，子崇祖立。崇祖死，子孟孫立。",
+          "subject_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0034",
+          "object_person_mention_id": "c-nanshi-079-yin-ping-kings-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以南史本事原文記述，並存相關異讀。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

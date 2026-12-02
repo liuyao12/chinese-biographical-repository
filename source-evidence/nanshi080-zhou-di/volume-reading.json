@@ -1,0 +1,507 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "title": "《南史》四庫本卷八十",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613882"
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "title": "《陳書》卷三十五周迪",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1512989"
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "title": "《陳書》卷三世祖紀",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2361318"
+    },
+    {
+      "path": "source-evidence/nanshi066-hou-andu/external/tongjian169-ws11122977.wikitext",
+      "title": "《資治通鑑》卷一六九",
+      "revision": 11122977,
+      "sha256": "8464f5494c42649d772fd13b7f5c6970a13d006553ebf601b720dc426d02fb37",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=11122977"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 139,
+      "half": "左",
+      "received_line": 154,
+      "quote": "迪宗人周續起兵於臨川",
+      "reading": "左半大字周迪，宗人周續與始興王蕭毅接敘。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=139",
+      "crop_box": [
+        36,
+        230,
+        585,
+        976
+      ],
+      "raster_size": [
+        1200,
+        1080
+      ],
+      "raster_sha256": "80d3be0f3315db3b719d090bf0a47f750249b495d81af43bb7179b6c961aa708",
+      "crop_sha256": "3f4a1a5adfd01109046ed2ef9dd32ed3f702dd1a2eace4fff0a0c1d2dba39305",
+      "local_crop_filename": "pdf-139-zhou-di-and-zhou-xu.jpg"
+    },
+    {
+      "pdf_page": 140,
+      "half": "全",
+      "received_line": 158,
+      "quote": "文帝征迪出鎮盆口",
+      "reading": "右半盆口，與四庫同；右至左接天嘉三年、留異次子忠臣。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=140",
+      "crop_box": [
+        31,
+        207,
+        1164,
+        973
+      ],
+      "raster_size": [
+        1200,
+        1071
+      ],
+      "raster_sha256": "512ee531ba427c28904c7bcd7d2edecaba8b1d9799a4a8136b5ea5710a6b7f0b",
+      "crop_sha256": "aeecd95d967710525de6a5db0bd11f678131ccd509493512a4a738b8be5780c6",
+      "local_crop_filename": "pdf-140-zhou-di-campaigns.jpg"
+    },
+    {
+      "pdf_page": 141,
+      "half": "右",
+      "received_line": 164,
+      "quote": "梟於朱雀航三日",
+      "reading": "右首收周迪傳，次欄留異另起。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=141",
+      "crop_box": [
+        1086,
+        224,
+        1175,
+        976
+      ],
+      "raster_size": [
+        1200,
+        1085
+      ],
+      "raster_sha256": "b28f45ca745f18ec0e3b110fc36f0c309289c27a54fb40cd88643bbfee1c55d4",
+      "crop_sha256": "011a649ebe31543324601578e5b60797ad41103b8f66ffcd43858e0b9b2ff995",
+      "local_crop_filename": "pdf-141-zhou-di-close.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "周迪",
+      "raw_spans": [
+        {
+          "first_line": 154,
+          "last_line": 154,
+          "start_codepoint": 0,
+          "end_codepoint": 30,
+          "opening": "周迪，臨川南城人也。少居",
+          "closing": "，能挽強弩，以弋獵為事。"
+        },
+        {
+          "first_line": 154,
+          "last_line": 154,
+          "start_codepoint": 104,
+          "end_codepoint": 157,
+          "opening": "梁元帝授迪高州刺史，封臨",
+          "closing": "，迪按甲保境，以觀成敗。"
+        },
+        {
+          "first_line": 156,
+          "last_line": 156,
+          "start_codepoint": 0,
+          "end_codepoint": 135,
+          "opening": "陳武帝受禪，王琳東下，迪",
+          "closing": "平南將軍、開府儀同三司。"
+        },
+        {
+          "first_line": 158,
+          "last_line": 158,
+          "start_codepoint": 0,
+          "end_codepoint": 152,
+          "opening": "文帝嗣位，熊曇朗反，迪與",
+          "closing": "於盆城，事覺，盡為皎禽。"
+        },
+        {
+          "first_line": 160,
+          "last_line": 160,
+          "start_codepoint": 0,
+          "end_codepoint": 118,
+          "opening": "天嘉三年，文帝乃使江州刺",
+          "closing": "昭達征迪，迪又散於山谷。"
+        },
+        {
+          "first_line": 162,
+          "last_line": 162,
+          "start_codepoint": 0,
+          "end_codepoint": 143,
+          "opening": "初，侯景之亂，百姓皆棄本",
+          "closing": "匿，雖加誅戮，無肯言者。"
+        },
+        {
+          "first_line": 164,
+          "last_line": 164,
+          "start_codepoint": 0,
+          "end_codepoint": 138,
+          "opening": "昭達仍度嶺與陳寶應相抗。",
+          "closing": "首建鄴，梟於朱雀航三日。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-zhou-di-complete:p001",
+        "c-nanshi-080-zhou-di-complete:p002",
+        "c-nanshi-080-zhou-di-complete:p003",
+        "c-nanshi-080-zhou-di-complete:p004",
+        "c-nanshi-080-zhou-di-complete:p005",
+        "c-nanshi-080-zhou-di-complete:p006",
+        "c-nanshi-080-zhou-di-complete:p007"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "周續",
+      "raw_spans": [
+        {
+          "first_line": 154,
+          "last_line": 154,
+          "start_codepoint": 30,
+          "end_codepoint": 104,
+          "opening": "侯景之亂，迪宗人周續起兵",
+          "closing": "，渠帥等乃殺續推迪為主。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-080-zhou-xu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-080-zhou-xu-complete:kinship1-5",
+      "kind": "kinship",
+      "person_id": "2wy_bgw_ow2",
+      "source_quote": "迪宗人周續起兵於臨川",
+      "reading": "宗人可證同宗，世次親疏無文。卷六十七周敷傳另敘附周續。",
+      "note": "宗人可證同宗，世次親疏無文。卷六十七周敷傳另敘附周續。",
+      "paragraph_id": "c-nanshi-080-zhou-xu-complete:p001",
+      "start_codepoint": 5,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-xu-complete:identity1-16",
+      "kind": "identity",
+      "person_id": "ggy_brd_iw9",
+      "source_quote": "梁始興王蕭毅以郡讓續",
+      "reading": "卷六十七周敷傳作西昌侯蕭毅；此與陳書卷三十五作始興王。",
+      "note": "卷六十七周敷傳作西昌侯蕭毅；此與陳書卷三十五作始興王。",
+      "paragraph_id": "c-nanshi-080-zhou-xu-complete:p001",
+      "start_codepoint": 16,
+      "end_codepoint": 26,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:chronology2-16",
+      "kind": "chronology",
+      "person_id": "qrh_npr_c77",
+      "source_quote": "紹泰二年，為衡州刺史，領臨川內史",
+      "reading": "梁紹泰二年（556）。陳書先除臨川內史，尋授衡州刺史，再領臨川。",
+      "note": "梁紹泰二年（556）。陳書先除臨川內史，尋授衡州刺史，再領臨川。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p002",
+      "start_codepoint": 16,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:kinship4-116",
+      "kind": "kinship",
+      "person_id": "cgq_eyc_xmg",
+      "source_quote": "乃使其弟方興襲周敷",
+      "reading": "其指周迪。周敷另為被襲者。",
+      "note": "其指周迪。周敷另為被襲者。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p004",
+      "start_codepoint": 116,
+      "end_codepoint": 125,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:textual_variant4-31",
+      "kind": "textual_variant",
+      "person_id": "qrh_npr_c77",
+      "source_quote": "文帝征迪出鎮盆口",
+      "reading": "四庫與嘉靖作盆口，陳書寫湓城。此原段又有盆城。",
+      "note": "四庫與嘉靖作盆口，陳書寫湓城。此原段又有盆城。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p004",
+      "start_codepoint": 31,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:chronology5-0",
+      "kind": "chronology",
+      "person_id": "qrh_npr_c77",
+      "source_quote": "天嘉三年，文帝乃使江州刺史吳明徹都督眾軍",
+      "reading": "562年。安成王頊後督軍，陳書紀三年九月丁亥記招納、四年正月甲申記周迪棄城依陳寶應，事分兩年。",
+      "note": "562年。安成王頊後督軍，陳書紀三年九月丁亥記招納、四年正月甲申記周迪棄城依陳寶應，事分兩年。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p005",
+      "start_codepoint": 0,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:kinship5-78",
+      "kind": "kinship",
+      "person_id": "14z_kul_9z2",
+      "source_quote": "留異又遣第二子忠臣隨之",
+      "reading": "留異次子；通鑑此處只記其子，陳書另傳亦明次子。",
+      "note": "留異次子；通鑑此處只記其子，陳書另傳亦明次子。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p005",
+      "start_codepoint": 78,
+      "end_codepoint": 89,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:textual_variant7-54",
+      "kind": "textual_variant",
+      "person_id": "yls_oz8_9gv",
+      "source_quote": "臨川太守駱文牙執之",
+      "reading": "嘉靖、四庫及陳書文帝紀作駱文牙，陳書本傳及通鑑作駱牙。",
+      "note": "嘉靖、四庫及陳書文帝紀作駱文牙，陳書本傳及通鑑作駱牙。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p007",
+      "start_codepoint": 54,
+      "end_codepoint": 63,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-080-zhou-di-complete:chronology7-80",
+      "kind": "chronology",
+      "person_id": "qrh_npr_c77",
+      "source_quote": "傳首建鄴，梟於朱雀航三日",
+      "reading": "陳書本紀天嘉六年（565）七月丙戌記斬首與傳首；通鑑丙戌僅明繫傳首至建康。陳書傳作朱雀觀。",
+      "note": "陳書本紀天嘉六年（565）七月丙戌記斬首與傳首；通鑑丙戌僅明繫傳首至建康。陳書傳作朱雀觀。",
+      "paragraph_id": "c-nanshi-080-zhou-di-complete:p007",
+      "start_codepoint": 80,
+      "end_codepoint": 92,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2296332,
+    "raw_path": "sources/nanshi/nanshi080-ws2296332.wikitext",
+    "sha256": "b5109e8d820c3a59a773aff34a634389e466d50cee4b26b0ee8baae9486cf784",
+    "previous_review": "source-evidence/nanshi080-xiong-tan-lang/volume-reading.json",
+    "scope_decision": "周迪原行154兩側及156—164；周續起兵、領郡及死事按n154中片獨立附核。周方興、留忠臣照本段親稱，駱文牙死事兼對陳紀。",
+    "inspected_sections": [
+      {
+        "first_line": 154,
+        "last_line": 154,
+        "start_codepoint": 0,
+        "end_codepoint": 30
+      },
+      {
+        "first_line": 154,
+        "last_line": 154,
+        "start_codepoint": 30,
+        "end_codepoint": 104
+      },
+      {
+        "first_line": 154,
+        "last_line": 154,
+        "start_codepoint": 104,
+        "end_codepoint": 157
+      },
+      {
+        "first_line": 156,
+        "last_line": 156,
+        "start_codepoint": 0,
+        "end_codepoint": 135
+      },
+      {
+        "first_line": 158,
+        "last_line": 158,
+        "start_codepoint": 0,
+        "end_codepoint": 152
+      },
+      {
+        "first_line": 160,
+        "last_line": 160,
+        "start_codepoint": 0,
+        "end_codepoint": 118
+      },
+      {
+        "first_line": 162,
+        "last_line": 162,
+        "start_codepoint": 0,
+        "end_codepoint": 143
+      },
+      {
+        "first_line": 164,
+        "last_line": 164,
+        "start_codepoint": 0,
+        "end_codepoint": 138
+      }
+    ]
+  },
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 16,
+      "reading": "周續及蕭毅，始興題。",
+      "quote": "廸宗人周續起兵於臨川梁始興王蕭毅以郡譲續",
+      "start_codepoint": 30,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 16,
+      "reading": "四庫盆口。",
+      "quote": "文帝徴廸出鎮盆口",
+      "start_codepoint": 297,
+      "end_codepoint": 305
+    },
+    {
+      "path": "source-evidence/nanshi080-wang-wei/external/nanshi080-siku-ws613882.wikitext",
+      "revision": 613882,
+      "sha256": "217683d8e1bc0ba3ff65b63897a796324ee4d0e3c12f90638de37547e1e5d220",
+      "line": 16,
+      "reading": "四庫文牙。",
+      "quote": "臨川太守駱文牙執之",
+      "start_codepoint": 691,
+      "end_codepoint": 700
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 20,
+      "reading": "同記宗人周續。",
+      "quote": "迪宗人周續起兵於臨川，梁始興王蕭毅以郡讓續",
+      "start_codepoint": 37,
+      "end_codepoint": 58
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 22,
+      "reading": "原任前後有次。",
+      "quote": "{{YL|紹泰二年}}，除臨川內史",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 26,
+      "reading": "陳書湓城。",
+      "quote": "世祖徵迪出鎮湓城",
+      "start_codepoint": 91,
+      "end_codepoint": 99
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 36,
+      "reading": "陳書傳駱牙。",
+      "quote": "邑子告臨川太守駱牙，牙執之",
+      "start_codepoint": 364,
+      "end_codepoint": 377
+    },
+    {
+      "path": "source-evidence/chenshu023-shenwanglu/chen035-ws1512989.wikitext",
+      "revision": 1512989,
+      "sha256": "f26abca6d5f5d3f0b74b0ff411e9d485a8aa09efc28d5295a637801be607a852",
+      "line": 36,
+      "reading": "陳書傳觀。",
+      "quote": "傳首京都，梟于朱雀觀三日",
+      "start_codepoint": 409,
+      "end_codepoint": 421
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "line": 89,
+      "reading": "天嘉三年九月。",
+      "quote": "丁亥，周迪請降，詔安成王頊督眾軍以招納之",
+      "start_codepoint": 35,
+      "end_codepoint": 55
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "line": 94,
+      "reading": "天嘉四年正月。",
+      "quote": "甲申，周迪棄城走，閩州刺史陳寶應納之",
+      "start_codepoint": 20,
+      "end_codepoint": 38
+    },
+    {
+      "path": "sources/chenshu/chenshu003-ws2361318.wikitext",
+      "revision": 2361318,
+      "sha256": "fb5cf1e77b55ed92d52f1faefa58f43e57e2faac470a13f6bb09c6d68a129587",
+      "line": 140,
+      "reading": "天嘉六年七月。",
+      "quote": "丙戌，臨川太守駱文牙斬周迪",
+      "start_codepoint": 38,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanshi066-hou-andu/external/tongjian169-ws11122977.wikitext",
+      "revision": 11122977,
+      "sha256": "8464f5494c42649d772fd13b7f5c6970a13d006553ebf601b720dc426d02fb37",
+      "line": 18,
+      "reading": "通鑑只稱其子。",
+      "quote": "寶應以兵資迪，留異又遣其子忠臣隨之",
+      "start_codepoint": 33,
+      "end_codepoint": 50
+    },
+    {
+      "path": "source-evidence/nanshi066-hou-andu/external/tongjian169-ws11122977.wikitext",
+      "revision": 11122977,
+      "sha256": "8464f5494c42649d772fd13b7f5c6970a13d006553ebf601b720dc426d02fb37",
+      "line": 226,
+      "reading": "明繫傳首日。",
+      "quote": "丙戌，傳首至建康",
+      "start_codepoint": 99,
+      "end_codepoint": 107
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      139,
+      140,
+      141
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

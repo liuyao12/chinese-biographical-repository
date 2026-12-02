@@ -1,0 +1,396 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "title": "《南史》四庫本卷七十七呂文顯",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754426"
+    },
+    {
+      "path": "source-evidence/nanqi056-roll/nanqishu056-ws1504717.wikitext",
+      "title": "《南齊書》卷五十六呂文顯",
+      "revision": 1504717,
+      "sha256": "41a29433ebe392c22b60cdaabf66f5845d4a3e3efa39f7785ec5b20bb548ea22",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1504717"
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "title": "《南齊書》卷五十三沈憲傳",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1501803"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 64,
+      "half": "左",
+      "received_line": 125,
+      "quote": "呂文顯，臨海人也",
+      "reading": "嘉靖昇平、殿中御史；首段兼永明年次、四戶。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=64",
+      "crop_box": [
+        43,
+        208,
+        490,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "1087e5044f51910c6e11210ed4fe882e5f859164eb73857bcb0965889cc5c573",
+      "crop_sha256": "dfdbaaf1312a72170c1c8c001954b8358eccd6ae3e58d96e8b867fe7a916a7fa",
+      "local_crop_filename": "pdf-64-lu-start.jpg"
+    },
+    {
+      "pdf_page": 65,
+      "half": "全",
+      "received_line": 127,
+      "quote": "故府州置典簽以典之",
+      "reading": "典簽制度，宗愨與吳喜公，末尚書右丞、少府卿。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=65",
+      "crop_box": [
+        73,
+        208,
+        1155,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1038
+      ],
+      "raster_sha256": "ec778f4c68adb8782c42480572207daf5ddad0a0b9ee038add979e663d3903dd",
+      "crop_sha256": "3d6e5726fc2f44a01e54ef2e01111f3c1806be6fa8f722737bb962604575fbef",
+      "local_crop_filename": "pdf-65-office-history-and-end.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "呂文顯",
+      "raw_spans": [
+        {
+          "first_line": 125,
+          "last_line": 125,
+          "start_codepoint": 0,
+          "end_codepoint": 405,
+          "opening": "呂文顯，臨海人也。升明初",
+          "closing": "遷左中郎將，南東莞太守。"
+        },
+        {
+          "first_line": 127,
+          "last_line": 127,
+          "start_codepoint": 0,
+          "end_codepoint": 365,
+          "opening": "故事，府州部內論事，皆簽",
+          "closing": "尚書右丞，少府卿，卒官。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-lu-wen-xian-complete:p001",
+        "c-nanshi-077-lu-wen-xian-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "呂文顯，臨海人也",
+      "reading": "齊書同，另有會稽呂文度。",
+      "note": "齊書同，另有會稽呂文度。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:textual_variant1-9",
+      "kind": "textual_variant",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "升明初",
+      "reading": "嘉靖、四庫作昇平；齊書作昇明，通行本從後者。昇明始於477。",
+      "note": "嘉靖、四庫作昇平；齊書作昇明，通行本從後者。昇明始於477。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:textual_variant1-23",
+      "kind": "textual_variant",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "累遷殿中侍御史",
+      "reading": "嘉靖與四庫無侍，據齊書補。",
+      "note": "嘉靖與四庫無侍，據齊書補。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 23,
+      "end_codepoint": 30,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:chronology1-43",
+      "kind": "chronology",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "永明元年，為中書通事舍人",
+      "reading": "483年，齊書另載除寧朔將軍。",
+      "note": "483年，齊書另載除寧朔將軍。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 43,
+      "end_codepoint": 55,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:chronology1-66",
+      "kind": "chronology",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "三年，帶南清河太守",
+      "reading": "承永明三年（485），齊書同。",
+      "note": "承永明三年（485），齊書同。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 66,
+      "end_codepoint": 75,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:source_review1-109",
+      "kind": "source_review",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "時中書舍人四人各住一省，世謂之四戶",
+      "reading": "本傳自載省內四人及四戶稱謂，與卷首通序相照。",
+      "note": "本傳自載省內四人及四戶稱謂，與卷首通序相照。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 109,
+      "end_codepoint": 126,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:source_review1-276",
+      "kind": "source_review",
+      "person_id": "7r6_k52_qji_ABAAAAEAA",
+      "source_quote": "天文乖忤，此禍由四戶",
+      "reading": "王儉奏議因天象指及文顯等，留其本話。",
+      "note": "王儉奏議因天象指及文顯等，留其本話。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "start_codepoint": 276,
+      "end_codepoint": 286,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:identity2-124",
+      "kind": "identity",
+      "person_id": "elc_p5p_27p",
+      "source_quote": "宗愨為豫州，吳喜公為典簽",
+      "reading": "吳喜本名喜公，宗愨是宗慤。此處記制度例。",
+      "note": "吳喜本名喜公，宗愨是宗慤。此處記制度例。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p002",
+      "start_codepoint": 124,
+      "end_codepoint": 136,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:identity2-268",
+      "kind": "identity",
+      "person_id": "npy_p21_1ih",
+      "source_quote": "劉道濟、柯孟孫等奸慝髮露",
+      "reading": "齊書沈憲傳載西陽王典籤道濟在永明八年（490）賜死，對應典簽。",
+      "note": "齊書沈憲傳載西陽王典籤道濟在永明八年（490）賜死，對應典簽。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p002",
+      "start_codepoint": 268,
+      "end_codepoint": 280,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:source_review2-315",
+      "kind": "source_review",
+      "person_id": "w4m_9tw_147",
+      "source_quote": "不得遣典簽還都，而典簽之任輕矣",
+      "reading": "原文接明帝輔政，記急事密奏與不遣典簽還都。",
+      "note": "原文接明帝輔政，記急事密奏與不遣典簽還都。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p002",
+      "start_codepoint": 315,
+      "end_codepoint": 330,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-lu-wen-xian-complete:chronology2-343",
+      "kind": "chronology",
+      "person_id": "lj8_2hi_kep",
+      "source_quote": "曆建武、永元之世，至尚書右丞，少府卿，卒官",
+      "reading": "兩書都經建武及永元，末官相合，確卒年及齒未見。",
+      "note": "兩書都經建武及永元，末官相合，確卒年及齒未見。",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p002",
+      "start_codepoint": 343,
+      "end_codepoint": 364,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2124272,
+    "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+    "sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+    "previous_review": "source-evidence/nanshi077-yulin-attachments/volume-reading.json",
+    "scope_decision": "兩段全收。四戶、小滿及典簽沿革為傳內制度敘事，宗愨、吳喜公、劉道濟、柯孟孫仍依原段關聯。",
+    "inspected_sections": [
+      {
+        "first_line": 125,
+        "last_line": 125,
+        "start_codepoint": 0,
+        "end_codepoint": 405
+      },
+      {
+        "first_line": 127,
+        "last_line": 127,
+        "start_codepoint": 0,
+        "end_codepoint": 365
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "u4m_so3_3c0",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "quote": "何須覓外祿，此一戶內年辦百萬。",
+      "start_codepoint": 227,
+      "end_codepoint": 242
+    },
+    {
+      "speaker_person_id": "7r6_k52_qji_ABAAAAEAA",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p001",
+      "quote": "天文乖忤，此禍由四戶。",
+      "start_codepoint": 276,
+      "end_codepoint": 287
+    },
+    {
+      "speaker_person_id": "af1_11d_057",
+      "paragraph_id": "c-nanshi-077-lu-wen-xian-complete:p002",
+      "quote": "宗愨年將六十，為國竭命，政得一州如鬥大，不能復與典簽共臨！",
+      "start_codepoint": 156,
+      "end_codepoint": 185
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 21,
+      "reading": "昇平、御史。",
+      "quote": "昇平初為齊高帝錄尚書省事累遷殿中御史",
+      "start_codepoint": 9,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 21,
+      "reading": "四戶。",
+      "quote": "世謂之四户",
+      "start_codepoint": 111,
+      "end_codepoint": 116
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 21,
+      "reading": "宗、吳兩人和職。",
+      "quote": "宗慤為豫州呉喜公為典籤",
+      "start_codepoint": 403,
+      "end_codepoint": 414
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 21,
+      "reading": "二典簽。",
+      "quote": "劉道濟柯孟孫等姦慝發露",
+      "start_codepoint": 523,
+      "end_codepoint": 534
+    },
+    {
+      "path": "source-evidence/nanqi056-roll/nanqishu056-ws1504717.wikitext",
+      "revision": 1504717,
+      "sha256": "41a29433ebe392c22b60cdaabf66f5845d4a3e3efa39f7785ec5b20bb548ea22",
+      "line": 51,
+      "reading": "昇明及侍。",
+      "quote": "昇明初，爲太祖錄尚書省事，累位至殿中侍御史",
+      "start_codepoint": 21,
+      "end_codepoint": 42
+    },
+    {
+      "path": "source-evidence/nanqi056-roll/nanqishu056-ws1504717.wikitext",
+      "revision": 1504717,
+      "sha256": "41a29433ebe392c22b60cdaabf66f5845d4a3e3efa39f7785ec5b20bb548ea22",
+      "line": 51,
+      "reading": "483。",
+      "quote": "永明元年，除寧朔將軍，中書通事舍人",
+      "start_codepoint": 69,
+      "end_codepoint": 86
+    },
+    {
+      "path": "source-evidence/nanqi056-roll/nanqishu056-ws1504717.wikitext",
+      "revision": 1504717,
+      "sha256": "41a29433ebe392c22b60cdaabf66f5845d4a3e3efa39f7785ec5b20bb548ea22",
+      "line": 53,
+      "reading": "485。",
+      "quote": "三年，帶南清河太守",
+      "start_codepoint": 12,
+      "end_codepoint": 21
+    },
+    {
+      "path": "source-evidence/nanqi056-roll/nanqishu056-ws1504717.wikitext",
+      "revision": 1504717,
+      "sha256": "41a29433ebe392c22b60cdaabf66f5845d4a3e3efa39f7785ec5b20bb548ea22",
+      "line": 53,
+      "reading": "末官及卒。",
+      "quote": "歷建武、永元之世，尚書右丞，少府卿。卒",
+      "start_codepoint": 138,
+      "end_codepoint": 157
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 78,
+      "reading": "齊典籤。",
+      "quote": "永明八年，子明典籤劉道濟",
+      "start_codepoint": 59,
+      "end_codepoint": 71
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanqishu053-ws1501803.wikitext",
+      "revision": 1501803,
+      "sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567",
+      "line": 78,
+      "reading": "年款所屬。",
+      "quote": "爲有司所奏，世祖怒，賜道濟死",
+      "start_codepoint": 96,
+      "end_codepoint": 110
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      64,
+      65
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

@@ -92,6 +92,41 @@
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
       "work_title": "南齊書"
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·百濟牟都至明",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "慶死，立子牟都。都死，立子牟大。齊永明中，除大都督百濟諸軍事、鎮東大將軍、百濟王。梁天監元年，進大號征東將軍。尋為高句麗所破，衰弱累年，遷居南韓地。普通二年，王餘隆始復遣使奉表，稱累破高麗，今始與通好，百濟更為強國。其年，梁武帝詔",
+      "paragraph_ids": [
+        "c-nanshi-079-baekje-later-kings-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-baekje-later-kings-complete:p001:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-baekje-later-kings-complete:p001:m0013": "c-nanshi-079-baekje-later-kings-complete:p001"
+      },
+      "mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-079-baekje-later-kings-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+      "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -121,6 +156,33 @@
           "source-evidence/nanqi058-roll/countries-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·百濟牟都至明",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·百濟牟都至明",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-baekje-silla/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -147,6 +209,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "策書同段直稱亡祖父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079baekjesilla-mou-da-father",
+      "subject_person_id": "bjc_2ax_nyf",
+      "object_person_id": "54i_377_f12",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+          "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+          "quote": "慶死，立子牟都。都死，立子牟大。齊永明中，除大都督百濟諸軍事、鎮東大將軍、百濟王。梁天監元年，進大號征東將軍。尋為高句麗所破，衰弱累年，遷居南韓地。普通二年，王餘隆始復遣使奉表，稱累破高麗，今始與通好，百濟更為強國。其年，梁武帝詔隆為使持節、都督百濟諸軍事、甯東大將軍、百濟王。五年，隆死，詔復以其子明為持節、督百濟諸軍事、綏東將軍、百濟王。",
+          "subject_person_mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0013",
+          "object_person_mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依南史此條原敘；牟都、牟大的齊書親等讀法另見校記。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -228,6 +316,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629"
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:kinship1-8",
+      "kind": "kinship",
+      "person_id": "bjc_2ax_nyf",
+      "source_quote": "都死，立子牟大",
+      "reading": "南史及梁書作父子，梁書名牟太；南齊書孫副策文作亡祖父牟都，衝突各留。",
+      "note": "南史及梁書作父子，梁書名牟太；南齊書孫副策文作亡祖父牟都，衝突各留。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 15,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+      "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633"
+    },
+    {
+      "id": "c-nanshi-079-baekje-later-kings-complete:chronology1-41",
+      "kind": "chronology",
+      "person_id": "bjc_2ax_nyf",
+      "source_quote": "梁天監元年，進大號征東將軍",
+      "reading": "502年，上承牟大，梁書明作進太號；南齊書永明間另有牟大冊與表事。",
+      "note": "502年，上承牟大，梁書明作進太號；南齊書永明間另有牟大冊與表事。",
+      "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+      "start_codepoint": 41,
+      "end_codepoint": 54,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+      "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633"
     }
   ],
   "person_ids": [
@@ -257,6 +373,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "策書同段直稱亡祖父。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan079baekjesilla-mou-da-father",
+      "subject_person_id": "bjc_2ax_nyf",
+      "object_person_id": "54i_377_f12",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-079",
+          "chapter_id": "c-nanshi-079-baekje-later-kings-complete",
+          "source_id": "s-nanshi-079-baekje-later-kings-complete-ws2638633",
+          "paragraph_id": "c-nanshi-079-baekje-later-kings-complete:p001",
+          "quote": "慶死，立子牟都。都死，立子牟大。齊永明中，除大都督百濟諸軍事、鎮東大將軍、百濟王。梁天監元年，進大號征東將軍。尋為高句麗所破，衰弱累年，遷居南韓地。普通二年，王餘隆始復遣使奉表，稱累破高麗，今始與通好，百濟更為強國。其年，梁武帝詔隆為使持節、都督百濟諸軍事、甯東大將軍、百濟王。五年，隆死，詔復以其子明為持節、督百濟諸軍事、綏東將軍、百濟王。",
+          "subject_person_mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0013",
+          "object_person_mention_id": "c-nanshi-079-baekje-later-kings-complete:p001:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依南史此條原敘；牟都、牟大的齊書親等讀法另見校記。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

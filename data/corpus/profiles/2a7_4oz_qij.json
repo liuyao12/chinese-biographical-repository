@@ -160,10 +160,72 @@
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "source_id": "s-sanguozhi-053-zhanghong",
       "work_title": "三國志"
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "南史卷七十七·奚顯度",
+      "paragraph_id": "c-nanshi-077-xi-xian-du-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "度刻虐為百姓疾，比當除之。」左右因唱「爾」，即日宣殺焉。時人比之孫皓殺岑昏。",
+      "paragraph_ids": [
+        "c-nanshi-077-xi-xian-du-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-077-xi-xian-du-complete:p001:m0169"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-077-xi-xian-du-complete:p001:m0169": "c-nanshi-077-xi-xian-du-complete:p001"
+      },
+      "mention_id": "c-nanshi-077-xi-xian-du-complete:p001:m0169",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-077-xi-xian-du-complete:p001:m0169",
+          "mention_ids": [
+            "c-nanshi-077-xi-xian-du-complete:p001:m0169"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "chapter_id": "c-nanshi-077-xi-xian-du-complete",
+      "source_id": "s-nanshi-077-xi-xian-du-complete-ws2124272",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-nanshi-077-xi-xian-du-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-077",
+      "source_id": "s-nanshi-077-xi-xian-du-complete-ws2124272",
+      "source": {
+        "title": "南史卷七十七·奚顯度",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2124272",
+        "revision_id": 2124272,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十七·奚顯度",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+        "raw_file_sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi077-dai-ming-bao/volume-reading.json"
+        ]
+      }
+    },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
@@ -225,6 +287,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-077-xi-xian-du-complete:identity1-162",
+      "kind": "identity",
+      "person_id": "2a7_4oz_qij",
+      "source_quote": "時人比之孫皓殺岑昏",
+      "reading": "時人比擬奚顯度之死。《三國志》孫皓傳本章 p044 另有岑昏本事。",
+      "note": "時人比擬奚顯度之死。《三國志》孫皓傳本章 p044 另有岑昏本事。",
+      "paragraph_id": "c-nanshi-077-xi-xian-du-complete:p001",
+      "start_codepoint": 162,
+      "end_codepoint": 171,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-077-xi-xian-du-complete",
+      "source_id": "s-nanshi-077-xi-xian-du-complete-ws2124272"
+    }
+  ],
   "person_ids": [
     "2a7_4oz_qij"
   ],

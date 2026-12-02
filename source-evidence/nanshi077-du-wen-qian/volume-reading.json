@@ -1,0 +1,482 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "title": "《南史》四庫本卷七十七綦母珍之、杜文謙",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754426"
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "title": "《南齊書》卷四鬱林王",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1767523"
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "title": "《資治通鑑》卷一百三十九綦母珍之、杜文謙",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803181"
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+      "title": "《南史》卷七十王洪軌",
+      "revision": 1748901,
+      "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748901"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "左",
+      "received_line": 111,
+      "quote": "時有綦母珍之",
+      "reading": "接茹傳步兵校尉，另敘珍之。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        47,
+        222,
+        324,
+        939
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "38c3e746e86da7f0a6f8ff958b50cdd5b30f0c84d5713ab41b5b51eae21d24a5",
+      "crop_sha256": "4b66cb04c6024fec15b5b0dd4d3fa39b24b3a7412e06ba4533402a31c89cde77",
+      "local_crop_filename": "pdf-61-qimu-beginning.jpg"
+    },
+    {
+      "pdf_page": 62,
+      "half": "全",
+      "received_line": 114,
+      "quote": "有杜文謙者，吳郡錢唐人",
+      "reading": "綦母段及杜文謙接敘；印本洪軌。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        252,
+        202,
+        1154,
+        947
+      ],
+      "raster_size": [
+        1200,
+        1048
+      ],
+      "raster_sha256": "ec416137093836776a61c0c4910e72297a4e3be02a5eaca940abc7ec17df6a9d",
+      "crop_sha256": "726652c0730b8ed2b78b55e27578a2ba5aeeeaea74f1074a20582341b8a31cab",
+      "local_crop_filename": "pdf-62-qimu-family-and-du-start.jpg"
+    },
+    {
+      "pdf_page": 63,
+      "half": "右",
+      "received_line": 116,
+      "quote": "其父聞其死",
+      "reading": "珍之、杜文謙死及杜父語，接徐龍駒。",
+      "pdf_sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf#page=63",
+      "crop_box": [
+        621,
+        205,
+        1164,
+        951
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "db60406cd8763b4e5683ee752626241c65306f4a67dcf0b383538138193c2746",
+      "crop_sha256": "0394df306c92cfb8d2d574336be3105b4a52056af955e9034a4d882fc8fa4f19",
+      "local_crop_filename": "pdf-63-du-father-and-qimu-end.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "杜文謙",
+      "raw_spans": [
+        {
+          "first_line": 114,
+          "last_line": 114,
+          "start_codepoint": 0,
+          "end_codepoint": 380,
+          "opening": "有杜文謙者，吳郡錢唐人。",
+          "closing": "在眼中矣。」珍之不能用。"
+        },
+        {
+          "first_line": 116,
+          "last_line": 116,
+          "start_codepoint": 0,
+          "end_codepoint": 62,
+          "opening": "文謙有學行，善言吐。其父",
+          "closing": "經之義也。」時人美其言。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-du-wen-qian-complete:p001",
+        "c-nanshi-077-du-wen-qian-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "綦母珍之",
+      "raw_spans": [
+        {
+          "first_line": 111,
+          "last_line": 111,
+          "start_codepoint": 0,
+          "end_codepoint": 407,
+          "opening": "時有綦母珍之，居舍人之任",
+          "closing": "帝議誅之，乃許封汝南縣。"
+        },
+        {
+          "first_line": 114,
+          "last_line": 114,
+          "start_codepoint": 380,
+          "end_codepoint": 536,
+          "opening": "時徐龍駒亦當得封，珍之恥",
+          "closing": "，與周奉叔、杜文謙同死。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-077-qimu-zhen-zhi-complete:p001",
+        "c-nanshi-077-qimu-zhen-zhi-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-077-qimu-zhen-zhi-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "b0u_gc0_om9",
+      "source_quote": "時有綦母珍之，居舍人之任",
+      "reading": "南史綦母，齊書卷四同。《通鑑》此人有綦毌、綦毋兩形。",
+      "note": "南史綦母，齊書卷四同。《通鑑》此人有綦毌、綦毋兩形。",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-qimu-zhen-zhi-complete:kinship1-111",
+      "kind": "kinship",
+      "person_id": "ai2_szb_ng8",
+      "source_quote": "珍之母隨弟欽之作暨陽令",
+      "reading": "珍之母未具名，欽之是珍之弟；同段記弟罷縣及接母。",
+      "note": "珍之母未具名，欽之是珍之弟；同段記弟罷縣及接母。",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p001",
+      "start_codepoint": 111,
+      "end_codepoint": 122,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-qimu-zhen-zhi-complete:source_review1-394",
+      "kind": "source_review",
+      "person_id": "b0u_gc0_om9",
+      "source_quote": "明帝議誅之，乃許封汝南縣",
+      "reading": "前敘三百戶、五百戶與拒受，末記汝南縣，爵等未另出。",
+      "note": "前敘三百戶、五百戶與拒受，末記汝南縣，爵等未另出。",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p001",
+      "start_codepoint": 394,
+      "end_codepoint": 406,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-qimu-zhen-zhi-complete:chronology2-145",
+      "kind": "chronology",
+      "person_id": "b0u_gc0_om9",
+      "source_quote": "與周奉叔、杜文謙同死",
+      "reading": "南史合記。齊書先誅徐龍駒、次周奉叔及珍之；通鑑列隆昌元年（494），連記珍之、文謙。",
+      "note": "南史合記。齊書先誅徐龍駒、次周奉叔及珍之；通鑑列隆昌元年（494），連記珍之、文謙。",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p002",
+      "start_codepoint": 145,
+      "end_codepoint": 155,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-du-wen-qian-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "p0r_854_hrh",
+      "source_quote": "有杜文謙者，吳郡錢唐人",
+      "reading": "通鑑錢唐；籍郡與仕職對讀。",
+      "note": "通鑑錢唐；籍郡與仕職對讀。",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-du-wen-qian-complete:source_review1-32",
+      "kind": "source_review",
+      "person_id": "p0r_854_hrh",
+      "source_quote": "出為溧陽令，未之職",
+      "reading": "南史明記未之職。通鑑以溧陽令鈔稱。",
+      "note": "南史明記未之職。通鑑以溧陽令鈔稱。",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 41,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-du-wen-qian-complete:textual_variant1-125",
+      "kind": "textual_variant",
+      "person_id": "bf8_e62_6e9",
+      "source_quote": "近聞王洪范與趙越常、徐僧亮、萬靈會共語",
+      "reading": "嘉靖作洪軌，通鑑作洪範；南史卷七十上谷王洪軌本傳兼見洪范。此處據校記及卷七十連讀，另存同名異傳可能。",
+      "note": "嘉靖作洪軌，通鑑作洪範；南史卷七十上谷王洪軌本傳兼見洪范。此處據校記及卷七十連讀，另存同名異傳可能。",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p001",
+      "start_codepoint": 125,
+      "end_codepoint": 144,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-077-du-wen-qian-complete:kinship2-10",
+      "kind": "kinship",
+      "person_id": "xei_ysr_yi6",
+      "source_quote": "其父聞其死",
+      "reading": "文謙父未具名。父的答語援王經與其母故事。",
+      "note": "文謙父未具名。父的答語援王經與其母故事。",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p002",
+      "start_codepoint": 10,
+      "end_codepoint": 15,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 2124272,
+    "raw_path": "source-evidence/nanqi056-roll/external/nan077-ws2124272.wikitext",
+    "sha256": "b6c04200b60e7a4472c127d12ee514456aba3cd9a68768a697086846b71bc939",
+    "previous_review": "source-evidence/nanshi077-ru-fa-liang/volume-reading.json",
+    "scope_decision": "杜文謙分題，綦母珍之自111起，114後半續其官爵及末事；二人合敘處隨文字原位各收，無重片。",
+    "inspected_sections": [
+      {
+        "first_line": 111,
+        "last_line": 111,
+        "start_codepoint": 0,
+        "end_codepoint": 407
+      },
+      {
+        "first_line": 114,
+        "last_line": 114,
+        "start_codepoint": 0,
+        "end_codepoint": 380
+      },
+      {
+        "first_line": 114,
+        "last_line": 114,
+        "start_codepoint": 380,
+        "end_codepoint": 536
+      },
+      {
+        "first_line": 116,
+        "last_line": 116,
+        "start_codepoint": 0,
+        "end_codepoint": 62
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "p0r_854_hrh",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p001",
+      "quote": "天下事可知，灰盡粉滅，匪朝伊夕，不早為計，吾徒無類矣。",
+      "start_codepoint": 62,
+      "end_codepoint": 89
+    },
+    {
+      "speaker_person_id": "b0u_gc0_om9",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p001",
+      "quote": "計將安出？",
+      "start_codepoint": 95,
+      "end_codepoint": 100
+    },
+    {
+      "speaker_person_id": "xei_ysr_yi6",
+      "paragraph_id": "c-nanshi-077-du-wen-qian-complete:p002",
+      "quote": "吾所以憂者，恐其不得死地耳。今以忠義死，復何恨哉。王經母所以欣經之義也。",
+      "start_codepoint": 19,
+      "end_codepoint": 55
+    },
+    {
+      "speaker_person_id": "b0u_gc0_om9",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p001",
+      "quote": "征祥如此，何患三公不至。",
+      "start_codepoint": 212,
+      "end_codepoint": 224
+    },
+    {
+      "speaker_person_id": "b0u_gc0_om9",
+      "paragraph_id": "c-nanshi-077-qimu-zhen-zhi-complete:p002",
+      "quote": "此是黃門手板，官何須問？",
+      "start_codepoint": 85,
+      "end_codepoint": 97
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "綦母。",
+      "quote": "綦母珍之居舎人之任",
+      "start_codepoint": 610,
+      "end_codepoint": 619
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "四庫錢塘。",
+      "quote": "有杜文謙者呉郡錢塘人",
+      "start_codepoint": 945,
+      "end_codepoint": 955
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "四庫洪軏，相連人物。",
+      "quote": "王洪軏與趙越常徐僧亮萬靈㑹共語",
+      "start_codepoint": 1046,
+      "end_codepoint": 1061
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 20,
+      "reading": "杜父語。",
+      "quote": "其父聞其死",
+      "start_codepoint": 1327,
+      "end_codepoint": 1332
+    },
+    {
+      "path": "source-evidence/nanshi077-dai-fa-xing/external/nanshi077-siku-ws754426.wikitext",
+      "revision": 754426,
+      "sha256": "b5b6b399dc32de7aa17bbc4e1336c7d6a11b6822a5bd8256978368b29d736af6",
+      "line": 45,
+      "reading": "轉錄考證兩字同形，照錄待原版對讀。",
+      "quote": "氅一本作氅",
+      "start_codepoint": 22,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "line": 37,
+      "reading": "官與姓名。",
+      "quote": "中書舍人綦母珍之、朱隆之，直閤將軍曹道剛、周奉叔",
+      "start_codepoint": 0,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanqi043-xieyue-reading/external/nanqi004-fixed.wikitext",
+      "revision": 1767523,
+      "sha256": "bf378be0b0e33d50202dbcca42a748f2056c3023f0afb641b4d816934e3afb44",
+      "line": 37,
+      "reading": "齊書次序。",
+      "quote": "先啟誅龍駒，次誅奉叔及珍之",
+      "start_codepoint": 38,
+      "end_codepoint": 51
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 26,
+      "reading": "綦毌。",
+      "quote": "中書舍人綦毌珍之",
+      "start_codepoint": 3,
+      "end_codepoint": 11
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 36,
+      "reading": "籍地、官及前事。",
+      "quote": "溧陽令錢唐杜文謙，嘗為南郡王侍讀",
+      "start_codepoint": 0,
+      "end_codepoint": 16
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 36,
+      "reading": "綦毋另一形。",
+      "quote": "前此說綦毋珍之",
+      "start_codepoint": 17,
+      "end_codepoint": 24
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 36,
+      "reading": "洪範。",
+      "quote": "近聞王洪範與宿衛將萬靈會等共語",
+      "start_codepoint": 92,
+      "end_codepoint": 107
+    },
+    {
+      "path": "source-evidence/nanqi042-roll/external/tt139-ws803181.wikitext",
+      "revision": 803181,
+      "sha256": "cd5dd61d00e8efe6a5b9e94c66cfaaa58f3c81ad6d84aa64f26bcb9228884c88",
+      "line": 36,
+      "reading": "隆昌元年。",
+      "quote": "及鸞殺奉叔，並收珍之、文謙，殺之",
+      "start_codepoint": 216,
+      "end_codepoint": 232
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+      "revision": 1748901,
+      "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+      "line": 177,
+      "reading": "本傳署洪軌。",
+      "quote": "王洪軌，上-{谷}-人也",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/nanqi049-wanghuan-item-review/external/nanshi070-ws1748901.wikitext",
+      "revision": 1748901,
+      "sha256": "a8d75d82ad08fe46d3334c79955e0a9e92a4d56a57080fea49d1a5cad78681fc",
+      "line": 177,
+      "reading": "同段行文洪范。",
+      "quote": "祖歡女説洪范南歸",
+      "start_codepoint": 40,
+      "end_codepoint": 48
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第12冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf",
+    "sha256": "778e9e39aebfe5adff87632d5bf0a3eebdf8b97f4a901f81e496c744f93cfacb",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      61,
+      62,
+      63
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21980_%E5%8D%97%E5%8F%B2_%E7%AC%AC12%E5%86%8A.pdf"
+  }
+}

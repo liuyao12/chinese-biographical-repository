@@ -127,6 +127,41 @@
       "work_title": "晉書"
     },
     {
+      "number": 79,
+      "category": "",
+      "title": "南史卷七十九·刑基只羅",
+      "paragraph_id": "c-nanshi-079-xing-ji-zhi-luo-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "其相國刑基只羅回表，言：「京房讖云：'卯金卒，草肅應王。'曆觀圖緯，代宋者齊。」又獻師子皮褲褶。",
+      "paragraph_ids": [
+        "c-nanshi-079-xing-ji-zhi-luo-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-079-xing-ji-zhi-luo-complete:p001:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-079-xing-ji-zhi-luo-complete:p001:m0013": "c-nanshi-079-xing-ji-zhi-luo-complete:p001"
+      },
+      "mention_id": "c-nanshi-079-xing-ji-zhi-luo-complete:p001:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-079-xing-ji-zhi-luo-complete:p001:m0013",
+          "mention_ids": [
+            "c-nanshi-079-xing-ji-zhi-luo-complete:p001:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "chapter_id": "c-nanshi-079-xing-ji-zhi-luo-complete",
+      "source_id": "s-nanshi-079-xing-ji-zhi-luo-complete-ws2638633",
+      "work_title": "南史"
+    },
+    {
       "number": 82,
       "category": "",
       "title": "晉書卷八十二·干寶",
@@ -351,6 +386,33 @@
       }
     },
     {
+      "chapter_id": "c-nanshi-079-xing-ji-zhi-luo-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-079",
+      "source_id": "s-nanshi-079-xing-ji-zhi-luo-complete-ws2638633",
+      "source": {
+        "title": "南史卷七十九·刑基只羅",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2638633",
+        "revision_id": 2638633,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十九·刑基只羅",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi059-roll/external/nan079-ws2638633.wikitext",
+        "raw_file_sha256": "4840914bd3cdd201e0c91ae093faece040bbb2ee3797e95a00ba3b79ee2ce3c2",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi079-rou-ran/volume-reading.json"
+        ]
+      }
+    },
+    {
       "chapter_id": "c-sanguozhi-063-appraisal",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-063",
@@ -384,6 +446,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-079-xing-ji-zhi-luo-complete:textual_variant1-19",
+      "kind": "textual_variant",
+      "person_id": "s4d_48y_jxn",
+      "source_quote": "卯金卒，草肅應王",
+      "reading": "南史節引刑基只羅表轉引京房讖，南齊書曰卯金十六。此處只繫轉引歸屬。",
+      "note": "南史節引刑基只羅表轉引京房讖，南齊書曰卯金十六。此處只繫轉引歸屬。",
+      "paragraph_id": "c-nanshi-079-xing-ji-zhi-luo-complete:p001",
+      "start_codepoint": 19,
+      "end_codepoint": 27,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-079-xing-ji-zhi-luo-complete",
+      "source_id": "s-nanshi-079-xing-ji-zhi-luo-complete-ws2638633"
+    }
+  ],
   "person_ids": [
     "s4d_48y_jxn"
   ],
