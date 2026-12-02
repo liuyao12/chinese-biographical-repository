@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "袁炳",
-    "叔明"
+    "叔明",
+    "袁仲明",
+    "仲明"
   ],
   "titles": [],
   "addresses": [],
@@ -55,6 +57,85 @@
       "chapter_id": "c-nanqishu-052-later-literature-complete",
       "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
       "work_title": "南齊書"
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "南史卷七十二·孔逭",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "。著三呉決錄，不傳。終於衞軍武陵王東曹掾。又時有虞通之、虞龢、司馬憲、袁仲明、孫詵等，皆有學行，與廣埒名。",
+      "paragraph_ids": [
+        "c-nanshi-072-kong-huan-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-072-kong-huan-complete:p001:m0086"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-072-kong-huan-complete:p001:m0086": "c-nanshi-072-kong-huan-complete:p001"
+      },
+      "mention_id": "c-nanshi-072-kong-huan-complete:p001:m0086",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-072-kong-huan-complete:p001:m0086",
+          "mention_ids": [
+            "c-nanshi-072-kong-huan-complete:p001:m0086"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "chapter_id": "c-nanshi-072-kong-huan-complete",
+      "source_id": "s-nanshi-072-kong-huan-complete-ws1749825",
+      "work_title": "南史"
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "南史卷七十二·袁仲明",
+      "paragraph_id": "c-nanshi-072-yuan-zhongming-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "仲明，陳郡人，撰晉史，未成而卒。初仲明與劉融、卞鑠俱爲袁粲所賞，恒在坐席。",
+      "paragraph_ids": [
+        "c-nanshi-072-yuan-zhongming-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-072-yuan-zhongming-complete:p001:m0000",
+        "c-nanshi-072-yuan-zhongming-complete:p001:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-072-yuan-zhongming-complete:p001:m0000": "c-nanshi-072-yuan-zhongming-complete:p001",
+        "c-nanshi-072-yuan-zhongming-complete:p001:m0017": "c-nanshi-072-yuan-zhongming-complete:p001"
+      },
+      "mention_id": "c-nanshi-072-yuan-zhongming-complete:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-072-yuan-zhongming-complete:p001:m0000",
+          "mention_ids": [
+            "c-nanshi-072-yuan-zhongming-complete:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-072-yuan-zhongming-complete:p001:m0017",
+          "mention_ids": [
+            "c-nanshi-072-yuan-zhongming-complete:p001:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "chapter_id": "c-nanshi-072-yuan-zhongming-complete",
+      "source_id": "s-nanshi-072-yuan-zhongming-complete-ws1749825",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -82,6 +163,60 @@
         "raw_file_sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
         "collation_witnesses": [
           "source-evidence/nanqi052-roll/later-literature-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-072-kong-huan-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "source_id": "s-nanshi-072-kong-huan-complete-ws1749825",
+      "source": {
+        "title": "南史卷七十二·孔逭",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "revision_id": 1749825,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十二·孔逭",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "raw_file_sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi072-kong-huan/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-072-yuan-zhongming-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "source_id": "s-nanshi-072-yuan-zhongming-complete-ws1749825",
+      "source": {
+        "title": "南史卷七十二·袁仲明",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "revision_id": 1749825,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十二·袁仲明",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "raw_file_sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi072-yuan-zhongming/volume-reading.json"
         ]
       }
     }
@@ -120,6 +255,34 @@
       "human_reviewed": false,
       "chapter_id": "c-nanqishu-052-later-literature-complete",
       "source_id": "s-nanqishu-052-later-literature-complete-ws2371079"
+    },
+    {
+      "id": "c-nanshi-072-kong-huan-complete:textual_variant1-86",
+      "kind": "textual_variant",
+      "person_id": "70y_xst_660",
+      "source_quote": "袁仲明",
+      "reading": "參南齊書卷52袁炳字叔明，同陳郡且撰晉書未成。此處保存仲明，避諱說錄原注，詳下分題。",
+      "note": "參南齊書卷52袁炳字叔明，同陳郡且撰晉書未成。此處保存仲明，避諱說錄原注，詳下分題。",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 89,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-072-kong-huan-complete",
+      "source_id": "s-nanshi-072-kong-huan-complete-ws1749825"
+    },
+    {
+      "id": "c-nanshi-072-yuan-zhongming-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "70y_xst_660",
+      "source_quote": "仲明，陳郡人，撰晉史，未成而卒。",
+      "reading": "南齊書同郡、受袁粲賞知、著晉書未成而卒，該本袁炳字叔明。南史通行校注引張森楷避諱說，姓氏原在 n102。",
+      "note": "南齊書同郡、受袁粲賞知、著晉書未成而卒，該本袁炳字叔明。南史通行校注引張森楷避諱說，姓氏原在 n102。",
+      "paragraph_id": "c-nanshi-072-yuan-zhongming-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-072-yuan-zhongming-complete",
+      "source_id": "s-nanshi-072-yuan-zhongming-complete-ws1749825"
     }
   ],
   "person_ids": [

@@ -1,0 +1,277 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "title": "《梁書》卷四十九文學",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "title": "《隋書》卷三十三經籍志",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2436650"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/jiutangshu046.wikitext",
+      "title": "《舊唐書》卷四十六經籍志",
+      "revision": 2081123,
+      "sha256": "88d21e5ff8f3d4bf1c411d1ee83aa02a125e0d6812e9cd65efc72a565393f0bd",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2081123"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/xintangshu058.wikitext",
+      "title": "《新唐書》卷五十八藝文志",
+      "revision": 2017622,
+      "sha256": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2017622"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 68,
+      "half": "右",
+      "received_line": 200,
+      "quote": "子絛字言明",
+      "reading": "嘉靖縚、祠部郎與先聖本記十卷。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=68",
+      "crop_box": [
+        831,
+        219,
+        954,
+        946
+      ],
+      "raster_size": [
+        1200,
+        1069
+      ],
+      "raster_sha256": "7b0225b8bc1c4cc202f7f5fea61a02887615bd4be9a5fcd4bd13b15a84954547",
+      "crop_sha256": "0e2b913926fdc9f6cd9970ae913e78aa437ec43c217e46bf27ee8b421cf4fe7a",
+      "local_crop_filename": "pdf-68-liu-tao-parentage-and-book.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉絛",
+      "raw_spans": [
+        {
+          "first_line": 200,
+          "last_line": 200,
+          "start_codepoint": 0,
+          "end_codepoint": 32,
+          "opening": "子絛字言明，亦好學，通三",
+          "closing": "，著先聖本記十卷行於世。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-liu-tao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "0u8_h1p_8c0",
+      "received_line": 200,
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "reading": "梁書繫大同（535至546）中，補尋去職。",
+      "quote": "位尚書祠部郎",
+      "start_codepoint": 14,
+      "end_codepoint": 20
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-liu-tao-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "0u8_h1p_8c0",
+      "source_quote": "子絛字言明",
+      "reading": "原分題昭子。通行正文、分題絛，卷首目次、嘉靖、四庫與梁書縚。兩唐志作滔而著錄同一十卷書。",
+      "note": "原分題昭子。通行正文、分題絛，卷首目次、嘉靖、四庫與梁書縚。兩唐志作滔而著錄同一十卷書。",
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-tao-complete:chronology1-14",
+      "kind": "chronology",
+      "person_id": "0u8_h1p_8c0",
+      "source_quote": "位尚書祠部郎",
+      "reading": "梁書繫大同（535至546）中，補尋去職。",
+      "note": "梁書繫大同（535至546）中，補尋去職。",
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 20,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-liu-tao-complete:textual_variant1-21",
+      "kind": "textual_variant",
+      "person_id": "0u8_h1p_8c0",
+      "source_quote": "著先聖本記十卷行於世。",
+      "reading": "通行南史、嘉靖、四庫作本記；隋志與兩唐志作本紀，均十卷。",
+      "note": "通行南史、嘉靖、四庫作本記；隋志與兩唐志作本紀，均十卷。",
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "start_codepoint": 21,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-liu-zhao/volume-reading.json",
+    "scope_decision": "覆劉絛全題，父劉昭另篇，絛／縚及先聖本記／本紀依各見證收錄。",
+    "inspected_sections": [
+      {
+        "first_line": 200,
+        "last_line": 200,
+        "start_codepoint": 0,
+        "end_codepoint": 32
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "3dg_9pp_6w4",
+      "related_person_id": "0u8_h1p_8c0",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 200,
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "quote": "子絛",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "0u8_h1p_8c0",
+      "title": "先聖本記",
+      "received_line": 200,
+      "paragraph_id": "c-nanshi-072-liu-tao-complete:p001",
+      "quote": "先聖本記十卷",
+      "start_codepoint": 22,
+      "end_codepoint": 28
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p003",
+      "reading": "縚、與父昭關係。",
+      "quote": "子縚，字言明",
+      "start_codepoint": 0,
+      "end_codepoint": 6
+    },
+    {
+      "chapter_id": "c-liangshu-049-liuzhao-complete",
+      "chapter_path": "corpus/liangshu/049-liuzhao-complete.json",
+      "paragraph_id": "c-liangshu-049-liuzhao-complete:p003",
+      "reading": "受官年段。",
+      "quote": "大同中，爲尚書祠部郎，尋去職",
+      "start_codepoint": 17,
+      "end_codepoint": 31
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "縚。",
+      "quote": "子縚字言明亦好學通三禮",
+      "start_codepoint": 151,
+      "end_codepoint": 162
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 27,
+      "reading": "本記十卷。",
+      "quote": "著先聖本記十卷行於世",
+      "start_codepoint": 168,
+      "end_codepoint": 178
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 59,
+      "reading": "原作縚。",
+      "quote": "子縚，字言明",
+      "start_codepoint": 2,
+      "end_codepoint": 8
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 59,
+      "reading": "官年、去職。",
+      "quote": "大同中，爲尚書祠部郎，尋去職",
+      "start_codepoint": 19,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "line": 346,
+      "reading": "本紀、縚。",
+      "quote": "《先聖本紀》十卷劉縚撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/jiutangshu046.wikitext",
+      "revision": 2081123,
+      "sha256": "88d21e5ff8f3d4bf1c411d1ee83aa02a125e0d6812e9cd65efc72a565393f0bd",
+      "line": 1637,
+      "reading": "滔、本紀。",
+      "quote": "《先聖本紀》十卷劉滔撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/xintangshu058.wikitext",
+      "revision": 2017622,
+      "sha256": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8",
+      "line": 305,
+      "reading": "滔、本紀。",
+      "quote": "劉滔先聖本紀十卷",
+      "start_codepoint": 3,
+      "end_codepoint": 11
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      68
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

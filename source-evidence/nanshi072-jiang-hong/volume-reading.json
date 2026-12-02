@@ -1,0 +1,169 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "title": "《隋書》卷三十五經籍志",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606663"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 71,
+      "half": "右",
+      "received_line": 242,
+      "quote": "濟陽江洪，工屬文，爲建陽令，坐事死。",
+      "reading": "吳均文集後接江洪，傳文緊接劉勰。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=71",
+      "crop_box": [
+        785,
+        226,
+        902,
+        952
+      ],
+      "raster_size": [
+        1200,
+        1056
+      ],
+      "raster_sha256": "3c11825e519a3eaab6d0659a446d79e15bb1dc3c09256cac0f7cac27a4ad8b25",
+      "crop_sha256": "2363c37322dce67006e2969511da39784a30c8fb2a9be81eca4ae9ab566e58ac",
+      "local_crop_filename": "pdf-71-jiang-hong-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "江洪",
+      "raw_spans": [
+        {
+          "first_line": 242,
+          "last_line": 242,
+          "start_codepoint": 0,
+          "end_codepoint": 21,
+          "opening": "先是有濟陽江洪，工屬文，",
+          "closing": "屬文，爲建陽令，坐事死。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-jiang-hong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-jiang-hong-complete:source_review1-3",
+      "kind": "source_review",
+      "person_id": "u3l_j15_ybs",
+      "source_quote": "濟陽江洪，工屬文",
+      "reading": "梁書同為濟陽、工文，與王僧孺傳所記濟陽江洪同郡望且屬同時文士，依既有識別暫繫。",
+      "note": "梁書同為濟陽、工文，與王僧孺傳所記濟陽江洪同郡望且屬同時文士，依既有識別暫繫。",
+      "paragraph_id": "c-nanshi-072-jiang-hong-complete:p001",
+      "start_codepoint": 3,
+      "end_codepoint": 11,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-jiang-hong-complete:source_review1-12",
+      "kind": "source_review",
+      "person_id": "u3l_j15_ybs",
+      "source_quote": "爲建陽令，坐事死。",
+      "reading": "嘉靖、四庫與梁書同官、同處分敘事；無明年及所坐事，隋志首題梁建陽令。",
+      "note": "嘉靖、四庫與梁書同官、同處分敘事；無明年及所坐事，隋志首題梁建陽令。",
+      "paragraph_id": "c-nanshi-072-jiang-hong-complete:p001",
+      "start_codepoint": 12,
+      "end_codepoint": 21,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-wu-jun/volume-reading.json",
+    "scope_decision": "覆江洪全題，回核梁書官與卒、同書南史五十九卷濟陽西邸江洪、隋志著錄。",
+    "inspected_sections": [
+      {
+        "first_line": 242,
+        "last_line": 242,
+        "start_codepoint": 0,
+        "end_codepoint": 21
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p002",
+      "reading": "官及死。",
+      "quote": "洪爲建陽令，坐事死。",
+      "start_codepoint": 105,
+      "end_codepoint": 115
+    },
+    {
+      "chapter_id": "c-nanshi-059-wangsengru",
+      "chapter_path": "corpus/nanshi/059-wangsengru.json",
+      "paragraph_id": "c-nanshi-059-wangsengru:p009",
+      "reading": "同名同郡望。",
+      "quote": "江洪，濟陽人。",
+      "start_codepoint": 62,
+      "end_codepoint": 69
+    },
+    {
+      "chapter_id": "c-nanshi-059-wangsengru",
+      "chapter_path": "corpus/nanshi/059-wangsengru.json",
+      "paragraph_id": "c-nanshi-059-wangsengru:p009",
+      "reading": "竟陵西邸詩事。",
+      "quote": "與令楷、江洪等共打銅缽立韻",
+      "start_codepoint": 122,
+      "end_codepoint": 135
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "傳文全句。",
+      "quote": "有濟陽江洪工屬文為建陽令坐事死",
+      "start_codepoint": 1246,
+      "end_codepoint": 1261
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "line": 737,
+      "reading": "梁朝官銜及文集卷數。",
+      "quote": "梁建陽令《江洪集》二卷",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      71
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

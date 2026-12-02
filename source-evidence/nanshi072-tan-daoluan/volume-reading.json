@@ -1,0 +1,220 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "title": "《隋書》卷三十三經籍志",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2436650"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/jiutangshu046.wikitext",
+      "title": "《舊唐書》卷四十六經籍志",
+      "revision": 2081123,
+      "sha256": "88d21e5ff8f3d4bf1c411d1ee83aa02a125e0d6812e9cd65efc72a565393f0bd",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2081123"
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/xintangshu058.wikitext",
+      "title": "《新唐書》卷五十八藝文志",
+      "revision": 2017622,
+      "sha256": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2017622"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 59,
+      "half": "右",
+      "received_line": 62,
+      "quote": "超叔父道鸞字萬安",
+      "reading": "叔父、字及二官，續晉陽秋二十卷。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=59",
+      "crop_box": [
+        701,
+        218,
+        842,
+        940
+      ],
+      "raster_size": [
+        1200,
+        1041
+      ],
+      "raster_sha256": "c02dbc138401aa31ea7db24b39b96d076ca1af4a4b1f05a08d3e65bbe3e41471",
+      "crop_sha256": "f9f3c1e308da637b06718a547d6d6e86e7c83ccd5b710a8e5722f8d68049aa24",
+      "local_crop_filename": "pdf-59-tan-daoluan-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "檀道鸞",
+      "raw_spans": [
+        {
+          "first_line": 62,
+          "last_line": 62,
+          "start_codepoint": 0,
+          "end_codepoint": 34,
+          "opening": "超叔父道鸞字萬安，位國子",
+          "closing": "文學，撰續晉陽秋二十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-tan-daoluan-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-tan-daoluan-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "2et_cg0_o5s",
+      "source_quote": "超叔父道鸞字萬安",
+      "reading": "檀超叔父，名道鸞，字萬安。與晉殷道鸞分繫。",
+      "note": "檀超叔父，名道鸞，字萬安。與晉殷道鸞分繫。",
+      "paragraph_id": "c-nanshi-072-tan-daoluan-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-tan-daoluan-complete:source_review1-9",
+      "kind": "source_review",
+      "person_id": "2et_cg0_o5s",
+      "source_quote": "位國子博士、永嘉太守",
+      "reading": "兩任官名，隋書經籍志稱宋永嘉太守。本文未載任官確年。",
+      "note": "兩任官名，隋書經籍志稱宋永嘉太守。本文未載任官確年。",
+      "paragraph_id": "c-nanshi-072-tan-daoluan-complete:p001",
+      "start_codepoint": 9,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-tan-daoluan-complete:textual_variant1-25",
+      "kind": "textual_variant",
+      "person_id": "2et_cg0_o5s",
+      "source_quote": "撰續晉陽秋二十卷。",
+      "reading": "南史及隋書該書作續晉陽秋，並記二十卷。舊唐書題晉陽秋，作檀道鸞注；新唐書題晉春秋，亦二十卷。",
+      "note": "南史及隋書該書作續晉陽秋，並記二十卷。舊唐書題晉陽秋，作檀道鸞注；新唐書題晉春秋，亦二十卷。",
+      "paragraph_id": "c-nanshi-072-tan-daoluan-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 34,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-wu-maiyuan/volume-reading.json",
+    "scope_decision": "覆檀道鸞全題，分錄與檀超親屬名分及史書著錄。",
+    "inspected_sections": [
+      {
+        "first_line": 62,
+        "last_line": 62,
+        "start_codepoint": 0,
+        "end_codepoint": 34
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "61p_q6z_g9r",
+      "related_person_id": "2et_cg0_o5s",
+      "relationship": "paternal_younger_uncle",
+      "source_term": "叔父",
+      "received_line": 62,
+      "paragraph_id": "c-nanshi-072-tan-daoluan-complete:p001",
+      "quote": "超叔父道鸞",
+      "start_codepoint": 0,
+      "end_codepoint": 5
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "2et_cg0_o5s",
+      "title": "續晉陽秋",
+      "received_line": 62,
+      "paragraph_id": "c-nanshi-072-tan-daoluan-complete:p001",
+      "quote": "續晉陽秋二十卷",
+      "start_codepoint": 26,
+      "end_codepoint": 33
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 21,
+      "reading": "叔父與二官。",
+      "quote": "超叔父道鸞字萬安位國子博士永嘉太守",
+      "start_codepoint": 457,
+      "end_codepoint": 474
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 21,
+      "reading": "書名、卷。",
+      "quote": "撰續晉陽秋二十卷",
+      "start_codepoint": 478,
+      "end_codepoint": 486
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/suishu033.wikitext",
+      "revision": 2436650,
+      "sha256": "9a40532ae5518813ffcbe10181a6cfacba68a17430eadcd172f941f505d9ce7c",
+      "line": 177,
+      "reading": "書名、卷、官、撰者。",
+      "quote": "《[[續晉陽秋]]》二十卷宋永嘉太守檀道鸞撰。",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/jiutangshu046.wikitext",
+      "revision": 2081123,
+      "sha256": "88d21e5ff8f3d4bf1c411d1ee83aa02a125e0d6812e9cd65efc72a565393f0bd",
+      "line": 1412,
+      "reading": "舊唐志題晉陽秋、注。",
+      "quote": "《[[續晉陽秋|晉陽秋]]》二十卷檀道鸞注。",
+      "start_codepoint": 0,
+      "end_codepoint": 22
+    },
+    {
+      "path": "source-evidence/pei-work-authorities/primary/xintangshu058.wikitext",
+      "revision": 2017622,
+      "sha256": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8",
+      "line": 166,
+      "reading": "新唐志題晉春秋。",
+      "quote": "檀道鸞晉春秋二十卷",
+      "start_codepoint": 3,
+      "end_codepoint": 12
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      59
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "title": "《資治通鑑》卷一百六十三梁紀",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803203"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "title": "《梁書》卷五十六侯景傳",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1531129"
+    },
+    {
+      "path": "source-evidence/nanshi022-wangyun/external/liang004-ws2311627.wikitext",
+      "title": "《梁書》卷四簡文帝紀",
+      "revision": 2311627,
+      "sha256": "344b8f0e13e7f8845fcb4de5ca244ddbf51271064a25dd258f1820b0e55ac864",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2311627"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 66,
+      "half": "右",
+      "received_line": 168,
+      "quote": "暅之子皓",
+      "reading": "父子與江都、廣陵仕歷。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=66",
+      "crop_box": [
+        1009,
+        210,
+        1146,
+        935
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "7badfb129436478eb8b4bad833677dd639dfc6551701492527385a396e32c836",
+      "crop_sha256": "cbe0b8aa24e7d25093ec4671016e4652667d3993ba73c2a45ec9ef157291faf4",
+      "local_crop_filename": "pdf-66-zu-hao-father-appointments.jpg"
+    },
+    {
+      "pdf_page": 66,
+      "half": "右",
+      "received_line": 170,
+      "quote": "廣陵人來嶷乃説皓曰",
+      "reading": "說話者、聽話者及二人答語的原見證。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=66",
+      "crop_box": [
+        625,
+        212,
+        987,
+        941
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "7badfb129436478eb8b4bad833677dd639dfc6551701492527385a396e32c836",
+      "crop_sha256": "00a8bd5410eae6c307f680845c51def0546a774b75db3acc3ad4fc8107f8aad6",
+      "local_crop_filename": "pdf-66-lai-yi-address.jpg"
+    },
+    {
+      "pdf_page": 66,
+      "half": "左",
+      "received_line": 170,
+      "quote": "城陷，皓見執",
+      "reading": "廣陵事下半及卒記事。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=66",
+      "crop_box": [
+        371,
+        220,
+        587,
+        931
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "7badfb129436478eb8b4bad833677dd639dfc6551701492527385a396e32c836",
+      "crop_sha256": "6d2b43d64058158db748975dec08a3cd1ff915c0c7c1876b1e7f8e8802da5fb8",
+      "local_crop_filename": "pdf-66-zu-hao-guangling-chronicle.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "祖皓",
+      "raw_spans": [
+        {
+          "first_line": 168,
+          "last_line": 168,
+          "start_codepoint": 0,
+          "end_codepoint": 40,
+          "opening": "暅之子皓，志節慷慨，有文",
+          "closing": "爲江都令，後拜廣陵太守。"
+        },
+        {
+          "first_line": 170,
+          "last_line": 170,
+          "start_codepoint": 0,
+          "end_codepoint": 335,
+          "opening": "侯景陷-{臺}-城，皓在",
+          "closing": "城中無少長，皆埋而射之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-zu-hao-complete:p001",
+        "c-nanshi-072-zu-hao-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "7as_00e_b3a",
+      "reading": "梁大同（535至546）中為江都令，廣陵在後。梁書簡文紀550記事仍稱前江都令，通鑑稱前廣陵太守。",
+      "received_line": 168,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p001",
+      "quote": "大同中爲江都令，後拜廣陵太守。",
+      "start_codepoint": 25,
+      "end_codepoint": 40
+    },
+    {
+      "person_id": "7as_00e_b3a",
+      "reading": "梁太清三年（549）臺城陷，本文記祖皓逃出，與翌年廣陵事分列。",
+      "received_line": 170,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "quote": "侯景陷臺城，皓在城中",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "person_id": "7as_00e_b3a",
+      "reading": "梁簡文紀大寶元年（550）正月癸酉祖皓起事，二月癸未陷廣陵，皓等遇害。",
+      "received_line": 170,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "quote": "城陷，皓見執",
+      "start_codepoint": 296,
+      "end_codepoint": 302
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-zu-hao-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "7as_00e_b3a",
+      "source_quote": "暅之子皓",
+      "reading": "祖暅之子。通鑑本轉錄作□恆之，與南史太府卿祖恒的名字異文參看。",
+      "note": "祖暅之子。通鑑本轉錄作□恆之，與南史太府卿祖恒的名字異文參看。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zu-hao-complete:chronology1-25",
+      "kind": "chronology",
+      "person_id": "7as_00e_b3a",
+      "source_quote": "大同中爲江都令，後拜廣陵太守。",
+      "reading": "梁大同（535至546）中為江都令，廣陵在後。梁書簡文紀550記事仍稱前江都令，通鑑稱前廣陵太守。",
+      "note": "梁大同（535至546）中為江都令，廣陵在後。梁書簡文紀550記事仍稱前江都令，通鑑稱前廣陵太守。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p001",
+      "start_codepoint": 25,
+      "end_codepoint": 40,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zu-hao-complete:chronology2-0",
+      "kind": "chronology",
+      "person_id": "7as_00e_b3a",
+      "source_quote": "侯景陷臺城，皓在城中",
+      "reading": "梁太清三年（549）臺城陷，本文記祖皓逃出，與翌年廣陵事分列。",
+      "note": "梁太清三年（549）臺城陷，本文記祖皓逃出，與翌年廣陵事分列。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zu-hao-complete:source_review2-33",
+      "kind": "source_review",
+      "person_id": "tm7_nhq_cau",
+      "source_quote": "廣陵人來嶷乃説皓曰",
+      "reading": "來嶷告祖皓，通鑑另有較簡本文。來嶷後分題續覆。",
+      "note": "來嶷告祖皓，通鑑另有較簡本文。來嶷後分題續覆。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "start_codepoint": 33,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zu-hao-complete:source_review2-255",
+      "kind": "source_review",
+      "person_id": "der_njq_wtm",
+      "source_quote": "推前太子舍人蕭勉爲刺史",
+      "reading": "固定原行作蕭勔，正文投影作勉。梁書及通鑑同官與姓名；通鑑補蕭勔是蕭勃兄。",
+      "note": "固定原行作蕭勔，正文投影作勉。梁書及通鑑同官與姓名；通鑑補蕭勔是蕭勃兄。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "start_codepoint": 255,
+      "end_codepoint": 266,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zu-hao-complete:chronology2-296",
+      "kind": "chronology",
+      "person_id": "7as_00e_b3a",
+      "source_quote": "城陷，皓見執",
+      "reading": "梁簡文紀大寶元年（550）正月癸酉祖皓起事，二月癸未陷廣陵，皓等遇害。",
+      "note": "梁簡文紀大寶元年（550）正月癸酉祖皓起事，二月癸未陷廣陵，皓等遇害。",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "start_codepoint": 296,
+      "end_codepoint": 302,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-zu-gengzhi/volume-reading.json",
+    "scope_decision": "覆祖皓全題，梁太清臺城之役與大寶元年廣陵分繫。",
+    "inspected_sections": [
+      {
+        "first_line": 168,
+        "last_line": 168,
+        "start_codepoint": 0,
+        "end_codepoint": 40
+      },
+      {
+        "first_line": 170,
+        "last_line": 170,
+        "start_codepoint": 0,
+        "end_codepoint": 335
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "7as_00e_b3a",
+      "related_person_id": "7e9_y1k_sco",
+      "relationship": "father",
+      "source_term": "子",
+      "received_line": 168,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p001",
+      "quote": "暅之子皓",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    }
+  ],
+  "reported_speeches": [
+    {
+      "speaker_person_id": "tm7_nhq_cau",
+      "addressee_person_id": "7as_00e_b3a",
+      "received_line": 170,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "start_codepoint": 44,
+      "end_codepoint": 218,
+      "opening": "逆豎滔天，王室如毀，正是義夫發憤之秋",
+      "closing": "理外，百代之下，猶爲梁室忠臣。若何？",
+      "range_sha256": "e96e0b1f9d4b633ee12409f7d6647c171c400117f59b52a6758f7ea17fa09fa0"
+    },
+    {
+      "speaker_person_id": "7as_00e_b3a",
+      "addressee_person_id": "tm7_nhq_cau",
+      "received_line": 170,
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "quote": "僕所願也，死且甘心。",
+      "start_codepoint": 223,
+      "end_codepoint": 233
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "父子。",
+      "quote": "暅之子皓志節慷慨",
+      "start_codepoint": 85,
+      "end_codepoint": 93
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "仕歷。",
+      "quote": "大同中為江都令後拜廣陵太守",
+      "start_codepoint": 105,
+      "end_codepoint": 118
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "說話人、籍、聽話人。",
+      "quote": "廣陵人来嶷乃説皓曰",
+      "start_codepoint": 145,
+      "end_codepoint": 154
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "蕭勔。",
+      "quote": "推前太子舍人蕭勔為刺史",
+      "start_codepoint": 328,
+      "end_codepoint": 339
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 26,
+      "reading": "來嶷與祖皓。",
+      "quote": "廣陵人來嶷說前廣陵太守祖皓曰",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 26,
+      "reading": "答語異。",
+      "quote": "皓曰：「此僕所願也。」",
+      "start_codepoint": 81,
+      "end_codepoint": 92
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 26,
+      "reading": "通鑑轉錄父名、勔之族。",
+      "quote": "皓，□恆之之子；勉，勃之兄也。",
+      "start_codepoint": 149,
+      "end_codepoint": 164
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 167,
+      "reading": "前任稱號。",
+      "quote": "前江都令祖皓起兵於廣陵",
+      "start_codepoint": 2,
+      "end_codepoint": 13
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang056-ws1531129.wikitext",
+      "revision": 1531129,
+      "sha256": "1d6b8c25a41cdc2bbda38620f3866aac41a7e1eba0cc10fbebcb9b88c349bd66",
+      "line": 167,
+      "reading": "蕭勔。",
+      "quote": "推前太子舍人蕭勔爲刺史",
+      "start_codepoint": 22,
+      "end_codepoint": 33
+    },
+    {
+      "path": "source-evidence/nanshi022-wangyun/external/liang004-ws2311627.wikitext",
+      "revision": 2311627,
+      "sha256": "344b8f0e13e7f8845fcb4de5ca244ddbf51271064a25dd258f1820b0e55ac864",
+      "line": 27,
+      "reading": "550正月。",
+      "quote": "{{YL|大寶元年}}春正月辛亥朔",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    },
+    {
+      "path": "source-evidence/nanshi022-wangyun/external/liang004-ws2311627.wikitext",
+      "revision": 2311627,
+      "sha256": "344b8f0e13e7f8845fcb4de5ca244ddbf51271064a25dd258f1820b0e55ac864",
+      "line": 27,
+      "reading": "本紀再繫日。",
+      "quote": "癸酉，前江都令祖皓起義",
+      "start_codepoint": 366,
+      "end_codepoint": 377
+    },
+    {
+      "path": "source-evidence/nanshi022-wangyun/external/liang004-ws2311627.wikitext",
+      "revision": 2311627,
+      "sha256": "344b8f0e13e7f8845fcb4de5ca244ddbf51271064a25dd258f1820b0e55ac864",
+      "line": 29,
+      "reading": "祖皓卒年、月與干支。",
+      "quote": "二月癸未，景攻陷廣陵，皓等並見害。",
+      "start_codepoint": 2,
+      "end_codepoint": 19
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      66
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

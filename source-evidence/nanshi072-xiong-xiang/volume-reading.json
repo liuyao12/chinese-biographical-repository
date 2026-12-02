@@ -1,0 +1,219 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "title": "《南齊書》卷五十二文學",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371079"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 59,
+      "half": "右",
+      "received_line": 54,
+      "quote": "著齊典，上起十代",
+      "reading": "嘉靖作十代。序末書名河洛金匱，接下一列。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=59",
+      "crop_box": [
+        1002,
+        215,
+        1151,
+        940
+      ],
+      "raster_size": [
+        1200,
+        1041
+      ],
+      "raster_sha256": "c02dbc138401aa31ea7db24b39b96d076ca1af4a4b1f05a08d3e65bbe3e41471",
+      "crop_sha256": "c2693ead6dd97b914b2e31262dd9e3dd01abb8ec5ea13323fc616f06bc6e3116",
+      "local_crop_filename": "pdf-59-xiong-xiang-preface.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "熊襄",
+      "raw_spans": [
+        {
+          "first_line": 54,
+          "last_line": 54,
+          "start_codepoint": 0,
+          "end_codepoint": 175,
+          "opening": "時有豫章熊襄著齊典，上起",
+          "closing": "之齊書，名爲河洛金匱。」"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-xiong-xiang-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-xiong-xiang-complete:textual_variant1-0",
+      "kind": "textual_variant",
+      "person_id": "qm3_dt8_ot5",
+      "source_quote": "時有豫章熊襄著齊典，上起十代",
+      "reading": "嘉靖、兩傳通行及四庫本均存十代。通行校注引李慈銘疑宋代，按序文以虞書收堯典為比，保留為校勘判斷。兩傳均未載撰年。",
+      "note": "嘉靖、兩傳通行及四庫本均存十代。通行校注引李慈銘疑宋代，按序文以虞書收堯典為比，保留為校勘判斷。兩傳均未載撰年。",
+      "paragraph_id": "c-nanshi-072-xiong-xiang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-xiong-xiang-complete:source_review1-20",
+      "kind": "source_review",
+      "person_id": "qm3_dt8_ot5",
+      "source_quote": "尚書堯典謂之虞書，則附所述通謂之齊書，名爲河洛金匱。",
+      "reading": "南史作「通謂之齊書」，齊書作「故通謂之齊」。兩傳均敘全書名河洛金匱。",
+      "note": "南史作「通謂之齊書」，齊書作「故通謂之齊」。兩傳均敘全書名河洛金匱。",
+      "paragraph_id": "c-nanshi-072-xiong-xiang-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-tan-chao/volume-reading.json",
+    "scope_decision": "覆熊襄全題，據兩史比較文學與出仕短段。",
+    "inspected_sections": [
+      {
+        "first_line": 54,
+        "last_line": 54,
+        "start_codepoint": 0,
+        "end_codepoint": 175
+      }
+    ]
+  },
+  "documents": [
+    {
+      "title": "河洛金匱序",
+      "person_ids": [
+        "qm3_dt8_ot5"
+      ],
+      "spans": [
+        {
+          "received_line": 54,
+          "paragraph_id": "c-nanshi-072-xiong-xiang-complete:p001",
+          "quote": "尚書堯典謂之虞書，則附所述通謂之齊書，名爲河洛金匱。",
+          "start_codepoint": 20,
+          "end_codepoint": 46
+        }
+      ]
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "qm3_dt8_ot5",
+      "title": "齊典",
+      "received_line": 54,
+      "paragraph_id": "c-nanshi-072-xiong-xiang-complete:p001",
+      "quote": "著齊典",
+      "start_codepoint": 6,
+      "end_codepoint": 9
+    },
+    {
+      "person_id": "qm3_dt8_ot5",
+      "title": "河洛金匱",
+      "received_line": 54,
+      "paragraph_id": "c-nanshi-072-xiong-xiang-complete:p001",
+      "quote": "名爲河洛金匱",
+      "start_codepoint": 39,
+      "end_codepoint": 45
+    }
+  ],
+  "embedded_editorial_notes": [
+    {
+      "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+      "revision": 1749825,
+      "line": 54,
+      "start_codepoint": 14,
+      "end_codepoint": 138,
+      "sha256": "e7612f8c0eb3537405bc3f2bd899c8da86245d6313f2ea1c64347eb57c026e34",
+      "reading": "引李慈銘南史札記以十代疑宋代，續附編者按。"
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p010",
+      "reading": "同豫章、十代及書名。",
+      "quote": "豫章熊襄著《齊典》，上起十代。",
+      "start_codepoint": 3,
+      "end_codepoint": 18
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 21,
+      "reading": "十代。",
+      "quote": "熊㐮著齊典上起十代",
+      "start_codepoint": 297,
+      "end_codepoint": 306
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 21,
+      "reading": "序句及書名。",
+      "quote": "則附所述通謂之齊書名為河洛金匱",
+      "start_codepoint": 317,
+      "end_codepoint": 332
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 31,
+      "reading": "十代。",
+      "quote": "豫章熊襄著《齊典》，上起十代。",
+      "start_codepoint": 3,
+      "end_codepoint": 18
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 31,
+      "reading": "齊、河洛金匱。",
+      "quote": "則附所述，故通謂之齊，名爲《河洛金匱》",
+      "start_codepoint": 39,
+      "end_codepoint": 58
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      59
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

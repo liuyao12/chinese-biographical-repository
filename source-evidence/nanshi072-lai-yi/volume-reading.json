@@ -1,0 +1,270 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "title": "《資治通鑑》卷一百六十三梁紀",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=803203"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 66,
+      "half": "左",
+      "received_line": 174,
+      "quote": "子法敏逃免",
+      "reading": "來嶷字德山、邵陵王承制、授官封爵、法敏。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=66",
+      "crop_box": [
+        239,
+        219,
+        391,
+        939
+      ],
+      "raster_size": [
+        1200,
+        1057
+      ],
+      "raster_sha256": "7badfb129436478eb8b4bad833677dd639dfc6551701492527385a396e32c836",
+      "crop_sha256": "20c95cce63849b376d9de4e19772db99baeac03ce5ae53ed37e1efd05bc452de",
+      "local_crop_filename": "pdf-66-lai-yi-and-son.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "來嶷",
+      "raw_spans": [
+        {
+          "first_line": 174,
+          "last_line": 174,
+          "start_codepoint": 0,
+          "end_codepoint": 60,
+          "opening": "來嶷字德山，幼有奇節，兼",
+          "closing": "並兄弟子侄遇害者十六人。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-lai-yi-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "來法敏",
+      "raw_spans": [
+        {
+          "first_line": 174,
+          "last_line": 174,
+          "start_codepoint": 60,
+          "end_codepoint": 73,
+          "opening": "子法敏逃免，仕陳爲海陵令",
+          "closing": "法敏逃免，仕陳爲海陵令。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-lai-famin-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "xx3_79p_5q3",
+      "reading": "邵陵王蕭綸。通鑑卷163記大寶元年（550）庚午承制置百官，來嶷受官爵之確日未出。",
+      "received_line": 174,
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "quote": "邵陵王承制除歩兵校尉、秦郡太守，封永甯縣侯。",
+      "start_codepoint": 22,
+      "end_codepoint": 44
+    },
+    {
+      "person_id": "tm7_nhq_cau",
+      "reading": "梁書簡文紀大寶元年（550）二月癸未廣陵陷。此處親族人數照原文，餘人無名。",
+      "received_line": 174,
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "quote": "及皓敗，並兄弟子侄遇害者十六人。",
+      "start_codepoint": 44,
+      "end_codepoint": 60
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-lai-yi-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "tm7_nhq_cau",
+      "source_quote": "來嶷字德山，幼有奇節，兼資文武。",
+      "reading": "廣陵籍與同一人說祖皓見 n170；通鑑同籍。",
+      "note": "廣陵籍與同一人說祖皓見 n170；通鑑同籍。",
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-lai-yi-complete:chronology1-22",
+      "kind": "chronology",
+      "person_id": "xx3_79p_5q3",
+      "source_quote": "邵陵王承制除歩兵校尉、秦郡太守，封永甯縣侯。",
+      "reading": "邵陵王蕭綸。通鑑卷163記大寶元年（550）庚午承制置百官，來嶷受官爵之確日未出。",
+      "note": "邵陵王蕭綸。通鑑卷163記大寶元年（550）庚午承制置百官，來嶷受官爵之確日未出。",
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 44,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-lai-yi-complete:chronology1-44",
+      "kind": "chronology",
+      "person_id": "tm7_nhq_cau",
+      "source_quote": "及皓敗，並兄弟子侄遇害者十六人。",
+      "reading": "梁書簡文紀大寶元年（550）二月癸未廣陵陷。此處親族人數照原文，餘人無名。",
+      "note": "梁書簡文紀大寶元年（550）二月癸未廣陵陷。此處親族人數照原文，餘人無名。",
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "start_codepoint": 44,
+      "end_codepoint": 60,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-lai-famin-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "7jh_998_4b8",
+      "source_quote": "子法敏逃免，仕陳爲海陵令。",
+      "reading": "法敏為來嶷子，陳時任海陵令，原文無確年。",
+      "note": "法敏為來嶷子，陳時任海陵令，原文無確年。",
+      "paragraph_id": "c-nanshi-072-lai-famin-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-zu-hao/volume-reading.json",
+    "scope_decision": "來嶷分題 n174，前一傳說辭與籍貫回引 n170，子法敏另錄附傳。",
+    "inspected_sections": [
+      {
+        "first_line": 174,
+        "last_line": 174,
+        "start_codepoint": 0,
+        "end_codepoint": 60
+      },
+      {
+        "first_line": 174,
+        "last_line": 174,
+        "start_codepoint": 60,
+        "end_codepoint": 73
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "tm7_nhq_cau",
+      "related_person_id": "7jh_998_4b8",
+      "relationship": "son",
+      "source_term": "子",
+      "received_line": 174,
+      "paragraph_id": "c-nanshi-072-lai-famin-complete:p001",
+      "quote": "子法敏",
+      "start_codepoint": 0,
+      "end_codepoint": 3
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-zu-hao-complete",
+      "chapter_path": "corpus/nanshi/072-zu-hao-complete.json",
+      "paragraph_id": "c-nanshi-072-zu-hao-complete:p002",
+      "reading": "來嶷籍貫與勸皓原段。",
+      "quote": "廣陵人來嶷乃説皓曰",
+      "start_codepoint": 33,
+      "end_codepoint": 42
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "字。",
+      "quote": "来嶷字徳山",
+      "start_codepoint": 391,
+      "end_codepoint": 396
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "承制、官、封。",
+      "quote": "邵陵王承制除歩兵校尉秦郡太守封永寜縣侯",
+      "start_codepoint": 409,
+      "end_codepoint": 428
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 25,
+      "reading": "人數、法敏。",
+      "quote": "遇害者十六人子法敏逃免仕陳為海陵令",
+      "start_codepoint": 436,
+      "end_codepoint": 453
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 22,
+      "reading": "邵陵王綸。",
+      "quote": "庚午，邵陵王綸至江夏",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 22,
+      "reading": "承制。",
+      "quote": "承製置百官",
+      "start_codepoint": 47,
+      "end_codepoint": 52
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
+      "revision": 803203,
+      "sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3",
+      "line": 26,
+      "reading": "籍與同事。",
+      "quote": "廣陵人來嶷說前廣陵太守祖皓曰",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      66
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

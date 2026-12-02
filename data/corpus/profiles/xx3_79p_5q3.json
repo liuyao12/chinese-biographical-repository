@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "侯子鑒",
-    "子鑒"
+    "子鑒",
+    "邵陵王"
   ],
   "titles": [],
   "addresses": [],
@@ -204,6 +205,41 @@
       "chapter_id": "c-nanshi-066-zhou-wenyu-complete",
       "source_id": "s-nanshi-066-zhou-wenyu-complete-ws1748897",
       "work_title": "南史"
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "南史卷七十二·來嶷",
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "來嶷字德山，幼有奇節，兼資文武。既與皓義舉，邵陵王承制除歩兵校尉、秦郡太守，封永甯縣侯。及皓敗，並兄弟子侄遇害者十六人。",
+      "paragraph_ids": [
+        "c-nanshi-072-lai-yi-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-072-lai-yi-complete:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-072-lai-yi-complete:p001:m0022": "c-nanshi-072-lai-yi-complete:p001"
+      },
+      "mention_id": "c-nanshi-072-lai-yi-complete:p001:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-072-lai-yi-complete:p001:m0022",
+          "mention_ids": [
+            "c-nanshi-072-lai-yi-complete:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "chapter_id": "c-nanshi-072-lai-yi-complete",
+      "source_id": "s-nanshi-072-lai-yi-complete-ws1749825",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -338,6 +374,33 @@
           "source-evidence/nanshi066-zhou-wenyu/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-072-lai-yi-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-072",
+      "source_id": "s-nanshi-072-lai-yi-complete-ws1749825",
+      "source": {
+        "title": "南史卷七十二·來嶷",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1749825",
+        "revision_id": 1749825,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-29",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷七十二·來嶷",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+        "raw_file_sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+        "transcription_layout": "songshu064_markup",
+        "collation_witnesses": [
+          "source-evidence/nanshi072-lai-yi/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -346,6 +409,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-072-lai-yi-complete:chronology1-22",
+      "kind": "chronology",
+      "person_id": "xx3_79p_5q3",
+      "source_quote": "邵陵王承制除歩兵校尉、秦郡太守，封永甯縣侯。",
+      "reading": "邵陵王蕭綸。通鑑卷163記大寶元年（550）庚午承制置百官，來嶷受官爵之確日未出。",
+      "note": "邵陵王蕭綸。通鑑卷163記大寶元年（550）庚午承制置百官，來嶷受官爵之確日未出。",
+      "paragraph_id": "c-nanshi-072-lai-yi-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 44,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-072-lai-yi-complete",
+      "source_id": "s-nanshi-072-lai-yi-complete-ws1749825"
+    }
+  ],
   "person_ids": [
     "xx3_79p_5q3"
   ],

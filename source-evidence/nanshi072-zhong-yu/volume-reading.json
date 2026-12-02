@@ -1,0 +1,182 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 69,
+      "half": "左",
+      "received_line": 224,
+      "quote": "嶼字季望，永嘉郡丞。",
+      "reading": "岏書目後接季望、永嘉郡丞。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=69",
+      "crop_box": [
+        229,
+        225,
+        283,
+        957
+      ],
+      "raster_size": [
+        1200,
+        1058
+      ],
+      "raster_sha256": "22cd6544d67e58bdd773221d1cb3ac7ee2032e35a30c0c4f2d0431d96dcda41c",
+      "crop_sha256": "25583efa1d6dd7bc6cba378c74bcf880b69c0db5d82b65ca189b08e98b7b4e4a",
+      "local_crop_filename": "pdf-69-zhong-yu-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "鍾嶼",
+      "raw_spans": [
+        {
+          "first_line": 224,
+          "last_line": 224,
+          "start_codepoint": 0,
+          "end_codepoint": 10,
+          "opening": "嶼字季望，永嘉郡丞。",
+          "closing": "嶼字季望，永嘉郡丞。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-zhong-yu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-zhong-yu-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "lan_ghc_4dy",
+      "source_quote": "嶼字季望，永嘉郡丞。",
+      "reading": "嘉靖、四庫及梁書同字、官。梁書另記天監十五年參撰徧略，同卷何思澄傳列參修五人。",
+      "note": "嘉靖、四庫及梁書同字、官。梁書另記天監十五年參撰徧略，同卷何思澄傳列參修五人。",
+      "paragraph_id": "c-nanshi-072-zhong-yu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 10,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-zhong-wan/volume-reading.json",
+    "scope_decision": "覆鍾嶼全題。《梁書》及同卷何思澄傳另補天監十五年參修《遍略》。",
+    "inspected_sections": [
+      {
+        "first_line": 224,
+        "last_line": 224,
+        "start_codepoint": 0,
+        "end_codepoint": 10
+      }
+    ]
+  },
+  "heading_kinship": {
+    "subject_person_id": "h1m_ql2_slz",
+    "related_person_id": "lan_ghc_4dy",
+    "relationship": "younger_brother",
+    "source_term": "弟",
+    "received_line": 222,
+    "quote": "===嶸弟 嶼===",
+    "reading": "原題從鍾嶸稱其弟。"
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-zhongrong-complete",
+      "chapter_path": "corpus/liangshu/049-zhongrong-complete.json",
+      "paragraph_id": "c-liangshu-049-zhongrong-complete:p002",
+      "reading": "兄弟長幼。",
+      "quote": "嶸與兄岏、弟嶼並好學",
+      "start_codepoint": 0,
+      "end_codepoint": 10
+    },
+    {
+      "chapter_id": "c-liangshu-049-zhongrong-complete",
+      "chapter_path": "corpus/liangshu/049-zhongrong-complete.json",
+      "paragraph_id": "c-liangshu-049-zhongrong-complete:p008",
+      "reading": "字、官。",
+      "quote": "嶼字季望，永嘉郡丞。",
+      "start_codepoint": 25,
+      "end_codepoint": 35
+    },
+    {
+      "chapter_id": "c-liangshu-049-zhongrong-complete",
+      "chapter_path": "corpus/liangshu/049-zhongrong-complete.json",
+      "paragraph_id": "c-liangshu-049-zhongrong-complete:p008",
+      "reading": "天監十五年（516）受敕參撰。",
+      "quote": "天監十五年，敕學士撰《徧略》，嶼亦預焉。",
+      "start_codepoint": 35,
+      "end_codepoint": 55
+    },
+    {
+      "chapter_id": "c-liangshu-050-hesicheng-roll",
+      "chapter_path": "corpus/liangshu/050-hesicheng-roll.json",
+      "paragraph_id": "c-liangshu-050-hesicheng-roll:p002",
+      "reading": "思澄等五人應選。",
+      "quote": "天監十五年，敕太子詹事徐勉舉學士入華林撰《遍略》，勉舉思澄等五人以應選。",
+      "start_codepoint": 119,
+      "end_codepoint": 155
+    }
+  ],
+  "related_chronology": [
+    {
+      "person_id": "lan_ghc_4dy",
+      "year": 516,
+      "era": "天監十五年",
+      "canonical_paragraph_id": "c-liangshu-049-zhongrong-complete:p008",
+      "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+      "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+      "received_line": 260,
+      "quote": "天監十五年，敕太子詹事徐勉舉學士入華林撰遍略，勉舉思澄、顧協、劉杳、王子雲、鍾嶼等五人以應選。",
+      "start_codepoint": 0,
+      "end_codepoint": 47
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "字、官。",
+      "quote": "嶼字季望永嘉郡丞",
+      "start_codepoint": 616,
+      "end_codepoint": 624
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 29,
+      "reading": "何思澄傳記參修。",
+      "quote": "勉舉思澄顧協劉杳王子雲鍾嶼等五人以應選",
+      "start_codepoint": 144,
+      "end_codepoint": 163
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      69
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

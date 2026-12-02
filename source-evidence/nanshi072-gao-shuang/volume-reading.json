@@ -1,0 +1,405 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "title": "《梁書》卷四十九文學",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500650"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "右",
+      "received_line": 82,
+      "quote": "劉蒨餉晉陵令耳，何關爽事",
+      "reading": "高爽、劉蒨、受贈答語及來札。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        674,
+        222,
+        952,
+        938
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d576879e76ad44a4ecfb0679249348a7492a4cebf6cad187daa2619561fec428",
+      "crop_sha256": "bcd93c2082440ffcf3f4386e4ad4bf1a781ccfd94cb858d6489855128c36686d",
+      "local_crop_filename": "pdf-61-gao-shuang-letters.jpg"
+    },
+    {
+      "pdf_page": 61,
+      "half": "左",
+      "received_line": 86,
+      "quote": "坐事被系，作鑊魚賦以自況",
+      "reading": "鼓辭末，及繫、賦、赦、卒。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        500,
+        212,
+        600,
+        923
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d576879e76ad44a4ecfb0679249348a7492a4cebf6cad187daa2619561fec428",
+      "crop_sha256": "32472545169a9ea116225afbb7dbfd4b233a3862ff015ee7bf3a6f6dd4fa7ed6",
+      "local_crop_filename": "pdf-61-gao-shuang-drum-and-fu.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "高爽",
+      "raw_spans": [
+        {
+          "first_line": 82,
+          "last_line": 82,
+          "start_codepoint": 0,
+          "end_codepoint": 141,
+          "opening": "時有廣陵高爽，博學多材。",
+          "closing": "羊無食，何不貨羊糴米。」"
+        },
+        {
+          "first_line": 86,
+          "last_line": 86,
+          "start_codepoint": 0,
+          "end_codepoint": 96,
+          "opening": "孫抱爲延陵縣，爽又詣之，",
+          "closing": "其文甚工。後遇赦免，卒。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-gao-shuang-complete:p001",
+        "c-nanshi-072-gao-shuang-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "fnn_3mc_zl0",
+      "reading": "梁書稱高爽天監初官中軍臨川王參軍，後出爲晉陵令。南史載代劉蒨，無任長確年。",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "quote": "俄而爽代蒨爲縣",
+      "start_codepoint": 35,
+      "end_codepoint": 42
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-gao-shuang-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "fnn_3mc_zl0",
+      "source_quote": "時有廣陵高爽，博學多材。",
+      "reading": "同梁書卷49高爽、廣陵。南史70另有任孫廉文記及屐謎一段。",
+      "note": "同梁書卷49高爽、廣陵。南史70另有任孫廉文記及屐謎一段。",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-gao-shuang-complete:chronology1-35",
+      "kind": "chronology",
+      "person_id": "fnn_3mc_zl0",
+      "source_quote": "俄而爽代蒨爲縣",
+      "reading": "梁書稱高爽天監初官中軍臨川王參軍，後出爲晉陵令。南史載代劉蒨，無任長確年。",
+      "note": "梁書稱高爽天監初官中軍臨川王參軍，後出爲晉陵令。南史載代劉蒨，無任長確年。",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "start_codepoint": 35,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-gao-shuang-complete:source_review1-76",
+      "kind": "source_review",
+      "person_id": "mpu_57m_l0g",
+      "source_quote": "劉蒨餉晉陵令耳，何關爽事。",
+      "reading": "劉蒨先任晉陵令，後贈新任。高晉陵即高爽。",
+      "note": "劉蒨先任晉陵令，後贈新任。高晉陵即高爽。",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "start_codepoint": 76,
+      "end_codepoint": 89,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-gao-shuang-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "6sp_xrf_2k3",
+      "source_quote": "孫抱爲延陵縣",
+      "reading": "孫抱任延陵，高爽任晉陵，二縣分讀。孫抱籍及父另檢分題後半。",
+      "note": "孫抱任延陵，高爽任晉陵，二縣分讀。孫抱籍及父另檢分題後半。",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 6,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-gao-shuang-complete:source_review2-67",
+      "kind": "source_review",
+      "person_id": "fnn_3mc_zl0",
+      "source_quote": "坐事被系，作鑊魚賦以自況，其文甚工。",
+      "reading": "梁書作坐事繫冶；兩傳均記賦、赦、卒，未見確年。",
+      "note": "梁書作坐事繫冶；兩傳均記賦、赦、卒，未見確年。",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+      "start_codepoint": 67,
+      "end_codepoint": 85,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-yuan-gu/volume-reading.json",
+    "scope_decision": "覆高爽本傳全段至孫抱前，按梁書及同段所交人物對讀。",
+    "inspected_sections": [
+      {
+        "first_line": 82,
+        "last_line": 82,
+        "start_codepoint": 0,
+        "end_codepoint": 141
+      },
+      {
+        "first_line": 86,
+        "last_line": 86,
+        "start_codepoint": 0,
+        "end_codepoint": 96
+      }
+    ]
+  },
+  "reported_speeches": [
+    {
+      "speaker_person_id": "fnn_3mc_zl0",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "quote": "高晉陵自答。",
+      "start_codepoint": 59,
+      "end_codepoint": 65
+    },
+    {
+      "speaker_person_id": "fnn_3mc_zl0",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "quote": "劉蒨餉晉陵令耳，何關爽事。",
+      "start_codepoint": 76,
+      "end_codepoint": 89
+    },
+    {
+      "speaker_person_id": "fnn_3mc_zl0",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "quote": "守羊無食，何不貨羊糴米。",
+      "start_codepoint": 116,
+      "end_codepoint": 128
+    },
+    {
+      "speaker_person_id": "fnn_3mc_zl0",
+      "received_line": 86,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+      "quote": "徒有八尺圍，腹無一寸腸，面皮如許厚，受打未詎央。",
+      "start_codepoint": 35,
+      "end_codepoint": 59
+    },
+    {
+      "speaker_role": "未具名送信者",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+      "quote": "比日守羊困苦。",
+      "start_codepoint": 103,
+      "end_codepoint": 110
+    }
+  ],
+  "documents": [
+    {
+      "title": "高爽答劉蒨書",
+      "person_ids": [
+        "fnn_3mc_zl0",
+        "mpu_57m_l0g"
+      ],
+      "spans": [
+        {
+          "received_line": 82,
+          "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+          "quote": "高晉陵自答。",
+          "start_codepoint": 59,
+          "end_codepoint": 65
+        }
+      ]
+    },
+    {
+      "title": "未具名來書",
+      "person_ids": [
+        "fnn_3mc_zl0"
+      ],
+      "spans": [
+        {
+          "received_line": 82,
+          "paragraph_id": "c-nanshi-072-gao-shuang-complete:p001",
+          "quote": "比日守羊困苦。",
+          "start_codepoint": 103,
+          "end_codepoint": 110
+        }
+      ]
+    },
+    {
+      "title": "高爽題鼓",
+      "person_ids": [
+        "fnn_3mc_zl0",
+        "6sp_xrf_2k3"
+      ],
+      "spans": [
+        {
+          "received_line": 86,
+          "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+          "quote": "徒有八尺圍，腹無一寸腸，面皮如許厚，受打未詎央。",
+          "start_codepoint": 35,
+          "end_codepoint": 59
+        }
+      ]
+    }
+  ],
+  "works_cited": [
+    {
+      "person_id": "fnn_3mc_zl0",
+      "title": "鑊魚賦",
+      "received_line": 86,
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+      "quote": "鑊魚賦",
+      "start_codepoint": 73,
+      "end_codepoint": 76
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p002",
+      "reading": "籍與名。",
+      "quote": "有廣陵高爽、濟陽江洪、會稽虞騫",
+      "start_codepoint": 3,
+      "end_codepoint": 18
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p002",
+      "reading": "官、被繫、作賦。",
+      "quote": "出爲晉陵令，坐事繫冶，作《鑊魚賦》以自況",
+      "start_codepoint": 68,
+      "end_codepoint": 88
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "高爽、劉蒨、晉陵。",
+      "quote": "廣陵髙爽博學多材劉蒨為晉陵縣",
+      "start_codepoint": 812,
+      "end_codepoint": 826
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "回書。",
+      "quote": "爽受餉答書云髙晉陵自答",
+      "start_codepoint": 852,
+      "end_codepoint": 863
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "孫抱延陵。",
+      "quote": "孫抱為延陵縣爽又詣之",
+      "start_codepoint": 910,
+      "end_codepoint": 920
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "題鼓之後轉敘高爽。",
+      "quote": "坐事被繫作鑊魚賦以自況",
+      "start_codepoint": 965,
+      "end_codepoint": 976
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 101,
+      "reading": "齊事。",
+      "quote": "爽，齊永明中贈衛軍王儉詩",
+      "start_codepoint": 26,
+      "end_codepoint": 38
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 101,
+      "reading": "梁天監初。",
+      "quote": "天監初，歷官中軍臨川王參軍",
+      "start_codepoint": 56,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 101,
+      "reading": "晉陵、被繫。",
+      "quote": "出爲晉陵令，坐事繫冶，作《鑊魚賦》以自況",
+      "start_codepoint": 70,
+      "end_codepoint": 90
+    },
+    {
+      "path": "source-evidence/liang027-complete/external/liang049-ws1500650.wikitext",
+      "revision": 1500650,
+      "sha256": "8408fff9595def11c28a8f8287d7942fb360a11a418011cb48c61076fa459377",
+      "line": 101,
+      "reading": "卒前遇赦。",
+      "quote": "後遇赦獲免，頃之，卒。",
+      "start_codepoint": 96,
+      "end_codepoint": 107
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      61
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

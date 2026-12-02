@@ -1,0 +1,513 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/liangshu049-he/external/siku-ws762728.wikitext",
+      "title": "《梁書》卷四十九四庫本",
+      "revision": 762728,
+      "sha256": "f58d0c6ffb73b323545fa0b74b73cacbde7ac83b919c12952a30d5b89a302bd3",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=762728"
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "title": "《隋書》卷三十五經籍志",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2606663"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 70,
+      "half": "左",
+      "received_line": 234,
+      "quote": "均文體清拔，有古氣",
+      "reading": "里貫、柳惲召補、吳均體與臨川王。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=70",
+      "crop_box": [
+        73,
+        210,
+        445,
+        945
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "8228e2226385a9216cda957730d766358e35169d49a4e2b9401a32c5e37d3f95",
+      "crop_sha256": "91a9f1e6190164f0c1c654ef6ffddf19094b6cd4c7d83b0f45905ff4299e82ea",
+      "local_crop_filename": "pdf-70-wu-jun-origin-and-career.jpg"
+    },
+    {
+      "pdf_page": 71,
+      "half": "右",
+      "received_line": 238,
+      "quote": "著齊春秋三十卷",
+      "reading": "劉之遴詰問、受敕通史及著錄。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=71",
+      "crop_box": [
+        830,
+        228,
+        1169,
+        956
+      ],
+      "raster_size": [
+        1200,
+        1056
+      ],
+      "raster_sha256": "3c11825e519a3eaab6d0659a446d79e15bb1dc3c09256cac0f7cac27a4ad8b25",
+      "crop_sha256": "2a61282fb78b5311c0a7cef08952e59af1088a976c8e20d31b97345f666d39d3",
+      "local_crop_filename": "pdf-71-wu-jun-histories-and-catalogue.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "吳均",
+      "raw_spans": [
+        {
+          "first_line": 234,
+          "last_line": 234,
+          "start_codepoint": 0,
+          "end_codepoint": 149,
+          "opening": "呉均字叔庠，呉興故鄣人也",
+          "closing": "。待詔著作，累遷奉朝請。"
+        },
+        {
+          "first_line": 236,
+          "last_line": 236,
+          "start_codepoint": 0,
+          "end_codepoint": 130,
+          "opening": "先是，均將著史以自名，欲",
+          "closing": "家已畢，唯列傳未就，卒。"
+        },
+        {
+          "first_line": 238,
+          "last_line": 238,
+          "start_codepoint": 0,
+          "end_codepoint": 52,
+          "opening": "均注范曄後漢書九十卷，著",
+          "closing": "續文釋五卷，文集二十卷。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-wu-jun-complete:p001",
+        "c-nanshi-072-wu-jun-complete:p002",
+        "c-nanshi-072-wu-jun-complete:p003"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "5jc_z9b_i2n_AAAAA",
+      "reading": "天監初（年號始於502）。兩史同官、召補與賦詩。",
+      "received_line": 234,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p001",
+      "quote": "梁天監初，柳惲爲呉興，召補主簿",
+      "start_codepoint": 38,
+      "end_codepoint": 53
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "reading": "南史止於卒。梁書補普通元年（520）、年五十二。",
+      "received_line": 236,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "quote": "均草本紀、世家已畢，唯列傳未就，卒",
+      "start_codepoint": 112,
+      "end_codepoint": 129
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-wu-jun-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "呉均字叔庠，呉興故鄣人也",
+      "reading": "通行南史保留呉字形，梁書吳，同字與里。",
+      "note": "通行南史保留呉字形，梁書吳，同字與里。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 12,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:chronology1-38",
+      "kind": "chronology",
+      "person_id": "5jc_z9b_i2n_AAAAA",
+      "source_quote": "梁天監初，柳惲爲呉興，召補主簿",
+      "reading": "天監初（年號始於502）。兩史同官、召補與賦詩。",
+      "note": "天監初（年號始於502）。兩史同官、召補與賦詩。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p001",
+      "start_codepoint": 38,
+      "end_codepoint": 53,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:textual_variant1-70",
+      "kind": "textual_variant",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "好事者或學之，謂爲「呉均體」",
+      "reading": "南史四庫、嘉靖及梁書異體或用斆等，均記其體名。",
+      "note": "南史四庫、嘉靖及梁書異體或用斆等，均記其體名。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p001",
+      "start_codepoint": 70,
+      "end_codepoint": 84,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:source_review1-113",
+      "kind": "source_review",
+      "person_id": "0yz_k25_rt5",
+      "source_quote": "薦之臨川靖惠王，王稱之于武帝",
+      "reading": "臨川靖惠王為梁蕭宏。梁書另記建安王蕭偉引吳均兼記室，兩王分繫。",
+      "note": "臨川靖惠王為梁蕭宏。梁書另記建安王蕭偉引吳均兼記室，兩王分繫。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p001",
+      "start_codepoint": 113,
+      "end_codepoint": 127,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:source_review2-11",
+      "kind": "source_review",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "欲撰齊書，求借齊起居注及群臣行狀",
+      "reading": "南史載借史料未許，私撰齊春秋。梁書作表求撰齊春秋。",
+      "note": "南史載借史料未許，私撰齊春秋。梁書作表求撰齊春秋。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "start_codepoint": 11,
+      "end_codepoint": 27,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:source_review2-42",
+      "kind": "source_review",
+      "person_id": "w4m_9tw_147",
+      "source_quote": "書稱帝爲齊明帝佐命，帝惡其實錄",
+      "reading": "兩「帝」指梁武帝。南史載書之所稱及武帝反應，文內齊明帝為蕭鸞。",
+      "note": "兩「帝」指梁武帝。南史載書之所稱及武帝反應，文內齊明帝為蕭鸞。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "start_codepoint": 42,
+      "end_codepoint": 57,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:source_review2-64",
+      "kind": "source_review",
+      "person_id": "q7n_s7f_1cs",
+      "source_quote": "使中書舍人劉之遴詰問數十條",
+      "reading": "梁書云數條。兩史同詰問、焚書、免職。",
+      "note": "梁書云數條。兩史同詰問、焚書、免職。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "start_codepoint": 64,
+      "end_codepoint": 77,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:chronology2-112",
+      "kind": "chronology",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "均草本紀、世家已畢，唯列傳未就，卒",
+      "reading": "南史止於卒。梁書補普通元年（520）、年五十二。",
+      "note": "南史止於卒。梁書補普通元年（520）、年五十二。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "start_codepoint": 112,
+      "end_codepoint": 129,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:textual_variant3-11",
+      "kind": "textual_variant",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "著齊春秋三十卷",
+      "reading": "南史通行、嘉靖及梁書三十，四庫南史二十。",
+      "note": "南史通行、嘉靖及梁書三十，四庫南史二十。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "start_codepoint": 11,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-wu-jun-complete:textual_variant3-32",
+      "kind": "textual_variant",
+      "person_id": "5g4_hp0_r4b",
+      "source_quote": "錢唐先賢傳五卷",
+      "reading": "嘉靖作錢唐，四庫南史作錢塘，梁書通行作錢唐。",
+      "note": "嘉靖作錢唐，四庫南史作錢塘，梁書通行作錢唐。",
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "start_codepoint": 32,
+      "end_codepoint": 39,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-zhou-xingsi/volume-reading.json",
+    "scope_decision": "覆吳均三段。分記梁書建安王府所載與南史臨川王薦舉。齊春秋之名、敘事和卷數保留版本差異。",
+    "inspected_sections": [
+      {
+        "first_line": 234,
+        "last_line": 234,
+        "start_codepoint": 0,
+        "end_codepoint": 149
+      },
+      {
+        "first_line": 236,
+        "last_line": 236,
+        "start_codepoint": 0,
+        "end_codepoint": 130
+      },
+      {
+        "first_line": 238,
+        "last_line": 238,
+        "start_codepoint": 0,
+        "end_codepoint": 52
+      }
+    ]
+  },
+  "works_cited": [
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "齊書",
+      "received_line": 236,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "quote": "欲撰齊書",
+      "start_codepoint": 11,
+      "end_codepoint": 15
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "齊春秋",
+      "received_line": 236,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "quote": "私撰齊春秋",
+      "start_codepoint": 34,
+      "end_codepoint": 39
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "通史",
+      "received_line": 236,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p002",
+      "quote": "使撰通史",
+      "start_codepoint": 100,
+      "end_codepoint": 104
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "後漢書注",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "注范曄後漢書九十卷",
+      "start_codepoint": 1,
+      "end_codepoint": 10
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "齊春秋",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "齊春秋三十卷",
+      "start_codepoint": 12,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "廟記",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "廟記十卷",
+      "start_codepoint": 19,
+      "end_codepoint": 23
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "十二州記",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "十二州記十六卷",
+      "start_codepoint": 24,
+      "end_codepoint": 31
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "錢唐先賢傳",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "錢唐先賢傳五卷",
+      "start_codepoint": 32,
+      "end_codepoint": 39
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "續文釋",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "續文釋五卷",
+      "start_codepoint": 40,
+      "end_codepoint": 45
+    },
+    {
+      "person_id": "5g4_hp0_r4b",
+      "title": "文集",
+      "received_line": 238,
+      "paragraph_id": "c-nanshi-072-wu-jun-complete:p003",
+      "quote": "文集二十卷",
+      "start_codepoint": 46,
+      "end_codepoint": 51
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "入柳惲郡府。",
+      "quote": "天監初，柳惲爲吳興，召補主簿",
+      "start_codepoint": 38,
+      "end_codepoint": 52
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "南史略去建安王府任官。",
+      "quote": "建安王偉爲揚州，引兼記室，掌文翰。王遷江州，補國侍郎，兼府城局。",
+      "start_codepoint": 83,
+      "end_codepoint": 115
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "梁書述表求。",
+      "quote": "均表求撰《齊春秋》",
+      "start_codepoint": 124,
+      "end_codepoint": 133
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "梁書數條。",
+      "quote": "使中書舍人劉之遴詰問數條",
+      "start_codepoint": 147,
+      "end_codepoint": 159
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "520、年52。",
+      "quote": "普通元年，卒，時年五十二。",
+      "start_codepoint": 214,
+      "end_codepoint": 227
+    },
+    {
+      "chapter_id": "c-liangshu-049-wujun-complete",
+      "chapter_path": "corpus/liangshu/049-wujun-complete.json",
+      "paragraph_id": "c-liangshu-049-wujun-complete:p001",
+      "reading": "梁書入傳卷數。",
+      "quote": "著《齊春秋》三十卷",
+      "start_codepoint": 240,
+      "end_codepoint": 249
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "蕭宏，與梁書的建安王府分據史文。",
+      "quote": "薦之臨川靖惠王",
+      "start_codepoint": 1059,
+      "end_codepoint": 1066
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "數十條。",
+      "quote": "使中書舍人劉之遴詰問数十條",
+      "start_codepoint": 1144,
+      "end_codepoint": 1157
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "四庫南史二十。",
+      "quote": "著齊春秋二十卷",
+      "start_codepoint": 1209,
+      "end_codepoint": 1216
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 28,
+      "reading": "錢塘，與通行錢唐異形。",
+      "quote": "錢塘先賢傳五卷",
+      "start_codepoint": 1227,
+      "end_codepoint": 1234
+    },
+    {
+      "path": "source-evidence/liangshu049-he/external/siku-ws762728.wikitext",
+      "revision": 762728,
+      "sha256": "f58d0c6ffb73b323545fa0b74b73cacbde7ac83b919c12952a30d5b89a302bd3",
+      "line": 23,
+      "reading": "梁書四庫亦三十。",
+      "quote": "著齊春秋三十卷",
+      "start_codepoint": 230,
+      "end_codepoint": 237
+    },
+    {
+      "path": "source-evidence/liangshu049-he/external/siku-ws762728.wikitext",
+      "revision": 762728,
+      "sha256": "f58d0c6ffb73b323545fa0b74b73cacbde7ac83b919c12952a30d5b89a302bd3",
+      "line": 23,
+      "reading": "率是此四庫轉錄用字，對通行卒。",
+      "quote": "{{YL|普通元年}}率時年五十二",
+      "start_codepoint": 203,
+      "end_codepoint": 220
+    },
+    {
+      "path": "source-evidence/jin096-daoyun/external/ws2606663.wikitext",
+      "revision": 2606663,
+      "sha256": "640f7116a2e867d17a7bff15791121e00851469ebc1b7c93c4c8cf6741c4b5fe",
+      "line": 715,
+      "reading": "職官及文集卷數。",
+      "quote": "梁奉朝請《吳均集》二十卷",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      70,
+      71
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

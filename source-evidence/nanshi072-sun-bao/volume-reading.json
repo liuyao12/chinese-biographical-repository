@@ -1,0 +1,272 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "title": "《通志》卷一百七十六四庫本",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784458"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "左",
+      "received_line": 86,
+      "quote": "抱東莞人。父廉，呉興太守。",
+      "reading": "籍、父名和官，及善吏職、腰帶十圍。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        397,
+        209,
+        496,
+        937
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d576879e76ad44a4ecfb0679249348a7492a4cebf6cad187daa2619561fec428",
+      "crop_sha256": "582bcb146c2ab2a0de2a65aea892dbc33a7a764041336aa90182d1c593a75642",
+      "local_crop_filename": "pdf-61-sun-bao-and-father.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "孫抱",
+      "raw_spans": [
+        {
+          "first_line": 86,
+          "last_line": 86,
+          "start_codepoint": 96,
+          "end_codepoint": 101,
+          "opening": "抱東莞人。",
+          "closing": "抱東莞人。"
+        },
+        {
+          "first_line": 86,
+          "last_line": 86,
+          "start_codepoint": 109,
+          "end_codepoint": 131,
+          "opening": "抱善吏職，形體肥壯，腰帶",
+          "closing": "腰帶十圍，爽故以此激之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-sun-bao-complete:p001",
+        "c-nanshi-072-sun-bao-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "孫廉",
+      "raw_spans": [
+        {
+          "first_line": 86,
+          "last_line": 86,
+          "start_codepoint": 101,
+          "end_codepoint": 109,
+          "opening": "父廉，呉興太守。",
+          "closing": "父廉，呉興太守。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-sun-bao-father-sun-lian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-sun-bao-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "6sp_xrf_2k3",
+      "source_quote": "抱東莞人。",
+      "reading": "通行、嘉靖、四庫同。任延陵見同一原行前半。",
+      "note": "通行、嘉靖、四庫同。任延陵見同一原行前半。",
+      "paragraph_id": "c-nanshi-072-sun-bao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 5,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sun-bao-father-sun-lian-complete:kinship1-0",
+      "kind": "kinship",
+      "person_id": "x89_dvk_n67",
+      "source_quote": "父廉，呉興太守。",
+      "reading": "卷70同記東莞孫廉為吳興太守，兩篇均與高爽有交遊。暫沿該標註身份；卷29敬玉子孫廉與卷70奉伯子仍有先前互見。",
+      "note": "卷70同記東莞孫廉為吳興太守，兩篇均與高爽有交遊。暫沿該標註身份；卷29敬玉子孫廉與卷70奉伯子仍有先前互見。",
+      "paragraph_id": "c-nanshi-072-sun-bao-father-sun-lian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 8,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sun-bao-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "6sp_xrf_2k3",
+      "source_quote": "抱善吏職，形體肥壯，腰帶十圍",
+      "reading": "卷末此語照應前段高爽題鼓；傳無孫抱生卒確年。",
+      "note": "卷末此語照應前段高爽題鼓；傳無孫抱生卒確年。",
+      "paragraph_id": "c-nanshi-072-sun-bao-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    {
+      "person_id": "x89_dvk_n67",
+      "candidate_person_id": "qq3_iak_1c1",
+      "received_line": 86,
+      "paragraph_id": "c-nanshi-072-sun-bao-father-sun-lian-complete:p001",
+      "reading": "同籍同官及高爽交遊暫繫卷70身份。卷29以敬玉為廉父之獨立證據沿前，未據此改標。",
+      "quote": "父廉，呉興太守。",
+      "start_codepoint": 0,
+      "end_codepoint": 8
+    }
+  ],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-gao-shuang/volume-reading.json",
+    "scope_decision": "孫抱分題 n86 後半，依原敘另錄父廉一節。高爽所涉延陵與題鼓前半已存上一批，以既有段落座標連接。",
+    "inspected_sections": [
+      {
+        "first_line": 86,
+        "last_line": 86,
+        "start_codepoint": 96,
+        "end_codepoint": 101
+      },
+      {
+        "first_line": 86,
+        "last_line": 86,
+        "start_codepoint": 101,
+        "end_codepoint": 109
+      },
+      {
+        "first_line": 86,
+        "last_line": 86,
+        "start_codepoint": 109,
+        "end_codepoint": 131
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "6sp_xrf_2k3",
+      "related_person_id": "x89_dvk_n67",
+      "relationship": "father",
+      "source_term": "父",
+      "received_line": 86,
+      "paragraph_id": "c-nanshi-072-sun-bao-father-sun-lian-complete:p001",
+      "quote": "父廉",
+      "start_codepoint": 0,
+      "end_codepoint": 2
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-gao-shuang-complete",
+      "chapter_path": "corpus/nanshi/072-gao-shuang-complete.json",
+      "paragraph_id": "c-nanshi-072-gao-shuang-complete:p002",
+      "reading": "n86共享敘事中任官原處。",
+      "quote": "孫抱爲延陵縣，爽又詣之",
+      "start_codepoint": 0,
+      "end_codepoint": 11
+    },
+    {
+      "chapter_id": "c-nanshi-070-sun-lian-siyue-complete",
+      "chapter_path": "corpus/nanshi/070-sun-lian-siyue-complete.json",
+      "paragraph_id": "c-nanshi-070-sun-lian-siyue-complete:p002",
+      "reading": "南史70孫廉任吳興。",
+      "quote": "御史中丞，晉陵吳興太守",
+      "start_codepoint": 84,
+      "end_codepoint": 95
+    },
+    {
+      "chapter_id": "c-nanshi-070-sun-lian-siyue-complete",
+      "chapter_path": "corpus/nanshi/070-sun-lian-siyue-complete.json",
+      "paragraph_id": "c-nanshi-070-sun-lian-siyue-complete:p003",
+      "reading": "南史70明記孫廉東莞。",
+      "quote": "東莞二孫，謙、廉而已。",
+      "start_codepoint": 18,
+      "end_codepoint": 29
+    },
+    {
+      "chapter_id": "c-nanshi-070-gao-shuang-complete",
+      "chapter_path": "corpus/nanshi/070-gao-shuang-complete.json",
+      "paragraph_id": "c-nanshi-070-gao-shuang-complete:p001",
+      "reading": "同一高爽與孫廉交遊。",
+      "quote": "廣陵高爽有險薄才，客于廉",
+      "start_codepoint": 0,
+      "end_codepoint": 12
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "父名、任官。",
+      "quote": "抱東莞人父㢘呉興太守",
+      "start_codepoint": 985,
+      "end_codepoint": 995
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "吏職、形體。",
+      "quote": "抱善吏職形體肥壮腰帶十圍",
+      "start_codepoint": 995,
+      "end_codepoint": 1007
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 28,
+      "reading": "同籍，父亷官吳興。",
+      "quote": "抱東莞人父亷吳興太守",
+      "start_codepoint": 971,
+      "end_codepoint": 981
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 28,
+      "reading": "同題鼓所指。",
+      "quote": "腰帶十圍爽故以此激之",
+      "start_codepoint": 989,
+      "end_codepoint": 999
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      61
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

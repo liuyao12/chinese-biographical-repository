@@ -1,0 +1,183 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "title": "《通志》卷一百七十六四庫本",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784458"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 62,
+      "half": "左",
+      "received_line": 114,
+      "quote": "待詔東觀爲學士",
+      "reading": "字景思、溫人、東觀、殿中郎及使魏。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=62",
+      "crop_box": [
+        221,
+        215,
+        340,
+        936
+      ],
+      "raster_size": [
+        1200,
+        1045
+      ],
+      "raster_sha256": "d50487331dfc33079b071c7c07232af375606646c72c6a4cc2d04c94d292e3af",
+      "crop_sha256": "aeeecc42a0d38daf4e04cdbf000822b87fba0b9baa79e4d2fa1a7abee72d88f7",
+      "local_crop_filename": "pdf-62-sima-xian-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "司馬憲",
+      "raw_spans": [
+        {
+          "first_line": 114,
+          "last_line": 114,
+          "start_codepoint": 0,
+          "end_codepoint": 36,
+          "opening": "憲字景思，河內溫人，待詔",
+          "closing": "辯有才地，使魏見稱於北。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-sima-xian-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [],
+  "readings": [
+    {
+      "id": "c-nanshi-072-sima-xian-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "g2u_8zq_z9a",
+      "source_quote": "憲字景思，河內溫人",
+      "reading": "分題全名司馬憲，n102 同稱；嘉靖、四庫、通志同字景思、里河內溫。與晉城陽殤王司馬憲分繫。",
+      "note": "分題全名司馬憲，n102 同稱；嘉靖、四庫、通志同字景思、里河內溫。與晉城陽殤王司馬憲分繫。",
+      "paragraph_id": "c-nanshi-072-sima-xian-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 9,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sima-xian-complete:source_review1-10",
+      "kind": "source_review",
+      "person_id": "g2u_8zq_z9a",
+      "source_quote": "待詔東觀爲學士，至殿中郎",
+      "reading": "原文所見官次。未詳授官確年。",
+      "note": "原文所見官次。未詳授官確年。",
+      "paragraph_id": "c-nanshi-072-sima-xian-complete:p001",
+      "start_codepoint": 10,
+      "end_codepoint": 22,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-sima-xian-complete:source_review1-29",
+      "kind": "source_review",
+      "person_id": "g2u_8zq_z9a",
+      "source_quote": "使魏見稱於北",
+      "reading": "本傳敘出使魏，無年月、受使對象或答辭。",
+      "note": "本傳敘出使魏，無年月、受使對象或答辭。",
+      "paragraph_id": "c-nanshi-072-sima-xian-complete:p001",
+      "start_codepoint": 29,
+      "end_codepoint": 35,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-yu-he/volume-reading.json",
+    "scope_decision": "覆司馬憲全題，人物同名辨析與時地證據各存。",
+    "inspected_sections": [
+      {
+        "first_line": 114,
+        "last_line": 114,
+        "start_codepoint": 0,
+        "end_codepoint": 36
+      }
+    ]
+  },
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanshi-072-kong-huan-complete",
+      "chapter_path": "corpus/nanshi/072-kong-huan-complete.json",
+      "paragraph_id": "c-nanshi-072-kong-huan-complete:p001",
+      "reading": "本組同一司馬憲。",
+      "quote": "司馬憲、袁仲明",
+      "start_codepoint": 82,
+      "end_codepoint": 89
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "字、籍與東觀。",
+      "quote": "憲字景思河内温人待詔東觀為學士",
+      "start_codepoint": 486,
+      "end_codepoint": 501
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 23,
+      "reading": "末官，出使。",
+      "quote": "至殿中郎口辯有才地使魏見稱於北",
+      "start_codepoint": 501,
+      "end_codepoint": 516
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 29,
+      "reading": "字、地、職。",
+      "quote": "憲字景思河内温人待詔東觀為學士",
+      "start_codepoint": 560,
+      "end_codepoint": 575
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 29,
+      "reading": "無出使年。",
+      "quote": "使魏見稱於北",
+      "start_codepoint": 584,
+      "end_codepoint": 590
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      62
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}

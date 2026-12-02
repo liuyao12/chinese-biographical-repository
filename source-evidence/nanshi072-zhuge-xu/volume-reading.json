@@ -1,0 +1,230 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "title": "《南史》卷七十二四庫本",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=613846"
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "title": "《南齊書》卷五十二文學",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371079"
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "title": "《通志》卷一百七十六四庫本",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=784458"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 61,
+      "half": "右",
+      "received_line": 74,
+      "quote": "永明中，琅邪諸葛勖爲國子生",
+      "reading": "永明、琅邪、國子生、兩賦及武帝赦。",
+      "pdf_sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf#page=61",
+      "crop_box": [
+        996,
+        221,
+        1156,
+        940
+      ],
+      "raster_size": [
+        1200,
+        1054
+      ],
+      "raster_sha256": "d576879e76ad44a4ecfb0679249348a7492a4cebf6cad187daa2619561fec428",
+      "crop_sha256": "30873db802388787058bf1ac4057ca43923215bec9fbd1e8e8068ef521219e3c",
+      "local_crop_filename": "pdf-61-zhuge-xu-account.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "諸葛勗",
+      "raw_spans": [
+        {
+          "first_line": 74,
+          "last_line": 74,
+          "start_codepoint": 0,
+          "end_codepoint": 51,
+          "opening": "永明中，琅邪諸葛勖爲國子",
+          "closing": "東冶徒賦。武帝見，赦之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-072-zhuge-xu-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "i3j_tg8_2d1",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "reading": "南齊永明（483至493）中。齊書同琅邪、國子生。通行南史正文勖、分題朂，四庫正文朂、齊書通行勗；沿既有一個身份。",
+      "quote": "永明中，琅邪諸葛勖爲國子生",
+      "start_codepoint": 0,
+      "end_codepoint": 13
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-072-zhuge-xu-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "i3j_tg8_2d1",
+      "source_quote": "永明中，琅邪諸葛勖爲國子生",
+      "reading": "南齊永明（483至493）中。齊書同琅邪、國子生。通行南史正文勖、分題朂，四庫正文朂、齊書通行勗；沿既有一個身份。",
+      "note": "南齊永明（483至493）中。齊書同琅邪、國子生。通行南史正文勖、分題朂，四庫正文朂、齊書通行勗；沿既有一個身份。",
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 13,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zhuge-xu-complete:source_review1-14",
+      "kind": "source_review",
+      "person_id": "i3j_tg8_2d1",
+      "source_quote": "作雲中賦，指祭酒以下，皆有形似之目。",
+      "reading": "齊書同。祭酒原稱，當任者未具名。",
+      "note": "齊書同。祭酒原稱，當任者未具名。",
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "start_codepoint": 14,
+      "end_codepoint": 32,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-072-zhuge-xu-complete:source_review1-32",
+      "kind": "source_review",
+      "person_id": "i3j_tg8_2d1",
+      "source_quote": "坐事系東冶，作東冶徒賦。武帝見，赦之。",
+      "reading": "齊書作坐繫東冶、世祖見而赦，兩稱均指蕭賾。",
+      "note": "齊書作坐繫東冶、世祖見而赦，兩稱均指蕭賾。",
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "start_codepoint": 32,
+      "end_codepoint": 51,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [],
+  "volume_scope": {
+    "revision": 1749825,
+    "raw_path": "source-evidence/nanqi052-roll/external/nan072-ws1749825.wikitext",
+    "sha256": "33b63cb9cf736c16f33bf76feae7bcc12a416b0c95b593cfc667b31ca1893c64",
+    "previous_review": "source-evidence/nanshi072-bian-bin/volume-reading.json",
+    "scope_decision": "覆諸葛勗全題，核句內諸葛名字形勗／勖／朂及通志異文。",
+    "inspected_sections": [
+      {
+        "first_line": 74,
+        "last_line": 74,
+        "start_codepoint": 0,
+        "end_codepoint": 51
+      }
+    ]
+  },
+  "works_cited": [
+    {
+      "person_id": "i3j_tg8_2d1",
+      "title": "雲中賦",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "quote": "雲中賦",
+      "start_codepoint": 15,
+      "end_codepoint": 18
+    },
+    {
+      "person_id": "i3j_tg8_2d1",
+      "title": "東冶徒賦",
+      "received_line": 74,
+      "paragraph_id": "c-nanshi-072-zhuge-xu-complete:p001",
+      "quote": "東冶徒賦",
+      "start_codepoint": 39,
+      "end_codepoint": 43
+    }
+  ],
+  "canonical_passages": [
+    {
+      "chapter_id": "c-nanqishu-052-early-literature-complete",
+      "chapter_path": "corpus/nanqishu/052-early-literature-complete.json",
+      "paragraph_id": "c-nanqishu-052-early-literature-complete:p016",
+      "reading": "齊書通行勗。",
+      "quote": "琅邪諸葛勗爲國子生",
+      "start_codepoint": 6,
+      "end_codepoint": 15
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "朂。",
+      "quote": "永明中琅邪諸葛朂為國子生",
+      "start_codepoint": 729,
+      "end_codepoint": 741
+    },
+    {
+      "path": "source-evidence/nanshi072-qiu-lingju/external/nanshi072-siku-ws613846.wikitext",
+      "revision": 613846,
+      "sha256": "af684920dcea59f5503e2a21b0919ab382b8ba2bbfdea15379ee17a95c6bdd44",
+      "line": 22,
+      "reading": "第二賦及武帝。",
+      "quote": "坐事繫東冶作東冶徒賦武帝見赦之",
+      "start_codepoint": 756,
+      "end_codepoint": 771
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 44,
+      "reading": "勗。",
+      "quote": "琅邪諸葛勗爲國子生",
+      "start_codepoint": 6,
+      "end_codepoint": 15
+    },
+    {
+      "path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
+      "revision": 2371079,
+      "sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
+      "line": 44,
+      "reading": "世祖即南史武帝。",
+      "quote": "作《東冶徒賦》，世祖見，赦之。",
+      "start_codepoint": 41,
+      "end_codepoint": 56
+    },
+    {
+      "path": "source-evidence/nanshi072-bian-bin/external/tongzhi176-ws784458.wikitext",
+      "revision": 784458,
+      "sha256": "46c452c843229fffc84eec9e4095d2498d0e3b18e2611b3d9f2443f57e94b0bb",
+      "line": 28,
+      "reading": "此轉錄作最，據同事合勘。",
+      "quote": "永明中琅邪諸葛最為國子生",
+      "start_codepoint": 713,
+      "end_codepoint": 725
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏《南史》第11冊，影像版框署嘉靖元年刊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf",
+    "sha256": "d83773064ef02f87ae0d795b7cc829088d7195c0085ec92caae08726bd0e1cb3",
+    "render_scale_to": 1200,
+    "related_pdf_pages": [
+      61
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000289-21982_%E5%8D%97%E5%8F%B2_%E7%AC%AC11%E5%86%8A.pdf"
+  }
+}
