@@ -1,0 +1,474 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "title": "《南史》卷五十八四庫本",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754414"
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "title": "《梁書》卷十二韋叡傳附稜、黯",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514504"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 55,
+      "half": "左",
+      "received_line": 82,
+      "quote": "著漢書續訓三卷。",
+      "reading": "殿正文二卷，題銜正弟稜、稜弟黯。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=55",
+      "crop_box": [
+        65,
+        241,
+        232,
+        1110
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "ba66f179efbb10b11573feee201020455addb9d206a9bf610042a4a6432a0621",
+      "crop_sha256": "dfc30c675e7eac757abbb405e7101cb0c843cec63a46f44a26055782ae3ab521",
+      "local_crop_filename": "pdf-55-wei-ling-kinship-and-complete.jpg"
+    },
+    {
+      "pdf_page": 56,
+      "half": "右",
+      "received_line": 84,
+      "quote": "簡文親自負土，哀太子以下",
+      "reading": "始官、圍城、簡文父子。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=56",
+      "crop_box": [
+        958,
+        243,
+        1230,
+        1106
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "16236ef9e57310a36b553404725872efb419e398b5188dfa3f63bfbe3ada8332",
+      "crop_sha256": "52e7399e22af4214f47a4fe8c2d0264a60b403bfcdf3aa698f9eb043fb6a5138",
+      "local_crop_filename": "pdf-56-wei-an-palace-siege.jpg"
+    },
+    {
+      "pdf_page": 56,
+      "half": "右",
+      "received_line": 86,
+      "quote": "韋粲已落驊騮前",
+      "reading": "卒及任官先後自語，左側接裴邃。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=56",
+      "crop_box": [
+        837,
+        243,
+        1004,
+        1107
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "16236ef9e57310a36b553404725872efb419e398b5188dfa3f63bfbe3ada8332",
+      "crop_sha256": "b55346788b6da379c3bb7f0c689c472d66e36fec3e000da4255af726a983569d",
+      "local_crop_filename": "pdf-56-wei-an-death-and-comment.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "韋稜",
+      "raw_spans": [
+        {
+          "first_line": 80,
+          "last_line": 80,
+          "start_codepoint": 246,
+          "end_codepoint": 250,
+          "opening": "正弟棱。",
+          "closing": "正弟棱。"
+        },
+        {
+          "first_line": 82,
+          "last_line": 82,
+          "start_codepoint": 0,
+          "end_codepoint": 46,
+          "opening": "棱字威直，性恬素，以書史",
+          "closing": "著漢書續訓三卷。棱弟黯。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-058-wei-ling-complete:p001",
+        "c-nanshi-058-wei-ling-complete:p002"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "韋黯",
+      "raw_spans": [
+        {
+          "first_line": 84,
+          "last_line": 84,
+          "start_codepoint": 0,
+          "end_codepoint": 104,
+          "opening": "黯字務直，性強正，少習經",
+          "closing": "將軍，加持節，卒於城內。"
+        },
+        {
+          "first_line": 86,
+          "last_line": 86,
+          "start_codepoint": 0,
+          "end_codepoint": 54,
+          "opening": "初，黯為太僕卿，而兄子粲",
+          "closing": "才不？」識者頗以此窺之。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-058-wei-an-complete:p001",
+        "c-nanshi-058-wei-an-complete:p002"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "pp0_ev5_v8r",
+      "reading": "太清圍城（548–549）間，兩書皆記城內卒，梁書補贈散騎常侍、左衛將軍，精確月日無文。",
+      "received_line": 84,
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p001",
+      "quote": "以功授輕車將軍，加持節，卒於城內。",
+      "start_codepoint": 87,
+      "end_codepoint": 104
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-058-wei-ling-complete:source_review1-0",
+      "kind": "source_review",
+      "person_id": "g1o_tw1_xj8",
+      "source_quote": "正弟棱。",
+      "reading": "韋稜為正之弟，與卷首韋叡一段稱第三子及梁書四子列名相應。",
+      "note": "韋稜為正之弟，與卷首韋叡一段稱第三子及梁書四子列名相應。",
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 4,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-ling-complete:identity2-0",
+      "kind": "identity",
+      "person_id": "g1o_tw1_xj8",
+      "source_quote": "棱字威直，性恬素，以書史為業",
+      "reading": "底本作棱，四庫、殿及梁書稜，字威直同。",
+      "note": "底本作棱，四庫、殿及梁書稜，字威直同。",
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 14,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-ling-complete:textual_variant2-28",
+      "kind": "textual_variant",
+      "person_id": "g1o_tw1_xj8",
+      "source_quote": "位終光祿卿。著漢書續訓三卷。",
+      "reading": "通行及梁書三卷，殿、四庫二卷。梁書又補侍御史及太子僕等。",
+      "note": "通行及梁書三卷，殿、四庫二卷。梁書又補侍御史及太子僕等。",
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p002",
+      "start_codepoint": 28,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-ling-complete:source_review2-42",
+      "kind": "source_review",
+      "person_id": "pp0_ev5_v8r",
+      "source_quote": "棱弟黯。",
+      "reading": "黯為棱弟，接後正文。",
+      "note": "黯為棱弟，接後正文。",
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p002",
+      "start_codepoint": 42,
+      "end_codepoint": 46,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-an-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "pp0_ev5_v8r",
+      "source_quote": "黯字務直，性強正，少習經史，位太府卿。",
+      "reading": "字務直，太府為所見一官。梁書詳太僕卿及南豫州。",
+      "note": "字務直，太府為所見一官。梁書詳太僕卿及南豫州。",
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-an-complete:identity1-58",
+      "kind": "identity",
+      "person_id": "rtd_v0b_nyn_A",
+      "source_quote": "簡文親自負土，哀太子以下，躬執畚鍤",
+      "reading": "簡文蕭綱、哀太子蕭大器。梁書作太宗，父子稱謂同節。",
+      "note": "簡文蕭綱、哀太子蕭大器。梁書作太宗，父子稱謂同節。",
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p001",
+      "start_codepoint": 58,
+      "end_codepoint": 75,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-an-complete:chronology1-87",
+      "kind": "chronology",
+      "person_id": "pp0_ev5_v8r",
+      "source_quote": "以功授輕車將軍，加持節，卒於城內。",
+      "reading": "太清圍城（548–549）間，兩書皆記城內卒，梁書補贈散騎常侍、左衛將軍，精確月日無文。",
+      "note": "太清圍城（548–549）間，兩書皆記城內卒，梁書補贈散騎常侍、左衛將軍，精確月日無文。",
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p001",
+      "start_codepoint": 87,
+      "end_codepoint": 104,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-058-wei-an-complete:source_review2-0",
+      "kind": "source_review",
+      "person_id": "axs_5y7_p7w_AAAA",
+      "source_quote": "初，黯為太僕卿，而兄子粲為左衛率",
+      "reading": "韋粲父放為黯兄，左衛率與上篇通行本同。觸及官次的語句係黯個人評。",
+      "note": "韋粲父放為黯兄，左衛率與上篇通行本同。觸及官次的語句係黯個人評。",
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p002",
+      "start_codepoint": 0,
+      "end_codepoint": 16,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "棱、稜一人，與正、黯兄弟端點皆見原句。兄子粲所承放見前兩傳。",
+    "梁書另收族弟韋愛，其傳界在本卷以外。正文各人的持節、贈官和卒處有明文才錄。"
+  ],
+  "volume_scope": {
+    "revision": 513461,
+    "raw_path": "sources/nanshi/nanshi058-ws513461.wikitext",
+    "sha256": "6ea7470791ba480cec67928464d333afeca6f2bc112d80e79ab526bb6da31983",
+    "previous_review": "source-evidence/nanshi058-wei-ding/volume-reading.json",
+    "scope_decision": "前韋鼎末正弟棱移接棱傳，棱段終句棱弟黯接其下。黯二段全入，本批止於裴邃前。",
+    "inspected_sections": [
+      {
+        "first_line": 80,
+        "last_line": 80,
+        "start_codepoint": 246,
+        "end_codepoint": 250
+      },
+      {
+        "first_line": 82,
+        "last_line": 82,
+        "start_codepoint": 0,
+        "end_codepoint": 46
+      },
+      {
+        "first_line": 84,
+        "last_line": 84,
+        "start_codepoint": 0,
+        "end_codepoint": 104
+      },
+      {
+        "first_line": 86,
+        "last_line": 86,
+        "start_codepoint": 0,
+        "end_codepoint": 54
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "g1o_tw1_xj8",
+      "related_person_id": "ni4_zz2_yg3",
+      "relationship": "elder_brother",
+      "source_term": "弟",
+      "received_line": 80,
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p001",
+      "quote": "正弟棱。",
+      "start_codepoint": 0,
+      "end_codepoint": 4
+    },
+    {
+      "subject_person_id": "pp0_ev5_v8r",
+      "related_person_id": "g1o_tw1_xj8",
+      "relationship": "elder_brother",
+      "source_term": "弟",
+      "received_line": 82,
+      "paragraph_id": "c-nanshi-058-wei-ling-complete:p002",
+      "quote": "棱弟黯。",
+      "start_codepoint": 42,
+      "end_codepoint": 46
+    },
+    {
+      "subject_person_id": "pp0_ev5_v8r",
+      "related_person_id": "axs_5y7_p7w_AAAA",
+      "relationship": "elder_brothers_son",
+      "source_term": "兄子",
+      "received_line": 86,
+      "paragraph_id": "c-nanshi-058-wei-an-complete:p002",
+      "quote": "兄子粲為左衛率",
+      "start_codepoint": 9,
+      "end_codepoint": 16
+    }
+  ],
+  "quotation_readings": [
+    {
+      "title": "韋黯論韋粲官次",
+      "speaker": "韋黯",
+      "recipient": "人",
+      "fragments": [
+        {
+          "received_line": 86,
+          "paragraph_id": "c-nanshi-058-wei-an-complete:p002",
+          "quote": "韋粲已落驊騮前，朝廷是能用才不？",
+          "start_codepoint": 29,
+          "end_codepoint": 45
+        }
+      ]
+    }
+  ],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 15,
+      "reading": "韋鼎終句、正弟稜。",
+      "quote": "年七十九正弟稜",
+      "start_codepoint": 800,
+      "end_codepoint": 807
+    },
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 16,
+      "reading": "名、字。",
+      "quote": "稜字威直性恬素",
+      "start_codepoint": 2,
+      "end_codepoint": 9
+    },
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 16,
+      "reading": "二卷。",
+      "quote": "著漢書續訓二卷稜弟黯",
+      "start_codepoint": 30,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 17,
+      "reading": "父子同在一節。",
+      "quote": "簡文親自負土哀太子以下",
+      "start_codepoint": 51,
+      "end_codepoint": 62
+    },
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 17,
+      "reading": "卒城內。",
+      "quote": "以功授輕車將軍加持節卒於城内",
+      "start_codepoint": 75,
+      "end_codepoint": 89
+    },
+    {
+      "path": "source-evidence/nanshi058-wei-rui/external/siku-ws754414.wikitext",
+      "revision": 754414,
+      "sha256": "db99329c09bd2c6504a13ba59f6edeace263f3403a1e512a937e21095b46aa74",
+      "line": 17,
+      "reading": "兄子。",
+      "quote": "而兄子粲為左衛率",
+      "start_codepoint": 95,
+      "end_codepoint": 103
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 61,
+      "reading": "韋叡諸子。",
+      "quote": "子放、正、稜、黯",
+      "start_codepoint": 95,
+      "end_codepoint": 103
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 65,
+      "reading": "名、字。",
+      "quote": "稜字威直，性恬素，以書史爲業",
+      "start_codepoint": 0,
+      "end_codepoint": 14
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 65,
+      "reading": "三卷。",
+      "quote": "著《[[漢書]]續訓》三卷",
+      "start_codepoint": 56,
+      "end_codepoint": 69
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 67,
+      "reading": "官次。",
+      "quote": "稍遷太僕卿，南豫州刺史，太府卿",
+      "start_codepoint": 25,
+      "end_codepoint": 40
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 67,
+      "reading": "同句。",
+      "quote": "太宗親自負土，哀太子以下躬執畚鍤",
+      "start_codepoint": 83,
+      "end_codepoint": 99
+    },
+    {
+      "path": "source-evidence/liang043-complete/external/liang012-ws1514504.wikitext",
+      "revision": 1514504,
+      "sha256": "9f02111c4633346f2b6f07b0c8ce694a04755e1b4a3884fabaef9378632e8949",
+      "line": 67,
+      "reading": "卒、贈。",
+      "quote": "卒於城內，贈散騎常侍、左衛將軍",
+      "start_codepoint": 123,
+      "end_codepoint": 138
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      55,
+      56
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}

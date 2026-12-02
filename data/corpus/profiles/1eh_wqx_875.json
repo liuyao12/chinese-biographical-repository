@@ -6,7 +6,8 @@
   "identity_note": "葛脩容（梁武帝妃，紀母），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "葛脩容"
+    "葛脩容",
+    "葛修容"
   ],
   "titles": [],
   "addresses": [],
@@ -45,6 +46,41 @@
       "chapter_id": "c-liangshu-029-eight-sons",
       "source_id": "s-liangshu-029-eight-sons-ws1538079",
       "work_title": "梁書"
+    },
+    {
+      "number": 53,
+      "category": "",
+      "title": "南史卷五十三·梁武帝諸子總敘",
+      "paragraph_id": "c-nanshi-053-imperial-sons-overview:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "生孝元皇帝。吳淑媛生豫章王綜。董昭儀生南康簡王績。丁充華生邵陵攜王綸。葛修容生武陵王紀。",
+      "paragraph_ids": [
+        "c-nanshi-053-imperial-sons-overview:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-053-imperial-sons-overview:p001:m0064"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-053-imperial-sons-overview:p001:m0064": "c-nanshi-053-imperial-sons-overview:p001"
+      },
+      "mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0064",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0064",
+          "mention_ids": [
+            "c-nanshi-053-imperial-sons-overview:p001:m0064"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-053",
+      "chapter_id": "c-nanshi-053-imperial-sons-overview",
+      "source_id": "s-nanshi-053-imperial-sons-overview-ws1518868",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -71,6 +107,33 @@
         "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
         "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-053-imperial-sons-overview",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-053",
+      "source_id": "s-nanshi-053-imperial-sons-overview-ws1518868",
+      "source": {
+        "title": "南史卷五十三·梁武帝諸子總敘",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1518868",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1518868",
+        "revision_id": 1518868,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十三·梁武帝諸子總敘",
+        "text_scope": "partial_chapter",
+        "raw_path": "sources/nanshi/nanshi053-ws1518868.wikitext",
+        "raw_file_sha256": "3bb33e0bba56ed8f45f7f70ff5db2ad0682fa9c21031d119dce734797840c7af",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi053-xiao-tong/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -96,6 +159,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "「高祖八男」列母子，承母名之「生」統下面各子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan053xiaotong-mother-fo7_f8v_rmf_D",
+      "subject_person_id": "fo7_f8v_rmf_D",
+      "object_person_id": "1eh_wqx_875",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-053",
+          "chapter_id": "c-nanshi-053-imperial-sons-overview",
+          "source_id": "s-nanshi-053-imperial-sons-overview-ws1518868",
+          "paragraph_id": "c-nanshi-053-imperial-sons-overview:p001",
+          "quote": "武帝八男。丁貴嬪生昭明太子統、簡文皇帝、廬陵威王續。阮修容生孝元皇帝。吳淑媛生豫章王綜。董昭儀生南康簡王績。丁充華生邵陵攜王綸。葛修容生武陵王紀。",
+          "subject_person_mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0068",
+          "object_person_mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0064"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁武帝八男總敘明載所生。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
@@ -133,6 +222,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "「高祖八男」列母子，承母名之「生」統下面各子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-nan053xiaotong-mother-fo7_f8v_rmf_D",
+      "subject_person_id": "fo7_f8v_rmf_D",
+      "object_person_id": "1eh_wqx_875",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-053",
+          "chapter_id": "c-nanshi-053-imperial-sons-overview",
+          "source_id": "s-nanshi-053-imperial-sons-overview-ws1518868",
+          "paragraph_id": "c-nanshi-053-imperial-sons-overview:p001",
+          "quote": "武帝八男。丁貴嬪生昭明太子統、簡文皇帝、廬陵威王續。阮修容生孝元皇帝。吳淑媛生豫章王綜。董昭儀生南康簡王績。丁充華生邵陵攜王綸。葛修容生武陵王紀。",
+          "subject_person_mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0068",
+          "object_person_mention_id": "c-nanshi-053-imperial-sons-overview:p001:m0064"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "梁武帝八男總敘明載所生。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

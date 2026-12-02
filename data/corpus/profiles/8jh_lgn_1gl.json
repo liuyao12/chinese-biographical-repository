@@ -55,6 +55,50 @@
       "chapter_id": "c-liangshu-028-xiahoukui-complete",
       "source_id": "s-liangshu-028-xiahoukui-complete-ws1511902",
       "work_title": "梁書"
+    },
+    {
+      "number": 55,
+      "category": "",
+      "title": "南史卷五十五·夏侯夔",
+      "paragraph_id": "c-nanshi-055-xiahou-kui-complete:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "陰山三關，克之。時譙州刺史湛僧智圍東豫州刺史元慶和於廣陵，入其郛。魏將元顯伯率軍赴援，僧智逆擊破之。夔自武陽出會僧智，斷魏軍歸路。慶和於內築柵自固，及夔至遂請降，凡降男女口萬餘人。顯伯聞之夜遁，眾軍追虜二萬餘人，斬獲不可勝數，由是義陽北道遂與魏絶。及郢州刺史元願達降，詔改爲北",
+      "paragraph_ids": [
+        "c-nanshi-055-xiahou-kui-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-055-xiahou-kui-complete:p001:m0088",
+        "c-nanshi-055-xiahou-kui-complete:p001:m0143"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-055-xiahou-kui-complete:p001:m0088": "c-nanshi-055-xiahou-kui-complete:p001",
+        "c-nanshi-055-xiahou-kui-complete:p001:m0143": "c-nanshi-055-xiahou-kui-complete:p001"
+      },
+      "mention_id": "c-nanshi-055-xiahou-kui-complete:p001:m0088",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-055-xiahou-kui-complete:p001:m0088",
+          "mention_ids": [
+            "c-nanshi-055-xiahou-kui-complete:p001:m0088"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-055-xiahou-kui-complete:p001:m0143",
+          "mention_ids": [
+            "c-nanshi-055-xiahou-kui-complete:p001:m0143"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "chapter_id": "c-nanshi-055-xiahou-kui-complete",
+      "source_id": "s-nanshi-055-xiahou-kui-complete-ws1748893",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -81,6 +125,33 @@
         "raw_path": "source-evidence/liang043-complete/external/liang028-ws1511902.wikitext",
         "raw_file_sha256": "7dddc5f314909ad5670a3b530f0c1c1c8ecc4f7748c4166a8cb5558a6b8cd080"
       }
+    },
+    {
+      "chapter_id": "c-nanshi-055-xiahou-kui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "source_id": "s-nanshi-055-xiahou-kui-complete-ws1748893",
+      "source": {
+        "title": "南史卷五十五·夏侯夔",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "revision_id": 1748893,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十五·夏侯夔",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi055-ws1748893.wikitext",
+        "raw_file_sha256": "5cf10ef240e6f837aebc7300f9e74f520e6a328da286a8a49079b35bdcb31fc4",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi055-xiahou-kui/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [],
@@ -89,6 +160,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-055-xiahou-kui-complete:source_review1-86",
+      "kind": "source_review",
+      "person_id": "8jh_lgn_1gl",
+      "source_quote": "魏將元顯伯率軍赴援，僧智逆擊破之",
+      "reading": "元顯伯是魏援將，另有郢州刺史元願達。《四庫》此人仍寫元顯伯。",
+      "note": "元顯伯是魏援將，另有郢州刺史元願達。《四庫》此人仍寫元顯伯。",
+      "paragraph_id": "c-nanshi-055-xiahou-kui-complete:p001",
+      "start_codepoint": 86,
+      "end_codepoint": 102,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-055-xiahou-kui-complete",
+      "source_id": "s-nanshi-055-xiahou-kui-complete-ws1748893"
+    }
+  ],
   "person_ids": [
     "8jh_lgn_1gl"
   ],

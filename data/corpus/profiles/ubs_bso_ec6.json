@@ -6,7 +6,8 @@
   "identity_note": "王天生（宋石頭戍將），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "王天生"
+    "王天生",
+    "天生"
   ],
   "titles": [],
   "addresses": [],
@@ -80,6 +81,41 @@
       "chapter_id": "c-nanshi-046-dai-sengjing-complete",
       "source_id": "s-nanshi-046-dai-sengjing-complete-ws1748881",
       "work_title": "南史"
+    },
+    {
+      "number": 55,
+      "category": "",
+      "title": "南史卷五十五·王茂",
+      "paragraph_id": "c-nanshi-055-wang-mao-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "王茂字休連，一字茂先，太原祁人也。祖深，北中郎司馬。父天生，宋末爲列將，克司徒袁粲，以勳歷位郡守，封上黃縣男。",
+      "paragraph_ids": [
+        "c-nanshi-055-wang-mao-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-055-wang-mao-complete:p001:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-055-wang-mao-complete:p001:m0027": "c-nanshi-055-wang-mao-complete:p001"
+      },
+      "mention_id": "c-nanshi-055-wang-mao-complete:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-055-wang-mao-complete:p001:m0027",
+          "mention_ids": [
+            "c-nanshi-055-wang-mao-complete:p001:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "chapter_id": "c-nanshi-055-wang-mao-complete",
+      "source_id": "s-nanshi-055-wang-mao-complete-ws1748893",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -137,10 +173,65 @@
           "source-evidence/nanshi046-dai-sengjing/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-055-wang-mao-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "source_id": "s-nanshi-055-wang-mao-complete-ws1748893",
+      "source": {
+        "title": "南史卷五十五·王茂",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "revision_id": 1748893,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十五·王茂",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi055-ws1748893.wikitext",
+        "raw_file_sha256": "5cf10ef240e6f837aebc7300f9e74f520e6a328da286a8a49079b35bdcb31fc4",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi055-wang-mao/volume-reading.json"
+        ]
+      }
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-nan055wangmao-mao-father",
+      "subject_person_id": "1uq_ghr_40j",
+      "object_person_id": "ubs_bso_ec6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-055",
+          "chapter_id": "c-nanshi-055-wang-mao-complete",
+          "source_id": "s-nanshi-055-wang-mao-complete-ws1748893",
+          "paragraph_id": "c-nanshi-055-wang-mao-complete:p001",
+          "quote": "王茂字休連，一字茂先，太原祁人也。祖深，北中郎司馬。父天生，宋末爲列將，克司徒袁粲，以勳歷位郡守，封上黃縣男。",
+          "subject_person_mention_id": "c-nanshi-055-wang-mao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-055-wang-mao-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父祖按本篇與梁書原文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "related_people": {
+    "1uq_ghr_40j": "王茂（字休遠，蕭衍將）",
     "ubs_bso_ec6": "王天生（宋石頭戍將）"
   },
   "dates": [],
@@ -159,12 +250,53 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-046-dai-sengjing-complete",
       "source_id": "s-nanshi-046-dai-sengjing-complete-ws1748881"
+    },
+    {
+      "id": "c-nanshi-055-wang-mao-complete:source_review1-26",
+      "kind": "source_review",
+      "person_id": "ubs_bso_ec6",
+      "source_quote": "父天生，宋末爲列將，克司徒袁粲，以勳歷位郡守，封上黃縣男",
+      "reading": "梁書補石頭、巴西與梓潼兩郡。南史卷四十六把戰拒功歸天生，並明言戴僧靜手斬袁粲，「克」莫等同親手行斬。",
+      "note": "梁書補石頭、巴西與梓潼兩郡。南史卷四十六把戰拒功歸天生，並明言戴僧靜手斬袁粲，「克」莫等同親手行斬。",
+      "paragraph_id": "c-nanshi-055-wang-mao-complete:p001",
+      "start_codepoint": 26,
+      "end_codepoint": 54,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-055-wang-mao-complete",
+      "source_id": "s-nanshi-055-wang-mao-complete-ws1748893"
     }
   ],
   "person_ids": [
     "ubs_bso_ec6"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-nan055wangmao-mao-father",
+      "subject_person_id": "1uq_ghr_40j",
+      "object_person_id": "ubs_bso_ec6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-055",
+          "chapter_id": "c-nanshi-055-wang-mao-complete",
+          "source_id": "s-nanshi-055-wang-mao-complete-ws1748893",
+          "paragraph_id": "c-nanshi-055-wang-mao-complete:p001",
+          "quote": "王茂字休連，一字茂先，太原祁人也。祖深，北中郎司馬。父天生，宋末爲列將，克司徒袁粲，以勳歷位郡守，封上黃縣男。",
+          "subject_person_mention_id": "c-nanshi-055-wang-mao-complete:p001:m0000",
+          "object_person_mention_id": "c-nanshi-055-wang-mao-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "父祖按本篇與梁書原文。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -12,7 +12,8 @@
     "元帥",
     "陶公",
     "陶士行",
-    "士行"
+    "士行",
+    "陶"
   ],
   "titles": [
     {
@@ -409,6 +410,41 @@
       "chapter_id": "c-jinshu-051-huangfu-fanghui",
       "source_id": "s-jinshu-051-huangfu-fanghui-ws7904591",
       "work_title": "晉書"
+    },
+    {
+      "number": 56,
+      "category": "",
+      "title": "南史卷五十六·論",
+      "paragraph_id": "c-nanshi-056-court-founding-appraisal:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "遇之隆，豈徒外戚云爾。至如太清板蕩，親屬離貳，纘不能協和蕃嶽，克濟溫、陶之功；而苟懷私怨，以成釁隙之首。風格若此，而為梁之亂階，惜乎！庾域、鄭紹叔、呂僧珍等，或忠誠亮藎，或恪勤匪懈，締構王業，皆有力焉。僧珍之肅恭禁省，紹叔之勤誠靡貳，蓋有人臣之節矣。藹雖異帷幄之勳，亦贊雲",
+      "paragraph_ids": [
+        "c-nanshi-056-court-founding-appraisal:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-056-court-founding-appraisal:p001:m0053"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-056-court-founding-appraisal:p001:m0053": "c-nanshi-056-court-founding-appraisal:p001"
+      },
+      "mention_id": "c-nanshi-056-court-founding-appraisal:p001:m0053",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-056-court-founding-appraisal:p001:m0053",
+          "mention_ids": [
+            "c-nanshi-056-court-founding-appraisal:p001:m0053"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-056",
+      "chapter_id": "c-nanshi-056-court-founding-appraisal",
+      "source_id": "s-nanshi-056-court-founding-appraisal-ws1524795",
+      "work_title": "南史"
     },
     {
       "number": 57,
@@ -5105,6 +5141,33 @@
         "raw_file_sha256": "24f6c10f4c2d024afbb840c29ca65487326dd437a668ee4c915d9f8ff43e2e07",
         "collation_witnesses": [
           "source-evidence/jin100-roll/volume-reading.json"
+        ]
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-056-court-founding-appraisal",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-056",
+      "source_id": "s-nanshi-056-court-founding-appraisal-ws1524795",
+      "source": {
+        "title": "南史卷五十六·論",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1524795",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1524795",
+        "revision_id": 1524795,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十六·論",
+        "text_scope": "partial_chapter",
+        "raw_path": "sources/nanshi/nanshi056-ws1524795.wikitext",
+        "raw_file_sha256": "0f302479b50b7cf4f8e9e5a85563975282792a922b72259ddbcd6f3169fa3a54",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi056-close/volume-reading.json"
         ]
       }
     },

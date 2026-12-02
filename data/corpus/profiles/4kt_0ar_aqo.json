@@ -133,6 +133,41 @@
     {
       "number": 58,
       "category": "",
+      "title": "南史卷五十八·裴邃",
+      "paragraph_id": "c-nanshi-058-pei-sui-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "裴邃字深明，河東聞喜人，魏冀州刺史徽之後也。祖壽孫，寓居壽陽，為宋武帝前軍長史。父仲穆，驍騎將軍。",
+      "paragraph_ids": [
+        "c-nanshi-058-pei-sui-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-058-pei-sui-complete:p001:m0023"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-058-pei-sui-complete:p001:m0023": "c-nanshi-058-pei-sui-complete:p001"
+      },
+      "mention_id": "c-nanshi-058-pei-sui-complete:p001:m0023",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-058-pei-sui-complete:p001:m0023",
+          "mention_ids": [
+            "c-nanshi-058-pei-sui-complete:p001:m0023"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-058",
+      "chapter_id": "c-nanshi-058-pei-sui-complete",
+      "source_id": "s-nanshi-058-pei-sui-complete-ws513461",
+      "work_title": "南史"
+    },
+    {
+      "number": 58,
+      "category": "",
       "title": "南史卷五十八·裴邃字深明及遠祖徽",
       "paragraph_id": "c-nanshi-058-peisui-hui:p001",
       "count": 1,
@@ -247,6 +282,33 @@
         "text_scope": "partial_chapter",
         "raw_path": "source-evidence/liang043-complete/external/liang028-ws1511902.wikitext",
         "raw_file_sha256": "7dddc5f314909ad5670a3b530f0c1c1c8ecc4f7748c4166a8cb5558a6b8cd080"
+      }
+    },
+    {
+      "chapter_id": "c-nanshi-058-pei-sui-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-058",
+      "source_id": "s-nanshi-058-pei-sui-complete-ws513461",
+      "source": {
+        "title": "南史卷五十八·裴邃",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=513461",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=513461",
+        "revision_id": 513461,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十八·裴邃",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi058-ws513461.wikitext",
+        "raw_file_sha256": "6ea7470791ba480cec67928464d333afeca6f2bc112d80e79ab526bb6da31983",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi058-pei-sui/volume-reading.json"
+        ]
       }
     },
     {
@@ -386,6 +448,22 @@
   },
   "dates": [],
   "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-nanshi-058-pei-sui-complete:source_review1-22",
+      "kind": "source_review",
+      "person_id": "4kt_0ar_aqo",
+      "source_quote": "祖壽孫，寓居壽陽，為宋武帝前軍長史。",
+      "reading": "裴邃祖父寓居壽陽，官宋武帝前軍長史。",
+      "note": "裴邃祖父寓居壽陽，官宋武帝前軍長史。",
+      "paragraph_id": "c-nanshi-058-pei-sui-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 40,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-058-pei-sui-complete",
+      "source_id": "s-nanshi-058-pei-sui-complete-ws513461"
+    }
+  ],
   "person_ids": [
     "4kt_0ar_aqo"
   ],

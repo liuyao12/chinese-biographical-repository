@@ -221,6 +221,41 @@
       "chapter_id": "c-nanshi-041-xiaoyingzhou-complete",
       "source_id": "s-nanshi-041-xiaoyingzhou-complete-ws754402",
       "work_title": "南史"
+    },
+    {
+      "number": 55,
+      "category": "",
+      "title": "南史卷五十五·席闡文",
+      "paragraph_id": "c-nanshi-055-xi-chanwen-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "quote": "席闡文，安定臨涇人也。孤貧，涉獵書史。齊初，爲雍州刺史蕭赤斧中兵參軍，由是與其子穎胄善。復曆西中郎中兵參軍，領城局。梁武帝之將起兵，闡文勸穎胄同焉，仍遣客田祖恭私報帝，並獻銀裝刀，帝報以金如意。",
+      "paragraph_ids": [
+        "c-nanshi-055-xi-chanwen-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanshi-055-xi-chanwen-complete:p001:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-055-xi-chanwen-complete:p001:m0027": "c-nanshi-055-xi-chanwen-complete:p001"
+      },
+      "mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0027",
+          "mention_ids": [
+            "c-nanshi-055-xi-chanwen-complete:p001:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "chapter_id": "c-nanshi-055-xi-chanwen-complete",
+      "source_id": "s-nanshi-055-xi-chanwen-complete-ws1748893",
+      "work_title": "南史"
     }
   ],
   "table_occurrences": [],
@@ -687,6 +722,33 @@
           "source-evidence/nanshi041-xiaoyingzhou/volume-reading.json"
         ]
       }
+    },
+    {
+      "chapter_id": "c-nanshi-055-xi-chanwen-complete",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-055",
+      "source_id": "s-nanshi-055-xi-chanwen-complete-ws1748893",
+      "source": {
+        "title": "南史卷五十五·席闡文",
+        "provider": "Wikisource",
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "url": "https://zh.wikisource.org/w/index.php?oldid=1748893",
+        "revision_id": 1748893,
+        "edition": "維基文庫通行本固定轉錄",
+        "accessed_on": "2026-11-24",
+        "review_status": "text_checked",
+        "image_verified": false,
+        "rights": "古代原文；數位轉錄依維基文庫授權。",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "extent": "南史卷五十五·席闡文",
+        "text_scope": "complete_biography_unit",
+        "raw_path": "sources/nanshi/nanshi055-ws1748893.wikitext",
+        "raw_file_sha256": "5cf10ef240e6f837aebc7300f9e74f520e6a328da286a8a49079b35bdcb31fc4",
+        "transcription_layout": null,
+        "collation_witnesses": [
+          "source-evidence/nanshi055-xi-chanwen/volume-reading.json"
+        ]
+      }
     }
   ],
   "relations": [
@@ -757,9 +819,36 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan055xichanwen-xi-yingzhou-father",
+      "subject_person_id": "987_u9q_ljk",
+      "object_person_id": "dzw_yu2_gto_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-055",
+          "chapter_id": "c-nanshi-055-xi-chanwen-complete",
+          "source_id": "s-nanshi-055-xi-chanwen-complete-ws1748893",
+          "paragraph_id": "c-nanshi-055-xi-chanwen-complete:p001",
+          "quote": "席闡文，安定臨涇人也。孤貧，涉獵書史。齊初，爲雍州刺史蕭赤斧中兵參軍，由是與其子穎胄善。復曆西中郎中兵參軍，領城局。梁武帝之將起兵，闡文勸穎胄同焉，仍遣客田祖恭私報帝，並獻銀裝刀，帝報以金如意。",
+          "subject_person_mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0040",
+          "object_person_mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "其子上承雍州刺史蕭赤斧。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
+    "987_u9q_ljk": "蕭穎胄（南康王長史）",
     "dzw_yu2_gto": "蕭隆子（蕭赤斧祖）",
     "dzw_yu2_gto_A": "蕭始之（蕭赤斧父）",
     "dzw_yu2_gto_AA": "蕭赤斧（齊太子詹事，南豐縣伯）"
@@ -850,6 +939,20 @@
       "human_reviewed": false,
       "chapter_id": "c-nanshi-041-xiaoyingzhou-complete",
       "source_id": "s-nanshi-041-xiaoyingzhou-complete-ws754402"
+    },
+    {
+      "id": "c-nanshi-055-xi-chanwen-complete:source_review1-22",
+      "kind": "source_review",
+      "person_id": "dzw_yu2_gto_AA",
+      "source_quote": "爲雍州刺史蕭赤斧中兵參軍，由是與其子穎胄善",
+      "reading": "其子穎胄指蕭赤斧之子。席闡文為僚屬，兩人無親屬關係語。",
+      "note": "其子穎胄指蕭赤斧之子。席闡文為僚屬，兩人無親屬關係語。",
+      "paragraph_id": "c-nanshi-055-xi-chanwen-complete:p001",
+      "start_codepoint": 22,
+      "end_codepoint": 43,
+      "human_reviewed": false,
+      "chapter_id": "c-nanshi-055-xi-chanwen-complete",
+      "source_id": "s-nanshi-055-xi-chanwen-complete-ws1748893"
     }
   ],
   "person_ids": [
@@ -923,6 +1026,32 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nan055xichanwen-xi-yingzhou-father",
+      "subject_person_id": "987_u9q_ljk",
+      "object_person_id": "dzw_yu2_gto_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "其子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-055",
+          "chapter_id": "c-nanshi-055-xi-chanwen-complete",
+          "source_id": "s-nanshi-055-xi-chanwen-complete-ws1748893",
+          "paragraph_id": "c-nanshi-055-xi-chanwen-complete:p001",
+          "quote": "席闡文，安定臨涇人也。孤貧，涉獵書史。齊初，爲雍州刺史蕭赤斧中兵參軍，由是與其子穎胄善。復曆西中郎中兵參軍，領城局。梁武帝之將起兵，闡文勸穎胄同焉，仍遣客田祖恭私報帝，並獻銀裝刀，帝報以金如意。",
+          "subject_person_mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0040",
+          "object_person_mention_id": "c-nanshi-055-xi-chanwen-complete:p001:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "其子上承雍州刺史蕭赤斧。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "age_assertions": [],

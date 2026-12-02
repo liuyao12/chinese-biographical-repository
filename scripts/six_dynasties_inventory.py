@@ -32,6 +32,14 @@ def source_paragraphs(lines, layout=None):
     lines = [line for line in lines if line.strip()]
     if layout in EARLY_WU_SLICE_LAYOUTS:
         return lines
+    if layout == 'nanshi053_textual_notes_projection':
+        clerk, melon = '{{SKchar|1452}}', '{{SKchar|2201}}'
+        assert sum(line.count(clerk) for line in lines) == 1
+        assert sum(line.count(melon) for line in lines) == 1
+        nested_year = '{{YL|中{{YL|大同元年}}}}'
+        assert sum(line.count(nested_year) for line in lines) == 1
+        return [received_text(line.replace(clerk, '隸').replace(melon, '瓜').replace(nested_year, '中大同元年'))
+                for line in lines]
     if layout == 'nanshi052_textual_notes_projection':
         taboo, sound = '{{SKchar|2592}}', '{{SK notes|徙我反}}'
         assert sum(line.count(taboo) for line in lines) == 1

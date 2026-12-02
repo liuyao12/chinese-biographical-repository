@@ -1,0 +1,373 @@
+{
+  "record_type": "fixed_source_complete_item_review",
+  "reviewer": "Codex（AI代理）",
+  "model": null,
+  "human_reviewed": false,
+  "external_witnesses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "title": "《南史》卷五十六四庫本",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=754413"
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "title": "《梁書》卷三十四張綰",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511900"
+    }
+  ],
+  "print_readings": [
+    {
+      "pdf_page": 10,
+      "half": "左",
+      "received_line": 51,
+      "quote": "安成人劉敬宮挾祅道，遂聚黨攻郡",
+      "reading": "前連八年，豫州刺史原串，湘東王與王僧辯討。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=10",
+      "crop_box": [
+        242,
+        243,
+        460,
+        1107
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "74f695cc85529fcc0c31268c02b5b4339de31feaa59529fa27bcc0541a16e68d",
+      "crop_sha256": "40c36ca40a7ff1342b7cf530600c13c92bfbc91b9ca9103e129e19e4894a3561",
+      "local_crop_filename": "pdf-10-jinggong-revolt-and-quelling.jpg"
+    },
+    {
+      "pdf_page": 11,
+      "half": "右",
+      "received_line": 55,
+      "quote": "尚簡文第十一女定陽公主",
+      "reading": "殿作定陽，官至秘書丞並載。",
+      "pdf_sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf#page=11",
+      "crop_box": [
+        1134,
+        244,
+        1251,
+        1109
+      ],
+      "raster_size": [
+        1300,
+        1207
+      ],
+      "raster_sha256": "001d11685a42c6ef649cb4ed1815d8da4de24d5adfd58d0f6f2a51ebab6f9450",
+      "crop_sha256": "be3ff51ae64a2edcc93df652c1a3acc4036609c53782eea91ec5d0323b42aaa8",
+      "local_crop_filename": "pdf-11-jiao-and-dingyang-princess.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "劉敬宮",
+      "raw_spans": [
+        {
+          "first_line": 51,
+          "last_line": 51,
+          "start_codepoint": 0,
+          "end_codepoint": 52,
+          "opening": "八年，安成人劉敬宮挾祅道",
+          "closing": "節度。旬月間，賊党悉平。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-056-liu-jinggong-complete:p001"
+      ],
+      "paragraph_slices": {}
+    },
+    {
+      "title": "張交",
+      "raw_spans": [
+        {
+          "first_line": 55,
+          "last_line": 55,
+          "start_codepoint": 0,
+          "end_codepoint": 37,
+          "opening": "次子交，字少游，尚簡文第",
+          "closing": "官至秘書丞，掌東宮管記。"
+        }
+      ],
+      "paragraph_ids": [
+        "c-nanshi-056-zhang-jiao-complete:p001"
+      ],
+      "paragraph_slices": {}
+    }
+  ],
+  "chronology": [
+    {
+      "person_id": "jwg_y69_wdf",
+      "reading": "承大同八年（542）。梁書詳安成內史出走與南康、廬陵、新淦。南史四庫、殿本在此相連作豫州刺史，異讀照存。",
+      "received_line": 51,
+      "paragraph_id": "c-nanshi-056-liu-jinggong-complete:p001",
+      "quote": "八年，安成人劉敬宮挾祅道，遂聚黨攻郡，進寇豫章",
+      "start_codepoint": 0,
+      "end_codepoint": 23
+    },
+    {
+      "person_id": "tzs_okc_qbm",
+      "reading": "承聖二年（553），與梁書同時。梁書另載太子洗馬，秘書丞及掌東宮管記事兩書均見。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "quote": "承聖二年，官至秘書丞，掌東宮管記。",
+      "start_codepoint": 20,
+      "end_codepoint": 37
+    }
+  ],
+  "readings": [
+    {
+      "id": "c-nanshi-056-liu-jinggong-complete:identity1-3",
+      "kind": "identity",
+      "person_id": "jwg_y69_wdf",
+      "source_quote": "安成人劉敬宮挾祅道，遂聚黨攻郡",
+      "reading": "明載名與安成人，張綰傳及梁書同。祅道為原傳稱法。",
+      "note": "明載名與安成人，張綰傳及梁書同。祅道為原傳稱法。",
+      "paragraph_id": "c-nanshi-056-liu-jinggong-complete:p001",
+      "start_codepoint": 3,
+      "end_codepoint": 18,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-liu-jinggong-complete:chronology1-0",
+      "kind": "chronology",
+      "person_id": "jwg_y69_wdf",
+      "source_quote": "八年，安成人劉敬宮挾祅道，遂聚黨攻郡，進寇豫章",
+      "reading": "承大同八年（542）。梁書詳安成內史出走與南康、廬陵、新淦。南史四庫、殿本在此相連作豫州刺史，異讀照存。",
+      "note": "承大同八年（542）。梁書詳安成內史出走與南康、廬陵、新淦。南史四庫、殿本在此相連作豫州刺史，異讀照存。",
+      "paragraph_id": "c-nanshi-056-liu-jinggong-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 23,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-liu-jinggong-complete:source_review1-24",
+      "kind": "source_review",
+      "person_id": "g7w_9tv_iqb",
+      "source_quote": "刺史湘東王遣司馬王僧辯討賊，受綰節度",
+      "reading": "湘東王蕭繹派王僧辯，王僧辯受張綰節度。梁書並詳張綰留城設守；賊黨悉平沒有劉敬宮個別下落。",
+      "note": "湘東王蕭繹派王僧辯，王僧辯受張綰節度。梁書並詳張綰留城設守；賊黨悉平沒有劉敬宮個別下落。",
+      "paragraph_id": "c-nanshi-056-liu-jinggong-complete:p001",
+      "start_codepoint": 24,
+      "end_codepoint": 42,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-zhang-jiao-complete:identity1-0",
+      "kind": "identity",
+      "person_id": "tzs_okc_qbm",
+      "source_quote": "次子交，字少游",
+      "reading": "承前張綰次子。梁書作少遊，補頗涉文學。",
+      "note": "承前張綰次子。梁書作少遊，補頗涉文學。",
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "start_codepoint": 0,
+      "end_codepoint": 7,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-zhang-jiao-complete:textual_variant1-8",
+      "kind": "textual_variant",
+      "person_id": "kwa_uks_vdd",
+      "source_quote": "尚簡文第十一女定陽公主",
+      "reading": "《南史》通行、殿、四庫定陽，《梁書》作安陽。父蕭綱、排行第十一和所尚端點皆同，作異稱保全。三國志荀氏婚配的安陽公主另有人物。",
+      "note": "《南史》通行、殿、四庫定陽，《梁書》作安陽。父蕭綱、排行第十一和所尚端點皆同，作異稱保全。三國志荀氏婚配的安陽公主另有人物。",
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "start_codepoint": 8,
+      "end_codepoint": 19,
+      "human_reviewed": false
+    },
+    {
+      "id": "c-nanshi-056-zhang-jiao-complete:chronology1-20",
+      "kind": "chronology",
+      "person_id": "tzs_okc_qbm",
+      "source_quote": "承聖二年，官至秘書丞，掌東宮管記。",
+      "reading": "承聖二年（553），與梁書同時。梁書另載太子洗馬，秘書丞及掌東宮管記事兩書均見。",
+      "note": "承聖二年（553），與梁書同時。梁書另載太子洗馬，秘書丞及掌東宮管記事兩書均見。",
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "start_codepoint": 20,
+      "end_codepoint": 37,
+      "human_reviewed": false
+    }
+  ],
+  "identity_limits": [
+    "安成起事至平屬劉敬宮一條，沒有生卒、親屬或個人最後所向。",
+    "張交端點由父綰、字少游及婚仕定位，公主同第十一女、同所尚者，保留定陽與安陽各本稱法。"
+  ],
+  "volume_scope": {
+    "revision": 1524795,
+    "raw_path": "sources/nanshi/nanshi056-ws1524795.wikitext",
+    "sha256": "0f302479b50b7cf4f8e9e5a85563975282792a922b72259ddbcd6f3169fa3a54",
+    "previous_review": "source-evidence/nanshi056-zhang-wan/volume-reading.json",
+    "scope_decision": "劉敬宮起事由安成、豫章至被平為一附敘；張交從次子字至東宮管記別作附敘。",
+    "inspected_sections": [
+      {
+        "first_line": 51,
+        "last_line": 51,
+        "start_codepoint": 0,
+        "end_codepoint": 52
+      },
+      {
+        "first_line": 55,
+        "last_line": 55,
+        "start_codepoint": 0,
+        "end_codepoint": 37
+      }
+    ]
+  },
+  "kinship_readings": [
+    {
+      "subject_person_id": "tzs_okc_qbm",
+      "related_person_id": "171_0kq_pwy",
+      "relationship": "father",
+      "source_term": "次子",
+      "reading": "張綰次子，承前張綰傳。",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "quote": "次子交，字少游",
+      "start_codepoint": 0,
+      "end_codepoint": 7
+    },
+    {
+      "subject_person_id": "tzs_okc_qbm",
+      "related_person_id": "kwa_uks_vdd",
+      "relationship": "wife",
+      "source_term": "尚",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "quote": "尚簡文第十一女定陽公主",
+      "start_codepoint": 8,
+      "end_codepoint": 19
+    },
+    {
+      "subject_person_id": "kwa_uks_vdd",
+      "related_person_id": "rtd_v0b_nyn",
+      "relationship": "father",
+      "source_term": "第十一女",
+      "received_line": 55,
+      "paragraph_id": "c-nanshi-056-zhang-jiao-complete:p001",
+      "quote": "簡文第十一女定陽公主",
+      "start_codepoint": 9,
+      "end_codepoint": 19
+    }
+  ],
+  "quotation_readings": [],
+  "parallel_clauses": [
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 14,
+      "reading": "四庫八年，承大同。",
+      "quote": "八年安成人劉敬宫挾祅道",
+      "start_codepoint": 206,
+      "end_codepoint": 217
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 14,
+      "reading": "四庫原串為豫州刺史，梁書明豫章新淦縣。",
+      "quote": "進宼豫州刺史湘東王遣司馬王僧辯",
+      "start_codepoint": 222,
+      "end_codepoint": 237
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 14,
+      "reading": "張交和公主排行、定陽。",
+      "quote": "次子交字少游尚簡文第十一女定陽公主",
+      "start_codepoint": 363,
+      "end_codepoint": 380
+    },
+    {
+      "path": "source-evidence/nanshi056-zhang-hongce/external/nan056-ws754413.wikitext",
+      "revision": 754413,
+      "sha256": "1986c03b9583cc3d20a9eeec435053be7f26c2f7b980b153c9bf689549afd59e",
+      "line": 14,
+      "reading": "任期與掌事。",
+      "quote": "{{YL|承聖二年}}官至秘書丞掌東宫管記",
+      "start_codepoint": 380,
+      "end_codepoint": 401
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 67,
+      "reading": "起年和事由。",
+      "quote": "八年，安成人劉敬宮挾祅道，遂聚黨攻郡",
+      "start_codepoint": 2,
+      "end_codepoint": 20
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 67,
+      "reading": "補地方次第。",
+      "quote": "內史蕭侻棄城走。賊轉寇南康、廬陵",
+      "start_codepoint": 21,
+      "end_codepoint": 37
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 67,
+      "reading": "進寇處明載豫章新淦。",
+      "quote": "進寇豫章新淦縣",
+      "start_codepoint": 49,
+      "end_codepoint": 56
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 67,
+      "reading": "平定和節度。",
+      "quote": "刺史湘東王遣司馬王僧辯帥兵討賊，受綰節度，旬月間，賊黨悉平",
+      "start_codepoint": 103,
+      "end_codepoint": 132
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 73,
+      "reading": "太宗即簡文，安陽與南史定陽相異。",
+      "quote": "次子交，字少遊，頗涉文學，選尚太宗第十一女安陽公主",
+      "start_codepoint": 2,
+      "end_codepoint": 27
+    },
+    {
+      "path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
+      "revision": 1511900,
+      "sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
+      "line": 73,
+      "reading": "補太子洗馬。",
+      "quote": "承聖二年，官至太子洗馬，秘書丞，掌東宮管記",
+      "start_codepoint": 28,
+      "end_codepoint": 49
+    }
+  ],
+  "pdf_witness": {
+    "edition": "中國國家圖書館藏乾隆四年武英殿刊《南史》，二十四史第255冊",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC892-411999017142-12508_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC255%E5%86%8A.pdf",
+    "sha256": "ceb89d01418b7202b601ef7cc2f4b4063ea2d2b9f2fa92841eaaf7478965c90d",
+    "render_scale_to": 1300,
+    "related_pdf_pages": [
+      10,
+      11
+    ],
+    "catalogue_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/124073014"
+  }
+}
