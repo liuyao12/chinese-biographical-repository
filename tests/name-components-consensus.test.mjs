@@ -35,6 +35,11 @@ test('different historical titles are not promoted into a generic heading',()=>{
  for(const full of [false,true]){const html=personCard(p,full);assert.match(html,new RegExp(`<h${full?1:3}>曹爽<`));assert.match(html,/某侯/);assert.match(html,/某公/);}
  assert.equal(summarizeNameComponents(p.name_components).names.title,undefined);
 });
+test('matching titles remain separate from the personal name across witnesses',()=>{
+ const records=[record({title:'某侯'}),record({title:'某侯',surname:null})];
+ assert.match(personCard(person(records),true),/<h1>某侯 曹爽<\/h1>/);
+ assert.equal(summarizeNameComponents([...records,record()]).names.title,undefined);
+});
 test('single-source legacy title display and clan appellation remain intact',()=>{
  assert.match(personCard(person([record({title:'某侯'})]),true),/<h1>某侯 曹爽<\/h1>/);assert.match(personCard(person([record({surname:'鍾',ming:null,zi:'琰',clan_style:{value:'鍾氏'}})]),true),/<h1>鍾氏<\/h1>/);
 });

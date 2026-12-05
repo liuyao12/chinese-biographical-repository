@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "061_918_v5s",
+  "canonical_person_id": "061_918_v5s",
+  "label": "劉懿（北鄉侯）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "北鄉侯懿"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "孝安帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-005-han-family:line615-c136",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-005-han-family:line615-c136"
+      ],
+      "mention_ids": [
+        "c-houhanshu-005-han-family:line615-c136:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-005-han-family:line615-c136:m0010": "c-houhanshu-005-han-family:line615-c136"
+      },
+      "mention_id": "c-houhanshu-005-han-family:line615-c136:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-005-han-family:line615-c136:m0010",
+          "mention_ids": [
+            "c-houhanshu-005-han-family:line615-c136:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-005",
+      "chapter_id": "c-houhanshu-005-han-family",
+      "source_id": "s-houhanshu-005-han-family-ws2457367",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/005-han-family.json",
+      "quote_span": [
+        0,
+        15
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-005-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-005",
+      "source_id": "s-houhanshu-005-han-family-ws2457367",
+      "chapter_ref": "data/corpus/houhanshu/005-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-beixiang-shou-father-005",
+      "subject_person_id": "061_918_v5s",
+      "object_person_id": "nhz_ju6_19c",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "濟北惠王壽子北鄉侯懿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-005",
+          "source_id": "s-houhanshu-005-han-family-ws2457367",
+          "chapter_id": "c-houhanshu-005-han-family",
+          "paragraph_id": "c-houhanshu-005-han-family:line615-c136",
+          "subject_person_mention_id": "c-houhanshu-005-han-family:line615-c136:m0010",
+          "object_person_mention_id": "c-houhanshu-005-han-family:line615-c136:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-005-han-family:line615-c136",
+            "start": 4,
+            "end": 14,
+            "surface": "濟北惠王壽子北鄉侯懿"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/005-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "061_918_v5s": "劉懿（北鄉侯）",
+    "nhz_ju6_19c": "劉壽（濟北惠王）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "061_918_v5s"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-beixiang-shou-father-005",
+      "subject_person_id": "061_918_v5s",
+      "object_person_id": "nhz_ju6_19c",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "濟北惠王壽子北鄉侯懿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-005",
+          "source_id": "s-houhanshu-005-han-family-ws2457367",
+          "chapter_id": "c-houhanshu-005-han-family",
+          "paragraph_id": "c-houhanshu-005-han-family:line615-c136",
+          "subject_person_mention_id": "c-houhanshu-005-han-family:line615-c136:m0010",
+          "object_person_mention_id": "c-houhanshu-005-han-family:line615-c136:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-005-han-family:line615-c136",
+            "start": 4,
+            "end": 14,
+            "surface": "濟北惠王壽子北鄉侯懿"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/005-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAACA",
+    "representative_source_person_id": "061_918_v5s",
+    "source_person_ids": [
+      "061_918_v5s"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAAC",
+    "source_assertion_id": "a-han-family-beixiang-shou-father-005",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

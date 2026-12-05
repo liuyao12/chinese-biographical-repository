@@ -49,6 +49,8 @@ def table_cell(table, cell_id):
 def table_evidence_errors(evidence, tables, subject, object_id, predicate=None):
     if evidence.get('relationship_layout') == 'founder_generation_column':
         return founder_generation_errors(evidence, tables, subject, object_id, predicate)
+    if evidence.get('relationship_layout') == 'named_founder_with_parent_label':
+        return named_founder_parent_errors(evidence, tables, subject, object_id, predicate)
     if 'subject_table_cell_id' in evidence or 'relationship_layout' in evidence:
         return first_holder_parent_errors(evidence, tables, subject, object_id, predicate)
     table = tables.get(evidence.get('table_id'))
@@ -75,6 +77,46 @@ def table_evidence_errors(evidence, tables, subject, object_id, predicate=None):
             errors.append('親屬表格端點須有相符的逐人錨點')
             break
     return errors
+
+
+def named_founder_parent_errors(evidence, tables, subject, parent, predicate):
+    """Read a named founder and an explicit parent in adjacent source cells."""
+    table = tables.get(evidence.get('table_id'))
+    source = table['source'] if table else {}
+    coordinates = {'work_id': 'work_id', 'book_id': 'book_id', 'chapter_id': 'chapter_id',
+                   'source_id': 'id', 'source_revision': 'revision'}
+    if (not table or evidence.get('kind') != 'table_cell' or predicate != 'father'
+            or subject == parent or 'paragraph_id' in evidence
+            or any(evidence.get(k) != source.get(v) for k, v in coordinates.items())):
+        return ['始封者的父親須引用同一固定表格見證']
+    for fragment in table['fragments']:
+        header = fragment['source_header']
+        if len(header) < 2 or header[0] not in ('號謚名', '號謚姓名') or header[1] != '屬':
+            continue
+        for row in fragment['rows']:
+            if len(row['cells']) < 2:
+                continue
+            first, second = row['cells'][:2]
+            if (first['id'] != evidence.get('subject_table_cell_id')
+                    or second['id'] != evidence.get('table_cell_id')):
+                continue
+            if (first['column'] != 0 or second['column'] != 1
+                    or first['text'] != evidence.get('subject_quote')
+                    or second['text'] != evidence.get('quote')):
+                return ['原列姓名與所屬兩格引句不符']
+            child = next((m for m in first['person_mentions']
+                          if m['id'] == evidence.get('subject_mention_id')), None)
+            father = next((m for m in second['person_mentions']
+                           if m['id'] == evidence.get('object_mention_id')), None)
+            if (child and father and child['person_id'] == subject and father['person_id'] == parent
+                    and 0 < child['start'] < child['end'] == len(first['text'])
+                    and first['text'][child['start']:child['end']] == child['surface']
+                    and first['text'][child['start'] - 1] in '侯矦'
+                    and father['start'] == 0 and father['end'] == len(father['surface'])
+                    and second['text'] == father['surface'] + '子。'):
+                return []
+            return ['始封者姓名及明示父親須各有同人的字位錨點']
+    return ['親屬證據須用同列的始封者姓名與所屬兩格']
 
 
 def table_name_component_errors(name, tables):

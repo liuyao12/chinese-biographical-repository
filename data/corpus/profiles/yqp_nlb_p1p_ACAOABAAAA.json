@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAOABAAAA",
+  "canonical_person_id": "kbe_2ty_bnc",
+  "label": "劉求（襄邑侯）",
+  "identity_note": "依兩漢正史所錄稱謂、家系與情節定位；證據見標註段或格。",
+  "review": "ai_provisional",
+  "names": [
+    "求"
+  ],
+  "titles": [
+    {
+      "id": "th-han-transitions-geng_qiu-011-03",
+      "person_id": "kbe_2ty_bnc",
+      "title": "襄邑侯",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-011",
+              "source_id": "s-houhanshu-011-han-transition-ws2457461",
+              "chapter_id": "c-houhanshu-011-han-transition",
+              "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+              "person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+              "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+          "person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-transitions-geng_qiu-011-03:a01",
+          "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+          "start": 28,
+          "end": 31,
+          "surface": "襄邑侯",
+          "person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "劉玄劉盆子列傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-011-han-transition:line048-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-011-han-transition:line048-c000:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-011-han-transition:line048-c000:m0004": "c-houhanshu-011-han-transition:line048-c000"
+      },
+      "mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+          "mention_ids": [
+            "c-houhanshu-011-han-transition:line048-c000:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json",
+      "quote_span": [
+        0,
+        49
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-transitions-geng_qiu-gengshi-father-011",
+      "subject_person_id": "kbe_2ty_bnc",
+      "object_person_id": "97z_vv8_pn7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有三子：求，歆，鯉",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+            "start": 0,
+            "end": 9,
+            "surface": "有三子：求，歆，鯉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "97z_vv8_pn7": "劉玄〔更始帝〕",
+    "kbe_2ty_bnc": "劉求（襄邑侯）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "kbe_2ty_bnc"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-transitions-geng_qiu-gengshi-father-011",
+      "subject_person_id": "kbe_2ty_bnc",
+      "object_person_id": "97z_vv8_pn7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有三子：求，歆，鯉",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0004",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line048-c000:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line048-c000",
+            "start": 0,
+            "end": 9,
+            "surface": "有三子：求，歆，鯉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOABAAAA",
+    "representative_source_person_id": "kbe_2ty_bnc",
+    "source_person_ids": [
+      "kbe_2ty_bnc"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOABAAA",
+    "source_assertion_id": "a-han-transitions-geng_qiu-gengshi-father-011",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -721,7 +721,54 @@
       "source_term": "高祖崩長樂宮",
       "interpretation_note": "本段明示四月甲辰，承篇前十二年；發喪丁未與卒日分開，不當同日。",
       "reviewer": "Codex（AI 代理）",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 195,
+        "year": -194,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "四月甲辰",
+        "status": "editorial_provisional",
+        "original_quote": "四月甲辰，高祖崩長樂宮。四日不發喪。呂后與審食其謀曰：「諸將與帝為編戶民，今北面為臣，此常怏怏，今乃事少主，非盡族是，天下不安。」人或聞之，語酈將軍。酈將軍往見審食其，曰：「吾聞帝已崩，四日不發喪，欲誅諸將。誠如此，天下危矣。陳平、灌嬰將十萬守滎陽，樊噲、周勃將二十萬定燕、代，此聞帝崩，諸將皆誅，必連兵還鄉以攻關中。大臣內叛，諸侯外反，亡可翹足而待也。」審食其入言之，乃以丁未發喪，大赦天下。",
+        "evidence": [
+          {
+            "chapter_id": "c-shiji-008-gaozu",
+            "source_id": "s-shiji-008-gaozu",
+            "paragraph_id": "c-shiji-008-gaozu:p086",
+            "quote": "四月甲辰，高祖崩長樂宮。四日不發喪。呂后與審食其謀曰：「諸將與帝為編戶民，今北面為臣，此常怏怏，今乃事少主，非盡族是，天下不安。」人或聞之，語酈將軍。酈將軍往見審食其，曰：「吾聞帝已崩，四日不發喪，欲誅諸將。誠如此，天下危矣。陳平、灌嬰將十萬守滎陽，樊噲、周勃將二十萬定燕、代，此聞帝崩，諸將皆誅，必連兵還鄉以攻關中。大臣內叛，諸侯外反，亡可翹足而待也。」審食其入言之，乃以丁未發喪，大赦天下。",
+            "person_mention_id": "c-shiji-008-gaozu:m086-0005"
+          }
+        ],
+        "references": [
+          {
+            "title": "國立故宮博物院〈漢書〉",
+            "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=1993#page=2",
+            "quote": "漢高祖劉邦元年（前二○六）",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "高祖紀年",
+              "first_year": "-206"
+            }
+          },
+          {
+            "chapter_id": "c-shiji-008-gaozu",
+            "source_id": "s-shiji-008-gaozu",
+            "paragraph_id": "c-shiji-008-gaozu:p079",
+            "quote": "十二年",
+            "title": "《史記》卷八〈高祖本紀〉紀年起段",
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "scope": "primary_annal_year_section_context",
+            "image_verified": false
+          }
+        ],
+        "rationale": "事件承上文「十二年」所在紀年，以前206年為漢元年順數。只換算年，保留原月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
     },
     {
       "id": "le-shiji008-037",

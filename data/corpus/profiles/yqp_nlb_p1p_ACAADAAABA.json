@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAADAAABA",
+  "canonical_person_id": "egh_ucq_g73",
+  "label": "劉欣",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "孝哀皇帝",
+    "哀帝"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "哀帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-011-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-011-han-family:line005-c000:m0000": "c-hanshu-011-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "mention_ids": [
+            "c-hanshu-011-han-family:line005-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "chapter_id": "c-hanshu-011-han-family",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    },
+    {
+      "number": 12,
+      "category": "",
+      "title": "平帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-012-han-family:line005-c030",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-012-han-family:line005-c030"
+      ],
+      "mention_ids": [
+        "c-hanshu-012-han-family:line005-c030:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-012-han-family:line005-c030:m0007": "c-hanshu-012-han-family:line005-c030"
+      },
+      "mention_id": "c-hanshu-012-han-family:line005-c030:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-012-han-family:line005-c030:m0007",
+          "mention_ids": [
+            "c-hanshu-012-han-family:line005-c030:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "chapter_id": "c-hanshu-012-han-family",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json",
+      "quote_span": [
+        0,
+        109
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-011-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-012-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-ai-kangwest-father-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "9yd_j27_2mk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "定陶恭王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "定陶恭王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ai-ding-mother-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "moh_tw2_94e",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰丁姬"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "母曰丁姬"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "9yd_j27_2mk": "劉康（定陶恭王）",
+    "egh_ucq_g73": "劉欣",
+    "moh_tw2_94e": "丁姬（漢哀帝母）"
+  },
+  "dates": [
+    {
+      "era": "BCE",
+      "era_year": 1,
+      "year": 0,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "元壽二年",
+      "status": "editorial_provisional",
+      "original_quote": "元壽二年六月，哀帝崩，太皇太后詔曰：「大司馬賢年少，不合眾心。其上印綬，罷。」賢即日自殺。新都侯王莽為大司馬，領尚書事。秋七月，遣車騎將軍王舜、大鴻臚左咸使持節迎中山王。辛卯，貶皇太后趙氏為孝成皇后，退居北宮，哀帝皇后傅氏退居桂宮。孔鄉侯傅晏、少府董恭等皆免官爵，徙合浦。九月辛酉，中山王即皇帝位，謁高廟，大赦天下。",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "chapter_id": "c-hanshu-012-han-family",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c030",
+          "person_mention_id": "c-hanshu-012-han-family:line005-c030:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（元壽）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "元壽",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "西漢",
+            "era_name": "元壽",
+            "first_year": "-2",
+            "last_year": "-1"
+          }
+        }
+      ],
+      "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-han-family-ai-death",
+      "person_id": "egh_ucq_g73",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-han-names-egh-ucq-g73",
+      "person_id": "egh_ucq_g73",
+      "title": "孝哀皇帝",
+      "surname": "劉",
+      "ming": "欣",
+      "chapter_id": "c-hanshu-011-han-family",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "person_mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷011顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688070",
+          "source_revision": 2688070,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱欣之，字曰喜。",
+          "raw_line_sha256": "88b398861879e1e27b605c662ca178fd025c49c4d73f9c9279da264ac8a37d44",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+    }
+  ],
+  "person_ids": [
+    "egh_ucq_g73"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-ai-kangwest-father-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "9yd_j27_2mk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "定陶恭王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "定陶恭王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ai-ding-mother-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "moh_tw2_94e",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰丁姬"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "母曰丁姬"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAADAAABA",
+    "representative_source_person_id": "egh_ucq_g73",
+    "source_person_ids": [
+      "egh_ucq_g73"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAADAAAB",
+    "source_assertion_id": "a-han-family-ai-kangwest-father-011",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-han-family-ai-death",
+      "person_id": "egh_ucq_g73",
+      "event_type": "death",
+      "source_term": "哀帝崩",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-012-han-family:line005-c030",
+        "start": 7,
+        "end": 10,
+        "surface": "哀帝崩"
+      },
+      "date_expression": "元壽二年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "chapter_id": "c-hanshu-012-han-family",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c030",
+          "person_mention_id": "c-hanshu-012-han-family:line005-c030:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 1,
+        "year": 0,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "元壽二年",
+        "status": "editorial_provisional",
+        "original_quote": "元壽二年六月，哀帝崩，太皇太后詔曰：「大司馬賢年少，不合眾心。其上印綬，罷。」賢即日自殺。新都侯王莽為大司馬，領尚書事。秋七月，遣車騎將軍王舜、大鴻臚左咸使持節迎中山王。辛卯，貶皇太后趙氏為孝成皇后，退居北宮，哀帝皇后傅氏退居桂宮。孔鄉侯傅晏、少府董恭等皆免官爵，徙合浦。九月辛酉，中山王即皇帝位，謁高廟，大赦天下。",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-012",
+            "source_id": "s-hanshu-012-han-family-ws7903647",
+            "chapter_id": "c-hanshu-012-han-family",
+            "paragraph_id": "c-hanshu-012-han-family:line005-c030",
+            "person_mention_id": "c-hanshu-012-han-family:line005-c030:m0007",
+            "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元壽）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "元壽",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "元壽",
+              "first_year": "-2",
+              "last_year": "-1"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

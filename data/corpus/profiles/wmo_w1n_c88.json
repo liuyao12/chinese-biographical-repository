@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "wmo_w1n_c88",
+  "canonical_person_id": "wmo_w1n_c88",
+  "label": "許氏（孝成許皇后）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "孝成許皇后"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳下（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097c-han-family:line013-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-097c-han-family:line013-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097c-han-family:line013-c000:m0000": "c-hanshu-097c-han-family:line013-c000"
+      },
+      "mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+          "mention_ids": [
+            "c-hanshu-097c-han-family:line013-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "chapter_id": "c-hanshu-097c-han-family",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json",
+      "quote_span": [
+        0,
+        105
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-097c-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-chengxu-xujia-father-097c",
+      "subject_person_id": "wmo_w1n_c88",
+      "object_person_id": "w0d_iri_t3m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "平恩侯嘉女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+            "start": 13,
+            "end": 19,
+            "surface": "平恩侯嘉女也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chengxu-cheng-spouse-097c",
+      "subject_person_id": "wmo_w1n_c88",
+      "object_person_id": "e04_96m_qzr",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "及成帝即位，立許妃為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0108",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+            "start": 107,
+            "end": 119,
+            "surface": "及成帝即位，立許妃為皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "e04_96m_qzr": "漢成帝",
+    "w0d_iri_t3m": "許嘉（平恩侯）",
+    "wmo_w1n_c88": "許氏（孝成許皇后）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "wmo_w1n_c88"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-chengxu-xujia-father-097c",
+      "subject_person_id": "wmo_w1n_c88",
+      "object_person_id": "w0d_iri_t3m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "平恩侯嘉女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+            "start": 13,
+            "end": 19,
+            "surface": "平恩侯嘉女也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chengxu-cheng-spouse-097c",
+      "subject_person_id": "wmo_w1n_c88",
+      "object_person_id": "e04_96m_qzr",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "及成帝即位，立許妃為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line013-c000:m0108",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line013-c000",
+            "start": 107,
+            "end": 119,
+            "surface": "及成帝即位，立許妃為皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

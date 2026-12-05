@@ -1,0 +1,72 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+  "assertions": [
+    {
+      "id": "a-houhan003-zhangdi-father",
+      "subject_person_id": "vag_o4u_1hl",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "顯宗第五子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-003",
+          "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+          "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+          "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+          "quote": "肅宗孝章皇帝諱炟，顯宗第五子也。母賈貴人。",
+          "subject_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "顯宗第五子也"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明指傳主為顯宗第五子；序數只限於兒子，不換算年差。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan003-zhangdi-mother",
+      "subject_person_id": "vag_o4u_1hl",
+      "object_person_id": "j6o_yei_mtu",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母賈貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-003",
+          "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+          "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+          "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+          "quote": "肅宗孝章皇帝諱炟，顯宗第五子也。母賈貴人。",
+          "subject_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母賈貴人"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后紀另明言賈氏生肅宗；馬皇后撫養，為另一角色。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ABFAAAAAB",
+  "canonical_person_id": "4p9_578_tt6",
+  "label": "劉憲（式節侯）",
+  "identity_note": "依兩漢正史所錄稱謂、家系與情節定位；證據見標註段或格。",
+  "review": "ai_provisional",
+  "names": [
+    "憲"
+  ],
+  "titles": [
+    {
+      "id": "th-han-transitions-xian_shi-011-07",
+      "person_id": "4p9_578_tt6",
+      "title": "式侯",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-011",
+              "source_id": "s-houhanshu-011-han-transition-ws2457461",
+              "chapter_id": "c-houhanshu-011-han-transition",
+              "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+              "person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+              "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-transitions-xian_shi-011-07:a01",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "start": 28,
+          "end": 30,
+          "surface": "式侯",
+          "person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "劉玄劉盆子列傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-011-han-transition:line054-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-011-han-transition:line054-c000:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-011-han-transition:line054-c000:m0021": "c-houhanshu-011-han-transition:line054-c000"
+      },
+      "mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "mention_ids": [
+            "c-houhanshu-011-han-transition:line054-c000:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json",
+      "quote_span": [
+        0,
+        49
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json"
+    },
+    {
+      "chapter_id": "table-chapter-hanshu-015-shi",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-015",
+      "source_id": "table-witness-hanshu-015-shi",
+      "table_source_ref": "hanshu-015-shi"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-hanshu015-shi-founder-father",
+      "subject_person_id": "4p9_578_tt6",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAA",
+      "predicate": "father",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "城陽荒王子。"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "hanshu-015-shi",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-015",
+          "chapter_id": "table-chapter-hanshu-015-shi",
+          "source_id": "table-witness-hanshu-015-shi",
+          "source_revision": "2270658",
+          "relationship_layout": "named_founder_with_parent_label",
+          "table_cell_id": "hanshu-015-shi-t3-r011-c01",
+          "subject_table_cell_id": "hanshu-015-shi-t3-r011-c00",
+          "subject_quote": "式節侯憲",
+          "subject_mention_id": "hanshu-015-shi-t3-r011-c00-m000",
+          "object_mention_id": "hanshu-015-shi-t3-r011-c01-m000",
+          "quote_passage_ref": "data/historical-tables/hanshu-015-shi.json"
+        }
+      ],
+      "interpretation_note": "依王子侯表原欄及續列，名位繼承與親屬分別保存。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-penzi-xian_shi-grandfather-011",
+      "subject_person_id": "sc4_vlb_6tq",
+      "object_person_id": "4p9_578_tt6",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖父憲"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+            "start": 19,
+            "end": 22,
+            "surface": "祖父憲"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-mengshi-xian_shi-father-011",
+      "subject_person_id": "4cw_48w_epq",
+      "object_person_id": "4p9_578_tt6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "祖父憲，元帝時封爲式侯，父萌嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0032",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+            "start": 19,
+            "end": 34,
+            "surface": "祖父憲，元帝時封爲式侯，父萌嗣"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文相接的祖父、父兩代；漢書王子侯表另列霸及其弟萌續封。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "4cw_48w_epq": "劉萌（式侯、劉盆子父）",
+    "4p9_578_tt6": "劉憲（式節侯）",
+    "sc4_vlb_6tq": "劉盆子（建世帝）",
+    "yqp_nlb_p1p_ABFAAAAA": "順（齊悼惠王世家候選）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "4p9_578_tt6"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-hanshu015-shi-founder-father",
+      "subject_person_id": "4p9_578_tt6",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAA",
+      "predicate": "father",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "城陽荒王子。"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "hanshu-015-shi",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-015",
+          "chapter_id": "table-chapter-hanshu-015-shi",
+          "source_id": "table-witness-hanshu-015-shi",
+          "source_revision": "2270658",
+          "relationship_layout": "named_founder_with_parent_label",
+          "table_cell_id": "hanshu-015-shi-t3-r011-c01",
+          "subject_table_cell_id": "hanshu-015-shi-t3-r011-c00",
+          "subject_quote": "式節侯憲",
+          "subject_mention_id": "hanshu-015-shi-t3-r011-c00-m000",
+          "object_mention_id": "hanshu-015-shi-t3-r011-c01-m000",
+          "quote_passage_ref": "data/historical-tables/hanshu-015-shi.json"
+        }
+      ],
+      "interpretation_note": "依王子侯表原欄及續列，名位繼承與親屬分別保存。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-penzi-xian_shi-grandfather-011",
+      "subject_person_id": "sc4_vlb_6tq",
+      "object_person_id": "4p9_578_tt6",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖父憲"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+            "start": 19,
+            "end": 22,
+            "surface": "祖父憲"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-mengshi-xian_shi-father-011",
+      "subject_person_id": "4cw_48w_epq",
+      "object_person_id": "4p9_578_tt6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "祖父憲，元帝時封爲式侯，父萌嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0032",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line054-c000:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line054-c000",
+            "start": 19,
+            "end": 34,
+            "surface": "祖父憲，元帝時封爲式侯，父萌嗣"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "正文相接的祖父、父兩代；漢書王子侯表另列霸及其弟萌續封。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ABFAAAAAB",
+    "representative_source_person_id": "4p9_578_tt6",
+    "source_person_ids": [
+      "4p9_578_tt6"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ABFAAAAA",
+    "source_assertion_id": "a-hanshu015-shi-founder-father",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "id": "gj1_0rt_blh",
+  "canonical_person_id": "gj1_0rt_blh",
+  "label": "劉辯",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "皇子辯"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 8,
+      "category": "",
+      "title": "孝靈帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-008-han-family:line569-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-008-han-family:line569-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-008-han-family:line569-c000:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-008-han-family:line569-c000:m0020": "c-houhanshu-008-han-family:line569-c000"
+      },
+      "mention_id": "c-houhanshu-008-han-family:line569-c000:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-008-han-family:line569-c000:m0020",
+          "mention_ids": [
+            "c-houhanshu-008-han-family:line569-c000:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-008",
+      "chapter_id": "c-houhanshu-008-han-family",
+      "source_id": "s-houhanshu-008-han-family-ws2457393",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/008-han-family.json",
+      "quote_span": [
+        0,
+        32
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "皇后紀下（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010c-han-family:line088-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010c-han-family:line088-c000:m0031"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010c-han-family:line088-c000:m0031": "c-houhanshu-010c-han-family:line088-c000"
+      },
+      "mention_id": "c-houhanshu-010c-han-family:line088-c000:m0031",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010c-han-family:line088-c000:m0031",
+          "mention_ids": [
+            "c-houhanshu-010c-han-family:line088-c000:m0031"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json",
+      "quote_span": [
+        0,
+        47
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-008-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-008",
+      "source_id": "s-houhanshu-008-han-family-ws2457393",
+      "chapter_ref": "data/corpus/houhanshu/008-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-bian-linghe-mother-010c",
+      "subject_person_id": "gj1_0rt_blh",
+      "object_person_id": "xyk_ml8_ans",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生皇子辯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line088-c000:m0031",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line088-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+            "start": 30,
+            "end": 34,
+            "surface": "生皇子辯"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "gj1_0rt_blh": "劉辯",
+    "xyk_ml8_ans": "何皇后（靈思皇后）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-gj1-0rt-blh",
+      "person_id": "gj1_0rt_blh",
+      "title": "弘農王",
+      "surname": "劉",
+      "ming": "辯",
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+      "person_mention_ids": [
+        "c-houhanshu-010c-han-family:line088-c000:m0031"
+      ],
+      "note": "姓名與稱號分錄；劉姓據已錄父系及高祖紀姓氏。其他姓氏取自本條原文。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《後漢書》卷十下〈靈思何皇后〉",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2457313",
+          "source_revision": 2457313,
+          "source_position": {
+            "first_line": 94,
+            "last_line": 94
+          },
+          "quote": "遂廢少帝爲弘農王而立協",
+          "raw_line_sha256": "92a5570c8139a86adee0987228f708736ee3ab6c5be07cd4ce6d33648102d659",
+          "scope": "received_regnal_title",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+    }
+  ],
+  "person_ids": [
+    "gj1_0rt_blh"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-bian-linghe-mother-010c",
+      "subject_person_id": "gj1_0rt_blh",
+      "object_person_id": "xyk_ml8_ans",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生皇子辯"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line088-c000:m0031",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line088-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line088-c000",
+            "start": 30,
+            "end": 34,
+            "surface": "生皇子辯"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

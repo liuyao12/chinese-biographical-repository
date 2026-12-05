@@ -2,15 +2,125 @@
   "schema_version": 1,
   "id": "19t_wcm_h5e",
   "canonical_person_id": "19t_wcm_h5e",
-  "label": "漢順帝",
+  "label": "劉保",
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
     "順",
     "順帝",
-    "敬宗"
+    "敬宗",
+    "孝順皇帝"
   ],
   "titles": [
+    {
+      "id": "th-han-family-shun-00",
+      "person_id": "19t_wcm_h5e",
+      "title": "皇太子",
+      "kind": "royal_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "永寧元年",
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-006",
+              "source_id": "s-houhanshu-006-han-family-ws2572969",
+              "chapter_id": "c-houhanshu-006-han-family",
+              "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+              "person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+              "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 120,
+            "year": 120,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "永寧元年",
+            "status": "editorial_provisional",
+            "original_quote": "孝順皇帝諱保，安帝之子也。母李氏，爲閻皇后所害。永寧元年，立爲皇太子。",
+            "evidence": [
+              {
+                "work_id": "w-houhanshu",
+                "book_id": "b-houhanshu-006",
+                "source_id": "s-houhanshu-006-han-family-ws2572969",
+                "chapter_id": "c-houhanshu-006-han-family",
+                "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+                "person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+                "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（永寧）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "永寧",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "東漢",
+                  "era_name": "永寧",
+                  "first_year": "120",
+                  "last_year": "121"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "永寧",
+              "source_number": "元",
+              "start_ce_year": 120,
+              "end_ce_year": 121,
+              "regnal_year": 1
+            },
+            "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-family-shun-00:a01",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "start": 31,
+          "end": 34,
+          "surface": "皇太子",
+          "person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元120年（暫定） → 未定"
+    },
     {
       "id": "th-hhs009-f49-157",
       "person_id": "19t_wcm_h5e",
@@ -22,8 +132,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-          "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -31,8 +141,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "interpretation_note": "順帝號敬宗。原廟號用稱，不能當190新授或生前官職。 正文／唐注／宋校分層；未知日期保空，不倒生年或以死亡終止全部官職。",
@@ -69,8 +179,8 @@
               "chapter_id": "c-houhanshu-009-xiandi-early",
               "source_id": "s-houhanshu-009-xiandi-early",
               "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-              "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-              "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259"
+              "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259",
+              "quote_passage_ref": "data/corpus/houhanshu/009.json"
             }
           ],
           "date_expression": "初平元年",
@@ -91,8 +201,8 @@
                 "chapter_id": "c-houhanshu-009-xiandi-early",
                 "source_id": "s-houhanshu-009-xiandi-early",
                 "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-                "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-                "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259"
+                "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259",
+                "quote_passage_ref": "data/corpus/houhanshu/009.json"
               }
             ],
             "references": [
@@ -140,8 +250,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-          "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "interpretation_note": "順帝。本句用稱；不因稱帝／后自造授任或諱名。 正文／唐注／宋校分層；未知日期保空，不倒生年或以死亡終止全部官職。",
@@ -180,6 +290,55 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 6,
+      "category": "",
+      "title": "孝順孝沖孝質帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-006-han-family:line010-c000",
+        "c-houhanshu-006-han-family:line398-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-006-han-family:line010-c000:m0000",
+        "c-houhanshu-006-han-family:line398-c000:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-006-han-family:line010-c000:m0000": "c-houhanshu-006-han-family:line010-c000",
+        "c-houhanshu-006-han-family:line398-c000:m0007": "c-houhanshu-006-han-family:line398-c000"
+      },
+      "mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "mention_ids": [
+            "c-houhanshu-006-han-family:line010-c000:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-houhanshu-006-han-family:line398-c000:m0007",
+          "mention_ids": [
+            "c-houhanshu-006-han-family:line398-c000:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "chapter_id": "c-houhanshu-006-han-family",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    },
+    {
       "number": 9,
       "category": "",
       "title": "孝獻帝紀第九（開篇、中平六年及初平元年）",
@@ -188,7 +347,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
       "paragraph_ids": [
         "c-houhanshu-009-xiandi-early:chuping01",
         "c-houhanshu-009-xiandi-early:chuping01-note-08-1"
@@ -240,40 +398,130 @@
       "book_id": "b-houhanshu-009",
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/009.json",
+      "quote_span": [
+        224,
+        313
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-houhanshu-006-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json"
+    },
+    {
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "source": {
-        "title": "後漢書卷九：孝獻帝紀第九（兩完整年單元）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-19",
-        "extent": "raw13–40開篇及中平六年全年；41–66初平元年全年；67起二年未收。正文、唐注、宋校獨立19容器。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；固定WYG數位見證，未校圖。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": {},
-          "source_layering": "保底本文字；僅去版面頁標／分行符／注括號，正文唐注宋校分層，逐字raw_runs可回查。"
-        },
-        "response_sha256": "e0459bbe8ebcc6a3bf0ac881302a830b7b8b77284da70faf0723686b9c9bbba5",
-        "source_blob_sha": "1d565549277da141b973c906f61aeef06cff7d7e",
-        "raw_path": "sources/houhanshu/009-kr6db36b6-xiandi-fixed.txt"
-      }
+      "chapter_ref": "data/corpus/houhanshu/009.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-han-family-shun-an-father-006",
+      "subject_person_id": "19t_wcm_h5e",
+      "object_person_id": "7zd_hi5_fwe",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "安帝之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "安帝之子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-shun-shunmom-mother-006",
+      "subject_person_id": "19t_wcm_h5e",
+      "object_person_id": "b8k_xwl_57k",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母李氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+            "start": 13,
+            "end": 16,
+            "surface": "母李氏"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chong-shun-father-006",
+      "subject_person_id": "qr9_cu4_qpr",
+      "object_person_id": "19t_wcm_h5e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "順帝之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line398-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line398-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line398-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line398-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "順帝之子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-hhs009-f49-012",
       "subject_person_id": "19t_wcm_h5e",
@@ -287,9 +535,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-          "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0045",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0049"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0049",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -305,10 +553,67 @@
     }
   ],
   "related_people": {
-    "19t_wcm_h5e": "漢順帝",
-    "h5u_kbw_f4k": "李氏（恭愍皇后）"
+    "19t_wcm_h5e": "劉保",
+    "7zd_hi5_fwe": "劉祜",
+    "b8k_xwl_57k": "李氏（漢順帝母）",
+    "h5u_kbw_f4k": "李氏（恭愍皇后）",
+    "qr9_cu4_qpr": "劉炳"
   },
   "dates": [
+    {
+      "era": "CE",
+      "era_year": 120,
+      "year": 120,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "永寧元年",
+      "status": "editorial_provisional",
+      "original_quote": "孝順皇帝諱保，安帝之子也。母李氏，爲閻皇后所害。永寧元年，立爲皇太子。",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（永寧）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "永寧",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "東漢",
+            "era_name": "永寧",
+            "first_year": "120",
+            "last_year": "121"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "永寧",
+        "source_number": "元",
+        "start_ce_year": 120,
+        "end_ce_year": 121,
+        "regnal_year": 1
+      },
+      "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-han-family-shun-00",
+      "person_id": "19t_wcm_h5e",
+      "endpoint": "start",
+      "title": "皇太子"
+    },
     {
       "era": "CE",
       "era_year": 190,
@@ -326,8 +631,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0259",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "references": [
@@ -367,6 +672,25 @@
   ],
   "name_components": [
     {
+      "id": "nc-han-names-19t-wcm-h5e",
+      "person_id": "19t_wcm_h5e",
+      "title": "順帝",
+      "surname": "劉",
+      "ming": "保",
+      "chapter_id": "c-houhanshu-006-han-family",
+      "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+      "person_mention_ids": [
+        "c-houhanshu-006-han-family:line010-c000:m0000"
+      ],
+      "note": "姓名與稱號分錄；劉姓據已錄父系及高祖紀姓氏。其他姓氏取自本條原文。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+    },
+    {
       "person_id": "19t_wcm_h5e",
       "title": "順帝",
       "surname": null,
@@ -374,7 +698,6 @@
       "additional_names": [],
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-      "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
       "note": "依009本單元原字拆分或明名；未知構件不由registry label補齊。",
       "status": "editorial_provisional",
       "human_reviewed": false,
@@ -385,19 +708,118 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-          "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0010",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
-      "source_id": "s-houhanshu-009-xiandi-early"
+      "source_id": "s-houhanshu-009-xiandi-early",
+      "quote_passage_ref": "data/corpus/houhanshu/009.json"
     }
   ],
   "person_ids": [
     "19t_wcm_h5e"
   ],
   "preferred_relations": [
+    {
+      "id": "a-han-family-shun-an-father-006",
+      "subject_person_id": "19t_wcm_h5e",
+      "object_person_id": "7zd_hi5_fwe",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "安帝之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "安帝之子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-shun-shunmom-mother-006",
+      "subject_person_id": "19t_wcm_h5e",
+      "object_person_id": "b8k_xwl_57k",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母李氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line010-c000:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line010-c000",
+            "start": 13,
+            "end": 16,
+            "surface": "母李氏"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chong-shun-father-006",
+      "subject_person_id": "qr9_cu4_qpr",
+      "object_person_id": "19t_wcm_h5e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "順帝之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line398-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line398-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line398-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line398-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "順帝之子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-hhs009-f49-012",
       "subject_person_id": "19t_wcm_h5e",
@@ -411,9 +833,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1",
-          "quote": "和帝號穆宗安帝號恭宗順帝號敬宗桓帝號威宗和帝尊母梁貴人曰恭懐皇后安帝尊祖母宋貴人曰敬隱皇后順帝尊母李氏曰恭愍皇后",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0045",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0049"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-08-1:m0049",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -428,6 +850,20 @@
       "model": null
     }
   ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAABAA",
+    "representative_source_person_id": "19t_wcm_h5e",
+    "source_person_ids": [
+      "19t_wcm_h5e"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAABA",
+    "source_assertion_id": "a-han-family-shun-an-father-006",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

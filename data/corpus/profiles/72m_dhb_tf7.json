@@ -2,17 +2,306 @@
   "schema_version": 1,
   "id": "72m_dhb_tf7",
   "canonical_person_id": "72m_dhb_tf7",
-  "label": "漢元帝（張丞相列傳候選）",
+  "label": "劉奭",
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
     "孝元帝",
     "孝元",
-    "漢元帝"
+    "漢元帝",
+    "孝元皇帝",
+    "元帝"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-han-family-yuan-00",
+      "person_id": "72m_dhb_tf7",
+      "title": "皇帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": "黃龍元年",
+          "evidence": [
+            {
+              "work_id": "w-hanshu",
+              "book_id": "b-hanshu-009",
+              "source_id": "s-hanshu-009-han-family-ws2315084",
+              "chapter_id": "c-hanshu-009-han-family",
+              "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+              "context": {
+                "kind": "previous_paragraph_subject",
+                "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+                "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+                "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+              },
+              "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "BCE",
+            "era_year": 49,
+            "year": -48,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "source_expression": "黃龍元年",
+            "status": "editorial_provisional",
+            "original_quote": "黃龍元年十二月，宣帝崩。癸巳，太子即皇帝位，謁高廟。",
+            "evidence": [
+              {
+                "work_id": "w-hanshu",
+                "book_id": "b-hanshu-009",
+                "source_id": "s-hanshu-009-han-family-ws2315084",
+                "chapter_id": "c-hanshu-009-han-family",
+                "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+                "context": {
+                  "kind": "previous_paragraph_subject",
+                  "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+                  "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+                  "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+                },
+                "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（黃龍）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "黃龍",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "西漢",
+                  "era_name": "黃龍",
+                  "first_year": "-49",
+                  "last_year": "-49"
+                }
+              }
+            ],
+            "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+            "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-family-yuan-00:a01",
+          "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+          "start": 18,
+          "end": 20,
+          "surface": "皇帝",
+          "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "usage": "narrative",
+          "date_expression": null,
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+            "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元前49年（暫定） → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 9,
+      "category": "",
+      "title": "元帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-009-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-009-han-family:line005-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-009-han-family:line005-c000:m0000": "c-hanshu-009-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "mention_ids": [
+            "c-hanshu-009-han-family:line005-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-009",
+      "chapter_id": "c-hanshu-009-han-family",
+      "source_id": "s-hanshu-009-han-family-ws2315084",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/009-han-family.json",
+      "quote_span": [
+        0,
+        27
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "成帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-010-han-family:line011-c000",
+        "c-hanshu-010-han-family:line013-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-010-han-family:line011-c000:m0005",
+        "c-hanshu-010-han-family:line013-c000:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-010-han-family:line011-c000:m0005": "c-hanshu-010-han-family:line011-c000",
+        "c-hanshu-010-han-family:line013-c000:m0007": "c-hanshu-010-han-family:line013-c000"
+      },
+      "mention_id": "c-hanshu-010-han-family:line011-c000:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-010-han-family:line011-c000:m0005",
+          "mention_ids": [
+            "c-hanshu-010-han-family:line011-c000:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-hanshu-010-han-family:line013-c000:m0007",
+          "mention_ids": [
+            "c-hanshu-010-han-family:line013-c000:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-010",
+      "chapter_id": "c-hanshu-010-han-family",
+      "source_id": "s-hanshu-010-han-family-ws2154540",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/010-han-family.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    },
+    {
+      "number": 11,
+      "category": "",
+      "title": "哀帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-011-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-011-han-family:line005-c000:m0005": "c-hanshu-011-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-011-han-family:line005-c000:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-011-han-family:line005-c000:m0005",
+          "mention_ids": [
+            "c-hanshu-011-han-family:line005-c000:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "chapter_id": "c-hanshu-011-han-family",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    },
+    {
+      "number": 12,
+      "category": "",
+      "title": "平帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-012-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-012-han-family:line005-c000:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-012-han-family:line005-c000:m0005": "c-hanshu-012-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-012-han-family:line005-c000:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-012-han-family:line005-c000:m0005",
+          "mention_ids": [
+            "c-hanshu-012-han-family:line005-c000:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "chapter_id": "c-hanshu-012-han-family",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    },
     {
       "number": 53,
       "category": "",
@@ -22,7 +311,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之福，鎮四海之心。昔孔子疾時，托乘桴浮海之語，季由斯喜，拒以無所取才。漢元帝欲禦樓船，薛廣德請刎頸以血染車。何則？水火之險至危，非帝王所宜涉也。諺曰：『千金之子，坐不垂堂。』況萬乘之尊乎？今遼東戎貊小國，無城池之固，備御之術，器械銖鈍，犬羊無政，往必禽克，誠如明詔。然其方土寒",
       "paragraph_ids": [
         "c-sanguozhi-053-xuezong:line051"
       ],
@@ -46,7 +334,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-xuezong",
       "source_id": "s-sanguozhi-053-xuezong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-xuezong.json",
+      "quote_span": [
+        49,
+        187
+      ]
     },
     {
       "number": 96,
@@ -57,7 +350,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，為御史大夫。于丞相乞骸骨免，而為丞相，因封故邑為扶陽侯。數年，病死。孝元帝親臨喪，賜賞甚厚。子嗣後。其治容容隨世俗浮沈，而見謂諂巧。而相工本謂之當為侯代父，而後失之；復自游宦而起，至丞相。父子俱為丞相，世閒美之，豈不命哉！相工其先知之。韋丞相卒，御史大夫匡衡代。",
       "paragraph_ids": [
         "c-shiji-096-zhang:p027",
         "c-shiji-096-zhang:p028"
@@ -100,75 +392,711 @@
       "book_id": "b-shiji-096",
       "chapter_id": "c-shiji-096-zhang",
       "source_id": "s-shiji-096-zhang",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/096.json",
+      "quote_span": [
+        58,
+        190
+      ]
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳上（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097a-han-family:line129-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-097a-han-family:line129-c000:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097a-han-family:line129-c000:m0006": "c-hanshu-097a-han-family:line129-c000"
+      },
+      "mention_id": "c-hanshu-097a-han-family:line129-c000:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097a-han-family:line129-c000:m0006",
+          "mention_ids": [
+            "c-hanshu-097a-han-family:line129-c000:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097a",
+      "chapter_id": "c-hanshu-097a-han-family",
+      "source_id": "s-hanshu-097a-han-family-ws2610736",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097a-han-family.json",
+      "quote_span": [
+        0,
+        27
+      ]
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳下（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097c-han-family:line094-c098"
+      ],
+      "mention_ids": [
+        "c-hanshu-097c-han-family:line094-c098:m0031"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097c-han-family:line094-c098:m0031": "c-hanshu-097c-han-family:line094-c098"
+      },
+      "mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "mention_ids": [
+            "c-hanshu-097c-han-family:line094-c098:m0031"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "chapter_id": "c-hanshu-097c-han-family",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json",
+      "quote_span": [
+        0,
+        52
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-hanshu-009-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-009",
+      "source_id": "s-hanshu-009-han-family-ws2315084",
+      "chapter_ref": "data/corpus/hanshu/009-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-010-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-010",
+      "source_id": "s-hanshu-010-han-family-ws2154540",
+      "chapter_ref": "data/corpus/hanshu/010-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-011-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-012-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-097a-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097a",
+      "source_id": "s-hanshu-097a-han-family-ws2610736",
+      "chapter_ref": "data/corpus/hanshu/097a-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-097c-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json"
+    },
+    {
       "chapter_id": "c-sanguozhi-053-xuezong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-xuezong",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第39至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-xuezong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-xuezong.json"
     },
     {
       "chapter_id": "c-shiji-096-zhang",
       "work_id": "w-shiji",
       "book_id": "b-shiji-096",
       "source_id": "s-shiji-096-zhang",
-      "source": {
-        "title": "史記／卷096",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷096",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷096&oldid=8770206",
-        "revision_id": 8770206,
-        "accessed_on": "2026-10-09",
-        "extent": "29段傳世文字含兩處太史公論，另附1段分層索隱述贊；首HTML區塊即正文，不刪頭2段。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "固定HTML一致，只去外緣空白；亨周苛、（不）、困妯囡及邴丞相等原字保留。",
-          "note": "全30個HTML區塊已讀，未核底本影像。後段征和以後丞相記述在此見證未署補作者，不冒署褚先生。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/096.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-han-family-yuan-xuan-father-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "hmr_3oo_5m5",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣帝太子也。母曰共哀許皇后，宣帝微時生民間",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 5,
+            "end": 26,
+            "surface": "宣帝太子也。母曰共哀許皇后，宣帝微時生民間"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-yuan-xu-mother-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "5ek_c23_py3",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰共哀許皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 11,
+            "end": 18,
+            "surface": "母曰共哀許皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-cheng-yuan-father-010",
+      "subject_person_id": "e04_96m_qzr",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+          "subject_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+          "object_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "start": 5,
+            "end": 28,
+            "surface": "元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-yuan-father-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 13,
+            "end": 38,
+            "surface": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-yuan-father-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 31,
+            "end": 51,
+            "surface": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "72m_dhb_tf7": "漢元帝（張丞相列傳候選）"
+    "5ek_c23_py3": "許平君（孝宣許皇后）",
+    "72m_dhb_tf7": "劉奭",
+    "9yd_j27_2mk": "劉康（定陶恭王）",
+    "e04_96m_qzr": "劉驁",
+    "hmr_3oo_5m5": "劉詢",
+    "u1f_1tu_l11": "劉興（中山孝王）"
   },
-  "dates": [],
-  "name_components": [],
+  "dates": [
+    {
+      "era": "BCE",
+      "era_year": 33,
+      "year": -32,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "竟寧元年",
+      "status": "editorial_provisional",
+      "original_quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+          "person_mention_id": "c-hanshu-010-han-family:line013-c000:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（竟寧）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "竟寧",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "西漢",
+            "era_name": "竟寧",
+            "first_year": "-33",
+            "last_year": "-33"
+          }
+        }
+      ],
+      "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-han-family-yuan-death",
+      "person_id": "72m_dhb_tf7",
+      "date_role": "life_event",
+      "event_type": "death"
+    },
+    {
+      "era": "BCE",
+      "era_year": 49,
+      "year": -48,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "黃龍元年",
+      "status": "editorial_provisional",
+      "original_quote": "黃龍元年十二月，宣帝崩。癸巳，太子即皇帝位，謁高廟。",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+            "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（黃龍）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "黃龍",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "西漢",
+            "era_name": "黃龍",
+            "first_year": "-49",
+            "last_year": "-49"
+          }
+        }
+      ],
+      "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-han-family-yuan-00",
+      "person_id": "72m_dhb_tf7",
+      "endpoint": "start",
+      "title": "皇帝"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-han-names-72m-dhb-tf7",
+      "person_id": "72m_dhb_tf7",
+      "title": "孝元皇帝",
+      "surname": "劉",
+      "ming": "奭",
+      "chapter_id": "c-hanshu-009-han-family",
+      "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+      "person_mention_ids": [
+        "c-hanshu-009-han-family:line005-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷009顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688067",
+          "source_revision": 2688067,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱奭之字曰盛。",
+          "raw_line_sha256": "b7157565d612f5199d02d7c33d8aa1c3af4c8bb89e376f034b0d66ed696f73e3",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-009",
+      "source_id": "s-hanshu-009-han-family-ws2315084",
+      "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+    }
+  ],
   "person_ids": [
     "72m_dhb_tf7"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-yuan-xuan-father-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "hmr_3oo_5m5",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣帝太子也。母曰共哀許皇后，宣帝微時生民間",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 5,
+            "end": 26,
+            "surface": "宣帝太子也。母曰共哀許皇后，宣帝微時生民間"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-yuan-xu-mother-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "5ek_c23_py3",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰共哀許皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 11,
+            "end": 18,
+            "surface": "母曰共哀許皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-cheng-yuan-father-010",
+      "subject_person_id": "e04_96m_qzr",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+          "subject_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+          "object_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "start": 5,
+            "end": 28,
+            "surface": "元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-yuan-father-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 13,
+            "end": 38,
+            "surface": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-yuan-father-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 31,
+            "end": 51,
+            "surface": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAADAAA",
+    "representative_source_person_id": "72m_dhb_tf7",
+    "source_person_ids": [
+      "72m_dhb_tf7"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAADAA",
+    "source_assertion_id": "a-han-family-yuan-xuan-father-009",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-han-family-yuan-death",
+      "person_id": "72m_dhb_tf7",
+      "event_type": "death",
+      "source_term": "元帝崩",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+        "start": 7,
+        "end": 10,
+        "surface": "元帝崩"
+      },
+      "date_expression": "竟寧元年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+          "person_mention_id": "c-hanshu-010-han-family:line013-c000:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 33,
+        "year": -32,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "竟寧元年",
+        "status": "editorial_provisional",
+        "original_quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-010",
+            "source_id": "s-hanshu-010-han-family-ws2154540",
+            "chapter_id": "c-hanshu-010-han-family",
+            "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+            "person_mention_id": "c-hanshu-010-han-family:line013-c000:m0007",
+            "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（竟寧）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "竟寧",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "竟寧",
+              "first_year": "-33",
+              "last_year": "-33"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }
