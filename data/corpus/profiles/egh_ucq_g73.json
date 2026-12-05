@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "egh_ucq_g73",
   "canonical_person_id": "egh_ucq_g73",
-  "label": "漢哀帝",
+  "label": "劉欣",
   "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
   "review": "ai_provisional",
   "names": [
@@ -177,7 +177,7 @@
   ],
   "related_people": {
     "9yd_j27_2mk": "劉康（定陶恭王）",
-    "egh_ucq_g73": "漢哀帝",
+    "egh_ucq_g73": "劉欣",
     "moh_tw2_94e": "丁姬（漢哀帝母）"
   },
   "dates": [
@@ -226,7 +226,42 @@
       "event_type": "death"
     }
   ],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-egh-ucq-g73",
+      "person_id": "egh_ucq_g73",
+      "title": "孝哀皇帝",
+      "surname": "劉",
+      "ming": "欣",
+      "chapter_id": "c-hanshu-011-han-family",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "person_mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷011顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688070",
+          "source_revision": 2688070,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱欣之，字曰喜。",
+          "raw_line_sha256": "88b398861879e1e27b605c662ca178fd025c49c4d73f9c9279da264ac8a37d44",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+    }
+  ],
   "person_ids": [
     "egh_ucq_g73"
   ],

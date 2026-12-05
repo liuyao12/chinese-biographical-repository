@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "0wg_vtn_yqb",
   "canonical_person_id": "0wg_vtn_yqb",
-  "label": "漢靈帝",
+  "label": "劉宏",
   "identity_note": "依本次固定三史選段及上下文辨識；未補本段未載姓名、生卒或親屬。",
   "review": "ai_provisional",
   "names": [
@@ -11,11 +11,221 @@
     "聖主",
     "帝",
     "漢靈帝",
-    "靈"
+    "靈",
+    "孝靈皇帝"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-han-family-ling-00",
+      "person_id": "0wg_vtn_yqb",
+      "title": "皇帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": "建寧元年",
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-008",
+              "source_id": "s-houhanshu-008-han-family-ws2457393",
+              "chapter_id": "c-houhanshu-008-han-family",
+              "paragraph_id": "c-houhanshu-008-han-family:line011-c000",
+              "context": {
+                "kind": "previous_paragraph_subject",
+                "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+                "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+                "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+              },
+              "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 168,
+            "year": 168,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "建寧元年",
+            "status": "editorial_provisional",
+            "original_quote": "建寧元年春正月壬午，城門校尉竇武爲大將軍。己亥，帝到夏門亭，使竇武持節，以王青蓋車迎入殿中。庚子，即皇帝位，年十二。",
+            "evidence": [
+              {
+                "work_id": "w-houhanshu",
+                "book_id": "b-houhanshu-008",
+                "source_id": "s-houhanshu-008-han-family-ws2457393",
+                "chapter_id": "c-houhanshu-008-han-family",
+                "paragraph_id": "c-houhanshu-008-han-family:line011-c000",
+                "context": {
+                  "kind": "previous_paragraph_subject",
+                  "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+                  "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+                  "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+                },
+                "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（建寧）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "建寧",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "東漢",
+                  "era_name": "建寧",
+                  "first_year": "168",
+                  "last_year": "172"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "建寧",
+              "source_number": "元",
+              "start_ce_year": 168,
+              "end_ce_year": 172,
+              "regnal_year": 1
+            },
+            "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line011-c000",
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+            "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-family-ling-00:a01",
+          "paragraph_id": "c-houhanshu-008-han-family:line011-c000",
+          "start": 50,
+          "end": 52,
+          "surface": "皇帝",
+          "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "usage": "narrative",
+          "date_expression": null,
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+            "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元168年（暫定） → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 8,
+      "category": "",
+      "title": "孝靈帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-008-han-family:line009-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-008-han-family:line009-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-008-han-family:line009-c000:m0000": "c-houhanshu-008-han-family:line009-c000"
+      },
+      "mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "mention_ids": [
+            "c-houhanshu-008-han-family:line009-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-008",
+      "chapter_id": "c-houhanshu-008-han-family",
+      "source_id": "s-houhanshu-008-han-family-ws2457393",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/008-han-family.json",
+      "quote_span": [
+        0,
+        44
+      ]
+    },
+    {
+      "number": 9,
+      "category": "",
+      "title": "孝獻帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-009-han-family:line010-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-009-han-family:line010-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-009-han-family:line010-c000:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-009-han-family:line010-c000:m0007": "c-houhanshu-009-han-family:line010-c000"
+      },
+      "mention_id": "c-houhanshu-009-han-family:line010-c000:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-009-han-family:line010-c000:m0007",
+          "mention_ids": [
+            "c-houhanshu-009-han-family:line010-c000:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-009",
+      "chapter_id": "c-houhanshu-009-han-family",
+      "source_id": "s-houhanshu-009-han-family-ws2676946",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/009-han-family.json",
+      "quote_span": [
+        0,
+        25
+      ]
+    },
     {
       "number": 9,
       "category": "",
@@ -25,7 +235,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "孝獻皇帝諱協靈帝中子也母王羙人為何皇后所害中平六年四月少帝即位封帝爲渤海王徙封陳留王九月甲戌即皇帝位年九嵗遷皇太后於永安宮大赦天下改昭寜為永漢丙子董卓殺皇太后何氏初令侍中給事黄門侍郎員各六人賜公卿以下至黄門侍郎家一人",
       "paragraph_ids": [
         "c-houhanshu-009-xiandi-early:accession-zhongping06",
         "c-houhanshu-009-xiandi-early:accession-zhongping06-note-01-1",
@@ -78,7 +287,51 @@
       "book_id": "b-houhanshu-009",
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/009.json",
+      "quote_span": [
+        0,
+        108
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "皇后紀下（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-010c-han-family:line074-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010c-han-family:line074-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010c-han-family:line074-c000:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010c-han-family:line074-c000:m0022": "c-houhanshu-010c-han-family:line074-c000"
+      },
+      "mention_id": "c-houhanshu-010c-han-family:line074-c000:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010c-han-family:line074-c000:m0022",
+          "mention_ids": [
+            "c-houhanshu-010c-han-family:line074-c000:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json",
+      "quote_span": [
+        0,
+        25
+      ]
     },
     {
       "number": 22,
@@ -89,7 +342,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "魏書曰寔徳冠當時紀諶並名重於世寔為太丘長遭黨錮隱居荆山遠近宗師之靈帝崩何進輔政引用天下名士徵寔欲以為參軍以老病遂不屈節諶為司空掾早卒紀歴位平原相侍中大鴻臚著書數十篇世謂之陳子寔之亡也司空荀爽太僕令韓融並制緦麻執子孫禮四方至者車數千乘自太原郭泰等無不造門",
       "paragraph_ids": [
         "c-sanguozhi-022-chenqun-chentai:p003"
       ],
@@ -113,7 +365,12 @@
       "book_id": "b-sanguozhi-022",
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json",
+      "quote_span": [
+        0,
+        126
+      ]
     },
     {
       "number": 60,
@@ -124,7 +381,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　全琮字子璜，吳郡錢唐人也。父柔，漢靈帝時舉孝廉。補尚書郎右丞，董卓之亂，棄官歸。州辟別駕從事，詔書就拜會稽東部都尉。孫策到吳，柔舉兵先附，策表柔為丹楊都尉。孫權為車騎將軍，以柔為長史，徙桂陽太守。柔嘗使琮齎米數千斛到吳，有所市易。琮至，皆",
       "paragraph_ids": [
         "c-sanguozhi-060-quancong:line032"
       ],
@@ -148,7 +404,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-quancong",
       "source_id": "s-sanguozhi-060-quancong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-quancong.json",
+      "quote_span": [
+        0,
+        121
+      ]
     },
     {
       "number": 61,
@@ -159,7 +420,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "以成札，過則敗德，此無異商辛長夜之飲也，是不遵先帝九也；　　昔漢之桓、靈，親近宦豎。大失民心。今高通、詹廉、羊度，黃門小人，而陛下賞以重爵，權以戰兵。若江渚有難，烽燧互起，則度等之武不能禦侮明也，是不遵先帝十也；　　今宮女曠積，而黃門復走州郡，條牒民女，有錢則捨，無錢則取",
       "paragraph_ids": [
         "c-sanguozhi-061-lukai:line054"
       ],
@@ -183,7 +443,12 @@
       "book_id": "b-sanguozhi-061",
       "chapter_id": "c-sanguozhi-061-lukai",
       "source_id": "s-sanguozhi-061-lukai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/061-lukai.json",
+      "quote_span": [
+        57,
+        193
+      ]
     },
     {
       "number": 62,
@@ -194,7 +459,6 @@
       "raw_count": 3,
       "duplicate_count": 1,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "年十二能說春秋家貧無書每之人間所見篇牘一覽多能誦記性沈静羙姿容尤好著述靈帝時閹官用權士多退身窮處恱乃託疾隠居時人莫之識從弟彧特稱敬焉初辟鎮東將軍曹操府遷黄門侍郎獻帝頗好文學恱與彧及少府孔融侍講禁中旦夕談論累遷祕書監侍中時政移曹氏天子恭己而已恱志在獻替而謀無所用乃作申鑒五篇其",
       "paragraph_ids": [
         "c-houhanshu-062-xunhan-zhongchen:chen:chen-shi-body",
         "c-houhanshu-062-xunhan-zhongchen:xun-full:xunyue",
@@ -244,7 +508,12 @@
       "book_id": "b-houhanshu-062",
       "chapter_id": "c-houhanshu-062-xunhan-zhongchen",
       "source_id": "s-houhanshu-062-xunhan-zhongchen",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/062.json",
+      "quote_span": [
+        12,
+        149
+      ]
     },
     {
       "number": 64,
@@ -255,7 +524,6 @@
       "raw_count": 9,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "闔門敎授性剛毅有大節常懐濟世志不好辭賦能飲酒一石時皇后父大將軍竇武援立靈帝初秉機政朝議欲加封爵植雖布衣以武素有名譽乃獻書以規之曰植聞嫠有不恤緯之事漆室有倚楹之戚憂深思逺君子之情夫士立爭友義貴切磋書陳謀及庶人詩詠詢于芻蕘植誦先王之書久矣敢愛其瞽言哉今足下之於漢朝猶旦奭之在周室",
       "paragraph_ids": [
         "c-houhanshu-064-luzhi:note032",
         "c-houhanshu-064-luzhi:p001",
@@ -356,348 +624,217 @@
       "book_id": "b-houhanshu-064",
       "chapter_id": "c-houhanshu-064-luzhi",
       "source_id": "s-houhanshu-064-luzhi",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/064-luzhi.json",
+      "quote_span": [
+        72,
+        209
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-houhanshu-008-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-008",
+      "source_id": "s-houhanshu-008-han-family-ws2457393",
+      "chapter_ref": "data/corpus/houhanshu/008-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-009-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-009",
+      "source_id": "s-houhanshu-009-han-family-ws2676946",
+      "chapter_ref": "data/corpus/houhanshu/009-han-family.json"
+    },
+    {
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "source": {
-        "title": "後漢書卷九：孝獻帝紀第九（兩完整年單元）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-19",
-        "extent": "raw13–40開篇及中平六年全年；41–66初平元年全年；67起二年未收。正文、唐注、宋校獨立19容器。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；固定WYG數位見證，未校圖。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": {},
-          "source_layering": "保底本文字；僅去版面頁標／分行符／注括號，正文唐注宋校分層，逐字raw_runs可回查。"
-        },
-        "response_sha256": "e0459bbe8ebcc6a3bf0ac881302a830b7b8b77284da70faf0723686b9c9bbba5",
-        "source_blob_sha": "1d565549277da141b973c906f61aeef06cff7d7e",
-        "raw_path": "sources/houhanshu/009-kr6db36b6-xiandi-fixed.txt"
-      }
+      "chapter_ref": "data/corpus/houhanshu/009.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json"
     },
     {
       "chapter_id": "c-houhanshu-062-xunhan-zhongchen",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-062",
       "source_id": "s-houhanshu-062-xunhan-zhongchen",
-      "source": {
-        "title": "荀韓鍾陳列傳第五十二（數位選錄）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_092.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_092.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-18",
-        "extent": "荀氏家族相關局部選錄；不是全卷轉錄或完整人物覆核。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；保留固定數位見證及轉錄來源歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": {},
-          "excerpts": [
-            {
-              "proposed_paragraph_id": "c-houhanshu-062-xunhan-zhongchen:eight-sons:p001",
-              "source_lines": [
-                14,
-                27
-              ],
-              "raw_quote": "荀淑字季和潁川潁隂人也荀卿十一世孫也(卿名况/趙人也)¶\n(為楚蘭陵令著書二十二篇號/荀卿子避宣帝諱故改曰孫也)少有髙行博學而不好¶\n<pb:KR2a0009_WYG_092-1b>¶\n章句多為俗儒所非而州里稱其知人安帝時徴拜郎¶\n中後再遷當塗長(當塗縣名故/城在今宣州)去職還鄉里當世名賢¶\n李固李膺等皆師宗之及梁太后臨朝有日食地震之¶\n變詔公卿舉賢良方正光禄勲杜喬少府房植舉淑對¶\n䇿譏刺貴倖為大將軍梁冀所忌出補朗陵侯相(續漢/書曰)¶\n(淑對䇿刺梁/氏故出也)莅事明理稱為神君頃之弃官歸閒居養¶\n志產業每增輒以贍宗族知友年六十七建和三年卒¶\n李膺時為尚書自表師喪(禮記曰事師無犯無隠左右/就養無方服勤至死心喪三)¶\n<pb:KR2a0009_WYG_092-2a>¶\n(年/)二縣皆為立祠有子八人儉緄靖燾汪爽肅專並有¶\n名稱時人謂八龍(緄音昆燾音道汪音烏光反說文云/汪深廣也俗本改作注非專本或作)¶\n",
-              "raw_quote_sha256": "32cbd6d66f071e4bd39abb7c5ecb54b874a5d556ab67f26824718decc4186d3d",
-              "body_before_excerpt_selection": "荀淑字季和潁川潁隂人也荀卿十一世孫也少有髙行博學而不好章句多為俗儒所非而州里稱其知人安帝時徴拜郎中後再遷當塗長去職還鄉里當世名賢李固李膺等皆師宗之及梁太后臨朝有日食地震之變詔公卿舉賢良方正光禄勲杜喬少府房植舉淑對䇿譏刺貴倖為大將軍梁冀所忌出補朗陵侯相莅事明理稱為神君頃之弃官歸閒居養志產業每增輒以贍宗族知友年六十七建和三年卒李膺時為尚書自表師喪二縣皆為立祠有子八人儉緄靖燾汪爽肅專並有名稱時人謂八龍",
-              "body_selection": {
-                "start": 0,
-                "end": 199,
-                "begin_anchor": "荀淑字季和潁川潁隂人",
-                "end_anchor": "專並有名稱時人謂八龍"
-              },
-              "commentary": [
-                {
-                  "raw_quote": "(卿名况/趙人也)",
-                  "body_offset": 18,
-                  "raw_start": 18,
-                  "raw_end": 27,
-                  "excerpt_body_offset": 18
-                },
-                {
-                  "raw_quote": "(為楚蘭陵令著書二十二篇號/荀卿子避宣帝諱故改曰孫也)",
-                  "body_offset": 18,
-                  "raw_start": 29,
-                  "raw_end": 56,
-                  "excerpt_body_offset": 18
-                },
-                {
-                  "raw_quote": "(當塗縣名故/城在今宣州)",
-                  "body_offset": 55,
-                  "raw_start": 123,
-                  "raw_end": 136,
-                  "excerpt_body_offset": 55
-                },
-                {
-                  "raw_quote": "(續漢/書曰)",
-                  "body_offset": 125,
-                  "raw_start": 212,
-                  "raw_end": 219,
-                  "excerpt_body_offset": 125
-                },
-                {
-                  "raw_quote": "(淑對䇿刺梁/氏故出也)",
-                  "body_offset": 125,
-                  "raw_start": 221,
-                  "raw_end": 233,
-                  "excerpt_body_offset": 125
-                },
-                {
-                  "raw_quote": "(禮記曰事師無犯無隠左右/就養無方服勤至死心喪三)",
-                  "body_offset": 172,
-                  "raw_start": 284,
-                  "raw_end": 309,
-                  "excerpt_body_offset": 172
-                },
-                {
-                  "raw_quote": "(年/)",
-                  "body_offset": 172,
-                  "raw_start": 337,
-                  "raw_end": 341,
-                  "excerpt_body_offset": 172
-                },
-                {
-                  "raw_quote": "(緄音昆燾音道汪音烏光反說文云/汪深廣也俗本改作注非專本或作)",
-                  "body_offset": 199,
-                  "raw_start": 370,
-                  "raw_end": 401,
-                  "excerpt_body_offset": 199
-                }
-              ],
-              "page_markers": [
-                {
-                  "raw_quote": "<pb:KR2a0009_WYG_092-1b>",
-                  "body_offset": 27,
-                  "raw_offset": 67
-                },
-                {
-                  "raw_quote": "<pb:KR2a0009_WYG_092-2a>",
-                  "body_offset": 172,
-                  "raw_offset": 311
-                }
-              ]
-            },
-            {
-              "proposed_paragraph_id": "c-houhanshu-062-xunhan-zhongchen:yue-intro:p001",
-              "source_lines": [
-                166,
-                170
-              ],
-              "raw_quote": "恱字仲豫儉之子也儉早卒恱年十二能說春秋家貧¶\n無書每之人間所見篇牘一覽多能誦記性沈静羙姿¶\n容尤好著述靈帝時閹官用權士多退身窮處恱乃託¶\n<pb:KR2a0009_WYG_092-10a>¶\n疾隠居時人莫之識從弟彧特稱敬焉初辟鎮東將軍¶\n",
-              "raw_quote_sha256": "d03913956ac729e11ec7392af76ae270a2055a7416ca9b03d6f9a262b649046b",
-              "body_before_excerpt_selection": "恱字仲豫儉之子也儉早卒恱年十二能說春秋家貧無書每之人間所見篇牘一覽多能誦記性沈静羙姿容尤好著述靈帝時閹官用權士多退身窮處恱乃託疾隠居時人莫之識從弟彧特稱敬焉初辟鎮東將軍",
-              "body_selection": {
-                "start": 0,
-                "end": 78,
-                "begin_anchor": "恱字仲豫儉之子也儉早",
-                "end_anchor": "莫之識從弟彧特稱敬焉"
-              },
-              "commentary": [],
-              "page_markers": [
-                {
-                  "raw_quote": "<pb:KR2a0009_WYG_092-10a>",
-                  "body_offset": 63,
-                  "raw_offset": 69
-                }
-              ]
-            },
-            {
-              "proposed_paragraph_id": "c-houhanshu-062-xunhan-zhongchen:shuang-intro:p001",
-              "source_lines": [
-                39,
-                40
-              ],
-              "raw_quote": "爽字慈明一名諝(音息/汝反)幼而好學年十二能通春秋論¶\n語太尉杜喬見而稱之曰可為人師爽遂耽思經書慶¶\n",
-              "raw_quote_sha256": "c34ff57d97f368f452ed948bc4b27c64e7159eda09ffb300b9b8aa965e5c71dc",
-              "body_before_excerpt_selection": "爽字慈明一名諝幼而好學年十二能通春秋論語太尉杜喬見而稱之曰可為人師爽遂耽思經書慶",
-              "body_selection": {
-                "start": 0,
-                "end": 20,
-                "begin_anchor": "爽字慈明一名諝",
-                "end_anchor": "能通春秋論語"
-              },
-              "commentary": [
-                {
-                  "raw_quote": "(音息/汝反)",
-                  "raw_start": 7,
-                  "raw_end": 14,
-                  "body_offset": 7,
-                  "excerpt_body_offset": 7
-                }
-              ],
-              "page_markers": []
-            }
-          ],
-          "extraction_note": "按明列首尾選錄；保留原字，Kanripo正文與括號古注、頁標分離，維基文庫選句沒有模板轉換。未核書影，未完成全卷。"
-        },
-        "source_commit": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "source_blob_sha": "614feff3bc8a94d5dc145f9cbdfcc3b5e43857dc",
-        "response_sha256": "55aac81cecc80987ab95b4bab053720595f4124c8fcb6f3c3ac3ebe7725018c6",
-        "edition": "WYG（文淵閣四庫全書）",
-        "response_extent": {
-          "first_line": 1,
-          "last_line": 421,
-          "partial_file": false
-        },
-        "numbering_note": "通行卷六十二、列傳第五十二；此固定WYG數位見證題卷九十二，檔名KR2a0009_092.txt，兩者分存，不改原檔。"
-      }
+      "chapter_ref": "data/corpus/houhanshu/062.json"
     },
     {
       "chapter_id": "c-houhanshu-064-luzhi",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-064",
       "source_id": "s-houhanshu-064-luzhi",
-      "source": {
-        "title": "後漢書 吳延史盧趙列傳第五十四·盧植完整傳及論（數位選錄）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_094.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_094.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-22",
-        "extent": "固定raw235–358盧植完整傳/論及全部夾注；另470/471兩條清考證獨立層；非整卷其他傳主已匯。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及Kanripo固定數位轉錄；保留來源歸屬，未收入圖像。",
-        "license_url": "https://www.kanripo.org/",
-        "edition": "Kanripo BASEEDITION WYG題記（未核書影或對應實物年代）",
-        "raw_file": "sources/witnesses/KR2a0009_094-6db36b6-luzhi.txt",
-        "raw_sha256": "108a4486404e0ce38cc8be6fb84b24b360f0a0892e3dad1a42d9ddd994069b86",
-        "physical_file_juan": 94,
-        "logical_biographical_juan": 64,
-        "number_qualification": "本合編物理卷九十四；本紀列傳系統卷六十四、列傳第五十四，不造九十四為本傳邏輯卷號。",
-        "author_heading_raw": "　　宋　　宣　　城　　太　　守范　煜撰¶",
-        "author_heading_qualification": "固定數位見證原署范　煜撰，原字不靜改；作品登記既有作者范曄不因本題字異重寫。",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅排除換行/縮排/¶、注內換行/及pb頁標；全部可見字逐碼點覆蓋。括號內注獨立段；○劉攽明署部分分層；無補字校改。"
-        }
-      }
+      "chapter_ref": "data/corpus/houhanshu/064-luzhi.json"
     },
     {
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-022",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "source": {
-        "title": "三國志魏書卷二十二陳羣本傳及陳泰附傳",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "response_sha256": "3bac47f1f63c9556bc3b4087fda3cfb04f3470a267595521d236e22e58b00a3b",
-        "edition": "WYG數位轉錄，未核影像",
-        "accessed_on": "2026-10-19",
-        "extent": "固定原行60–276陳羣本傳及陳泰附傳含十四古注層；277陳矯另傳排除。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文，保留Kanripo數位轉錄歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "正文兩完整傳主分段，古注十四層另段；去¶、頁碼、古注逐行括號包裝，原字不校改。完整raw與逐字runs另存。"
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-quancong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-quancong",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第32至42行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-quancong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-quancong.json"
     },
     {
       "chapter_id": "c-sanguozhi-061-lukai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-061",
       "source_id": "s-sanguozhi-061-lukai",
-      "source": {
-        "title": "三國志卷六十一·吳書十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "revision_id": 2085162,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第21至63行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi061-pan-lu/sanguozhi061-ws2085162.wikitext",
-        "raw_file_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "wikitext_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi061-lukai/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/061-lukai.json"
     },
     {
       "chapter_id": "c-songshu-047-liujingxuan",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-liujingxuan-ws2190557",
-      "source": {
-        "title": "劉敬宣",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉敬宣",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-liujingxuan.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-han-family-ling-chang-father-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "mxx_p4p_ifl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父萇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0025",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 24,
+            "end": 26,
+            "surface": "父萇"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-lingmom-mother-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "sx9_ove_r02",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母董夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0040",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 39,
+            "end": 43,
+            "surface": "母董夫人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-shu-grandfather-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "eb5_d6h_73z",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖淑"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 21,
+            "end": 23,
+            "surface": "祖淑"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-kai-great_grandfather-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "1r8_tpd_0r6",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖河閒孝王開"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 13,
+            "end": 20,
+            "surface": "曾祖河閒孝王開"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-hhs009-f49-003",
       "subject_person_id": "e49_8a5_738",
@@ -711,9 +848,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:accession-zhongping06",
-          "quote": "孝獻皇帝諱協靈帝中子也母王羙人為何皇后所害中平六年四月少帝即位封帝爲渤海王徙封陳留王九月甲戌即皇帝位年九嵗遷皇太后於永安宮大赦天下改昭寜為永漢丙子董卓殺皇太后何氏初令侍中給事黄門侍郎員各六人賜公卿以下至黄門侍郎家一人為郎以補宦官所領諸署侍於殿上乙酉以太尉劉虞為大司馬董卓自為太尉加鈇鉞虎賁丙戍太中大夫楊彪為司空甲午豫州牧黄琬為司徒遣使弔祠故太傅陳蕃大將軍竇武等冬十月乙巳葬靈思皇后白波賊宼河東董卓遣其將牛輔擊之十一月癸酉董卓為相國十二月戊戍司徒黄琬為太尉司空楊彪為司徒光禄勳荀爽為司空省扶風都尉置漢安都護詔除光熹昭寜永漢三號還復中平六年",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0000",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0006"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0006",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -724,14 +861,131 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-han-family-xian-ling-father-009",
+      "subject_person_id": "e49_8a5_738",
+      "object_person_id": "0wg_vtn_yqb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靈帝中子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-009",
+          "source_id": "s-houhanshu-009-han-family-ws2676946",
+          "chapter_id": "c-houhanshu-009-han-family",
+          "paragraph_id": "c-houhanshu-009-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-009-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-009-han-family:line010-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-009-han-family:line010-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "靈帝中子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
-    "0wg_vtn_yqb": "漢靈帝",
-    "e49_8a5_738": "漢獻帝"
+    "0wg_vtn_yqb": "劉宏",
+    "1r8_tpd_0r6": "劉開（河閒孝王）",
+    "e49_8a5_738": "劉協",
+    "eb5_d6h_73z": "劉淑（解瀆亭侯）",
+    "mxx_p4p_ifl": "劉萇（解瀆亭侯）",
+    "sx9_ove_r02": "董氏（孝仁皇后）"
   },
-  "dates": [],
-  "name_components": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 168,
+      "year": 168,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "建寧元年",
+      "status": "editorial_provisional",
+      "original_quote": "建寧元年春正月壬午，城門校尉竇武爲大將軍。己亥，帝到夏門亭，使竇武持節，以王青蓋車迎入殿中。庚子，即皇帝位，年十二。",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line011-c000",
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+            "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（建寧）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "建寧",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "東漢",
+            "era_name": "建寧",
+            "first_year": "168",
+            "last_year": "172"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "建寧",
+        "source_number": "元",
+        "start_ce_year": 168,
+        "end_ce_year": 172,
+        "regnal_year": 1
+      },
+      "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-han-family-ling-00",
+      "person_id": "0wg_vtn_yqb",
+      "endpoint": "start",
+      "title": "皇帝"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-han-names-0wg-vtn-yqb",
+      "person_id": "0wg_vtn_yqb",
+      "title": "孝靈皇帝",
+      "surname": "劉",
+      "ming": "宏",
+      "chapter_id": "c-houhanshu-008-han-family",
+      "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+      "person_mention_ids": [
+        "c-houhanshu-008-han-family:line009-c000:m0000"
+      ],
+      "note": "姓名與稱號分錄；劉姓據已錄父系及高祖紀姓氏。其他姓氏取自本條原文。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-008",
+      "source_id": "s-houhanshu-008-han-family-ws2457393",
+      "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+    }
+  ],
   "person_references": [
     {
       "id": "c-songshu-047-liujingxuan:p002:r0201",
@@ -741,18 +995,147 @@
       "surface": "靈",
       "person_id": "0wg_vtn_yqb",
       "referent_role": "third_person",
-      "quote": "隆安二年，王恭起兵於京口，以誅司馬尚之兄弟為名。牢之時為恭前軍司馬、輔國將軍、晉陵太守，置佐領兵。而恭以豪戚自居，甚相陵忽，牢之心不能平。及恭此舉，使牢之為前鋒。太傅會稽王道子與牢之書，備言禍福，使以兵反恭。牢之呼敬宣謂曰：「王恭昔蒙先帝殊恩，今居伯舅之重，義心未彰，唯兵是縱。吾不能審恭事捷之日，必能奉戴天子，緝穆宰相與不。今欲奉國威靈，以明逆順，汝以為何如？」敬宣曰：「朝廷雖無成、康之隆，未有桓、靈之亂，而恭怙亂阻兵，志陵京邑。大人與恭親無骨肉，分非君臣，雖共事少時，意好不協。今日討之，於情何有。」牢之至竹里，斬恭大將顏延，遣敬宣率高雅之等還京襲恭，恭方出城耀軍，馳騎橫擊之，一時散潰。元顯進號後將軍，以敬宣為諮議參軍，加寧朔將軍。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-songshu-047-liujingxuan",
       "book_id": "b-songshu-047",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-047-liujingxuan-ws2190557"
+      "source_id": "s-songshu-047-liujingxuan-ws2190557",
+      "quote_passage_ref": "data/corpus/songshu/047-liujingxuan.json"
     }
   ],
   "person_ids": [
     "0wg_vtn_yqb"
   ],
   "preferred_relations": [
+    {
+      "id": "a-han-family-ling-chang-father-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "mxx_p4p_ifl",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父萇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0025",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 24,
+            "end": 26,
+            "surface": "父萇"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-lingmom-mother-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "sx9_ove_r02",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母董夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0040",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 39,
+            "end": 43,
+            "surface": "母董夫人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-shu-grandfather-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "eb5_d6h_73z",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖淑"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 21,
+            "end": 23,
+            "surface": "祖淑"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ling-kai-great_grandfather-008",
+      "subject_person_id": "0wg_vtn_yqb",
+      "object_person_id": "1r8_tpd_0r6",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖河閒孝王開"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-008",
+          "source_id": "s-houhanshu-008-han-family-ws2457393",
+          "chapter_id": "c-houhanshu-008-han-family",
+          "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+          "subject_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-008-han-family:line009-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-008-han-family:line009-c000",
+            "start": 13,
+            "end": 20,
+            "surface": "曾祖河閒孝王開"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-hhs009-f49-003",
       "subject_person_id": "e49_8a5_738",
@@ -766,9 +1149,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:accession-zhongping06",
-          "quote": "孝獻皇帝諱協靈帝中子也母王羙人為何皇后所害中平六年四月少帝即位封帝爲渤海王徙封陳留王九月甲戌即皇帝位年九嵗遷皇太后於永安宮大赦天下改昭寜為永漢丙子董卓殺皇太后何氏初令侍中給事黄門侍郎員各六人賜公卿以下至黄門侍郎家一人為郎以補宦官所領諸署侍於殿上乙酉以太尉劉虞為大司馬董卓自為太尉加鈇鉞虎賁丙戍太中大夫楊彪為司空甲午豫州牧黄琬為司徒遣使弔祠故太傅陳蕃大將軍竇武等冬十月乙巳葬靈思皇后白波賊宼河東董卓遣其將牛輔擊之十一月癸酉董卓為相國十二月戊戍司徒黄琬為太尉司空楊彪為司徒光禄勳荀爽為司空省扶風都尉置漢安都護詔除光熹昭寜永漢三號還復中平六年",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0000",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0006"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06:m0006",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -779,8 +1162,55 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-han-family-xian-ling-father-009",
+      "subject_person_id": "e49_8a5_738",
+      "object_person_id": "0wg_vtn_yqb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靈帝中子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-009",
+          "source_id": "s-houhanshu-009-han-family-ws2676946",
+          "chapter_id": "c-houhanshu-009-han-family",
+          "paragraph_id": "c-houhanshu-009-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-009-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-009-han-family:line010-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-009-han-family:line010-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "靈帝中子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAADBAA",
+    "representative_source_person_id": "0wg_vtn_yqb",
+    "source_person_ids": [
+      "0wg_vtn_yqb"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAADBA",
+    "source_assertion_id": "a-han-family-ling-chang-father-008",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
   "age_assertions": [],
   "life_events": [
     {
@@ -797,8 +1227,8 @@
           "source_id": "s-houhanshu-064-luzhi",
           "chapter_id": "c-houhanshu-064-luzhi",
           "paragraph_id": "c-houhanshu-064-luzhi:p006",
-          "quote": "帝崩大將軍何進謀誅中官乃召并州牧董卓以懼太后植知卓凶悍難制必生後患固止之進不從及卓至果陵虐朝廷乃大會百官於朝堂議欲廢立羣僚無敢言植獨抗議不同卓怒罷會將誅植語在卓傳植素善蔡邕邕前徙朔方植獨上書請之邕時見親於卓故往請植事又議郎彭伯諫卓曰盧尚書海内大儒人之望也今先害天下震怖卓乃止但免植官而已植以老病求歸懼不免禍乃詭道從轘轅出卓果使人追之到懐不及遂隱於上谷不交人事冀州牧袁紹請為軍師",
-          "person_mention_id": "c-houhanshu-064-luzhi:p006:m0000"
+          "person_mention_id": "c-houhanshu-064-luzhi:p006:m0000",
+          "quote_passage_ref": "data/corpus/houhanshu/064-luzhi.json"
         }
       ],
       "interpretation_note": "本傳帝崩為前文靈帝；本句未紀年，不從其他來源偷偷填189。",

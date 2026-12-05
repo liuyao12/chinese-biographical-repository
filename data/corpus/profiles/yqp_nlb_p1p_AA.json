@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "yqp_nlb_p1p_AA",
   "canonical_person_id": "yqp_nlb_p1p_AA",
-  "label": "孝惠（本卷稱呼）",
+  "label": "劉盈",
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
@@ -3016,12 +3016,47 @@
     }
   ],
   "related_people": {
-    "i30_mjq_6q8_A": "呂后",
-    "yqp_nlb_p1p_A": "高祖",
-    "yqp_nlb_p1p_AA": "孝惠（本卷稱呼）"
+    "i30_mjq_6q8_A": "呂雉",
+    "yqp_nlb_p1p_A": "劉邦",
+    "yqp_nlb_p1p_AA": "劉盈"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-yqp-nlb-p1p-AA",
+      "person_id": "yqp_nlb_p1p_AA",
+      "title": "孝惠皇帝",
+      "surname": "劉",
+      "ming": "盈",
+      "chapter_id": "c-hanshu-003-han-transition",
+      "paragraph_id": "c-hanshu-003-han-transition:line009-c000",
+      "person_mention_ids": [
+        "c-hanshu-003-han-transition:line009-c000:m0007"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷002顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688055",
+          "source_revision": 2688055,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱盈之字曰滿。",
+          "raw_line_sha256": "93b2a2cb5fb4e1f3c4f5db437e66f830061a7f6e37c4ecdd0ed1b8cd100c88c4",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-003",
+      "source_id": "s-hanshu-003-han-transition-ws2644501",
+      "quote_passage_ref": "data/corpus/hanshu/003-han-transition.json"
+    }
+  ],
   "person_ids": [
     "yqp_nlb_p1p_AA"
   ],

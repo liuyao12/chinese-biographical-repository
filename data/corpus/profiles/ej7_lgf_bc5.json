@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "ej7_lgf_bc5",
   "canonical_person_id": "ej7_lgf_bc5",
-  "label": "漢平帝",
+  "label": "劉衎",
   "identity_note": "固定HHS062完整來源具名身份；不據同字合併或補生父。",
   "review": "ai_provisional",
   "names": [
@@ -389,7 +389,7 @@
     }
   ],
   "related_people": {
-    "ej7_lgf_bc5": "漢平帝",
+    "ej7_lgf_bc5": "劉衎",
     "l8j_ehp_gvp": "衛姬（漢平帝母）",
     "u1f_1tu_l11": "劉興（中山孝王）"
   },
@@ -484,6 +484,56 @@
     }
   ],
   "name_components": [
+    {
+      "id": "nc-han-names-ej7-lgf-bc5",
+      "person_id": "ej7_lgf_bc5",
+      "title": "平帝",
+      "surname": "劉",
+      "ming": "衎",
+      "chapter_id": "c-hanshu-012-han-family",
+      "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+      "person_mention_ids": [
+        "c-hanshu-012-han-family:line005-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷012顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688072",
+          "source_revision": 2688072,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱衎之，字曰樂。",
+          "raw_line_sha256": "ef91391239923b0c8979d3ff28560ed18764b2542e4896938b0d36379bc1134b",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        },
+        {
+          "title": "《漢書》卷十二顏師古注引孟康",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688072",
+          "source_revision": 2688072,
+          "source_position": {
+            "first_line": 37,
+            "last_line": 37
+          },
+          "quote": "平帝本名箕子，更名曰衎。",
+          "raw_line_sha256": "692e8405fae8ce924ba355a47dacb8c72260cf8de0825c14af6e17c60c12639b",
+          "scope": "received_commentary_former_personal_name",
+          "image_verified": false
+        }
+      ],
+      "additional_names": [
+        "初名箕子"
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+    },
     {
       "person_id": "ej7_lgf_bc5",
       "title": "平帝",

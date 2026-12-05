@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "t35_vpv_t7g",
   "canonical_person_id": "t35_vpv_t7g",
-  "label": "漢殤帝",
+  "label": "劉隆",
   "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
   "review": "ai_provisional",
   "names": [
@@ -207,8 +207,8 @@
     }
   ],
   "related_people": {
-    "3e7_rht_k5z": "漢和帝",
-    "t35_vpv_t7g": "漢殤帝"
+    "3e7_rht_k5z": "劉肇",
+    "t35_vpv_t7g": "劉隆"
   },
   "dates": [
     {
@@ -266,7 +266,27 @@
       "title": "皇帝"
     }
   ],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-t35-vpv-t7g",
+      "person_id": "t35_vpv_t7g",
+      "title": "孝殤皇帝",
+      "surname": "劉",
+      "ming": "隆",
+      "chapter_id": "c-houhanshu-004-han-family",
+      "paragraph_id": "c-houhanshu-004-han-family:line393-c000",
+      "person_mention_ids": [
+        "c-houhanshu-004-han-family:line393-c000:m0000"
+      ],
+      "note": "姓名與稱號分錄；劉姓據已錄父系及高祖紀姓氏。其他姓氏取自本條原文。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-004",
+      "source_id": "s-houhanshu-004-han-family-ws2457366",
+      "quote_passage_ref": "data/corpus/houhanshu/004-han-family.json"
+    }
+  ],
   "person_ids": [
     "t35_vpv_t7g"
   ],

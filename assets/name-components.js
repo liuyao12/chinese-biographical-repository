@@ -37,9 +37,9 @@ export function summarizeNameComponents(value, preferredReadings = []) {
   const additional = records.flatMap(x => Array.isArray(x.additional_names) ? x.additional_names : []).map(text).filter(Boolean);
   // Only an explicitly typed courtesy name justifies this exact display deduplication.
   names.additional_names = [...new Set(additional.filter(x => (!names.zi || x !== '字' + names.zi) && (!names.xiaozhi || x !== '小字' + names.xiaozhi) && (!names.xiaoming || x !== '小名' + names.xiaoming)))];
-  // Preserve the established single-source title display; never promote multi-source
-  // titles (possibly from different periods) into a generic name/title consensus.
-  if (records.length === 1 && text(records[0].title)) names.title = text(records[0].title);
+  // Display a title only when every name record gives the same wording.
+  const title = text(records[0].title);
+  if (title && records.every(record => text(record.title) === title)) names.title = title;
   const canHead = !coreConflict && (records.length === 1 || Boolean(names.ming || names.full_name || names.clan_style?.value));
   return {names, records, conflicts, coreConflict, canHead};
 }

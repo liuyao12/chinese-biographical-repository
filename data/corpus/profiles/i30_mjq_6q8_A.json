@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "i30_mjq_6q8_A",
   "canonical_person_id": "i30_mjq_6q8_A",
-  "label": "呂后",
+  "label": "呂雉",
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
@@ -4362,11 +4362,11 @@
     "acg_se3_w5x": "周呂侯（呂后兄）",
     "c90_m9w_lqu": "呂釋之",
     "i30_mjq_6q8": "呂公",
-    "i30_mjq_6q8_A": "呂后",
+    "i30_mjq_6q8_A": "呂雉",
     "j0g_kpf_v3u": "呂后長女（外戚世家候選）",
     "nix_7ug_wxv": "呂嬃",
-    "yqp_nlb_p1p_A": "高祖",
-    "yqp_nlb_p1p_AA": "孝惠（本卷稱呼）",
+    "yqp_nlb_p1p_A": "劉邦",
+    "yqp_nlb_p1p_AA": "劉盈",
     "yqp_nlb_p1p_AI": "魯元（本卷稱呼）"
   },
   "dates": [
@@ -4683,7 +4683,42 @@
       "human_reviewed": false
     }
   ],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-i30-mjq-6q8-A",
+      "person_id": "i30_mjq_6q8_A",
+      "title": "高皇后",
+      "surname": "呂",
+      "ming": "雉",
+      "chapter_id": "c-hanshu-003-han-transition",
+      "paragraph_id": "c-hanshu-003-han-transition:line009-c000",
+      "person_mention_ids": [
+        "c-hanshu-003-han-transition:line009-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷003顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688056",
+          "source_revision": 2688056,
+          "source_position": {
+            "first_line": 3,
+            "last_line": 3
+          },
+          "quote": "諱雉之字曰野雞。",
+          "raw_line_sha256": "67be72bf70859413721477124d556f018831cc6d80491d33ae2b9d15fa30eb0e",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-003",
+      "source_id": "s-hanshu-003-han-transition-ws2644501",
+      "quote_passage_ref": "data/corpus/hanshu/003-han-transition.json"
+    }
+  ],
   "person_ids": [
     "i30_mjq_6q8_A"
   ],

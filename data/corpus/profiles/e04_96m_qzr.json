@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "e04_96m_qzr",
   "canonical_person_id": "e04_96m_qzr",
-  "label": "漢成帝",
+  "label": "劉驁",
   "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
   "review": "ai_provisional",
   "names": [
@@ -407,9 +407,9 @@
     }
   ],
   "related_people": {
-    "72m_dhb_tf7": "漢元帝（張丞相列傳候選）",
+    "72m_dhb_tf7": "劉奭",
     "csm_xeo_ljm": "趙氏（孝成皇后、號飛燕）",
-    "e04_96m_qzr": "漢成帝",
+    "e04_96m_qzr": "劉驁",
     "vfj_c8j_8g1": "王政君（孝元皇后）",
     "wmo_w1n_c88": "許氏（孝成許皇后）"
   },
@@ -464,7 +464,43 @@
       "title": "皇帝"
     }
   ],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-names-e04-96m-qzr",
+      "person_id": "e04_96m_qzr",
+      "title": "孝成皇帝",
+      "surname": "劉",
+      "ming": "驁",
+      "chapter_id": "c-hanshu-010-han-family",
+      "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+      "person_mention_ids": [
+        "c-hanshu-010-han-family:line011-c000:m0000"
+      ],
+      "note": "同人依本紀世系及稱號核實。名據所附顏師古注引荀悅；劉姓依高祖本紀及漢室世系。避諱代字不當表字。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《漢書》卷010顏師古注引荀悅",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2688068",
+          "source_revision": 2688068,
+          "source_position": {
+            "first_line": 5,
+            "last_line": 5
+          },
+          "quote": "諱驁，字太孫。",
+          "raw_line_sha256": "c85b9a6cef40b498b5f8a26310654a98876fe5be80bfa2d084ac67819926a803",
+          "scope": "received_commentary_explicit_personal_name",
+          "image_verified": false
+        }
+      ],
+      "zi": "太孫",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-010",
+      "source_id": "s-hanshu-010-han-family-ws2154540",
+      "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+    }
+  ],
   "person_ids": [
     "e04_96m_qzr"
   ],
