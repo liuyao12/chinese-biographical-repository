@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "moh_tw2_94e",
+  "canonical_person_id": "moh_tw2_94e",
+  "label": "丁姬（漢哀帝母）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "丁姬"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "哀帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-011-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-011-han-family:line005-c000:m0019": "c-hanshu-011-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+          "mention_ids": [
+            "c-hanshu-011-han-family:line005-c000:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "chapter_id": "c-hanshu-011-han-family",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-011-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-ai-ding-mother-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "moh_tw2_94e",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰丁姬"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "母曰丁姬"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "egh_ucq_g73": "漢哀帝",
+    "moh_tw2_94e": "丁姬（漢哀帝母）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "moh_tw2_94e"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-ai-ding-mother-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "moh_tw2_94e",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰丁姬"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "母曰丁姬"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

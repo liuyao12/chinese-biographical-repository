@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "id": "5ek_c23_py3",
+  "canonical_person_id": "5ek_c23_py3",
+  "label": "許平君（孝宣許皇后）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "共哀許皇后",
+    "孝宣許皇后"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 9,
+      "category": "",
+      "title": "元帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-009-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-009-han-family:line005-c000:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-009-han-family:line005-c000:m0013": "c-hanshu-009-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+          "mention_ids": [
+            "c-hanshu-009-han-family:line005-c000:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-009",
+      "chapter_id": "c-hanshu-009-han-family",
+      "source_id": "s-hanshu-009-han-family-ws2315084",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/009-han-family.json",
+      "quote_span": [
+        0,
+        27
+      ]
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳上（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097a-han-family:line129-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-097a-han-family:line129-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097a-han-family:line129-c000:m0000": "c-hanshu-097a-han-family:line129-c000"
+      },
+      "mention_id": "c-hanshu-097a-han-family:line129-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097a-han-family:line129-c000:m0000",
+          "mention_ids": [
+            "c-hanshu-097a-han-family:line129-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097a",
+      "chapter_id": "c-hanshu-097a-han-family",
+      "source_id": "s-hanshu-097a-han-family-ws2610736",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097a-han-family.json",
+      "quote_span": [
+        0,
+        27
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-009-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-009",
+      "source_id": "s-hanshu-009-han-family-ws2315084",
+      "chapter_ref": "data/corpus/hanshu/009-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-097a-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097a",
+      "source_id": "s-hanshu-097a-han-family-ws2610736",
+      "chapter_ref": "data/corpus/hanshu/097a-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-yuan-xu-mother-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "5ek_c23_py3",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰共哀許皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 11,
+            "end": 18,
+            "surface": "母曰共哀許皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xu-xuguang-father-097a",
+      "subject_person_id": "5ek_c23_py3",
+      "object_person_id": "1z7_pgc_8hv",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父廣漢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097a",
+          "source_id": "s-hanshu-097a-han-family-ws2610736",
+          "chapter_id": "c-hanshu-097a-han-family",
+          "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+          "subject_person_mention_id": "c-hanshu-097a-han-family:line129-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097a-han-family:line129-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+            "start": 11,
+            "end": 14,
+            "surface": "父廣漢"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "1z7_pgc_8hv": "許廣漢（平恩侯）",
+    "5ek_c23_py3": "許平君（孝宣許皇后）",
+    "72m_dhb_tf7": "漢元帝（張丞相列傳候選）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "5ek_c23_py3"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-yuan-xu-mother-009",
+      "subject_person_id": "72m_dhb_tf7",
+      "object_person_id": "5ek_c23_py3",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰共哀許皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-009-han-family:line005-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-009-han-family:line005-c000",
+            "start": 11,
+            "end": 18,
+            "surface": "母曰共哀許皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/009-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xu-xuguang-father-097a",
+      "subject_person_id": "5ek_c23_py3",
+      "object_person_id": "1z7_pgc_8hv",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父廣漢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097a",
+          "source_id": "s-hanshu-097a-han-family-ws2610736",
+          "chapter_id": "c-hanshu-097a-han-family",
+          "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+          "subject_person_mention_id": "c-hanshu-097a-han-family:line129-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097a-han-family:line129-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097a-han-family:line129-c000",
+            "start": 11,
+            "end": 14,
+            "surface": "父廣漢"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "［建］延",
-    "頃王"
+    "頃王",
+    "頃王延"
   ],
   "titles": [
     {
@@ -22,7 +23,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p034",
-          "quote": "共王八年，徙王淮南。四年，復還王城陽。凡三十三年卒，子［建］延立，是為頃王。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "attestations": [
@@ -62,8 +63,8 @@
             "chapter_id": "c-shiji-052-qidaohui",
             "source_id": "s-shiji-052-qidaohui",
             "paragraph_id": "c-shiji-052-qidaohui:p035",
-            "quote": "頃王二十八年卒，子義立，是為敬王。敬王九年卒，子武立，是為惠王。惠王十一年卒，子順立，是為荒王。荒王四十六年卒，子恢立，是為戴王。戴王八年卒，子景立，至建始三年，十五歲，卒。",
-            "person_mention_id": "c-shiji-052-qidaohui:m035-0000"
+            "person_mention_id": "c-shiji-052-qidaohui:m035-0000",
+            "quote_passage_ref": "data/corpus/shiji/052.json"
           }
         ]
       },
@@ -73,6 +74,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 38,
+      "category": "",
+      "title": "高五王傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-038-han-transition:line057-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-038-han-transition:line057-c000:m0062"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-038-han-transition:line057-c000:m0062": "c-hanshu-038-han-transition:line057-c000"
+      },
+      "mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+          "mention_ids": [
+            "c-hanshu-038-han-transition:line057-c000:m0062"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-038",
+      "chapter_id": "c-hanshu-038-han-transition",
+      "source_id": "s-hanshu-038-han-transition-ws2605399",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/038-han-transition.json",
+      "quote_span": [
+        27,
+        106
+      ]
+    },
+    {
       "number": 52,
       "category": "shijia",
       "title": "齊悼惠王世家第二十二",
@@ -81,7 +121,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "共王八年，徙王淮南。四年，復還王城陽。凡三十三年卒，子［建］延立，是為頃王。",
       "paragraph_ids": [
         "c-shiji-052-qidaohui:p034",
         "c-shiji-052-qidaohui:p035"
@@ -124,37 +163,98 @@
       "book_id": "b-shiji-052",
       "chapter_id": "c-shiji-052-qidaohui",
       "source_id": "s-shiji-052-qidaohui",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/052.json",
+      "quote_span": [
+        0,
+        38
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-hanshu-038-han-transition",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-038",
+      "source_id": "s-hanshu-038-han-transition-ws2605399",
+      "chapter_ref": "data/corpus/hanshu/038-han-transition.json"
+    },
+    {
       "chapter_id": "c-shiji-052-qidaohui",
       "work_id": "w-shiji",
       "book_id": "b-shiji-052",
       "source_id": "s-shiji-052-qidaohui",
-      "source": {
-        "title": "史記／卷052",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷052",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113",
-        "revision_id": 5977113,
-        "accessed_on": "2026-10-09",
-        "extent": "44段篇文及1段索隱述贊，數位分節欄題不作古文段落。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "取得時HTML與固定修訂一致，只去外緣空白；保留衛衛王、高后立諸呂諸呂、（西）［迺］、［建］延、硃虛等原字與校勘字樣，不擅刪重字或選讀法。",
-          "note": "全45段已讀並作明示人物首輪；未核底本、影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/052.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-han-transitions-cheng_yan-cheng_xi-father-038",
+      "subject_person_id": "yqp_nlb_p1p_ABFAA",
+      "object_person_id": "yqp_nlb_p1p_ABFA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子頃王延嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-038",
+          "source_id": "s-hanshu-038-han-transition-ws2605399",
+          "chapter_id": "c-hanshu-038-han-transition",
+          "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+          "subject_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+          "object_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+            "start": 61,
+            "end": 66,
+            "surface": "子頃王延嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/038-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同傳連列各王後代，按各「子某嗣」所指的前一位持有者。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-cheng_yi-cheng_yan-father-038",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAA",
+      "object_person_id": "yqp_nlb_p1p_ABFAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子敬王義嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-038",
+          "source_id": "s-hanshu-038-han-transition-ws2605399",
+          "chapter_id": "c-hanshu-038-han-transition",
+          "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+          "subject_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0074",
+          "object_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+            "start": 73,
+            "end": 78,
+            "surface": "子敬王義嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/038-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同傳連列各王後代，按各「子某嗣」所指的前一位持有者。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji052-019",
       "subject_person_id": "yqp_nlb_p1p_ABFAA",
@@ -166,7 +266,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p034",
-          "quote": "共王八年，徙王淮南。四年，復還王城陽。凡三十三年卒，子［建］延立，是為頃王。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -187,7 +287,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p035",
-          "quote": "頃王二十八年卒，子義立，是為敬王。敬王九年卒，子武立，是為惠王。惠王十一年卒，子順立，是為荒王。荒王四十六年卒，子恢立，是為戴王。戴王八年卒，子景立，至建始三年，十五歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -210,6 +310,72 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-han-transitions-cheng_yan-cheng_xi-father-038",
+      "subject_person_id": "yqp_nlb_p1p_ABFAA",
+      "object_person_id": "yqp_nlb_p1p_ABFA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子頃王延嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-038",
+          "source_id": "s-hanshu-038-han-transition-ws2605399",
+          "chapter_id": "c-hanshu-038-han-transition",
+          "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+          "subject_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+          "object_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+            "start": 61,
+            "end": 66,
+            "surface": "子頃王延嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/038-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同傳連列各王後代，按各「子某嗣」所指的前一位持有者。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-cheng_yi-cheng_yan-father-038",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAA",
+      "object_person_id": "yqp_nlb_p1p_ABFAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子敬王義嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-038",
+          "source_id": "s-hanshu-038-han-transition-ws2605399",
+          "chapter_id": "c-hanshu-038-han-transition",
+          "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+          "subject_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0074",
+          "object_person_mention_id": "c-hanshu-038-han-transition:line057-c000:m0062",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-038-han-transition:line057-c000",
+            "start": 73,
+            "end": 78,
+            "surface": "子敬王義嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/038-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同傳連列各王後代，按各「子某嗣」所指的前一位持有者。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-shiji052-019",
       "subject_person_id": "yqp_nlb_p1p_ABFAA",
       "predicate": "father",
@@ -220,7 +386,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p034",
-          "quote": "共王八年，徙王淮南。四年，復還王城陽。凡三十三年卒，子［建］延立，是為頃王。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -241,7 +407,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p035",
-          "quote": "頃王二十八年卒，子義立，是為敬王。敬王九年卒，子武立，是為惠王。惠王十一年卒，子順立，是為荒王。荒王四十六年卒，子恢立，是為戴王。戴王八年卒，子景立，至建始三年，十五歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -279,8 +445,8 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p035",
-          "quote": "頃王二十八年卒，子義立，是為敬王。敬王九年卒，子武立，是為惠王。惠王十一年卒，子順立，是為荒王。荒王四十六年卒，子恢立，是為戴王。戴王八年卒，子景立，至建始三年，十五歲，卒。",
-          "person_mention_id": "c-shiji-052-qidaohui:m035-0000"
+          "person_mention_id": "c-shiji-052-qidaohui:m035-0000",
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "source_term": "頃王二十八年卒",

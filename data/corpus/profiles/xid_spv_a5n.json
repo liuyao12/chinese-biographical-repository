@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "id": "xid_spv_a5n",
+  "canonical_person_id": "xid_spv_a5n",
+  "label": "漢質帝",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "孝質皇帝",
+    "質帝"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "孝順孝沖孝質帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-006-han-family:line431-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-006-han-family:line431-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-006-han-family:line431-c000:m0000": "c-houhanshu-006-han-family:line431-c000"
+      },
+      "mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "mention_ids": [
+            "c-houhanshu-006-han-family:line431-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "chapter_id": "c-houhanshu-006-han-family",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json",
+      "quote_span": [
+        0,
+        41
+      ]
+    },
+    {
+      "number": 55,
+      "category": "",
+      "title": "章帝八王列傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-055-han-family:line010-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-055-han-family:line010-c000:m0095"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-055-han-family:line010-c000:m0095": "c-houhanshu-055-han-family:line010-c000"
+      },
+      "mention_id": "c-houhanshu-055-han-family:line010-c000:m0095",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-055-han-family:line010-c000:m0095",
+          "mention_ids": [
+            "c-houhanshu-055-han-family:line010-c000:m0095"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-055",
+      "chapter_id": "c-houhanshu-055-han-family",
+      "source_id": "s-houhanshu-055-han-family-ws1753313",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/055-han-family.json",
+      "quote_span": [
+        60,
+        101
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-006-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-055-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-055",
+      "source_id": "s-houhanshu-055-han-family-ws1753313",
+      "chapter_ref": "data/corpus/houhanshu/055-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-zhi-hong-father-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ywm_sfm_12l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父勃海孝王鴻",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 29,
+            "end": 35,
+            "surface": "父勃海孝王鴻"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-zhimom-mother-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "eo3_9xz_cte",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陳夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0037",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 36,
+            "end": 40,
+            "surface": "母陳夫人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-chongwang-grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "uup_jhq_7ji",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖父樂安夷王寵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 21,
+            "end": 28,
+            "surface": "祖父樂安夷王寵"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-kang-great_grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖父千乘貞王伉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 12,
+            "end": 20,
+            "surface": "曾祖父千乘貞王伉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-hong-father-055",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ywm_sfm_12l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "鴻生質帝",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0095",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0082",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 93,
+            "end": 97,
+            "surface": "鴻生質帝"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "eo3_9xz_cte": "陳夫人（漢質帝母）",
+    "ls7_1we_s4e": "劉伉（千乘貞王）",
+    "uup_jhq_7ji": "劉寵（樂安夷王）",
+    "xid_spv_a5n": "漢質帝",
+    "ywm_sfm_12l": "劉鴻（勃海孝王）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "xid_spv_a5n"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-zhi-hong-father-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ywm_sfm_12l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父勃海孝王鴻",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 29,
+            "end": 35,
+            "surface": "父勃海孝王鴻"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-zhimom-mother-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "eo3_9xz_cte",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陳夫人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0037",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 36,
+            "end": 40,
+            "surface": "母陳夫人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-chongwang-grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "uup_jhq_7ji",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖父樂安夷王寵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 21,
+            "end": 28,
+            "surface": "祖父樂安夷王寵"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-kang-great_grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖父千乘貞王伉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 12,
+            "end": 20,
+            "surface": "曾祖父千乘貞王伉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-zhi-hong-father-055",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ywm_sfm_12l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "鴻生質帝",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0095",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0082",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 93,
+            "end": 97,
+            "surface": "鴻生質帝"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAAEAAA",
+    "representative_source_person_id": "xid_spv_a5n",
+    "source_person_ids": [
+      "xid_spv_a5n"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAAEAA",
+    "source_assertion_id": "a-han-family-zhi-hong-father-055",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

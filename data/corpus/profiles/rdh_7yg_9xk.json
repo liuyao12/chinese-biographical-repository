@@ -7,11 +7,358 @@
   "review": "ai_provisional",
   "names": [
     "漢明帝",
-    "顯宗"
+    "顯宗",
+    "顯宗孝明皇帝",
+    "莊"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-han-transitions-ming-002-00",
+      "person_id": "rdh_7yg_9xk",
+      "title": "東海公",
+      "kind": "royal_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "建武十五年",
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-002",
+              "source_id": "s-houhanshu-002-han-transition-ws2565683",
+              "chapter_id": "c-houhanshu-002-han-transition",
+              "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+              "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+              "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 39,
+            "year": 39,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "建武十五年",
+            "status": "editorial_provisional",
+            "original_quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。帝生而豐下，十歲能通春秋，光武竒之。建武十五年封東海公，十七年進爵爲王，十九年立爲皇太子。師事博士桓榮，學通尚書。\n\n中元二年二月戊戌，即皇帝位，年三十。",
+            "evidence": [
+              {
+                "work_id": "w-houhanshu",
+                "book_id": "b-houhanshu-002",
+                "source_id": "s-houhanshu-002-han-transition-ws2565683",
+                "chapter_id": "c-houhanshu-002-han-transition",
+                "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+                "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+                "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（建武）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "建武",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "東漢",
+                  "era_name": "建武",
+                  "first_year": "25",
+                  "last_year": "56"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "建武",
+              "source_number": "十五",
+              "start_ce_year": 25,
+              "end_ce_year": 56,
+              "regnal_year": 15
+            },
+            "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-han-transition-ws2565683",
+          "chapter_id": "c-houhanshu-002-han-transition",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-transitions-ming-002-00:a01",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "start": 45,
+          "end": 48,
+          "surface": "東海公",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元39年（暫定） → 未定"
+    },
+    {
+      "id": "th-han-transitions-ming-002-01",
+      "person_id": "rdh_7yg_9xk",
+      "title": "皇帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": "中元二年",
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-002",
+              "source_id": "s-houhanshu-002-han-transition-ws2565683",
+              "chapter_id": "c-houhanshu-002-han-transition",
+              "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+              "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+              "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 57,
+            "year": 57,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "中元二年",
+            "status": "editorial_provisional",
+            "original_quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。帝生而豐下，十歲能通春秋，光武竒之。建武十五年封東海公，十七年進爵爲王，十九年立爲皇太子。師事博士桓榮，學通尚書。\n\n中元二年二月戊戌，即皇帝位，年三十。",
+            "evidence": [
+              {
+                "work_id": "w-houhanshu",
+                "book_id": "b-houhanshu-002",
+                "source_id": "s-houhanshu-002-han-transition-ws2565683",
+                "chapter_id": "c-houhanshu-002-han-transition",
+                "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+                "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+                "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（中元）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "中元",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "東漢",
+                  "era_name": "中元",
+                  "first_year": "56",
+                  "last_year": "57"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "中元",
+              "source_number": "二",
+              "start_ce_year": 56,
+              "end_ce_year": 57,
+              "regnal_year": 2
+            },
+            "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-han-transition-ws2565683",
+          "chapter_id": "c-houhanshu-002-han-transition",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-transitions-ming-002-01:a01",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "start": 90,
+          "end": 92,
+          "surface": "皇帝",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元57年（暫定） → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 2,
+      "category": "",
+      "title": "顯宗孝明帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-002-han-transition:line009-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-002-han-transition:line009-c000:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-002-han-transition:line009-c000:m0007": "c-houhanshu-002-han-transition:line009-c000"
+      },
+      "mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "mention_ids": [
+            "c-houhanshu-002-han-transition:line009-c000:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "chapter_id": "c-houhanshu-002-han-transition",
+      "source_id": "s-houhanshu-002-han-transition-ws2565683",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/002-han-transition.json",
+      "quote_span": [
+        0,
+        98
+      ]
+    },
+    {
+      "number": 2,
+      "category": "",
+      "title": "顯宗孝明帝紀（傳首父母）",
+      "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-002-mingdi-parentage:p001"
+      ],
+      "mention_ids": [
+        "c-houhanshu-002-mingdi-parentage:p001:m0000",
+        "c-houhanshu-002-mingdi-parentage:p001:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-002-mingdi-parentage:p001:m0000": "c-houhanshu-002-mingdi-parentage:p001",
+        "c-houhanshu-002-mingdi-parentage:p001:m0007": "c-houhanshu-002-mingdi-parentage:p001"
+      },
+      "mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "mention_ids": [
+            "c-houhanshu-002-mingdi-parentage:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0007",
+          "mention_ids": [
+            "c-houhanshu-002-mingdi-parentage:p001:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "chapter_id": "c-houhanshu-002-mingdi-parentage",
+      "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/002-mingdi-parentage.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    },
+    {
+      "number": 3,
+      "category": "",
+      "title": "肅宗孝章帝紀（傳首父母）",
+      "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-003-zhangdi-parentage:p001"
+      ],
+      "mention_ids": [
+        "c-houhanshu-003-zhangdi-parentage:p001:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-003-zhangdi-parentage:p001:m0009": "c-houhanshu-003-zhangdi-parentage:p001"
+      },
+      "mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0009",
+          "mention_ids": [
+            "c-houhanshu-003-zhangdi-parentage:p001:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-003",
+      "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+      "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/003-zhangdi-parentage.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    },
     {
       "number": 9,
       "category": "",
@@ -21,7 +368,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "文故用低佪有意未遂耳斯亦先帝敬重大臣恩愛深厚之至也昔成王建保傅之官近漢顯宗以鄧禹為太傳皆所以優崇儁乂必有尊也其以太尉為太傅",
       "paragraph_ids": [
         "c-sanguozhi-009-caozhen:p009"
       ],
@@ -45,7 +391,90 @@
       "book_id": "b-sanguozhi-009",
       "chapter_id": "c-sanguozhi-009-caozhen",
       "source_id": "s-sanguozhi-009-caozhen",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json",
+      "quote_span": [
+        520,
+        581
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "皇后紀上（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-010a-han-family:line071-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010a-han-family:line071-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010a-han-family:line071-c000:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010a-han-family:line071-c000:m0026": "c-houhanshu-010a-han-family:line071-c000"
+      },
+      "mention_id": "c-houhanshu-010a-han-family:line071-c000:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010a-han-family:line071-c000:m0026",
+          "mention_ids": [
+            "c-houhanshu-010a-han-family:line071-c000:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "chapter_id": "c-houhanshu-010a-han-family",
+      "source_id": "s-houhanshu-010a-han-family-ws8737760",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010a-han-family.json",
+      "quote_span": [
+        0,
+        128
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "明德馬皇后紀（顯宗后宮及章帝生母）",
+      "paragraph_id": "c-houhanshu-010a-mingde-ma-consort:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010a-mingde-ma-consort:p001"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010a-mingde-ma-consort:p001:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010a-mingde-ma-consort:p001:m0000": "c-houhanshu-010a-mingde-ma-consort:p001"
+      },
+      "mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0000",
+          "mention_ids": [
+            "c-houhanshu-010a-mingde-ma-consort:p001:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "chapter_id": "c-houhanshu-010a-mingde-ma-consort",
+      "source_id": "s-houhanshu-010a-mingde-ma-consort-ws8737760",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010a-mingde-ma-consort.json",
+      "quote_span": [
+        0,
+        39
+      ]
     },
     {
       "number": 22,
@@ -56,7 +485,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之謂不可不置也若必作之固非臣下辭言所屈若少留神卓然回意亦非臣下之所及也漢明帝欲起徳陽殿鍾離意諫即用其言後乃復作之殿成謂羣臣曰鍾離尚書在不得成此殿也夫王者豈憚一臣蓋為百姓也今臣曾不能少凝聖聽不及意遠矣帝於是有所減省初太祖時劉廙坐弟與魏諷謀反當誅羣言之太祖太祖曰廙名臣也吾亦欲赦之",
       "paragraph_ids": [
         "c-sanguozhi-022-chenqun-chentai:p001"
       ],
@@ -80,7 +508,12 @@
       "book_id": "b-sanguozhi-022",
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json",
+      "quote_span": [
+        1714,
+        1852
+      ]
     },
     {
       "number": 42,
@@ -91,7 +524,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "獻王輔、濟南安王康、阜陵質王延、中山簡王焉，許美人生楚王英，光烈皇后生顯宗、東平憲王蒼、廣陵思王荊",
       "paragraph_ids": [
         "c-houhanshu-042-zixiang-hou:p001",
         "c-houhanshu-042-zixiang-hou:p002"
@@ -125,100 +557,376 @@
       "book_id": "b-houhanshu-042",
       "chapter_id": "c-houhanshu-042-zixiang-hou",
       "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/042-zixiang-hou.json",
+      "quote_span": [
+        19,
+        68
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-houhanshu-002-han-transition",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "source_id": "s-houhanshu-002-han-transition-ws2565683",
+      "chapter_ref": "data/corpus/houhanshu/002-han-transition.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-002-mingdi-parentage",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+      "chapter_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-003",
+      "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+      "chapter_ref": "data/corpus/houhanshu/003-zhangdi-parentage.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010a-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "source_id": "s-houhanshu-010a-han-family-ws8737760",
+      "chapter_ref": "data/corpus/houhanshu/010a-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010a-mingde-ma-consort",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "source_id": "s-houhanshu-010a-mingde-ma-consort-ws8737760",
+      "chapter_ref": "data/corpus/houhanshu/010a-mingde-ma-consort.json"
+    },
+    {
       "chapter_id": "c-houhanshu-042-zixiang-hou",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-042",
       "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
-      "source": {
-        "title": "後漢書卷42·廣陵思王荊生母、母兄及賜諡",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1549947",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1549947",
-        "revision_id": 1549947,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "子響傳特定身分、斷事或用典的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanqi040-zixiang/ws1549947.wikitext",
-        "raw_file_sha256": "7538969260fdf5e6bc77797f163e273b0f8eae56b6383524517f08a523fecbd2",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "廣陵思王荊生母、母兄及賜諡"
-      }
+      "chapter_ref": "data/corpus/houhanshu/042-zixiang-hou.json"
     },
     {
       "chapter_id": "c-sanguozhi-009-caozhen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caozhen",
-      "source": {
-        "title": "三國志卷九曹真曹爽完整本傳及裴注",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "accessed_on": "2026-10-20",
-        "edition": "四庫全書數位固定見證；未核影像",
-        "extent": "固定原行309–563；564夏侯尚不含。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://github.com/kanripo/KR2a0012",
-        "rights": "古代正文與公開Kanripo轉錄",
-        "raw_sha256": "dd430a2e31130eb1c392b1e2a034686685fed0366ff713ece75226ba8cdedf03",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "刪¶與頁標、合併行及移除注括號語法；保眀年即位、毛椽等原字。382–384行括號誤斷的連續注句按語義整段保為裴注，原始位元組另存。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json"
     },
     {
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-022",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "source": {
-        "title": "三國志魏書卷二十二陳羣本傳及陳泰附傳",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "response_sha256": "3bac47f1f63c9556bc3b4087fda3cfb04f3470a267595521d236e22e58b00a3b",
-        "edition": "WYG數位轉錄，未核影像",
-        "accessed_on": "2026-10-19",
-        "extent": "固定原行60–276陳羣本傳及陳泰附傳含十四古注層；277陳矯另傳排除。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文，保留Kanripo數位轉錄歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "正文兩完整傳主分段，古注十四層另段；去¶、頁碼、古注逐行括號包裝，原字不校改。完整raw與逐字runs另存。"
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-houhan002-mingdi-father",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "6c9_c43_555",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光武第四子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "光武第四子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主顯宗名莊，開篇明指為光武第四子；第四子限於兒子次序。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan002-mingdi-mother",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "pdw_8ej_kps",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陰皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母陰皇后"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主為顯宗，陰皇后為其生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan003-zhangdi-father",
+      "subject_person_id": "vag_o4u_1hl",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "顯宗第五子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-003",
+          "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+          "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+          "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "顯宗第五子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/003-zhangdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明指傳主為顯宗第五子；序數只限於兒子，不換算年差。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-jia-ming-spouse-010a",
+      "subject_person_id": "j6o_yei_mtu",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "顯宗以爲貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-han-family-ws8737760",
+          "chapter_id": "c-houhanshu-010a-han-family",
+          "paragraph_id": "c-houhanshu-010a-han-family:line071-c000",
+          "subject_person_mention_id": "c-houhanshu-010a-han-family:line071-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-010a-han-family:line071-c000:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-han-family:line071-c000",
+            "start": 26,
+            "end": 32,
+            "surface": "顯宗以爲貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "家系用婚配邊保存后宮貴人身份；原文只記所授稱號。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan010a-mingde-ma-consort",
+      "subject_person_id": "zba_hzr_ebw_A",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以后爲貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-mingde-ma-consort-ws8737760",
+          "chapter_id": "c-houhanshu-010a-mingde-ma-consort",
+          "paragraph_id": "c-houhanshu-010a-mingde-ma-consort:p001",
+          "subject_person_mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0006",
+          "object_person_mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-mingde-ma-consort:p001",
+            "start": 5,
+            "end": 10,
+            "surface": "以后爲貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-mingde-ma-consort.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以本傳傳主為后宮貴人；spouse 為家譜用關係，此句未言冊后年月。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "rdh_7yg_9xk": "漢明帝（引古）"
+    "6c9_c43_555": "文叔（引古）",
+    "j6o_yei_mtu": "賈貴人（漢章帝生母）",
+    "pdw_8ej_kps": "陰麗華（漢光烈皇后）",
+    "rdh_7yg_9xk": "漢明帝（引古）",
+    "vag_o4u_1hl": "漢章帝",
+    "zba_hzr_ebw_A": "漢明德馬皇后（伏波將軍馬援小女）"
   },
-  "dates": [],
-  "name_components": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 39,
+      "year": 39,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "建武十五年",
+      "status": "editorial_provisional",
+      "original_quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。帝生而豐下，十歲能通春秋，光武竒之。建武十五年封東海公，十七年進爵爲王，十九年立爲皇太子。師事博士桓榮，學通尚書。\n\n中元二年二月戊戌，即皇帝位，年三十。",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-han-transition-ws2565683",
+          "chapter_id": "c-houhanshu-002-han-transition",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（建武）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "建武",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "東漢",
+            "era_name": "建武",
+            "first_year": "25",
+            "last_year": "56"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "建武",
+        "source_number": "十五",
+        "start_ce_year": 25,
+        "end_ce_year": 56,
+        "regnal_year": 15
+      },
+      "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-han-transitions-ming-002-00",
+      "person_id": "rdh_7yg_9xk",
+      "endpoint": "start",
+      "title": "東海公"
+    },
+    {
+      "era": "CE",
+      "era_year": 57,
+      "year": 57,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "中元二年",
+      "status": "editorial_provisional",
+      "original_quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。帝生而豐下，十歲能通春秋，光武竒之。建武十五年封東海公，十七年進爵爲王，十九年立爲皇太子。師事博士桓榮，學通尚書。\n\n中元二年二月戊戌，即皇帝位，年三十。",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-han-transition-ws2565683",
+          "chapter_id": "c-houhanshu-002-han-transition",
+          "paragraph_id": "c-houhanshu-002-han-transition:line009-c000",
+          "person_mention_id": "c-houhanshu-002-han-transition:line009-c000:m0007",
+          "quote_passage_ref": "data/corpus/houhanshu/002-han-transition.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（中元）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "中元",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "東漢",
+            "era_name": "中元",
+            "first_year": "56",
+            "last_year": "57"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "中元",
+        "source_number": "二",
+        "start_ce_year": 56,
+        "end_ce_year": 57,
+        "regnal_year": 2
+      },
+      "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-han-transitions-ming-002-01",
+      "person_id": "rdh_7yg_9xk",
+      "endpoint": "start",
+      "title": "皇帝"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-houhan002-mingdi-ming",
+      "person_id": "rdh_7yg_9xk",
+      "title": "顯宗孝明皇帝",
+      "surname": null,
+      "ming": "莊",
+      "chapter_id": "c-houhanshu-002-mingdi-parentage",
+      "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+      "quote": "顯宗孝明皇帝諱莊",
+      "person_mention_ids": [
+        "c-houhanshu-002-mingdi-parentage:p001:m0007"
+      ],
+      "note": "明記所諱名莊；本段未明言姓。",
+      "status": "source_attested",
+      "human_reviewed": false,
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683"
+    }
+  ],
   "person_references": [
     {
       "id": "c-houhanshu-042-zixiang-hou:p003:r0034",
@@ -228,18 +936,195 @@
       "person_id": "rdh_7yg_9xk",
       "referent_role": "third_person",
       "paragraph_id": "c-houhanshu-042-zixiang-hou:p003",
-      "quote": "荊猶不改。其後使巫祭祀祝詛，有司舉奏，請誅之，荊自殺。立二十九年死。帝憐傷之，賜謚曰思王。",
       "note": "依同段姓名、引者及所答者。",
       "chapter_id": "c-houhanshu-042-zixiang-hou",
       "book_id": "b-houhanshu-042",
       "work_id": "w-houhanshu",
-      "source_id": "s-houhanshu-042-zixiang-hou-ws1549947"
+      "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
+      "quote_passage_ref": "data/corpus/houhanshu/042-zixiang-hou.json"
     }
   ],
   "person_ids": [
     "rdh_7yg_9xk"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-houhan002-mingdi-father",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "6c9_c43_555",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光武第四子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "光武第四子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主顯宗名莊，開篇明指為光武第四子；第四子限於兒子次序。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan002-mingdi-mother",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "pdw_8ej_kps",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陰皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母陰皇后"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主為顯宗，陰皇后為其生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan003-zhangdi-father",
+      "subject_person_id": "vag_o4u_1hl",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "顯宗第五子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-003",
+          "source_id": "s-houhanshu-003-zhangdi-parentage-ws2457363",
+          "chapter_id": "c-houhanshu-003-zhangdi-parentage",
+          "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-003-zhangdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-003-zhangdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "顯宗第五子也"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/003-zhangdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明指傳主為顯宗第五子；序數只限於兒子，不換算年差。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-jia-ming-spouse-010a",
+      "subject_person_id": "j6o_yei_mtu",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "顯宗以爲貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-han-family-ws8737760",
+          "chapter_id": "c-houhanshu-010a-han-family",
+          "paragraph_id": "c-houhanshu-010a-han-family:line071-c000",
+          "subject_person_mention_id": "c-houhanshu-010a-han-family:line071-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-010a-han-family:line071-c000:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-han-family:line071-c000",
+            "start": 26,
+            "end": 32,
+            "surface": "顯宗以爲貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "家系用婚配邊保存后宮貴人身份；原文只記所授稱號。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan010a-mingde-ma-consort",
+      "subject_person_id": "zba_hzr_ebw_A",
+      "object_person_id": "rdh_7yg_9xk",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以后爲貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-mingde-ma-consort-ws8737760",
+          "chapter_id": "c-houhanshu-010a-mingde-ma-consort",
+          "paragraph_id": "c-houhanshu-010a-mingde-ma-consort:p001",
+          "subject_person_mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0006",
+          "object_person_mention_id": "c-houhanshu-010a-mingde-ma-consort:p001:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-mingde-ma-consort:p001",
+            "start": 5,
+            "end": 10,
+            "surface": "以后爲貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-mingde-ma-consort.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以本傳傳主為后宮貴人；spouse 為家譜用關係，此句未言冊后年月。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAA",
+    "representative_source_person_id": "rdh_7yg_9xk",
+    "source_person_ids": [
+      "rdh_7yg_9xk"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAA",
+    "source_assertion_id": "a-houhan002-mingdi-father",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

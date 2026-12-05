@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "id": "vfj_c8j_8g1",
+  "canonical_person_id": "vfj_c8j_8g1",
+  "label": "王政君（孝元皇后）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "王皇后",
+    "政君"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 10,
+      "category": "",
+      "title": "成帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-010-han-family:line011-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-010-han-family:line011-c000:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-010-han-family:line011-c000:m0013": "c-hanshu-010-han-family:line011-c000"
+      },
+      "mention_id": "c-hanshu-010-han-family:line011-c000:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-010-han-family:line011-c000:m0013",
+          "mention_ids": [
+            "c-hanshu-010-han-family:line011-c000:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-010",
+      "chapter_id": "c-hanshu-010-han-family",
+      "source_id": "s-hanshu-010-han-family-ws2154540",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/010-han-family.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    },
+    {
+      "number": 98,
+      "category": "",
+      "title": "元后傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-098-han-family:line015-c021"
+      ],
+      "mention_ids": [
+        "c-hanshu-098-han-family:line015-c021:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-098-han-family:line015-c021:m0007": "c-hanshu-098-han-family:line015-c021"
+      },
+      "mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+          "mention_ids": [
+            "c-hanshu-098-han-family:line015-c021:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-098",
+      "chapter_id": "c-hanshu-098-han-family",
+      "source_id": "s-hanshu-098-han-family-ws2180641",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/098-han-family.json",
+      "quote_span": [
+        0,
+        71
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-010-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-010",
+      "source_id": "s-hanshu-010-han-family-ws2154540",
+      "chapter_ref": "data/corpus/hanshu/010-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-098-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-098",
+      "source_id": "s-hanshu-098-han-family-ws2180641",
+      "chapter_ref": "data/corpus/hanshu/098-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-cheng-wangzheng-mother-010",
+      "subject_person_id": "e04_96m_qzr",
+      "object_person_id": "vfj_c8j_8g1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰王皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+          "subject_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+          "object_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "start": 11,
+            "end": 16,
+            "surface": "母曰王皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-wangzheng-wangjin-father-098",
+      "subject_person_id": "vfj_c8j_8g1",
+      "object_person_id": "4w5_b4e_vf5_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "subject_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+          "object_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "start": 15,
+            "end": 52,
+            "surface": "禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "4w5_b4e_vf5_A": "王禁",
+    "e04_96m_qzr": "漢成帝",
+    "vfj_c8j_8g1": "王政君（孝元皇后）"
+  },
+  "dates": [
+    {
+      "era": "BCE",
+      "era_year": 71,
+      "year": -70,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "本始三年",
+      "status": "editorial_provisional",
+      "original_quote": "本始三年，生女政君，即元后也。禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君，次君力，次君弟；長男鳳孝卿，次曼元卿",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（本始）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+          "quote": "本始",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "西漢",
+            "era_name": "本始",
+            "first_year": "-73",
+            "last_year": "-70"
+          }
+        }
+      ],
+      "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-han-family-wangzheng-birth",
+      "person_id": "vfj_c8j_8g1",
+      "date_role": "life_event",
+      "event_type": "birth"
+    }
+  ],
+  "name_components": [],
+  "person_ids": [
+    "vfj_c8j_8g1"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-cheng-wangzheng-mother-010",
+      "subject_person_id": "e04_96m_qzr",
+      "object_person_id": "vfj_c8j_8g1",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰王皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+          "subject_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+          "object_person_mention_id": "c-hanshu-010-han-family:line011-c000:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "start": 11,
+            "end": 16,
+            "surface": "母曰王皇后"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/010-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-wangzheng-wangjin-father-098",
+      "subject_person_id": "vfj_c8j_8g1",
+      "object_person_id": "4w5_b4e_vf5_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "subject_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+          "object_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "start": 15,
+            "end": 52,
+            "surface": "禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-han-family-wangzheng-birth",
+      "person_id": "vfj_c8j_8g1",
+      "event_type": "birth",
+      "source_term": "生女政君",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+        "start": 5,
+        "end": 9,
+        "surface": "生女政君"
+      },
+      "date_expression": "本始三年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 71,
+        "year": -70,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "本始三年",
+        "status": "editorial_provisional",
+        "original_quote": "本始三年，生女政君，即元后也。禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君，次君力，次君弟；長男鳳孝卿，次曼元卿",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-098",
+            "source_id": "s-hanshu-098-han-family-ws2180641",
+            "chapter_id": "c-hanshu-098-han-family",
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007",
+            "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（本始）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "本始",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "本始",
+              "first_year": "-73",
+              "last_year": "-70"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
