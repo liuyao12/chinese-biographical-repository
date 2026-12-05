@@ -1,0 +1,72 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-houhanshu-002-mingdi-parentage",
+  "assertions": [
+    {
+      "id": "a-houhan002-mingdi-father",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "6c9_c43_555",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光武第四子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 9,
+            "end": 15,
+            "surface": "光武第四子也"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主顯宗名莊，開篇明指為光武第四子；第四子限於兒子次序。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan002-mingdi-mother",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "pdw_8ej_kps",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陰皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "quote": "顯宗孝明皇帝諱莊，光武第四子也。母陰皇后。",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母陰皇后"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主為顯宗，陰皇后為其生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}
