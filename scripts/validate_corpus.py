@@ -5912,7 +5912,10 @@ def _validate_uncached(root=ROOT):
             try:
                 from .closed_readings import report as closed_reading_report
             except ImportError:
-                from closed_readings import report as closed_reading_report
+                try:
+                    from scripts.closed_readings import report as closed_reading_report
+                except ImportError:
+                    from closed_readings import report as closed_reading_report
             ledger = read('corpus/closed-readings.json')
             check(ledger['format_version'] == '0.1', '通讀登記格式不符')
             closed_reading_report(read('data/corpus/chapter-directory.json'), ledger['readings'], chapters,
