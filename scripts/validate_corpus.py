@@ -5908,6 +5908,17 @@ def _validate_uncached(root=ROOT):
             if any(p.get('annotation_status') in ('pending','in_progress') for p in chapter.get('paragraphs',[])):
                 check(b['person_status']=='in_progress' and not b['complete'],'有待標註段落的進度不得標為完成或首輪完成')
             if b['complete']: check(b['person_status']=='reviewed','初步標註不得宣稱完成')
+        if (root / 'corpus/closed-readings.json').is_file():
+            try:
+                from .closed_readings import report as closed_reading_report
+            except ImportError:
+                from closed_readings import report as closed_reading_report
+            ledger = read('corpus/closed-readings.json')
+            check(ledger['format_version'] == '0.1', '通讀登記格式不符')
+            closed_reading_report(read('data/corpus/chapter-directory.json'), ledger['readings'], chapters,
+                                  biography_inventories=ledger.get('biography_inventories', ()))
+            for reading in ledger['readings']:
+                check(all(pid in pids for pid in reading['focus_person_ids']), '通讀登記人物不存在')
     except (KeyError,ValueError,TypeError,OSError,ET.ParseError) as exc:
         errors.append(f'資料結構或 XML 無效：{exc}')
     try:

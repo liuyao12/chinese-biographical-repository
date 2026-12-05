@@ -1,0 +1,76 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-hanshu-010-han-family",
+  "events": [
+    {
+      "id": "le-han-family-yuan-death",
+      "person_id": "72m_dhb_tf7",
+      "event_type": "death",
+      "source_term": "元帝崩",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+        "start": 7,
+        "end": 10,
+        "surface": "元帝崩"
+      },
+      "date_expression": "竟寧元年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+          "quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+          "person_mention_id": "c-hanshu-010-han-family:line013-c000:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 33,
+        "year": -32,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "竟寧元年",
+        "status": "editorial_provisional",
+        "original_quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-010",
+            "source_id": "s-hanshu-010-han-family-ws2154540",
+            "chapter_id": "c-hanshu-010-han-family",
+            "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+            "quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+            "person_mention_id": "c-hanshu-010-han-family:line013-c000:m0007"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（竟寧）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "竟寧",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "竟寧",
+              "first_year": "-33",
+              "last_year": "-33"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

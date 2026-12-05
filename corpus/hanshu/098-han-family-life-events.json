@@ -1,0 +1,76 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-hanshu-098-han-family",
+  "events": [
+    {
+      "id": "le-han-family-wangzheng-birth",
+      "person_id": "vfj_c8j_8g1",
+      "event_type": "birth",
+      "source_term": "生女政君",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+        "start": 5,
+        "end": 9,
+        "surface": "生女政君"
+      },
+      "date_expression": "本始三年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "quote": "本始三年，生女政君，即元后也。禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君，次君力，次君弟；長男鳳孝卿，次曼元卿",
+          "person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 71,
+        "year": -70,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "本始三年",
+        "status": "editorial_provisional",
+        "original_quote": "本始三年，生女政君，即元后也。禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君，次君力，次君弟；長男鳳孝卿，次曼元卿",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-098",
+            "source_id": "s-hanshu-098-han-family-ws2180641",
+            "chapter_id": "c-hanshu-098-han-family",
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "quote": "本始三年，生女政君，即元后也。禁有大志，不修廉隅，好酒色，多取傍妻，凡有四女八男；長女君俠，次即元后政君，次君力，次君弟；長男鳳孝卿，次曼元卿",
+            "person_mention_id": "c-hanshu-098-han-family:line015-c021:m0007"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（本始）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "本始",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "本始",
+              "first_year": "-73",
+              "last_year": "-70"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

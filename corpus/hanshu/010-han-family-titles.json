@@ -1,0 +1,126 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "chapter_id": "c-hanshu-010-han-family",
+  "holdings": [
+    {
+      "id": "th-han-family-cheng-00",
+      "person_id": "e04_96m_qzr",
+      "title": "皇帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": "竟寧元年",
+          "evidence": [
+            {
+              "work_id": "w-hanshu",
+              "book_id": "b-hanshu-010",
+              "source_id": "s-hanshu-010-han-family-ws2154540",
+              "chapter_id": "c-hanshu-010-han-family",
+              "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+              "quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+              "context": {
+                "kind": "previous_paragraph_subject",
+                "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+                "person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+                "quote": "孝成皇帝，元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂，爲世嫡皇孫。"
+              }
+            }
+          ],
+          "normalized_date": {
+            "era": "BCE",
+            "era_year": 33,
+            "year": -32,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "source_expression": "竟寧元年",
+            "status": "editorial_provisional",
+            "original_quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+            "evidence": [
+              {
+                "work_id": "w-hanshu",
+                "book_id": "b-hanshu-010",
+                "source_id": "s-hanshu-010-han-family-ws2154540",
+                "chapter_id": "c-hanshu-010-han-family",
+                "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+                "quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+                "context": {
+                  "kind": "previous_paragraph_subject",
+                  "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+                  "person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+                  "quote": "孝成皇帝，元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂，爲世嫡皇孫。"
+                }
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（竟寧）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+                "quote": "竟寧",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "西漢",
+                  "era_name": "竟寧",
+                  "first_year": "-33",
+                  "last_year": "-33"
+                }
+              }
+            ],
+            "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-010",
+          "source_id": "s-hanshu-010-han-family-ws2154540",
+          "chapter_id": "c-hanshu-010-han-family",
+          "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+          "quote": "竟寧元年五月，元帝崩。六月己未，太子即皇帝位，謁高廟。",
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+            "quote": "孝成皇帝，元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂，爲世嫡皇孫。"
+          }
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-family-cheng-00:a01",
+          "paragraph_id": "c-hanshu-010-han-family:line013-c000",
+          "start": 19,
+          "end": 21,
+          "surface": "皇帝",
+          "person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+          "usage": "narrative",
+          "date_expression": null,
+          "context": {
+            "kind": "previous_paragraph_subject",
+            "paragraph_id": "c-hanshu-010-han-family:line011-c000",
+            "person_mention_id": "c-hanshu-010-han-family:line011-c000:m0000",
+            "quote": "孝成皇帝，元帝太子也。母曰王皇后，元帝在太子宮生甲觀畫堂，爲世嫡皇孫。"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}
