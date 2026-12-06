@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-3bh-k4m-fg4",
+      "person_id": "3bh_k4m_fg4",
+      "title": "太祖文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-005",
+          "source_id": "s-songshu-005-imperial-2370105",
+          "chapter_id": "c-songshu-005-imperial",
+          "paragraph_id": "c-songshu-005-imperial:l011-c000",
+          "quote": "太祖文皇帝諱義隆，小字車兒，武帝第三子也。晉安帝義熙三年，生於京口。",
+          "person_mention_id": "c-songshu-005-imperial:l011-c000:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-3bh-k4m-fg4:a01",
+          "paragraph_id": "c-songshu-005-imperial:l011-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "太祖文皇帝",
+          "person_mention_id": "c-songshu-005-imperial:l011-c000:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-005-imperial"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-qpk-4pt-y6r",
+      "person_id": "qpk_4pt_y6r",
+      "title": "康皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-007",
+          "source_id": "s-jinshu-007-jin098-huanwen-succession",
+          "chapter_id": "c-jinshu-007-jin098-huanwen-succession",
+          "paragraph_id": "c-jinshu-007-jin098-huanwen-succession:kang",
+          "quote": "康皇帝諱岳，字世同，成帝母弟也。",
+          "person_mention_id": "c-jinshu-007-jin098-huanwen-succession:kang:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-qpk-4pt-y6r:a01",
+          "paragraph_id": "c-jinshu-007-jin098-huanwen-succession:kang",
+          "start": 0,
+          "end": 3,
+          "surface": "康皇帝",
+          "person_mention_id": "c-jinshu-007-jin098-huanwen-succession:kang:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-007-jin098-huanwen-succession"
+}

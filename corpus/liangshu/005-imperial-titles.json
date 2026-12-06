@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-kg4-a5x-k3j",
+      "person_id": "kg4_a5x_k3j",
+      "title": "文帝世祖孝元皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-005",
+          "source_id": "s-liangshu-005-imperial-fa86a299a7e5",
+          "chapter_id": "c-liangshu-005-imperial",
+          "paragraph_id": "c-liangshu-005-imperial:l012-c002",
+          "quote": "文帝世祖孝元皇帝諱繹字世誠小字七符髙祖第七子也天監七年八月丁巳生十三年封湘東郡王邑二千戸初為寧逺将軍㑹稽太守入為侍中宣威将軍丹陽尹普通七年出為使持節都督荆湘郢益寧南梁六",
+          "person_mention_id": "c-liangshu-005-imperial:l012-c002:m0009"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-kg4-a5x-k3j:a01",
+          "paragraph_id": "c-liangshu-005-imperial:l012-c002",
+          "start": 0,
+          "end": 8,
+          "surface": "文帝世祖孝元皇帝",
+          "person_mention_id": "c-liangshu-005-imperial:l012-c002:m0009",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-liangshu-005-imperial"
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "2jz_h0s_ytm",
+  "canonical_person_id": "2jz_h0s_ytm",
+  "label": "葉赫那拉桂祥（三等承恩公）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "桂祥女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l116-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l116-c000:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l116-c000:m0016": "c-qingshigao-214-qx-imperial:l116-c000"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0016",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l116-c000:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        0,
+        119
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-x1j-5uw-r2e-father",
+      "subject_person_id": "x1j_5uw_r2e",
+      "object_person_id": "2jz_h0s_ytm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桂祥女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+            "start": 16,
+            "end": 19,
+            "surface": "桂祥女"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳明載為父或某人之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2jz_h0s_ytm": "葉赫那拉桂祥（三等承恩公）",
+    "x1j_5uw_r2e": "葉赫那拉氏（清孝定景皇后）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-father-2jz-h0s-ytm",
+      "person_id": "2jz_h0s_ytm",
+      "title": null,
+      "surname": "葉赫那拉",
+      "ming": "桂祥",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+      "person_mention_ids": [
+        "c-qingshigao-214-qx-imperial:l116-c000:m0016"
+      ],
+      "status": "contextual_provisional",
+      "note": "原文記父名，氏姓據明記的父女關係。",
+      "human_reviewed": false,
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "2jz_h0s_ytm"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-x1j-5uw-r2e-father",
+      "subject_person_id": "x1j_5uw_r2e",
+      "object_person_id": "2jz_h0s_ytm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桂祥女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l116-c000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l116-c000",
+            "start": 16,
+            "end": 19,
+            "surface": "桂祥女"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳明載為父或某人之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

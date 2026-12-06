@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-dkn-ge4-286-AAAAAAAF",
+      "person_id": "dkn_ge4_286_AAAAAAAF",
+      "title": "簡文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-009",
+          "source_id": "s-jinshu-009-imperial-13021561",
+          "chapter_id": "c-jinshu-009-imperial",
+          "paragraph_id": "c-jinshu-009-imperial:l012-c002",
+          "quote": "簡文皇帝諱昱，字道萬，元帝之少子也。幼而岐嶷，爲元帝所愛。",
+          "person_mention_id": "c-jinshu-009-imperial:l012-c002:m0005"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-dkn-ge4-286-AAAAAAAF:a01",
+          "paragraph_id": "c-jinshu-009-imperial:l012-c002",
+          "start": 0,
+          "end": 4,
+          "surface": "簡文皇帝",
+          "person_mention_id": "c-jinshu-009-imperial:l012-c002:m0005",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-009-imperial"
+}

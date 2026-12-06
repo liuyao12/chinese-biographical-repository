@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-qw7-bus-goy",
+      "person_id": "qw7_bus_goy",
+      "title": "世祖圣德神功文武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-004",
+          "source_id": "s-yuanshi-004-qx-imperial-d4e4c855fece",
+          "chapter_id": "c-yuanshi-004-qx-imperial",
+          "paragraph_id": "c-yuanshi-004-qx-imperial:l001-c000",
+          "quote": "世祖圣德神功文武皇帝，讳忽必烈，睿宗皇帝第四子。母庄圣太后，怯烈氏。",
+          "person_mention_id": "c-yuanshi-004-qx-imperial:l001-c000:m0012"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-qw7-bus-goy:a01",
+          "paragraph_id": "c-yuanshi-004-qx-imperial:l001-c000",
+          "start": 0,
+          "end": 10,
+          "surface": "世祖圣德神功文武皇帝",
+          "person_mention_id": "c-yuanshi-004-qx-imperial:l001-c000:m0012",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-yuanshi-004-qx-imperial"
+}

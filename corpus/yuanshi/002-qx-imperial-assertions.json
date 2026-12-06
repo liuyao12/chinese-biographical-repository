@@ -1,0 +1,73 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-li6-2dn-bv6-father",
+      "subject_person_id": "li6_2dn_bv6",
+      "object_person_id": "gal_56b_ihz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "quote": "太宗英文皇帝，讳窝阔台，太祖第三子。母曰光献皇后，弘吉剌氏。",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+            "start": 12,
+            "end": 17,
+            "surface": "太祖第三子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-imperial-qla-64d-wda-father",
+      "subject_person_id": "qla_64d_wda",
+      "object_person_id": "li6_2dn_bv6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗长子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+          "quote": "定宗简平皇帝，讳贵由，太宗长子也。母曰六皇后，乃马真氏，以丙寅年生帝。",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+            "start": 11,
+            "end": 15,
+            "surface": "太宗长子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-yuanshi-002-qx-imperial"
+}

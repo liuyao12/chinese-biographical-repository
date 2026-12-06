@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-3qs-nqa-ioa-AAA",
+      "person_id": "3qs_nqa_ioa_AAA",
+      "title": "高祖武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-001",
+          "source_id": "s-songshu-001-imperial-11136436",
+          "chapter_id": "c-songshu-001-imperial",
+          "paragraph_id": "c-songshu-001-imperial:l012-c000",
+          "quote": "高祖武皇帝諱裕，字德輿，小名寄奴，彭城縣綏輿里人，漢高帝弟楚元王交之後也。交生紅懿侯富，富生",
+          "person_mention_id": "c-songshu-001-imperial:l012-c000:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-3qs-nqa-ioa-AAA:a01",
+          "paragraph_id": "c-songshu-001-imperial:l012-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "高祖武皇帝",
+          "person_mention_id": "c-songshu-001-imperial:l012-c000:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-001-imperial"
+}

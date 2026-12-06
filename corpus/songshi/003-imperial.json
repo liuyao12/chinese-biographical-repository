@@ -1,0 +1,80 @@
+{
+  "format_version": "0.2",
+  "record_type": "marked_chapter",
+  "id": "c-songshi-003-imperial",
+  "work_id": "w-songshi",
+  "book_id": "b-songshi-003",
+  "source_id": "s-songshi-003-imperial-144d5640186b",
+  "title": "《宋史》卷3（宗室選段）",
+  "source": {
+    "title": "《宋史》卷3",
+    "provider": "Kanripo",
+    "url": "https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_003.txt",
+    "permalink": "https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_003.txt",
+    "accessed_on": "2026-12-06",
+    "edition": "四庫全書文淵閣本（參校見證）",
+    "extent": "本紀及列傳中與宗室姓名、親屬、稱號和紀年直接相關的選段。",
+    "text_scope": "partial_chapter",
+    "image_verified": false,
+    "review_status": "text_checked",
+    "rights": "所引為公版古籍正文。",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "normalization": {
+      "character_conversion": {},
+      "extraction_note": "省略版面標記和可識別的編輯模板，保留見證字形。"
+    },
+    "digital_witness_sha256": "35e1b845a5c8dfa64982eae187dcde1a59a716c988cbe2638c372cd1a178aad9"
+  },
+  "annotation": {
+    "status": "named_mentions_first_pass",
+    "person_reference_occurrences": [],
+    "reviewer": "Codex（AI 代理）",
+    "human_reviewed": false,
+    "model": null
+  },
+  "paragraphs": [
+    {
+      "id": "c-songshi-003-imperial:l257-c011",
+      "text": "癸丑夕帝崩於萬嵗殿年五十",
+      "mentions": [
+        {
+          "id": "c-songshi-003-imperial:l257-c011:m0003",
+          "surface": "帝",
+          "start": 3,
+          "end": 4,
+          "person_id": "2lx_oio_xdu",
+          "kind": "person",
+          "status": "contextual_provisional",
+          "interpretation_note": "按該卷敘述主語、名諱與親屬語句定位。"
+        }
+      ],
+      "text_layer": "received_chapter",
+      "annotation_status": "named_mentions_first_pass",
+      "source_position": {
+        "source_layer": "received_biography",
+        "first_line": 257,
+        "last_line": 258,
+        "line_start": 11,
+        "line_end": 2,
+        "raw_start": 5892,
+        "raw_end": 5906,
+        "raw_character_offsets": [
+          5892,
+          5893,
+          5894,
+          5895,
+          5896,
+          5897,
+          5898,
+          5899,
+          5900,
+          5901,
+          5904,
+          5905
+        ],
+        "projection_sha256": "25e70334c960c918c9d3097e9fd1e1a3c92460976ca9e1ff379961f80e0d70e8"
+      }
+    }
+  ],
+  "text_sha256": "8d782a2dc51002c5152a7ed1d62561158e72a9435349be5b20b903db0643c7ca"
+}

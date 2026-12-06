@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "3ab_dy1_t9t",
+  "canonical_person_id": "3ab_dy1_t9t",
+  "label": "蕭昭文（齊海陵王）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "昭文"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-3ab-dy1-t9t",
+      "person_id": "3ab_dy1_t9t",
+      "title": "海陵恭王",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-005",
+          "source_id": "s-nanqishu-005-imperial-1767525",
+          "chapter_id": "c-nanqishu-005-imperial",
+          "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+          "person_mention_id": "c-nanqishu-005-imperial:l011-c000:m0004",
+          "quote_passage_ref": "data/corpus/nanqishu/005-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-3ab-dy1-t9t:a01",
+          "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+          "start": 0,
+          "end": 4,
+          "surface": "海陵恭王",
+          "person_mention_id": "c-nanqishu-005-imperial:l011-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《南齊書》卷5（宗室選段）",
+      "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-005-imperial:l011-c000"
+      ],
+      "mention_ids": [
+        "c-nanqishu-005-imperial:l011-c000:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-005-imperial:l011-c000:m0004": "c-nanqishu-005-imperial:l011-c000"
+      },
+      "mention_id": "c-nanqishu-005-imperial:l011-c000:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-005-imperial:l011-c000:m0004",
+          "mention_ids": [
+            "c-nanqishu-005-imperial:l011-c000:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-005",
+      "chapter_id": "c-nanqishu-005-imperial",
+      "source_id": "s-nanqishu-005-imperial-1767525",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/005-imperial.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-005-imperial",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-005",
+      "source_id": "s-nanqishu-005-imperial-1767525",
+      "chapter_ref": "data/corpus/nanqishu/005-imperial.json"
+    }
+  ],
+  "relations": [],
+  "related_people": {
+    "3ab_dy1_t9t": "蕭昭文（齊海陵王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-3ab-dy1-t9t",
+      "person_id": "3ab_dy1_t9t",
+      "title": "齊海陵王",
+      "surname": "蕭",
+      "ming": "昭文",
+      "chapter_id": "c-nanqishu-005-imperial",
+      "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+      "person_mention_ids": [
+        "c-nanqishu-005-imperial:l011-c000:m0004"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《南齊書》卷1",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=1966967",
+          "quote": "太祖高皇帝諱道成，字紹伯，姓蕭氏",
+          "scope": "primary_clan_attestation",
+          "source_revision": 1966967
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-005",
+      "source_id": "s-nanqishu-005-imperial-1767525",
+      "quote_passage_ref": "data/corpus/nanqishu/005-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "3ab_dy1_t9t"
+  ],
+  "preferred_relations": [],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

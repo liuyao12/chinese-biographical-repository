@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-bvt-ahp-jpf-birth",
+      "person_id": "bvt_ahp_jpf",
+      "event_type": "birth",
+      "source_term": "元和五年六月二十二日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-018c-imperial:l707-c000",
+        "start": 25,
+        "end": 36,
+        "surface": "元和五年六月二十二日生"
+      },
+      "date_expression": "元和五年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-018c",
+          "source_id": "s-jiutangshu-018c-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-018c-imperial",
+          "paragraph_id": "c-jiutangshu-018c-imperial:l707-c000",
+          "quote": "宣宗聖武獻文孝皇帝諱忱憲宗第十三子母曰孝明皇后鄭氏元和五年六月二十二日生於大明宫長慶元年三月封光王名怡會昌六年三月一日武宗疾篤遺詔立為皇太叔權勾當軍國政事翌日柩前即帝位改",
+          "person_mention_id": "c-jiutangshu-018c-imperial:l707-c000:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 810,
+        "year": 810,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "元和五年",
+        "status": "editorial_provisional",
+        "original_quote": "宣宗聖武獻文孝皇帝諱忱憲宗第十三子母曰孝明皇后鄭氏元和五年六月二十二日生於大明宫長慶元年三月封光王名怡會昌六年三月一日武宗疾篤遺詔立為皇太叔權勾當軍國政事翌日柩前即帝位改",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-018c",
+            "source_id": "s-jiutangshu-018c-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-018c-imperial",
+            "paragraph_id": "c-jiutangshu-018c-imperial:l707-c000",
+            "quote": "宣宗聖武獻文孝皇帝諱忱憲宗第十三子母曰孝明皇后鄭氏元和五年六月二十二日生於大明宫長慶元年三月封光王名怡會昌六年三月一日武宗疾篤遺詔立為皇太叔權勾當軍國政事翌日柩前即帝位改",
+            "person_mention_id": "c-jiutangshu-018c-imperial:l707-c000:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元和）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "元和",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "元和",
+              "first_year": "806",
+              "last_year": "820"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "元和",
+          "source_number": "五",
+          "start_ce_year": 806,
+          "end_ce_year": 820,
+          "regnal_year": 5
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-018c-imperial"
+}

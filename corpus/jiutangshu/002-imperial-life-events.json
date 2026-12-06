@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-6qq-rkp-x1d-birth",
+      "person_id": "6qq_rkp_x1d",
+      "event_type": "birth",
+      "source_term": "開皇十八年十二月戊午生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-002-imperial:l017-c000",
+        "start": 31,
+        "end": 42,
+        "surface": "開皇十八年十二月戊午生"
+      },
+      "date_expression": "開皇十八年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-002",
+          "source_id": "s-jiutangshu-002-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-002-imperial",
+          "paragraph_id": "c-jiutangshu-002-imperial:l017-c000",
+          "quote": "太宗文武大聖大廣孝皇帝諱世民髙祖第二子也母曰太穆順聖皇后竇氏隋開皇十八年十二月戊午生於武功之别館時有二龍戲於館門之外三日而去髙祖之臨岐州太宗時年四嵗有書生自言善相謁髙祖曰公貴人",
+          "person_mention_id": "c-jiutangshu-002-imperial:l017-c000:m0012"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 598,
+        "year": 598,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "開皇十八年",
+        "status": "editorial_provisional",
+        "original_quote": "太宗文武大聖大廣孝皇帝諱世民髙祖第二子也母曰太穆順聖皇后竇氏隋開皇十八年十二月戊午生於武功之别館時有二龍戲於館門之外三日而去髙祖之臨岐州太宗時年四嵗有書生自言善相謁髙祖曰公貴人",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-002",
+            "source_id": "s-jiutangshu-002-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-002-imperial",
+            "paragraph_id": "c-jiutangshu-002-imperial:l017-c000",
+            "quote": "太宗文武大聖大廣孝皇帝諱世民髙祖第二子也母曰太穆順聖皇后竇氏隋開皇十八年十二月戊午生於武功之别館時有二龍戲於館門之外三日而去髙祖之臨岐州太宗時年四嵗有書生自言善相謁髙祖曰公貴人",
+            "person_mention_id": "c-jiutangshu-002-imperial:l017-c000:m0012"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（開皇）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "開皇",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "隋",
+              "era_name": "開皇",
+              "first_year": "581",
+              "last_year": "600"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "開皇",
+          "source_number": "十八",
+          "start_ce_year": 581,
+          "end_ce_year": 600,
+          "regnal_year": 18
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-002-imperial"
+}

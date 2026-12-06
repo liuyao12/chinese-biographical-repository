@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-dn6-twr-nps-birth",
+      "person_id": "dn6_twr_nps",
+      "event_type": "birth",
+      "source_term": "天輔三年己亥歲生",
+      "source_anchor": {
+        "paragraph_id": "c-jinshi-004-imperial:l013-c000",
+        "start": 30,
+        "end": 38,
+        "surface": "天輔三年己亥歲生"
+      },
+      "date_expression": "天輔三年",
+      "evidence": [
+        {
+          "work_id": "w-jinshi",
+          "book_id": "b-jinshi-004",
+          "source_id": "s-jinshi-004-imperial-9790acac1ae5",
+          "chapter_id": "c-jinshi-004-imperial",
+          "paragraph_id": "c-jinshi-004-imperial:l013-c000",
+          "quote": "熙宗𢎞基纘武莊靖孝成皇帝諱亶本諱哈喇太祖孫景宣皇帝子母富察氏天輔三年己亥歲生天㑹八年安班貝勒杲既薨天宗意久未决十年左副元帥宗翰左副元帥宗輔左監軍完顔希尹入朝與宗幹議曰安班貝勒虚",
+          "person_mention_id": "c-jinshi-004-imperial:l013-c000:m0013"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1119,
+        "year": 1119,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "天輔三年",
+        "status": "editorial_provisional",
+        "original_quote": "熙宗𢎞基纘武莊靖孝成皇帝諱亶本諱哈喇太祖孫景宣皇帝子母富察氏天輔三年己亥歲生天㑹八年安班貝勒杲既薨天宗意久未决十年左副元帥宗翰左副元帥宗輔左監軍完顔希尹入朝與宗幹議曰安班貝勒虚",
+        "evidence": [
+          {
+            "work_id": "w-jinshi",
+            "book_id": "b-jinshi-004",
+            "source_id": "s-jinshi-004-imperial-9790acac1ae5",
+            "chapter_id": "c-jinshi-004-imperial",
+            "paragraph_id": "c-jinshi-004-imperial:l013-c000",
+            "quote": "熙宗𢎞基纘武莊靖孝成皇帝諱亶本諱哈喇太祖孫景宣皇帝子母富察氏天輔三年己亥歲生天㑹八年安班貝勒杲既薨天宗意久未决十年左副元帥宗翰左副元帥宗輔左監軍完顔希尹入朝與宗幹議曰安班貝勒虚",
+            "person_mention_id": "c-jinshi-004-imperial:l013-c000:m0013"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（天輔）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=5",
+            "quote": "天輔",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "金",
+              "era_name": "天輔",
+              "first_year": "1117",
+              "last_year": "1122"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "天輔",
+          "source_number": "三",
+          "start_ce_year": 1117,
+          "end_ce_year": 1122,
+          "regnal_year": 3
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jinshi-004-imperial"
+}

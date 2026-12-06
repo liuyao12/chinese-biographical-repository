@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-e5t-y08-o6k",
+      "person_id": "e5t_y08_o6k",
+      "title": "文孝武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-011",
+          "source_id": "s-jiutangshu-011-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-011-imperial",
+          "paragraph_id": "c-jiutangshu-011-imperial:l017-c003",
+          "quote": "文孝武皇帝諱豫肅宗長子母曰章敬皇太后呉氏以開元十四年十二月十三日生于東都上陽宮初名俶年十五封廣平王玄宗諸孫百餘上爲嫡皇孫宇量弘深寛而能斷喜懼不形於色仁孝温恭動必由",
+          "person_mention_id": "c-jiutangshu-011-imperial:l017-c003:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-e5t-y08-o6k:a01",
+          "paragraph_id": "c-jiutangshu-011-imperial:l017-c003",
+          "start": 0,
+          "end": 5,
+          "surface": "文孝武皇帝",
+          "person_mention_id": "c-jiutangshu-011-imperial:l017-c003:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-011-imperial"
+}

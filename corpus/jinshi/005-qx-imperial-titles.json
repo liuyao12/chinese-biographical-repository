@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-xp5-1qk-t9e",
+      "person_id": "xp5_1qk_t9e",
+      "title": "海陵庶人",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshi",
+          "book_id": "b-jinshi-005",
+          "source_id": "s-jinshi-005-qx-imperial-705a41885f08",
+          "chapter_id": "c-jinshi-005-qx-imperial",
+          "paragraph_id": "c-jinshi-005-qx-imperial:l001-c002",
+          "quote": "海陵庶人亮，字元功，本讳迪古乃，辽王宗干第二子也。",
+          "person_mention_id": "c-jinshi-005-qx-imperial:l001-c002:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-xp5-1qk-t9e:a01",
+          "paragraph_id": "c-jinshi-005-qx-imperial:l001-c002",
+          "start": 0,
+          "end": 4,
+          "surface": "海陵庶人",
+          "person_mention_id": "c-jinshi-005-qx-imperial:l001-c002:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshi-005-qx-imperial"
+}

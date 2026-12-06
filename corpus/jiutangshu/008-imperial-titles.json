@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-e07-41u-10k",
+      "person_id": "e07_41u_10k",
+      "title": "明孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-008",
+          "source_id": "s-jiutangshu-008-imperial-2543063",
+          "chapter_id": "c-jiutangshu-008-imperial",
+          "paragraph_id": "c-jiutangshu-008-imperial:l011-c007",
+          "quote": "明孝皇帝諱隆基，睿宗第三子也，母曰昭成順聖皇后竇氏。",
+          "person_mention_id": "c-jiutangshu-008-imperial:l011-c007:m0005"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-e07-41u-10k:a01",
+          "paragraph_id": "c-jiutangshu-008-imperial:l011-c007",
+          "start": 0,
+          "end": 4,
+          "surface": "明孝皇帝",
+          "person_mention_id": "c-jiutangshu-008-imperial:l011-c007:m0005",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-008-imperial"
+}

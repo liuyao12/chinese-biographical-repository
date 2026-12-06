@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-rtd-v0b-nyn",
+      "person_id": "rtd_v0b_nyn",
+      "title": "簡文帝太宗簡文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-004",
+          "source_id": "s-liangshu-004-imperial-fa86a299a7e5",
+          "chapter_id": "c-liangshu-004-imperial",
+          "paragraph_id": "c-liangshu-004-imperial:l012-c002",
+          "quote": "簡文帝太宗簡文皇帝諱綱字世纘小字六通髙祖第三子昭明太子母弟也天監二年十月丁未生于顯陽殿五年封晋安王食邑八千戸八年為雲麾將軍領石頭戍軍事量置佐吏九年遷使持節都督南北兗青徐冀",
+          "person_mention_id": "c-liangshu-004-imperial:l012-c002:m0010"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-rtd-v0b-nyn:a01",
+          "paragraph_id": "c-liangshu-004-imperial:l012-c002",
+          "start": 0,
+          "end": 9,
+          "surface": "簡文帝太宗簡文皇帝",
+          "person_mention_id": "c-liangshu-004-imperial:l012-c002:m0010",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-liangshu-004-imperial"
+}

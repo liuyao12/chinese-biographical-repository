@@ -6,46 +6,98 @@
   "identity_note": "依本篇具名、稱謂及其所在原句辨認；引書原字存於各自來源。",
   "review": "ai_provisional",
   "names": [
-    "禪",
-    "劉禪"
+    "禪"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-imperial-ht0-bzs-n1d",
+      "person_id": "ht0_bzs_n1d",
+      "title": "後主",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-033",
+          "source_id": "s-sanguozhi-033-imperial-2583379",
+          "chapter_id": "c-sanguozhi-033-imperial",
+          "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
+          "person_mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003",
+          "quote_passage_ref": "data/corpus/sanguozhi/033-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-ht0-bzs-n1d:a01",
+          "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
+          "start": 0,
+          "end": 2,
+          "surface": "後主",
+          "person_mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
-      "number": 57,
+      "number": 33,
       "category": "",
-      "title": "晉書卷五十七·羅憲",
-      "paragraph_id": "c-jinshu-057-luo-xian:p001",
+      "title": "《三國志》卷33（宗室選段）",
+      "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
       "count": 1,
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "安城。及成都敗，城中擾動，邊江長吏皆棄城走，憲斬亂者一人，百姓乃安。知劉禪降，乃率所統臨於都亭三日。吳聞蜀敗，遣將軍盛憲西上，外托救援，內欲襲憲。憲曰：「本朝傾覆，吳為脣齒，不恤我難，而邀其利，吾寧當為降虜乎！」乃歸順。於是繕甲完聚，厲以節義，士皆用命。及鐘會、鄧艾死，百城",
       "paragraph_ids": [
-        "c-jinshu-057-luo-xian:p001"
+        "c-sanguozhi-033-imperial:l012-c002"
       ],
       "mention_ids": [
-        "c-jinshu-057-luo-xian:p001:m0187"
+        "c-sanguozhi-033-imperial:l012-c002:m0003"
       ],
       "mention_paragraph_ids": {
-        "c-jinshu-057-luo-xian:p001:m0187": "c-jinshu-057-luo-xian:p001"
+        "c-sanguozhi-033-imperial:l012-c002:m0003": "c-sanguozhi-033-imperial:l012-c002"
       },
-      "mention_id": "c-jinshu-057-luo-xian:p001:m0187",
+      "mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003",
       "occurrence_groups": [
         {
-          "canonical_mention_id": "c-jinshu-057-luo-xian:p001:m0187",
+          "canonical_mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003",
           "mention_ids": [
-            "c-jinshu-057-luo-xian:p001:m0187"
+            "c-sanguozhi-033-imperial:l012-c002:m0003"
           ],
           "kind": "paragraph"
         }
       ],
-      "work_id": "w-jinshu",
-      "book_id": "b-jinshu-057",
-      "chapter_id": "c-jinshu-057-luo-xian",
-      "source_id": "s-jinshu-057-luo-xian-ws2413329",
-      "work_title": "晉書"
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-033",
+      "chapter_id": "c-sanguozhi-033-imperial",
+      "source_id": "s-sanguozhi-033-imperial-2583379",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/033-imperial.json",
+      "quote_span": [
+        0,
+        34
+      ]
     },
     {
       "number": 58,
@@ -56,7 +108,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "備，內實有奸心，謹決計輒還」。無幾，魏軍果出，三方受敵也。備尋病亡，子禪襲位，諸葛亮秉政，與權連和。時事所宜，權輒令遜語亮，並刻權印，以置遜所。權每與禪、亮書，常過示遜，輕重可否，有所不安，便令改定，以印封行之。",
       "paragraph_ids": [
         "c-sanguozhi-058-luxun:line031"
       ],
@@ -89,118 +140,43 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-luxun",
       "source_id": "s-sanguozhi-058-luxun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json",
+      "quote_span": [
+        57,
+        163
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
-      "chapter_id": "c-jinshu-057-luo-xian",
-      "work_id": "w-jinshu",
-      "book_id": "b-jinshu-057",
-      "source_id": "s-jinshu-057-luo-xian-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·羅憲",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·羅憲",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_id": "c-sanguozhi-033-imperial",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-033",
+      "source_id": "s-sanguozhi-033-imperial-2583379",
+      "chapter_ref": "data/corpus/sanguozhi/033-imperial.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-xuezong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-xuezong",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第39至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-xuezong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-xuezong.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-zhangwen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-zhangwen",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第42至58行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-zhangwen/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-luxun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-luxun",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lu-ancestors/reading.json",
-          "source-evidence/sanguozhi058-luxun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json"
     }
   ],
   "relations": [
@@ -219,9 +195,9 @@
           "chapter_id": "c-sanguozhi-058-luxun",
           "source_id": "s-sanguozhi-058-luxun",
           "paragraph_id": "c-sanguozhi-058-luxun:line031",
-          "quote": "又備既住白帝，徐盛、潘璋、宋謙等各競表言備必可禽，乞復攻之。權以問遜，遜與朱然、駱統以為「曹丕大合士眾。外托助國討備，內實有奸心，謹決計輒還」。無幾，魏軍果出，三方受敵也。備尋病亡，子禪襲位，諸葛亮秉政，與權連和。時事所宜，權輒令遜語亮，並刻權印，以置遜所。權每與禪、亮書，常過示遜，輕重可否，有所不安，便令改定，以印封行之。",
           "subject_person_mention_id": "c-sanguozhi-058-luxun:line031:m0092",
-          "object_person_mention_id": "c-sanguozhi-058-luxun:line031:m0001"
+          "object_person_mention_id": "c-sanguozhi-058-luxun:line031:m0001",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-luxun.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -236,7 +212,36 @@
     "ht0_bzs_n1d": "劉禪"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-ht0-bzs-n1d",
+      "person_id": "ht0_bzs_n1d",
+      "title": "蜀漢後主",
+      "surname": "劉",
+      "ming": "禪",
+      "chapter_id": "c-sanguozhi-033-imperial",
+      "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
+      "person_mention_ids": [
+        "c-sanguozhi-033-imperial:l012-c002:m0003"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《三國志》卷32",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2583378",
+          "quote": "先主姓劉，諱備",
+          "scope": "primary_clan_attestation",
+          "source_revision": 2583378
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-033",
+      "source_id": "s-sanguozhi-033-imperial-2583379",
+      "quote_passage_ref": "data/corpus/sanguozhi/033-imperial.json"
+    }
+  ],
   "person_references": [
     {
       "id": "c-sanguozhi-053-xuezong:line057-pei01-01:r0040",
@@ -303,9 +308,9 @@
           "chapter_id": "c-sanguozhi-058-luxun",
           "source_id": "s-sanguozhi-058-luxun",
           "paragraph_id": "c-sanguozhi-058-luxun:line031",
-          "quote": "又備既住白帝，徐盛、潘璋、宋謙等各競表言備必可禽，乞復攻之。權以問遜，遜與朱然、駱統以為「曹丕大合士眾。外托助國討備，內實有奸心，謹決計輒還」。無幾，魏軍果出，三方受敵也。備尋病亡，子禪襲位，諸葛亮秉政，與權連和。時事所宜，權輒令遜語亮，並刻權印，以置遜所。權每與禪、亮書，常過示遜，輕重可否，有所不安，便令改定，以印封行之。",
           "subject_person_mention_id": "c-sanguozhi-058-luxun:line031:m0092",
-          "object_person_mention_id": "c-sanguozhi-058-luxun:line031:m0001"
+          "object_person_mention_id": "c-sanguozhi-058-luxun:line031:m0001",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-luxun.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-3j0-be5-o7v",
+      "person_id": "3j0_be5_o7v",
+      "title": "明帝世宗明皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-004",
+          "source_id": "s-zhoushu-004-imperial-77b2c618f45b",
+          "chapter_id": "c-zhoushu-004-imperial",
+          "paragraph_id": "c-zhoushu-004-imperial:l012-c002",
+          "quote": "明帝世宗明皇帝諱毓小名統萬突太祖長子也母曰姚夫人永熙三年太祖臨夏州生帝於綂萬城因以名焉大綂十四年封寧都郡公十六年行華州事尋拜開府儀同三司宜州諸軍事宜州刺史魏恭帝三年授",
+          "person_mention_id": "c-zhoushu-004-imperial:l012-c002:m0008"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-3j0-be5-o7v:a01",
+          "paragraph_id": "c-zhoushu-004-imperial:l012-c002",
+          "start": 0,
+          "end": 7,
+          "surface": "明帝世宗明皇帝",
+          "person_mention_id": "c-zhoushu-004-imperial:l012-c002:m0008",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-zhoushu-004-imperial"
+}

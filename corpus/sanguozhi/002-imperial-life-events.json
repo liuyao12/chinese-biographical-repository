@@ -1,0 +1,115 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-tix-jqk-w1o-birth",
+      "person_id": "tix_jqk_w1o",
+      "event_type": "birth",
+      "source_term": "中平四年冬，生",
+      "source_anchor": {
+        "paragraph_id": "c-sanguozhi-002-imperial:l010-c000",
+        "start": 16,
+        "end": 23,
+        "surface": "中平四年冬，生"
+      },
+      "date_expression": "中平四年",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-002",
+          "source_id": "s-sanguozhi-002-imperial-7913642",
+          "chapter_id": "c-sanguozhi-002-imperial",
+          "paragraph_id": "c-sanguozhi-002-imperial:l010-c000",
+          "quote": "文皇帝諱丕，字子桓，武帝太子也。中平四年冬，生于譙。",
+          "person_mention_id": "c-sanguozhi-002-imperial:l010-c000:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 187,
+        "year": 187,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "中平四年",
+        "status": "editorial_provisional",
+        "original_quote": "文皇帝諱丕，字子桓，武帝太子也。中平四年冬，生于譙。",
+        "evidence": [
+          {
+            "work_id": "w-sanguozhi",
+            "book_id": "b-sanguozhi-002",
+            "source_id": "s-sanguozhi-002-imperial-7913642",
+            "chapter_id": "c-sanguozhi-002-imperial",
+            "paragraph_id": "c-sanguozhi-002-imperial:l010-c000",
+            "quote": "文皇帝諱丕，字子桓，武帝太子也。中平四年冬，生于譙。",
+            "person_mention_id": "c-sanguozhi-002-imperial:l010-c000:m0004"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（中平）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "中平",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "東漢",
+              "era_name": "中平",
+              "first_year": "184",
+              "last_year": "189"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "中平",
+          "source_number": "四",
+          "start_ce_year": 184,
+          "end_ce_year": 189,
+          "regnal_year": 4
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    },
+    {
+      "id": "le-imperial-tix-jqk-w1o-death",
+      "person_id": "tix_jqk_w1o",
+      "event_type": "death",
+      "source_term": "帝崩于嘉福殿",
+      "source_anchor": {
+        "paragraph_id": "c-sanguozhi-002-imperial:l082-c114",
+        "start": 3,
+        "end": 9,
+        "surface": "帝崩于嘉福殿"
+      },
+      "date_expression": "丁巳",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-002",
+          "source_id": "s-sanguozhi-002-imperial-7913642",
+          "chapter_id": "c-sanguozhi-002-imperial",
+          "paragraph_id": "c-sanguozhi-002-imperial:l082-c114",
+          "quote": "丁巳，帝崩于嘉福殿，時年四十",
+          "person_mention_id": "c-sanguozhi-002-imperial:l082-c114:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本紀所記崩卒；本段月日或相對紀年不足時不另填絕對年。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-sanguozhi-002-imperial"
+}

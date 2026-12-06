@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-bvt-ahp-jpf",
+      "person_id": "bvt_ahp_jpf",
+      "title": "宣宗聖武獻文孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-018c",
+          "source_id": "s-jiutangshu-018c-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-018c-imperial",
+          "paragraph_id": "c-jiutangshu-018c-imperial:l707-c000",
+          "quote": "宣宗聖武獻文孝皇帝諱忱憲宗第十三子母曰孝明皇后鄭氏元和五年六月二十二日生於大明宫長慶元年三月封光王名怡會昌六年三月一日武宗疾篤遺詔立為皇太叔權勾當軍國政事翌日柩前即帝位改",
+          "person_mention_id": "c-jiutangshu-018c-imperial:l707-c000:m0010"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-bvt-ahp-jpf:a01",
+          "paragraph_id": "c-jiutangshu-018c-imperial:l707-c000",
+          "start": 0,
+          "end": 9,
+          "surface": "宣宗聖武獻文孝皇帝",
+          "person_mention_id": "c-jiutangshu-018c-imperial:l707-c000:m0010",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-018c-imperial"
+}

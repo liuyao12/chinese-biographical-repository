@@ -1,0 +1,40 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-hgm-jvn-hle-father",
+      "subject_person_id": "hgm_jvn_hle",
+      "object_person_id": "dkn_ge4_286_AAAAI",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-003",
+          "source_id": "s-jinshu-003-imperial-2603564",
+          "chapter_id": "c-jinshu-003-imperial",
+          "paragraph_id": "c-jinshu-003-imperial:l013-c002",
+          "quote": "武皇帝諱炎，字安世，文帝長子也。寬惠仁厚，沈深有度量。",
+          "subject_person_mention_id": "c-jinshu-003-imperial:l013-c002:m0004",
+          "object_person_mention_id": "c-jinshu-003-imperial:l013-c002:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-003-imperial:l013-c002",
+            "start": 10,
+            "end": 14,
+            "surface": "文帝長子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-003-imperial"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-47p-kjh-ez7",
+      "person_id": "47p_kjh_ez7",
+      "title": "太祖高皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-001",
+          "source_id": "s-nanqishu-001-imperial-1966967",
+          "chapter_id": "c-nanqishu-001-imperial",
+          "paragraph_id": "c-nanqishu-001-imperial:l010-c000",
+          "quote": "太祖高皇帝諱道成，字紹伯，姓蕭氏，小諱鬬將，漢相國蕭何二十四世孫也。何子酇定侯延生侍中彪，彪生",
+          "person_mention_id": "c-nanqishu-001-imperial:l010-c000:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-47p-kjh-ez7:a01",
+          "paragraph_id": "c-nanqishu-001-imperial:l010-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "太祖高皇帝",
+          "person_mention_id": "c-nanqishu-001-imperial:l010-c000:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-nanqishu-001-imperial"
+}

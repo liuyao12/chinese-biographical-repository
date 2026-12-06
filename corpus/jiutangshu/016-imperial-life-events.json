@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-zg8-8az-3y8-birth",
+      "person_id": "zg8_8az_3y8",
+      "event_type": "birth",
+      "source_term": "貞元十一年七月生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-016-imperial:l017-c000",
+        "start": 24,
+        "end": 32,
+        "surface": "貞元十一年七月生"
+      },
+      "date_expression": "貞元十一年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-016",
+          "source_id": "s-jiutangshu-016-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-016-imperial",
+          "paragraph_id": "c-jiutangshu-016-imperial:l017-c000",
+          "quote": "穆宗睿聖文惠孝皇帝諱恒憲宗第三子母曰懿安皇后郭氏貞元十一年七月生於大明宮之别殿初名宥封建安郡王元和元年八月進封遂王五年三月領彰義軍節度大使七年十月冊爲皇太子改今諱十五年正",
+          "person_mention_id": "c-jiutangshu-016-imperial:l017-c000:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 795,
+        "year": 795,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "貞元十一年",
+        "status": "editorial_provisional",
+        "original_quote": "穆宗睿聖文惠孝皇帝諱恒憲宗第三子母曰懿安皇后郭氏貞元十一年七月生於大明宮之别殿初名宥封建安郡王元和元年八月進封遂王五年三月領彰義軍節度大使七年十月冊爲皇太子改今諱十五年正",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-016",
+            "source_id": "s-jiutangshu-016-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-016-imperial",
+            "paragraph_id": "c-jiutangshu-016-imperial:l017-c000",
+            "quote": "穆宗睿聖文惠孝皇帝諱恒憲宗第三子母曰懿安皇后郭氏貞元十一年七月生於大明宮之别殿初名宥封建安郡王元和元年八月進封遂王五年三月領彰義軍節度大使七年十月冊爲皇太子改今諱十五年正",
+            "person_mention_id": "c-jiutangshu-016-imperial:l017-c000:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（貞元）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "貞元",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞元",
+              "first_year": "785",
+              "last_year": "805"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "貞元",
+          "source_number": "十一",
+          "start_ce_year": 785,
+          "end_ce_year": 805,
+          "regnal_year": 11
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-016-imperial"
+}

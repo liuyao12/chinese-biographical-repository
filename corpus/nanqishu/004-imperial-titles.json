@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-iop-ybd-afm",
+      "person_id": "iop_ybd_afm",
+      "title": "鬱林王",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-004",
+          "source_id": "s-nanqishu-004-imperial-1767523",
+          "chapter_id": "c-nanqishu-004-imperial",
+          "paragraph_id": "c-nanqishu-004-imperial:l011-c000",
+          "quote": "鬱林王昭業字元尚，文惠太子長子也。小名法身。",
+          "person_mention_id": "c-nanqishu-004-imperial:l011-c000:m0003"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-iop-ybd-afm:a01",
+          "paragraph_id": "c-nanqishu-004-imperial:l011-c000",
+          "start": 0,
+          "end": 3,
+          "surface": "鬱林王",
+          "person_mention_id": "c-nanqishu-004-imperial:l011-c000:m0003",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-nanqishu-004-imperial"
+}

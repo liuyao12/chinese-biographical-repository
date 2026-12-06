@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "ral_4wf_2om",
+  "canonical_person_id": "ral_4wf_2om",
+  "label": "李柷（唐哀帝）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "柷"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-ral-4wf-2om",
+      "person_id": "ral_4wf_2om",
+      "title": "哀皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-020c",
+          "source_id": "s-jiutangshu-020下-imperial-2607902",
+          "chapter_id": "c-jiutangshu-020下-imperial",
+          "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+          "person_mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004",
+          "quote_passage_ref": "data/corpus/jiutangshu/020下-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-ral-4wf-2om:a01",
+          "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+          "start": 0,
+          "end": 3,
+          "surface": "哀皇帝",
+          "person_mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 20,
+      "category": "",
+      "title": "《舊唐書》卷20下（宗室選段）",
+      "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-020下-imperial:l010-c002"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-020下-imperial:l010-c002:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-020下-imperial:l010-c002:m0004": "c-jiutangshu-020下-imperial:l010-c002"
+      },
+      "mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004",
+          "mention_ids": [
+            "c-jiutangshu-020下-imperial:l010-c002:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-020c",
+      "chapter_id": "c-jiutangshu-020下-imperial",
+      "source_id": "s-jiutangshu-020下-imperial-2607902",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/020下-imperial.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-020下-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-020c",
+      "source_id": "s-jiutangshu-020下-imperial-2607902",
+      "chapter_ref": "data/corpus/jiutangshu/020下-imperial.json"
+    }
+  ],
+  "relations": [],
+  "related_people": {
+    "ral_4wf_2om": "李柷（唐哀帝）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-ral-4wf-2om",
+      "person_id": "ral_4wf_2om",
+      "title": "唐哀帝",
+      "surname": "李",
+      "ming": "柷",
+      "chapter_id": "c-jiutangshu-020下-imperial",
+      "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+      "person_mention_ids": [
+        "c-jiutangshu-020下-imperial:l010-c002:m0004"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《舊唐書》卷1",
+          "url": "https://github.com/kanripo/KR2a0026/blob/d9dad87d92de19bffeaf97a85c58d2967fafda92/KR2a0026_001.txt",
+          "quote": "髙祖神堯大聖大光孝皇帝姓李氏諱淵",
+          "scope": "primary_clan_attestation",
+          "source_commit": "d9dad87d92de19bffeaf97a85c58d2967fafda92"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-020c",
+      "source_id": "s-jiutangshu-020下-imperial-2607902",
+      "quote_passage_ref": "data/corpus/jiutangshu/020下-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "ral_4wf_2om"
+  ],
+  "preferred_relations": [],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

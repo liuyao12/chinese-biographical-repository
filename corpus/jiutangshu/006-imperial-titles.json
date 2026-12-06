@@ -1,0 +1,112 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-53v-rdd-jrj",
+      "person_id": "53v_rdd_jrj",
+      "title": "則天皇后武",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "quote": "則天皇后武氏諱曌并州文水人也父士彠隋大業末為鷹揚府隊正髙祖行軍於汾晉每休止其家義旗初起從平京城貞觀中累遷工部尚書荆州都督封應國公初則天年十四時太宗聞其羙容止召入宫立",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-53v-rdd-jrj:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "則天皇后武",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "th-imperial-53v-rdd-jrj-acclamation",
+      "person_id": "53v_rdd_jrj",
+      "title": "聖神皇帝",
+      "kind": "imperial_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "乙酉",
+          "evidence": [
+            {
+              "work_id": "w-jiutangshu",
+              "book_id": "b-jiutangshu-006",
+              "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+              "chapter_id": "c-jiutangshu-006-imperial",
+              "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+              "quote": "九月九日壬午革唐命改國號為周改元為天授大赦天下賜酺七日乙酉加尊號曰聖神皇帝降皇帝為皇嗣",
+              "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+          "quote": "九月九日壬午革唐命改國號為周改元為天授大赦天下賜酺七日乙酉加尊號曰聖神皇帝降皇帝為皇嗣",
+          "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-53v-rdd-jrj-acclamation:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+          "start": 33,
+          "end": 37,
+          "surface": "聖神皇帝",
+          "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "稱號與受尊號之事見於本紀明文。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-006-imperial"
+}

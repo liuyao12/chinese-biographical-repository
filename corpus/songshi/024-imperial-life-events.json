@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-4us-olj-ysw-birth",
+      "person_id": "4us_olj_ysw",
+      "event_type": "birth",
+      "source_term": "大觀元年五月乙巳生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-024-imperial:l017-c000",
+        "start": 38,
+        "end": 47,
+        "surface": "大觀元年五月乙巳生"
+      },
+      "date_expression": "大觀元年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-024",
+          "source_id": "s-songshi-024-imperial-144d5640186b",
+          "chapter_id": "c-songshi-024-imperial",
+          "paragraph_id": "c-songshi-024-imperial:l017-c000",
+          "quote": "高宗受命中興全功至德聖神武文昭仁憲孝皇帝諱構字德基徽宗第九子母曰顯仁皇后韋氏大觀元年五月乙巳生東京之大内赤光照室八月丁丑賜名授定武軍節度使檢校太尉封蜀國公二年正月庚申封廣平郡王宣和三年十二月壬",
+          "person_mention_id": "c-songshi-024-imperial:l017-c000:m0021"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1107,
+        "year": 1107,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "大觀元年",
+        "status": "editorial_provisional",
+        "original_quote": "高宗受命中興全功至德聖神武文昭仁憲孝皇帝諱構字德基徽宗第九子母曰顯仁皇后韋氏大觀元年五月乙巳生東京之大内赤光照室八月丁丑賜名授定武軍節度使檢校太尉封蜀國公二年正月庚申封廣平郡王宣和三年十二月壬",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-024",
+            "source_id": "s-songshi-024-imperial-144d5640186b",
+            "chapter_id": "c-songshi-024-imperial",
+            "paragraph_id": "c-songshi-024-imperial:l017-c000",
+            "quote": "高宗受命中興全功至德聖神武文昭仁憲孝皇帝諱構字德基徽宗第九子母曰顯仁皇后韋氏大觀元年五月乙巳生東京之大内赤光照室八月丁丑賜名授定武軍節度使檢校太尉封蜀國公二年正月庚申封廣平郡王宣和三年十二月壬",
+            "person_mention_id": "c-songshi-024-imperial:l017-c000:m0021"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（大觀）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "大觀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北宋",
+              "era_name": "大觀",
+              "first_year": "1107",
+              "last_year": "1110"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "大觀",
+          "source_number": "元",
+          "start_ce_year": 1107,
+          "end_ce_year": 1110,
+          "regnal_year": 1
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-024-imperial"
+}

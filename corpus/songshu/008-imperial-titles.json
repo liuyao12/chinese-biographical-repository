@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-cti-o52-4nz",
+      "person_id": "cti_o52_4nz",
+      "title": "太宗明皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-008",
+          "source_id": "s-songshu-008-imperial-2309997",
+          "chapter_id": "c-songshu-008-imperial",
+          "paragraph_id": "c-songshu-008-imperial:l002-c000",
+          "quote": "太宗明皇帝諱彧，字休炳，小字榮期，文帝第十一子也。",
+          "person_mention_id": "c-songshu-008-imperial:l002-c000:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-cti-o52-4nz:a01",
+          "paragraph_id": "c-songshu-008-imperial:l002-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "太宗明皇帝",
+          "person_mention_id": "c-songshu-008-imperial:l002-c000:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-008-imperial"
+}

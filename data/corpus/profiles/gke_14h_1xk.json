@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
       "paragraph_ids": [
         "c-sanguozhi-004-jin044-zhengmao:parent"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-004",
       "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
       "source_id": "s-sanguozhi-004-jin044-zhengmao",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json",
+      "quote_span": [
+        0,
+        20
+      ]
     },
     {
       "number": 9,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "肇有當世才度為散騎常侍屯騎校尉眀帝寢疾方與燕王宇等屬以後事帝意尋變詔肇以侯歸第正始中薨追贈衛將軍子興嗣初文帝分休户三百封肇弟纂為列侯後為殄呉將軍薨追贈前將軍",
       "paragraph_ids": [
         "c-sanguozhi-009-caoxiu:p007"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-sanguozhi-009",
       "chapter_id": "c-sanguozhi-009-caoxiu",
       "source_id": "s-sanguozhi-009-caoxiu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/009-caoxiu.json",
+      "quote_span": [
+        0,
+        78
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,51 +97,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-004",
       "source_id": "s-sanguozhi-004-jin044-zhengmao",
-      "source": {
-        "title": "三國志陳留王紀",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=8746774",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8746774",
-        "revision_id": 8746774,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin044-zhengmao/external/sg4-ws8746774.wikitext",
-        "wikitext_sha256": "b7d193dc3fadd4d04f4fb892ba2e6b308bff1bf2053585f7af296ffc9c4f5bab",
-        "raw_file_sha256": "b7d193dc3fadd4d04f4fb892ba2e6b308bff1bf2053585f7af296ffc9c4f5bab"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
     },
     {
       "chapter_id": "c-sanguozhi-009-caoxiu",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caoxiu",
-      "source": {
-        "title": "三國志卷九曹休完整本傳及附敘",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "accessed_on": "2026-10-19",
-        "edition": "四庫全書數位固定見證；未核影像",
-        "extent": "曹休本傳及肇、纂附敘與裴注引文；原行272–308，下一曹真309不含。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://github.com/kanripo/KR2a0012",
-        "rights": "古代正文與公開Kanripo轉錄",
-        "raw_sha256": "dd430a2e31130eb1c392b1e2a034686685fed0366ff713ece75226ba8cdedf03",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "刪原行尾¶與頁標並串接；各注層只移除行內注釋括號語法，原字符逐字映射；不改顔逺/襄陽/呉等字。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/009-caoxiu.json"
     }
   ],
   "relations": [
@@ -152,9 +123,9 @@
           "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
           "source_id": "s-sanguozhi-004-jin044-zhengmao",
           "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
-          "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
           "subject_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0000",
-          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014"
+          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -169,7 +140,36 @@
     "gke_14h_1xk_A": "曹奐〔字景明〕"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-gke-14h-1xk",
+      "person_id": "gke_14h_1xk",
+      "title": null,
+      "surname": "曹",
+      "ming": "宇",
+      "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
+      "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
+      "person_mention_ids": [
+        "c-sanguozhi-004-jin044-zhengmao:parent:m0014"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《三國志》卷1",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2585429",
+          "quote": "姓曹，諱操",
+          "scope": "primary_clan_attestation",
+          "source_revision": 2585429
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-004",
+      "source_id": "s-sanguozhi-004-jin044-zhengmao",
+      "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
+    }
+  ],
   "person_ids": [
     "gke_14h_1xk"
   ],
@@ -189,9 +189,9 @@
           "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
           "source_id": "s-sanguozhi-004-jin044-zhengmao",
           "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
-          "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
           "subject_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0000",
-          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014"
+          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-li6-2dn-bv6",
+      "person_id": "li6_2dn_bv6",
+      "title": "太宗英文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "quote": "太宗英文皇帝，讳窝阔台，太祖第三子。母曰光献皇后，弘吉剌氏。",
+          "person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-li6-2dn-bv6:a01",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "start": 0,
+          "end": 6,
+          "surface": "太宗英文皇帝",
+          "person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-yuanshi-002-qx-imperial"
+}

@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-35b-35i-0xw-birth",
+      "person_id": "35b_35i_0xw",
+      "event_type": "birth",
+      "source_term": "元和四年六月七日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-017a-imperial:l015-c000",
+        "start": 28,
+        "end": 37,
+        "surface": "元和四年六月七日生"
+      },
+      "date_expression": "元和四年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-017a",
+          "source_id": "s-jiutangshu-017a-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-017a-imperial",
+          "paragraph_id": "c-jiutangshu-017a-imperial:l015-c000",
+          "quote": "敬宗文宗上敬宗睿武昭愍孝皇帝諱湛穆宗長子母曰恭僖太后王氏元和四年六月七日生於東内之别殿長慶元年三月封景王二年十二月立為皇太子四年正月壬申穆宗崩癸酉皇太子即位柩前時年十六甲子左僕射韓",
+          "person_mention_id": "c-jiutangshu-017a-imperial:l015-c000:m0015"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 809,
+        "year": 809,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "元和四年",
+        "status": "editorial_provisional",
+        "original_quote": "敬宗文宗上敬宗睿武昭愍孝皇帝諱湛穆宗長子母曰恭僖太后王氏元和四年六月七日生於東内之别殿長慶元年三月封景王二年十二月立為皇太子四年正月壬申穆宗崩癸酉皇太子即位柩前時年十六甲子左僕射韓",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-017a",
+            "source_id": "s-jiutangshu-017a-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-017a-imperial",
+            "paragraph_id": "c-jiutangshu-017a-imperial:l015-c000",
+            "quote": "敬宗文宗上敬宗睿武昭愍孝皇帝諱湛穆宗長子母曰恭僖太后王氏元和四年六月七日生於東内之别殿長慶元年三月封景王二年十二月立為皇太子四年正月壬申穆宗崩癸酉皇太子即位柩前時年十六甲子左僕射韓",
+            "person_mention_id": "c-jiutangshu-017a-imperial:l015-c000:m0015"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元和）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "元和",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "元和",
+              "first_year": "806",
+              "last_year": "820"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "元和",
+          "source_number": "四",
+          "start_ce_year": 806,
+          "end_ce_year": 820,
+          "regnal_year": 4
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-017a-imperial"
+}

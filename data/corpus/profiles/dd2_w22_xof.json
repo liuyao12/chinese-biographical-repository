@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "dd2_w22_xof",
+  "canonical_person_id": "dd2_w22_xof",
+  "label": "完顏璟（金章宗）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "璟"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-dd2-w22-xof",
+      "person_id": "dd2_w22_xof",
+      "title": "文义武神圣英孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshi",
+          "book_id": "b-jinshi-009",
+          "source_id": "s-jinshi-009-qx-imperial-ccb724a99a6e",
+          "chapter_id": "c-jinshi-009-qx-imperial",
+          "paragraph_id": "c-jinshi-009-qx-imperial:l001-c007",
+          "person_mention_id": "c-jinshi-009-qx-imperial:l001-c007:m0011",
+          "quote_passage_ref": "data/corpus/jinshi/009-qx-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-dd2-w22-xof:a01",
+          "paragraph_id": "c-jinshi-009-qx-imperial:l001-c007",
+          "start": 0,
+          "end": 9,
+          "surface": "文义武神圣英孝皇帝",
+          "person_mention_id": "c-jinshi-009-qx-imperial:l001-c007:m0011",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 9,
+      "category": "",
+      "title": "《金史》卷9（宗室選段）",
+      "paragraph_id": "c-jinshi-009-qx-imperial:l001-c007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshi-009-qx-imperial:l001-c007"
+      ],
+      "mention_ids": [
+        "c-jinshi-009-qx-imperial:l001-c007:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshi-009-qx-imperial:l001-c007:m0011": "c-jinshi-009-qx-imperial:l001-c007"
+      },
+      "mention_id": "c-jinshi-009-qx-imperial:l001-c007:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshi-009-qx-imperial:l001-c007:m0011",
+          "mention_ids": [
+            "c-jinshi-009-qx-imperial:l001-c007:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshi",
+      "book_id": "b-jinshi-009",
+      "chapter_id": "c-jinshi-009-qx-imperial",
+      "source_id": "s-jinshi-009-qx-imperial-ccb724a99a6e",
+      "work_title": "金史",
+      "chapter_ref": "data/corpus/jinshi/009-qx-imperial.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshi-009-qx-imperial",
+      "work_id": "w-jinshi",
+      "book_id": "b-jinshi-009",
+      "source_id": "s-jinshi-009-qx-imperial-ccb724a99a6e",
+      "chapter_ref": "data/corpus/jinshi/009-qx-imperial.json"
+    }
+  ],
+  "relations": [],
+  "related_people": {
+    "dd2_w22_xof": "完顏璟（金章宗）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-dd2-w22-xof",
+      "person_id": "dd2_w22_xof",
+      "title": "金章宗",
+      "surname": "完顏",
+      "ming": "璟",
+      "chapter_id": "c-jinshi-009-qx-imperial",
+      "paragraph_id": "c-jinshi-009-qx-imperial:l001-c007",
+      "person_mention_ids": [
+        "c-jinshi-009-qx-imperial:l001-c007:m0011"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《金史》卷66",
+          "url": "https://github.com/kanripo/KR2a0035/blob/9790acac1ae5e9e1cd36f467ebcbace38a7169c6/KR2a0035_066.txt",
+          "quote": "完顔十二部皆以部為氏宣宗詔宗室皆書姓氏",
+          "scope": "primary_clan_attestation",
+          "source_commit": "9790acac1ae5e9e1cd36f467ebcbace38a7169c6"
+        }
+      ],
+      "work_id": "w-jinshi",
+      "book_id": "b-jinshi-009",
+      "source_id": "s-jinshi-009-qx-imperial-ccb724a99a6e",
+      "quote_passage_ref": "data/corpus/jinshi/009-qx-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "dd2_w22_xof"
+  ],
+  "preferred_relations": [],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

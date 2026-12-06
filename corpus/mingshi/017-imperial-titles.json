@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-65k-kwu-jae",
+      "person_id": "65k_kwu_jae",
+      "title": "文廣武洪仁大孝肅皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-017",
+          "source_id": "s-mingshi-017-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-017-imperial",
+          "paragraph_id": "c-mingshi-017-imperial:l019-c013",
+          "quote": "文廣武洪仁大孝肅皇帝諱厚熜憲宗孫也父興獻王祐杬國安陸正德十四年薨帝年十有三以世子理國事十六年三月辛酉未除服特命襲封丙寅武宗崩無嗣慈夀皇太后與大學士楊廷和定䇿遣大學士梁儲定國公",
+          "person_mention_id": "c-mingshi-017-imperial:l019-c013:m0011"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-65k-kwu-jae:a01",
+          "paragraph_id": "c-mingshi-017-imperial:l019-c013",
+          "start": 0,
+          "end": 10,
+          "surface": "文廣武洪仁大孝肅皇帝",
+          "person_mention_id": "c-mingshi-017-imperial:l019-c013:m0011",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-mingshi-017-imperial"
+}

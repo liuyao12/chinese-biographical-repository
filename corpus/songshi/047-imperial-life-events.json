@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-fgl-xc6-spu-birth",
+      "person_id": "fgl_xc6_spu",
+      "event_type": "birth",
+      "source_term": "咸淳七年九月已丑生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-047-imperial:l017-c000",
+        "start": 16,
+        "end": 25,
+        "surface": "咸淳七年九月已丑生"
+      },
+      "date_expression": "咸淳七年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-047",
+          "source_id": "s-songshi-047-imperial-144d5640186b",
+          "chapter_id": "c-songshi-047-imperial",
+          "paragraph_id": "c-songshi-047-imperial:l017-c000",
+          "quote": "瀛國公名㬎度宗皇帝子也母曰全皇后咸淳七年九月已丑生於臨安府之大内九年十一月授左衞上將軍封嘉國公十年七月癸未度宗崩奉遺詔即皇帝位於柩前年四嵗謝太后臨朝稱詔甲申兄",
+          "person_mention_id": "c-songshi-047-imperial:l017-c000:m0004"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1271,
+        "year": 1271,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "咸淳七年",
+        "status": "editorial_provisional",
+        "original_quote": "瀛國公名㬎度宗皇帝子也母曰全皇后咸淳七年九月已丑生於臨安府之大内九年十一月授左衞上將軍封嘉國公十年七月癸未度宗崩奉遺詔即皇帝位於柩前年四嵗謝太后臨朝稱詔甲申兄",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-047",
+            "source_id": "s-songshi-047-imperial-144d5640186b",
+            "chapter_id": "c-songshi-047-imperial",
+            "paragraph_id": "c-songshi-047-imperial:l017-c000",
+            "quote": "瀛國公名㬎度宗皇帝子也母曰全皇后咸淳七年九月已丑生於臨安府之大内九年十一月授左衞上將軍封嘉國公十年七月癸未度宗崩奉遺詔即皇帝位於柩前年四嵗謝太后臨朝稱詔甲申兄",
+            "person_mention_id": "c-songshi-047-imperial:l017-c000:m0004"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（咸淳）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "咸淳",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "南宋",
+              "era_name": "咸淳",
+              "first_year": "1265",
+              "last_year": "1274"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "咸淳",
+          "source_number": "七",
+          "start_ce_year": 1265,
+          "end_ce_year": 1274,
+          "regnal_year": 7
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-047-imperial"
+}

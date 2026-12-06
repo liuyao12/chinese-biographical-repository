@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-932-46f-026",
+      "person_id": "932_46f_026",
+      "title": "明皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-003",
+          "source_id": "s-sanguozhi-003-imperial-2085053",
+          "chapter_id": "c-sanguozhi-003-imperial",
+          "paragraph_id": "c-sanguozhi-003-imperial:l010-c000",
+          "quote": "明皇帝諱叡，字元仲，文帝太子也。生而太祖愛之，常令在左右。",
+          "person_mention_id": "c-sanguozhi-003-imperial:l010-c000:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-932-46f-026:a01",
+          "paragraph_id": "c-sanguozhi-003-imperial:l010-c000",
+          "start": 0,
+          "end": 3,
+          "surface": "明皇帝",
+          "person_mention_id": "c-sanguozhi-003-imperial:l010-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-sanguozhi-003-imperial"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-tni-m8t-28z",
+      "person_id": "tni_m8t_28z",
+      "title": "文帝上太祖文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-001",
+          "source_id": "s-zhoushu-001-imperial-77b2c618f45b",
+          "chapter_id": "c-zhoushu-001-imperial",
+          "paragraph_id": "c-zhoushu-001-imperial:l012-c002",
+          "quote": "文帝上太祖文皇帝姓宇文氏諱泰字黒獺代武川人也其先出自炎帝神農氏為黄帝所滅子孫遯居朔野有葛烏菟者雄武多算略鮮卑慕之奉以為主遂總十二部落世為大人其後曰普回因狩得玉璽三紐有文曰皇帝璽",
+          "person_mention_id": "c-zhoushu-001-imperial:l012-c002:m0013"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-tni-m8t-28z:a01",
+          "paragraph_id": "c-zhoushu-001-imperial:l012-c002",
+          "start": 0,
+          "end": 8,
+          "surface": "文帝上太祖文皇帝",
+          "person_mention_id": "c-zhoushu-001-imperial:l012-c002:m0013",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-zhoushu-001-imperial"
+}

@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-zef-0cw-phg-birth",
+      "person_id": "zef_0cw_phg",
+      "event_type": "birth",
+      "source_term": "乾道四年十月丙午生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-037-imperial:l017-c000",
+        "start": 56,
+        "end": 65,
+        "surface": "乾道四年十月丙午生"
+      },
+      "date_expression": "乾道四年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-037",
+          "source_id": "s-songshi-037-imperial-144d5640186b",
+          "chapter_id": "c-songshi-037-imperial",
+          "paragraph_id": "c-songshi-037-imperial:l017-c000",
+          "quote": "寧宗法天備道純徳茂功仁文哲武聖睿恭孝皇帝諱擴光宗第二子也母曰慈懿皇后李氏光宗為恭王慈懿夣日墜于庭以手承之已而有娠乾道四年十月丙午生于王邸五年五月賜今名十一月乙丑授右千牛衞大將軍七年光宗為皇太子",
+          "person_mention_id": "c-songshi-037-imperial:l017-c000:m0021"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1168,
+        "year": 1168,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "乾道四年",
+        "status": "editorial_provisional",
+        "original_quote": "寧宗法天備道純徳茂功仁文哲武聖睿恭孝皇帝諱擴光宗第二子也母曰慈懿皇后李氏光宗為恭王慈懿夣日墜于庭以手承之已而有娠乾道四年十月丙午生于王邸五年五月賜今名十一月乙丑授右千牛衞大將軍七年光宗為皇太子",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-037",
+            "source_id": "s-songshi-037-imperial-144d5640186b",
+            "chapter_id": "c-songshi-037-imperial",
+            "paragraph_id": "c-songshi-037-imperial:l017-c000",
+            "quote": "寧宗法天備道純徳茂功仁文哲武聖睿恭孝皇帝諱擴光宗第二子也母曰慈懿皇后李氏光宗為恭王慈懿夣日墜于庭以手承之已而有娠乾道四年十月丙午生于王邸五年五月賜今名十一月乙丑授右千牛衞大將軍七年光宗為皇太子",
+            "person_mention_id": "c-songshi-037-imperial:l017-c000:m0021"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（乾道）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "乾道",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "南宋",
+              "era_name": "乾道",
+              "first_year": "1165",
+              "last_year": "1173"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "乾道",
+          "source_number": "四",
+          "start_ce_year": 1165,
+          "end_ce_year": 1173,
+          "regnal_year": 4
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-037-imperial"
+}

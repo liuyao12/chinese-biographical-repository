@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-7e0-f69-1ac",
+      "person_id": "7e0_f69_1ac",
+      "title": "孝惠皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-004",
+          "source_id": "s-jinshu-004-imperial-2317129",
+          "chapter_id": "c-jinshu-004-imperial",
+          "paragraph_id": "c-jinshu-004-imperial:l011-c000",
+          "quote": "孝惠皇帝諱衷，字正度，武帝第二子也。泰始三年，立爲皇太子，時年九歲。",
+          "person_mention_id": "c-jinshu-004-imperial:l011-c000:m0005"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-7e0-f69-1ac:a01",
+          "paragraph_id": "c-jinshu-004-imperial:l011-c000",
+          "start": 0,
+          "end": 4,
+          "surface": "孝惠皇帝",
+          "person_mention_id": "c-jinshu-004-imperial:l011-c000:m0005",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-004-imperial"
+}

@@ -11,7 +11,56 @@
     "奐",
     "景明"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-imperial-gke-14h-1xk-A",
+      "person_id": "gke_14h_1xk_A",
+      "title": "陳留王",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-004",
+          "source_id": "s-sanguozhi-004-jin044-zhengmao",
+          "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
+          "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
+          "person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0004",
+          "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-gke-14h-1xk-A:a01",
+          "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
+          "start": 0,
+          "end": 3,
+          "surface": "陳留王",
+          "person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -23,7 +72,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
       "paragraph_ids": [
         "c-sanguozhi-004-jin044-zhengmao:parent"
       ],
@@ -65,7 +113,12 @@
       "book_id": "b-sanguozhi-004",
       "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
       "source_id": "s-sanguozhi-004-jin044-zhengmao",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json",
+      "quote_span": [
+        0,
+        20
+      ]
     },
     {
       "number": 43,
@@ -76,7 +129,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "必由之。」太子位於是乃定。太子親拜謝濤。及武帝受禪，以濤守大鴻臚，護送陳留王詣鄴。泰始初，加奉車都尉，進爵新遝伯。",
       "paragraph_ids": [
         "c-jinshu-043-shantao:line019"
       ],
@@ -100,7 +152,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-shantao",
       "source_id": "s-jinshu-043-shantao",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-shantao.json",
+      "quote_span": [
+        120,
+        177
+      ]
     },
     {
       "number": 44,
@@ -111,7 +168,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "議立明堂辟雍，精選博士，袤舉劉毅、劉寔、程咸、庾峻，後並至公輔大位。及常道鄉公立，與議定策，進封安城鄉侯，邑千戶。景元初，疾病失明，屢乞骸骨，不許。拜光祿大夫。五等初建，封密陵伯。",
       "paragraph_ids": [
         "c-jinshu-044-zhengmao:line015"
       ],
@@ -135,7 +191,12 @@
       "book_id": "b-jinshu-044",
       "chapter_id": "c-jinshu-044-zhengmao",
       "source_id": "s-jinshu-044-zhengmao",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/044-zhengmao.json",
+      "quote_span": [
+        187,
+        277
+      ]
     }
   ],
   "table_occurrences": [],
@@ -145,79 +206,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-shantao",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-21",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第11行至第47行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-shan-children/reading.json",
-          "source-evidence/jin043-shantao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-shantao.json"
     },
     {
       "chapter_id": "c-jinshu-044-zhengmao",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-044",
       "source_id": "s-jinshu-044-zhengmao",
-      "source": {
-        "title": "晉書卷四十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "revision_id": 1775345,
-        "accessed_on": "2026-11-21",
-        "extent": "固定數位題「鄭袤」題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫固定修訂1775345",
-        "raw_path": "sources/jinshu/wikisource-1775345-raw.wikitext",
-        "wikitext_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "raw_file_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "collation_witnesses": [
-          "source-evidence/jin044-zhengmao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/044-zhengmao.json"
     },
     {
       "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-004",
       "source_id": "s-sanguozhi-004-jin044-zhengmao",
-      "source": {
-        "title": "三國志陳留王紀",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=8746774",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8746774",
-        "revision_id": 8746774,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin044-zhengmao/external/sg4-ws8746774.wikitext",
-        "wikitext_sha256": "b7d193dc3fadd4d04f4fb892ba2e6b308bff1bf2053585f7af296ffc9c4f5bab",
-        "raw_file_sha256": "b7d193dc3fadd4d04f4fb892ba2e6b308bff1bf2053585f7af296ffc9c4f5bab"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
     }
   ],
   "relations": [
@@ -236,9 +239,9 @@
           "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
           "source_id": "s-sanguozhi-004-jin044-zhengmao",
           "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
-          "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
           "subject_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0000",
-          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014"
+          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -253,7 +256,36 @@
     "gke_14h_1xk_A": "曹奐〔字景明〕"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-gke-14h-1xk-A",
+      "person_id": "gke_14h_1xk_A",
+      "title": "魏元帝",
+      "surname": "曹",
+      "ming": "奐",
+      "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
+      "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
+      "person_mention_ids": [
+        "c-sanguozhi-004-jin044-zhengmao:parent:m0004"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《三國志》卷1",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2585429",
+          "quote": "姓曹，諱操",
+          "scope": "primary_clan_attestation",
+          "source_revision": 2585429
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-004",
+      "source_id": "s-sanguozhi-004-jin044-zhengmao",
+      "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
+    }
+  ],
   "person_ids": [
     "gke_14h_1xk_A"
   ],
@@ -273,9 +305,9 @@
           "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
           "source_id": "s-sanguozhi-004-jin044-zhengmao",
           "paragraph_id": "c-sanguozhi-004-jin044-zhengmao:parent",
-          "quote": "陳留王諱奐，字景明，武帝孫，燕王宇子也。",
           "subject_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0000",
-          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014"
+          "object_person_mention_id": "c-sanguozhi-004-jin044-zhengmao:parent:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/004-jin044-zhengmao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
