@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "id": "ym9_6cm_6x3",
+  "canonical_person_id": "ym9_6cm_6x3",
+  "label": "朱泰堪（魯惠王）",
+  "identity_note": "宗支與同名辨識按所引列傳、本紀或壙誌。",
+  "review": "ai_provisional",
+  "names": [
+    "泰堪"
+  ],
+  "titles": [
+    {
+      "id": "th-late-ming116-0049-000-002",
+      "person_id": "ym9_6cm_6x3",
+      "title": "惠王",
+      "kind": "noble_rank",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "person_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-late-ming116-0049-000-002:a01",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "surface": "惠王",
+          "start": 1,
+          "end": 3,
+          "person_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "保持原文爵號；只在明載授封或即位時設立起點。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 116,
+      "category": "",
+      "title": "《明史》卷116（宗支選段）",
+      "paragraph_id": "c-mingshi-116-branches:p0049",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-116-branches:p0049"
+      ],
+      "mention_ids": [
+        "c-mingshi-116-branches:p0049:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-116-branches:p0049:m0003": "c-mingshi-116-branches:p0049"
+      },
+      "mention_id": "c-mingshi-116-branches:p0049:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "mention_ids": [
+            "c-mingshi-116-branches:p0049:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "chapter_id": "c-mingshi-116-branches",
+      "source_id": "s-mingshi-116-ws2594733",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json",
+      "quote_span": [
+        0,
+        105
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "mingshi-101-branches",
+      "cell_id": "mingshi-101-branches-t3-r020-c03",
+      "title": "《明史》卷101（宗支表格選錄）",
+      "year": null,
+      "mention": {
+        "id": "mingshi-101-branches-t3-r020-c03-m0002",
+        "start": 2,
+        "end": 4,
+        "surface": "泰堪",
+        "person_id": "ym9_6cm_6x3",
+        "status": "contextual_provisional",
+        "interpretation_note": "按本房表格欄列及明示父子詞辨識。"
+      },
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-101",
+      "chapter_id": "table-chapter-mingshi-101-branches",
+      "source_id": "table-witness-mingshi-101-branches",
+      "source_revision": "2594717",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-mingshi-116-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "source_id": "s-mingshi-116-ws2594733",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json"
+    },
+    {
+      "chapter_id": "table-chapter-mingshi-101-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-101",
+      "source_id": "table-witness-mingshi-101-branches",
+      "table_source_ref": "mingshi-101-branches"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-mingshi-101-branches-t3-r020-c03-0002",
+      "subject_person_id": "ym9_6cm_6x3",
+      "object_person_id": "i57_eql_nh7_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖嫡一子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "mingshi-101-branches",
+          "table_cell_id": "mingshi-101-branches-t3-r020-c03",
+          "source_id": "table-witness-mingshi-101-branches",
+          "source_revision": "2594717",
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-101",
+          "chapter_id": "table-chapter-mingshi-101-branches",
+          "subject_mention_id": "mingshi-101-branches-t3-r020-c03-m0002",
+          "object_mention_id": "mingshi-101-branches-t3-r020-c03-m0005",
+          "quote_passage_ref": "data/historical-tables/mingshi-101-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依原格直記子輩及同一宗支爵稱辨識。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-late-ming116-0049-010-002",
+      "subject_person_id": "ym9_6cm_6x3_A",
+      "object_person_id": "ym9_6cm_6x3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子惠王泰堪嗣，九年薨。子莊王陽鑄嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "subject_person_mention_id": "c-mingshi-116-branches:p0049:m0014",
+          "object_person_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-116-branches:p0049",
+            "surface": "子惠王泰堪嗣，九年薨。子莊王陽鑄嗣",
+            "start": 0,
+            "end": 17
+          },
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "i57_eql_nh7_BA": "朱肇煇（魯靖王）",
+    "ym9_6cm_6x3": "朱泰堪（魯惠王）",
+    "ym9_6cm_6x3_A": "朱陽鑄（魯莊王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-late-ming116-0049-000-002",
+      "person_id": "ym9_6cm_6x3",
+      "title": "魯惠王",
+      "surname": "朱",
+      "ming": "泰堪",
+      "chapter_id": "c-mingshi-116-branches",
+      "paragraph_id": "c-mingshi-116-branches:p0049",
+      "person_mention_ids": [
+        "c-mingshi-116-branches:p0049:m0003"
+      ],
+      "status": "contextual_provisional",
+      "references": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-001",
+          "source_id": "s-mingshi-001-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-001-imperial",
+          "paragraph_id": "c-mingshi-001-imperial:l019-c002",
+          "title": "《明史》卷1",
+          "url": "https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_001.txt",
+          "quote": "諱元璋字國瑞姓朱氏",
+          "scope": "primary_clan_attestation"
+        }
+      ],
+      "note": "名諱與稱號分存；氏姓承同一宗支，據本紀姓氏明文。",
+      "human_reviewed": false,
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "source_id": "s-mingshi-116-ws2594733",
+      "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+    }
+  ],
+  "person_ids": [
+    "ym9_6cm_6x3"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-mingshi-101-branches-t3-r020-c03-0002",
+      "subject_person_id": "ym9_6cm_6x3",
+      "object_person_id": "i57_eql_nh7_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖嫡一子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "mingshi-101-branches",
+          "table_cell_id": "mingshi-101-branches-t3-r020-c03",
+          "source_id": "table-witness-mingshi-101-branches",
+          "source_revision": "2594717",
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-101",
+          "chapter_id": "table-chapter-mingshi-101-branches",
+          "subject_mention_id": "mingshi-101-branches-t3-r020-c03-m0002",
+          "object_mention_id": "mingshi-101-branches-t3-r020-c03-m0005",
+          "quote_passage_ref": "data/historical-tables/mingshi-101-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依原格直記子輩及同一宗支爵稱辨識。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-late-ming116-0049-010-002",
+      "subject_person_id": "ym9_6cm_6x3_A",
+      "object_person_id": "ym9_6cm_6x3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子惠王泰堪嗣，九年薨。子莊王陽鑄嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "subject_person_mention_id": "c-mingshi-116-branches:p0049:m0014",
+          "object_person_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-116-branches:p0049",
+            "surface": "子惠王泰堪嗣，九年薨。子莊王陽鑄嗣",
+            "start": 0,
+            "end": 17
+          },
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-late-ming116-0049-013-003",
+      "person_id": "ym9_6cm_6x3",
+      "event_type": "death",
+      "source_term": "九年薨",
+      "source_anchor": {
+        "paragraph_id": "c-mingshi-116-branches:p0049",
+        "surface": "九年薨",
+        "start": 7,
+        "end": 10
+      },
+      "date_expression": "九年",
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "person_mention_id": "c-mingshi-116-branches:p0049:m0003",
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "保留原段紀年；相對年、月日與絕對紀年分記，本筆未換算。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "id": "zsl_6sf_764",
+  "canonical_person_id": "zsl_6sf_764",
+  "label": "朱壽鏳（魯敬王）",
+  "identity_note": "宗支與同名辨識按所引列傳、本紀或壙誌。",
+  "review": "ai_provisional",
+  "names": [
+    "壽鏳"
+  ],
+  "titles": [
+    {
+      "id": "th-late-ming116-0049-006-008",
+      "person_id": "zsl_6sf_764",
+      "title": "敬王",
+      "kind": "noble_rank",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "person_mention_id": "c-mingshi-116-branches:p0049:m0212",
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-late-ming116-0049-006-008:a01",
+          "paragraph_id": "c-mingshi-116-branches:p0049",
+          "surface": "敬王",
+          "start": 210,
+          "end": 212,
+          "person_mention_id": "c-mingshi-116-branches:p0049:m0212",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "保持原文爵號；只在明載授封或即位時設立起點。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 116,
+      "category": "",
+      "title": "《明史》卷116（宗支選段）",
+      "paragraph_id": "c-mingshi-116-branches:p0049",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-116-branches:p0049"
+      ],
+      "mention_ids": [
+        "c-mingshi-116-branches:p0049:m0212"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-116-branches:p0049:m0212": "c-mingshi-116-branches:p0049"
+      },
+      "mention_id": "c-mingshi-116-branches:p0049:m0212",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-116-branches:p0049:m0212",
+          "mention_ids": [
+            "c-mingshi-116-branches:p0049:m0212"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "chapter_id": "c-mingshi-116-branches",
+      "source_id": "s-mingshi-116-ws2594733",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json",
+      "quote_span": [
+        177,
+        314
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "mingshi-101-branches",
+      "cell_id": "mingshi-101-branches-t3-r020-c09",
+      "title": "《明史》卷101（宗支表格選錄）",
+      "year": null,
+      "mention": {
+        "id": "mingshi-101-branches-t3-r020-c09-m0002",
+        "start": 2,
+        "end": 4,
+        "surface": "壽鏳",
+        "person_id": "zsl_6sf_764",
+        "status": "contextual_provisional",
+        "interpretation_note": "按本房表格欄列及明示父子詞辨識。"
+      },
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-101",
+      "chapter_id": "table-chapter-mingshi-101-branches",
+      "source_id": "table-witness-mingshi-101-branches",
+      "source_revision": "2594717",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-mingshi-116-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "source_id": "s-mingshi-116-ws2594733",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json"
+    },
+    {
+      "chapter_id": "table-chapter-mingshi-101-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-101",
+      "source_id": "table-witness-mingshi-101-branches",
+      "table_source_ref": "mingshi-101-branches"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-mingshi-101-branches-t3-r020-c09-0002",
+      "subject_person_id": "zsl_6sf_764",
+      "object_person_id": "ym9_6cm_6x3_AAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "恭庶六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "mingshi-101-branches",
+          "table_cell_id": "mingshi-101-branches-t3-r020-c09",
+          "source_id": "table-witness-mingshi-101-branches",
+          "source_revision": "2594717",
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-101",
+          "chapter_id": "table-chapter-mingshi-101-branches",
+          "subject_mention_id": "mingshi-101-branches-t3-r020-c09-m0002",
+          "object_mention_id": "mingshi-101-branches-t3-r020-c09-m0005",
+          "quote_passage_ref": "data/historical-tables/mingshi-101-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依原格直記子輩及同一宗支爵稱辨識。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "ym9_6cm_6x3_AAAAA": "朱頤坦（魯恭王）",
+    "zsl_6sf_764": "朱壽鏳（魯敬王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-late-ming116-0049-006-008",
+      "person_id": "zsl_6sf_764",
+      "title": "魯敬王",
+      "surname": "朱",
+      "ming": "壽鏳",
+      "chapter_id": "c-mingshi-116-branches",
+      "paragraph_id": "c-mingshi-116-branches:p0049",
+      "person_mention_ids": [
+        "c-mingshi-116-branches:p0049:m0212"
+      ],
+      "status": "contextual_provisional",
+      "references": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-001",
+          "source_id": "s-mingshi-001-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-001-imperial",
+          "paragraph_id": "c-mingshi-001-imperial:l019-c002",
+          "title": "《明史》卷1",
+          "url": "https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_001.txt",
+          "quote": "諱元璋字國瑞姓朱氏",
+          "scope": "primary_clan_attestation"
+        }
+      ],
+      "note": "名諱與稱號分存；氏姓承同一宗支，據本紀姓氏明文。",
+      "human_reviewed": false,
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "source_id": "s-mingshi-116-ws2594733",
+      "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+    }
+  ],
+  "person_ids": [
+    "zsl_6sf_764"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-mingshi-101-branches-t3-r020-c09-0002",
+      "subject_person_id": "zsl_6sf_764",
+      "object_person_id": "ym9_6cm_6x3_AAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "恭庶六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "mingshi-101-branches",
+          "table_cell_id": "mingshi-101-branches-t3-r020-c09",
+          "source_id": "table-witness-mingshi-101-branches",
+          "source_revision": "2594717",
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-101",
+          "chapter_id": "table-chapter-mingshi-101-branches",
+          "subject_mention_id": "mingshi-101-branches-t3-r020-c09-m0002",
+          "object_mention_id": "mingshi-101-branches-t3-r020-c09-m0005",
+          "quote_passage_ref": "data/historical-tables/mingshi-101-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "依原格直記子輩及同一宗支爵稱辨識。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

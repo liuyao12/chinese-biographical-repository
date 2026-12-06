@@ -35,6 +35,12 @@ def chuji_parentage_valid(a, paragraphs, assertions):
     q = a.get('qualifiers', {})
     if q.get('adoption_basis') == 'sanguozhi_wei_adoption_unknown_parentage':
         return sanguozhi_wei_adoption_valid(a, paragraphs)
+    if q.get('adoption_basis') == 'qingshigao_named_lineage_heir':
+        try:
+            from scripts.qing_adoption import named_qing_heir_valid
+        except ImportError:
+            from qing_adoption import named_qing_heir_valid
+        return named_qing_heir_valid(a, paragraphs, assertions)
     if q.get('adoption_basis') == 'qi049_named_chu_ji':
         try: from scripts.qi049_zhang_chuji import valid as qi049_chuji
         except ImportError: from qi049_zhang_chuji import valid as qi049_chuji

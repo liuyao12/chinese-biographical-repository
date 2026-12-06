@@ -8,7 +8,8 @@
   "names": [
     "元璋",
     "太祖長子",
-    "太祖第四子"
+    "太祖第四子",
+    "太祖"
   ],
   "titles": [
     {
@@ -178,6 +179,84 @@
         0,
         89
       ]
+    },
+    {
+      "number": 116,
+      "category": "",
+      "title": "《明史》卷116（宗支選段）",
+      "paragraph_id": "c-mingshi-116-branches:p0048",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-116-branches:p0048"
+      ],
+      "mention_ids": [
+        "c-mingshi-116-branches:p0048:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-116-branches:p0048:m0005": "c-mingshi-116-branches:p0048"
+      },
+      "mention_id": "c-mingshi-116-branches:p0048:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-116-branches:p0048:m0005",
+          "mention_ids": [
+            "c-mingshi-116-branches:p0048:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "chapter_id": "c-mingshi-116-branches",
+      "source_id": "s-mingshi-116-ws2594733",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json",
+      "quote_span": [
+        0,
+        107
+      ]
+    },
+    {
+      "number": 118,
+      "category": "",
+      "title": "《明史》卷118（宗支選段）",
+      "paragraph_id": "c-mingshi-118-branches:p0015",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-118-branches:p0015"
+      ],
+      "mention_ids": [
+        "c-mingshi-118-branches:p0015:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-118-branches:p0015:m0005": "c-mingshi-118-branches:p0015"
+      },
+      "mention_id": "c-mingshi-118-branches:p0015:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-118-branches:p0015:m0005",
+          "mention_ids": [
+            "c-mingshi-118-branches:p0015:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-118",
+      "chapter_id": "c-mingshi-118-branches",
+      "source_id": "s-mingshi-118-ws2625890",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/118-branches.json",
+      "quote_span": [
+        0,
+        107
+      ]
     }
   ],
   "table_occurrences": [],
@@ -202,6 +281,20 @@
       "book_id": "b-mingshi-115",
       "source_id": "s-mingshi-115-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/115-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-116-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-116",
+      "source_id": "s-mingshi-116-ws2594733",
+      "chapter_ref": "data/corpus/mingshi/116-branches.json"
+    },
+    {
+      "chapter_id": "c-mingshi-118-branches",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-118",
+      "source_id": "s-mingshi-118-ws2625890",
+      "chapter_ref": "data/corpus/mingshi/118-branches.json"
     }
   ],
   "relations": [
@@ -270,12 +363,80 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-late-ming116-0048-002-000",
+      "subject_person_id": "i57_eql_nh7_B",
+      "object_person_id": "i57_eql_nh7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "魯荒王檀，太祖第十子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0048",
+          "subject_person_mention_id": "c-mingshi-116-branches:p0048:m0003",
+          "object_person_mention_id": "c-mingshi-116-branches:p0048:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-116-branches:p0048",
+            "surface": "魯荒王檀，太祖第十子",
+            "start": 0,
+            "end": 10
+          },
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-late-ming118-0015-004-000",
+      "subject_person_id": "i57_eql_nh7_A",
+      "object_person_id": "i57_eql_nh7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "唐定王桱，太祖第二十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-118",
+          "source_id": "s-mingshi-118-ws2625890",
+          "chapter_id": "c-mingshi-118-branches",
+          "paragraph_id": "c-mingshi-118-branches:p0015",
+          "subject_person_mention_id": "c-mingshi-118-branches:p0015:m0003",
+          "object_person_mention_id": "c-mingshi-118-branches:p0015:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-118-branches:p0015",
+            "surface": "唐定王桱，太祖第二十三子",
+            "start": 0,
+            "end": 12
+          },
+          "quote_passage_ref": "data/corpus/mingshi/118-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "9wn_p1j_czk": "朱標（明懿文太子）",
     "dt6_9zd_xoh": "朱棣（明成祖）",
-    "i57_eql_nh7": "朱元璋（明太祖）"
+    "i57_eql_nh7": "朱元璋（明太祖）",
+    "i57_eql_nh7_A": "朱桱（唐定王）",
+    "i57_eql_nh7_B": "朱檀（魯荒王）"
   },
   "dates": [],
   "name_components": [
@@ -365,6 +526,72 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-late-ming116-0048-002-000",
+      "subject_person_id": "i57_eql_nh7_B",
+      "object_person_id": "i57_eql_nh7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "魯荒王檀，太祖第十子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-116",
+          "source_id": "s-mingshi-116-ws2594733",
+          "chapter_id": "c-mingshi-116-branches",
+          "paragraph_id": "c-mingshi-116-branches:p0048",
+          "subject_person_mention_id": "c-mingshi-116-branches:p0048:m0003",
+          "object_person_mention_id": "c-mingshi-116-branches:p0048:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-116-branches:p0048",
+            "surface": "魯荒王檀，太祖第十子",
+            "start": 0,
+            "end": 10
+          },
+          "quote_passage_ref": "data/corpus/mingshi/116-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-late-ming118-0015-004-000",
+      "subject_person_id": "i57_eql_nh7_A",
+      "object_person_id": "i57_eql_nh7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "唐定王桱，太祖第二十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-118",
+          "source_id": "s-mingshi-118-ws2625890",
+          "chapter_id": "c-mingshi-118-branches",
+          "paragraph_id": "c-mingshi-118-branches:p0015",
+          "subject_person_mention_id": "c-mingshi-118-branches:p0015:m0003",
+          "object_person_mention_id": "c-mingshi-118-branches:p0015:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-118-branches:p0015",
+            "surface": "唐定王桱，太祖第二十三子",
+            "start": 0,
+            "end": 12
+          },
+          "quote_passage_ref": "data/corpus/mingshi/118-branches.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段親屬語與先後敘述辨明所指。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
