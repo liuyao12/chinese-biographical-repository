@@ -136,7 +136,8 @@ def table_name_component_errors(name, tables):
         return errors + ['姓名組件表格引句須完整對應原格']
     mention = next((m for m in cell.get('person_mentions', [])
                     if m['id'] == name.get('person_mention_id')), None)
-    spelling = ''.join(name.get(key) or '' for key in ('surname', 'ming'))
+    contextual = name.get('surname_basis', {}).get('kind') == 'contextual_surname_from_table_brother'
+    spelling = name.get('ming') if contextual else ''.join(name.get(key) or '' for key in ('surname', 'ming'))
     if (not mention or mention.get('person_id') != name.get('person_id')
             or not spelling or mention.get('surface') != spelling
             or type(mention.get('start')) is not int or type(mention.get('end')) is not int
@@ -144,6 +145,37 @@ def table_name_component_errors(name, tables):
             or cell['text'][mention['start']:mention['end']] != spelling):
         errors.append('姓名組件須有同人原名錨點，不得由職爵或他人補名')
     return errors
+
+
+def validate_sibling_surname(name, names, assertions, root):
+    """Bind a supplied surname to a named brother in the same table witness."""
+    basis = name['surname_basis']
+    seeds = [record for record in names if record.get('id') == basis.get('source_name_record_id')]
+    relations = [record for record in assertions if record['id'] == basis.get('assertion_id')]
+    message = '年表補姓須有同見證兄弟原格與已錄姓氏'
+    if (len(seeds) != 1 or len(relations) != 1 or root is None
+            or name.get('kind') != 'table_cell' or name.get('status') != 'contextual_provisional'
+            or name.get('human_reviewed') is not False or not name.get('surname')
+            or not basis.get('rationale')):
+        raise ValueError(message)
+    seed, relation = seeds[0], relations[0]
+    subject, other = relation['subject_person_id'], relation['object_person_id']
+    qualifiers = relation.get('qualifiers', {})
+    tables = load_tables(root)
+    if ({subject, other} != {name['person_id'], seed['person_id']} or subject == other
+            or relation['predicate'] != 'brother' or relation['status'] != 'source_attested'
+            or qualifiers.get('shared_father') is False or qualifiers.get('adoptive')
+            or qualifiers.get('sworn') or qualifiers.get('same_mother_only')
+            or seed.get('surname') != name['surname']
+            or seed.get('surname_basis', {}).get('kind') == basis['kind']
+            or not any(
+                e.get('table_id') == name.get('table_id') and '弟' in e.get('quote', '')
+                and not table_evidence_errors(e, tables, subject, other, 'brother')
+                for e in relation.get('evidence', []))):
+        raise ValueError(message)
+    errors = table_name_component_errors(name, tables)
+    if errors:
+        raise ValueError('；'.join(errors))
 
 
 def table_title_range_errors(value, holding, endpoint, tables, boundary=None):

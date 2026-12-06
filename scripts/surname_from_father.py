@@ -1,5 +1,11 @@
 """Validate an explicitly recorded editorial surname inference; never populate names."""
 def validate(name,names,chapters,assertions,root=None):
+ if name.get('surname_basis', {}).get('kind') == 'contextual_surname_from_table_brother':
+  try:
+   from .table_evidence import validate_sibling_surname
+  except ImportError:
+   from table_evidence import validate_sibling_surname
+  return validate_sibling_surname(name, names, assertions, root)
  if name.get('surname_basis',{}).get('kind')=='contextual_surname_from_wyd_song044_kinship':
   try:from .wyd_song044_names import validate_surname
   except ImportError:from wyd_song044_names import validate_surname

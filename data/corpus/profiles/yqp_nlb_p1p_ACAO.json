@@ -181,10 +181,56 @@
   "related_people": {
     "etj_bfq_jnl": "劉發（長沙定王）",
     "nbr_rf5_qe5": "劉買（舂陵節侯）",
-    "yqp_nlb_p1p_ACA": "孝景帝"
+    "yqp_nlb_p1p_ACA": "劉啟"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-etj-bfq-jnl",
+      "person_id": "etj_bfq_jnl",
+      "title": null,
+      "surname": "劉",
+      "ming": "發",
+      "chapter_id": "c-houhanshu-001a-han-family",
+      "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+      "quote": "長沙定王發",
+      "person_mention_ids": [
+        "c-houhanshu-001a-han-family:line010-c029:m0004"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-yqp-nlb-p1p-ACA",
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        },
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "quote": "景帝，生長沙定王發",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-fa-jing-father-001a"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-001a",
+      "source_id": "s-houhanshu-001a-han-family-ws2648654"
+    }
+  ],
   "person_ids": [
     "etj_bfq_jnl"
   ],

@@ -1194,12 +1194,58 @@
     "3te_z66_d5a_A": "孝惠皇后（外戚世家候選）",
     "agx_sqm_4ou_A": "張敖（陳涉世家候選）",
     "agx_sqm_4ou_AA": "張偃（張耳陳餘列傳候選）",
-    "i30_mjq_6q8_A": "呂后",
-    "yqp_nlb_p1p_A": "高祖",
+    "i30_mjq_6q8_A": "呂雉",
+    "yqp_nlb_p1p_A": "劉邦",
     "yqp_nlb_p1p_AI": "魯元（本卷稱呼）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-yqp-nlb-p1p-AI",
+      "person_id": "yqp_nlb_p1p_AI",
+      "title": "魯元公主",
+      "surname": "劉",
+      "ming": null,
+      "chapter_id": "c-hanshu-003-han-transition",
+      "paragraph_id": "c-hanshu-003-han-transition:line009-c000",
+      "quote": "魯元公主",
+      "person_mention_ids": [
+        "c-hanshu-003-han-transition:line009-c000:m0045"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "高祖本紀第八",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷008&oldid=2440965",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-008",
+          "chapter_id": "c-shiji-008-gaozu",
+          "source_id": "s-shiji-008-gaozu",
+          "paragraph_id": "c-shiji-008-gaozu:p001",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-yqp-nlb-p1p-A",
+          "quote_passage_ref": "data/corpus/shiji/008.json"
+        },
+        {
+          "title": "張耳陳餘列傳第二十九",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷089&oldid=8744143",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-089",
+          "chapter_id": "c-shiji-089-zhanger",
+          "source_id": "s-shiji-089-zhanger",
+          "paragraph_id": "c-shiji-089-zhanger:p023",
+          "quote": "髙祖長女魯元公主",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-shiji089-006"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-003",
+      "source_id": "s-hanshu-003-han-transition-ws2644501"
+    }
+  ],
   "person_ids": [
     "yqp_nlb_p1p_AI"
   ],

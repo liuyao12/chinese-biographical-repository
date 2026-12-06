@@ -100,7 +100,34 @@
     "wmi_5k6_add": "劉霸（式哀侯）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-wmi-5k6-add",
+      "person_id": "wmi_5k6_add",
+      "table_id": "hanshu-015-shi",
+      "table_cell_id": "hanshu-015-shi-t3-r011-c03",
+      "person_mention_id": "hanshu-015-shi-t3-r011-c03-m000",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-015",
+      "chapter_id": "table-chapter-hanshu-015-shi",
+      "source_id": "table-witness-hanshu-015-shi",
+      "source_revision": "2270658",
+      "kind": "table_cell",
+      "surname": "劉",
+      "ming": "霸",
+      "title": "式哀侯",
+      "status": "contextual_provisional",
+      "human_reviewed": false,
+      "note": "年表本格記名霸；續格稱式侯萌為霸弟，據萌之有據姓氏補劉。",
+      "surname_basis": {
+        "kind": "contextual_surname_from_table_brother",
+        "assertion_id": "a-hanshu015-shi-meng-younger-brother",
+        "source_name_record_id": "nc-han-surname-4cw-48w-epq",
+        "rationale": "同一固定王子侯表續封格明記萌為霸弟，取萌有據的父系姓氏。"
+      },
+      "quote_passage_ref": "data/historical-tables/hanshu-015-shi.json"
+    }
+  ],
   "person_ids": [
     "wmi_5k6_add"
   ],
