@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-91d-607-b0a",
+      "person_id": "91d_607_b0a",
+      "title": "廢帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-009",
+          "source_id": "s-songshu-009-imperial-2291130",
+          "chapter_id": "c-songshu-009-imperial",
+          "paragraph_id": "c-songshu-009-imperial:l003-c000",
+          "quote": "廢帝諱昱，字德融，小字慧震，明帝長子也。",
+          "person_mention_id": "c-songshu-009-imperial:l003-c000:m0003"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-91d-607-b0a:a01",
+          "paragraph_id": "c-songshu-009-imperial:l003-c000",
+          "start": 0,
+          "end": 2,
+          "surface": "廢帝",
+          "person_mention_id": "c-songshu-009-imperial:l003-c000:m0003",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-009-imperial"
+}

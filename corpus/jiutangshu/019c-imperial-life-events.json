@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-p4v-02n-9s8-birth",
+      "person_id": "p4v_02n_9s8",
+      "event_type": "birth",
+      "source_term": "咸通三年五月八日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-019c-imperial:l915-c004",
+        "start": 20,
+        "end": 29,
+        "surface": "咸通三年五月八日生"
+      },
+      "date_expression": "咸通三年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-019c",
+          "source_id": "s-jiutangshu-019c-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-019c-imperial",
+          "paragraph_id": "c-jiutangshu-019c-imperial:l915-c004",
+          "quote": "恭定孝皇帝諱儇懿宗第五子母曰惠安皇后王氏咸通三年五月八日生於東内初封普王名儼十四年七月懿宗大漸其月十八日制曰朕守大噐之重居兆人之上日慎一日如履如臨旰昃勞懐寝興思理",
+          "person_mention_id": "c-jiutangshu-019c-imperial:l915-c004:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 862,
+        "year": 862,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "咸通三年",
+        "status": "editorial_provisional",
+        "original_quote": "恭定孝皇帝諱儇懿宗第五子母曰惠安皇后王氏咸通三年五月八日生於東内初封普王名儼十四年七月懿宗大漸其月十八日制曰朕守大噐之重居兆人之上日慎一日如履如臨旰昃勞懐寝興思理",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-019c",
+            "source_id": "s-jiutangshu-019c-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-019c-imperial",
+            "paragraph_id": "c-jiutangshu-019c-imperial:l915-c004",
+            "quote": "恭定孝皇帝諱儇懿宗第五子母曰惠安皇后王氏咸通三年五月八日生於東内初封普王名儼十四年七月懿宗大漸其月十八日制曰朕守大噐之重居兆人之上日慎一日如履如臨旰昃勞懐寝興思理",
+            "person_mention_id": "c-jiutangshu-019c-imperial:l915-c004:m0006"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（咸通）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "咸通",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "咸通",
+              "first_year": "860",
+              "last_year": "874"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "咸通",
+          "source_number": "三",
+          "start_ce_year": 860,
+          "end_ce_year": 874,
+          "regnal_year": 3
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-019c-imperial"
+}

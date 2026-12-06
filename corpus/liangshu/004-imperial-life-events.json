@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-rtd-v0b-nyn-birth",
+      "person_id": "rtd_v0b_nyn",
+      "event_type": "birth",
+      "source_term": "天監二年十月丁未生",
+      "source_anchor": {
+        "paragraph_id": "c-liangshu-004-imperial:l012-c002",
+        "start": 30,
+        "end": 39,
+        "surface": "天監二年十月丁未生"
+      },
+      "date_expression": "天監二年",
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-004",
+          "source_id": "s-liangshu-004-imperial-fa86a299a7e5",
+          "chapter_id": "c-liangshu-004-imperial",
+          "paragraph_id": "c-liangshu-004-imperial:l012-c002",
+          "quote": "簡文帝太宗簡文皇帝諱綱字世纘小字六通髙祖第三子昭明太子母弟也天監二年十月丁未生于顯陽殿五年封晋安王食邑八千戸八年為雲麾將軍領石頭戍軍事量置佐吏九年遷使持節都督南北兗青徐冀",
+          "person_mention_id": "c-liangshu-004-imperial:l012-c002:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 503,
+        "year": 503,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "天監二年",
+        "status": "editorial_provisional",
+        "original_quote": "簡文帝太宗簡文皇帝諱綱字世纘小字六通髙祖第三子昭明太子母弟也天監二年十月丁未生于顯陽殿五年封晋安王食邑八千戸八年為雲麾將軍領石頭戍軍事量置佐吏九年遷使持節都督南北兗青徐冀",
+        "evidence": [
+          {
+            "work_id": "w-liangshu",
+            "book_id": "b-liangshu-004",
+            "source_id": "s-liangshu-004-imperial-fa86a299a7e5",
+            "chapter_id": "c-liangshu-004-imperial",
+            "paragraph_id": "c-liangshu-004-imperial:l012-c002",
+            "quote": "簡文帝太宗簡文皇帝諱綱字世纘小字六通髙祖第三子昭明太子母弟也天監二年十月丁未生于顯陽殿五年封晋安王食邑八千戸八年為雲麾將軍領石頭戍軍事量置佐吏九年遷使持節都督南北兗青徐冀",
+            "person_mention_id": "c-liangshu-004-imperial:l012-c002:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（天監）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "天監",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "梁",
+              "era_name": "天監",
+              "first_year": "502",
+              "last_year": "519"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "天監",
+          "source_number": "二",
+          "start_ce_year": 502,
+          "end_ce_year": 519,
+          "regnal_year": 2
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-liangshu-004-imperial"
+}

@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-houhanshu-010c-han-family",
+  "events": [
+    {
+      "id": "le-han-family-shunliang-death",
+      "person_id": "310_orq_trk",
+      "event_type": "death",
+      "source_term": "梁太后崩",
+      "source_anchor": {
+        "paragraph_id": "c-houhanshu-010c-han-family:line050-c049",
+        "start": 5,
+        "end": 9,
+        "surface": "梁太后崩"
+      },
+      "date_expression": "和平元年",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line050-c049",
+          "quote": "和平元年，梁太后崩，乃就博陵尊后爲孝崇皇后。",
+          "person_mention_id": "c-houhanshu-010c-han-family:line050-c049:m0005"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 150,
+        "year": 150,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "和平元年",
+        "status": "editorial_provisional",
+        "original_quote": "和平元年，梁太后崩，乃就博陵尊后爲孝崇皇后。",
+        "evidence": [
+          {
+            "work_id": "w-houhanshu",
+            "book_id": "b-houhanshu-010c",
+            "source_id": "s-houhanshu-010c-han-family-ws2457313",
+            "chapter_id": "c-houhanshu-010c-han-family",
+            "paragraph_id": "c-houhanshu-010c-han-family:line050-c049",
+            "quote": "和平元年，梁太后崩，乃就博陵尊后爲孝崇皇后。",
+            "person_mention_id": "c-houhanshu-010c-han-family:line050-c049:m0005"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（和平）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "和平",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "東漢",
+              "era_name": "和平",
+              "first_year": "150",
+              "last_year": "150"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "和平",
+          "source_number": "元",
+          "start_ce_year": 150,
+          "end_ce_year": 150,
+          "regnal_year": 1
+        },
+        "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

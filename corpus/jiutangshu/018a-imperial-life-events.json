@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-d4f-4xn-7rk-birth",
+      "person_id": "d4f_4xn_7rk",
+      "event_type": "birth",
+      "source_term": "元和九年六月十二日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-018a-imperial:l017-c000",
+        "start": 24,
+        "end": 34,
+        "surface": "元和九年六月十二日生"
+      },
+      "date_expression": "元和九年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-018a",
+          "source_id": "s-jiutangshu-018a-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-018a-imperial",
+          "paragraph_id": "c-jiutangshu-018a-imperial:l017-c000",
+          "quote": "武宗至道昭肅孝皇帝諱炎穆宗第五子母曰宣懿皇后韋氏元和九年六月十二日生扵東宫長慶元年三月封潁王本名瀍開成中加開府儀同三司檢校吏部尚書依百官例逐月給俸料初文宗追悔莊恪太子殂不",
+          "person_mention_id": "c-jiutangshu-018a-imperial:l017-c000:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 814,
+        "year": 814,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "元和九年",
+        "status": "editorial_provisional",
+        "original_quote": "武宗至道昭肅孝皇帝諱炎穆宗第五子母曰宣懿皇后韋氏元和九年六月十二日生扵東宫長慶元年三月封潁王本名瀍開成中加開府儀同三司檢校吏部尚書依百官例逐月給俸料初文宗追悔莊恪太子殂不",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-018a",
+            "source_id": "s-jiutangshu-018a-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-018a-imperial",
+            "paragraph_id": "c-jiutangshu-018a-imperial:l017-c000",
+            "quote": "武宗至道昭肅孝皇帝諱炎穆宗第五子母曰宣懿皇后韋氏元和九年六月十二日生扵東宫長慶元年三月封潁王本名瀍開成中加開府儀同三司檢校吏部尚書依百官例逐月給俸料初文宗追悔莊恪太子殂不",
+            "person_mention_id": "c-jiutangshu-018a-imperial:l017-c000:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元和）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "元和",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "元和",
+              "first_year": "806",
+              "last_year": "820"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "元和",
+          "source_number": "九",
+          "start_ce_year": 806,
+          "end_ce_year": 820,
+          "regnal_year": 9
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-018a-imperial"
+}

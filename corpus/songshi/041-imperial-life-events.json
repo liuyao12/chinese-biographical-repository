@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-bgs-dv7-2eh-birth",
+      "person_id": "bgs_dv7_2eh",
+      "event_type": "birth",
+      "source_term": "開禧元年正月癸亥生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-041-imperial:l017-c011",
+        "start": 35,
+        "end": 44,
+        "surface": "開禧元年正月癸亥生"
+      },
+      "date_expression": "開禧元年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-041",
+          "source_id": "s-songshi-041-imperial-144d5640186b",
+          "chapter_id": "c-songshi-041-imperial",
+          "paragraph_id": "c-songshi-041-imperial:l017-c011",
+          "quote": "文仁武聖明安孝皇帝諱昀太祖十世孫父希瓐追封榮王家于紹興府山隂縣母全氏以開禧元年正月癸亥生于邑中虹橋里第前一夕榮王夢一紫衣金帽人来謁比窹夜漏未盡十刻室中五采爛然赤光屬天如日正中既誕三日家人",
+          "person_mention_id": "c-songshi-041-imperial:l017-c011:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1205,
+        "year": 1205,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "開禧元年",
+        "status": "editorial_provisional",
+        "original_quote": "文仁武聖明安孝皇帝諱昀太祖十世孫父希瓐追封榮王家于紹興府山隂縣母全氏以開禧元年正月癸亥生于邑中虹橋里第前一夕榮王夢一紫衣金帽人来謁比窹夜漏未盡十刻室中五采爛然赤光屬天如日正中既誕三日家人",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-041",
+            "source_id": "s-songshi-041-imperial-144d5640186b",
+            "chapter_id": "c-songshi-041-imperial",
+            "paragraph_id": "c-songshi-041-imperial:l017-c011",
+            "quote": "文仁武聖明安孝皇帝諱昀太祖十世孫父希瓐追封榮王家于紹興府山隂縣母全氏以開禧元年正月癸亥生于邑中虹橋里第前一夕榮王夢一紫衣金帽人来謁比窹夜漏未盡十刻室中五采爛然赤光屬天如日正中既誕三日家人",
+            "person_mention_id": "c-songshi-041-imperial:l017-c011:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（開禧）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "開禧",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "南宋",
+              "era_name": "開禧",
+              "first_year": "1205",
+              "last_year": "1207"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "開禧",
+          "source_number": "元",
+          "start_ce_year": 1205,
+          "end_ce_year": 1207,
+          "regnal_year": 1
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-041-imperial"
+}

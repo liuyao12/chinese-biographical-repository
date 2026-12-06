@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAADAABA",
+  "canonical_person_id": "i1r_p3p_n8l",
+  "label": "劉勳（廣戚煬侯）",
+  "identity_note": "依兩漢正史所錄稱謂、家系與情節定位；證據見標註段或格。",
+  "review": "ai_provisional",
+  "names": [
+    "勳",
+    "廣戚侯勳"
+  ],
+  "titles": [
+    {
+      "id": "th-han-transitions-xunwest-080-01",
+      "person_id": "i1r_p3p_n8l",
+      "title": "廣戚侯",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "work_id": "w-hanshu",
+              "book_id": "b-hanshu-080",
+              "source_id": "s-hanshu-080-han-transition-ws8739370",
+              "chapter_id": "c-hanshu-080-han-transition",
+              "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+              "person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+              "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+          "person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+          "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-transitions-xunwest-080-01:a01",
+          "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+          "start": 134,
+          "end": 137,
+          "surface": "廣戚侯",
+          "person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 80,
+      "category": "",
+      "title": "宣元六王傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-080-han-transition:line033-c062",
+        "c-hanshu-080-han-transition:line035-c015"
+      ],
+      "mention_ids": [
+        "c-hanshu-080-han-transition:line033-c062:m0132",
+        "c-hanshu-080-han-transition:line035-c015:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-080-han-transition:line033-c062:m0132": "c-hanshu-080-han-transition:line033-c062",
+        "c-hanshu-080-han-transition:line035-c015:m0000": "c-hanshu-080-han-transition:line035-c015"
+      },
+      "mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+          "mention_ids": [
+            "c-hanshu-080-han-transition:line033-c062:m0132"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-hanshu-080-han-transition:line035-c015:m0000",
+          "mention_ids": [
+            "c-hanshu-080-han-transition:line035-c015:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-080",
+      "chapter_id": "c-hanshu-080-han-transition",
+      "source_id": "s-hanshu-080-han-transition-ws8739370",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/080-han-transition.json",
+      "quote_span": [
+        97,
+        138
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-080-han-transition",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-080",
+      "source_id": "s-hanshu-080-han-transition-ws8739370",
+      "chapter_ref": "data/corpus/hanshu/080-han-transition.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-transitions-xunwest-xiaowest-father-080",
+      "subject_person_id": "i1r_p3p_n8l",
+      "object_person_id": "i6x_ifc_im1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "封其子勳為廣戚侯",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+          "subject_person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+          "object_person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+            "start": 129,
+            "end": 137,
+            "surface": "封其子勳為廣戚侯"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-xianwest-xunwest-father-080",
+      "subject_person_id": "5zy_gdc_kh4",
+      "object_person_id": "i1r_p3p_n8l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "廣戚侯勳薨，謚曰煬侯，子顯嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "paragraph_id": "c-hanshu-080-han-transition:line035-c015",
+          "subject_person_mention_id": "c-hanshu-080-han-transition:line035-c015:m0012",
+          "object_person_mention_id": "c-hanshu-080-han-transition:line035-c015:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-080-han-transition:line035-c015",
+            "start": 0,
+            "end": 14,
+            "surface": "廣戚侯勳薨，謚曰煬侯，子顯嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "5zy_gdc_kh4": "劉顯（廣戚侯）",
+    "i1r_p3p_n8l": "劉勳（廣戚煬侯）",
+    "i6x_ifc_im1": "劉囂（楚孝王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-i1r-p3p-n8l",
+      "person_id": "i1r_p3p_n8l",
+      "title": null,
+      "surname": "劉",
+      "ming": "勳",
+      "chapter_id": "c-hanshu-080-han-transition",
+      "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+      "quote": "勳",
+      "person_mention_ids": [
+        "c-hanshu-080-han-transition:line033-c062:m0132"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "宣帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2562101",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-008",
+          "chapter_id": "c-hanshu-008-han-family",
+          "source_id": "s-hanshu-008-han-family-ws2562101",
+          "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-hmr-3oo-5m5",
+          "quote_passage_ref": "data/corpus/hanshu/008-han-family.json"
+        },
+        {
+          "title": "宣元六王傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=8739370",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+          "quote": "封其子勳為廣戚侯",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-transitions-xunwest-xiaowest-father-080"
+        },
+        {
+          "title": "宣元六王傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=8739370",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "paragraph_id": "c-hanshu-080-han-transition:line010-c000",
+          "quote": "孝宣皇帝五男。許皇后生孝元帝，張婕妤生淮陽憲王欽，衛婕妤生楚孝王囂",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-transitions-xiaowest-xuan-father-080"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-080",
+      "source_id": "s-hanshu-080-han-transition-ws8739370"
+    }
+  ],
+  "person_ids": [
+    "i1r_p3p_n8l"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-transitions-xunwest-xiaowest-father-080",
+      "subject_person_id": "i1r_p3p_n8l",
+      "object_person_id": "i6x_ifc_im1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "封其子勳為廣戚侯",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+          "subject_person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0132",
+          "object_person_mention_id": "c-hanshu-080-han-transition:line033-c062:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-080-han-transition:line033-c062",
+            "start": 129,
+            "end": 137,
+            "surface": "封其子勳為廣戚侯"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-xianwest-xunwest-father-080",
+      "subject_person_id": "5zy_gdc_kh4",
+      "object_person_id": "i1r_p3p_n8l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "廣戚侯勳薨，謚曰煬侯，子顯嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-080",
+          "source_id": "s-hanshu-080-han-transition-ws8739370",
+          "chapter_id": "c-hanshu-080-han-transition",
+          "paragraph_id": "c-hanshu-080-han-transition:line035-c015",
+          "subject_person_mention_id": "c-hanshu-080-han-transition:line035-c015:m0012",
+          "object_person_mention_id": "c-hanshu-080-han-transition:line035-c015:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-080-han-transition:line035-c015",
+            "start": 0,
+            "end": 14,
+            "surface": "廣戚侯勳薨，謚曰煬侯，子顯嗣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/080-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAADAABA",
+    "representative_source_person_id": "i1r_p3p_n8l",
+    "source_person_ids": [
+      "i1r_p3p_n8l"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAADAAB",
+    "source_assertion_id": "a-han-transitions-xunwest-xiaowest-father-080",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

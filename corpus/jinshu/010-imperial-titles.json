@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-ije-ngm-cmj",
+      "person_id": "ije_ngm_cmj",
+      "title": "恭帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-imperial-2567072",
+          "chapter_id": "c-jinshu-010-imperial",
+          "paragraph_id": "c-jinshu-010-imperial:l354-c002",
+          "quote": "恭帝諱德文，字德文，安帝母弟也。初封琅邪王，歷中軍將軍、散騎常侍、衛將軍、開府儀同三司，加侍中，領司徒、錄尚書六條事。",
+          "person_mention_id": "c-jinshu-010-imperial:l354-c002:m0003"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-ije-ngm-cmj:a01",
+          "paragraph_id": "c-jinshu-010-imperial:l354-c002",
+          "start": 0,
+          "end": 2,
+          "surface": "恭帝",
+          "person_mention_id": "c-jinshu-010-imperial:l354-c002:m0003",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-010-imperial"
+}

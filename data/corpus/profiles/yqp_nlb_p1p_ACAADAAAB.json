@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAADAAAB",
+  "canonical_person_id": "9yd_j27_2mk",
+  "label": "劉康（定陶恭王）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "定陶恭王"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "哀帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-011-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-011-han-family:line005-c000:m0010": "c-hanshu-011-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+          "mention_ids": [
+            "c-hanshu-011-han-family:line005-c000:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "chapter_id": "c-hanshu-011-han-family",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳下（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097c-han-family:line094-c098"
+      ],
+      "mention_ids": [
+        "c-hanshu-097c-han-family:line094-c098:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097c-han-family:line094-c098:m0015": "c-hanshu-097c-han-family:line094-c098"
+      },
+      "mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "mention_ids": [
+            "c-hanshu-097c-han-family:line094-c098:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "chapter_id": "c-hanshu-097c-han-family",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json",
+      "quote_span": [
+        0,
+        52
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-011-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541",
+      "chapter_ref": "data/corpus/hanshu/011-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-097c-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-ai-kangwest-father-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "9yd_j27_2mk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "定陶恭王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "定陶恭王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-fuzhaoyi-mother-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "2em_j9g_iiq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "產一男一女，女為平都公主，男為定陶恭王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 0,
+            "end": 19,
+            "surface": "產一男一女，女為平都公主，男為定陶恭王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-yuan-father-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 13,
+            "end": 38,
+            "surface": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2em_j9g_iiq": "傅氏（孝元昭儀）",
+    "72m_dhb_tf7": "劉奭",
+    "9yd_j27_2mk": "劉康（定陶恭王）",
+    "egh_ucq_g73": "劉欣"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-9yd-j27-2mk",
+      "person_id": "9yd_j27_2mk",
+      "title": "定陶恭王",
+      "surname": "劉",
+      "ming": "康",
+      "chapter_id": "c-hanshu-011-han-family",
+      "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+      "quote": "定陶恭王",
+      "person_mention_ids": [
+        "c-hanshu-011-han-family:line005-c000:m0010"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "哀帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2154541",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "chapter_id": "c-hanshu-011-han-family",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-egh-ucq-g73",
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        },
+        {
+          "title": "哀帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2154541",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "chapter_id": "c-hanshu-011-han-family",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "quote": "定陶恭王子也",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-ai-kangwest-father-011"
+        },
+        {
+          "title": "《漢書》卷八十〈宣元六王傳〉",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=8739370",
+          "source_revision": 8739370,
+          "source_position": {
+            "first_line": 59,
+            "last_line": 59
+          },
+          "quote": "傅昭儀生定陶共王康",
+          "scope": "received_parallel_han_given_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-011",
+      "source_id": "s-hanshu-011-han-family-ws2154541"
+    }
+  ],
+  "person_ids": [
+    "9yd_j27_2mk"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-ai-kangwest-father-011",
+      "subject_person_id": "egh_ucq_g73",
+      "object_person_id": "9yd_j27_2mk",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "定陶恭王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-011",
+          "source_id": "s-hanshu-011-han-family-ws2154541",
+          "chapter_id": "c-hanshu-011-han-family",
+          "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-011-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-011-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "定陶恭王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/011-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-fuzhaoyi-mother-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "2em_j9g_iiq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "產一男一女，女為平都公主，男為定陶恭王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 0,
+            "end": 19,
+            "surface": "產一男一女，女為平都公主，男為定陶恭王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kangwest-yuan-father-097c",
+      "subject_person_id": "9yd_j27_2mk",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0015",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 13,
+            "end": 38,
+            "surface": "男為定陶恭王。恭王有材藝，尤愛於上。元帝既重傅婕妤"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAADAAAB",
+    "representative_source_person_id": "9yd_j27_2mk",
+    "source_person_ids": [
+      "9yd_j27_2mk"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAADAAA",
+    "source_assertion_id": "a-han-family-kangwest-yuan-father-097c",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

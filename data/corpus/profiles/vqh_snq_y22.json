@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "id": "vqh_snq_y22",
+  "canonical_person_id": "vqh_snq_y22",
+  "label": "趙桓（宋欽宗）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "桓"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-vqh-snq-y22",
+      "person_id": "vqh_snq_y22",
+      "title": "恭文順德仁孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-vqh-snq-y22:a01",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "start": 0,
+          "end": 8,
+          "surface": "恭文順德仁孝皇帝",
+          "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 23,
+      "category": "",
+      "title": "《宋史》卷23（宗室選段）",
+      "paragraph_id": "c-songshi-023-imperial:l017-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshi-023-imperial:l017-c002"
+      ],
+      "mention_ids": [
+        "c-songshi-023-imperial:l017-c002:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshi-023-imperial:l017-c002:m0009": "c-songshi-023-imperial:l017-c002"
+      },
+      "mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "mention_ids": [
+            "c-songshi-023-imperial:l017-c002:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-023",
+      "chapter_id": "c-songshi-023-imperial",
+      "source_id": "s-songshi-023-imperial-144d5640186b",
+      "work_title": "宋史",
+      "chapter_ref": "data/corpus/songshi/023-imperial.json",
+      "quote_span": [
+        0,
+        84
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshi-023-imperial",
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-023",
+      "source_id": "s-songshi-023-imperial-144d5640186b",
+      "chapter_ref": "data/corpus/songshi/023-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-vqh-snq-y22-father",
+      "subject_person_id": "vqh_snq_y22",
+      "object_person_id": "2l8_but_jl0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徽宗皇帝長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "subject_person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "object_person_mention_id": "c-songshi-023-imperial:l017-c002:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-023-imperial:l017-c002",
+            "start": 10,
+            "end": 16,
+            "surface": "徽宗皇帝長子"
+          },
+          "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2l8_but_jl0": "趙佶（宋徽宗）",
+    "vqh_snq_y22": "趙桓（宋欽宗）"
+  },
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 1100,
+      "year": 1100,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "元符三年",
+      "status": "editorial_provisional",
+      "original_quote": "恭文順德仁孝皇帝諱桓徽宗皇帝長子母曰恭顯皇后王氏元符三年四月已酉生于坤寧殿初名亶封韓國公明年六月進封京兆郡王崇寜元年二月甲午更名烜十一月丁亥又改今名大觀二年正月進封定王",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（元符）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+          "quote": "元符",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "北宋",
+            "era_name": "元符",
+            "first_year": "1098",
+            "last_year": "1100"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "元符",
+        "source_number": "三",
+        "start_ce_year": 1098,
+        "end_ce_year": 1100,
+        "regnal_year": 3
+      },
+      "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-imperial-vqh-snq-y22-birth",
+      "person_id": "vqh_snq_y22",
+      "date_role": "life_event",
+      "event_type": "birth"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-imperial-vqh-snq-y22",
+      "person_id": "vqh_snq_y22",
+      "title": "宋欽宗",
+      "surname": "趙",
+      "ming": "桓",
+      "chapter_id": "c-songshi-023-imperial",
+      "paragraph_id": "c-songshi-023-imperial:l017-c002",
+      "person_mention_ids": [
+        "c-songshi-023-imperial:l017-c002:m0009"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《宋史》卷1",
+          "url": "https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_001.txt",
+          "quote": "皇帝諱匡胤姓趙氏",
+          "scope": "primary_clan_attestation",
+          "source_commit": "144d5640186b8e519673e5603a18667e55b1f449"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-023",
+      "source_id": "s-songshi-023-imperial-144d5640186b",
+      "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "vqh_snq_y22"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-vqh-snq-y22-father",
+      "subject_person_id": "vqh_snq_y22",
+      "object_person_id": "2l8_but_jl0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徽宗皇帝長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "subject_person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "object_person_mention_id": "c-songshi-023-imperial:l017-c002:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-023-imperial:l017-c002",
+            "start": 10,
+            "end": 16,
+            "surface": "徽宗皇帝長子"
+          },
+          "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-imperial-vqh-snq-y22-birth",
+      "person_id": "vqh_snq_y22",
+      "event_type": "birth",
+      "source_term": "元符三年四月已酉生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-023-imperial:l017-c002",
+        "start": 24,
+        "end": 33,
+        "surface": "元符三年四月已酉生"
+      },
+      "date_expression": "元符三年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+          "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1100,
+        "year": 1100,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "元符三年",
+        "status": "editorial_provisional",
+        "original_quote": "恭文順德仁孝皇帝諱桓徽宗皇帝長子母曰恭顯皇后王氏元符三年四月已酉生于坤寧殿初名亶封韓國公明年六月進封京兆郡王崇寜元年二月甲午更名烜十一月丁亥又改今名大觀二年正月進封定王",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-023",
+            "source_id": "s-songshi-023-imperial-144d5640186b",
+            "chapter_id": "c-songshi-023-imperial",
+            "paragraph_id": "c-songshi-023-imperial:l017-c002",
+            "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009",
+            "quote_passage_ref": "data/corpus/songshi/023-imperial.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元符）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "元符",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北宋",
+              "era_name": "元符",
+              "first_year": "1098",
+              "last_year": "1100"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "元符",
+          "source_number": "三",
+          "start_ce_year": 1098,
+          "end_ce_year": 1100,
+          "regnal_year": 3
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAOABAA",
+  "canonical_person_id": "a7d_zo7_xlf",
+  "label": "劉子張（劉玄父）",
+  "identity_note": "依兩漢正史所錄稱謂、家系與情節定位；證據見標註段或格。",
+  "review": "ai_provisional",
+  "names": [
+    "子張"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "劉玄劉盆子列傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-011-han-transition:line012-c000",
+        "c-houhanshu-011-han-transition:line012-c000-lixian"
+      ],
+      "mention_ids": [
+        "c-houhanshu-011-han-transition:line012-c000:m0043",
+        "c-houhanshu-011-han-transition:line012-c000-lixian:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-011-han-transition:line012-c000:m0043": "c-houhanshu-011-han-transition:line012-c000",
+        "c-houhanshu-011-han-transition:line012-c000-lixian:m0015": "c-houhanshu-011-han-transition:line012-c000-lixian"
+      },
+      "mention_id": "c-houhanshu-011-han-transition:line012-c000:m0043",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-011-han-transition:line012-c000:m0043",
+          "mention_ids": [
+            "c-houhanshu-011-han-transition:line012-c000:m0043"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0015",
+          "mention_ids": [
+            "c-houhanshu-011-han-transition:line012-c000-lixian:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json",
+      "quote_span": [
+        8,
+        72
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461",
+      "chapter_ref": "data/corpus/houhanshu/011-han-transition.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-transitions-gengshi-zizhang-father-011",
+      "subject_person_id": "97z_vv8_pn7",
+      "object_person_id": "a7d_zo7_xlf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "聖公父子張",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000:m0043",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+            "start": 40,
+            "end": 45,
+            "surface": "聖公父子張"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-zizhang-li_geng-father-011",
+      "subject_person_id": "a7d_zo7_xlf",
+      "object_person_id": "kw9_omc_92r",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "利生子張",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0015",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+            "start": 13,
+            "end": 17,
+            "surface": "利生子張"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "李賢注引《帝王紀》。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-geng_mother-zizhang-spouse-011",
+      "subject_person_id": "grp_7ij_q5p",
+      "object_person_id": "a7d_zo7_xlf",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "納平林何氏女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0019",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+            "start": 18,
+            "end": 24,
+            "surface": "納平林何氏女"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "李賢注引《帝王紀》，敘利生子張後的婚配及子嗣。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "97z_vv8_pn7": "劉玄〔更始帝〕",
+    "a7d_zo7_xlf": "劉子張（劉玄父）",
+    "grp_7ij_q5p": "平林何氏（劉玄母）",
+    "kw9_omc_92r": "劉利（蒼梧太守）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-a7d-zo7-xlf",
+      "person_id": "a7d_zo7_xlf",
+      "title": null,
+      "surname": "劉",
+      "ming": "子張",
+      "chapter_id": "c-houhanshu-011-han-transition",
+      "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+      "quote": "子張",
+      "person_mention_ids": [
+        "c-houhanshu-011-han-transition:line012-c000-lixian:m0015"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "劉玄劉盆子列傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2457461",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+          "quote": "劉玄",
+          "scope": "surname_explicit_full_name"
+        },
+        {
+          "title": "劉玄劉盆子列傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2457461",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+          "quote": "聖公父子張",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-transitions-gengshi-zizhang-father-011"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-011",
+      "source_id": "s-houhanshu-011-han-transition-ws2457461"
+    }
+  ],
+  "person_ids": [
+    "a7d_zo7_xlf"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-transitions-gengshi-zizhang-father-011",
+      "subject_person_id": "97z_vv8_pn7",
+      "object_person_id": "a7d_zo7_xlf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "聖公父子張",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000:m0043",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000",
+            "start": 40,
+            "end": 45,
+            "surface": "聖公父子張"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-zizhang-li_geng-father-011",
+      "subject_person_id": "a7d_zo7_xlf",
+      "object_person_id": "kw9_omc_92r",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "利生子張",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0015",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+            "start": 13,
+            "end": 17,
+            "surface": "利生子張"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "李賢注引《帝王紀》。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-transitions-geng_mother-zizhang-spouse-011",
+      "subject_person_id": "grp_7ij_q5p",
+      "object_person_id": "a7d_zo7_xlf",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "納平林何氏女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-011",
+          "source_id": "s-houhanshu-011-han-transition-ws2457461",
+          "chapter_id": "c-houhanshu-011-han-transition",
+          "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+          "subject_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0019",
+          "object_person_mention_id": "c-houhanshu-011-han-transition:line012-c000-lixian:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-011-han-transition:line012-c000-lixian",
+            "start": 18,
+            "end": 24,
+            "surface": "納平林何氏女"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/011-han-transition.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "李賢注引《帝王紀》，敘利生子張後的婚配及子嗣。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOABAA",
+    "representative_source_person_id": "a7d_zo7_xlf",
+    "source_person_ids": [
+      "a7d_zo7_xlf"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOABA",
+    "source_assertion_id": "a-han-transitions-zizhang-li_geng-father-011",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

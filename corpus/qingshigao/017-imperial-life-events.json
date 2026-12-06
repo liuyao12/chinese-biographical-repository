@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-pf4-58u-hl9-birth",
+      "person_id": "pf4_58u_hl9",
+      "event_type": "birth",
+      "source_term": "乾隆四十七年八月初十日，生",
+      "source_anchor": {
+        "paragraph_id": "c-qingshigao-017-imperial:l001-c000",
+        "start": 44,
+        "end": 57,
+        "surface": "乾隆四十七年八月初十日，生"
+      },
+      "date_expression": "乾隆四十七年",
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-017",
+          "source_id": "s-qingshigao-017-imperial-74eafd8ca6a9",
+          "chapter_id": "c-qingshigao-017-imperial",
+          "paragraph_id": "c-qingshigao-017-imperial:l001-c000",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+          "person_mention_id": "c-qingshigao-017-imperial:l001-c000:m0029"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1782,
+        "year": 1782,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "乾隆四十七年",
+        "status": "editorial_provisional",
+        "original_quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+        "evidence": [
+          {
+            "work_id": "w-qingshigao",
+            "book_id": "b-qingshigao-017",
+            "source_id": "s-qingshigao-017-imperial-74eafd8ca6a9",
+            "chapter_id": "c-qingshigao-017-imperial",
+            "paragraph_id": "c-qingshigao-017-imperial:l001-c000",
+            "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+            "person_mention_id": "c-qingshigao-017-imperial:l001-c000:m0029"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（乾隆）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=6",
+            "quote": "乾隆",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "清",
+              "era_name": "乾隆",
+              "first_year": "1736",
+              "last_year": "1795"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "乾隆",
+          "source_number": "四十七",
+          "start_ce_year": 1736,
+          "end_ce_year": 1795,
+          "regnal_year": 47
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-qingshigao-017-imperial"
+}

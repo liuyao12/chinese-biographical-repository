@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-houhanshu-009-han-family",
+  "events": [
+    {
+      "id": "le-han-family-xian-death",
+      "person_id": "e49_8a5_738",
+      "event_type": "death",
+      "source_term": "山陽公薨",
+      "source_anchor": {
+        "paragraph_id": "c-houhanshu-009-han-family:line085-c000",
+        "start": 10,
+        "end": 14,
+        "surface": "山陽公薨"
+      },
+      "date_expression": "青龍二年",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-009",
+          "source_id": "s-houhanshu-009-han-family-ws2676946",
+          "chapter_id": "c-houhanshu-009-han-family",
+          "paragraph_id": "c-houhanshu-009-han-family:line085-c000",
+          "quote": "魏青龍二年三月庚寅，山陽公薨。",
+          "person_mention_id": "c-houhanshu-009-han-family:line085-c000:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 234,
+        "year": 234,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "青龍二年",
+        "status": "editorial_provisional",
+        "original_quote": "魏青龍二年三月庚寅，山陽公薨。",
+        "evidence": [
+          {
+            "work_id": "w-houhanshu",
+            "book_id": "b-houhanshu-009",
+            "source_id": "s-houhanshu-009-han-family-ws2676946",
+            "chapter_id": "c-houhanshu-009-han-family",
+            "paragraph_id": "c-houhanshu-009-han-family:line085-c000",
+            "quote": "魏青龍二年三月庚寅，山陽公薨。",
+            "person_mention_id": "c-houhanshu-009-han-family:line085-c000:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（青龍）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "青龍",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "魏",
+              "era_name": "青龍",
+              "first_year": "233",
+              "last_year": "237"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "青龍",
+          "source_number": "二",
+          "start_ce_year": 233,
+          "end_ce_year": 237,
+          "regnal_year": 2
+        },
+        "rationale": "按正文原紀年及年號表對照中國曆年，保留原月日及字位；未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

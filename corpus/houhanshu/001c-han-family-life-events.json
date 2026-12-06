@@ -1,0 +1,76 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-houhanshu-001c-han-family",
+  "events": [
+    {
+      "id": "le-han-family-guangwu-birth",
+      "person_id": "6c9_c43_555",
+      "event_type": "birth",
+      "source_term": "生光武",
+      "source_anchor": {
+        "paragraph_id": "c-houhanshu-001c-han-family:line497-c003",
+        "start": 22,
+        "end": 25,
+        "surface": "生光武"
+      },
+      "date_expression": "建平元年",
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001c",
+          "source_id": "s-houhanshu-001c-han-family-ws2457360",
+          "chapter_id": "c-houhanshu-001c-han-family",
+          "paragraph_id": "c-houhanshu-001c-han-family:line497-c003",
+          "quote": "皇考南頓君初爲濟陽令，以建平元年十二月甲子夜生光武於縣舍，",
+          "person_mention_id": "c-houhanshu-001c-han-family:line497-c003:m0023"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 6,
+        "year": -5,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "建平元年",
+        "status": "editorial_provisional",
+        "original_quote": "皇考南頓君初爲濟陽令，以建平元年十二月甲子夜生光武於縣舍，",
+        "evidence": [
+          {
+            "work_id": "w-houhanshu",
+            "book_id": "b-houhanshu-001c",
+            "source_id": "s-houhanshu-001c-han-family-ws2457360",
+            "chapter_id": "c-houhanshu-001c-han-family",
+            "paragraph_id": "c-houhanshu-001c-han-family:line497-c003",
+            "quote": "皇考南頓君初爲濟陽令，以建平元年十二月甲子夜生光武於縣舍，",
+            "person_mention_id": "c-houhanshu-001c-han-family:line497-c003:m0023"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（建平）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "建平",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "建平",
+              "first_year": "-6",
+              "last_year": "-3"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

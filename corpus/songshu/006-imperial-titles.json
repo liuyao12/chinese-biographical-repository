@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-hx8-st4-jdd",
+      "person_id": "hx8_st4_jdd",
+      "title": "世祖孝武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-006",
+          "source_id": "s-songshu-006-imperial-2310150",
+          "chapter_id": "c-songshu-006-imperial",
+          "paragraph_id": "c-songshu-006-imperial:l010-c000",
+          "quote": "世祖孝武皇帝諱駿，字休龍，小字道民，文帝第三子也。",
+          "person_mention_id": "c-songshu-006-imperial:l010-c000:m0007"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-hx8-st4-jdd:a01",
+          "paragraph_id": "c-songshu-006-imperial:l010-c000",
+          "start": 0,
+          "end": 6,
+          "surface": "世祖孝武皇帝",
+          "person_mention_id": "c-songshu-006-imperial:l010-c000:m0007",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-006-imperial"
+}

@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "2lx_oio_xdu",
+  "canonical_person_id": "2lx_oio_xdu",
+  "label": "趙匡胤（宋太祖）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "匡胤",
+    "帝"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-2lx-oio-xdu",
+      "person_id": "2lx_oio_xdu",
+      "title": "太祖啓運立極英武睿文神徳聖功至明大孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-001",
+          "source_id": "s-songshi-001-imperial-144d5640186b",
+          "chapter_id": "c-songshi-001-imperial",
+          "paragraph_id": "c-songshi-001-imperial:l017-c000",
+          "person_mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+          "quote_passage_ref": "data/corpus/songshi/001-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-2lx-oio-xdu:a01",
+          "paragraph_id": "c-songshi-001-imperial:l017-c000",
+          "start": 0,
+          "end": 20,
+          "surface": "太祖啓運立極英武睿文神徳聖功至明大孝皇帝",
+          "person_mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 1,
+      "category": "",
+      "title": "《宋史》卷1（宗室選段）",
+      "paragraph_id": "c-songshi-001-imperial:l017-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshi-001-imperial:l017-c000"
+      ],
+      "mention_ids": [
+        "c-songshi-001-imperial:l017-c000:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshi-001-imperial:l017-c000:m0021": "c-songshi-001-imperial:l017-c000"
+      },
+      "mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+          "mention_ids": [
+            "c-songshi-001-imperial:l017-c000:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-001",
+      "chapter_id": "c-songshi-001-imperial",
+      "source_id": "s-songshi-001-imperial-144d5640186b",
+      "work_title": "宋史",
+      "chapter_ref": "data/corpus/songshi/001-imperial.json",
+      "quote_span": [
+        0,
+        123
+      ]
+    },
+    {
+      "number": 3,
+      "category": "",
+      "title": "《宋史》卷3（宗室選段）",
+      "paragraph_id": "c-songshi-003-imperial:l257-c011",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshi-003-imperial:l257-c011"
+      ],
+      "mention_ids": [
+        "c-songshi-003-imperial:l257-c011:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshi-003-imperial:l257-c011:m0003": "c-songshi-003-imperial:l257-c011"
+      },
+      "mention_id": "c-songshi-003-imperial:l257-c011:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshi-003-imperial:l257-c011:m0003",
+          "mention_ids": [
+            "c-songshi-003-imperial:l257-c011:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-003",
+      "chapter_id": "c-songshi-003-imperial",
+      "source_id": "s-songshi-003-imperial-144d5640186b",
+      "work_title": "宋史",
+      "chapter_ref": "data/corpus/songshi/003-imperial.json",
+      "quote_span": [
+        0,
+        12
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshi-001-imperial",
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-001",
+      "source_id": "s-songshi-001-imperial-144d5640186b",
+      "chapter_ref": "data/corpus/songshi/001-imperial.json"
+    },
+    {
+      "chapter_id": "c-songshi-003-imperial",
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-003",
+      "source_id": "s-songshi-003-imperial-144d5640186b",
+      "chapter_ref": "data/corpus/songshi/003-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-2lx-oio-xdu-father",
+      "subject_person_id": "2lx_oio_xdu",
+      "object_person_id": "bbm_gue_n0n",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣祖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-001",
+          "source_id": "s-songshi-001-imperial-144d5640186b",
+          "chapter_id": "c-songshi-001-imperial",
+          "paragraph_id": "c-songshi-001-imperial:l017-c000",
+          "subject_person_mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+          "object_person_mention_id": "c-songshi-001-imperial:l017-c000:m0087",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-001-imperial:l017-c000",
+            "start": 87,
+            "end": 89,
+            "surface": "宣祖"
+          },
+          "quote_passage_ref": "data/corpus/songshi/001-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2lx_oio_xdu": "趙匡胤（宋太祖）",
+    "bbm_gue_n0n": "趙弘殷（宋宣祖）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-2lx-oio-xdu",
+      "person_id": "2lx_oio_xdu",
+      "title": "宋太祖",
+      "surname": "趙",
+      "ming": "匡胤",
+      "chapter_id": "c-songshi-001-imperial",
+      "paragraph_id": "c-songshi-001-imperial:l017-c000",
+      "person_mention_ids": [
+        "c-songshi-001-imperial:l017-c000:m0021"
+      ],
+      "status": "source_attested",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-001",
+      "source_id": "s-songshi-001-imperial-144d5640186b",
+      "quote_passage_ref": "data/corpus/songshi/001-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "2lx_oio_xdu"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-2lx-oio-xdu-father",
+      "subject_person_id": "2lx_oio_xdu",
+      "object_person_id": "bbm_gue_n0n",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣祖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-001",
+          "source_id": "s-songshi-001-imperial-144d5640186b",
+          "chapter_id": "c-songshi-001-imperial",
+          "paragraph_id": "c-songshi-001-imperial:l017-c000",
+          "subject_person_mention_id": "c-songshi-001-imperial:l017-c000:m0021",
+          "object_person_mention_id": "c-songshi-001-imperial:l017-c000:m0087",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-001-imperial:l017-c000",
+            "start": 87,
+            "end": 89,
+            "surface": "宣祖"
+          },
+          "quote_passage_ref": "data/corpus/songshi/001-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-imperial-2lx-oio-xdu-death",
+      "person_id": "2lx_oio_xdu",
+      "event_type": "death",
+      "source_term": "帝崩於萬嵗殿",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-003-imperial:l257-c011",
+        "start": 3,
+        "end": 9,
+        "surface": "帝崩於萬嵗殿"
+      },
+      "date_expression": "癸丑",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-003",
+          "source_id": "s-songshi-003-imperial-144d5640186b",
+          "chapter_id": "c-songshi-003-imperial",
+          "paragraph_id": "c-songshi-003-imperial:l257-c011",
+          "person_mention_id": "c-songshi-003-imperial:l257-c011:m0003",
+          "quote_passage_ref": "data/corpus/songshi/003-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本紀所記崩卒；本段月日或相對紀年不足時不另填絕對年。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

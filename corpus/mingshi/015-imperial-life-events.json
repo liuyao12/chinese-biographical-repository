@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-zly-kku-qro-birth",
+      "person_id": "zly_kku_qro",
+      "event_type": "birth",
+      "source_term": "成化六年七月生",
+      "source_anchor": {
+        "paragraph_id": "c-mingshi-015-imperial:l019-c002",
+        "start": 35,
+        "end": 42,
+        "surface": "成化六年七月生"
+      },
+      "date_expression": "成化六年",
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-015",
+          "source_id": "s-mingshi-015-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-015-imperial",
+          "paragraph_id": "c-mingshi-015-imperial:l019-c002",
+          "quote": "孝宗達天明道純誠中正聖文神武至仁大徳敬皇帝諱祐樘憲宗第三子也母淑妃紀氏成化六年七月生帝於西宫時萬貴妃專寵宫中莫敢言悼恭太子薨後憲宗始知之育周太后宫中十一年敕禮部命名大學士商輅等因以建儲請是年六月淑",
+          "person_mention_id": "c-mingshi-015-imperial:l019-c002:m0022"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1470,
+        "year": 1470,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "成化六年",
+        "status": "editorial_provisional",
+        "original_quote": "孝宗達天明道純誠中正聖文神武至仁大徳敬皇帝諱祐樘憲宗第三子也母淑妃紀氏成化六年七月生帝於西宫時萬貴妃專寵宫中莫敢言悼恭太子薨後憲宗始知之育周太后宫中十一年敕禮部命名大學士商輅等因以建儲請是年六月淑",
+        "evidence": [
+          {
+            "work_id": "w-mingshi",
+            "book_id": "b-mingshi-015",
+            "source_id": "s-mingshi-015-imperial-eccd6fe93126",
+            "chapter_id": "c-mingshi-015-imperial",
+            "paragraph_id": "c-mingshi-015-imperial:l019-c002",
+            "quote": "孝宗達天明道純誠中正聖文神武至仁大徳敬皇帝諱祐樘憲宗第三子也母淑妃紀氏成化六年七月生帝於西宫時萬貴妃專寵宫中莫敢言悼恭太子薨後憲宗始知之育周太后宫中十一年敕禮部命名大學士商輅等因以建儲請是年六月淑",
+            "person_mention_id": "c-mingshi-015-imperial:l019-c002:m0022"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（成化）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=5",
+            "quote": "成化",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "明",
+              "era_name": "成化",
+              "first_year": "1465",
+              "last_year": "1487"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "成化",
+          "source_number": "六",
+          "start_ce_year": 1465,
+          "end_ce_year": 1487,
+          "regnal_year": 6
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-mingshi-015-imperial"
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "id": "li6_2dn_bv6",
+  "canonical_person_id": "li6_2dn_bv6",
+  "label": "奇渥溫窩闊台（元太宗）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "窝阔台",
+    "太宗长子"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-li6-2dn-bv6",
+      "person_id": "li6_2dn_bv6",
+      "title": "太宗英文皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-li6-2dn-bv6:a01",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "start": 0,
+          "end": 6,
+          "surface": "太宗英文皇帝",
+          "person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 2,
+      "category": "",
+      "title": "《元史》卷2（宗室選段）",
+      "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-yuanshi-002-qx-imperial:l001-c000",
+        "c-yuanshi-002-qx-imperial:l021-c000"
+      ],
+      "mention_ids": [
+        "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+        "c-yuanshi-002-qx-imperial:l021-c000:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-yuanshi-002-qx-imperial:l001-c000:m0008": "c-yuanshi-002-qx-imperial:l001-c000",
+        "c-yuanshi-002-qx-imperial:l021-c000:m0011": "c-yuanshi-002-qx-imperial:l021-c000"
+      },
+      "mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "mention_ids": [
+            "c-yuanshi-002-qx-imperial:l001-c000:m0008"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0011",
+          "mention_ids": [
+            "c-yuanshi-002-qx-imperial:l021-c000:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-yuanshi",
+      "book_id": "b-yuanshi-002",
+      "chapter_id": "c-yuanshi-002-qx-imperial",
+      "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+      "work_title": "元史",
+      "chapter_ref": "data/corpus/yuanshi/002-qx-imperial.json",
+      "quote_span": [
+        0,
+        30
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-yuanshi-002-qx-imperial",
+      "work_id": "w-yuanshi",
+      "book_id": "b-yuanshi-002",
+      "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+      "chapter_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-li6-2dn-bv6-father",
+      "subject_person_id": "li6_2dn_bv6",
+      "object_person_id": "gal_56b_ihz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+            "start": 12,
+            "end": 17,
+            "surface": "太祖第三子"
+          },
+          "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-imperial-qla-64d-wda-father",
+      "subject_person_id": "qla_64d_wda",
+      "object_person_id": "li6_2dn_bv6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗长子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+            "start": 11,
+            "end": 15,
+            "surface": "太宗长子"
+          },
+          "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "gal_56b_ihz": "奇渥溫鐵木真（元太祖）",
+    "li6_2dn_bv6": "奇渥溫窩闊台（元太宗）",
+    "qla_64d_wda": "奇渥溫貴由（元定宗）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-li6-2dn-bv6",
+      "person_id": "li6_2dn_bv6",
+      "title": "元太宗",
+      "surname": "奇渥溫",
+      "ming": "窩闊台",
+      "chapter_id": "c-yuanshi-002-qx-imperial",
+      "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+      "person_mention_ids": [
+        "c-yuanshi-002-qx-imperial:l001-c000:m0008"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《元史》卷1",
+          "url": "https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi01.html",
+          "quote": "讳铁木真，姓奇渥温氏",
+          "scope": "primary_clan_attestation",
+          "source_sha256": "05325eea1ec43e721b7b5d7ff9031ed90269bb3296605eb3b52beac0bd2c36f3"
+        }
+      ],
+      "work_id": "w-yuanshi",
+      "book_id": "b-yuanshi-002",
+      "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+      "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "li6_2dn_bv6"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-li6-2dn-bv6-father",
+      "subject_person_id": "li6_2dn_bv6",
+      "object_person_id": "gal_56b_ihz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l001-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l001-c000",
+            "start": 12,
+            "end": 17,
+            "surface": "太祖第三子"
+          },
+          "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-imperial-qla-64d-wda-father",
+      "subject_person_id": "qla_64d_wda",
+      "object_person_id": "li6_2dn_bv6",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗长子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-002",
+          "source_id": "s-yuanshi-002-qx-imperial-216c3c198669",
+          "chapter_id": "c-yuanshi-002-qx-imperial",
+          "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+          "subject_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0008",
+          "object_person_mention_id": "c-yuanshi-002-qx-imperial:l021-c000:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-yuanshi-002-qx-imperial:l021-c000",
+            "start": 11,
+            "end": 15,
+            "surface": "太宗长子"
+          },
+          "quote_passage_ref": "data/corpus/yuanshi/002-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

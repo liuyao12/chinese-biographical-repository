@@ -1,0 +1,73 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-emb-vx4-gm9-father",
+      "subject_person_id": "emb_vx4_gm9",
+      "object_person_id": "dkn_ge4_286_AAAAAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "成帝長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-008",
+          "source_id": "s-jinshu-008-imperial-2644502",
+          "chapter_id": "c-jinshu-008-imperial",
+          "paragraph_id": "c-jinshu-008-imperial:l304-c002",
+          "quote": "哀皇帝諱丕，字千齡，成帝長子也。咸康八年，封爲琅邪王。",
+          "subject_person_mention_id": "c-jinshu-008-imperial:l304-c002:m0004",
+          "object_person_mention_id": "c-jinshu-008-imperial:l304-c002:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-008-imperial:l304-c002",
+            "start": 10,
+            "end": 14,
+            "surface": "成帝長子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-imperial-84i-4jp-gmc-father",
+      "subject_person_id": "84i_4jp_gmc",
+      "object_person_id": "qpk_4pt_y6r",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "康帝子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-008",
+          "source_id": "s-jinshu-008-imperial-2644502",
+          "chapter_id": "c-jinshu-008-imperial",
+          "paragraph_id": "c-jinshu-008-imperial:l012-c002",
+          "quote": "穆皇帝諱聃，字彭子，康帝子也。\n建元二年九月丙申，立爲皇太子。",
+          "subject_person_mention_id": "c-jinshu-008-imperial:l012-c002:m0004",
+          "object_person_mention_id": "c-jinshu-008-imperial:l012-c002:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-008-imperial:l012-c002",
+            "start": 10,
+            "end": 13,
+            "surface": "康帝子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-008-imperial"
+}

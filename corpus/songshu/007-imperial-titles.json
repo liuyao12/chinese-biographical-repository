@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-iwn-c2g-zvh",
+      "person_id": "iwn_c2g_zvh",
+      "title": "前廢帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-007",
+          "source_id": "s-songshu-007-imperial-2368147",
+          "chapter_id": "c-songshu-007-imperial",
+          "paragraph_id": "c-songshu-007-imperial:l003-c000",
+          "quote": "前廢帝諱子業，小字法師，孝武帝長子也。元嘉二十六年正月甲申生。",
+          "person_mention_id": "c-songshu-007-imperial:l003-c000:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-iwn-c2g-zvh:a01",
+          "paragraph_id": "c-songshu-007-imperial:l003-c000",
+          "start": 0,
+          "end": 3,
+          "surface": "前廢帝",
+          "person_mention_id": "c-songshu-007-imperial:l003-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-007-imperial"
+}

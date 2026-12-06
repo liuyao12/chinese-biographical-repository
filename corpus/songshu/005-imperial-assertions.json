@@ -1,0 +1,40 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-3bh-k4m-fg4-father",
+      "subject_person_id": "3bh_k4m_fg4",
+      "object_person_id": "3qs_nqa_ioa_AAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-005",
+          "source_id": "s-songshu-005-imperial-2370105",
+          "chapter_id": "c-songshu-005-imperial",
+          "paragraph_id": "c-songshu-005-imperial:l011-c000",
+          "quote": "太祖文皇帝諱義隆，小字車兒，武帝第三子也。晉安帝義熙三年，生於京口。",
+          "subject_person_mention_id": "c-songshu-005-imperial:l011-c000:m0006",
+          "object_person_mention_id": "c-songshu-005-imperial:l011-c000:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-005-imperial:l011-c000",
+            "start": 14,
+            "end": 19,
+            "surface": "武帝第三子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-005-imperial"
+}

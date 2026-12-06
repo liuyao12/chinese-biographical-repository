@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "id": "kha_zns_p36",
+  "canonical_person_id": "kha_zns_p36",
+  "label": "陽安公主（漢桓帝女）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "陽安公主"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 10,
+      "category": "",
+      "title": "皇后紀下（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010c-han-family:line112-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010c-han-family:line112-c000:m0044"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010c-han-family:line112-c000:m0044": "c-houhanshu-010c-han-family:line112-c000"
+      },
+      "mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+          "mention_ids": [
+            "c-houhanshu-010c-han-family:line112-c000:m0044"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json",
+      "quote_span": [
+        9,
+        53
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313",
+      "chapter_ref": "data/corpus/houhanshu/010c-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-yangang-huan-father-010c",
+      "subject_person_id": "kha_zns_p36",
+      "object_person_id": "cq3_2gy_twf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桓帝女陽安公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0041",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+            "start": 41,
+            "end": 48,
+            "surface": "桓帝女陽安公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-yangang-fuwan-spouse-010c",
+      "subject_person_id": "kha_zns_p36",
+      "object_person_id": "1a5_858_47c",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚桓帝女陽安公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+            "start": 40,
+            "end": 48,
+            "surface": "尚桓帝女陽安公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "1a5_858_47c": "伏完",
+    "cq3_2gy_twf": "劉志",
+    "kha_zns_p36": "陽安公主（漢桓帝女）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-kha-zns-p36",
+      "person_id": "kha_zns_p36",
+      "title": "陽安公主",
+      "surname": "劉",
+      "ming": null,
+      "chapter_id": "c-houhanshu-010c-han-family",
+      "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+      "quote": "陽安公主",
+      "person_mention_ids": [
+        "c-houhanshu-010c-han-family:line112-c000:m0044"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "孝桓帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2572965",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-007",
+          "chapter_id": "c-houhanshu-007-han-family",
+          "source_id": "s-houhanshu-007-han-family-ws2572965",
+          "paragraph_id": "c-houhanshu-007-han-family:line010-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-cq3-2gy-twf",
+          "quote_passage_ref": "data/corpus/houhanshu/007-han-family.json"
+        },
+        {
+          "title": "皇后紀下（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2457313",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+          "quote": "桓帝女陽安公主",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-yangang-huan-father-010c"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010c",
+      "source_id": "s-houhanshu-010c-han-family-ws2457313"
+    }
+  ],
+  "person_ids": [
+    "kha_zns_p36"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-yangang-huan-father-010c",
+      "subject_person_id": "kha_zns_p36",
+      "object_person_id": "cq3_2gy_twf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "桓帝女陽安公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0041",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+            "start": 41,
+            "end": 48,
+            "surface": "桓帝女陽安公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-yangang-fuwan-spouse-010c",
+      "subject_person_id": "kha_zns_p36",
+      "object_person_id": "1a5_858_47c",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚桓帝女陽安公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010c",
+          "source_id": "s-houhanshu-010c-han-family-ws2457313",
+          "chapter_id": "c-houhanshu-010c-han-family",
+          "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+          "subject_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0044",
+          "object_person_mention_id": "c-houhanshu-010c-han-family:line112-c000:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010c-han-family:line112-c000",
+            "start": 40,
+            "end": 48,
+            "surface": "尚桓帝女陽安公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAADAAA",
+    "representative_source_person_id": "kha_zns_p36",
+    "source_person_ids": [
+      "kha_zns_p36"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAADAA",
+    "source_assertion_id": "a-han-family-yangang-huan-father-010c",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

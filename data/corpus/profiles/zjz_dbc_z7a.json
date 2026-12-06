@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "id": "zjz_dbc_z7a",
+  "canonical_person_id": "zjz_dbc_z7a",
+  "label": "劉外（鬱林太守）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "鬱林太守外"
+  ],
+  "titles": [
+    {
+      "id": "th-han-family-wai-02",
+      "person_id": "zjz_dbc_z7a",
+      "title": "鬱林太守",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-han-family-wai-02:a01",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "start": 20,
+          "end": 24,
+          "surface": "鬱林太守",
+          "person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "只記此處用稱或來源明示的起點；終點另須有相應證據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 1,
+      "category": "",
+      "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-001a-han-family:line010-c029"
+      ],
+      "mention_ids": [
+        "c-houhanshu-001a-han-family:line010-c029:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-001a-han-family:line010-c029:m0020": "c-houhanshu-001a-han-family:line010-c029"
+      },
+      "mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "mention_ids": [
+            "c-houhanshu-001a-han-family:line010-c029:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-001a",
+      "chapter_id": "c-houhanshu-001a-han-family",
+      "source_id": "s-houhanshu-001a-han-family-ws2648654",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/001a-han-family.json",
+      "quote_span": [
+        0,
+        46
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-001a-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-001a",
+      "source_id": "s-houhanshu-001a-han-family-ws2648654",
+      "chapter_ref": "data/corpus/houhanshu/001a-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-wai-mai-father-001a",
+      "subject_person_id": "zjz_dbc_z7a",
+      "object_person_id": "nbr_rf5_qe5",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "買生鬱林太守外",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "subject_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "object_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+            "start": 18,
+            "end": 25,
+            "surface": "買生鬱林太守外"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-hui-wai-father-001a",
+      "subject_person_id": "stp_paj_izo",
+      "object_person_id": "zjz_dbc_z7a",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "外生鉅鹿都尉回",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "subject_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0028",
+          "object_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+            "start": 26,
+            "end": 33,
+            "surface": "外生鉅鹿都尉回"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "nbr_rf5_qe5": "劉買（舂陵節侯）",
+    "stp_paj_izo": "劉回（鉅鹿都尉）",
+    "zjz_dbc_z7a": "劉外（鬱林太守）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-zjz-dbc-z7a",
+      "person_id": "zjz_dbc_z7a",
+      "title": null,
+      "surname": "劉",
+      "ming": "外",
+      "chapter_id": "c-houhanshu-001a-han-family",
+      "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+      "quote": "鬱林太守外",
+      "person_mention_ids": [
+        "c-houhanshu-001a-han-family:line010-c029:m0020"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-yqp-nlb-p1p-ACA",
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        },
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "quote": "買生鬱林太守外",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-wai-mai-father-001a"
+        },
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "quote": "發生舂陵節侯買",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-mai-fa-father-001a"
+        },
+        {
+          "title": "世祖光武帝紀上（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2648654",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "quote": "景帝，生長沙定王發",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-fa-jing-father-001a"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-001a",
+      "source_id": "s-houhanshu-001a-han-family-ws2648654"
+    }
+  ],
+  "person_ids": [
+    "zjz_dbc_z7a"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-wai-mai-father-001a",
+      "subject_person_id": "zjz_dbc_z7a",
+      "object_person_id": "nbr_rf5_qe5",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "買生鬱林太守外",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "subject_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "object_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+            "start": 18,
+            "end": 25,
+            "surface": "買生鬱林太守外"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-hui-wai-father-001a",
+      "subject_person_id": "stp_paj_izo",
+      "object_person_id": "zjz_dbc_z7a",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "外生鉅鹿都尉回",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-001a",
+          "source_id": "s-houhanshu-001a-han-family-ws2648654",
+          "chapter_id": "c-houhanshu-001a-han-family",
+          "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+          "subject_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0028",
+          "object_person_mention_id": "c-houhanshu-001a-han-family:line010-c029:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-001a-han-family:line010-c029",
+            "start": 26,
+            "end": 33,
+            "surface": "外生鉅鹿都尉回"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/001a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAA",
+    "representative_source_person_id": "zjz_dbc_z7a",
+    "source_person_ids": [
+      "zjz_dbc_z7a"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOA",
+    "source_assertion_id": "a-han-family-wai-mai-father-001a",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

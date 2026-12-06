@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "53v_rdd_jrj",
+  "canonical_person_id": "53v_rdd_jrj",
+  "label": "武曌（周則天皇帝）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "曌",
+    "聖神皇帝"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-53v-rdd-jrj",
+      "person_id": "53v_rdd_jrj",
+      "title": "則天皇后武",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "quote_passage_ref": "data/corpus/jiutangshu/006-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-53v-rdd-jrj:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "則天皇后武",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-imperial-53v-rdd-jrj-acclamation",
+      "person_id": "53v_rdd_jrj",
+      "title": "聖神皇帝",
+      "kind": "imperial_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "乙酉",
+          "evidence": [
+            {
+              "work_id": "w-jiutangshu",
+              "book_id": "b-jiutangshu-006",
+              "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+              "chapter_id": "c-jiutangshu-006-imperial",
+              "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+              "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033",
+              "quote_passage_ref": "data/corpus/jiutangshu/006-imperial.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+          "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033",
+          "quote_passage_ref": "data/corpus/jiutangshu/006-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-53v-rdd-jrj-acclamation:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l125-c002",
+          "start": 33,
+          "end": 37,
+          "surface": "聖神皇帝",
+          "person_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "稱號與受尊號之事見於本紀明文。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "乙酉 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "《舊唐書》卷6（宗室選段）",
+      "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-006-imperial:l017-c000",
+        "c-jiutangshu-006-imperial:l125-c002"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-006-imperial:l017-c000:m0007",
+        "c-jiutangshu-006-imperial:l125-c002:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-006-imperial:l017-c000:m0007": "c-jiutangshu-006-imperial:l017-c000",
+        "c-jiutangshu-006-imperial:l125-c002:m0033": "c-jiutangshu-006-imperial:l125-c002"
+      },
+      "mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "mention_ids": [
+            "c-jiutangshu-006-imperial:l017-c000:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-006-imperial:l125-c002:m0033",
+          "mention_ids": [
+            "c-jiutangshu-006-imperial:l125-c002:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-006",
+      "chapter_id": "c-jiutangshu-006-imperial",
+      "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/006-imperial.json",
+      "quote_span": [
+        0,
+        82
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-006-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-006",
+      "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+      "chapter_ref": "data/corpus/jiutangshu/006-imperial.json"
+    }
+  ],
+  "relations": [],
+  "related_people": {
+    "53v_rdd_jrj": "武曌（周則天皇帝）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-53v-rdd-jrj",
+      "person_id": "53v_rdd_jrj",
+      "title": "周則天皇帝",
+      "surname": "武",
+      "ming": "曌",
+      "chapter_id": "c-jiutangshu-006-imperial",
+      "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+      "person_mention_ids": [
+        "c-jiutangshu-006-imperial:l017-c000:m0007"
+      ],
+      "status": "source_attested",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-006",
+      "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+      "quote_passage_ref": "data/corpus/jiutangshu/006-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "53v_rdd_jrj"
+  ],
+  "preferred_relations": [],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

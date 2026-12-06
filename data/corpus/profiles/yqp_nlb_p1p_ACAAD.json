@@ -25,7 +25,7 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p029",
-          "quote": "衛子夫已立為皇后，先是衛長君死，乃以衛青為將軍，擊胡有功，封為長平侯。青三子在襁褓中，皆封為列侯。及衛皇后所謂姊衛少兒，少兒生子霍去病，以軍功封冠軍侯，號驃騎將軍。青號大將軍。立衛皇后子據為太子。衛氏枝屬以軍功起家，五人為侯。"
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "attestations": [
@@ -49,7 +49,7 @@
               "chapter_id": "c-shiji-049-waiqi",
               "source_id": "s-shiji-049-waiqi",
               "paragraph_id": "c-shiji-049-waiqi:p029",
-              "quote": "衛子夫已立為皇后，先是衛長君死，乃以衛青為將軍，擊胡有功，封為長平侯。青三子在襁褓中，皆封為列侯。及衛皇后所謂姊衛少兒，少兒生子霍去病，以軍功封冠軍侯，號驃騎將軍。青號大將軍。立衛皇后子據為太子。衛氏枝屬以軍功起家，五人為侯。"
+              "quote_passage_ref": "data/corpus/shiji/049.json"
             }
           ]
         },
@@ -75,7 +75,7 @@
           "chapter_id": "c-shiji-109-liguang",
           "source_id": "s-shiji-109-liguang",
           "paragraph_id": "c-shiji-109-liguang:p015",
-          "quote": "廣子三人，曰當戸、椒、敢，爲郎。天子與韓嫣戲，嫣少不遜，當戸擊嫣，嫣走。於是天子以爲勇。當戸早死，拜椒爲代郡太守，皆先廣死。當戸有遺腹子名陵。廣死軍時，敢從驃騎將軍。廣死明年，李蔡以丞相坐侵孝景園壖地，當下吏治，蔡亦自殺，不對獄，國除。李敢以校尉從驃騎將軍擊胡左賢王，力戰，奪左賢王鼓旗，斬首多，賜爵關內侯，食邑二百戸，代廣爲郎中令。頃之，怨大將軍青之恨其父，乃擊傷大將軍，大將軍匿諱之。居無何，敢從上雍，至甘泉宮獵。驃騎將軍去病與青有親，射殺敢。去病時方貴幸，上諱云鹿觸殺之。居歳餘，去病死。而敢有女爲太子中人，愛幸，敢男禹有寵於太子，然好利，李氏陵遲衰微矣。"
+          "quote_passage_ref": "data/corpus/shiji/109.json"
         }
       ],
       "attestations": [
@@ -117,7 +117,7 @@
           "chapter_id": "c-shiji-111-wei-huo",
           "source_id": "s-shiji111-wei-huo",
           "paragraph_id": "c-shiji-111-wei-huo:p039",
-          "quote": "將軍韓說，弓高侯庶孫也。以校尉從大將軍有功，為龍頟侯，坐酎金失侯。元鼎六年，以待詔為橫海將軍，擊東越有功，為按道侯。以太初三年為游擊將軍，屯於五原外列城。為光祿勳，掘蠱太子宮，衛太子殺之。"
+          "quote_passage_ref": "data/corpus/shiji/111.json"
         }
       ],
       "attestations": [
@@ -152,6 +152,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 8,
+      "category": "",
+      "title": "宣帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-008-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-008-han-family:line005-c000:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-008-han-family:line005-c000:m0010": "c-hanshu-008-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+          "mention_ids": [
+            "c-hanshu-008-han-family:line005-c000:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-008",
+      "chapter_id": "c-hanshu-008-han-family",
+      "source_id": "s-hanshu-008-han-family-ws2562101",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/008-han-family.json",
+      "quote_span": [
+        0,
+        45
+      ]
+    },
+    {
       "number": 49,
       "category": "shijia",
       "title": "外戚世家第十九",
@@ -160,7 +199,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。",
       "paragraph_ids": [
         "c-shiji-049-waiqi:p026",
         "c-shiji-049-waiqi:p029",
@@ -204,7 +242,12 @@
       "book_id": "b-shiji-049",
       "chapter_id": "c-shiji-049-waiqi",
       "source_id": "s-shiji-049-waiqi",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/049.json",
+      "quote_span": [
+        227,
+        264
+      ]
     },
     {
       "number": 57,
@@ -215,7 +258,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "天下归心，今卒责之，将有一朝之虑。昔晋献用骊姬而申生不存，汉武信江充而戾太子冤死。臣窃惧太子不堪其忧，虽立思子之宫，无所复及矣。”",
       "paragraph_ids": [
         "c-sanguozhi-057-zhuju:line096-pei01-01"
       ],
@@ -239,7 +281,51 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-zhuju",
       "source_id": "s-sanguozhi-057-zhuju",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhuju.json",
+      "quote_span": [
+        26,
+        91
+      ]
+    },
+    {
+      "number": 63,
+      "category": "",
+      "title": "武五子傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-063-han-family:line009-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-063-han-family:line009-c000:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-063-han-family:line009-c000:m0011": "c-hanshu-063-han-family:line009-c000"
+      },
+      "mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+          "mention_ids": [
+            "c-hanshu-063-han-family:line009-c000:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-063",
+      "chapter_id": "c-hanshu-063-han-family",
+      "source_id": "s-hanshu-063-han-family-ws2605408",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/063-han-family.json",
+      "quote_span": [
+        0,
+        56
+      ]
     },
     {
       "number": 63,
@@ -250,7 +336,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "孝武皇帝六男衛皇后生戾太子趙婕妤生孝昭帝王夫人生齊懐王閎李姬生燕刺王旦廣陵厲王胥李夫人生昌邑哀王髆",
       "paragraph_ids": [
         "c-hanshu-063-wuwuzi:sons:p001"
       ],
@@ -274,7 +359,12 @@
       "book_id": "b-hanshu-063",
       "chapter_id": "c-hanshu-063-wuwuzi",
       "source_id": "s-hanshu-063-wuwuzi",
-      "work_title": "漢書"
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/063.json",
+      "quote_span": [
+        0,
+        49
+      ]
     },
     {
       "number": 104,
@@ -285,7 +375,6 @@
       "raw_count": 8,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。上東巡，仁奏事有辭，上說，拜為京輔都尉。月餘，上遷拜為司直。數歲，坐太子事。時左相自將兵，令司直田仁主閉守城門，坐縱太子，下吏誅死。仁發兵，長陵令車千秋上變仁，仁族死。陘城今在中山國。",
       "paragraph_ids": [
         "c-shiji-104-tianshu:p008",
         "c-shiji-104-tianshu:p015",
@@ -374,7 +463,12 @@
       "book_id": "b-shiji-104",
       "chapter_id": "c-shiji-104-tianshu",
       "source_id": "s-shiji-104-tianshu",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/104.json",
+      "quote_span": [
+        51,
+        144
+      ]
     },
     {
       "number": 109,
@@ -385,7 +479,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "有親，射殺敢。去病時方貴幸，上諱云鹿觸殺之。居歳餘，去病死。而敢有女爲太子中人，愛幸，敢男禹有寵於太子，然好利，李氏陵遲衰微矣。",
       "paragraph_ids": [
         "c-shiji-109-liguang:p015"
       ],
@@ -418,7 +511,12 @@
       "book_id": "b-shiji-109",
       "chapter_id": "c-shiji-109-liguang",
       "source_id": "s-shiji-109-liguang",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/109.json",
+      "quote_span": [
+        217,
+        281
+      ]
     },
     {
       "number": 111,
@@ -429,7 +527,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "元朔元年春，衛夫人有男，立為皇后。其秋，青為車騎將軍，出雁門，三萬騎擊匈奴，斬首虜數千人。明年，匈奴入殺遼西太守，虜略漁陽二千餘人，敗韓將軍軍。漢令將軍李息擊之，出代；令車騎將軍青出雲中以西至高闕。遂略河南地，至于隴西，捕",
       "paragraph_ids": [
         "c-shiji-111-wei-huo:p005",
         "c-shiji-111-wei-huo:p039"
@@ -472,344 +569,211 @@
       "book_id": "b-shiji-111",
       "chapter_id": "c-shiji-111-wei-huo",
       "source_id": "s-shiji111-wei-huo",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/111.json",
+      "quote_span": [
+        0,
+        111
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-hanshu-008-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-008",
+      "source_id": "s-hanshu-008-han-family-ws2562101",
+      "chapter_ref": "data/corpus/hanshu/008-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-063-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-063",
+      "source_id": "s-hanshu-063-han-family-ws2605408",
+      "chapter_ref": "data/corpus/hanshu/063-han-family.json"
+    },
+    {
       "chapter_id": "c-hanshu-063-wuwuzi",
       "work_id": "w-hanshu",
       "book_id": "b-hanshu-063",
       "source_id": "s-hanshu-063-wuwuzi",
-      "source": {
-        "title": "前漢書卷六十三（文淵閣四庫本數位轉錄）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0007/blob/683113d4baf6febecaf2ccb7913df87c4d68d454/KR2a0007_063.txt",
-        "permalink": "https://github.com/kanripo/KR2a0007/blob/683113d4baf6febecaf2ccb7913df87c4d68d454/KR2a0007_063.txt",
-        "revision_id": "683113d4baf6febecaf2ccb7913df87c4d68d454",
-        "source_commit": "683113d4baf6febecaf2ccb7913df87c4d68d454",
-        "source_blob_sha": "4ea29e085efafccafd7bf02baa3ff8185adb8ec4",
-        "response_sha256": "3b030b686db2b1a60aaf36b3945bef91d79c3e8f39f6b0f5099d03c010cac341",
-        "accessed_on": "2026-10-18",
-        "edition": "WYG（文淵閣四庫全書）",
-        "extent": "只錄四處身份及親屬附證選錄，非全卷完成。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文及古注；保留Kanripo固定數位見證來源歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "response_extent": {
-          "first_line": 1,
-          "last_line": 529,
-          "partial_file": false
-        },
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "正文不補標點、不轉字；夾注及頁標另存，只核列明選錄，不宣稱全卷已讀或書影校勘。",
-          "excerpts": [
-            {
-              "proposed_paragraph_id": "c-hanshu-063-wuwuzi:sons:p001",
-              "source_lines": [
-                14,
-                18
-              ],
-              "raw_quote": "孝武皇帝六男衛皇后生戾太子趙婕妤生孝昭帝王¶\n夫人生齊懐王閎(師古曰/閎音宏)李姬生燕刺王旦廣陵厲王¶\n<pb:KR2a0007_WYG_063-1b>¶\n胥(師古曰不知官秩故云李姬諡/法暴戾無親曰刺刺音来葛反)李夫人生昌邑哀王¶\n髆(師古曰/髆音博)¶",
-              "raw_quote_sha256": "1c631601a0ee09a51aad91b572511a267ebac9af051247d12d5b4aec12e302e3",
-              "body_before_excerpt_selection": "孝武皇帝六男衛皇后生戾太子趙婕妤生孝昭帝王夫人生齊懐王閎李姬生燕刺王旦廣陵厲王胥李夫人生昌邑哀王髆",
-              "body_selection": {
-                "start": 0,
-                "end": 49,
-                "begin_anchor": "孝武皇帝六男",
-                "end_anchor": "髆"
-              },
-              "commentary": [
-                {
-                  "raw_quote": "(師古曰/閎音宏)",
-                  "body_offset": 28,
-                  "raw_start": 30,
-                  "raw_end": 39,
-                  "excerpt_body_offset": 28
-                },
-                {
-                  "raw_quote": "(師古曰不知官秩故云李姬諡/法暴戾無親曰刺刺音来葛反)",
-                  "body_offset": 40,
-                  "raw_start": 79,
-                  "raw_end": 106,
-                  "excerpt_body_offset": 40
-                },
-                {
-                  "raw_quote": "(師古曰/髆音博)",
-                  "body_offset": 49,
-                  "raw_start": 117,
-                  "raw_end": 126,
-                  "excerpt_body_offset": 49
-                }
-              ],
-              "page_markers": [
-                {
-                  "raw_quote": "<pb:KR2a0007_WYG_063-1b>",
-                  "body_offset": 39,
-                  "raw_offset": 52
-                }
-              ]
-            },
-            {
-              "proposed_paragraph_id": "c-hanshu-063-wuwuzi:changyi:p001",
-              "source_lines": [
-                356,
-                357
-              ],
-              "raw_quote": "昌邑哀王髆天漢四年立十一年薨子賀嗣立十三年¶\n昭帝崩無嗣大將軍霍光徴王賀典䘮(師古曰令/為䘮主)璽書¶",
-              "raw_quote_sha256": "b6f37d0242eaf9ea5e89fc34171bb20ebf57bf2805972683d44249094f453895",
-              "body_before_excerpt_selection": "昌邑哀王髆天漢四年立十一年薨子賀嗣立十三年昭帝崩無嗣大將軍霍光徴王賀典䘮璽書",
-              "body_selection": {
-                "start": 0,
-                "end": 36,
-                "begin_anchor": "昌邑哀王髆",
-                "end_anchor": "霍光徴王賀典䘮"
-              },
-              "commentary": [
-                {
-                  "raw_quote": "(師古曰令/為䘮主)",
-                  "body_offset": 36,
-                  "raw_start": 38,
-                  "raw_end": 48,
-                  "excerpt_body_offset": 36
-                }
-              ],
-              "page_markers": []
-            },
-            {
-              "proposed_paragraph_id": "c-hanshu-063-wuwuzi:deposition:p001",
-              "source_lines": [
-                379,
-                382
-              ],
-              "raw_quote": "哭如儀王受皇帝璽綬襲尊號即位二十七日行淫亂¶\n大將軍先與羣臣議白孝昭皇后廢賀歸故國賜湯沐¶\n邑二千戸故王家財物皆與賀及哀王女四人各賜湯¶\n沐邑千戸語在霍光傳國除為山陽郡初賀在國時數¶",
-              "raw_quote_sha256": "ae0619ad51c8d20b9e4b828edee66ae783bcbe2d6ef6f475f04018a5bd20d409",
-              "body_before_excerpt_selection": "哭如儀王受皇帝璽綬襲尊號即位二十七日行淫亂大將軍先與羣臣議白孝昭皇后廢賀歸故國賜湯沐邑二千戸故王家財物皆與賀及哀王女四人各賜湯沐邑千戸語在霍光傳國除為山陽郡初賀在國時數",
-              "body_selection": {
-                "start": 3,
-                "end": 78,
-                "begin_anchor": "王受皇帝璽綬襲尊號",
-                "end_anchor": "國除為山陽郡"
-              },
-              "commentary": [],
-              "page_markers": []
-            },
-            {
-              "proposed_paragraph_id": "c-hanshu-063-wuwuzi:enfeoffment:p001",
-              "source_lines": [
-                436,
-                440
-              ],
-              "raw_quote": "臣敞書聞奏可皆以遣上由此知賀不足忌其眀年春¶\n廼下詔曰葢聞象有罪舜封之骨肉之親析而不殊(師/古)¶\n(曰析分也/殊絶也)其封故昌邑王賀為海昬侯食邑四千户(師/古)¶\n<pb:KR2a0007_WYG_063-25a>¶\n(曰海昬豫/章之縣)侍中衛尉金安上上書言賀天之所棄陛下¶",
-              "raw_quote_sha256": "5574d77ff2e3176a7a05b836a6f22d23879d68af4c1fefc5ae4c0c54ed567792",
-              "body_before_excerpt_selection": "臣敞書聞奏可皆以遣上由此知賀不足忌其眀年春廼下詔曰葢聞象有罪舜封之骨肉之親析而不殊其封故昌邑王賀為海昬侯食邑四千户侍中衛尉金安上上書言賀天之所棄陛下",
-              "body_selection": {
-                "start": 17,
-                "end": 57,
-                "begin_anchor": "其眀年春廼下詔曰",
-                "end_anchor": "其封故昌邑王賀為海昬侯食邑四千户"
-              },
-              "commentary": [
-                {
-                  "raw_quote": "(師/古)",
-                  "body_offset": 41,
-                  "raw_start": 43,
-                  "raw_end": 48,
-                  "excerpt_body_offset": 24
-                },
-                {
-                  "raw_quote": "(曰析分也/殊絶也)",
-                  "body_offset": 41,
-                  "raw_start": 50,
-                  "raw_end": 60,
-                  "excerpt_body_offset": 24
-                },
-                {
-                  "raw_quote": "(師/古)",
-                  "body_offset": 57,
-                  "raw_start": 76,
-                  "raw_end": 81,
-                  "excerpt_body_offset": 40
-                },
-                {
-                  "raw_quote": "(曰海昬豫/章之縣)",
-                  "body_offset": 57,
-                  "raw_start": 110,
-                  "raw_end": 120,
-                  "excerpt_body_offset": 40
-                }
-              ],
-              "page_markers": [
-                {
-                  "raw_quote": "<pb:KR2a0007_WYG_063-25a>",
-                  "body_offset": 57,
-                  "raw_offset": 83
-                }
-              ]
-            }
-          ]
-        }
-      }
+      "chapter_ref": "data/corpus/hanshu/063.json"
     },
     {
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八王敦題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-wang-han-ying/reading.json",
-          "source-evidence/jin098-wangdun-early/reading.json",
-          "source-evidence/jin098-wangdun-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-zhuju",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-zhuju",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第92至96行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-zhuju/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-zhuju.json"
     },
     {
       "chapter_id": "c-shiji-049-waiqi",
       "work_id": "w-shiji",
       "book_id": "b-shiji-049",
       "source_id": "s-shiji-049-waiqi",
-      "source": {
-        "title": "史記／卷049",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷049",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷049&oldid=7903610",
-        "revision_id": 7903610,
-        "accessed_on": "2026-10-09",
-        "extent": "44段史文，前34段篇文，後10段自褚先生曰起為附載文字；數位分節欄題不是古文段落。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "固定修訂與取得時HTML相同，只去段落外緣空白；保留（寒）［暮］、［及尊］、（子）［一］及號日等數位見證原字與校勘字樣。",
-          "note": "全44段已讀並作明示人名首輪；未核底本、影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/049.json"
     },
     {
       "chapter_id": "c-shiji-104-tianshu",
       "work_id": "w-shiji",
       "book_id": "b-shiji-104",
       "source_id": "s-shiji-104-tianshu",
-      "source": {
-        "title": "史記／卷104",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷104",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷104&oldid=8739534",
-        "revision_id": 8739534,
-        "accessed_on": "2026-10-10",
-        "extent": "9段正文含太史公論，7段署褚先生補文與1段索隱述贊。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "去標題與介面模板，原字、標點及段落次序保留。",
-          "note": "未核底本影像。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/104.json"
     },
     {
       "chapter_id": "c-shiji-109-liguang",
       "work_id": "w-shiji",
       "book_id": "b-shiji-109",
       "source_id": "s-shiji-109-liguang",
-      "source": {
-        "title": "史記／卷109",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷109",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷109&oldid=1765440",
-        "revision_id": 1765440,
-        "accessed_on": "2026-10-11",
-        "extent": "18段正文、1段太史公論、1段索隱述贊。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "去介面模板與現代節標題；移除專名顯示模板及單字語言轉換包裹，保留模板內原字。其餘原字、標點與段落次序保留。",
-          "note": "未核底本影像。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/109.json"
     },
     {
       "chapter_id": "c-shiji-111-wei-huo",
       "work_id": "w-shiji",
       "book_id": "b-shiji-111",
       "source_id": "s-shiji111-wei-huo",
-      "source": {
-        "title": "史記／卷111",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷111",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷111&oldid=8730225",
-        "revision_id": 8730225,
-        "accessed_on": "2026-10-11",
-        "extent": "固定數位見證去介面及現代節標題後48段；末段索隱述贊分層。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "去 header2 介面、現代節標題及 wikipedia 導航模板，YL 紀年模板保留原詞；原字、標點及段落次序不改，索隱述贊另標文字層次。",
-          "note": "未核底本影像。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/111.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-han-family-jin-ju-father-008",
+      "subject_person_id": "6gf_755_8fx",
+      "object_person_id": "yqp_nlb_p1p_ACAAD",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太子納史良娣，生史皇孫",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-008",
+          "source_id": "s-hanshu-008-han-family-ws2562101",
+          "chapter_id": "c-hanshu-008-han-family",
+          "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0024",
+          "object_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+            "start": 16,
+            "end": 27,
+            "surface": "太子納史良娣，生史皇孫"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-shiliang-ju-spouse-008",
+      "subject_person_id": "p5u_13s_ohp",
+      "object_person_id": "yqp_nlb_p1p_ACAAD",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太子納史良娣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-008",
+          "source_id": "s-hanshu-008-han-family-ws2562101",
+          "chapter_id": "c-hanshu-008-han-family",
+          "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0019",
+          "object_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+            "start": 16,
+            "end": 22,
+            "surface": "太子納史良娣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ju-wei-mother-063",
+      "subject_person_id": "yqp_nlb_p1p_ACAAD",
+      "object_person_id": "l5c_h8i_d5q",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "衛皇后生戾太子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "chapter_id": "c-hanshu-063-han-family",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "subject_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+          "object_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+            "start": 7,
+            "end": 14,
+            "surface": "衛皇后生戾太子"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/063-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ju-wu-father-063",
+      "subject_person_id": "yqp_nlb_p1p_ACAAD",
+      "object_person_id": "yqp_nlb_p1p_ACAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武皇帝六男。衛皇后生戾太子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "chapter_id": "c-hanshu-063-han-family",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "subject_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+          "object_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+            "start": 0,
+            "end": 14,
+            "surface": "孝武皇帝六男。衛皇后生戾太子"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/063-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji049-032",
       "subject_person_id": "yqp_nlb_p1p_ACAAD",
@@ -821,7 +785,7 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p026",
-          "quote": "衛皇后字子夫，生微矣。蓋其家號曰衛氏，出平陽侯邑。子夫為平陽主謳者。武帝初即位，數歲無子。平陽主求諸良家子女十餘人，飾置家。武帝祓霸上還，因過平陽主。主見所侍美人。上弗說。既飲，謳者進，上望見，獨說衛子夫。是日，武帝起更衣，子夫侍尚衣軒中，得幸。上還坐，驩甚。賜平陽主金千斤。主因奏子夫奉送入宮。子夫上車，平陽主拊其背曰：「行矣，彊飯，勉之！即貴，無相忘。」入宮歲餘，竟不復幸。武帝擇宮人不中用者，斥出歸之。衛子夫得見，涕泣請出。上憐之，復幸，遂有身，尊寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。"
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "qualifiers": {
@@ -842,7 +806,7 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p026",
-          "quote": "衛皇后字子夫，生微矣。蓋其家號曰衛氏，出平陽侯邑。子夫為平陽主謳者。武帝初即位，數歲無子。平陽主求諸良家子女十餘人，飾置家。武帝祓霸上還，因過平陽主。主見所侍美人。上弗說。既飲，謳者進，上望見，獨說衛子夫。是日，武帝起更衣，子夫侍尚衣軒中，得幸。上還坐，驩甚。賜平陽主金千斤。主因奏子夫奉送入宮。子夫上車，平陽主拊其背曰：「行矣，彊飯，勉之！即貴，無相忘。」入宮歲餘，竟不復幸。武帝擇宮人不中用者，斥出歸之。衛子夫得見，涕泣請出。上憐之，復幸，遂有身，尊寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。"
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "qualifiers": {
@@ -875,8 +839,10 @@
     }
   ],
   "related_people": {
+    "6gf_755_8fx": "劉進（史皇孫）",
     "l5c_h8i_d5q": "衛子夫",
-    "yqp_nlb_p1p_ACAA": "孝武皇帝",
+    "p5u_13s_ohp": "史良娣（史皇孫母）",
+    "yqp_nlb_p1p_ACAA": "劉徹",
     "yqp_nlb_p1p_ACAAD": "據"
   },
   "dates": [
@@ -893,8 +859,8 @@
           "chapter_id": "c-shiji-111-wei-huo",
           "source_id": "s-shiji111-wei-huo",
           "paragraph_id": "c-shiji-111-wei-huo:p005",
-          "quote": "元朔元年春，衛夫人有男，立為皇后。其秋，青為車騎將軍，出雁門，三萬騎擊匈奴，斬首虜數千人。明年，匈奴入殺遼西太守，虜略漁陽二千餘人，敗韓將軍軍。漢令將軍李息擊之，出代；令車騎將軍青出雲中以西至高闕。遂略河南地，至于隴西，捕首虜數千，畜數十萬，走白羊、樓煩王。遂以河南地為朔方郡。以三千八百戶封青為長平侯。青校尉蘇建有功，以千一百戶封建為平陵侯。使建筑朔方城。青校尉張次公有功，封為岸頭侯。天子曰：「匈奴逆天理，亂人倫，暴長虐老，以盜竊為務，行詐諸蠻夷，造謀藉兵，數為邊害，故興師遣將，以征厥罪。詩不云乎：『薄伐玁狁，至于太原』，『出車彭彭，城彼朔方』。今車騎將軍青度西河至高闕，獲首虜二千三百級，車輜畜產畢收為鹵，已封為列侯，遂西定河南地，按榆谿舊塞，絕梓領，梁北河，討蒲泥，破符離，斬輕銳之卒，捕伏聽者三千七十一級，執訊獲醜，驅馬牛羊百有餘萬，全甲兵而還，益封青三千戶。」其明年，匈奴入殺代郡太守友，入略鴈門千餘人。其明年，匈奴大入代、定襄、上郡，殺略漢數千人。",
-          "person_mention_id": "c-shiji-111-wei-huo:m005-0010"
+          "person_mention_id": "c-shiji-111-wei-huo:m005-0010",
+          "quote_passage_ref": "data/corpus/shiji/111.json"
         }
       ],
       "references": [
@@ -949,11 +915,11 @@
           "chapter_id": "c-shiji-104-tianshu",
           "source_id": "s-shiji-104-tianshu",
           "paragraph_id": "c-shiji-104-tianshu:p008",
-          "quote": "仁以壯健為衛將軍舍人，數從擊匈奴。衛將軍進言仁，仁為郎中。數歲，為二千石丞相長史，失官。其後使刺舉三河。上東巡，仁奏事有辭，上說，拜為京輔都尉。月餘，上遷拜為司直。數歲，坐太子事。時左相自將兵，令司直田仁主閉守城門，坐縱太子，下吏誅死。仁發兵，長陵令車千秋上變仁，仁族死。陘城今在中山國。",
           "mention_ids": [
             "c-shiji-104-tianshu:m008-0086",
             "c-shiji-104-tianshu:m008-0110"
-          ]
+          ],
+          "quote_passage_ref": "data/corpus/shiji/104.json"
         },
         {
           "work_id": "w-shiji",
@@ -961,13 +927,13 @@
           "chapter_id": "c-shiji-104-tianshu",
           "source_id": "s-shiji-104-tianshu",
           "paragraph_id": "c-shiji-104-tianshu:p015",
-          "quote": "其後逢太子有兵事，丞相自將兵，使司直主城門。司直以為太子骨肉之親，父子之閒不甚欲近，去之諸陵過。是時武帝在甘泉，使御史大夫暴君下責丞相「何為縱太子」，丞相對言「使司直部守城門而開太子」。上書以聞，請捕系司直。司直下吏，誅死。",
           "mention_ids": [
             "c-shiji-104-tianshu:m015-0003",
             "c-shiji-104-tianshu:m015-0026",
             "c-shiji-104-tianshu:m015-0071",
             "c-shiji-104-tianshu:m015-0089"
-          ]
+          ],
+          "quote_passage_ref": "data/corpus/shiji/104.json"
         },
         {
           "work_id": "w-shiji",
@@ -975,11 +941,11 @@
           "chapter_id": "c-shiji-104-tianshu",
           "source_id": "s-shiji-104-tianshu",
           "paragraph_id": "c-shiji-104-tianshu:p016",
-          "quote": "是時任安為北軍使者護軍，太子立車北軍南門外，召任安，與節令發兵。安拜受節，入，閉門不出。武帝聞之，以為任安為詳邪，不傅事，何也？任安笞辱北軍錢官小吏，小吏上書言之，以為受太子節，言「幸與我其鮮好者」。書上聞，武帝曰：「是老吏也，見兵事起，欲坐觀成敗，見勝者欲合從之，有兩心。安有當死之罪甚眾，吾常活之，今懷詐，有不忠之心。」下安吏，誅死。夫月滿則虧，物盛則衰，天地之常也。知進而不知退，久乘富貴，禍積為祟。故范蠡之去越，辭不受官位，名傳後世，萬歲不忘，豈可及哉！後進者慎戒之。",
           "mention_ids": [
             "c-shiji-104-tianshu:m016-0012",
             "c-shiji-104-tianshu:m016-0085"
-          ]
+          ],
+          "quote_passage_ref": "data/corpus/shiji/104.json"
         },
         {
           "work_id": "w-shiji",
@@ -987,10 +953,10 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p029",
-          "quote": "衛子夫已立為皇后，先是衛長君死，乃以衛青為將軍，擊胡有功，封為長平侯。青三子在襁褓中，皆封為列侯。及衛皇后所謂姊衛少兒，少兒生子霍去病，以軍功封冠軍侯，號驃騎將軍。青號大將軍。立衛皇后子據為太子。衛氏枝屬以軍功起家，五人為侯。",
           "mention_ids": [
             "c-shiji-049-waiqi:m029-0093"
-          ]
+          ],
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "references": [
@@ -1021,7 +987,53 @@
       "identity_materialized": true
     }
   ],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-yqp-nlb-p1p-ACAAD",
+      "person_id": "yqp_nlb_p1p_ACAAD",
+      "title": null,
+      "surname": "劉",
+      "ming": "據",
+      "chapter_id": "c-shiji-049-waiqi",
+      "paragraph_id": "c-shiji-049-waiqi:p029",
+      "quote": "據",
+      "person_mention_ids": [
+        "c-shiji-049-waiqi:m029-0093"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "武五子傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2605408",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "chapter_id": "c-hanshu-063-han-family",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-yqp-nlb-p1p-ACAA",
+          "quote_passage_ref": "data/corpus/hanshu/063-han-family.json"
+        },
+        {
+          "title": "武五子傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2605408",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "chapter_id": "c-hanshu-063-han-family",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "quote": "孝武皇帝六男。衛皇后生戾太子",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-ju-wu-father-063"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-049",
+      "source_id": "s-shiji-049-waiqi"
+    }
+  ],
   "person_references": [
     {
       "id": "c-jinshu-098-jin033-wangji:line035:r0136",
@@ -1044,6 +1056,136 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-han-family-jin-ju-father-008",
+      "subject_person_id": "6gf_755_8fx",
+      "object_person_id": "yqp_nlb_p1p_ACAAD",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太子納史良娣，生史皇孫",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-008",
+          "source_id": "s-hanshu-008-han-family-ws2562101",
+          "chapter_id": "c-hanshu-008-han-family",
+          "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0024",
+          "object_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+            "start": 16,
+            "end": 27,
+            "surface": "太子納史良娣，生史皇孫"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-shiliang-ju-spouse-008",
+      "subject_person_id": "p5u_13s_ohp",
+      "object_person_id": "yqp_nlb_p1p_ACAAD",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太子納史良娣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-008",
+          "source_id": "s-hanshu-008-han-family-ws2562101",
+          "chapter_id": "c-hanshu-008-han-family",
+          "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0019",
+          "object_person_mention_id": "c-hanshu-008-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-008-han-family:line005-c000",
+            "start": 16,
+            "end": 22,
+            "surface": "太子納史良娣"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/008-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ju-wei-mother-063",
+      "subject_person_id": "yqp_nlb_p1p_ACAAD",
+      "object_person_id": "l5c_h8i_d5q",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "衛皇后生戾太子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "chapter_id": "c-hanshu-063-han-family",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "subject_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+          "object_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+            "start": 7,
+            "end": 14,
+            "surface": "衛皇后生戾太子"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/063-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-ju-wu-father-063",
+      "subject_person_id": "yqp_nlb_p1p_ACAAD",
+      "object_person_id": "yqp_nlb_p1p_ACAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武皇帝六男。衛皇后生戾太子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-063",
+          "source_id": "s-hanshu-063-han-family-ws2605408",
+          "chapter_id": "c-hanshu-063-han-family",
+          "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+          "subject_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0011",
+          "object_person_mention_id": "c-hanshu-063-han-family:line009-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-063-han-family:line009-c000",
+            "start": 0,
+            "end": 14,
+            "surface": "孝武皇帝六男。衛皇后生戾太子"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/063-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-shiji049-032",
       "subject_person_id": "yqp_nlb_p1p_ACAAD",
       "predicate": "mother",
@@ -1054,7 +1196,7 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p026",
-          "quote": "衛皇后字子夫，生微矣。蓋其家號曰衛氏，出平陽侯邑。子夫為平陽主謳者。武帝初即位，數歲無子。平陽主求諸良家子女十餘人，飾置家。武帝祓霸上還，因過平陽主。主見所侍美人。上弗說。既飲，謳者進，上望見，獨說衛子夫。是日，武帝起更衣，子夫侍尚衣軒中，得幸。上還坐，驩甚。賜平陽主金千斤。主因奏子夫奉送入宮。子夫上車，平陽主拊其背曰：「行矣，彊飯，勉之！即貴，無相忘。」入宮歲餘，竟不復幸。武帝擇宮人不中用者，斥出歸之。衛子夫得見，涕泣請出。上憐之，復幸，遂有身，尊寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。"
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "qualifiers": {
@@ -1075,7 +1217,7 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p026",
-          "quote": "衛皇后字子夫，生微矣。蓋其家號曰衛氏，出平陽侯邑。子夫為平陽主謳者。武帝初即位，數歲無子。平陽主求諸良家子女十餘人，飾置家。武帝祓霸上還，因過平陽主。主見所侍美人。上弗說。既飲，謳者進，上望見，獨說衛子夫。是日，武帝起更衣，子夫侍尚衣軒中，得幸。上還坐，驩甚。賜平陽主金千斤。主因奏子夫奉送入宮。子夫上車，平陽主拊其背曰：「行矣，彊飯，勉之！即貴，無相忘。」入宮歲餘，竟不復幸。武帝擇宮人不中用者，斥出歸之。衛子夫得見，涕泣請出。上憐之，復幸，遂有身，尊寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。"
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "qualifiers": {
@@ -1134,8 +1276,8 @@
           "chapter_id": "c-shiji-049-waiqi",
           "source_id": "s-shiji-049-waiqi",
           "paragraph_id": "c-shiji-049-waiqi:p026",
-          "quote": "衛皇后字子夫，生微矣。蓋其家號曰衛氏，出平陽侯邑。子夫為平陽主謳者。武帝初即位，數歲無子。平陽主求諸良家子女十餘人，飾置家。武帝祓霸上還，因過平陽主。主見所侍美人。上弗說。既飲，謳者進，上望見，獨說衛子夫。是日，武帝起更衣，子夫侍尚衣軒中，得幸。上還坐，驩甚。賜平陽主金千斤。主因奏子夫奉送入宮。子夫上車，平陽主拊其背曰：「行矣，彊飯，勉之！即貴，無相忘。」入宮歲餘，竟不復幸。武帝擇宮人不中用者，斥出歸之。衛子夫得見，涕泣請出。上憐之，復幸，遂有身，尊寵日隆。召其兄衛長君弟青為侍中。而子夫後大幸，有寵，凡生三女一男。男名據。",
-          "person_mention_id": "c-shiji-049-waiqi:m026-0262"
+          "person_mention_id": "c-shiji-049-waiqi:m026-0262",
+          "quote_passage_ref": "data/corpus/shiji/049.json"
         }
       ],
       "source_term": "凡生三女一男。男名據",
@@ -1154,8 +1296,8 @@
           "chapter_id": "c-shiji-111-wei-huo",
           "source_id": "s-shiji111-wei-huo",
           "paragraph_id": "c-shiji-111-wei-huo:p005",
-          "quote": "元朔元年春，衛夫人有男，立為皇后。其秋，青為車騎將軍，出雁門，三萬騎擊匈奴，斬首虜數千人。明年，匈奴入殺遼西太守，虜略漁陽二千餘人，敗韓將軍軍。漢令將軍李息擊之，出代；令車騎將軍青出雲中以西至高闕。遂略河南地，至于隴西，捕首虜數千，畜數十萬，走白羊、樓煩王。遂以河南地為朔方郡。以三千八百戶封青為長平侯。青校尉蘇建有功，以千一百戶封建為平陵侯。使建筑朔方城。青校尉張次公有功，封為岸頭侯。天子曰：「匈奴逆天理，亂人倫，暴長虐老，以盜竊為務，行詐諸蠻夷，造謀藉兵，數為邊害，故興師遣將，以征厥罪。詩不云乎：『薄伐玁狁，至于太原』，『出車彭彭，城彼朔方』。今車騎將軍青度西河至高闕，獲首虜二千三百級，車輜畜產畢收為鹵，已封為列侯，遂西定河南地，按榆谿舊塞，絕梓領，梁北河，討蒲泥，破符離，斬輕銳之卒，捕伏聽者三千七十一級，執訊獲醜，驅馬牛羊百有餘萬，全甲兵而還，益封青三千戶。」其明年，匈奴入殺代郡太守友，入略鴈門千餘人。其明年，匈奴大入代、定襄、上郡，殺略漢數千人。",
-          "person_mention_id": "c-shiji-111-wei-huo:m005-0010"
+          "person_mention_id": "c-shiji-111-wei-huo:m005-0010",
+          "quote_passage_ref": "data/corpus/shiji/111.json"
         }
       ],
       "normalized_date": {
@@ -1171,8 +1313,8 @@
             "chapter_id": "c-shiji-111-wei-huo",
             "source_id": "s-shiji111-wei-huo",
             "paragraph_id": "c-shiji-111-wei-huo:p005",
-            "quote": "元朔元年春，衛夫人有男，立為皇后。其秋，青為車騎將軍，出雁門，三萬騎擊匈奴，斬首虜數千人。明年，匈奴入殺遼西太守，虜略漁陽二千餘人，敗韓將軍軍。漢令將軍李息擊之，出代；令車騎將軍青出雲中以西至高闕。遂略河南地，至于隴西，捕首虜數千，畜數十萬，走白羊、樓煩王。遂以河南地為朔方郡。以三千八百戶封青為長平侯。青校尉蘇建有功，以千一百戶封建為平陵侯。使建筑朔方城。青校尉張次公有功，封為岸頭侯。天子曰：「匈奴逆天理，亂人倫，暴長虐老，以盜竊為務，行詐諸蠻夷，造謀藉兵，數為邊害，故興師遣將，以征厥罪。詩不云乎：『薄伐玁狁，至于太原』，『出車彭彭，城彼朔方』。今車騎將軍青度西河至高闕，獲首虜二千三百級，車輜畜產畢收為鹵，已封為列侯，遂西定河南地，按榆谿舊塞，絕梓領，梁北河，討蒲泥，破符離，斬輕銳之卒，捕伏聽者三千七十一級，執訊獲醜，驅馬牛羊百有餘萬，全甲兵而還，益封青三千戶。」其明年，匈奴入殺代郡太守友，入略鴈門千餘人。其明年，匈奴大入代、定襄、上郡，殺略漢數千人。",
-            "person_mention_id": "c-shiji-111-wei-huo:m005-0010"
+            "person_mention_id": "c-shiji-111-wei-huo:m005-0010",
+            "quote_passage_ref": "data/corpus/shiji/111.json"
           }
         ],
         "references": [

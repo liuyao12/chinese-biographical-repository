@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-8ed-06d-3eb",
+      "person_id": "8ed_06d_3eb",
+      "title": "順皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-010",
+          "source_id": "s-songshu-010-imperial-2312005",
+          "chapter_id": "c-songshu-010-imperial",
+          "paragraph_id": "c-songshu-010-imperial:l004-c000",
+          "quote": "順皇帝諱準，字仲謀，小字智觀，明帝第三子也。",
+          "person_mention_id": "c-songshu-010-imperial:l004-c000:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-8ed-06d-3eb:a01",
+          "paragraph_id": "c-songshu-010-imperial:l004-c000",
+          "start": 0,
+          "end": 3,
+          "surface": "順皇帝",
+          "person_mention_id": "c-songshu-010-imperial:l004-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-songshu-010-imperial"
+}

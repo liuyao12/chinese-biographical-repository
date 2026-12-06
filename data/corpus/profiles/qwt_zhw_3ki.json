@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "id": "qwt_zhw_3ki",
+  "canonical_person_id": "qwt_zhw_3ki",
+  "label": "李昞（唐世祖）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "昞"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 1,
+      "category": "",
+      "title": "《舊唐書》卷1（宗室選段）",
+      "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-001-imperial:l017-c000"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-001-imperial:l017-c000:m0184"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-001-imperial:l017-c000:m0184": "c-jiutangshu-001-imperial:l017-c000"
+      },
+      "mention_id": "c-jiutangshu-001-imperial:l017-c000:m0184",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0184",
+          "mention_ids": [
+            "c-jiutangshu-001-imperial:l017-c000:m0184"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-001",
+      "chapter_id": "c-jiutangshu-001-imperial",
+      "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/001-imperial.json",
+      "quote_span": [
+        149,
+        266
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-001-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-001",
+      "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+      "chapter_ref": "data/corpus/jiutangshu/001-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-2b3-f0j-0m0-father",
+      "subject_person_id": "2b3_f0j_0m0",
+      "object_person_id": "qwt_zhw_3ki",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇考諱昞",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-001",
+          "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-001-imperial",
+          "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+          "subject_person_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0015",
+          "object_person_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0184",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+            "start": 181,
+            "end": 185,
+            "surface": "皇考諱昞"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/001-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2b3_f0j_0m0": "李淵（唐高祖）",
+    "qwt_zhw_3ki": "李昞（唐世祖）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-qwt-zhw-3ki",
+      "person_id": "qwt_zhw_3ki",
+      "title": null,
+      "surname": "李",
+      "ming": "昞",
+      "chapter_id": "c-jiutangshu-001-imperial",
+      "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+      "person_mention_ids": [
+        "c-jiutangshu-001-imperial:l017-c000:m0184"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《舊唐書》卷1",
+          "url": "https://github.com/kanripo/KR2a0026/blob/d9dad87d92de19bffeaf97a85c58d2967fafda92/KR2a0026_001.txt",
+          "quote": "髙祖神堯大聖大光孝皇帝姓李氏諱淵",
+          "scope": "primary_clan_attestation",
+          "source_commit": "d9dad87d92de19bffeaf97a85c58d2967fafda92"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-001",
+      "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+      "quote_passage_ref": "data/corpus/jiutangshu/001-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "qwt_zhw_3ki"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-2b3-f0j-0m0-father",
+      "subject_person_id": "2b3_f0j_0m0",
+      "object_person_id": "qwt_zhw_3ki",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇考諱昞",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-001",
+          "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-001-imperial",
+          "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+          "subject_person_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0015",
+          "object_person_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0184",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+            "start": 181,
+            "end": 185,
+            "surface": "皇考諱昞"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/001-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

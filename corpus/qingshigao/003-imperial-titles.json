@@ -1,0 +1,115 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-91k-123-k0q-acclamation",
+      "person_id": "91k_123_k0q",
+      "title": "宽温仁圣皇帝",
+      "kind": "imperial_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "崇德元年",
+          "evidence": [
+            {
+              "work_id": "w-qingshigao",
+              "book_id": "b-qingshigao-003",
+              "source_id": "s-qingshigao-003-imperial-c47e626eb163",
+              "chapter_id": "c-qingshigao-003-imperial",
+              "paragraph_id": "c-qingshigao-003-imperial:l001-c000",
+              "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺",
+              "person_mention_id": "c-qingshigao-003-imperial:l001-c000:m0042"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 1636,
+            "year": 1636,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "崇德元年",
+            "status": "editorial_provisional",
+            "original_quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺",
+            "evidence": [
+              {
+                "work_id": "w-qingshigao",
+                "book_id": "b-qingshigao-003",
+                "source_id": "s-qingshigao-003-imperial-c47e626eb163",
+                "chapter_id": "c-qingshigao-003-imperial",
+                "paragraph_id": "c-qingshigao-003-imperial:l001-c000",
+                "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺",
+                "person_mention_id": "c-qingshigao-003-imperial:l001-c000:m0042"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（崇德）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=6",
+                "quote": "崇德",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "清",
+                  "era_name": "崇德",
+                  "first_year": "1636",
+                  "last_year": "1643"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "崇德",
+              "source_number": "元",
+              "start_ce_year": 1636,
+              "end_ce_year": 1643,
+              "regnal_year": 1
+            },
+            "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-003",
+          "source_id": "s-qingshigao-003-imperial-c47e626eb163",
+          "chapter_id": "c-qingshigao-003-imperial",
+          "paragraph_id": "c-qingshigao-003-imperial:l001-c000",
+          "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺",
+          "person_mention_id": "c-qingshigao-003-imperial:l001-c000:m0042"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-91k-123-k0q-acclamation:a01",
+          "paragraph_id": "c-qingshigao-003-imperial:l001-c000",
+          "start": 42,
+          "end": 48,
+          "surface": "宽温仁圣皇帝",
+          "person_mention_id": "c-qingshigao-003-imperial:l001-c000:m0042",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "稱號與受尊號之事見於本紀明文。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-qingshigao-003-imperial"
+}

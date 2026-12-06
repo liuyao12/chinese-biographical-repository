@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-e5t-y08-o6k-birth",
+      "person_id": "e5t_y08_o6k",
+      "event_type": "birth",
+      "source_term": "開元十四年十二月十三日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-011-imperial:l017-c003",
+        "start": 21,
+        "end": 33,
+        "surface": "開元十四年十二月十三日生"
+      },
+      "date_expression": "開元十四年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-011",
+          "source_id": "s-jiutangshu-011-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-011-imperial",
+          "paragraph_id": "c-jiutangshu-011-imperial:l017-c003",
+          "quote": "文孝武皇帝諱豫肅宗長子母曰章敬皇太后呉氏以開元十四年十二月十三日生于東都上陽宮初名俶年十五封廣平王玄宗諸孫百餘上爲嫡皇孫宇量弘深寛而能斷喜懼不形於色仁孝温恭動必由",
+          "person_mention_id": "c-jiutangshu-011-imperial:l017-c003:m0006"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 726,
+        "year": 726,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "開元十四年",
+        "status": "editorial_provisional",
+        "original_quote": "文孝武皇帝諱豫肅宗長子母曰章敬皇太后呉氏以開元十四年十二月十三日生于東都上陽宮初名俶年十五封廣平王玄宗諸孫百餘上爲嫡皇孫宇量弘深寛而能斷喜懼不形於色仁孝温恭動必由",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-011",
+            "source_id": "s-jiutangshu-011-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-011-imperial",
+            "paragraph_id": "c-jiutangshu-011-imperial:l017-c003",
+            "quote": "文孝武皇帝諱豫肅宗長子母曰章敬皇太后呉氏以開元十四年十二月十三日生于東都上陽宮初名俶年十五封廣平王玄宗諸孫百餘上爲嫡皇孫宇量弘深寛而能斷喜懼不形於色仁孝温恭動必由",
+            "person_mention_id": "c-jiutangshu-011-imperial:l017-c003:m0006"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（開元）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "開元",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "開元",
+              "first_year": "713",
+              "last_year": "741"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "開元",
+          "source_number": "十四",
+          "start_ce_year": 713,
+          "end_ce_year": 741,
+          "regnal_year": 14
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-011-imperial"
+}

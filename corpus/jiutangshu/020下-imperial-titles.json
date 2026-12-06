@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-ral-4wf-2om",
+      "person_id": "ral_4wf_2om",
+      "title": "哀皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-020c",
+          "source_id": "s-jiutangshu-020下-imperial-2607902",
+          "chapter_id": "c-jiutangshu-020下-imperial",
+          "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+          "quote": "哀皇帝諱柷，昭宗第九子，母曰積善太后何氏。",
+          "person_mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-ral-4wf-2om:a01",
+          "paragraph_id": "c-jiutangshu-020下-imperial:l010-c002",
+          "start": 0,
+          "end": 3,
+          "surface": "哀皇帝",
+          "person_mention_id": "c-jiutangshu-020下-imperial:l010-c002:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-020下-imperial"
+}

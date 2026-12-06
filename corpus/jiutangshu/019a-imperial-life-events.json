@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-yx6-td3-c2u-birth",
+      "person_id": "yx6_td3_c2u",
+      "event_type": "birth",
+      "source_term": "太和七年十一月十四日生",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-019a-imperial:l017-c002",
+        "start": 22,
+        "end": 33,
+        "surface": "太和七年十一月十四日生"
+      },
+      "date_expression": "太和七年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-019a",
+          "source_id": "s-jiutangshu-019a-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-019a-imperial",
+          "paragraph_id": "c-jiutangshu-019a-imperial:l017-c002",
+          "quote": "昭聖恭惠孝皇帝諱漼宣宗長子母曰元昭皇太后晁氏太和七年十一月十四日生於藩邸會昌六年十月封鄆王本名溫大中十三年八月七日宣遺詔立為皇太子監國改今名十三日柩前即帝位年二十七帝",
+          "person_mention_id": "c-jiutangshu-019a-imperial:l017-c002:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 833,
+        "year": 833,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "太和七年",
+        "status": "editorial_provisional",
+        "original_quote": "昭聖恭惠孝皇帝諱漼宣宗長子母曰元昭皇太后晁氏太和七年十一月十四日生於藩邸會昌六年十月封鄆王本名溫大中十三年八月七日宣遺詔立為皇太子監國改今名十三日柩前即帝位年二十七帝",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-019a",
+            "source_id": "s-jiutangshu-019a-imperial-d9dad87d92de",
+            "chapter_id": "c-jiutangshu-019a-imperial",
+            "paragraph_id": "c-jiutangshu-019a-imperial:l017-c002",
+            "quote": "昭聖恭惠孝皇帝諱漼宣宗長子母曰元昭皇太后晁氏太和七年十一月十四日生於藩邸會昌六年十月封鄆王本名溫大中十三年八月七日宣遺詔立為皇太子監國改今名十三日柩前即帝位年二十七帝",
+            "person_mention_id": "c-jiutangshu-019a-imperial:l017-c002:m0008"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（太和）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "太和",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "太和",
+              "first_year": "827",
+              "last_year": "835"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "太和",
+          "source_number": "七",
+          "start_ce_year": 827,
+          "end_ce_year": 835,
+          "regnal_year": 7
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-jiutangshu-019a-imperial"
+}

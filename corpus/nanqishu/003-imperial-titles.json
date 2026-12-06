@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-kix-r92-2ed",
+      "person_id": "kix_r92_2ed",
+      "title": "世祖武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-003",
+          "source_id": "s-nanqishu-003-imperial-2312008",
+          "chapter_id": "c-nanqishu-003-imperial",
+          "paragraph_id": "c-nanqishu-003-imperial:l010-c000",
+          "quote": "世祖武皇帝諱賾，字宣遠，太祖長子也。小諱龍兒。",
+          "person_mention_id": "c-nanqishu-003-imperial:l010-c000:m0006"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-kix-r92-2ed:a01",
+          "paragraph_id": "c-nanqishu-003-imperial:l010-c000",
+          "start": 0,
+          "end": 5,
+          "surface": "世祖武皇帝",
+          "person_mention_id": "c-nanqishu-003-imperial:l010-c000:m0006",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-nanqishu-003-imperial"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-3ab-dy1-t9t",
+      "person_id": "3ab_dy1_t9t",
+      "title": "海陵恭王",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-005",
+          "source_id": "s-nanqishu-005-imperial-1767525",
+          "chapter_id": "c-nanqishu-005-imperial",
+          "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+          "quote": "海陵恭王昭文字季尚，文惠太子第二子也。永明四年，封臨汝公，邑千五百戶。",
+          "person_mention_id": "c-nanqishu-005-imperial:l011-c000:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-3ab-dy1-t9t:a01",
+          "paragraph_id": "c-nanqishu-005-imperial:l011-c000",
+          "start": 0,
+          "end": 4,
+          "surface": "海陵恭王",
+          "person_mention_id": "c-nanqishu-005-imperial:l011-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-nanqishu-005-imperial"
+}

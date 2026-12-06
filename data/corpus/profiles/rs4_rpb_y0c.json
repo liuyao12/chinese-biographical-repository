@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "id": "rs4_rpb_y0c",
+  "canonical_person_id": "rs4_rpb_y0c",
+  "label": "愛新覺羅奕訢（清恭忠親王）",
+  "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
+  "review": "ai_provisional",
+  "names": [
+    "奕訢"
+  ],
+  "titles": [
+    {
+      "id": "th-imperial-rs4-rpb-y0c",
+      "person_id": "rs4_rpb_y0c",
+      "title": "恭忠亲王",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-221",
+          "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+          "chapter_id": "c-qingshigao-221-qx-imperial",
+          "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+          "person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+          "quote_passage_ref": "data/corpus/qingshigao/221-qx-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-rs4-rpb-y0c:a01",
+          "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+          "start": 0,
+          "end": 4,
+          "surface": "恭忠亲王",
+          "person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 221,
+      "category": "",
+      "title": "《清史稿》卷221（宗室選段）",
+      "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-221-qx-imperial:l044-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-221-qx-imperial:l044-c000:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-221-qx-imperial:l044-c000:m0004": "c-qingshigao-221-qx-imperial:l044-c000"
+      },
+      "mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+          "mention_ids": [
+            "c-qingshigao-221-qx-imperial:l044-c000:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-221",
+      "chapter_id": "c-qingshigao-221-qx-imperial",
+      "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/221-qx-imperial.json",
+      "quote_span": [
+        0,
+        73
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-qingshigao-221-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-221",
+      "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+      "chapter_ref": "data/corpus/qingshigao/221-qx-imperial.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-imperial-rs4-rpb-y0c-father",
+      "subject_person_id": "rs4_rpb_y0c",
+      "object_person_id": "pf4_58u_hl9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣宗第六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-221",
+          "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+          "chapter_id": "c-qingshigao-221-qx-imperial",
+          "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+          "subject_person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+          "object_person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "宣宗第六子"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/221-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "pf4_58u_hl9": "愛新覺羅旻寧（清宣宗）",
+    "rs4_rpb_y0c": "愛新覺羅奕訢（清恭忠親王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-imperial-rs4-rpb-y0c",
+      "person_id": "rs4_rpb_y0c",
+      "title": "恭忠亲王",
+      "surname": "愛新覺羅",
+      "ming": "奕訢",
+      "chapter_id": "c-qingshigao-221-qx-imperial",
+      "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+      "person_mention_ids": [
+        "c-qingshigao-221-qx-imperial:l044-c000:m0004"
+      ],
+      "status": "contextual_provisional",
+      "note": "本名依所引明文；御名、氏姓及史書用稱分欄。氏姓承父系時以同一家系的本紀為證；部分數位轉錄以繁體入名欄，原見證寫法仍保存於引文。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "《清史稿》卷1",
+          "url": "https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi01.html",
+          "quote": "姓爱新觉罗氏，讳努尔哈齐",
+          "scope": "primary_clan_attestation",
+          "source_sha256": "d434467ef57e97fd904c26280922e0a2a8a88b50de79ee60b9f494555658a10c"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-221",
+      "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+      "quote_passage_ref": "data/corpus/qingshigao/221-qx-imperial.json"
+    }
+  ],
+  "person_ids": [
+    "rs4_rpb_y0c"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-imperial-rs4-rpb-y0c-father",
+      "subject_person_id": "rs4_rpb_y0c",
+      "object_person_id": "pf4_58u_hl9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣宗第六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-221",
+          "source_id": "s-qingshigao-221-qx-imperial-ab1c3d8d46cc",
+          "chapter_id": "c-qingshigao-221-qx-imperial",
+          "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+          "subject_person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0004",
+          "object_person_mention_id": "c-qingshigao-221-qx-imperial:l044-c000:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-221-qx-imperial:l044-c000",
+            "start": 7,
+            "end": 12,
+            "surface": "宣宗第六子"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/221-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

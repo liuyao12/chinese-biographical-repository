@@ -1,0 +1,40 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-7e0-f69-1ac-father",
+      "subject_person_id": "7e0_f69_1ac",
+      "object_person_id": "hgm_jvn_hle",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝第二子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-004",
+          "source_id": "s-jinshu-004-imperial-2317129",
+          "chapter_id": "c-jinshu-004-imperial",
+          "paragraph_id": "c-jinshu-004-imperial:l011-c000",
+          "quote": "孝惠皇帝諱衷，字正度，武帝第二子也。泰始三年，立爲皇太子，時年九歲。",
+          "subject_person_mention_id": "c-jinshu-004-imperial:l011-c000:m0005",
+          "object_person_mention_id": "c-jinshu-004-imperial:l011-c000:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-004-imperial:l011-c000",
+            "start": 11,
+            "end": 16,
+            "surface": "武帝第二子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-004-imperial"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-emb-vx4-gm9",
+      "person_id": "emb_vx4_gm9",
+      "title": "哀皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-008",
+          "source_id": "s-jinshu-008-imperial-2644502",
+          "chapter_id": "c-jinshu-008-imperial",
+          "paragraph_id": "c-jinshu-008-imperial:l304-c002",
+          "quote": "哀皇帝諱丕，字千齡，成帝長子也。咸康八年，封爲琅邪王。",
+          "person_mention_id": "c-jinshu-008-imperial:l304-c002:m0004"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-emb-vx4-gm9:a01",
+          "paragraph_id": "c-jinshu-008-imperial:l304-c002",
+          "start": 0,
+          "end": 3,
+          "surface": "哀皇帝",
+          "person_mention_id": "c-jinshu-008-imperial:l304-c002:m0004",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-008-imperial"
+}

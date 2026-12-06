@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-vqh-snq-y22-birth",
+      "person_id": "vqh_snq_y22",
+      "event_type": "birth",
+      "source_term": "元符三年四月已酉生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-023-imperial:l017-c002",
+        "start": 24,
+        "end": 33,
+        "surface": "元符三年四月已酉生"
+      },
+      "date_expression": "元符三年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-023",
+          "source_id": "s-songshi-023-imperial-144d5640186b",
+          "chapter_id": "c-songshi-023-imperial",
+          "paragraph_id": "c-songshi-023-imperial:l017-c002",
+          "quote": "恭文順德仁孝皇帝諱桓徽宗皇帝長子母曰恭顯皇后王氏元符三年四月已酉生于坤寧殿初名亶封韓國公明年六月進封京兆郡王崇寜元年二月甲午更名烜十一月丁亥又改今名大觀二年正月進封定王",
+          "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1100,
+        "year": 1100,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "元符三年",
+        "status": "editorial_provisional",
+        "original_quote": "恭文順德仁孝皇帝諱桓徽宗皇帝長子母曰恭顯皇后王氏元符三年四月已酉生于坤寧殿初名亶封韓國公明年六月進封京兆郡王崇寜元年二月甲午更名烜十一月丁亥又改今名大觀二年正月進封定王",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-023",
+            "source_id": "s-songshi-023-imperial-144d5640186b",
+            "chapter_id": "c-songshi-023-imperial",
+            "paragraph_id": "c-songshi-023-imperial:l017-c002",
+            "quote": "恭文順德仁孝皇帝諱桓徽宗皇帝長子母曰恭顯皇后王氏元符三年四月已酉生于坤寧殿初名亶封韓國公明年六月進封京兆郡王崇寜元年二月甲午更名烜十一月丁亥又改今名大觀二年正月進封定王",
+            "person_mention_id": "c-songshi-023-imperial:l017-c002:m0009"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（元符）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "元符",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北宋",
+              "era_name": "元符",
+              "first_year": "1098",
+              "last_year": "1100"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "元符",
+          "source_number": "三",
+          "start_ce_year": 1098,
+          "end_ce_year": 1100,
+          "regnal_year": 3
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-023-imperial"
+}

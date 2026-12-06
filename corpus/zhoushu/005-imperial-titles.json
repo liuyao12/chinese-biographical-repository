@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-2wb-f0n-ctw",
+      "person_id": "2wb_f0n_ctw",
+      "title": "武帝上髙祖武皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-005",
+          "source_id": "s-zhoushu-005-imperial-77b2c618f45b",
+          "chapter_id": "c-zhoushu-005-imperial",
+          "paragraph_id": "c-zhoushu-005-imperial:l012-c002",
+          "quote": "武帝上髙祖武皇帝諱邕字禰羅突太祖第四子也母曰叱奴太后大統九年生於同州有神光照室幼而孝敬聰敏有器質太祖異之曰成吾志者必此兒也年十二封輔城郡公孝閔帝踐阼拜大將軍出鎮同州世宗",
+          "person_mention_id": "c-zhoushu-005-imperial:l012-c002:m0009"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-2wb-f0n-ctw:a01",
+          "paragraph_id": "c-zhoushu-005-imperial:l012-c002",
+          "start": 0,
+          "end": 8,
+          "surface": "武帝上髙祖武皇帝",
+          "person_mention_id": "c-zhoushu-005-imperial:l012-c002:m0009",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-zhoushu-005-imperial"
+}

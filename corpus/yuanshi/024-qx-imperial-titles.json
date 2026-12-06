@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-q8a-50d-ydz",
+      "person_id": "q8a_50d_ydz",
+      "title": "仁宗圣文钦孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-024",
+          "source_id": "s-yuanshi-024-qx-imperial-67e573f0be9a",
+          "chapter_id": "c-yuanshi-024-qx-imperial",
+          "paragraph_id": "c-yuanshi-024-qx-imperial:l001-c000",
+          "quote": "仁宗圣文钦孝皇帝，讳爱育黎拔力八达，顺宗次子，武宗之弟也。母曰兴圣太后，弘吉剌氏。",
+          "person_mention_id": "c-yuanshi-024-qx-imperial:l001-c000:m0010"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-q8a-50d-ydz:a01",
+          "paragraph_id": "c-yuanshi-024-qx-imperial:l001-c000",
+          "start": 0,
+          "end": 8,
+          "surface": "仁宗圣文钦孝皇帝",
+          "person_mention_id": "c-yuanshi-024-qx-imperial:l001-c000:m0010",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-yuanshi-024-qx-imperial"
+}

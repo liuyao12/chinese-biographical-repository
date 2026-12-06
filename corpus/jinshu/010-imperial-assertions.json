@@ -1,0 +1,40 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-imperial-s6y-280-81r-father",
+      "subject_person_id": "s6y_280_81r",
+      "object_person_id": "uke_dff_yrf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝武帝長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-imperial-2567072",
+          "chapter_id": "c-jinshu-010-imperial",
+          "paragraph_id": "c-jinshu-010-imperial:l011-c002",
+          "quote": "安皇帝諱德宗，字德宗，孝武帝長子也。太元十二年八月辛巳，立爲皇太子。",
+          "subject_person_mention_id": "c-jinshu-010-imperial:l011-c002:m0004",
+          "object_person_mention_id": "c-jinshu-010-imperial:l011-c002:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-010-imperial:l011-c002",
+            "start": 11,
+            "end": 16,
+            "surface": "孝武帝長子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jinshu-010-imperial"
+}

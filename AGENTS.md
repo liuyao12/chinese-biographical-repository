@@ -16,6 +16,8 @@
 
 ## 逐書標註計畫
 
+以人物為主題時，先找本人及近親的原始記載，逐篇通讀相關本傳並標註所見資料。將完整通讀記入 `corpus/closed-readings.json`，附固定見證、段落界線及未決事項。查各史通讀覆蓋及待讀卷目，見 [人物通讀](docs/person-centered-closed-reading.md)。
+
 先閱讀 `schema/corpus.md`。第一目標是逐書收錄歷代正史與《資治通鑑》中的全部人物，目前先做《史記》。
 
 - work／book／chapter 分別為著作／卷／卷內篇；引用必須連到登記 ID。

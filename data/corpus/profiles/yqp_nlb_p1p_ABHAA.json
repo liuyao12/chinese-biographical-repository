@@ -22,7 +22,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "attestations": [
@@ -62,8 +62,8 @@
             "chapter_id": "c-shiji-052-qidaohui",
             "source_id": "s-shiji-052-qidaohui",
             "paragraph_id": "c-shiji-052-qidaohui:p041",
-            "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。",
-            "person_mention_id": "c-shiji-052-qidaohui:m041-0074"
+            "person_mention_id": "c-shiji-052-qidaohui:m041-0074",
+            "quote_passage_ref": "data/corpus/shiji/052.json"
           }
         ]
       },
@@ -81,7 +81,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。",
       "paragraph_ids": [
         "c-shiji-052-qidaohui:p041"
       ],
@@ -114,7 +113,12 @@
       "book_id": "b-shiji-052",
       "chapter_id": "c-shiji-052-qidaohui",
       "source_id": "s-shiji-052-qidaohui",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/052.json",
+      "quote_span": [
+        39,
+        134
+      ]
     }
   ],
   "table_occurrences": [],
@@ -124,24 +128,7 @@
       "work_id": "w-shiji",
       "book_id": "b-shiji-052",
       "source_id": "s-shiji-052-qidaohui",
-      "source": {
-        "title": "史記／卷052",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷052",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113",
-        "revision_id": 5977113,
-        "accessed_on": "2026-10-09",
-        "extent": "44段篇文及1段索隱述贊，數位分節欄題不作古文段落。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "取得時HTML與固定修訂一致，只去外緣空白；保留衛衛王、高后立諸呂諸呂、（西）［迺］、［建］延、硃虛等原字與校勘字樣，不擅刪重字或選讀法。",
-          "note": "全45段已讀並作明示人物首輪；未核底本、影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/052.json"
     }
   ],
   "relations": [
@@ -156,7 +143,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -177,7 +164,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -194,7 +181,76 @@
     "yqp_nlb_p1p_ABHAAA": "終古（齊悼惠王世家候選）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-yqp-nlb-p1p-ABHAA",
+      "person_id": "yqp_nlb_p1p_ABHAA",
+      "title": null,
+      "surname": "劉",
+      "ming": "遺",
+      "chapter_id": "c-shiji-052-qidaohui",
+      "paragraph_id": "c-shiji-052-qidaohui:p041",
+      "quote": "遺",
+      "person_mention_ids": [
+        "c-shiji-052-qidaohui:m041-0074"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "高祖本紀第八",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷008&oldid=2440965",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-008",
+          "chapter_id": "c-shiji-008-gaozu",
+          "source_id": "s-shiji-008-gaozu",
+          "paragraph_id": "c-shiji-008-gaozu:p071",
+          "quote": "劉肥",
+          "scope": "surname_explicit_full_name"
+        },
+        {
+          "title": "齊悼惠王世家第二十二",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-052",
+          "chapter_id": "c-shiji-052-qidaohui",
+          "source_id": "s-shiji-052-qidaohui",
+          "paragraph_id": "c-shiji-052-qidaohui:p041",
+          "quote": "子遺代立",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-shiji052-030"
+        },
+        {
+          "title": "齊悼惠王世家第二十二",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-052",
+          "chapter_id": "c-shiji-052-qidaohui",
+          "source_id": "s-shiji-052-qidaohui",
+          "paragraph_id": "c-shiji-052-qidaohui:p041",
+          "quote": "子建代立",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-shiji052-029"
+        },
+        {
+          "title": "齊悼惠王世家第二十二",
+          "url": "https://zh.wikisource.org/w/index.php?title=史記/卷052&oldid=5977113",
+          "work_id": "w-shiji",
+          "book_id": "b-shiji-052",
+          "chapter_id": "c-shiji-052-qidaohui",
+          "source_id": "s-shiji-052-qidaohui",
+          "paragraph_id": "c-shiji-052-qidaohui:p038",
+          "quote": "齊悼惠王子安都侯志",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-shiji052-026"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-052",
+      "source_id": "s-shiji-052-qidaohui"
+    }
+  ],
   "person_ids": [
     "yqp_nlb_p1p_ABHAA"
   ],
@@ -210,7 +266,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -231,7 +287,7 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。"
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "qualifiers": {
@@ -269,8 +325,8 @@
           "chapter_id": "c-shiji-052-qidaohui",
           "source_id": "s-shiji-052-qidaohui",
           "paragraph_id": "c-shiji-052-qidaohui:p041",
-          "quote": "天子因徙濟北王志王菑川。志亦齊悼惠王子，以安都侯王濟北。菑川王反，毋後，乃徙濟北王王菑川。凡立三十五年卒，謚為懿王。子建代立，是為靖王。二十年卒，子遺代立，是為頃王。三十六年卒，子終古立，是為思王。二十八年卒，子尚立，是為孝王。五年卒，子橫立，至建始三年，十一歲，卒。",
-          "person_mention_id": "c-shiji-052-qidaohui:m041-0074"
+          "person_mention_id": "c-shiji-052-qidaohui:m041-0074",
+          "quote_passage_ref": "data/corpus/shiji/052.json"
         }
       ],
       "source_term": "三十六年卒",

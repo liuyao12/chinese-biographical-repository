@@ -1,0 +1,76 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-hanshu-009-han-family",
+  "events": [
+    {
+      "id": "le-han-family-xuan-death",
+      "person_id": "hmr_3oo_5m5",
+      "event_type": "death",
+      "source_term": "宣帝崩",
+      "source_anchor": {
+        "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+        "start": 8,
+        "end": 11,
+        "surface": "宣帝崩"
+      },
+      "date_expression": "黃龍元年",
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-009",
+          "source_id": "s-hanshu-009-han-family-ws2315084",
+          "chapter_id": "c-hanshu-009-han-family",
+          "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+          "quote": "黃龍元年十二月，宣帝崩。癸巳，太子即皇帝位，謁高廟。",
+          "person_mention_id": "c-hanshu-009-han-family:line007-c000:m0008"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按原文明示生卒事件及紀年；見原段的主客及日期語。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "BCE",
+        "era_year": 49,
+        "year": -48,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "黃龍元年",
+        "status": "editorial_provisional",
+        "original_quote": "黃龍元年十二月，宣帝崩。癸巳，太子即皇帝位，謁高廟。",
+        "evidence": [
+          {
+            "work_id": "w-hanshu",
+            "book_id": "b-hanshu-009",
+            "source_id": "s-hanshu-009-han-family-ws2315084",
+            "chapter_id": "c-hanshu-009-han-family",
+            "paragraph_id": "c-hanshu-009-han-family:line007-c000",
+            "quote": "黃龍元年十二月，宣帝崩。癸巳，太子即皇帝位，謁高廟。",
+            "person_mention_id": "c-hanshu-009-han-family:line007-c000:m0008"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（黃龍）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1",
+            "quote": "黃龍",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西漢",
+              "era_name": "黃龍",
+              "first_year": "-49",
+              "last_year": "-49"
+            }
+          }
+        ],
+        "rationale": "依正文原紀年及年號表對照中國曆年；注明天文年與西元前年換算，未推算西曆日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ]
+}

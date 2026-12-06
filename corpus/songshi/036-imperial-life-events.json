@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-327-e57-5yp-birth",
+      "person_id": "327_e57_5yp",
+      "event_type": "birth",
+      "source_term": "紹興十七年九月乙丑生",
+      "source_anchor": {
+        "paragraph_id": "c-songshi-036-imperial:l017-c000",
+        "start": 36,
+        "end": 46,
+        "surface": "紹興十七年九月乙丑生"
+      },
+      "date_expression": "紹興十七年",
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-036",
+          "source_id": "s-songshi-036-imperial-144d5640186b",
+          "chapter_id": "c-songshi-036-imperial",
+          "paragraph_id": "c-songshi-036-imperial:l017-c000",
+          "quote": "光宗循道憲仁明功茂徳温文順武聖哲慈孝皇帝諱惇孝宗第三子也母曰成穆皇后郭氏紹興十七年九月乙丑生于藩邸二十年賜今名授右監門衞率府副率轉榮州刺史孝宗即位拜鎮洮軍節度使開府儀同三司封恭王及莊文太子薨孝",
+          "person_mention_id": "c-songshi-036-imperial:l017-c000:m0021"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1147,
+        "year": 1147,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "紹興十七年",
+        "status": "editorial_provisional",
+        "original_quote": "光宗循道憲仁明功茂徳温文順武聖哲慈孝皇帝諱惇孝宗第三子也母曰成穆皇后郭氏紹興十七年九月乙丑生于藩邸二十年賜今名授右監門衞率府副率轉榮州刺史孝宗即位拜鎮洮軍節度使開府儀同三司封恭王及莊文太子薨孝",
+        "evidence": [
+          {
+            "work_id": "w-songshi",
+            "book_id": "b-songshi-036",
+            "source_id": "s-songshi-036-imperial-144d5640186b",
+            "chapter_id": "c-songshi-036-imperial",
+            "paragraph_id": "c-songshi-036-imperial:l017-c000",
+            "quote": "光宗循道憲仁明功茂徳温文順武聖哲慈孝皇帝諱惇孝宗第三子也母曰成穆皇后郭氏紹興十七年九月乙丑生于藩邸二十年賜今名授右監門衞率府副率轉榮州刺史孝宗即位拜鎮洮軍節度使開府儀同三司封恭王及莊文太子薨孝",
+            "person_mention_id": "c-songshi-036-imperial:l017-c000:m0021"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（紹興）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "紹興",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "南宋",
+              "era_name": "紹興",
+              "first_year": "1131",
+              "last_year": "1162"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "紹興",
+          "source_number": "十七",
+          "start_ce_year": 1131,
+          "end_ce_year": 1162,
+          "regnal_year": 17
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-songshi-036-imperial"
+}

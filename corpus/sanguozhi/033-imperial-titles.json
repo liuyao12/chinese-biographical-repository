@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-ht0-bzs-n1d",
+      "person_id": "ht0_bzs_n1d",
+      "title": "後主",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-033",
+          "source_id": "s-sanguozhi-033-imperial-2583379",
+          "chapter_id": "c-sanguozhi-033-imperial",
+          "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
+          "quote": "後主諱禪，字公嗣，先主子也。建安二十四年，先主為漢中王，立為王太子。",
+          "person_mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-ht0-bzs-n1d:a01",
+          "paragraph_id": "c-sanguozhi-033-imperial:l012-c002",
+          "start": 0,
+          "end": 2,
+          "surface": "後主",
+          "person_mention_id": "c-sanguozhi-033-imperial:l012-c002:m0003",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-sanguozhi-033-imperial"
+}

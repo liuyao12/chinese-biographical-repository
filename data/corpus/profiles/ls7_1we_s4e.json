@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "id": "ls7_1we_s4e",
+  "canonical_person_id": "ls7_1we_s4e",
+  "label": "劉伉（千乘貞王）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "千乘貞王伉"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "孝順孝沖孝質帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-006-han-family:line431-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-006-han-family:line431-c000:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-006-han-family:line431-c000:m0015": "c-houhanshu-006-han-family:line431-c000"
+      },
+      "mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+          "mention_ids": [
+            "c-houhanshu-006-han-family:line431-c000:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "chapter_id": "c-houhanshu-006-han-family",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json",
+      "quote_span": [
+        0,
+        41
+      ]
+    },
+    {
+      "number": 55,
+      "category": "",
+      "title": "章帝八王列傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-055-han-family:line010-c000"
+      ],
+      "mention_ids": [
+        "c-houhanshu-055-han-family:line010-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-055-han-family:line010-c000:m0000": "c-houhanshu-055-han-family:line010-c000"
+      },
+      "mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+          "mention_ids": [
+            "c-houhanshu-055-han-family:line010-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-055",
+      "chapter_id": "c-houhanshu-055-han-family",
+      "source_id": "s-houhanshu-055-han-family-ws1753313",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/055-han-family.json",
+      "quote_span": [
+        0,
+        101
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-houhanshu-006-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "source_id": "s-houhanshu-006-han-family-ws2572969",
+      "chapter_ref": "data/corpus/houhanshu/006-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-055-han-family",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-055",
+      "source_id": "s-houhanshu-055-han-family-ws1753313",
+      "chapter_ref": "data/corpus/houhanshu/055-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-zhi-kang-great_grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖父千乘貞王伉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 12,
+            "end": 20,
+            "surface": "曾祖父千乘貞王伉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kang-he-brother-055",
+      "subject_person_id": "ls7_1we_s4e",
+      "object_person_id": "3e7_rht_k5z",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "以伉長兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "以伉長兄"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chongwang-kang-father-055",
+      "subject_person_id": "uup_jhq_7ji",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "立十五年薨。\n\n子寵嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0036",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 27,
+            "end": 38,
+            "surface": "立十五年薨。\n\n子寵嗣"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "3e7_rht_k5z": "劉肇",
+    "ls7_1we_s4e": "劉伉（千乘貞王）",
+    "uup_jhq_7ji": "劉寵（樂安夷王）",
+    "xid_spv_a5n": "劉纘"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-ls7-1we-s4e",
+      "person_id": "ls7_1we_s4e",
+      "title": null,
+      "surname": "劉",
+      "ming": "伉",
+      "chapter_id": "c-houhanshu-006-han-family",
+      "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+      "quote": "千乘貞王伉",
+      "person_mention_ids": [
+        "c-houhanshu-006-han-family:line431-c000:m0015"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "孝順孝沖孝質帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2572969",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-xid-spv-a5n",
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        },
+        {
+          "title": "章帝八王列傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=1753313",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "quote": "立十五年薨。\n\n子寵嗣",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-chongwang-kang-father-055"
+        },
+        {
+          "title": "章帝八王列傳（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=1753313",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "quote": "皆葬洛陽。\n\n子鴻嗣",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-hong-chongwang-father-055"
+        },
+        {
+          "title": "孝順孝沖孝質帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2572969",
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "quote": "父勃海孝王鴻",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-zhi-hong-father-006"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-006",
+      "source_id": "s-houhanshu-006-han-family-ws2572969"
+    }
+  ],
+  "person_ids": [
+    "ls7_1we_s4e"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-zhi-kang-great_grandfather-006",
+      "subject_person_id": "xid_spv_a5n",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖父千乘貞王伉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-006",
+          "source_id": "s-houhanshu-006-han-family-ws2572969",
+          "chapter_id": "c-houhanshu-006-han-family",
+          "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+          "subject_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-006-han-family:line431-c000:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-006-han-family:line431-c000",
+            "start": 12,
+            "end": 20,
+            "surface": "曾祖父千乘貞王伉"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/006-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-kang-he-brother-055",
+      "subject_person_id": "ls7_1we_s4e",
+      "object_person_id": "3e7_rht_k5z",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "以伉長兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 17,
+            "end": 21,
+            "surface": "以伉長兄"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-chongwang-kang-father-055",
+      "subject_person_id": "uup_jhq_7ji",
+      "object_person_id": "ls7_1we_s4e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "立十五年薨。\n\n子寵嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-055",
+          "source_id": "s-houhanshu-055-han-family-ws1753313",
+          "chapter_id": "c-houhanshu-055-han-family",
+          "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+          "subject_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0036",
+          "object_person_mention_id": "c-houhanshu-055-han-family:line010-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-055-han-family:line010-c000",
+            "start": 27,
+            "end": 38,
+            "surface": "立十五年薨。\n\n子寵嗣"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/055-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAOAAAAAAAE",
+    "representative_source_person_id": "ls7_1we_s4e",
+    "source_person_ids": [
+      "ls7_1we_s4e"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAOAAAAAAA",
+    "source_assertion_id": null,
+    "parent_connection": {
+      "type": "shared_father_through_sibling",
+      "sibling_person_id": "yqp_nlb_p1p_ACAOAAAAAAAA",
+      "sibling_assertion_id": "a-han-family-kang-he-brother-055",
+      "sibling_father_assertion_id": "a-han-family-he-zhang-father-004",
+      "status": "contextual_provisional",
+      "rationale": "卷五十五章帝八王傳稱伉為和帝長兄，卷四明記和帝為章帝子。據此推選同父，未指定伉生母。",
+      "references": [
+        {
+          "url": "https://zh.wikisource.org/w/index.php?oldid=1753313",
+          "quote": "千乘貞王伉，建初四年封。和帝即位，以伉長兄，甚見尊禮。立十五年薨。\n\n子寵嗣，一名伏胡。永元七年，改國名樂安。立二十八年薨，是為夷王。父子薨於京師，皆葬洛陽。\n\n子鴻嗣。安帝崩，始就國。鴻生質帝，質帝立",
+          "scope": "chapter-bound elder brother"
+        }
+      ]
+    },
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

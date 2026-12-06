@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-9c2-dru-2cx-birth",
+      "person_id": "9c2_dru_2cx",
+      "event_type": "birth",
+      "source_term": "同治十年六月，诞",
+      "source_anchor": {
+        "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+        "start": 73,
+        "end": 81,
+        "surface": "同治十年六月，诞"
+      },
+      "date_expression": "同治十年",
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-023",
+          "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+          "chapter_id": "c-qingshigao-023-qx-imperial",
+          "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+          "quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。本生父醇贤亲王奕枻，宣宗第七子。本生母叶赫那拉氏，孝钦皇后女弟。同治十年六月，诞于太平湖邸第。\n十三年，食辅国公俸。十二月癸酉，穆宗",
+          "person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1871,
+        "year": 1871,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "同治十年",
+        "status": "editorial_provisional",
+        "original_quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。本生父醇贤亲王奕枻，宣宗第七子。本生母叶赫那拉氏，孝钦皇后女弟。同治十年六月，诞于太平湖邸第。\n十三年，食辅国公俸。十二月癸酉，穆宗",
+        "evidence": [
+          {
+            "work_id": "w-qingshigao",
+            "book_id": "b-qingshigao-023",
+            "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+            "chapter_id": "c-qingshigao-023-qx-imperial",
+            "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+            "quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。本生父醇贤亲王奕枻，宣宗第七子。本生母叶赫那拉氏，孝钦皇后女弟。同治十年六月，诞于太平湖邸第。\n十三年，食辅国公俸。十二月癸酉，穆宗",
+            "person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0027"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（同治）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=6",
+            "quote": "同治",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "清",
+              "era_name": "同治",
+              "first_year": "1862",
+              "last_year": "1874"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "同治",
+          "source_number": "十",
+          "start_ce_year": 1862,
+          "end_ce_year": 1874,
+          "regnal_year": 10
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-qingshigao-023-qx-imperial"
+}

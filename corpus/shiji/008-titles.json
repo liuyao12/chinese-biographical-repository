@@ -621,7 +621,53 @@
               "paragraph_id": "c-shiji-008-gaozu:p053",
               "quote": "甲午，乃即皇帝位汜水之陽"
             }
-          ]
+          ],
+          "normalized_date": {
+            "era": "BCE",
+            "era_year": 202,
+            "year": -201,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "source_expression": "甲午",
+            "status": "editorial_provisional",
+            "original_quote": "甲午，乃即皇帝位汜水之陽",
+            "evidence": [
+              {
+                "chapter_id": "c-shiji-008-gaozu",
+                "source_id": "s-shiji-008-gaozu",
+                "paragraph_id": "c-shiji-008-gaozu:p053",
+                "quote": "甲午，乃即皇帝位汜水之陽"
+              }
+            ],
+            "references": [
+              {
+                "title": "國立故宮博物院〈漢書〉",
+                "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=1993#page=2",
+                "quote": "漢高祖劉邦元年（前二○六）",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "西漢",
+                  "era_name": "高祖紀年",
+                  "first_year": "-206"
+                }
+              },
+              {
+                "chapter_id": "c-shiji-008-gaozu",
+                "source_id": "s-shiji-008-gaozu",
+                "paragraph_id": "c-shiji-008-gaozu:p052",
+                "quote": "五年",
+                "title": "《史記》卷八〈高祖本紀〉紀年起段",
+                "url": "https://zh.wikisource.org/wiki/史記/卷008",
+                "scope": "primary_annal_year_section_context",
+                "image_verified": false
+              }
+            ],
+            "rationale": "事件承上文「五年」所在紀年，以前206年為漢元年順數。只換算年，保留原月日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
         },
         "end": {
           "status": "unknown",

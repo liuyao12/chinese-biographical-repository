@@ -1,0 +1,115 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-wvc-lvq-zb2-birth",
+      "person_id": "wvc_lvq_zb2",
+      "event_type": "birth",
+      "source_term": "道光十一年六月初九日生",
+      "source_anchor": {
+        "paragraph_id": "c-qingshigao-020-qx-imperial:l001-c000",
+        "start": 48,
+        "end": 59,
+        "surface": "道光十一年六月初九日生"
+      },
+      "date_expression": "道光十一年",
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-020",
+          "source_id": "s-qingshigao-020-qx-imperial-429b0f576c07",
+          "chapter_id": "c-qingshigao-020-qx-imperial",
+          "paragraph_id": "c-qingshigao-020-qx-imperial:l001-c000",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕蟭，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+          "person_mention_id": "c-qingshigao-020-qx-imperial:l001-c000:m0027"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1831,
+        "year": 1831,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "道光十一年",
+        "status": "editorial_provisional",
+        "original_quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕蟭，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+        "evidence": [
+          {
+            "work_id": "w-qingshigao",
+            "book_id": "b-qingshigao-020",
+            "source_id": "s-qingshigao-020-qx-imperial-429b0f576c07",
+            "chapter_id": "c-qingshigao-020-qx-imperial",
+            "paragraph_id": "c-qingshigao-020-qx-imperial:l001-c000",
+            "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕蟭，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+            "person_mention_id": "c-qingshigao-020-qx-imperial:l001-c000:m0027"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（道光）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=6",
+            "quote": "道光",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "清",
+              "era_name": "道光",
+              "first_year": "1821",
+              "last_year": "1850"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "道光",
+          "source_number": "十一",
+          "start_ce_year": 1821,
+          "end_ce_year": 1850,
+          "regnal_year": 11
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    },
+    {
+      "id": "le-imperial-wvc-lvq-zb2-death",
+      "person_id": "wvc_lvq_zb2",
+      "event_type": "death",
+      "source_term": "上崩于行宫",
+      "source_anchor": {
+        "paragraph_id": "c-qingshigao-020-qx-imperial:l156-c032",
+        "start": 3,
+        "end": 8,
+        "surface": "上崩于行宫"
+      },
+      "date_expression": "癸卯",
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-020",
+          "source_id": "s-qingshigao-020-qx-imperial-429b0f576c07",
+          "chapter_id": "c-qingshigao-020-qx-imperial",
+          "paragraph_id": "c-qingshigao-020-qx-imperial:l156-c032",
+          "quote": "癸卯，上崩于行宫，年三十一",
+          "person_mention_id": "c-qingshigao-020-qx-imperial:l156-c032:m0003"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本紀所記崩卒；本段月日或相對紀年不足時不另填絕對年。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-qingshigao-020-qx-imperial"
+}

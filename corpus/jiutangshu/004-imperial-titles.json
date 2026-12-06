@@ -1,0 +1,54 @@
+{
+  "format_version": "0.2",
+  "record_type": "title_holding_assertion_set",
+  "holdings": [
+    {
+      "id": "th-imperial-1o5-fbw-ps4",
+      "person_id": "1o5_fbw_ps4",
+      "title": "髙宗天皇大聖大弘孝皇帝",
+      "kind": "honorific",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-004",
+          "source_id": "s-jiutangshu-004-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-004-imperial",
+          "paragraph_id": "c-jiutangshu-004-imperial:l017-c000",
+          "quote": "髙宗天皇大聖大弘孝皇帝諱治太宗第九子也母曰文德順聖長孫皇后以貞觀二年六月生於東宮之麗正殿五年封晉王七年遥授并州都督幼而岐嶷端審寛仁孝友初授孝經於著作郎蕭德言太宗問曰此書中何言",
+          "person_mention_id": "c-jiutangshu-004-imperial:l017-c000:m0012"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-imperial-1o5-fbw-ps4:a01",
+          "paragraph_id": "c-jiutangshu-004-imperial:l017-c000",
+          "start": 0,
+          "end": 11,
+          "surface": "髙宗天皇大聖大弘孝皇帝",
+          "person_mention_id": "c-jiutangshu-004-imperial:l017-c000:m0012",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-jiutangshu-004-imperial"
+}

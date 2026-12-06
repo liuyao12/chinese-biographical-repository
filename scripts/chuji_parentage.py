@@ -1,8 +1,46 @@
 """Validate explicitly named 出繼; retain biological parentage separately."""
 
+def sanguozhi_wei_adoption_valid(a, paragraphs):
+    """Bind the two adopted roles in the Cao Fang annal to its explicit wording."""
+    qualifiers = a.get('qualifiers', {})
+    if (a.get('predicate') != 'adoptive_father' or a.get('status') != 'source_attested'
+            or qualifiers != {
+                'source_term': '明帝無子，養王及秦王詢；宮省事祕，莫有知其所由來者',
+                'adoption_basis': 'sanguozhi_wei_adoption_unknown_parentage',
+                'modern_legal_status': 'not_inferred',
+                'birth_parentage': 'not_stated',
+            }):
+        return False
+    try:
+        evidence, = a['evidence']
+        chapter, paragraph = paragraphs[evidence['paragraph_id']]
+        mentions = {m['id']: m for m in paragraph['mentions'] if m['kind'] == 'person'}
+        child = mentions[evidence['subject_person_mention_id']]
+        father = mentions[evidence['object_person_mention_id']]
+        clause = qualifiers['source_term']
+        start = father['start']
+        return (chapter == evidence['chapter_id'] and evidence['book_id'] == 'b-sanguozhi-004'
+                and evidence['quote'] == paragraph['text']
+                and child['person_id'] == a['subject_person_id']
+                and father['person_id'] == a['object_person_id']
+                and child['person_id'] != father['person_id']
+                and child['surface'] == '芳' and father['surface'] == '明帝'
+                and paragraph['text'][child['start'] - 3:child['end']] == '齊王諱芳'
+                and child['end'] < start and paragraph['text'].startswith(clause, start))
+    except (KeyError, TypeError, ValueError):
+        return False
+
 
 def chuji_parentage_valid(a, paragraphs, assertions):
     q = a.get('qualifiers', {})
+    if q.get('adoption_basis') == 'sanguozhi_wei_adoption_unknown_parentage':
+        return sanguozhi_wei_adoption_valid(a, paragraphs)
+    if q.get('adoption_basis') == 'qingshigao_named_lineage_heir':
+        try:
+            from scripts.qing_adoption import named_qing_heir_valid
+        except ImportError:
+            from qing_adoption import named_qing_heir_valid
+        return named_qing_heir_valid(a, paragraphs, assertions)
     if q.get('adoption_basis') == 'qi049_named_chu_ji':
         try: from scripts.qi049_zhang_chuji import valid as qi049_chuji
         except ImportError: from qi049_zhang_chuji import valid as qi049_chuji

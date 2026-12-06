@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "id": "yqp_nlb_p1p_ACAADAAAC",
+  "canonical_person_id": "u1f_1tu_l11",
+  "label": "劉興（中山孝王）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "中山孝王"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 12,
+      "category": "",
+      "title": "平帝紀（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-012-han-family:line005-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-012-han-family:line005-c000:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-012-han-family:line005-c000:m0010": "c-hanshu-012-han-family:line005-c000"
+      },
+      "mention_id": "c-hanshu-012-han-family:line005-c000:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-012-han-family:line005-c000:m0010",
+          "mention_ids": [
+            "c-hanshu-012-han-family:line005-c000:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "chapter_id": "c-hanshu-012-han-family",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json",
+      "quote_span": [
+        0,
+        22
+      ]
+    },
+    {
+      "number": 97,
+      "category": "",
+      "title": "外戚傳下（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-097c-han-family:line094-c098",
+        "c-hanshu-097c-han-family:line132-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-097c-han-family:line094-c098:m0047",
+        "c-hanshu-097c-han-family:line132-c000:m0059"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-097c-han-family:line094-c098:m0047": "c-hanshu-097c-han-family:line094-c098",
+        "c-hanshu-097c-han-family:line132-c000:m0059": "c-hanshu-097c-han-family:line132-c000"
+      },
+      "mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "mention_ids": [
+            "c-hanshu-097c-han-family:line094-c098:m0047"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-hanshu-097c-han-family:line132-c000:m0059",
+          "mention_ids": [
+            "c-hanshu-097c-han-family:line132-c000:m0059"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "chapter_id": "c-hanshu-097c-han-family",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json",
+      "quote_span": [
+        12,
+        52
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-012-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "chapter_ref": "data/corpus/hanshu/012-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-097c-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-097c",
+      "source_id": "s-hanshu-097c-han-family-ws8742343",
+      "chapter_ref": "data/corpus/hanshu/097c-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-ping-xing-father-012",
+      "subject_person_id": "ej7_lgf_bc5",
+      "object_person_id": "u1f_1tu_l11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "中山孝王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "chapter_id": "c-hanshu-012-han-family",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-012-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-012-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "中山孝王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-fengzhaoyi-mother-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "yr6_vri_r5f",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "馮婕妤亦幸，生中山孝王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0040",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 40,
+            "end": 51,
+            "surface": "馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-yuan-father-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 31,
+            "end": 51,
+            "surface": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-pingwei-xing-spouse-097c",
+      "subject_person_id": "l8j_ehp_gvp",
+      "object_person_id": "u1f_1tu_l11",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以子豪少女配孝王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line132-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line132-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line132-c000:m0059",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line132-c000",
+            "start": 73,
+            "end": 81,
+            "surface": "以子豪少女配孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "72m_dhb_tf7": "劉奭",
+    "ej7_lgf_bc5": "劉衎",
+    "l8j_ehp_gvp": "衛姬（漢平帝母）",
+    "u1f_1tu_l11": "劉興（中山孝王）",
+    "yr6_vri_r5f": "馮氏（中山孝王母）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-han-surname-u1f-1tu-l11",
+      "person_id": "u1f_1tu_l11",
+      "title": "中山孝王",
+      "surname": "劉",
+      "ming": "興",
+      "chapter_id": "c-hanshu-012-han-family",
+      "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+      "quote": "中山孝王",
+      "person_mention_ids": [
+        "c-hanshu-012-han-family:line005-c000:m0010"
+      ],
+      "status": "contextual_provisional",
+      "note": "姓據已錄姓氏及逐項所引父系親屬關係。",
+      "human_reviewed": false,
+      "references": [
+        {
+          "title": "平帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=7903647",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "chapter_id": "c-hanshu-012-han-family",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+          "scope": "surname_seed_name_record",
+          "name_record_id": "nc-han-names-ej7-lgf-bc5",
+          "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+        },
+        {
+          "title": "平帝紀（漢室家系與紀年選段）",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=7903647",
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "chapter_id": "c-hanshu-012-han-family",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+          "quote": "中山孝王子也",
+          "scope": "surname_documented_paternal_relationship",
+          "assertion_id": "a-han-family-ping-xing-father-012"
+        },
+        {
+          "title": "《漢書》卷八十〈宣元六王傳〉",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=8739370",
+          "source_revision": 8739370,
+          "source_position": {
+            "first_line": 59,
+            "last_line": 59
+          },
+          "quote": "馮昭儀生中山孝王興",
+          "scope": "received_parallel_han_given_name",
+          "image_verified": false
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647"
+    }
+  ],
+  "person_ids": [
+    "u1f_1tu_l11"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-ping-xing-father-012",
+      "subject_person_id": "ej7_lgf_bc5",
+      "object_person_id": "u1f_1tu_l11",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "中山孝王子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-012",
+          "source_id": "s-hanshu-012-han-family-ws7903647",
+          "chapter_id": "c-hanshu-012-han-family",
+          "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+          "subject_person_mention_id": "c-hanshu-012-han-family:line005-c000:m0000",
+          "object_person_mention_id": "c-hanshu-012-han-family:line005-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-012-han-family:line005-c000",
+            "start": 10,
+            "end": 16,
+            "surface": "中山孝王子也"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-fengzhaoyi-mother-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "yr6_vri_r5f",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "馮婕妤亦幸，生中山孝王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0040",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 40,
+            "end": 51,
+            "surface": "馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-xing-yuan-father-097c",
+      "subject_person_id": "u1f_1tu_l11",
+      "object_person_id": "72m_dhb_tf7",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0047",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line094-c098:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line094-c098",
+            "start": 31,
+            "end": 51,
+            "surface": "元帝既重傅婕妤，及馮婕妤亦幸，生中山孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-pingwei-xing-spouse-097c",
+      "subject_person_id": "l8j_ehp_gvp",
+      "object_person_id": "u1f_1tu_l11",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以子豪少女配孝王"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-097c",
+          "source_id": "s-hanshu-097c-han-family-ws8742343",
+          "chapter_id": "c-hanshu-097c-han-family",
+          "paragraph_id": "c-hanshu-097c-han-family:line132-c000",
+          "subject_person_mention_id": "c-hanshu-097c-han-family:line132-c000:m0000",
+          "object_person_mention_id": "c-hanshu-097c-han-family:line132-c000:m0059",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-097c-han-family:line132-c000",
+            "start": 73,
+            "end": 81,
+            "surface": "以子豪少女配孝王"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/097c-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "assembled_identity": {
+    "person_id": "yqp_nlb_p1p_ACAADAAAC",
+    "representative_source_person_id": "u1f_1tu_l11",
+    "source_person_ids": [
+      "u1f_1tu_l11"
+    ],
+    "identity_equivalence_decision_ids": [],
+    "parent_person_id": "yqp_nlb_p1p_ACAADAAA",
+    "source_assertion_id": "a-han-family-xing-yuan-father-097c",
+    "assembly_id": "family-han-liu-taigong",
+    "root_person_id": "yqp_nlb_p1p",
+    "status": "editorial_preferred",
+    "human_reviewed": false
+  },
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

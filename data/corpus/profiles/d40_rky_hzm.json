@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "id": "d40_rky_hzm",
+  "canonical_person_id": "d40_rky_hzm",
+  "label": "王曼（王莽父）",
+  "identity_note": "依《後漢書》所錄稱謂和親屬語境定位，原證見下列段落。",
+  "review": "ai_provisional",
+  "names": [
+    "曼"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 98,
+      "category": "",
+      "title": "元后傳（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-098-han-family:line015-c021"
+      ],
+      "mention_ids": [
+        "c-hanshu-098-han-family:line015-c021:m0068"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-098-han-family:line015-c021:m0068": "c-hanshu-098-han-family:line015-c021"
+      },
+      "mention_id": "c-hanshu-098-han-family:line015-c021:m0068",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-098-han-family:line015-c021:m0068",
+          "mention_ids": [
+            "c-hanshu-098-han-family:line015-c021:m0068"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-098",
+      "chapter_id": "c-hanshu-098-han-family",
+      "source_id": "s-hanshu-098-han-family-ws2180641",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/098-han-family.json",
+      "quote_span": [
+        33,
+        71
+      ]
+    },
+    {
+      "number": 99,
+      "category": "",
+      "title": "王莽傳上（漢室家系與紀年選段）",
+      "paragraph_id": "c-hanshu-099a-han-family:line010-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-hanshu-099a-han-family:line010-c000"
+      ],
+      "mention_ids": [
+        "c-hanshu-099a-han-family:line010-c000:m0056"
+      ],
+      "mention_paragraph_ids": {
+        "c-hanshu-099a-han-family:line010-c000:m0056": "c-hanshu-099a-han-family:line010-c000"
+      },
+      "mention_id": "c-hanshu-099a-han-family:line010-c000:m0056",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-hanshu-099a-han-family:line010-c000:m0056",
+          "mention_ids": [
+            "c-hanshu-099a-han-family:line010-c000:m0056"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-099a",
+      "chapter_id": "c-hanshu-099a-han-family",
+      "source_id": "s-hanshu-099a-han-family-ws9458234",
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/099a-han-family.json",
+      "quote_span": [
+        21,
+        63
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-hanshu-098-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-098",
+      "source_id": "s-hanshu-098-han-family-ws2180641",
+      "chapter_ref": "data/corpus/hanshu/098-han-family.json"
+    },
+    {
+      "chapter_id": "c-hanshu-099a-han-family",
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-099a",
+      "source_id": "s-hanshu-099a-han-family-ws9458234",
+      "chapter_ref": "data/corpus/hanshu/099a-han-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-han-family-wangman-wangjin-father-098",
+      "subject_person_id": "d40_rky_hzm",
+      "object_person_id": "4w5_b4e_vf5_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "長男鳳孝卿，次曼元卿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "subject_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0068",
+          "object_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "start": 61,
+            "end": 71,
+            "surface": "長男鳳孝卿，次曼元卿"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-mang-wangman-father-099a",
+      "subject_person_id": "r0x_57x_bd5",
+      "object_person_id": "d40_rky_hzm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "唯莽父曼蚤死",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-099a",
+          "source_id": "s-hanshu-099a-han-family-ws9458234",
+          "chapter_id": "c-hanshu-099a-han-family",
+          "paragraph_id": "c-hanshu-099a-han-family:line010-c000",
+          "subject_person_mention_id": "c-hanshu-099a-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-hanshu-099a-han-family:line010-c000:m0056",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-099a-han-family:line010-c000",
+            "start": 53,
+            "end": 59,
+            "surface": "唯莽父曼蚤死"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/099a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "4w5_b4e_vf5_A": "王禁",
+    "d40_rky_hzm": "王曼（王莽父）",
+    "r0x_57x_bd5": "王莽"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "d40_rky_hzm"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-han-family-wangman-wangjin-father-098",
+      "subject_person_id": "d40_rky_hzm",
+      "object_person_id": "4w5_b4e_vf5_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "長男鳳孝卿，次曼元卿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-098",
+          "source_id": "s-hanshu-098-han-family-ws2180641",
+          "chapter_id": "c-hanshu-098-han-family",
+          "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+          "subject_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0068",
+          "object_person_mention_id": "c-hanshu-098-han-family:line015-c021:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-098-han-family:line015-c021",
+            "start": 61,
+            "end": 71,
+            "surface": "長男鳳孝卿，次曼元卿"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/098-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-han-family-mang-wangman-father-099a",
+      "subject_person_id": "r0x_57x_bd5",
+      "object_person_id": "d40_rky_hzm",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "唯莽父曼蚤死",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-hanshu",
+          "book_id": "b-hanshu-099a",
+          "source_id": "s-hanshu-099a-han-family-ws9458234",
+          "chapter_id": "c-hanshu-099a-han-family",
+          "paragraph_id": "c-hanshu-099a-han-family:line010-c000",
+          "subject_person_mention_id": "c-hanshu-099a-han-family:line010-c000:m0000",
+          "object_person_mention_id": "c-hanshu-099a-han-family:line010-c000:m0056",
+          "relationship_anchor": {
+            "paragraph_id": "c-hanshu-099a-han-family:line010-c000",
+            "start": 53,
+            "end": 59,
+            "surface": "唯莽父曼蚤死"
+          },
+          "quote_passage_ref": "data/corpus/hanshu/099a-han-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "據所引正文，親屬端點按原句所指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "events": [
+    {
+      "id": "le-imperial-gue-3kx-a0z-birth",
+      "person_id": "gue_3kx_a0z",
+      "event_type": "birth",
+      "source_term": "大德七年二月甲子生",
+      "source_anchor": {
+        "paragraph_id": "c-yuanshi-027-qx-imperial:l001-c000",
+        "start": 35,
+        "end": 44,
+        "surface": "大德七年二月甲子生"
+      },
+      "date_expression": "大德七年",
+      "evidence": [
+        {
+          "work_id": "w-yuanshi",
+          "book_id": "b-yuanshi-027",
+          "source_id": "s-yuanshi-027-qx-imperial-67723ad76ae1",
+          "chapter_id": "c-yuanshi-027-qx-imperial",
+          "paragraph_id": "c-yuanshi-027-qx-imperial:l001-c000",
+          "quote": "英宗睿圣文孝皇帝，讳硕德八剌，仁宗嫡子也。母庄懿慈圣皇后，弘吉剌氏，以大德七年二月甲子生。",
+          "person_mention_id": "c-yuanshi-027-qx-imperial:l001-c000:m0010"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載出生紀年；曆年換算另記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 1303,
+        "year": 1303,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "大德七年",
+        "status": "editorial_provisional",
+        "original_quote": "英宗睿圣文孝皇帝，讳硕德八剌，仁宗嫡子也。母庄懿慈圣皇后，弘吉剌氏，以大德七年二月甲子生。",
+        "evidence": [
+          {
+            "work_id": "w-yuanshi",
+            "book_id": "b-yuanshi-027",
+            "source_id": "s-yuanshi-027-qx-imperial-67723ad76ae1",
+            "chapter_id": "c-yuanshi-027-qx-imperial",
+            "paragraph_id": "c-yuanshi-027-qx-imperial:l001-c000",
+            "quote": "英宗睿圣文孝皇帝，讳硕德八剌，仁宗嫡子也。母庄懿慈圣皇后，弘吉剌氏，以大德七年二月甲子生。",
+            "person_mention_id": "c-yuanshi-027-qx-imperial:l001-c000:m0010"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（大德）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=5",
+            "quote": "大德",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "元",
+              "era_name": "大德",
+              "first_year": "1297",
+              "last_year": "1307"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "大德",
+          "source_number": "七",
+          "start_ce_year": 1297,
+          "end_ce_year": 1307,
+          "regnal_year": 7
+        },
+        "rationale": "按紀年表對讀為中國曆年；未另推西曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
+    }
+  ],
+  "chapter_id": "c-yuanshi-027-qx-imperial"
+}
