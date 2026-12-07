@@ -6,11 +6,90 @@
   "identity_note": "固定魏書058本單元敘事角色；未名者不補名、未明世代不補父母，不接遠祖。",
   "review": "ai_provisional",
   "names": [
-    "元愉"
+    "元愉",
+    "京兆王愉"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《北史》卷5　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-005-tuoba-yuan:bao"
+      ],
+      "mention_ids": [
+        "c-beishi-005-tuoba-yuan:bao:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-005-tuoba-yuan:bao:m0014": "c-beishi-005-tuoba-yuan:bao"
+      },
+      "mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+          "mention_ids": [
+            "c-beishi-005-tuoba-yuan:bao:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        27
+      ]
+    },
+    {
+      "number": 19,
+      "category": "",
+      "title": "《北史》卷19　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons"
+      ],
+      "mention_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035": "c-beishi-019-tuoba-yuan:xiaowen-sons"
+      },
+      "mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035",
+          "mention_ids": [
+            "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        70
+      ]
+    },
     {
       "number": 58,
       "category": "",
@@ -54,6 +133,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-058-yangchun",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
@@ -61,16 +154,237 @@
       "chapter_ref": "data/corpus/weishu-weishou/058-yangchun.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-bao-bao-father-yu",
+      "subject_person_id": "dh3_wki_x7x_A",
+      "object_person_id": "dh3_wki_x7x",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "京兆王愉之子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0004",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+            "start": 14,
+            "end": 20,
+            "surface": "京兆王愉之子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "西魏文帝本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-bao-huaiYang-spouse-yu",
+      "subject_person_id": "3pu_f4s_hiz",
+      "object_person_id": "dh3_wki_x7x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰楊氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0024",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+            "start": 22,
+            "end": 26,
+            "surface": "母曰楊氏"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝本紀明記生母，卷十九記京兆王納楊氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xiaowen-sons-yu-father-hong2",
+      "subject_person_id": "dh3_wki_x7x",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "孝文七男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳列元愉為孝文子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "dh3_wki_x7x": "元愉〔冀州起事〕"
+    "3pu_f4s_hiz": "楊氏（元愉妾、西魏文景皇后）",
+    "8dc_745_f37": "北魏高祖孝文帝宏",
+    "dh3_wki_x7x": "元愉〔冀州起事〕",
+    "dh3_wki_x7x_A": "元寶炬（西魏文帝）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-yu",
+      "person_id": "dh3_wki_x7x",
+      "surname": "元",
+      "ming": "愉",
+      "title": "京兆王",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+      "person_mention_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    }
+  ],
   "person_ids": [
     "dh3_wki_x7x"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-bao-bao-father-yu",
+      "subject_person_id": "dh3_wki_x7x_A",
+      "object_person_id": "dh3_wki_x7x",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "京兆王愉之子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0004",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+            "start": 14,
+            "end": 20,
+            "surface": "京兆王愉之子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "西魏文帝本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-bao-huaiYang-spouse-yu",
+      "subject_person_id": "3pu_f4s_hiz",
+      "object_person_id": "dh3_wki_x7x",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰楊氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0024",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:bao:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:bao",
+            "start": 22,
+            "end": 26,
+            "surface": "母曰楊氏"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝本紀明記生母，卷十九記京兆王納楊氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xiaowen-sons-yu-father-hong2",
+      "subject_person_id": "dh3_wki_x7x",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0035",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "孝文七男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳列元愉為孝文子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

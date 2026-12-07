@@ -1,5 +1,48 @@
 """Validate explicitly named 出繼; retain biological parentage separately."""
 
+import re
+
+
+def named_childless_heir_valid(assertion, paragraphs, assertions):
+    """Check a named heir after 無子 and match the separately attested father."""
+    q = assertion.get('qualifiers', {})
+    if (assertion.get('predicate') != 'adoptive_father'
+            or assertion.get('status') != 'source_attested'
+            or q.get('modern_legal_status') != 'not_inferred'):
+        return False
+    try:
+        evidence, = assertion['evidence']
+        chapter, paragraph = paragraphs[evidence['paragraph_id']]
+        mentions = {m['id']: m for m in paragraph['mentions'] if m['kind'] == 'person'}
+        child = mentions[evidence['subject_person_mention_id']]
+        adopter = mentions[evidence['object_person_mention_id']]
+        father = next(a for a in assertions if a['id'] == q['biological_father_assertion_id'])
+        father_evidence, = father['evidence']
+        birth = mentions[father_evidence['object_person_mention_id']]
+        term = q['source_term']
+        text = paragraph['text']
+        birth_clause = text[birth['start']:child['end']]
+        return (
+            chapter == evidence['chapter_id']
+            and paragraph.get('text_layer') == 'received_chapter'
+            and text == evidence['quote'] == father_evidence['quote']
+            and father_evidence['paragraph_id'] == paragraph['id']
+            and father_evidence['subject_person_mention_id'] == child['id']
+            and father['predicate'] == 'father' and father['status'] == 'source_attested'
+            and father['subject_person_id'] == child['person_id'] == assertion['subject_person_id']
+            and father['object_person_id'] == birth['person_id']
+            and adopter['person_id'] == assertion['object_person_id']
+            and len({child['person_id'], birth['person_id'], adopter['person_id']}) == 3
+            and adopter['start'] == 0 and adopter['end'] < birth['start'] < child['start']
+            and all(text[m['start']:m['end']] == m['surface'] for m in (adopter, birth, child))
+            and re.fullmatch(re.escape(birth['surface']) + r'第[一二三四五六七八九十]+子' + re.escape(child['surface']), birth_clause)
+            and re.fullmatch(r'無子。[\u3400-\u9fff]+，以', text[text.index('無子。'):birth['start']])
+            and text[child['end']:child['end'] + 2] == '為後'
+            and term == '以' + birth_clause + '為後'
+        )
+    except (KeyError, TypeError, ValueError, StopIteration):
+        return False
+
 def sanguozhi_wei_adoption_valid(a, paragraphs):
     """Bind the two adopted roles in the Cao Fang annal to its explicit wording."""
     qualifiers = a.get('qualifiers', {})
@@ -33,6 +76,8 @@ def sanguozhi_wei_adoption_valid(a, paragraphs):
 
 def chuji_parentage_valid(a, paragraphs, assertions):
     q = a.get('qualifiers', {})
+    if q.get('adoption_basis') == 'named_childless_person_takes_named_heir':
+        return named_childless_heir_valid(a, paragraphs, assertions)
     if q.get('adoption_basis') == 'sanguozhi_wei_adoption_unknown_parentage':
         return sanguozhi_wei_adoption_valid(a, paragraphs)
     if q.get('adoption_basis') == 'qingshigao_named_lineage_heir':

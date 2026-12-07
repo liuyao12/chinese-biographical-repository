@@ -163,3 +163,42 @@ test('later court families link consorts and keep birth mothers distinct', async
  assert.deepEqual(shenzong.family.mother.map(row => row.id), ['wjg_wke_d65']);
  assert.ok(shenzong.family.spouses.some(row => row.id === 'ut9_9x3_znm'));
 });
+
+test('the Tuoba and Yuan feed connects both Wei successor courts and the Sui–Tang families', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const summaries = new Map();
+ async function read(id) {
+  if (!summaries.has(id)) summaries.set(id, await g.project(await g.load(id)));
+  return summaries.get(id);
+ }
+ async function path(ids) {
+  for (let i = 0; i < ids.length - 1; i++) {
+   const a = await read(ids[i]);
+   const b = await read(ids[i + 1]);
+   const neighbors = record => [record.family.ancestors[0], record.family.children, record.family.spouses,
+      record.family.mother, record.family.adoptive_father, record.family.adopted_children].flatMap(rows => rows || []);
+   assert.ok(neighbors(a).some(row => row.id === b.id), `${a.label} → ${b.label}`);
+   assert.ok(neighbors(b).some(row => row.id === a.id), `${b.label} → ${a.label}`);
+  }
+ }
+ await path(['7t3_isp_x7f','7t3_isp_x7f_A','v6b_hpr_lax','19f_55e_8b2','d10_1e6_850',
+   'kmn_4v0_emz','d73_lwt_83a','e12_05z_jc2','8dc_745_f37']);
+ await path(['8dc_745_f37','8dc_745_f37_B','8dc_745_f37_BA','8dc_745_f37_BAA','v8q_vsn_lno_C','v8q_vsn_lno']);
+ await path(['8dc_745_f37','dh3_wki_x7x','dh3_wki_x7x_A','dh3_wki_x7x_AA',
+   'tni_m8t_28z_A','tni_m8t_28z','fzt_h31_z7k','lxs_fvn_fnb','2b3_f0j_0m0']);
+ await path(['dh3_wki_x7x_A','dh3_wki_x7x_AC','yn5_a6z_ydr','tni_m8t_28z',
+   '2wb_f0n_ctw','wm6_z4u_xkj','ce8_yhf_283_AAAAAAB','ce8_yhf_283_AAAAAA']);
+ const adopted = await read('kmn_4v0_emz_AA');
+ assert.equal(adopted.family.ancestors[0][0].id, 'kmn_4v0_emz_A');
+ assert.equal(adopted.family.adoptive_father[0].id, 'kmn_4v0_emz_B');
+ assert.deepEqual((await read('v6b_hpr_lax')).name, {surname:'拓跋', ming:'珪', title:'道武帝', dynasty:'魏'});
+ assert.deepEqual((await read('8dc_745_f37')).name, {surname:'元', ming:'宏', title:'孝文帝', dynasty:'魏'});
+ assert.equal((await read('dh3_wki_x7x_A')).name.dynasty, '西魏');
+ assert.equal((await read('8dc_745_f37_BAA')).name.dynasty, '東魏');
+ for (const [id, spouse] of [['t0w_q5k_oib','tni_m8t_28z'],['2e8_76q_w3w','v8q_vsn_lno_A']]) {
+  const princess = await read(id);
+  assert.equal(princess.name.title, '馮翊公主');
+  assert.equal(princess.gender, 'female');
+  assert.deepEqual(princess.family.spouses.map(row=>row.id), [spouse]);
+ }
+});

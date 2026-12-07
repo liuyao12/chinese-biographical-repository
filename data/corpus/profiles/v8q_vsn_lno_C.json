@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "id": "v8q_vsn_lno_C",
+  "canonical_person_id": "v8q_vsn_lno_C",
+  "label": "高氏（東魏孝靜帝皇后）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "高氏"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 13,
+      "category": "",
+      "title": "《北史》卷13　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-013-tuoba-yuan:shan-gao"
+      ],
+      "mention_ids": [
+        "c-beishi-013-tuoba-yuan:shan-gao:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-013-tuoba-yuan:shan-gao:m0004": "c-beishi-013-tuoba-yuan:shan-gao"
+      },
+      "mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+          "mention_ids": [
+            "c-beishi-013-tuoba-yuan:shan-gao:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        106
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-shan-gao-eastGao-father-gHuan",
+      "subject_person_id": "v8q_vsn_lno_C",
+      "object_person_id": "v8q_vsn_lno",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "齊神武之第二女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+            "start": 7,
+            "end": 14,
+            "surface": "齊神武之第二女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝靜高皇后傳明記高歡次女；與孝武高后分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-shan-gao-eastGao-spouse-shan",
+      "subject_person_id": "v8q_vsn_lno_C",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "五月，立為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+            "start": 73,
+            "end": 80,
+            "surface": "五月，立為皇后"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝靜后傳明記冊立。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "8dc_745_f37_BAA": "元善見（東魏孝靜帝）",
+    "v8q_vsn_lno": "齊獻武王〔楊孝邕應盟〕",
+    "v8q_vsn_lno_C": "高氏（東魏孝靜帝皇后）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-eastGao",
+      "person_id": "v8q_vsn_lno_C",
+      "surname": "高",
+      "ming": null,
+      "title": "皇后",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+      "person_mention_ids": [
+        "c-beishi-013-tuoba-yuan:shan-gao:m0004"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "v8q_vsn_lno_C"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-shan-gao-eastGao-father-gHuan",
+      "subject_person_id": "v8q_vsn_lno_C",
+      "object_person_id": "v8q_vsn_lno",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "齊神武之第二女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+            "start": 7,
+            "end": 14,
+            "surface": "齊神武之第二女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝靜高皇后傳明記高歡次女；與孝武高后分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-shan-gao-eastGao-spouse-shan",
+      "subject_person_id": "v8q_vsn_lno_C",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "五月，立為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0004",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:shan-gao:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:shan-gao",
+            "start": 73,
+            "end": 80,
+            "surface": "五月，立為皇后"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝靜后傳明記冊立。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

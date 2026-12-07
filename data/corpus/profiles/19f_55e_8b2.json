@@ -16,7 +16,8 @@
     "吾",
     "托跋嗣",
     "嗣",
-    "木末"
+    "木末",
+    "明元皇帝"
   ],
   "titles": [
     {
@@ -69,6 +70,84 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 1,
+      "category": "",
+      "title": "《北史》卷1　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-001-tuoba-yuan:si"
+      ],
+      "mention_ids": [
+        "c-beishi-001-tuoba-yuan:si:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-001-tuoba-yuan:si:m0007": "c-beishi-001-tuoba-yuan:si"
+      },
+      "mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+          "mention_ids": [
+            "c-beishi-001-tuoba-yuan:si:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/001-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        23
+      ]
+    },
+    {
+      "number": 2,
+      "category": "",
+      "title": "《北史》卷2　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-002-tuoba-yuan:tao"
+      ],
+      "mention_ids": [
+        "c-beishi-002-tuoba-yuan:tao:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-002-tuoba-yuan:tao:m0009": "c-beishi-002-tuoba-yuan:tao"
+      },
+      "mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+          "mention_ids": [
+            "c-beishi-002-tuoba-yuan:tao:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-002",
+      "chapter_id": "c-beishi-002-tuoba-yuan",
+      "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/002-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        23
+      ]
+    },
     {
       "number": 21,
       "category": "",
@@ -1013,6 +1092,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "chapter_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-002-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-002",
+      "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+      "chapter_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-beishi-016-kangzu-mingyuan",
       "work_id": "w-beishi",
       "book_id": "b-beishi-016",
@@ -1084,6 +1177,136 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-tuoba-si-si-father-gui",
+      "subject_person_id": "19f_55e_8b2",
+      "object_person_id": "v6b_hpr_lax",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道武皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-001",
+          "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+          "chapter_id": "c-beishi-001-tuoba-yuan",
+          "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+          "subject_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+          "object_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+            "start": 9,
+            "end": 16,
+            "surface": "道武皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-si-si-mother-liu",
+      "subject_person_id": "19f_55e_8b2",
+      "object_person_id": "dtl_aqc_s3w",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰劉貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-001",
+          "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+          "chapter_id": "c-beishi-001-tuoba-yuan",
+          "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+          "subject_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+          "object_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+            "start": 18,
+            "end": 23,
+            "surface": "母曰劉貴人"
+          },
+          "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元本紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-tao-tao-father-si",
+      "subject_person_id": "d10_1e6_850",
+      "object_person_id": "19f_55e_8b2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明元皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0007",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+            "start": 9,
+            "end": 16,
+            "surface": "明元皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太武本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-tao-du-spouse-si",
+      "subject_person_id": "458_ke9_buo",
+      "object_person_id": "19f_55e_8b2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰杜貴嬪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0020",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+            "start": 18,
+            "end": 23,
+            "surface": "母曰杜貴嬪"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元子燾之生母為明元貴嬪。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-song050-yongchang-jian-si",
       "predicate": "father",
@@ -1234,12 +1457,34 @@
   "related_people": {
     "19f_55e_8b2": "北魏太宗明元帝嗣",
     "19f_55e_8b2_A": "拓跋健（北魏明元帝子，永昌莊王）",
+    "458_ke9_buo": "杜氏（北魏明元密皇后）",
     "d10_1e6_850": "北魏世祖太武帝燾",
+    "dtl_aqc_s3w": "劉氏（北魏道武宣穆皇后）",
     "v6b_hpr_lax": "拓跋珪〔北魏道武帝〕",
     "yd9_rqt_a0v_AAB": "崔浩"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-si",
+      "person_id": "19f_55e_8b2",
+      "surname": "拓跋",
+      "ming": "嗣",
+      "title": "明元帝",
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+      "person_mention_ids": [
+        "c-beishi-001-tuoba-yuan:si:m0007"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+    }
+  ],
   "person_references": [
     {
       "id": "c-beishi-016-kangzu-mingyuan:p001:r0000",
@@ -1291,6 +1536,136 @@
     "19f_55e_8b2"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-si-si-father-gui",
+      "subject_person_id": "19f_55e_8b2",
+      "object_person_id": "v6b_hpr_lax",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道武皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-001",
+          "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+          "chapter_id": "c-beishi-001-tuoba-yuan",
+          "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+          "subject_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+          "object_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+            "start": 9,
+            "end": 16,
+            "surface": "道武皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-si-si-mother-liu",
+      "subject_person_id": "19f_55e_8b2",
+      "object_person_id": "dtl_aqc_s3w",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰劉貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-001",
+          "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+          "chapter_id": "c-beishi-001-tuoba-yuan",
+          "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+          "subject_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0007",
+          "object_person_mention_id": "c-beishi-001-tuoba-yuan:si:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-001-tuoba-yuan:si",
+            "start": 18,
+            "end": 23,
+            "surface": "母曰劉貴人"
+          },
+          "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元本紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-tao-tao-father-si",
+      "subject_person_id": "d10_1e6_850",
+      "object_person_id": "19f_55e_8b2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明元皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0007",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+            "start": 9,
+            "end": 16,
+            "surface": "明元皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太武本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-tao-du-spouse-si",
+      "subject_person_id": "458_ke9_buo",
+      "object_person_id": "19f_55e_8b2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰杜貴嬪"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0020",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:tao:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:tao",
+            "start": 18,
+            "end": 23,
+            "surface": "母曰杜貴嬪"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "明元子燾之生母為明元貴嬪。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-song050-yongchang-jian-si",
       "predicate": "father",

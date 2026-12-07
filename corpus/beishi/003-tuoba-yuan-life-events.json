@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-beishi-003-tuoba-yuan",
+  "events": [
+    {
+      "id": "le-tuoba-hong2-birth",
+      "person_id": "8dc_745_f37",
+      "event_type": "birth",
+      "source_term": "皇興元年八月戊申，生於平城紫宮",
+      "source_anchor": {
+        "paragraph_id": "c-beishi-003-tuoba-yuan:hong2",
+        "start": 24,
+        "end": 39,
+        "surface": "皇興元年八月戊申，生於平城紫宮"
+      },
+      "date_expression": "皇興元年",
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 467,
+        "year": 467,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "皇興元年",
+        "status": "editorial_provisional",
+        "original_quote": "高祖孝文皇帝諱宏，獻文皇帝之太子也。母曰李夫人。皇興元年八月戊申，生於平城紫宮",
+        "evidence": [
+          {
+            "work_id": "w-beishi",
+            "book_id": "b-beishi-003",
+            "source_id": "s-beishi-003-tuoba-yuan-ws1569849",
+            "chapter_id": "c-beishi-003-tuoba-yuan",
+            "paragraph_id": "c-beishi-003-tuoba-yuan:hong2",
+            "quote": "高祖孝文皇帝諱宏，獻文皇帝之太子也。母曰李夫人。皇興元年八月戊申，生於平城紫宮",
+            "person_mention_id": "c-beishi-003-tuoba-yuan:hong2:m0007"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（皇興）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "皇興",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北魏",
+              "era_name": "皇興",
+              "first_year": "467",
+              "last_year": "471"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "皇興",
+          "source_number": "元",
+          "start_ce_year": 467,
+          "end_ce_year": 471,
+          "regnal_year": 1
+        },
+        "rationale": "只將原明示年號換算為中國曆年標籤；保留原月日，不當作公曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-003",
+          "source_id": "s-beishi-003-tuoba-yuan-ws1569849",
+          "chapter_id": "c-beishi-003-tuoba-yuan",
+          "paragraph_id": "c-beishi-003-tuoba-yuan:hong2",
+          "quote": "高祖孝文皇帝諱宏，獻文皇帝之太子也。母曰李夫人。皇興元年八月戊申，生於平城紫宮",
+          "person_mention_id": "c-beishi-003-tuoba-yuan:hong2:m0007"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "該人本紀或本傳直記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "q5s_4qc_41v",
+  "canonical_person_id": "q5s_4qc_41v",
+  "label": "元怡（扶風王）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "怡"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 18,
+      "category": "",
+      "title": "《北史》卷18　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-018-tuoba-yuan:yi-earl",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-018-tuoba-yuan:yi-earl"
+      ],
+      "mention_ids": [
+        "c-beishi-018-tuoba-yuan:yi-earl:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-018-tuoba-yuan:yi-earl:m0002": "c-beishi-018-tuoba-yuan:yi-earl"
+      },
+      "mention_id": "c-beishi-018-tuoba-yuan:yi-earl:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-018-tuoba-yuan:yi-earl:m0002",
+          "mention_ids": [
+            "c-beishi-018-tuoba-yuan:yi-earl:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/018-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        53
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "chapter_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-ye-parent",
+      "subject_person_id": "q5s_4qc_41v_A",
+      "object_person_id": "q5s_4qc_41v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "肅弟曄",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:yi-earl",
+          "object_person_mention_id": "c-beishi-018-tuoba-yuan:yi-earl:m0002",
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:ye-earl",
+          "subject_person_mention_id": "c-beishi-018-tuoba-yuan:ye-earl:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-018-tuoba-yuan:ye-earl",
+            "start": 0,
+            "end": 3,
+            "surface": "肅弟曄"
+          },
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "元怡傳稱子肅，下一段言肅弟曄；怡為同父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-beishi-018-tuoba-yuan:yi-earl",
+          "c-beishi-018-tuoba-yuan:ye-earl"
+        ]
+      }
+    }
+  ],
+  "related_people": {
+    "q5s_4qc_41v": "元怡（扶風王）",
+    "q5s_4qc_41v_A": "元曄（北魏長廣王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-yifuYi",
+      "person_id": "q5s_4qc_41v",
+      "surname": "元",
+      "ming": "怡",
+      "title": "扶風王",
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "paragraph_id": "c-beishi-018-tuoba-yuan:yi-earl",
+      "person_mention_ids": [
+        "c-beishi-018-tuoba-yuan:yi-earl:m0002"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "q5s_4qc_41v"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-ye-parent",
+      "subject_person_id": "q5s_4qc_41v_A",
+      "object_person_id": "q5s_4qc_41v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "肅弟曄",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:yi-earl",
+          "object_person_mention_id": "c-beishi-018-tuoba-yuan:yi-earl:m0002",
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:ye-earl",
+          "subject_person_mention_id": "c-beishi-018-tuoba-yuan:ye-earl:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-018-tuoba-yuan:ye-earl",
+            "start": 0,
+            "end": 3,
+            "surface": "肅弟曄"
+          },
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "元怡傳稱子肅，下一段言肅弟曄；怡為同父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-beishi-018-tuoba-yuan:yi-earl",
+          "c-beishi-018-tuoba-yuan:ye-earl"
+        ]
+      }
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

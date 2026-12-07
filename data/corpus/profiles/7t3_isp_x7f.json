@@ -8,11 +8,100 @@
   "names": [
     "什翼犍",
     "鬱律旃",
-    "犍"
+    "犍",
+    "昭成皇帝"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 1,
+      "category": "",
+      "title": "《北史》卷1　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-001-tuoba-yuan:shiyijian",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-001-tuoba-yuan:gui",
+        "c-beishi-001-tuoba-yuan:shiyijian"
+      ],
+      "mention_ids": [
+        "c-beishi-001-tuoba-yuan:shiyijian:m0005",
+        "c-beishi-001-tuoba-yuan:gui:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-001-tuoba-yuan:shiyijian:m0005": "c-beishi-001-tuoba-yuan:shiyijian",
+        "c-beishi-001-tuoba-yuan:gui:m0009": "c-beishi-001-tuoba-yuan:gui"
+      },
+      "mention_id": "c-beishi-001-tuoba-yuan:shiyijian:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-001-tuoba-yuan:shiyijian:m0005",
+          "mention_ids": [
+            "c-beishi-001-tuoba-yuan:shiyijian:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-beishi-001-tuoba-yuan:gui:m0009",
+          "mention_ids": [
+            "c-beishi-001-tuoba-yuan:gui:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/001-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        18
+      ]
+    },
+    {
+      "number": 15,
+      "category": "",
+      "title": "《北史》卷15　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-015-tuoba-yuan:zhaocheng-children",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-015-tuoba-yuan:zhaocheng-children"
+      ],
+      "mention_ids": [
+        "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000": "c-beishi-015-tuoba-yuan:zhaocheng-children"
+      },
+      "mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000",
+          "mention_ids": [
+            "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-015",
+      "chapter_id": "c-beishi-015-tuoba-yuan",
+      "source_id": "s-beishi-015-tuoba-yuan-ws2630103",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/015-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        18
+      ]
+    },
     {
       "number": 57,
       "category": "",
@@ -111,6 +200,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "chapter_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-015-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-015",
+      "source_id": "s-beishi-015-tuoba-yuan-ws2630103",
+      "chapter_ref": "data/corpus/beishi/015-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-057",
@@ -118,12 +221,67 @@
       "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-zhaocheng-children-father-father-shi",
+      "subject_person_id": "7t3_isp_x7f_A",
+      "object_person_id": "7t3_isp_x7f",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "昭成皇帝九子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-015",
+          "source_id": "s-beishi-015-tuoba-yuan-ws2630103",
+          "chapter_id": "c-beishi-015-tuoba-yuan",
+          "paragraph_id": "c-beishi-015-tuoba-yuan:zhaocheng-children",
+          "subject_person_mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0015",
+          "object_person_mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-015-tuoba-yuan:zhaocheng-children",
+            "start": 0,
+            "end": 6,
+            "surface": "昭成皇帝九子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/015-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳分列昭成帝子，獻明帝即序紀所書太子寔。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "7t3_isp_x7f": "拓跋什翼犍（齊書作鬱律旃）"
+    "7t3_isp_x7f": "拓跋什翼犍（齊書作鬱律旃）",
+    "7t3_isp_x7f_A": "拓跋寔（獻明皇帝）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-shi",
+      "person_id": "7t3_isp_x7f",
+      "surname": "拓跋",
+      "ming": "什翼犍",
+      "title": "昭成皇帝",
+      "chapter_id": "c-beishi-001-tuoba-yuan",
+      "paragraph_id": "c-beishi-001-tuoba-yuan:shiyijian",
+      "person_mention_ids": [
+        "c-beishi-001-tuoba-yuan:shiyijian:m0005"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-001",
+      "source_id": "s-beishi-001-tuoba-yuan-ws9682353",
+      "quote_passage_ref": "data/corpus/beishi/001-tuoba-yuan.json"
+    }
+  ],
   "source_reading_cases": [
     {
       "id": "c-nanqishu-057-northern-wei-complete:source_review2-0",
@@ -157,7 +315,41 @@
   "person_ids": [
     "7t3_isp_x7f"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-zhaocheng-children-father-father-shi",
+      "subject_person_id": "7t3_isp_x7f_A",
+      "object_person_id": "7t3_isp_x7f",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "昭成皇帝九子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-015",
+          "source_id": "s-beishi-015-tuoba-yuan-ws2630103",
+          "chapter_id": "c-beishi-015-tuoba-yuan",
+          "paragraph_id": "c-beishi-015-tuoba-yuan:zhaocheng-children",
+          "subject_person_mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0015",
+          "object_person_mention_id": "c-beishi-015-tuoba-yuan:zhaocheng-children:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-015-tuoba-yuan:zhaocheng-children",
+            "start": 0,
+            "end": 6,
+            "surface": "昭成皇帝九子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/015-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳分列昭成帝子，獻明帝即序紀所書太子寔。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

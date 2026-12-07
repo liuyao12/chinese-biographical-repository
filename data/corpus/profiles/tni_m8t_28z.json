@@ -10,7 +10,8 @@
     "太祖第三子",
     "太祖長子",
     "太祖第四子",
-    "太祖"
+    "太祖",
+    "周文帝"
   ],
   "titles": [
     {
@@ -221,6 +222,84 @@
       ]
     },
     {
+      "number": 13,
+      "category": "",
+      "title": "《北史》卷13　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-013-tuoba-yuan:qin-yuwen"
+      ],
+      "mention_ids": [
+        "c-beishi-013-tuoba-yuan:qin-yuwen:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-013-tuoba-yuan:qin-yuwen:m0008": "c-beishi-013-tuoba-yuan:qin-yuwen"
+      },
+      "mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0008",
+          "mention_ids": [
+            "c-beishi-013-tuoba-yuan:qin-yuwen:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        103
+      ]
+    },
+    {
+      "number": 14,
+      "category": "",
+      "title": "《北史》卷14　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-014-tuoba-yuan:yuantai",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-014-tuoba-yuan:yuantai"
+      ],
+      "mention_ids": [
+        "c-beishi-014-tuoba-yuan:yuantai:m0052"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-014-tuoba-yuan:yuantai:m0052": "c-beishi-014-tuoba-yuan:yuantai"
+      },
+      "mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0052",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0052",
+          "mention_ids": [
+            "c-beishi-014-tuoba-yuan:yuantai:m0052"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "chapter_id": "c-beishi-014-tuoba-yuan",
+      "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/014-tuoba-yuan.json",
+      "quote_span": [
+        17,
+        61
+      ]
+    },
+    {
       "number": 30,
       "category": "",
       "title": "《周書》卷三十　竇毅尚襄陽公主",
@@ -263,6 +342,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-014-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+      "chapter_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-zhoushu-001-imperial",
       "work_id": "w-zhoushu",
       "book_id": "b-zhoushu-001",
@@ -299,6 +392,71 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-tuoba-qin-yuwen-zhouF-father-zhouTai",
+      "subject_person_id": "tni_m8t_28z_A",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "周文帝女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+            "start": 8,
+            "end": 13,
+            "surface": "周文帝女也"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記生父宇文泰。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-yuantai-weiF-spouse-zhouTai",
+      "subject_person_id": "t0w_q5k_oib",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以配周文帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:yuantai",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0052",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:yuantai",
+            "start": 50,
+            "end": 55,
+            "surface": "以配周文帝"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明載配宇文泰。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-yn5-a6z-ydr-father",
       "subject_person_id": "yn5_a6z_ydr",
@@ -436,7 +594,9 @@
     "2wb_f0n_ctw": "宇文邕（周武帝）",
     "3j0_be5_o7v": "宇文毓（周明帝）",
     "fzt_h31_z7k": "宇文氏〔周襄陽長公主〕",
+    "t0w_q5k_oib": "元氏（周文皇后、馮翊公主）",
     "tni_m8t_28z": "宇文泰（周文帝）",
+    "tni_m8t_28z_A": "宇文氏（西魏廢帝皇后）",
     "yn5_a6z_ydr": "宇文覺（周孝閔帝）"
   },
   "dates": [],
@@ -465,6 +625,71 @@
     "tni_m8t_28z"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-qin-yuwen-zhouF-father-zhouTai",
+      "subject_person_id": "tni_m8t_28z_A",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "周文帝女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+            "start": 8,
+            "end": 13,
+            "surface": "周文帝女也"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記生父宇文泰。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-yuantai-weiF-spouse-zhouTai",
+      "subject_person_id": "t0w_q5k_oib",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以配周文帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:yuantai",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:yuantai:m0052",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:yuantai",
+            "start": 50,
+            "end": 55,
+            "surface": "以配周文帝"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明載配宇文泰。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-yn5-a6z-ydr-father",
       "subject_person_id": "yn5_a6z_ydr",

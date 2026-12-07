@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "id": "2e8_76q_w3w",
+  "canonical_person_id": "2e8_76q_w3w",
+  "label": "元氏（馮翊公主、北齊文襄敬皇后）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "文襄敬皇后元氏",
+    "馮翊長公主"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "《北史》卷6　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-006-tuoba-yuan:gaocheng"
+      ],
+      "mention_ids": [
+        "c-beishi-006-tuoba-yuan:gaocheng:m0084"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-006-tuoba-yuan:gaocheng:m0084": "c-beishi-006-tuoba-yuan:gaocheng"
+      },
+      "mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+          "mention_ids": [
+            "c-beishi-006-tuoba-yuan:gaocheng:m0084"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-006",
+      "chapter_id": "c-beishi-006-tuoba-yuan",
+      "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/006-tuoba-yuan.json",
+      "quote_span": [
+        49,
+        90
+      ]
+    },
+    {
+      "number": 14,
+      "category": "",
+      "title": "《北史》卷14　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-014-tuoba-yuan:cheng-yuan"
+      ],
+      "mention_ids": [
+        "c-beishi-014-tuoba-yuan:cheng-yuan:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-014-tuoba-yuan:cheng-yuan:m0000": "c-beishi-014-tuoba-yuan:cheng-yuan"
+      },
+      "mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+          "mention_ids": [
+            "c-beishi-014-tuoba-yuan:cheng-yuan:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "chapter_id": "c-beishi-014-tuoba-yuan",
+      "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/014-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        33
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-006-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-006",
+      "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+      "chapter_ref": "data/corpus/beishi/006-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-014-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+      "chapter_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-gaocheng-yuan-wife",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "v8q_vsn_lno_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚孝靜帝妹馮翊長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-006",
+          "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+          "chapter_id": "c-beishi-006-tuoba-yuan",
+          "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+          "subject_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+          "object_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+            "start": 79,
+            "end": 89,
+            "surface": "尚孝靜帝妹馮翊長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/006-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文襄本紀明載尚公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-gaocheng-yuan-sister",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "孝靜帝妹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-006",
+          "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+          "chapter_id": "c-beishi-006-tuoba-yuan",
+          "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+          "subject_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+          "object_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0080",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+            "start": 80,
+            "end": 84,
+            "surface": "孝靜帝妹"
+          },
+          "quote_passage_ref": "data/corpus/beishi/006-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文襄紀作妹，卷十四后傳作姊；兩段分存，暫不定年長幼。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-cheng-yuan-gaoF-spouse-gCheng",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "v8q_vsn_lno_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "封馮翊公主，而歸於文襄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+            "start": 21,
+            "end": 32,
+            "surface": "封馮翊公主，而歸於文襄"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記歸高澄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-cheng-yuan-gaoF-sister-shan",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "魏孝靜帝之姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+            "start": 8,
+            "end": 14,
+            "surface": "魏孝靜帝之姊"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳作姊，本書卷六則作妹，保留姊妹關係而不判長幼。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2e8_76q_w3w": "元氏（馮翊公主、北齊文襄敬皇后）",
+    "8dc_745_f37_BAA": "元善見（東魏孝靜帝）",
+    "v8q_vsn_lno_A": "高澄（北齊文襄帝）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-gaoF",
+      "person_id": "2e8_76q_w3w",
+      "surname": "元",
+      "ming": null,
+      "title": "馮翊公主",
+      "chapter_id": "c-beishi-014-tuoba-yuan",
+      "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+      "person_mention_ids": [
+        "c-beishi-014-tuoba-yuan:cheng-yuan:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "與北周文皇后同封號而不同人；入高氏後傳稱文襄敬皇后。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+      "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "2e8_76q_w3w"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-gaocheng-yuan-wife",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "v8q_vsn_lno_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚孝靜帝妹馮翊長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-006",
+          "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+          "chapter_id": "c-beishi-006-tuoba-yuan",
+          "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+          "subject_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+          "object_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+            "start": 79,
+            "end": 89,
+            "surface": "尚孝靜帝妹馮翊長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/006-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文襄本紀明載尚公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-gaocheng-yuan-sister",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "孝靜帝妹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-006",
+          "source_id": "s-beishi-006-tuoba-yuan-ws2673659",
+          "chapter_id": "c-beishi-006-tuoba-yuan",
+          "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+          "subject_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0084",
+          "object_person_mention_id": "c-beishi-006-tuoba-yuan:gaocheng:m0080",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-006-tuoba-yuan:gaocheng",
+            "start": 80,
+            "end": 84,
+            "surface": "孝靜帝妹"
+          },
+          "quote_passage_ref": "data/corpus/beishi/006-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文襄紀作妹，卷十四后傳作姊；兩段分存，暫不定年長幼。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-cheng-yuan-gaoF-spouse-gCheng",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "v8q_vsn_lno_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "封馮翊公主，而歸於文襄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+            "start": 21,
+            "end": 32,
+            "surface": "封馮翊公主，而歸於文襄"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記歸高澄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-cheng-yuan-gaoF-sister-shan",
+      "subject_person_id": "2e8_76q_w3w",
+      "object_person_id": "8dc_745_f37_BAA",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "魏孝靜帝之姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
+          "chapter_id": "c-beishi-014-tuoba-yuan",
+          "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+          "subject_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0000",
+          "object_person_mention_id": "c-beishi-014-tuoba-yuan:cheng-yuan:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-tuoba-yuan:cheng-yuan",
+            "start": 8,
+            "end": 14,
+            "surface": "魏孝靜帝之姊"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳作姊，本書卷六則作妹，保留姊妹關係而不判長幼。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

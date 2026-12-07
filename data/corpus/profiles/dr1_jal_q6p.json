@@ -6,11 +6,51 @@
   "identity_note": "固定魏書058本單元敘事角色；未名者不補名、未明世代不補父母，不接遠祖。",
   "review": "ai_provisional",
   "names": [
-    "元恭"
+    "元恭",
+    "恭"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《北史》卷5　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-005-tuoba-yuan:gong"
+      ],
+      "mention_ids": [
+        "c-beishi-005-tuoba-yuan:gong:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-005-tuoba-yuan:gong:m0005": "c-beishi-005-tuoba-yuan:gong"
+      },
+      "mention_id": "c-beishi-005-tuoba-yuan:gong:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-005-tuoba-yuan:gong:m0005",
+          "mention_ids": [
+            "c-beishi-005-tuoba-yuan:gong:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    },
     {
       "number": 58,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-058-yangchun",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
@@ -61,16 +108,105 @@
       "chapter_ref": "data/corpus/weishu-weishou/058-yangchun.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-gong-gong-father-yuWing",
+      "subject_person_id": "dr1_jal_q6p",
+      "object_person_id": "zp2_0i4_l8l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "廣陵惠王羽之子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:gong:m0005",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:gong:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+            "start": 11,
+            "end": 18,
+            "surface": "廣陵惠王羽之子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "節閔紀明記父為羽。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "dr1_jal_q6p": "元恭〔滎陽都督〕"
+    "dr1_jal_q6p": "元恭〔滎陽都督〕",
+    "zp2_0i4_l8l": "廣陵王羽"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-gong",
+      "person_id": "dr1_jal_q6p",
+      "surname": "元",
+      "ming": "恭",
+      "title": "節閔帝",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+      "person_mention_ids": [
+        "c-beishi-005-tuoba-yuan:gong:m0005"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    }
+  ],
   "person_ids": [
     "dr1_jal_q6p"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-gong-gong-father-yuWing",
+      "subject_person_id": "dr1_jal_q6p",
+      "object_person_id": "zp2_0i4_l8l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "廣陵惠王羽之子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:gong:m0005",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:gong:m0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:gong",
+            "start": 11,
+            "end": 18,
+            "surface": "廣陵惠王羽之子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "節閔紀明記父為羽。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],
