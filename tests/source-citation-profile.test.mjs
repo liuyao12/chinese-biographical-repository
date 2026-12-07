@@ -21,3 +21,11 @@ test('ordinary source-only profiles load shared title/directory indexes once wit
  globalThis.fetch=async url=>{calls.push(url);return {ok:true,json:async()=>url==='data/corpus/work-titles.json'?{schema_version:1,works:[{id:'w-jinshu',title:'晉書'}]}:url==='data/corpus/chapter-directory.json'?directoryData:raw};};
  try{const {loadPerson}=await import('../assets/cbr-person.js?source-caption-loader');const p=await loadPerson(raw.id);assert.equal(sourceCitation(p.occurrences[0],p.source_chapter_directory,p.source_work_titles),'《晉書・謝尚 謝安》 · 卷七十九');await loadPerson(raw.id);assert.equal(calls.filter(x=>x==='data/corpus/chapter-directory.json').length,1);assert.equal(calls.filter(x=>x==='data/corpus/work-titles.json').length,1);assert.equal(raw.source_chapter_directory,undefined);assert.equal(raw.source_work_titles,undefined);}finally{globalThis.fetch=previous;}
 });
+
+test('a citation can resolve a canonical subvolume with Han characters in the filename', () => {
+ const raw = JSON.parse(fs.readFileSync(new URL('../data/corpus/profiles/ral_4wf_2om.json', import.meta.url)));
+ const expanded = storedProfile(raw);
+ const content = JSON.stringify(expanded);
+ assert.doesNotMatch(content, /quote_passage_ref/);
+ assert.match(content, /c-jiutangshu-020/);
+});

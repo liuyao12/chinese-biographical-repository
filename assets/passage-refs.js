@@ -1,6 +1,9 @@
+const CHAPTER_PATH = /^data\/corpus\/[a-z0-9-]+\/[a-zA-Z0-9_\p{Script=Han}-]+\.json$/u;
+const TABLE_PATH = /^data\/historical-tables\/[a-z0-9-]+\.json$/;
+
 function documentPath(row) {
   if (row.chapter_ref) {
-    if (!/^data\/corpus\/[a-z0-9-]+\/[a-zA-Z0-9_-]+\.json$/.test(row.chapter_ref)) throw Error('無效的篇章路徑');
+    if (!CHAPTER_PATH.test(row.chapter_ref)) throw Error('無效的篇章路徑');
     return row.chapter_ref;
   }
   const tid = row.table_source_ref || (row.quote_ref === 'cell' && row.table_id);
@@ -23,7 +26,7 @@ export function indexPassageDocument(doc) {
 const fields = ['sources', 'occurrences', 'table_occurrences'];
 function fullQuotePath(row) {
   const path = row.quote_passage_ref;
-  if (!/^(?:data\/corpus\/[a-z0-9-]+\/[a-zA-Z0-9_-]+|data\/historical-tables\/[a-z0-9-]+)\.json$/.test(path)) throw Error('無效的引文路徑');
+  if (!CHAPTER_PATH.test(path) && !TABLE_PATH.test(path)) throw Error('無效的引文路徑');
   return path;
 }
 
