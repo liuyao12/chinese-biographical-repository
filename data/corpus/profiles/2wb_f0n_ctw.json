@@ -8,7 +8,9 @@
   "names": [
     "邕",
     "髙祖長子",
-    "周武帝"
+    "周武帝",
+    "武帝",
+    "高祖"
   ],
   "titles": [
     {
@@ -141,6 +143,55 @@
       ]
     },
     {
+      "number": 13,
+      "category": "",
+      "title": "《周書》周宗室選段",
+      "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-013-guanlong:wen-sons",
+        "c-zhoushu-013-guanlong:wu-sons"
+      ],
+      "mention_ids": [
+        "c-zhoushu-013-guanlong:wen-sons:m0039",
+        "c-zhoushu-013-guanlong:wu-sons:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-013-guanlong:wen-sons:m0039": "c-zhoushu-013-guanlong:wen-sons",
+        "c-zhoushu-013-guanlong:wu-sons:m0000": "c-zhoushu-013-guanlong:wu-sons"
+      },
+      "mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+          "mention_ids": [
+            "c-zhoushu-013-guanlong:wen-sons:m0039"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-013-guanlong:wu-sons:m0000",
+          "mention_ids": [
+            "c-zhoushu-013-guanlong:wu-sons:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json",
+      "quote_span": [
+        4,
+        104
+      ]
+    },
+    {
       "number": 51,
       "category": "",
       "title": "《舊唐書》卷51（宗室選段）",
@@ -178,10 +229,56 @@
         0,
         125
       ]
+    },
+    {
+      "number": 61,
+      "category": "",
+      "title": "《北史》關隴人物選段",
+      "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-061-guanlong:yan-marriage"
+      ],
+      "mention_ids": [
+        "c-beishi-061-guanlong:yan-marriage:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-061-guanlong:yan-marriage:m0004": "c-beishi-061-guanlong:yan-marriage"
+      },
+      "mention_id": "c-beishi-061-guanlong:yan-marriage:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-061-guanlong:yan-marriage:m0004",
+          "mention_ids": [
+            "c-beishi-061-guanlong:yan-marriage:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "chapter_id": "c-beishi-061-guanlong",
+      "source_id": "s-beishi-061-guanlong-ws11123013",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/061-guanlong.json",
+      "quote_span": [
+        0,
+        26
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-beishi-061-guanlong",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "source_id": "s-beishi-061-guanlong-ws11123013",
+      "chapter_ref": "data/corpus/beishi/061-guanlong.json"
+    },
     {
       "chapter_id": "c-jiutangshu-051-imperial",
       "work_id": "w-jiutangshu",
@@ -202,9 +299,49 @@
       "book_id": "b-zhoushu-007",
       "source_id": "s-zhoushu-007-imperial-77b2c618f45b",
       "chapter_ref": "data/corpus/zhoushu/007-imperial.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0021-father-m0004",
+      "subject_person_id": "5cf_glc_n98",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尚帝女清都公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0021",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 18,
+            "end": 25,
+            "surface": "尚帝女清都公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上一句明書下詔者為周武帝。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-zhou-xiangyang-sister",
       "subject_person_id": "fzt_h31_z7k",
@@ -302,11 +439,79 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0039-father-m0000",
+      "subject_person_id": "2wb_f0n_ctw",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wu-sons-m0013-father-m0000",
+      "subject_person_id": "ri3_uio_rn7",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝生七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wu-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wu-sons:m0013",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wu-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wu-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "武帝生七男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "武帝諸子傳明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "2wb_f0n_ctw": "宇文邕（周武帝）",
+    "5cf_glc_n98": "宇文氏〔清都公主〕",
     "fzt_h31_z7k": "宇文氏〔周襄陽長公主〕",
+    "ri3_uio_rn7": "宇文贊〔漢王〕",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "wm6_z4u_xkj": "宇文贇（周宣帝）"
   },
@@ -346,6 +551,39 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0021-father-m0004",
+      "subject_person_id": "5cf_glc_n98",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尚帝女清都公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0021",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 18,
+            "end": 25,
+            "surface": "尚帝女清都公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上一句明書下詔者為周武帝。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-zhou-xiangyang-sister",
       "subject_person_id": "fzt_h31_z7k",
       "object_person_id": "2wb_f0n_ctw",
@@ -439,6 +677,72 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0039-father-m0000",
+      "subject_person_id": "2wb_f0n_ctw",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wu-sons-m0013-father-m0000",
+      "subject_person_id": "ri3_uio_rn7",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝生七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wu-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wu-sons:m0013",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wu-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wu-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "武帝生七男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "武帝諸子傳明載生父。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

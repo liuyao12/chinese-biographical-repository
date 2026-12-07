@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "id": "zh1_uu7_68o",
+  "canonical_person_id": "zh1_uu7_68o",
+  "label": "楊勇〔房陵王〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "房陵王勇"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 45,
+      "category": "",
+      "title": "《隋書》文四子傳選段",
+      "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-045-guanlong:yang-yong"
+      ],
+      "mention_ids": [
+        "c-suishu-045-guanlong:yang-yong:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-045-guanlong:yang-yong:m0017": "c-suishu-045-guanlong:yang-yong"
+      },
+      "mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "mention_ids": [
+            "c-suishu-045-guanlong:yang-yong:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-045",
+      "chapter_id": "c-suishu-045-guanlong",
+      "source_id": "s-suishu-045-guanlong-ws2180371",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/045-guanlong.json",
+      "quote_span": [
+        0,
+        42
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-suishu-045-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-045",
+      "source_id": "s-suishu-045-guanlong-ws2180371",
+      "chapter_ref": "data/corpus/suishu/045-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-father-m0000",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖五男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 0,
+            "end": 4,
+            "surface": "高祖五男"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-mother-m0006",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "文獻皇后之所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 6,
+            "end": 13,
+            "surface": "文獻皇后之所生"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
+    "eh3_l41_y5p": "獨孤氏（隋文獻皇后）",
+    "zh1_uu7_68o": "楊勇〔房陵王〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-suishu-045-guanlong-yang-yong-m0017",
+      "person_id": "zh1_uu7_68o",
+      "surname": "楊",
+      "ming": "勇",
+      "title": "房陵王",
+      "chapter_id": "c-suishu-045-guanlong",
+      "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+      "person_mention_ids": [
+        "c-suishu-045-guanlong:yang-yong:m0017"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-045",
+      "source_id": "s-suishu-045-guanlong-ws2180371",
+      "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "zh1_uu7_68o"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-father-m0000",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖五男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 0,
+            "end": 4,
+            "surface": "高祖五男"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-mother-m0006",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "文獻皇后之所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 6,
+            "end": 13,
+            "surface": "文獻皇后之所生"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

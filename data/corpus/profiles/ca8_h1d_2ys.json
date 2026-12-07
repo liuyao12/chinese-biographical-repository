@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "id": "ca8_h1d_2ys",
+  "canonical_person_id": "ca8_h1d_2ys",
+  "label": "長孫無忌",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "長孫無忌",
+    "無忌"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 65,
+      "category": "",
+      "title": "《舊唐書》關隴人物選段",
+      "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+        "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+        "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+        "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A"
+      },
+      "mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "mention_ids": [
+            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000",
+          "mention_ids": [
+            "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "chapter_id": "c-jiutangshu-065-guanlong",
+      "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/065-guanlong.json",
+      "quote_span": [
+        107,
+        147
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-065-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+      "chapter_ref": "data/corpus/jiutangshu/065-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-father-m0136",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "先適隋右驍衛將軍長孫晟，生子無忌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0136",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 128,
+            "end": 144,
+            "surface": "先適隋右驍衛將軍長孫晟，生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記生無忌。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-mother-m0127",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生子無忌"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 140,
+            "end": 144,
+            "surface": "生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記無忌母為其妹。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-tan-zhs-001-A-m0000-father-m0162",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父晟",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0162",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+            "start": 161,
+            "end": 163,
+            "surface": "父晟"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "無忌本傳明載父晟。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-tan-zhs-001-A-m0191-sister-m0000",
+      "subject_person_id": "xja_vv8_8y1",
+      "object_person_id": "ca8_h1d_2ys",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "文德皇后即其妹也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0191",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+            "start": 191,
+            "end": 199,
+            "surface": "文德皇后即其妹也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "無忌本傳與高儉傳互證。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "c55_rfr_6ri": "高氏",
+    "ca8_h1d_2ys": "長孫無忌",
+    "hsp_cfg_906": "長孫晟",
+    "xja_vv8_8y1": "長孫氏〔太宗文德皇后，治母〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-065-guanlong-bio-tan-zhs-001-A-m0000",
+      "person_id": "ca8_h1d_2ys",
+      "surname": "長孫",
+      "ming": "無忌",
+      "title": null,
+      "chapter_id": "c-jiutangshu-065-guanlong",
+      "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+      "person_mention_ids": [
+        "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據具名本傳開篇分錄氏姓、名，官爵及生卒另依明文。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+      "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "ca8_h1d_2ys"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-father-m0136",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "先適隋右驍衛將軍長孫晟，生子無忌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0136",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 128,
+            "end": 144,
+            "surface": "先適隋右驍衛將軍長孫晟，生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記生無忌。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-mother-m0127",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生子無忌"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 140,
+            "end": 144,
+            "surface": "生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記無忌母為其妹。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-tan-zhs-001-A-m0000-father-m0162",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父晟",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0162",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+            "start": 161,
+            "end": 163,
+            "surface": "父晟"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "無忌本傳明載父晟。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-tan-zhs-001-A-m0191-sister-m0000",
+      "subject_person_id": "xja_vv8_8y1",
+      "object_person_id": "ca8_h1d_2ys",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "文德皇后即其妹也"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0191",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-tan-zhs-001-A",
+            "start": 191,
+            "end": 199,
+            "surface": "文德皇后即其妹也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "無忌本傳與高儉傳互證。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

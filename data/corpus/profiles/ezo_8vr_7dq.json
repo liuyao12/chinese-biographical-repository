@@ -6,7 +6,8 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "煬帝蕭皇后"
+    "煬帝蕭皇后",
+    "蕭皇后"
   ],
   "titles": [
     {
@@ -63,6 +64,45 @@
     {
       "number": 36,
       "category": "",
+      "title": "《隋書》后妃傳選段",
+      "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-036-guanlong:xiao-wife"
+      ],
+      "mention_ids": [
+        "c-suishu-036-guanlong:xiao-wife:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-036-guanlong:xiao-wife:m0002": "c-suishu-036-guanlong:xiao-wife"
+      },
+      "mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+          "mention_ids": [
+            "c-suishu-036-guanlong:xiao-wife:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "chapter_id": "c-suishu-036-guanlong",
+      "source_id": "s-suishu-036-guanlong-ws1566404",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/036-guanlong.json",
+      "quote_span": [
+        0,
+        105
+      ]
+    },
+    {
+      "number": 36,
+      "category": "",
       "title": "《隋書》卷36（宗室選段）",
       "paragraph_id": "c-suishu-036-imperial:l154-c000",
       "count": 1,
@@ -98,10 +138,63 @@
         0,
         105
       ]
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "《北史》隋宗室選段",
+      "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-071-guanlong:yang-jian"
+      ],
+      "mention_ids": [
+        "c-beishi-071-guanlong:yang-jian:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-071-guanlong:yang-jian:m0005": "c-beishi-071-guanlong:yang-jian"
+      },
+      "mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "mention_ids": [
+            "c-beishi-071-guanlong:yang-jian:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-071",
+      "chapter_id": "c-beishi-071-guanlong",
+      "source_id": "s-beishi-071-guanlong-ws1557656",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/071-guanlong.json",
+      "quote_span": [
+        0,
+        26
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-beishi-071-guanlong",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-071",
+      "source_id": "s-beishi-071-guanlong-ws1557656",
+      "chapter_ref": "data/corpus/beishi/071-guanlong.json"
+    },
+    {
+      "chapter_id": "c-suishu-036-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "source_id": "s-suishu-036-guanlong-ws1566404",
+      "chapter_ref": "data/corpus/suishu/036-guanlong.json"
+    },
     {
       "chapter_id": "c-suishu-036-imperial",
       "work_id": "w-suishu",
@@ -111,6 +204,135 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-mother-m0005",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭、齊王暕"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 18,
+            "surface": "蕭皇后生元德太子昭、齊王暕"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0009-mother-m0005",
+      "subject_person_id": "e8a_akx_xv8",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0009",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 14,
+            "surface": "蕭皇后生元德太子昭"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-father-m0006",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁明帝巋之女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-guanlong-ws1566404",
+          "chapter_id": "c-suishu-036-guanlong",
+          "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+          "subject_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+          "object_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+            "start": 6,
+            "end": 13,
+            "surface": "梁明帝巋之女也"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明書後梁明帝為父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-spouse-m0000",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "於是遂策為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-guanlong-ws1566404",
+          "chapter_id": "c-suishu-036-guanlong",
+          "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+          "subject_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+          "object_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+            "start": 119,
+            "end": 126,
+            "surface": "於是遂策為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前文明書煬帝時為晉王，故冊入晉王府。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-liang-sui-xiao-kui-daughter",
       "subject_person_id": "ezo_8vr_7dq",
@@ -180,7 +402,9 @@
   "related_people": {
     "0va_s3x_wb4_BA": "蕭巋（字仁遠，後梁明帝）",
     "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
-    "ezo_8vr_7dq": "蕭氏（隋皇后）"
+    "e8a_akx_xv8": "楊昭（隋元德太子）",
+    "ezo_8vr_7dq": "蕭氏（隋皇后）",
+    "wh3_8qo_h40": "楊暕〔齊王〕"
   },
   "dates": [],
   "name_components": [
@@ -208,6 +432,135 @@
     "ezo_8vr_7dq"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-mother-m0005",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭、齊王暕"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 18,
+            "surface": "蕭皇后生元德太子昭、齊王暕"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0009-mother-m0005",
+      "subject_person_id": "e8a_akx_xv8",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0009",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 14,
+            "surface": "蕭皇后生元德太子昭"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-father-m0006",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁明帝巋之女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-guanlong-ws1566404",
+          "chapter_id": "c-suishu-036-guanlong",
+          "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+          "subject_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+          "object_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+            "start": 6,
+            "end": 13,
+            "surface": "梁明帝巋之女也"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明書後梁明帝為父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-spouse-m0000",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "於是遂策為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-guanlong-ws1566404",
+          "chapter_id": "c-suishu-036-guanlong",
+          "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+          "subject_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0002",
+          "object_person_mention_id": "c-suishu-036-guanlong:xiao-wife:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-guanlong:xiao-wife",
+            "start": 119,
+            "end": 126,
+            "surface": "於是遂策為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "前文明書煬帝時為晉王，故冊入晉王府。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-liang-sui-xiao-kui-daughter",
       "subject_person_id": "ezo_8vr_7dq",

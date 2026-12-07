@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "id": "c55_rfr_6ri",
+  "canonical_person_id": "c55_rfr_6ri",
+  "label": "高氏",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "女",
+    "妹"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 51,
+      "category": "",
+      "title": "《舊唐書》后妃傳婚系選段",
+      "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-051-guanlong:zhangsun-family"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-051-guanlong:zhangsun-family:m0038"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-051-guanlong:zhangsun-family:m0038": "c-jiutangshu-051-guanlong:zhangsun-family"
+      },
+      "mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "mention_ids": [
+            "c-jiutangshu-051-guanlong:zhangsun-family:m0038"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "chapter_id": "c-jiutangshu-051-guanlong",
+      "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/051-guanlong.json",
+      "quote_span": [
+        3,
+        64
+      ]
+    },
+    {
+      "number": 65,
+      "category": "",
+      "title": "《舊唐書》關隴人物選段",
+      "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian"
+      },
+      "mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "mention_ids": [
+            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "chapter_id": "c-jiutangshu-065-guanlong",
+      "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/065-guanlong.json",
+      "quote_span": [
+        92,
+        147
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-051-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+      "chapter_ref": "data/corpus/jiutangshu/051-guanlong.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-065-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+      "chapter_ref": "data/corpus/jiutangshu/065-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0002-mother-m0038",
+      "subject_person_id": "xja_vv8_8y1",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0002",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 40,
+            "end": 42,
+            "surface": "生后"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高氏生文德皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0038-father-m0035",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "28h_67o_b8e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高敬德女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 35,
+            "end": 39,
+            "surface": "高敬德女"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后妃傳明書高氏是高敬德之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0038-spouse-m0022",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "晟妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 27,
+            "end": 29,
+            "surface": "晟妻"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后妃傳明記高氏為長孫晟妻。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0127-sister-m0000",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "9xj_7oh_6fz",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "士廉妹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 125,
+            "end": 128,
+            "surface": "士廉妹"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與后妃傳所記長孫晟高氏妻合讀。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-mother-m0127",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生子無忌"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 140,
+            "end": 144,
+            "surface": "生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記無忌母為其妹。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "28h_67o_b8e": "高勵〔字敬德〕",
+    "9xj_7oh_6fz": "高儉",
+    "c55_rfr_6ri": "高氏",
+    "ca8_h1d_2ys": "長孫無忌",
+    "hsp_cfg_906": "長孫晟",
+    "xja_vv8_8y1": "長孫氏〔太宗文德皇后，治母〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-051-guanlong-zhangsun-family-m0038",
+      "person_id": "c55_rfr_6ri",
+      "surname": "高",
+      "ming": null,
+      "title": null,
+      "chapter_id": "c-jiutangshu-051-guanlong",
+      "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+      "person_mention_ids": [
+        "c-jiutangshu-051-guanlong:zhangsun-family:m0038"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本傳只稱高敬德女，沒有名字。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+      "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "c55_rfr_6ri"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0002-mother-m0038",
+      "subject_person_id": "xja_vv8_8y1",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0002",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 40,
+            "end": 42,
+            "surface": "生后"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高氏生文德皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0038-father-m0035",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "28h_67o_b8e",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高敬德女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 35,
+            "end": 39,
+            "surface": "高敬德女"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后妃傳明書高氏是高敬德之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0038-spouse-m0022",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "hsp_cfg_906",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "晟妻"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-guanlong-ws2646536",
+          "chapter_id": "c-jiutangshu-051-guanlong",
+          "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+          "subject_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0038",
+          "object_person_mention_id": "c-jiutangshu-051-guanlong:zhangsun-family:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-guanlong:zhangsun-family",
+            "start": 27,
+            "end": 29,
+            "surface": "晟妻"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后妃傳明記高氏為長孫晟妻。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0127-sister-m0000",
+      "subject_person_id": "c55_rfr_6ri",
+      "object_person_id": "9xj_7oh_6fz",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "士廉妹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 125,
+            "end": 128,
+            "surface": "士廉妹"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "與后妃傳所記長孫晟高氏妻合讀。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-mother-m0127",
+      "subject_person_id": "ca8_h1d_2ys",
+      "object_person_id": "c55_rfr_6ri",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "生子無忌"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-guanlong-ws1768276",
+          "chapter_id": "c-jiutangshu-065-guanlong",
+          "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+          "subject_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0142",
+          "object_person_mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0127",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
+            "start": 140,
+            "end": 144,
+            "surface": "生子無忌"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "高儉傳明記無忌母為其妹。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

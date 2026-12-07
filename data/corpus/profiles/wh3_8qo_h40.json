@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "id": "wh3_8qo_h40",
+  "canonical_person_id": "wh3_8qo_h40",
+  "label": "楊暕〔齊王〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "齊王暕",
+    "暕"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 59,
+      "category": "",
+      "title": "《隋書》煬三子傳選段",
+      "paragraph_id": "c-suishu-059-guanlong:wei-and-yang",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-059-guanlong:wei-and-yang"
+      ],
+      "mention_ids": [
+        "c-suishu-059-guanlong:wei-and-yang:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-059-guanlong:wei-and-yang:m0000": "c-suishu-059-guanlong:wei-and-yang"
+      },
+      "mention_id": "c-suishu-059-guanlong:wei-and-yang:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-059-guanlong:wei-and-yang:m0000",
+          "mention_ids": [
+            "c-suishu-059-guanlong:wei-and-yang:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-059",
+      "chapter_id": "c-suishu-059-guanlong",
+      "source_id": "s-suishu-059-guanlong-ws2180376",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/059-guanlong.json",
+      "quote_span": [
+        0,
+        17
+      ]
+    },
+    {
+      "number": 71,
+      "category": "",
+      "title": "《北史》隋宗室選段",
+      "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-071-guanlong:yang-jian"
+      ],
+      "mention_ids": [
+        "c-beishi-071-guanlong:yang-jian:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-071-guanlong:yang-jian:m0015": "c-beishi-071-guanlong:yang-jian"
+      },
+      "mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "mention_ids": [
+            "c-beishi-071-guanlong:yang-jian:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-071",
+      "chapter_id": "c-beishi-071-guanlong",
+      "source_id": "s-beishi-071-guanlong-ws1557656",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/071-guanlong.json",
+      "quote_span": [
+        0,
+        26
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-071-guanlong",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-071",
+      "source_id": "s-beishi-071-guanlong-ws1557656",
+      "chapter_ref": "data/corpus/beishi/071-guanlong.json"
+    },
+    {
+      "chapter_id": "c-suishu-059-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-059",
+      "source_id": "s-suishu-059-guanlong-ws2180376",
+      "chapter_ref": "data/corpus/suishu/059-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-father-m0000",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "煬帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 0,
+            "end": 4,
+            "surface": "煬帝三男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史煬帝三男總目明記父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-mother-m0005",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭、齊王暕"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 18,
+            "surface": "蕭皇后生元德太子昭、齊王暕"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-059-guanlong-wei-and-yang-m0001-spouse-m0000",
+      "subject_person_id": "vgt_6ki_x52",
+      "object_person_id": "wh3_8qo_h40",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "暕妃韋氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-059",
+          "source_id": "s-suishu-059-guanlong-ws2180376",
+          "chapter_id": "c-suishu-059-guanlong",
+          "paragraph_id": "c-suishu-059-guanlong:wei-and-yang",
+          "subject_person_mention_id": "c-suishu-059-guanlong:wei-and-yang:m0001",
+          "object_person_mention_id": "c-suishu-059-guanlong:wei-and-yang:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-059-guanlong:wei-and-yang",
+            "start": 0,
+            "end": 4,
+            "surface": "暕妃韋氏"
+          },
+          "quote_passage_ref": "data/corpus/suishu/059-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊王傳明記其妃韋氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
+    "ezo_8vr_7dq": "蕭氏（隋皇后）",
+    "vgt_6ki_x52": "韋氏〔齊王妃〕",
+    "wh3_8qo_h40": "楊暕〔齊王〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-071-guanlong-yang-jian-m0015",
+      "person_id": "wh3_8qo_h40",
+      "surname": "楊",
+      "ming": "暕",
+      "title": "齊王",
+      "chapter_id": "c-beishi-071-guanlong",
+      "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+      "person_mention_ids": [
+        "c-beishi-071-guanlong:yang-jian:m0015"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-071",
+      "source_id": "s-beishi-071-guanlong-ws1557656",
+      "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "wh3_8qo_h40"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-father-m0000",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "煬帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 0,
+            "end": 4,
+            "surface": "煬帝三男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史煬帝三男總目明記父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-071-guanlong-yang-jian-m0015-mother-m0005",
+      "subject_person_id": "wh3_8qo_h40",
+      "object_person_id": "ezo_8vr_7dq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "蕭皇后生元德太子昭、齊王暕"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-071",
+          "source_id": "s-beishi-071-guanlong-ws1557656",
+          "chapter_id": "c-beishi-071-guanlong",
+          "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+          "subject_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0015",
+          "object_person_mention_id": "c-beishi-071-guanlong:yang-jian:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-071-guanlong:yang-jian",
+            "start": 5,
+            "end": 18,
+            "surface": "蕭皇后生元德太子昭、齊王暕"
+          },
+          "quote_passage_ref": "data/corpus/beishi/071-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北史明記蕭皇后所生。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-059-guanlong-wei-and-yang-m0001-spouse-m0000",
+      "subject_person_id": "vgt_6ki_x52",
+      "object_person_id": "wh3_8qo_h40",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "暕妃韋氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-059",
+          "source_id": "s-suishu-059-guanlong-ws2180376",
+          "chapter_id": "c-suishu-059-guanlong",
+          "paragraph_id": "c-suishu-059-guanlong:wei-and-yang",
+          "subject_person_mention_id": "c-suishu-059-guanlong:wei-and-yang:m0001",
+          "object_person_mention_id": "c-suishu-059-guanlong:wei-and-yang:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-059-guanlong:wei-and-yang",
+            "start": 0,
+            "end": 4,
+            "surface": "暕妃韋氏"
+          },
+          "quote_passage_ref": "data/corpus/suishu/059-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊王傳明記其妃韋氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

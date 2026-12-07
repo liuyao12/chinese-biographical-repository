@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "id": "2hi_7tg_tf9",
+  "canonical_person_id": "2hi_7tg_tf9",
+  "label": "楊氏〔高祖楊美人，鳳母〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "楊美人"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 64,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-064-guanlong:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-064-guanlong:sons:m0123"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-064-guanlong:sons:m0123": "c-jiutangshu-064-guanlong:sons"
+      },
+      "mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "mention_ids": [
+            "c-jiutangshu-064-guanlong:sons:m0123"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json",
+      "quote_span": [
+        88,
+        184
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0123-spouse-m0000",
+      "subject_person_id": "2hi_7tg_tf9",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0127-mother-m0123",
+      "subject_person_id": "2b3_f0j_0m0_O",
+      "object_person_id": "2hi_7tg_tf9",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0127",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2b3_f0j_0m0": "李淵（唐高祖）",
+    "2b3_f0j_0m0_O": "李鳳〔虢王〕",
+    "2hi_7tg_tf9": "楊氏〔高祖楊美人，鳳母〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-064-guanlong-sons-m0123",
+      "person_id": "2hi_7tg_tf9",
+      "surname": "楊",
+      "ming": null,
+      "title": "美人",
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+      "person_mention_ids": [
+        "c-jiutangshu-064-guanlong:sons:m0123"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "2hi_7tg_tf9"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0123-spouse-m0000",
+      "subject_person_id": "2hi_7tg_tf9",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0127-mother-m0123",
+      "subject_person_id": "2b3_f0j_0m0_O",
+      "object_person_id": "2hi_7tg_tf9",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0127",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "高祖太穆皇后竇氏京兆",
-    "后"
+    "后",
+    "太穆皇后"
   ],
   "titles": [
     {
@@ -109,6 +110,84 @@
         0,
         110
       ]
+    },
+    {
+      "number": 64,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-064-guanlong:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-064-guanlong:sons:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-064-guanlong:sons:m0007": "c-jiutangshu-064-guanlong:sons"
+      },
+      "mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "mention_ids": [
+            "c-jiutangshu-064-guanlong:sons:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json",
+      "quote_span": [
+        0,
+        111
+      ]
+    },
+    {
+      "number": 83,
+      "category": "",
+      "title": "《新唐書》諸帝公主傳選段",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-:m0039"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-guanlong:tan_imp_001-:m0039": "c-xintangshu-083-guanlong:tan_imp_001-"
+      },
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0039",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0039",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-:m0039"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
+      "quote_span": [
+        4,
+        143
+      ]
     }
   ],
   "table_occurrences": [],
@@ -119,6 +198,20 @@
       "book_id": "b-jiutangshu-051",
       "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
       "chapter_ref": "data/corpus/jiutangshu/051-imperial.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
     }
   ],
   "relations": [
@@ -218,10 +311,207 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0007-spouse-m0000",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0012-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0012",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0018-mother-m0007",
+      "subject_person_id": "6qq_rkp_x1d",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0018",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0021-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_B",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0021",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0026-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_C",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0026",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-mother-m0039",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0039",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 39,
+            "end": 45,
+            "surface": "太穆皇后所生"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "公主本傳以「所生」明示生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "2b3_f0j_0m0": "李淵（唐高祖）",
+    "2b3_f0j_0m0_A": "李建成〔隱太子〕",
+    "2b3_f0j_0m0_B": "李玄霸〔衛王〕",
+    "2b3_f0j_0m0_C": "李元吉〔巢王〕",
+    "2b3_f0j_0m0_X": "李氏〔平陽昭公主，高祖女〕",
+    "6qq_rkp_x1d": "李世民（唐太宗）",
     "fzt_h31_z7k": "宇文氏〔周襄陽長公主〕",
     "lxs_fvn_fnb": "竇氏（唐太穆皇后）",
     "qfy_ycg_1kq": "竇毅〔神武公〕"
@@ -345,6 +635,198 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本傳承上段皇后求婿，記高祖中雀目，遂以竇氏妻之。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0007-spouse-m0000",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0012-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0012",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0018-mother-m0007",
+      "subject_person_id": "6qq_rkp_x1d",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0018",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0021-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_B",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0021",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0026-mother-m0007",
+      "subject_person_id": "2b3_f0j_0m0_C",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0026",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-mother-m0039",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "lxs_fvn_fnb",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "太穆皇后所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0039",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 39,
+            "end": 45,
+            "surface": "太穆皇后所生"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "公主本傳以「所生」明示生母。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

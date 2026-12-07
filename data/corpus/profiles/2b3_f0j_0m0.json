@@ -178,6 +178,84 @@
         0,
         30
       ]
+    },
+    {
+      "number": 64,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-064-guanlong:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-064-guanlong:sons:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-064-guanlong:sons:m0000": "c-jiutangshu-064-guanlong:sons"
+      },
+      "mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "mention_ids": [
+            "c-jiutangshu-064-guanlong:sons:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
+    {
+      "number": 83,
+      "category": "",
+      "title": "《新唐書》諸帝公主傳選段",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-guanlong:tan_imp_001-:m0000": "c-xintangshu-083-guanlong:tan_imp_001-"
+      },
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
+      "quote_span": [
+        0,
+        102
+      ]
     }
   ],
   "table_occurrences": [],
@@ -202,6 +280,20 @@
       "book_id": "b-jiutangshu-051",
       "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
       "chapter_ref": "data/corpus/jiutangshu/051-imperial.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
     }
   ],
   "relations": [
@@ -302,13 +394,1999 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0007-spouse-m0000",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0012-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0012",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0018-father-m0000",
+      "subject_person_id": "6qq_rkp_x1d",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0018",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0021-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_B",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0021",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0026-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_C",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0026",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0031-spouse-m0000",
+      "subject_person_id": "jux_jhq_sbj",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "萬貴妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0031",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 31,
+            "end": 35,
+            "surface": "萬貴妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0035-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_D",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0035",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0040-spouse-m0000",
+      "subject_person_id": "1ic_5uy_nvc",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尹德妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0040",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 40,
+            "end": 44,
+            "surface": "尹德妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0044-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_E",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0044",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0049-spouse-m0000",
+      "subject_person_id": "lod_6b8_tjm",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "莫嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0049",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 49,
+            "end": 52,
+            "surface": "莫嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0052-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_F",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0052",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0057-spouse-m0000",
+      "subject_person_id": "wrw_lm4_5ew",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "孫嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0057",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 57,
+            "end": 60,
+            "surface": "孫嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0060-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_G",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0060",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0065-spouse-m0000",
+      "subject_person_id": "6gq_ul8_fue",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "宇文昭儀生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 65,
+            "end": 70,
+            "surface": "宇文昭儀生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0070-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_H",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0070",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0075-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_I",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0075",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0080-spouse-m0000",
+      "subject_person_id": "md7_7jn_wly",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "崔嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0080",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 80,
+            "end": 83,
+            "surface": "崔嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0083-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_J",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0083",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0088-spouse-m0000",
+      "subject_person_id": "3n5_25g_yws",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0088",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 88,
+            "end": 91,
+            "surface": "楊嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0091-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_K",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0091",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0096-spouse-m0000",
+      "subject_person_id": "s60_3uu_tws",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "小楊嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0096",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 96,
+            "end": 100,
+            "surface": "小楊嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0100-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_L",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0100",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0105-spouse-m0000",
+      "subject_person_id": "tmn_05n_xih",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "郭婕妤生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0105",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 105,
+            "end": 109,
+            "surface": "郭婕妤生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0109-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_M",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0109",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0114-spouse-m0000",
+      "subject_person_id": "nru_bw5_f4q",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "劉婕妤生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0114",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 114,
+            "end": 118,
+            "surface": "劉婕妤生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0118-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_N",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0118",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0123-spouse-m0000",
+      "subject_person_id": "2hi_7tg_tf9",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0127-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_O",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0127",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0131-spouse-m0000",
+      "subject_person_id": "dy8_x1h_860",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0131",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 131,
+            "end": 135,
+            "surface": "張美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0135-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_P",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0135",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0140-spouse-m0000",
+      "subject_person_id": "rdt_sg0_uye",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張寶林生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0140",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 140,
+            "end": 144,
+            "surface": "張寶林生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0144-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Q",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0144",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0149-spouse-m0000",
+      "subject_person_id": "tl3_7qg_1iv",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "柳寶林生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0149",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 149,
+            "end": 153,
+            "surface": "柳寶林生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0153-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_R",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0153",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0158-spouse-m0000",
+      "subject_person_id": "mxz_xqw_y2s",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王才人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0158",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 158,
+            "end": 162,
+            "surface": "王才人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0162-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_S",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0162",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0167-spouse-m0000",
+      "subject_person_id": "h3p_47x_4li",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "魯才人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0167",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 167,
+            "end": 171,
+            "surface": "魯才人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0171-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_T",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0171",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0176-spouse-m0000",
+      "subject_person_id": "kjj_qd1_zhq",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張氏生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0176",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 176,
+            "end": 179,
+            "surface": "張氏生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0179-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_U",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0179",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0008-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_V",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0008",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0021-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_W",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0021",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0375-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Y",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0375",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0446-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Z",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0446",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0590-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Γ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0590",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0611-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Δ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0611",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0636-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Θ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0636",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0650-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Λ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0650",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0669-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ξ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0669",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0681-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Π",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0681",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0694-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Σ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0694",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0707-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Φ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0707",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0720-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ψ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0720",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0735-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ω",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0735",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0812-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Б",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0812",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0825-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Д",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0825",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0838-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ж",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0838",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0864-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_З",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0864",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "1ic_5uy_nvc": "尹氏〔高祖尹德妃，元亨母〕",
     "2b3_f0j_0m0": "李淵（唐高祖）",
+    "2b3_f0j_0m0_A": "李建成〔隱太子〕",
+    "2b3_f0j_0m0_B": "李玄霸〔衛王〕",
+    "2b3_f0j_0m0_C": "李元吉〔巢王〕",
+    "2b3_f0j_0m0_D": "李智雲〔楚王〕",
+    "2b3_f0j_0m0_E": "李元亨〔酆王〕",
+    "2b3_f0j_0m0_F": "李元景〔荊王〕",
+    "2b3_f0j_0m0_G": "李元昌〔漢王〕",
+    "2b3_f0j_0m0_H": "李元嘉〔韓王〕",
+    "2b3_f0j_0m0_I": "李靈夔〔魯王〕",
+    "2b3_f0j_0m0_J": "李元裕〔鄧王〕",
+    "2b3_f0j_0m0_K": "李元祥〔江王〕",
+    "2b3_f0j_0m0_L": "李元名〔舒王〕",
+    "2b3_f0j_0m0_M": "李元禮〔徐王〕",
+    "2b3_f0j_0m0_N": "李元慶〔道王〕",
+    "2b3_f0j_0m0_O": "李鳳〔虢王〕",
+    "2b3_f0j_0m0_P": "李元軌〔霍王〕",
+    "2b3_f0j_0m0_Q": "李元懿〔鄭王〕",
+    "2b3_f0j_0m0_R": "李元嬰〔滕王〕",
+    "2b3_f0j_0m0_S": "李元則〔彭王〕",
+    "2b3_f0j_0m0_T": "李元曉〔密王〕",
+    "2b3_f0j_0m0_U": "李元方〔周王〕",
+    "2b3_f0j_0m0_V": "李氏〔長沙公主，高祖女〕",
+    "2b3_f0j_0m0_W": "李氏〔襄陽公主，高祖女〕",
+    "2b3_f0j_0m0_X": "李氏〔平陽昭公主，高祖女〕",
+    "2b3_f0j_0m0_Y": "李氏〔高密公主，高祖女〕",
+    "2b3_f0j_0m0_Z": "李氏〔長廣公主，高祖女〕",
+    "2b3_f0j_0m0_Γ": "李氏〔萬春公主，高祖女〕",
+    "2b3_f0j_0m0_Δ": "李氏〔房陵公主，高祖女〕",
+    "2b3_f0j_0m0_Θ": "李氏〔九江公主，高祖女〕",
+    "2b3_f0j_0m0_Λ": "李氏〔廬陵公主，高祖女〕",
+    "2b3_f0j_0m0_Ξ": "李氏〔南昌公主，高祖女〕",
+    "2b3_f0j_0m0_Π": "李氏〔安平公主，高祖女〕",
+    "2b3_f0j_0m0_Σ": "李氏〔淮南公主，高祖女〕",
+    "2b3_f0j_0m0_Φ": "李氏〔真定公主，高祖女〕",
+    "2b3_f0j_0m0_Ψ": "李氏〔衡陽公主，高祖女〕",
+    "2b3_f0j_0m0_Ω": "李氏〔丹陽公主，高祖女〕",
+    "2b3_f0j_0m0_Б": "李氏〔臨海公主，高祖女〕",
+    "2b3_f0j_0m0_Д": "李氏〔館陶公主，高祖女〕",
+    "2b3_f0j_0m0_Ж": "李氏〔安定公主，高祖女〕",
+    "2b3_f0j_0m0_З": "李氏〔常樂公主，高祖女〕",
+    "2hi_7tg_tf9": "楊氏〔高祖楊美人，鳳母〕",
+    "3n5_25g_yws": "楊氏〔高祖楊嬪，元祥母〕",
+    "6gq_ul8_fue": "宇文氏〔高祖宇文昭儀，元嘉母〕",
     "6qq_rkp_x1d": "李世民（唐太宗）",
+    "dy8_x1h_860": "張氏〔高祖張美人，元軌母〕",
+    "h3p_47x_4li": "魯氏〔高祖魯才人，元曉母〕",
+    "jux_jhq_sbj": "萬氏〔高祖萬貴妃，智雲母〕",
+    "kjj_qd1_zhq": "張氏〔高祖張氏，元方母〕",
+    "lod_6b8_tjm": "莫氏〔高祖莫嬪，元景母〕",
     "lxs_fvn_fnb": "竇氏（唐太穆皇后）",
-    "qwt_zhw_3ki": "李昞（唐世祖）"
+    "md7_7jn_wly": "崔氏〔高祖崔嬪，元裕母〕",
+    "mxz_xqw_y2s": "王氏〔高祖王才人，元則母〕",
+    "nru_bw5_f4q": "劉氏〔高祖劉婕妤，元慶母〕",
+    "qwt_zhw_3ki": "李昞（唐世祖）",
+    "rdt_sg0_uye": "張氏〔高祖張寶林，元懿母〕",
+    "s60_3uu_tws": "楊氏〔高祖小楊嬪，元名母〕",
+    "tl3_7qg_1iv": "柳氏〔高祖柳寶林，元嬰母〕",
+    "tmn_05n_xih": "郭氏〔高祖郭婕妤，元禮母〕",
+    "wrw_lm4_5ew": "孫氏〔高祖孫嬪，元昌母〕"
   },
   "dates": [
     {
@@ -485,6 +2563,1935 @@
       ],
       "status": "source_attested",
       "interpretation_note": "本傳承上段皇后求婿，記高祖中雀目，遂以竇氏妻之。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0007-spouse-m0000",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太穆皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0007",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 7,
+            "end": 12,
+            "surface": "太穆皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0012-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0012",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0018-father-m0000",
+      "subject_person_id": "6qq_rkp_x1d",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0018",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0021-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_B",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0021",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0026-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_C",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0026",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0031-spouse-m0000",
+      "subject_person_id": "jux_jhq_sbj",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "萬貴妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0031",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 31,
+            "end": 35,
+            "surface": "萬貴妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0035-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_D",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0035",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0040-spouse-m0000",
+      "subject_person_id": "1ic_5uy_nvc",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尹德妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0040",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 40,
+            "end": 44,
+            "surface": "尹德妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0044-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_E",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0044",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0049-spouse-m0000",
+      "subject_person_id": "lod_6b8_tjm",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "莫嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0049",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 49,
+            "end": 52,
+            "surface": "莫嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0052-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_F",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0052",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0057-spouse-m0000",
+      "subject_person_id": "wrw_lm4_5ew",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "孫嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0057",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 57,
+            "end": 60,
+            "surface": "孫嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0060-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_G",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0060",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0065-spouse-m0000",
+      "subject_person_id": "6gq_ul8_fue",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "宇文昭儀生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 65,
+            "end": 70,
+            "surface": "宇文昭儀生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0070-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_H",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0070",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0075-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_I",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0075",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0080-spouse-m0000",
+      "subject_person_id": "md7_7jn_wly",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "崔嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0080",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 80,
+            "end": 83,
+            "surface": "崔嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0083-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_J",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0083",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0088-spouse-m0000",
+      "subject_person_id": "3n5_25g_yws",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0088",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 88,
+            "end": 91,
+            "surface": "楊嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0091-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_K",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0091",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0096-spouse-m0000",
+      "subject_person_id": "s60_3uu_tws",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "小楊嬪生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0096",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 96,
+            "end": 100,
+            "surface": "小楊嬪生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0100-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_L",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0100",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0105-spouse-m0000",
+      "subject_person_id": "tmn_05n_xih",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "郭婕妤生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0105",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 105,
+            "end": 109,
+            "surface": "郭婕妤生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0109-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_M",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0109",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0114-spouse-m0000",
+      "subject_person_id": "nru_bw5_f4q",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "劉婕妤生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0114",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 114,
+            "end": 118,
+            "surface": "劉婕妤生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0118-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_N",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0118",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0123-spouse-m0000",
+      "subject_person_id": "2hi_7tg_tf9",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "楊美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0123",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 123,
+            "end": 127,
+            "surface": "楊美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0127-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_O",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0127",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0131-spouse-m0000",
+      "subject_person_id": "dy8_x1h_860",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張美人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0131",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 131,
+            "end": 135,
+            "surface": "張美人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0135-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_P",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0135",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0140-spouse-m0000",
+      "subject_person_id": "rdt_sg0_uye",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張寶林生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0140",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 140,
+            "end": 144,
+            "surface": "張寶林生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0144-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Q",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0144",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0149-spouse-m0000",
+      "subject_person_id": "tl3_7qg_1iv",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "柳寶林生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0149",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 149,
+            "end": 153,
+            "surface": "柳寶林生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0153-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_R",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0153",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0158-spouse-m0000",
+      "subject_person_id": "mxz_xqw_y2s",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王才人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0158",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 158,
+            "end": 162,
+            "surface": "王才人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0162-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_S",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0162",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0167-spouse-m0000",
+      "subject_person_id": "h3p_47x_4li",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "魯才人生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0167",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 167,
+            "end": 171,
+            "surface": "魯才人生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0171-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_T",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0171",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0176-spouse-m0000",
+      "subject_person_id": "kjj_qd1_zhq",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "張氏生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0176",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 176,
+            "end": 179,
+            "surface": "張氏生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段本紀宗子總敘所錄御內配偶／妃嬪；不據此推定正妻身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0179-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_U",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖二十二男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0179",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:sons",
+            "start": 0,
+            "end": 7,
+            "surface": "高祖二十二男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0008-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_V",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0008",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0021-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_W",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0021",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0375-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Y",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0375",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0446-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Z",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0446",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0590-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Γ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0590",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0611-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Δ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0611",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0636-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Θ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0636",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0650-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Λ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0650",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0669-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ξ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0669",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0681-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Π",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0681",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0694-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Σ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0694",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0707-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Φ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0707",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0720-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ψ",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0720",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0735-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ω",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0735",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0812-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Б",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0812",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0825-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Д",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0825",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0838-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_Ж",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0838",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0864-father-m0000",
+      "subject_person_id": "2b3_f0j_0m0_З",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖十九女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0864",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 0,
+            "end": 6,
+            "surface": "高祖十九女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

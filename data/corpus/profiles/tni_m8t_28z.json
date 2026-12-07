@@ -11,7 +11,8 @@
     "太祖長子",
     "太祖第四子",
     "太祖",
-    "周文帝"
+    "周文帝",
+    "文帝"
   ],
   "titles": [
     {
@@ -261,6 +262,45 @@
       ]
     },
     {
+      "number": 13,
+      "category": "",
+      "title": "《周書》周宗室選段",
+      "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-013-guanlong:wen-sons"
+      ],
+      "mention_ids": [
+        "c-zhoushu-013-guanlong:wen-sons:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-013-guanlong:wen-sons:m0000": "c-zhoushu-013-guanlong:wen-sons"
+      },
+      "mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "mention_ids": [
+            "c-zhoushu-013-guanlong:wen-sons:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
+    {
       "number": 14,
       "category": "",
       "title": "《北史》卷14　元魏宗室及婚系選讀",
@@ -382,6 +422,13 @@
       "book_id": "b-zhoushu-005",
       "source_id": "s-zhoushu-005-imperial-77b2c618f45b",
       "chapter_ref": "data/corpus/zhoushu/005-imperial.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json"
     },
     {
       "chapter_id": "c-zhoushu-030-dou-yi-affinal",
@@ -557,6 +604,435 @@
       "model": null
     },
     {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0010-father-m0000",
+      "subject_person_id": "3j0_be5_o7v",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0016-father-m0000",
+      "subject_person_id": "tni_m8t_28z_B",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0016",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0026-father-m0000",
+      "subject_person_id": "yn5_a6z_ydr",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0026",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0039-father-m0000",
+      "subject_person_id": "2wb_f0n_ctw",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0042-father-m0000",
+      "subject_person_id": "tni_m8t_28z_C",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0042",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0052-father-m0000",
+      "subject_person_id": "tni_m8t_28z_D",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0052",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0059-father-m0000",
+      "subject_person_id": "tni_m8t_28z_E",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0059",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0067-father-m0000",
+      "subject_person_id": "tni_m8t_28z_F",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0067",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0072-father-m0000",
+      "subject_person_id": "tni_m8t_28z_G",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0072",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0077-father-m0000",
+      "subject_person_id": "tni_m8t_28z_H",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0077",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0082-father-m0000",
+      "subject_person_id": "tni_m8t_28z_I",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0082",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0087-father-m0000",
+      "subject_person_id": "tni_m8t_28z_J",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0087",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0092-father-m0000",
+      "subject_person_id": "tni_m8t_28z_K",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0092",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-zhou-xiangyang-yuwentai",
       "subject_person_id": "fzt_h31_z7k",
       "object_person_id": "tni_m8t_28z",
@@ -597,6 +1073,16 @@
     "t0w_q5k_oib": "元氏（周文皇后、馮翊公主）",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "tni_m8t_28z_A": "宇文氏（西魏廢帝皇后）",
+    "tni_m8t_28z_B": "宇文震〔宋獻公〕",
+    "tni_m8t_28z_C": "宇文直〔衞剌王〕",
+    "tni_m8t_28z_D": "宇文憲〔齊王〕",
+    "tni_m8t_28z_E": "宇文招〔趙王〕",
+    "tni_m8t_28z_F": "宇文儉〔譙孝王〕",
+    "tni_m8t_28z_G": "宇文純〔陳王〕",
+    "tni_m8t_28z_H": "宇文盛〔越王〕",
+    "tni_m8t_28z_I": "宇文達〔代王〕",
+    "tni_m8t_28z_J": "宇文通〔冀康公〕",
+    "tni_m8t_28z_K": "宇文逌〔滕王〕",
     "yn5_a6z_ydr": "宇文覺（周孝閔帝）"
   },
   "dates": [],
@@ -785,6 +1271,435 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0010-father-m0000",
+      "subject_person_id": "3j0_be5_o7v",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0016-father-m0000",
+      "subject_person_id": "tni_m8t_28z_B",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0016",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0026-father-m0000",
+      "subject_person_id": "yn5_a6z_ydr",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0026",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0039-father-m0000",
+      "subject_person_id": "2wb_f0n_ctw",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0039",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0042-father-m0000",
+      "subject_person_id": "tni_m8t_28z_C",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0042",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0052-father-m0000",
+      "subject_person_id": "tni_m8t_28z_D",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0052",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0059-father-m0000",
+      "subject_person_id": "tni_m8t_28z_E",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0059",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0067-father-m0000",
+      "subject_person_id": "tni_m8t_28z_F",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0067",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0072-father-m0000",
+      "subject_person_id": "tni_m8t_28z_G",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0072",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0077-father-m0000",
+      "subject_person_id": "tni_m8t_28z_H",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0077",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0082-father-m0000",
+      "subject_person_id": "tni_m8t_28z_I",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0082",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0087-father-m0000",
+      "subject_person_id": "tni_m8t_28z_J",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0087",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0092-father-m0000",
+      "subject_person_id": "tni_m8t_28z_K",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0092",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

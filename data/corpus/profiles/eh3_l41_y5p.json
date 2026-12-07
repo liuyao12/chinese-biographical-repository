@@ -6,7 +6,9 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "文獻獨孤皇后"
+    "文獻獨孤皇后",
+    "隋文獻后",
+    "文獻皇后"
   ],
   "titles": [],
   "addresses": [],
@@ -51,6 +53,45 @@
       ]
     },
     {
+      "number": 16,
+      "category": "",
+      "title": "《周書》趙貴、獨孤信、侯莫陳崇傳選段",
+      "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-016-guanlong:dugu-daughters"
+      ],
+      "mention_ids": [
+        "c-zhoushu-016-guanlong:dugu-daughters:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-016-guanlong:dugu-daughters:m0022": "c-zhoushu-016-guanlong:dugu-daughters"
+      },
+      "mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+          "mention_ids": [
+            "c-zhoushu-016-guanlong:dugu-daughters:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-016",
+      "chapter_id": "c-zhoushu-016-guanlong",
+      "source_id": "s-zhoushu-016-guanlong-ws2432549",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/016-guanlong.json",
+      "quote_span": [
+        0,
+        50
+      ]
+    },
+    {
       "number": 36,
       "category": "",
       "title": "《隋書》卷36（宗室選段）",
@@ -88,6 +129,45 @@
         0,
         106
       ]
+    },
+    {
+      "number": 45,
+      "category": "",
+      "title": "《隋書》文四子傳選段",
+      "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-045-guanlong:yang-yong"
+      ],
+      "mention_ids": [
+        "c-suishu-045-guanlong:yang-yong:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-045-guanlong:yang-yong:m0006": "c-suishu-045-guanlong:yang-yong"
+      },
+      "mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+          "mention_ids": [
+            "c-suishu-045-guanlong:yang-yong:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-045",
+      "chapter_id": "c-suishu-045-guanlong",
+      "source_id": "s-suishu-045-guanlong-ws2180371",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/045-guanlong.json",
+      "quote_span": [
+        0,
+        42
+      ]
     }
   ],
   "table_occurrences": [],
@@ -105,6 +185,20 @@
       "book_id": "b-suishu-036",
       "source_id": "s-suishu-036-imperial-250b9592f59c",
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
+    {
+      "chapter_id": "c-suishu-045-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-045",
+      "source_id": "s-suishu-045-guanlong-ws2180371",
+      "chapter_ref": "data/corpus/suishu/045-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-016-guanlong",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-016",
+      "source_id": "s-zhoushu-016-guanlong-ws2432549",
+      "chapter_ref": "data/corpus/zhoushu/016-guanlong.json"
     }
   ],
   "relations": [
@@ -204,13 +298,79 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-mother-m0006",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "文獻皇后之所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 6,
+            "end": 13,
+            "surface": "文獻皇后之所生"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第七女，隋文獻后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 18,
+            "end": 26,
+            "surface": "第七女，隋文獻后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
     "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
     "eh3_l41_y5p": "獨孤氏（隋文獻皇后）",
-    "tp8_bk2_zv1": "獨孤信〔河內郡公〕"
+    "tp8_bk2_zv1": "獨孤信〔河內郡公〕",
+    "zh1_uu7_68o": "楊勇〔房陵王〕"
   },
   "dates": [],
   "name_components": [
@@ -331,6 +491,71 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原文明記獨孤信以女妻高祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-045-guanlong-yang-yong-m0017-mother-m0006",
+      "subject_person_id": "zh1_uu7_68o",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "文獻皇后之所生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-045",
+          "source_id": "s-suishu-045-guanlong-ws2180371",
+          "chapter_id": "c-suishu-045-guanlong",
+          "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+          "subject_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0017",
+          "object_person_mention_id": "c-suishu-045-guanlong:yang-yong:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-045-guanlong:yang-yong",
+            "start": 6,
+            "end": 13,
+            "surface": "文獻皇后之所生"
+          },
+          "quote_passage_ref": "data/corpus/suishu/045-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隋書文四子總目明記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第七女，隋文獻后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 18,
+            "end": 26,
+            "surface": "第七女，隋文獻后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

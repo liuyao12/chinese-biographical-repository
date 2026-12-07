@@ -19,6 +19,12 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') in ('epitaph_named_three_ancestor_clauses','epitaph_princess_named_ancestry'):
+  try:
+   from .epitaph_guanlong import validate
+  except ImportError:
+   from epitaph_guanlong import validate
+  return validate(c,rs,b)
  if b.get('kind')=='shijian_museum_rubbing':
   try:from scripts.shijian_rubbings import validate
   except ImportError:from shijian_rubbings import validate

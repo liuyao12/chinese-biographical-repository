@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "fk8_hsc_b4m",
+  "canonical_person_id": "fk8_hsc_b4m",
+  "label": "段威",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "威"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 60,
+      "category": "",
+      "title": "《隋書》關隴人物選段",
+      "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen"
+      ],
+      "mention_ids": [
+        "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen"
+      },
+      "mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021",
+          "mention_ids": [
+            "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-060",
+      "chapter_id": "c-suishu-060-guanlong",
+      "source_id": "s-suishu-060-guanlong-ws11122990",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/060-guanlong.json",
+      "quote_span": [
+        0,
+        36
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-suishu-060-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-060",
+      "source_id": "s-suishu-060-guanlong-ws11122990",
+      "chapter_ref": "data/corpus/suishu/060-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-suishu-060-guanlong-bio-guanlong-duan-wenzhen-m0000-father-m0021",
+      "subject_person_id": "jj8_zl3_983",
+      "object_person_id": "fk8_hsc_b4m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父威",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-060",
+          "source_id": "s-suishu-060-guanlong-ws11122990",
+          "chapter_id": "c-suishu-060-guanlong",
+          "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+          "subject_person_mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0000",
+          "object_person_mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+            "start": 20,
+            "end": 22,
+            "surface": "父威"
+          },
+          "quote_passage_ref": "data/corpus/suishu/060-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書其父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "fk8_hsc_b4m": "段威",
+    "jj8_zl3_983": "段文振"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-suishu-060-guanlong-bio-guanlong-duan-wenzhen-m0021",
+      "person_id": "fk8_hsc_b4m",
+      "surname": "段",
+      "ming": "威",
+      "title": null,
+      "chapter_id": "c-suishu-060-guanlong",
+      "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+      "person_mention_ids": [
+        "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-060",
+      "source_id": "s-suishu-060-guanlong-ws11122990",
+      "quote_passage_ref": "data/corpus/suishu/060-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "fk8_hsc_b4m"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-suishu-060-guanlong-bio-guanlong-duan-wenzhen-m0000-father-m0021",
+      "subject_person_id": "jj8_zl3_983",
+      "object_person_id": "fk8_hsc_b4m",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父威",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-060",
+          "source_id": "s-suishu-060-guanlong-ws11122990",
+          "chapter_id": "c-suishu-060-guanlong",
+          "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+          "subject_person_mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0000",
+          "object_person_mention_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-060-guanlong:bio-guanlong-duan-wenzhen",
+            "start": 20,
+            "end": 22,
+            "surface": "父威"
+          },
+          "quote_passage_ref": "data/corpus/suishu/060-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書其父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
