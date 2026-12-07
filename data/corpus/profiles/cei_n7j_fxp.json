@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉師知，沛國相人也。家世素族。祖奚之，齊晉安王諮議參軍，淮南太守，有能政，齊武帝手詔頻褒賞。父景彥，梁尚書左丞、司農卿。",
       "paragraph_ids": [
         "c-chenshu-016-shenmiaorong-liushizhi:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-chenshu-016",
       "chapter_id": "c-chenshu-016-shenmiaorong-liushizhi",
       "source_id": "s-chenshu-016-shenmiaorong-liushizhi-ws2261985",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/016-shenmiaorong-liushizhi.json",
+      "quote_span": [
+        0,
+        60
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-016",
       "source_id": "s-chenshu-016-shenmiaorong-liushizhi-ws2261985",
-      "source": {
-        "title": "陳書卷16·劉師知本傳家世",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261985",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261985",
-        "revision_id": 2261985,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "所涉人物本傳的親屬、名、字及世次。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-zhangyaoer/ws2261985.wikitext",
-        "raw_file_sha256": "93ddd35267caafbc6a93d4c6b04adc977c6c3f3ea4f8d44c5e139f2bc772d787",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "劉師知本傳家世"
-      }
+      "chapter_ref": "data/corpus/chenshu/016-shenmiaorong-liushizhi.json"
     }
   ],
   "relations": [
@@ -96,7 +79,6 @@
           "source_id": "s-chenshu-016-shenmiaorong-liushizhi-ws2261985",
           "chapter_id": "c-chenshu-016-shenmiaorong-liushizhi",
           "paragraph_id": "c-chenshu-016-shenmiaorong-liushizhi:p001",
-          "quote": "劉師知，沛國相人也。家世素族。祖奚之，齊晉安王諮議參軍，淮南太守，有能政，齊武帝手詔頻褒賞。父景彥，梁尚書左丞、司農卿。",
           "subject_person_mention_id": "c-chenshu-016-shenmiaorong-liushizhi:p001:m0000",
           "object_person_mention_id": "c-chenshu-016-shenmiaorong-liushizhi:p001:m0016",
           "relationship_anchor": {
@@ -104,7 +86,8 @@
             "surface": "祖奚之",
             "start": 15,
             "end": 18
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/016-shenmiaorong-liushizhi.json"
         }
       ],
       "status": "source_attested",
@@ -141,7 +124,6 @@
           "source_id": "s-chenshu-016-shenmiaorong-liushizhi-ws2261985",
           "chapter_id": "c-chenshu-016-shenmiaorong-liushizhi",
           "paragraph_id": "c-chenshu-016-shenmiaorong-liushizhi:p001",
-          "quote": "劉師知，沛國相人也。家世素族。祖奚之，齊晉安王諮議參軍，淮南太守，有能政，齊武帝手詔頻褒賞。父景彥，梁尚書左丞、司農卿。",
           "subject_person_mention_id": "c-chenshu-016-shenmiaorong-liushizhi:p001:m0000",
           "object_person_mention_id": "c-chenshu-016-shenmiaorong-liushizhi:p001:m0016",
           "relationship_anchor": {
@@ -149,7 +131,8 @@
             "surface": "祖奚之",
             "start": 15,
             "end": 18
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/016-shenmiaorong-liushizhi.json"
         }
       ],
       "status": "source_attested",

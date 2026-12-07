@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "娶樂廣女。",
       "paragraph_ids": [
         "c-shishuoxinyu-002-jin043-leguang:wei-marriage"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-shishuoxinyu-002",
       "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
       "source_id": "s-shishuoxinyu-002-jin043-leguang",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json",
+      "quote_span": [
+        0,
+        5
+      ]
     },
     {
       "number": 36,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "玠妻父樂廣，有海內重名，議者以為「婦公冰清，女婿玉潤。」",
       "paragraph_ids": [
         "c-jinshu-036-jin043-leguang:inlaw"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-jinshu-036",
       "chapter_id": "c-jinshu-036-jin043-leguang",
       "source_id": "s-jinshu-036-jin043-leguang",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/036-jin043-leguang.json",
+      "quote_span": [
+        0,
+        28
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,48 +98,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-036",
       "source_id": "s-jinshu-036-jin043-leguang",
-      "source": {
-        "title": "晉書衛玠傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2108231",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2108231",
-        "revision_id": 2108231,
-        "accessed_on": "2026-11-20",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin043-leguang-main/external/wei-ws2108231.wikitext",
-        "raw_file_sha256": "bd8c83b4af6103dd70fc16a72fd25d06aac33d8b06a37d93aa6ddeb8dfb10ac0",
-        "wikitext_sha256": "bd8c83b4af6103dd70fc16a72fd25d06aac33d8b06a37d93aa6ddeb8dfb10ac0"
-      }
+      "chapter_ref": "data/corpus/jinshu/036-jin043-leguang.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-002",
       "source_id": "s-shishuoxinyu-002-jin043-leguang",
-      "source": {
-        "title": "世說新語言語",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "revision_id": 2567463,
-        "accessed_on": "2026-11-20",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-descendants/external/shi-ws2567463.wikitext",
-        "raw_file_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32",
-        "wikitext_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
     }
   ],
   "relations": [
@@ -150,9 +124,9 @@
           "chapter_id": "c-jinshu-036-jin043-leguang",
           "source_id": "s-jinshu-036-jin043-leguang",
           "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
-          "quote": "玠妻父樂廣，有海內重名，議者以為「婦公冰清，女婿玉潤。」",
           "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
-          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000"
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -176,9 +150,9 @@
           "chapter_id": "c-jinshu-036-jin043-leguang",
           "source_id": "s-jinshu-036-jin043-leguang",
           "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
-          "quote": "玠妻父樂廣，有海內重名，議者以為「婦公冰清，女婿玉潤。」",
           "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
-          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003"
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -202,9 +176,9 @@
           "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
           "source_id": "s-shishuoxinyu-002-jin043-leguang",
           "paragraph_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage",
-          "quote": "娶樂廣女。",
           "subject_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
-          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001"
+          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -240,9 +214,9 @@
           "chapter_id": "c-jinshu-036-jin043-leguang",
           "source_id": "s-jinshu-036-jin043-leguang",
           "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
-          "quote": "玠妻父樂廣，有海內重名，議者以為「婦公冰清，女婿玉潤。」",
           "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
-          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000"
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -266,9 +240,9 @@
           "chapter_id": "c-jinshu-036-jin043-leguang",
           "source_id": "s-jinshu-036-jin043-leguang",
           "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
-          "quote": "玠妻父樂廣，有海內重名，議者以為「婦公冰清，女婿玉潤。」",
           "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
-          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003"
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -292,9 +266,9 @@
           "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
           "source_id": "s-shishuoxinyu-002-jin043-leguang",
           "paragraph_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage",
-          "quote": "娶樂廣女。",
           "subject_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
-          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001"
+          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

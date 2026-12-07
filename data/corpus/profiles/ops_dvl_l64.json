@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "遷給事黃門侍郎、領步兵校尉、通直散騎常侍，兼侍中。永定元年，遷侍中。時留異擁割東陽，新安人向文政與異連結，因據本郡，朝廷以繕為貞威將軍、新安太守。",
       "paragraph_ids": [
         "c-chenshu-023-lushan-complete:p002"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-chenshu-023",
       "chapter_id": "c-chenshu-023-lushan-complete",
       "source_id": "s-chenshu-023-lushan-complete-ws1514496",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/023-lushan-complete.json",
+      "quote_span": [
+        91,
+        164
+      ]
     },
     {
       "number": 23,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "魏平荊州，侯瑱鎮盆城，與質不協，質率所部依於留異。陳永定二年，武帝命質率所部隨都督周文育討王琳。質與琳素善，或譖雲於軍中潛信交通，武帝命文育殺質，文育啟救之，獲免。文帝嗣位，以為五兵尚書。宣帝輔政，為司徒左長史。坐招聚博徒，免官。後為都官尚書。卒，",
       "paragraph_ids": [
         "c-nanshi-023-wangzhi-zizhen:p003"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangzhi-zizhen",
       "source_id": "s-nanshi-023-wangzhi-zizhen-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangzhi-zizhen.json",
+      "quote_span": [
+        0,
+        124
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,71 +107,14 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-023",
       "source_id": "s-chenshu-023-lushan-complete-ws1514496",
-      "source": {
-        "title": "陳書卷二十三·陸繕與子姪",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "revision_id": 1514496,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十三·陸繕與子姪",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/chenshu/chenshu023-ws1514496.wikitext",
-        "raw_file_sha256": "c2a284e02e38025663289282e4f2050b5f225012ab2bec7615b33105d877a4e6"
-      }
+      "chapter_ref": "data/corpus/chenshu/023-lushan-complete.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangzhi-zizhen",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangzhi-zizhen-ws2478204",
-      "source": {
-        "title": "南史卷23·王質（字子貞）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "177、179整行，181行從魏平荊州至弟固。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                178,
-                178
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                180,
-                180
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王勱末勱弟質之後，181行弟固以前"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangzhi-zizhen.json"
     }
   ],
   "relations": [],

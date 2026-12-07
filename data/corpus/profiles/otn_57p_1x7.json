@@ -21,7 +21,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "受詔定律未就毓上論古今科律之意以為法宜一正不宜有兩端使姦吏得容情及侍中高堂隆數以宫室事切諫帝不悅毓進曰臣聞君明則臣直古之聖王恐不聞其過故有敢諫之鼓近臣盡規此乃臣等所以不及隆隆諸生名為狂直陛下宜容之在職三年多所駮爭詔曰官人秩才聖帝所難必須良佐進可替否侍中毓禀性貞固心平體正可謂明",
       "paragraph_ids": [
         "c-sanguozhi-022-luyu:p005"
       ],
@@ -63,7 +62,12 @@
       "book_id": "b-sanguozhi-022",
       "chapter_id": "c-sanguozhi-022-luyu",
       "source_id": "s-sanguozhi-022-luyu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/022-luyu.json",
+      "quote_span": [
+        16,
+        154
+      ]
     },
     {
       "number": 75,
@@ -74,7 +78,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "術，以授魯東門伯，魯東門伯以授左丘明，遂世也上傳。及漢杜子夏鄭康成、魏高堂隆、晉左太沖，凡此諸賢，並有目疾，得此方云：用損讀書一，減思慮二，專內視三，簡外觀四，旦晚起五，夜早眠六。凡六物熬以神火，下以氣簁，蘊於胸中七日，然後納諸方寸。修之一時，近能數其目睫，遠視尺捶之餘。長服",
       "paragraph_ids": [
         "c-jinshu-075-fanning:p013"
       ],
@@ -98,7 +101,12 @@
       "book_id": "b-jinshu-075",
       "chapter_id": "c-jinshu-075-fanning",
       "source_id": "s-jinshu-075-fanning-ws2645530",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-fanning.json",
+      "quote_span": [
+        34,
+        172
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,54 +116,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-075",
       "source_id": "s-jinshu-075-fanning-ws2645530",
-      "source": {
-        "title": "晉書卷七十五·范寧",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "revision_id": 2645530,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十五·范寧",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin075-roll/ws2645530.wikitext",
-        "raw_file_sha256": "11d2db1eed03a9a461ce48abad661b90ba39911b13da75b3fe593dac197bc957",
-        "collation_witnesses": [
-          "source-evidence/jin075-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/075-fanning.json"
     },
     {
       "chapter_id": "c-sanguozhi-022-luyu",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-022",
       "source_id": "s-sanguozhi-022-luyu",
-      "source": {
-        "title": "三國志魏書卷二十二盧毓本傳及裴注完整單元",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "response_sha256": "3bac47f1f63c9556bc3b4087fda3cfb04f3470a267595521d236e22e58b00a3b",
-        "edition": "WYG數位轉錄，未核影像",
-        "accessed_on": "2026-10-22",
-        "extent": "固定原行432–505，盧毓本傳與兩處完整裴注（含盧植與子孫附敘）；431衛臻注尾及506起全卷評曰排除。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文，保留Kanripo數位轉錄歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "刪¶/換行與pb頁碼；括號只為古注逐行包裝，移為text_layer。原字（含珽/諶别傳/尸等）不改，逐字raw_positions固定。"
-        },
-        "quality_note": "沿既存固定WYG數位轉錄，未讀版本影像；本傳及古注保全不等同逐項生平已核。"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/022-luyu.json"
     }
   ],
   "relations": [],

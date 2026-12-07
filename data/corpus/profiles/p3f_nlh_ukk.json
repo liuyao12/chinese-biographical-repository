@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉氏，父義恭，宋太宰江夏文獻王。父翊，魏侍中司空孝獻公。母河南元氏，父澄，假黃鉞太傅任城文宣王。妃姓王，諱令媛，琅邪臨沂人，齊尚書僕射奐之曾孫也。",
       "paragraph_ids": [
         "c-epitaph-wanglingyuan-excerpts:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-epitaph-wanglingyuan-excerpts",
       "chapter_id": "c-epitaph-wanglingyuan-excerpts",
       "source_id": "s-epitaph-wanglingyuan-daitof00792",
-      "work_title": "王令媛墓誌"
+      "work_title": "王令媛墓誌",
+      "chapter_ref": "data/corpus/epitaph-wanglingyuan/excerpts.json",
+      "quote_span": [
+        15,
+        88
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,50 +58,7 @@
       "work_id": "w-epitaph-wanglingyuan",
       "book_id": "b-epitaph-wanglingyuan-excerpts",
       "source_id": "s-epitaph-wanglingyuan-daitof00792",
-      "source": {
-        "title": "魏故假黃鉞太傅大司馬廣陽文獻王妃墓誌銘",
-        "provider": "大東文化大學書道研究所拓本アーカイブス",
-        "url": "https://www.i-repository.net/il/meta_pub/G0000721f_DAITOF00792",
-        "permalink": "https://www.i-repository.net/il/cont/01/G0000721f/000/756/000756292.jpg",
-        "revision_id": null,
-        "accessed_on": "2026-11-19",
-        "edition": "《魏墓誌三種》冊325，宇野雪村舊藏，現藏大東文化大學書道研究所。",
-        "extent": "誌題、父母及世系、嫁入王府與合葬選段。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": true,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "license_scope": "classical_inscription_text_only",
-        "rights": "本庫只錄公版古文，館藏圖版以外部連結引用。",
-        "normalization": {
-          "character_conversion": "編者施加標點，照拓片錄古文。",
-          "extraction_note": "館藏折頁右至左讀；各段紀錄版面位置，段與段之間可有省略。"
-        },
-        "transcription_witness": {
-          "kind": "rubbing_reproduction_excerpts",
-          "scope": "selected_classical_inscription_passages",
-          "original_object_accessed": false,
-          "original_rubbing_custody_known": true,
-          "holding_institution": "大東文化大學書道研究所",
-          "catalogue_id": "DAITOF00792"
-        },
-        "image_witnesses": [
-          {
-            "part": 1,
-            "catalogue_image_id": "000756292",
-            "url": "https://www.i-repository.net/il/cont/01/G0000721f/000/756/000756292.jpg",
-            "sha256": "87ed398407821ee1897a945cbd74a935d5949d158060c9dc76ac08732e2e56b8",
-            "scope": "題署、敘文及合葬句"
-          },
-          {
-            "part": 2,
-            "catalogue_image_id": "000756293",
-            "url": "https://www.i-repository.net/il/cont/01/G0000721f/000/756/000756293.jpg",
-            "sha256": "c2b1c0c16726472f37a0d7b920efd86d704ae6ac816c2cc374498a6b1e31a63e",
-            "scope": "銘辭全段"
-          }
-        ]
-      }
+      "chapter_ref": "data/corpus/epitaph-wanglingyuan/excerpts.json"
     }
   ],
   "relations": [
@@ -118,9 +79,9 @@
           "chapter_id": "c-epitaph-wanglingyuan-excerpts",
           "source_id": "s-epitaph-wanglingyuan-daitof00792",
           "paragraph_id": "c-epitaph-wanglingyuan-excerpts:p001",
-          "quote": "祖琛，齊司徒從事中郎。祖母彭城劉氏，父義恭，宋太宰江夏文獻王。父翊，魏侍中司空孝獻公。母河南元氏，父澄，假黃鉞太傅任城文宣王。妃姓王，諱令媛，琅邪臨沂人，齊尚書僕射奐之曾孫也。",
           "subject_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0046",
-          "object_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0050"
+          "object_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0050",
+          "quote_passage_ref": "data/corpus/epitaph-wanglingyuan/excerpts.json"
         }
       ],
       "interpretation_note": "緊承母河南元氏的父澄，是誌主之外祖。",
@@ -156,9 +117,9 @@
           "chapter_id": "c-epitaph-wanglingyuan-excerpts",
           "source_id": "s-epitaph-wanglingyuan-daitof00792",
           "paragraph_id": "c-epitaph-wanglingyuan-excerpts:p001",
-          "quote": "祖琛，齊司徒從事中郎。祖母彭城劉氏，父義恭，宋太宰江夏文獻王。父翊，魏侍中司空孝獻公。母河南元氏，父澄，假黃鉞太傅任城文宣王。妃姓王，諱令媛，琅邪臨沂人，齊尚書僕射奐之曾孫也。",
           "subject_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0046",
-          "object_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0050"
+          "object_person_mention_id": "c-epitaph-wanglingyuan-excerpts:p001:m0050",
+          "quote_passage_ref": "data/corpus/epitaph-wanglingyuan/excerpts.json"
         }
       ],
       "interpretation_note": "緊承母河南元氏的父澄，是誌主之外祖。",

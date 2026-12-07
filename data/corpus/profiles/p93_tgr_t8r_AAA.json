@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子碧，亦有文才，先籍卒。",
       "paragraph_ids": [
         "c-liangshu-050-wangji:p003"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-050",
       "chapter_id": "c-liangshu-050-wangji",
       "source_id": "s-liangshu-050-wangji-ws1514482",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/050-wangji.json",
+      "quote_span": [
+        0,
+        12
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,29 +58,7 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-050",
       "source_id": "s-liangshu-050-wangji-ws1514482",
-      "source": {
-        "title": "梁書卷五十·王籍傳及子碧附敘",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1514482",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514482",
-        "revision_id": 1514482,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定修訂1514482，武英殿本書影逐項參記。",
-        "extent": "逐讀第75行分題至第83行分題前。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王籍分題內第77、79行主傳及第81行子碧附敘，下一題何思澄。",
-        "wikitext_sha256": "46f17adb85a40252096bb10bb6b90ba40178ae6da293368629eded0273320cf8",
-        "raw_path": "source-evidence/nanshi019-xie-branches/liang050-ws1514482.wikitext",
-        "raw_file_sha256": "46f17adb85a40252096bb10bb6b90ba40178ae6da293368629eded0273320cf8",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "去各段行首兩個全形排版空白，其餘逐字保存。"
-        }
-      }
+      "chapter_ref": "data/corpus/liangshu/050-wangji.json"
     }
   ],
   "relations": [
@@ -97,7 +79,6 @@
           "chapter_id": "c-liangshu-050-wangji",
           "source_id": "s-liangshu-050-wangji-ws1514482",
           "paragraph_id": "c-liangshu-050-wangji:p003",
-          "quote": "子碧，亦有文才，先籍卒。",
           "subject_person_mention_id": "c-liangshu-050-wangji:p003:m0001",
           "object_person_mention_id": "c-liangshu-050-wangji:p003:m0009",
           "relationship_anchor": {
@@ -105,7 +86,8 @@
             "start": 0,
             "end": 2,
             "surface": "子碧"
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/050-wangji.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -159,7 +141,6 @@
           "chapter_id": "c-liangshu-050-wangji",
           "source_id": "s-liangshu-050-wangji-ws1514482",
           "paragraph_id": "c-liangshu-050-wangji:p003",
-          "quote": "子碧，亦有文才，先籍卒。",
           "subject_person_mention_id": "c-liangshu-050-wangji:p003:m0001",
           "object_person_mention_id": "c-liangshu-050-wangji:p003:m0009",
           "relationship_anchor": {
@@ -167,7 +148,8 @@
             "start": 0,
             "end": 2,
             "surface": "子碧"
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/050-wangji.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -197,8 +179,8 @@
           "chapter_id": "c-liangshu-050-wangji",
           "source_id": "s-liangshu-050-wangji-ws1514482",
           "paragraph_id": "c-liangshu-050-wangji:p003",
-          "quote": "子碧，亦有文才，先籍卒。",
-          "person_mention_id": "c-liangshu-050-wangji:p003:m0001"
+          "person_mention_id": "c-liangshu-050-wangji:p003:m0001",
+          "quote_passage_ref": "data/corpus/liangshu/050-wangji.json"
         }
       ],
       "status": "source_attested",

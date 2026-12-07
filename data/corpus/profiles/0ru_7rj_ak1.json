@@ -21,7 +21,6 @@
       "raw_count": 6,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "克期而兩發，勿疑猶豫，致後患。茹毛飲血於三辰之下，皇天許當掃除患害，立道文為王，蔣為內主。願成，當三牲祠北君，大赦天下。要疏如律令。」太子醉迷不覺，遂依而寫之，其字半不成。既而補成之，后以呈帝。帝幸式乾殿，召公卿入，使黃門令董猛乙太子書及青紙詔曰：「遹書如此，今賜死。」遍示",
       "paragraph_ids": [
         "c-jinshu-053-minhuai-yu:p005",
         "c-jinshu-053-minhuai-yu:p006",
@@ -92,7 +91,12 @@
       "book_id": "b-jinshu-053",
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/053-minhuai-yu.json",
+      "quote_span": [
+        161,
+        298
+      ]
     },
     {
       "number": 53,
@@ -103,7 +107,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "虨字道文，永康元年正月，薨。四月，追封南陽王。",
       "paragraph_ids": [
         "c-jinshu-053-sima-bin:p001"
       ],
@@ -136,7 +139,12 @@
       "book_id": "b-jinshu-053",
       "chapter_id": "c-jinshu-053-sima-bin",
       "source_id": "s-jinshu-053-sima-bin-ws2595666",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/053-sima-bin.json",
+      "quote_span": [
+        0,
+        23
+      ]
     }
   ],
   "table_occurrences": [],
@@ -146,52 +154,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
       "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
-      "source": {
-        "title": "晉書卷五十三·愍懷太子",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "revision_id": 2595666,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十三·愍懷太子",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin096-wanghuifeng/external/ws53-ws2595666.wikitext",
-        "raw_file_sha256": "6164fe2fb3f9c2033f45f7bf35b2b32b7c32ac5884fb65f9511b7e7ef0af8968",
-        "collation_witnesses": [
-          "source-evidence/jin053-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/053-minhuai-yu.json"
     },
     {
       "chapter_id": "c-jinshu-053-sima-bin",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
       "source_id": "s-jinshu-053-sima-bin-ws2595666",
-      "source": {
-        "title": "晉書卷五十三·司馬虨",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "revision_id": 2595666,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十三·司馬虨",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin096-wanghuifeng/external/ws53-ws2595666.wikitext",
-        "raw_file_sha256": "6164fe2fb3f9c2033f45f7bf35b2b32b7c32ac5884fb65f9511b7e7ef0af8968",
-        "collation_witnesses": [
-          "source-evidence/jin053-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/053-sima-bin.json"
     }
   ],
   "relations": [
@@ -210,9 +180,9 @@
           "chapter_id": "c-jinshu-053-minhuai-yu",
           "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
           "paragraph_id": "c-jinshu-053-minhuai-yu:p011",
-          "quote": "諡曰「湣懷」。六月己卯，葬于顯平陵。帝感閻纘之言，立思子臺，故臣江統、陸機並作誄頌焉。太子三子：虨、臧、尚，並與父同幽金墉。",
           "subject_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0048",
-          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0003"
+          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/053-minhuai-yu.json"
         }
       ],
       "status": "source_attested",
@@ -263,9 +233,9 @@
           "chapter_id": "c-jinshu-053-minhuai-yu",
           "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
           "paragraph_id": "c-jinshu-053-minhuai-yu:p011",
-          "quote": "諡曰「湣懷」。六月己卯，葬于顯平陵。帝感閻纘之言，立思子臺，故臣江統、陸機並作誄頌焉。太子三子：虨、臧、尚，並與父同幽金墉。",
           "subject_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0048",
-          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0003"
+          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p011:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/053-minhuai-yu.json"
         }
       ],
       "status": "source_attested",
@@ -296,8 +266,8 @@
           "chapter_id": "c-jinshu-053-sima-bin",
           "source_id": "s-jinshu-053-sima-bin-ws2595666",
           "paragraph_id": "c-jinshu-053-sima-bin:p001",
-          "quote": "虨字道文，永康元年正月，薨。四月，追封南陽王。",
-          "person_mention_id": "c-jinshu-053-sima-bin:p001:m0000"
+          "person_mention_id": "c-jinshu-053-sima-bin:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/053-sima-bin.json"
         }
       ],
       "status": "source_attested",

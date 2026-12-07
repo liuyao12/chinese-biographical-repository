@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　權稱尊號，追諡策曰長沙桓王，封子紹爲呉侯，後改封上虞侯。紹卒，子奉嗣。孫皓時，訛言謂奉當立，誅死。",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-ce:p025"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-ce",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json",
+      "quote_span": [
+        0,
+        51
+      ]
     },
     {
       "number": 59,
@@ -64,7 +68,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "氏卒。皓哀念過甚，朝夕哭臨，數月不出，由是民間或謂皓死，訛言奮與上虞侯奉當有立者。奮母仲姬墓在豫章，豫章太守張俊疑其或然，掃除墳塋。皓聞之，車裂俊，夷三族，誅奮及其五子，國除。",
       "paragraph_ids": [
         "c-sanguozhi-059-fen:line050"
       ],
@@ -88,7 +91,12 @@
       "book_id": "b-sanguozhi-059",
       "chapter_id": "c-sanguozhi-059-fen",
       "source_id": "s-sanguozhi-059-fen",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-fen.json",
+      "quote_span": [
+        11,
+        99
+      ]
     }
   ],
   "table_occurrences": [],
@@ -98,53 +106,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫策及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫策及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json"
     },
     {
       "chapter_id": "c-sanguozhi-059-fen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
       "source_id": "s-sanguozhi-059-fen",
-      "source": {
-        "title": "三國志卷五十九·吳書十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "revision_id": 2085159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第46至50行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi059-princes/sanguozhi059-ws2085159.wikitext",
-        "raw_file_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "wikitext_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi059-fen/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/059-fen.json"
     }
   ],
   "relations": [
@@ -164,9 +133,9 @@
           "chapter_id": "c-sanguozhi-046-sun-ce",
           "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-ce:p025",
-          "quote": "　　權稱尊號，追諡策曰長沙桓王，封子紹爲呉侯，後改封上虞侯。紹卒，子奉嗣。孫皓時，訛言謂奉當立，誅死。",
           "subject_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0034",
-          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0018"
+          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-ce.json"
         }
       ],
       "status": "source_attested",
@@ -202,9 +171,9 @@
           "chapter_id": "c-sanguozhi-046-sun-ce",
           "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-ce:p025",
-          "quote": "　　權稱尊號，追諡策曰長沙桓王，封子紹爲呉侯，後改封上虞侯。紹卒，子奉嗣。孫皓時，訛言謂奉當立，誅死。",
           "subject_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0034",
-          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0018"
+          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-ce.json"
         }
       ],
       "status": "source_attested",
@@ -235,8 +204,8 @@
           "chapter_id": "c-sanguozhi-046-sun-ce",
           "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-ce:p025",
-          "quote": "　　權稱尊號，追諡策曰長沙桓王，封子紹爲呉侯，後改封上虞侯。紹卒，子奉嗣。孫皓時，訛言謂奉當立，誅死。",
-          "person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0034"
+          "person_mention_id": "c-sanguozhi-046-sun-ce:p025:m0034",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-ce.json"
         }
       ],
       "status": "source_attested",

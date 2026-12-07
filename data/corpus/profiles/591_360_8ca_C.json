@@ -24,8 +24,8 @@
           "chapter_id": "c-jinshu-043-leguang",
           "source_id": "s-jinshu-043-leguang",
           "paragraph_id": "c-jinshu-043-leguang:line160",
-          "quote": "凱字弘緒，大司馬齊王掾，參驃騎軍事。肇字弘茂，太傅東海王掾。洛陽陷，兄弟相攜南渡江。謨字弘範，征虜將軍、吳郡內史。",
-          "person_mention_id": "c-jinshu-043-leguang:line160:m0042"
+          "person_mention_id": "c-jinshu-043-leguang:line160:m0042",
+          "quote_passage_ref": "data/corpus/jinshu/043-leguang.json"
         }
       ],
       "attestations": [
@@ -72,8 +72,8 @@
           "chapter_id": "c-jinshu-043-leguang",
           "source_id": "s-jinshu-043-leguang",
           "paragraph_id": "c-jinshu-043-leguang:line160",
-          "quote": "凱字弘緒，大司馬齊王掾，參驃騎軍事。肇字弘茂，太傅東海王掾。洛陽陷，兄弟相攜南渡江。謨字弘範，征虜將軍、吳郡內史。",
-          "person_mention_id": "c-jinshu-043-leguang:line160:m0042"
+          "person_mention_id": "c-jinshu-043-leguang:line160:m0042",
+          "quote_passage_ref": "data/corpus/jinshu/043-leguang.json"
         }
       ],
       "attestations": [
@@ -119,7 +119,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。」乂猶以為疑，廣竟以憂卒。荀籓聞廣之不免也，為之流涕。三子：凱、肇、謨。",
       "paragraph_ids": [
         "c-jinshu-043-leguang:line158",
         "c-jinshu-043-leguang:line160"
@@ -162,7 +161,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-leguang",
       "source_id": "s-jinshu-043-leguang",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-leguang.json",
+      "quote_span": [
+        56,
+        93
+      ]
     },
     {
       "number": 70,
@@ -173,7 +177,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "」導聞之，乃輿疾而至。皇太后臨朝，壼與庾亮對直省中，共參機要。時召南陽樂謨爲郡中正，潁川庾怡爲廷尉評。謨、怡各稱父命不就。壼奏曰：「人無非父而生，職無非事而立。有父必有命，居職必有悔。有家各私其子，此爲王者無人，職不軌物，官不立政。如此則先聖之言廢，五教之訓塞，君臣之道散，",
       "paragraph_ids": [
         "c-jinshu-070-bianhu:p009"
       ],
@@ -197,7 +200,12 @@
       "book_id": "b-jinshu-070",
       "chapter_id": "c-jinshu-070-bianhu",
       "source_id": "s-jinshu-070-bianhu-ws2595540",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/070-bianhu.json",
+      "quote_span": [
+        95,
+        232
+      ]
     }
   ],
   "table_occurrences": [],
@@ -207,53 +215,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-leguang",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-20",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第140行至第160行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-leguang-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-leguang.json"
     },
     {
       "chapter_id": "c-jinshu-070-bianhu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-070",
       "source_id": "s-jinshu-070-bianhu-ws2595540",
-      "source": {
-        "title": "晉書卷七十·卞壼",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "revision_id": 2595540,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十·卞壼",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin070-roll/ws2595540.wikitext",
-        "raw_file_sha256": "404f84e84c40bc9d73f119d4049da370e53bc396f97804ab30ee306783dd9ef5",
-        "collation_witnesses": [
-          "source-evidence/jin070-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/070-bianhu.json"
     }
   ],
   "relations": [
@@ -272,9 +241,9 @@
           "chapter_id": "c-jinshu-043-leguang",
           "source_id": "s-jinshu-043-leguang",
           "paragraph_id": "c-jinshu-043-leguang:line158",
-          "quote": "成都王穎，廣之婿也，及與長沙王乂遘難，而廣既處朝望，群小讒謗之。乂以問廣，廣神色不變，徐答曰：「廣豈以五男易一女。」乂猶以為疑，廣竟以憂卒。荀籓聞廣之不免也，為之流涕。三子：凱、肇、謨。",
           "subject_person_mention_id": "c-jinshu-043-leguang:line158:m0091",
-          "object_person_mention_id": "c-jinshu-043-leguang:line158:m0005"
+          "object_person_mention_id": "c-jinshu-043-leguang:line158:m0005",
+          "quote_passage_ref": "data/corpus/jinshu/043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -325,9 +294,9 @@
           "chapter_id": "c-jinshu-043-leguang",
           "source_id": "s-jinshu-043-leguang",
           "paragraph_id": "c-jinshu-043-leguang:line158",
-          "quote": "成都王穎，廣之婿也，及與長沙王乂遘難，而廣既處朝望，群小讒謗之。乂以問廣，廣神色不變，徐答曰：「廣豈以五男易一女。」乂猶以為疑，廣竟以憂卒。荀籓聞廣之不免也，為之流涕。三子：凱、肇、謨。",
           "subject_person_mention_id": "c-jinshu-043-leguang:line158:m0091",
-          "object_person_mention_id": "c-jinshu-043-leguang:line158:m0005"
+          "object_person_mention_id": "c-jinshu-043-leguang:line158:m0005",
+          "quote_passage_ref": "data/corpus/jinshu/043-leguang.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

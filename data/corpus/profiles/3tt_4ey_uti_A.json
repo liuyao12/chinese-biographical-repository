@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑",
       "paragraph_ids": [
         "c-nanshi-011-yuanqigui:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-011",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "source_id": "s-nanshi-011-yuanqigui-ws2288359",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/011-yuanqigui.json",
+      "quote_span": [
+        0,
+        108
+      ]
     },
     {
       "number": 41,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十",
       "paragraph_ids": [
         "c-songshu-041-yuanqigui:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-041",
       "chapter_id": "c-songshu-041-yuanqigui",
       "source_id": "s-songshu-041-yuanqigui-ws2634831",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-yuanqigui.json",
+      "quote_span": [
+        0,
+        108
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,54 +97,14 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-011",
       "source_id": "s-nanshi-011-yuanqigui-ws2288359",
-      "source": {
-        "title": "南史卷11·袁齊媯",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷11",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359",
-        "revision_id": 2288359,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位見證",
-        "extent": "完整原分題",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wang/nan011-ws2288359.wikitext",
-        "raw_file_sha256": "056a4790420554786f40b92b14255aeec0a0eb168722bfeda19ad5f78f6363d4",
-        "rights": "原典古文及可追溯數位校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "人名、職稱與原字以原行投影。校記另存；年號及連結僅去數位界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "chapter_id": "c-songshu-041-yuanqigui",
       "work_id": "w-songshu",
       "book_id": "b-songshu-041",
       "source_id": "s-songshu-041-yuanqigui-ws2634831",
-      "source": {
-        "title": "宋書卷41·袁齊媯",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/宋書/卷41",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=宋書/卷41&oldid=2634831",
-        "revision_id": 2634831,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位見證",
-        "extent": "完整原分題",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
-        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
-        "rights": "原典古文及可追溯數位校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "人名、職稱與原字以原行投影。校記另存；年號及連結僅去數位界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/041-yuanqigui.json"
     }
   ],
   "relations": [
@@ -158,9 +126,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0020"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0020",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -186,9 +154,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0026"
+          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0026",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "王夫人之身分據同傳後文追贈及宋書卷41「后之所生母也」。",
@@ -213,9 +181,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0042"
+          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0042",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -241,9 +209,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0054",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -269,9 +237,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0061",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -297,9 +265,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0022"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0022",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -325,9 +293,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0028"
+          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0028",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "王夫人之身分據同傳後文追贈及宋書卷41「后之所生母也」。",
@@ -352,9 +320,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0045"
+          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0045",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -380,9 +348,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0057",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -408,9 +376,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0064",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -438,12 +406,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0031",
@@ -453,12 +421,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0047",
@@ -468,12 +436,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0066",
@@ -483,12 +451,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0077",
@@ -498,12 +466,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0125",
@@ -513,12 +481,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0192",
@@ -528,12 +496,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0273",
@@ -543,12 +511,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p001:r0325",
@@ -558,12 +526,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p002:r0000",
@@ -573,12 +541,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p002",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。明帝所生沈美人嘗以非罪見責，應賜死，從後昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前流涕大言曰：「今日無罪就死，先後若有靈當知之。」殿戶應聲豁然開，職掌者遽白文帝，驚往視之，美人乃得釋。大明五年，孝武乃詔追后之所生外祖親王夫人為豫章郡新淦平樂鄉君，又詔趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶，各給蠻戶三以供灑掃。後公湛之自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p002:r0030",
@@ -588,12 +556,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p002",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。明帝所生沈美人嘗以非罪見責，應賜死，從後昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前流涕大言曰：「今日無罪就死，先後若有靈當知之。」殿戶應聲豁然開，職掌者遽白文帝，驚往視之，美人乃得釋。大明五年，孝武乃詔追后之所生外祖親王夫人為豫章郡新淦平樂鄉君，又詔趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶，各給蠻戶三以供灑掃。後公湛之自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p002:r0047",
@@ -603,12 +571,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p002",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。明帝所生沈美人嘗以非罪見責，應賜死，從後昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前流涕大言曰：「今日無罪就死，先後若有靈當知之。」殿戶應聲豁然開，職掌者遽白文帝，驚往視之，美人乃得釋。大明五年，孝武乃詔追后之所生外祖親王夫人為豫章郡新淦平樂鄉君，又詔趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶，各給蠻戶三以供灑掃。後公湛之自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p002:r0072",
@@ -618,12 +586,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p002",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。明帝所生沈美人嘗以非罪見責，應賜死，從後昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前流涕大言曰：「今日無罪就死，先後若有靈當知之。」殿戶應聲豁然開，職掌者遽白文帝，驚往視之，美人乃得釋。大明五年，孝武乃詔追后之所生外祖親王夫人為豫章郡新淦平樂鄉君，又詔趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶，各給蠻戶三以供灑掃。後公湛之自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-nanshi-011-yuanqigui:p002:r0119",
@@ -633,12 +601,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-nanshi-011-yuanqigui:p002",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。明帝所生沈美人嘗以非罪見責，應賜死，從後昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前流涕大言曰：「今日無罪就死，先後若有靈當知之。」殿戶應聲豁然開，職掌者遽白文帝，驚往視之，美人乃得釋。大明五年，孝武乃詔追后之所生外祖親王夫人為豫章郡新淦平樂鄉君，又詔趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶，各給蠻戶三以供灑掃。後公湛之自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-nanshi-011-yuanqigui",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-yuanqigui-ws2288359"
+      "source_id": "s-nanshi-011-yuanqigui-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0024",
@@ -648,12 +616,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0033",
@@ -663,12 +631,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0050",
@@ -678,12 +646,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0069",
@@ -693,12 +661,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0080",
@@ -708,12 +676,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0130",
@@ -723,12 +691,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0204",
@@ -738,12 +706,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0210",
@@ -753,12 +721,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p001:r0236",
@@ -768,12 +736,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p001",
       "referent_role": "third_person",
-      "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p009:r0002",
@@ -783,12 +751,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p009",
       "referent_role": "third_person",
-      "quote": "初，后生劭，自詳視之，馳白太祖：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。太祖狼狽至后殿戶外，手撥幔禁之，乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p009:r0054",
@@ -798,12 +766,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p009",
       "referent_role": "third_person",
-      "quote": "初，后生劭，自詳視之，馳白太祖：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。太祖狼狽至后殿戶外，手撥幔禁之，乃止。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p010:r0000",
@@ -813,12 +781,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p010",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。沈美人者，太祖所幸也。嘗以非罪見責，應賜死。從后昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前，流涕大言曰：「今日無罪就死，先后若有靈，當知之！」殿諸窗戶應聲豁然開。職掌遽白太祖，太祖驚往視之，美人乃得釋。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p010:r0034",
@@ -828,12 +796,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p010",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。沈美人者，太祖所幸也。嘗以非罪見責，應賜死。從后昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前，流涕大言曰：「今日無罪就死，先后若有靈，當知之！」殿諸窗戶應聲豁然開。職掌遽白太祖，太祖驚往視之，美人乃得釋。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p010:r0051",
@@ -843,12 +811,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p010",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。沈美人者，太祖所幸也。嘗以非罪見責，應賜死。從后昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前，流涕大言曰：「今日無罪就死，先后若有靈，當知之！」殿諸窗戶應聲豁然開。職掌遽白太祖，太祖驚往視之，美人乃得釋。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p010:r0078",
@@ -858,12 +826,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p010",
       "referent_role": "third_person",
-      "quote": "后亡後，常有小小靈應。沈美人者，太祖所幸也。嘗以非罪見責，應賜死。從后昔所住徽音殿前度。此殿有五間，自后崩後常閉。美人至殿前，流涕大言曰：「今日無罪就死，先后若有靈，當知之！」殿諸窗戶應聲豁然開。職掌遽白太祖，太祖驚往視之，美人乃得釋。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p011:r0117",
@@ -873,12 +841,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p011",
       "referent_role": "third_person",
-      "quote": "大明五年，世祖詔曰：「昔漢道既靈，博平煇絕，魏國方安，嘉憲啟策，皆因心所弘，酌典沿誥。亡外祖親王夫人柔德淑範，光啟坤載。屬內位闕正，攝饋閨庭，儀被芳闈，聞宣戚里。永言感遠，思追榮秩，宜式傍鴻則，敬登徽序。」乃追贈豫章郡新淦縣平樂鄉君。后之所生母也。又詔：「趙、蕭、臧光祿、袁敬公、平樂鄉君墓，先未給塋戶。加世數已遠，胤嗣衰陵。外戚尊屬，不宜使墳塋蕪穢。可各給蠻戶三，以供灑掃。」",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     },
     {
       "id": "c-songshu-041-yuanqigui:p012:r0000",
@@ -888,12 +856,12 @@
       "person_id": "3tt_4ey_uti_A",
       "paragraph_id": "c-songshu-041-yuanqigui:p012",
       "referent_role": "third_person",
-      "quote": "后父湛，自有傳。",
       "note": "按本句指袁齊媯。",
       "chapter_id": "c-songshu-041-yuanqigui",
       "book_id": "b-songshu-041",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-041-yuanqigui-ws2634831"
+      "source_id": "s-songshu-041-yuanqigui-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
     }
   ],
   "person_ids": [
@@ -918,9 +886,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0020"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0020",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -946,9 +914,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0026"
+          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0026",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "王夫人之身分據同傳後文追贈及宋書卷41「后之所生母也」。",
@@ -973,9 +941,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0042"
+          "object_person_reference_id": "c-nanshi-011-yuanqigui:p001:r0042",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1001,9 +969,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0054",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1029,9 +997,9 @@
           "chapter_id": "c-nanshi-011-yuanqigui",
           "source_id": "s-nanshi-011-yuanqigui-ws2288359",
           "paragraph_id": "c-nanshi-011-yuanqigui:p001",
-          "quote": "文元袁皇后諱齊媯，陳郡陽夏人，左光祿大夫湛之庶女也。母本卑賤，后年至六歲方見舉。後適文帝，初拜宜都王妃，生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍之。上性儉，所得不過五三萬、五三十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得。后聞之，未知信否，乃因潘求三十萬錢與家，以觀上意，宿昔便得。因此恚恨稱疾，不復見上，遂憤恚成疾。元嘉十七年疾篤，上執手流涕，問所欲言。后視上良久，乃引被覆面，崩于顯陽殿。上甚悼痛之，詔前永嘉太守顏延之為哀策，文甚麗。及奏，上自益「撫存悼亡，感今懷昔。」八字以致意焉。有司奏諡宣皇后，詔諡曰元。初，后生劭，自詳視之，使馳白帝：「此兒形貌異常，必破國亡家，不可舉。」便欲殺之。文帝狼狽至後殿戶外，手掇幔禁之乃止。",
           "subject_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0061",
-          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1057,9 +1025,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0022"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0022",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1085,9 +1053,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0028"
+          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0028",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "王夫人之身分據同傳後文追贈及宋書卷41「后之所生母也」。",
@@ -1112,9 +1080,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
-          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0045"
+          "object_person_reference_id": "c-songshu-041-yuanqigui:p001:r0045",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1140,9 +1108,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0057",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",
@@ -1168,9 +1136,9 @@
           "chapter_id": "c-songshu-041-yuanqigui",
           "source_id": "s-songshu-041-yuanqigui-ws2634831",
           "paragraph_id": "c-songshu-041-yuanqigui:p001",
-          "quote": "文帝袁皇后諱齊媯，陳郡陽夏人，左光祿大夫敬公湛之庶女也。母本卑賤，后年五六歲，方見舉。後適太祖，初拜宜都王妃。生子劭、東陽獻公主英娥。上待后恩禮甚篤，袁氏貧薄，后每就上求錢帛以贍與之，上性節儉，所得不過三五萬、三五十匹。後潘淑妃有寵，愛傾後宮，咸言所求無不得，后聞之，欲知信否，乃因潘求三十萬錢與家，以觀上意，信宿便得。因此恚恨甚深，稱疾不復見上。上每入，必他處回避。上數掩伺之，不能得。始興王濬諸庶子問訊，后未嘗視也。后遂憤恚成疾。元嘉十七年，疾篤，上執手流涕問所欲言，后視上良久，乃引被覆面。崩于顯陽殿，時年三十六。上甚相悼痛，詔前永嘉太守顏延之為哀策，文甚麗。其辭曰：",
           "subject_person_mention_id": "c-songshu-041-yuanqigui:p001:m0064",
-          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-yuanqigui:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-yuanqigui.json"
         }
       ],
       "interpretation_note": "依本見證所記生子、受婚者、父母與祖父的關係方向。",

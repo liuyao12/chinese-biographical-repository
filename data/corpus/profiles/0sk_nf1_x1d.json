@@ -21,7 +21,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "建武二年，氐、虜寇漢中。梁州刺史蕭懿遣前氐王楊後起弟子元秀收合義兵，氐眾響應，斷虜運道。虜亦遣偽南梁州刺史仇池公楊靈珍據泥山以相拒格。元秀病死，符幼孫領其眾。高宗詔曰：「仇池公楊元秀，氐王苗胤，乃心忠勇，醜虜凶逼，血誠彌厲，宣播朝威，招誘戎種，萬里齊契，響然",
       "paragraph_ids": [
         "c-nanqishu-059-western-polities-complete:p028"
       ],
@@ -63,7 +62,12 @@
       "book_id": "b-nanqishu-059",
       "chapter_id": "c-nanqishu-059-western-polities-complete",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/059-western-polities-complete.json",
+      "quote_span": [
+        0,
+        129
+      ]
     }
   ],
   "table_occurrences": [],
@@ -73,26 +77,7 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-059",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
-      "source": {
-        "title": "南齊書卷五十九·柔然、河南與氐羌",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748911",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748911",
-        "revision_id": 1748911,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十九·柔然、河南與氐羌",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi059-roll/nanqishu059-ws1748911.wikitext",
-        "raw_file_sha256": "ea18ba18e4cf4532645bb578a6b31fefd8209ff4084f464fa056086d0ef4bbeb",
-        "collation_witnesses": [
-          "source-evidence/nanqi059-roll/western-polities-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
     }
   ],
   "relations": [],
@@ -156,8 +141,8 @@
           "chapter_id": "c-nanqishu-059-western-polities-complete",
           "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
           "paragraph_id": "c-nanqishu-059-western-polities-complete:p028",
-          "quote": "建武二年，氐、虜寇漢中。梁州刺史蕭懿遣前氐王楊後起弟子元秀收合義兵，氐眾響應，斷虜運道。虜亦遣偽南梁州刺史仇池公楊靈珍據泥山以相拒格。元秀病死，符幼孫領其眾。高宗詔曰：「仇池公楊元秀，氐王苗胤，乃心忠勇，醜虜凶逼，血誠彌厲，宣播朝威，招誘戎種，萬里齊契，響然歸從。誠効顯著，寔有可嘉。不幸殞喪，悽愴于懷。夫死事加恩，陽秋明義。宜追覃榮典，以弘勸奬。贈仇池公。持歸國。」",
-          "person_mention_id": "c-nanqishu-059-western-polities-complete:p028:m0027"
+          "person_mention_id": "c-nanqishu-059-western-polities-complete:p028:m0027",
+          "quote_passage_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
         }
       ],
       "status": "source_attested",

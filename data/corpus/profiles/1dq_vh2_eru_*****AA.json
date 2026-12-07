@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
       "paragraph_ids": [
         "c-liangshu-007-zhangshangrou:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-007",
       "chapter_id": "c-liangshu-007-zhangshangrou",
       "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/007-zhangshangrou.json",
+      "quote_span": [
+        0,
+        70
+      ]
     },
     {
       "number": 12,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生",
       "paragraph_ids": [
         "c-nanshi-012-zhang-shangrou-yixing:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json",
+      "quote_span": [
+        0,
+        109
+      ]
     },
     {
       "number": 12,
@@ -90,7 +98,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生",
       "paragraph_ids": [
         "c-nanshi-012-zhangshangrou:p001"
       ],
@@ -114,7 +121,12 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-zhangshangrou",
       "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/012-zhangshangrou.json",
+      "quote_span": [
+        0,
+        109
+      ]
     }
   ],
   "table_occurrences": [],
@@ -124,90 +136,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-007",
       "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
-      "source": {
-        "title": "梁書卷7·太祖張皇后與張穆之、張輿、張弘籍",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "revision_id": 1566494,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "本傳兩段及父家、弟及其嗣子之末段。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu007-ws1566494.wikitext",
-        "raw_file_sha256": "21670cf990a423b37ee0c2c543213171ea42439e787c2dd671af5f6868b47e3d",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "太祖張皇后與張穆之、張輿、張弘籍"
-      }
+      "chapter_ref": "data/corpus/liangshu/007-zhangshangrou.json"
     },
     {
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
-      "source": {
-        "title": "南史卷12·張皇后及其父穆之（令嫕家屬原句）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "revision_id": 2060595,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "第16行傳首至令嫕。第20行取父穆之與張華的世代。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang021-wangfen-family/ws2060595.wikitext",
-        "raw_file_sha256": "824ea646232a633c4834f212ae72df29a2a790d8c17e6792764b1d4338baf929",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "固定原-{后}-僅移除防轉換定界符；母名、諸王及公主本字照原錄。"
-        },
-        "section_locator": "梁文獻張皇后"
-      }
+      "chapter_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "chapter_id": "c-nanshi-012-zhangshangrou",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
-      "source": {
-        "title": "南史卷12·梁文獻張皇后與張穆之、張弘籍",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "revision_id": 2060595,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "本傳兩段及父家、弟及其嗣子之末段。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang021-wangfen-family/ws2060595.wikitext",
-        "raw_file_sha256": "824ea646232a633c4834f212ae72df29a2a790d8c17e6792764b1d4338baf929",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "梁文獻張皇后與張穆之、張弘籍",
-        "related_source_units": [
-          {
-            "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
-            "relationship": "同修訂先前已發的首段與穆之首句節本。"
-          }
-        ]
-      }
+      "chapter_ref": "data/corpus/nanshi/012-zhangshangrou.json"
     }
   ],
   "relations": [
@@ -228,7 +171,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020",
           "relationship_anchor": {
@@ -236,7 +178,8 @@
             "surface": "祖次惠",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -261,7 +204,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0031",
           "relationship_anchor": {
@@ -269,7 +211,8 @@
             "surface": "后母蕭氏",
             "start": 29,
             "end": 33
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -294,7 +237,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p001:r0048",
           "relationship_anchor": {
@@ -302,7 +244,8 @@
             "surface": "嬪於文帝",
             "start": 46,
             "end": 50
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -327,7 +270,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0057",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -335,7 +277,8 @@
             "surface": "生長沙宣武王懿",
             "start": 51,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -360,7 +303,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0063",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -368,7 +310,8 @@
             "surface": "生長沙宣武王懿",
             "start": 51,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -393,7 +336,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_reference_id": "c-liangshu-007-zhangshangrou:p001:r0067",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -401,7 +343,8 @@
             "surface": "次生高祖",
             "start": 65,
             "end": 69
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -426,7 +369,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-          "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p002:m0099",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002",
           "relationship_anchor": {
@@ -434,7 +376,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 93,
             "end": 100
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -459,7 +402,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-          "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p002:m0107",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002",
           "relationship_anchor": {
@@ -467,7 +409,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 93,
             "end": 100
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -493,9 +436,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0018"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -520,9 +463,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
-          "object_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0037"
+          "object_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0037",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -547,9 +490,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0046",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -574,9 +517,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0052",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -601,9 +544,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0056",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -628,9 +571,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0135",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -655,9 +598,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0143",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -683,7 +626,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0018",
           "relationship_anchor": {
@@ -691,7 +633,8 @@
             "surface": "父穆之",
             "start": 17,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -716,7 +659,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0023",
           "relationship_anchor": {
@@ -724,7 +666,8 @@
             "surface": "娶文帝從姑而生后",
             "start": 20,
             "end": 28
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -749,7 +692,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0037",
           "relationship_anchor": {
@@ -757,7 +699,8 @@
             "surface": "嬪於文帝",
             "start": 35,
             "end": 39
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -782,7 +725,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0046",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -790,7 +732,8 @@
             "surface": "生長沙宣武王懿",
             "start": 40,
             "end": 47
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -815,7 +758,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0052",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -823,7 +765,8 @@
             "surface": "生長沙宣武王懿",
             "start": 40,
             "end": 47
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -848,7 +791,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0056",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -856,7 +798,8 @@
             "surface": "次生武帝",
             "start": 54,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -881,7 +824,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0135",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -889,7 +831,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 129,
             "end": 136
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -914,7 +857,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0143",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -922,7 +864,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 129,
             "end": 136
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -953,13 +896,13 @@
       "additional_names": [],
       "chapter_id": "c-liangshu-007-zhangshangrou",
       "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-      "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "張",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-007",
-      "source_id": "s-liangshu-007-zhangshangrou-ws1566494"
+      "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
+      "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
     },
     {
       "id": "nc-liang021-wangfen-family-尚柔",
@@ -969,12 +912,12 @@
       "additional_names": [],
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "id": "nc-liang007-zhangshangrou-尚柔",
@@ -983,13 +926,13 @@
       "additional_names": [],
       "chapter_id": "c-nanshi-012-zhangshangrou",
       "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "張",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
-      "source_id": "s-nanshi-012-zhangshangrou-ws2060595"
+      "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
     }
   ],
   "person_references": [
@@ -1001,12 +944,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-      "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
       "note": "依傳題及本段親稱。",
       "chapter_id": "c-liangshu-007-zhangshangrou",
       "book_id": "b-liangshu-007",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-007-zhangshangrou-ws1566494"
+      "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
+      "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
     },
     {
       "id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0000",
@@ -1016,12 +959,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "note": "傳首張后婚生序列辨識。",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0027",
@@ -1031,12 +974,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "note": "傳首張后婚生序列辨識。",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0029",
@@ -1046,12 +989,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "note": "傳首張后婚生序列辨識。",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0085",
@@ -1061,12 +1004,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "note": "傳首張后婚生序列辨識。",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     },
     {
       "id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0117",
@@ -1076,12 +1019,12 @@
       "person_id": "1dq_vh2_eru_*****AA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-      "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
       "note": "傳首張后婚生序列辨識。",
       "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595"
+      "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
     }
   ],
   "person_ids": [
@@ -1105,7 +1048,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020",
           "relationship_anchor": {
@@ -1113,7 +1055,8 @@
             "surface": "祖次惠",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1138,7 +1081,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0031",
           "relationship_anchor": {
@@ -1146,7 +1088,8 @@
             "surface": "后母蕭氏",
             "start": 29,
             "end": 33
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1171,7 +1114,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p001:r0048",
           "relationship_anchor": {
@@ -1179,7 +1121,8 @@
             "surface": "嬪於文帝",
             "start": 46,
             "end": 50
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1204,7 +1147,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0057",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -1212,7 +1154,8 @@
             "surface": "生長沙宣武王懿",
             "start": 51,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1237,7 +1180,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0063",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -1245,7 +1187,8 @@
             "surface": "生長沙宣武王懿",
             "start": 51,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1270,7 +1213,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_reference_id": "c-liangshu-007-zhangshangrou:p001:r0067",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "relationship_anchor": {
@@ -1278,7 +1220,8 @@
             "surface": "次生高祖",
             "start": 65,
             "end": 69
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1303,7 +1246,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-          "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p002:m0099",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002",
           "relationship_anchor": {
@@ -1311,7 +1253,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 93,
             "end": 100
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1336,7 +1279,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-          "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p002:m0107",
           "object_person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002",
           "relationship_anchor": {
@@ -1344,7 +1286,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 93,
             "end": 100
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1370,9 +1313,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0018"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1397,9 +1340,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
-          "object_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0037"
+          "object_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0037",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1424,9 +1367,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0046",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1451,9 +1394,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0052",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1478,9 +1421,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_reference_id": "c-nanshi-012-zhang-shangrou-yixing:p001:r0056",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1505,9 +1448,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0135",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1532,9 +1475,9 @@
           "source_id": "s-nanshi-012-zhang-shangrou-yixing-ws2060595",
           "chapter_id": "c-nanshi-012-zhang-shangrou-yixing",
           "paragraph_id": "c-nanshi-012-zhang-shangrou-yixing:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。",
           "subject_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0143",
-          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007"
+          "object_person_mention_id": "c-nanshi-012-zhang-shangrou-yixing:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhang-shangrou-yixing.json"
         }
       ],
       "status": "source_attested",
@@ -1560,7 +1503,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0018",
           "relationship_anchor": {
@@ -1568,7 +1510,8 @@
             "surface": "父穆之",
             "start": 17,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1593,7 +1536,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0023",
           "relationship_anchor": {
@@ -1601,7 +1543,8 @@
             "surface": "娶文帝從姑而生后",
             "start": 20,
             "end": 28
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1626,7 +1569,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "object_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0037",
           "relationship_anchor": {
@@ -1634,7 +1576,8 @@
             "surface": "嬪於文帝",
             "start": 35,
             "end": 39
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1659,7 +1602,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0046",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -1667,7 +1609,8 @@
             "surface": "生長沙宣武王懿",
             "start": 40,
             "end": 47
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1692,7 +1635,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0052",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -1700,7 +1642,8 @@
             "surface": "生長沙宣武王懿",
             "start": 40,
             "end": 47
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1725,7 +1668,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_reference_id": "c-nanshi-012-zhangshangrou:p001:r0056",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -1733,7 +1675,8 @@
             "surface": "次生武帝",
             "start": 54,
             "end": 58
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1758,7 +1701,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0135",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -1766,7 +1708,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 129,
             "end": 136
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1791,7 +1734,6 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
           "subject_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0143",
           "object_person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
           "relationship_anchor": {
@@ -1799,7 +1741,8 @@
             "surface": "次生衡陽宣王暢",
             "start": 129,
             "end": 136
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1830,8 +1773,8 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p002",
-          "quote": "初，后嘗於室內，忽見庭前昌蒲生花，光彩照灼，非世中所有。后驚視，謂侍者曰：「汝見不？」對曰：「不見。」后曰：「嘗聞見者當富貴。」因遽取吞之。是月產高祖。將產之夜，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。宋泰始七年，殂于秣陵縣同夏里舍，葬武進縣東城里山。天監元年五月甲辰，追上尊號爲皇后。諡曰獻。",
-          "person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002"
+          "person_reference_id": "c-liangshu-007-zhangshangrou:p002:r0002",
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -1859,8 +1802,8 @@
           "source_id": "s-nanshi-012-zhangshangrou-ws2060595",
           "chapter_id": "c-nanshi-012-zhangshangrou",
           "paragraph_id": "c-nanshi-012-zhangshangrou:p001",
-          "quote": "梁文獻張皇后諱尚柔，范陽方城人也。父穆之娶文帝從姑而生后。后以宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生武帝。方孕，忽見庭前昌蒲花，光采非常，驚報，侍者皆云不見。后曰：「常聞見昌蒲花者當富貴。」因取吞之，是月生武帝。將產之夕，后見庭內若有衣冠陪列焉。次生衡陽宣王暢、義興昭長公主令嫕。后宋泰始七年殂於秣陵縣同夏里舍，葬晉陵武進縣東城里山。",
-          "person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007"
+          "person_mention_id": "c-nanshi-012-zhangshangrou:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangshangrou.json"
         }
       ],
       "status": "source_attested",

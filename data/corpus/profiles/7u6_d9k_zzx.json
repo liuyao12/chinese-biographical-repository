@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "先是宋世亡命王元初聚黨六合山僣號，自云垂手過膝。州部討不能擒，積十餘年。安民遣軍偵候，生禽元初，斬建康市。",
       "paragraph_ids": [
         "c-nanqishu-027-wangyuanchu-anmin:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-nanqishu-027",
       "chapter_id": "c-nanqishu-027-wangyuanchu-anmin",
       "source_id": "s-nanqishu-027-wangyuanchu-anmin-ws1508012",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/027-wangyuanchu-anmin.json",
+      "quote_span": [
+        0,
+        53
+      ]
     },
     {
       "number": 46,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "先是宋時亡命王元初聚黨六合山，僭大號。自雲垂手過膝。州郡討不能禽，積十餘年。安人生禽之，斬建康市。",
       "paragraph_ids": [
         "c-nanshi-046-wangyuanchu-anmin:p001"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-nanshi-046",
       "chapter_id": "c-nanshi-046-wangyuanchu-anmin",
       "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/046-wangyuanchu-anmin.json",
+      "quote_span": [
+        0,
+        49
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,46 +107,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-027",
       "source_id": "s-nanqishu-027-wangyuanchu-anmin-ws1508012",
-      "source": {
-        "title": "王元初附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "revision_id": 1508012,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王元初附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
-        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd"
-      }
+      "chapter_ref": "data/corpus/nanqishu/027-wangyuanchu-anmin.json"
     },
     {
       "chapter_id": "c-nanshi-046-wangyuanchu-anmin",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-046",
       "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881",
-      "source": {
-        "title": "王元初附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748881",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748881",
-        "revision_id": 1748881,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王元初附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanshi/nanshi046-ws1748881.wikitext",
-        "raw_file_sha256": "91fd37788316bd586949064c49a72b07eb587f52328cb440e8ac7357e94cb48f"
-      }
+      "chapter_ref": "data/corpus/nanshi/046-wangyuanchu-anmin.json"
     }
   ],
   "relations": [],
@@ -398,12 +374,12 @@
       "surface": "自",
       "person_id": "7u6_d9k_zzx",
       "referent_role": "third_person",
-      "quote": "先是宋世亡命王元初聚黨六合山僣號，自云垂手過膝。州部討不能擒，積十餘年。安民遣軍偵候，生禽元初，斬建康市。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangyuanchu-anmin",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangyuanchu-anmin-ws1508012"
+      "source_id": "s-nanqishu-027-wangyuanchu-anmin-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangyuanchu-anmin.json"
     },
     {
       "id": "c-nanshi-046-wangyuanchu-anmin:p001:r0019",
@@ -413,12 +389,12 @@
       "surface": "自",
       "person_id": "7u6_d9k_zzx",
       "referent_role": "third_person",
-      "quote": "先是宋時亡命王元初聚黨六合山，僭大號。自雲垂手過膝。州郡討不能禽，積十餘年。安人生禽之，斬建康市。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-046-wangyuanchu-anmin",
       "book_id": "b-nanshi-046",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881"
+      "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881",
+      "quote_passage_ref": "data/corpus/nanshi/046-wangyuanchu-anmin.json"
     },
     {
       "id": "c-nanshi-046-wangyuanchu-anmin:p001:r0042",
@@ -428,12 +404,12 @@
       "surface": "之",
       "person_id": "7u6_d9k_zzx",
       "referent_role": "third_person",
-      "quote": "先是宋時亡命王元初聚黨六合山，僭大號。自雲垂手過膝。州郡討不能禽，積十餘年。安人生禽之，斬建康市。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-046-wangyuanchu-anmin",
       "book_id": "b-nanshi-046",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881"
+      "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881",
+      "quote_passage_ref": "data/corpus/nanshi/046-wangyuanchu-anmin.json"
     }
   ],
   "person_ids": [
@@ -461,8 +437,8 @@
           "chapter_id": "c-nanqishu-027-wangyuanchu-anmin",
           "source_id": "s-nanqishu-027-wangyuanchu-anmin-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangyuanchu-anmin:p001",
-          "quote": "先是宋世亡命王元初聚黨六合山僣號，自云垂手過膝。州部討不能擒，積十餘年。安民遣軍偵候，生禽元初，斬建康市。",
-          "person_mention_id": "c-nanqishu-027-wangyuanchu-anmin:p001:m0006"
+          "person_mention_id": "c-nanqishu-027-wangyuanchu-anmin:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangyuanchu-anmin.json"
         }
       ],
       "status": "source_attested",
@@ -490,8 +466,8 @@
           "chapter_id": "c-nanshi-046-wangyuanchu-anmin",
           "source_id": "s-nanshi-046-wangyuanchu-anmin-ws1748881",
           "paragraph_id": "c-nanshi-046-wangyuanchu-anmin:p001",
-          "quote": "先是宋時亡命王元初聚黨六合山，僭大號。自雲垂手過膝。州郡討不能禽，積十餘年。安人生禽之，斬建康市。",
-          "person_mention_id": "c-nanshi-046-wangyuanchu-anmin:p001:m0006"
+          "person_mention_id": "c-nanshi-046-wangyuanchu-anmin:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/046-wangyuanchu-anmin.json"
         }
       ],
       "status": "source_attested",

@@ -16,54 +16,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-023",
       "source_id": "s-nanqishu-023-wangjian-ws1545488",
-      "source": {
-        "title": "南齊書/卷23·王儉傳及王遜附敘",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南齊書/卷23",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南齊書/卷23&oldid=1545488",
-        "edition": "維基文庫固定數位見證",
-        "revision_id": 1545488,
-        "accessed_on": "2026-11-20",
-        "text_scope": "complete_biography_unit",
-        "extent": "王儉傳及王遜附敘",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "raw_path": "source-evidence/nanshi022-wang/nanqi023-ws1545488.wikitext",
-        "raw_file_sha256": "aca7d279e2bec7461700ae2bfe9504272af2da8a5a13a4567635eeb30e4ec8cd",
-        "rights": "古籍本文及可追溯數位修訂",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留數位底本的字及行內排版空白。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/023-wangjian.json"
     },
     {
       "chapter_id": "c-nanshi-022-wangjian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-022",
       "source_id": "s-nanshi-022-wangjian-ws1477957",
-      "source": {
-        "title": "南史/卷22·王儉及王遜傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷22",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷22&oldid=1477957",
-        "edition": "固定數位見證",
-        "revision_id": 1477957,
-        "accessed_on": "2026-11-21",
-        "text_scope": "partial_chapter",
-        "extent": "本傳或單段附敘全文",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi022-ws1477957.wikitext",
-        "raw_file_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "rights": "原典本文及可追溯校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留傳本文字及今本補字方括；排版界符和另存的校記依原字位投影。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json"
     }
   ],
   "relations": [],
@@ -77,7 +37,6 @@
       "id": "c-nanqishu-023-wangjian:p006:r0401",
       "paragraph_id": "c-nanqishu-023-wangjian:p006",
       "person_id": "cm0_g6v_wuo",
-      "quote": "　　上壞宋明帝紫極殿，以材柱起宣陽門。儉與褚淵及叔父僧虔連名上表諫曰：「臣聞德者身之基，儉者德之輿。春臺將立，晉卿秉議，北宮肇構，漢臣盡規。彼二君者，或列國常侯，或守文中主，尚使諫諍在義卽悅，況陛下聖哲應期，臣等職司隆重，敢藉前誥，竊乃有心。陛下登庸宰物，節省之教旣昭，龍袞琁極，簡約之訓彌遠。乾華外構，采椽不斲，紫極故材，爲宣陽門，臣等未譬也。夫移心疾於股肱，非良醫之美；畏影迹而馳騖，豈靜處之方？且又三農在日，千畛咸事，輟望歲之勤，興土木之役，非所以宣昭大猷，光示遐邇。若以門居宮南，重陽所屬，年月稍久，漸就淪胥，自可隨宜脩理而合度，改作之煩，於是乎息。所啓謬合，請付外施行。」上手詔酬納。宋世外六門設竹籬，是年初，有發白虎樽者，言「白門三重門，竹籬穿不完」。上感其言，改立都墻。儉又諫，上答曰：「吾欲令後世無以加也。」朝廷初基，制度草創，儉識舊事，問無不答。上歎曰：「《詩》云：『維嶽降神，生甫及申。』今亦天爲我生儉也。」",
       "note": "見《詩·大雅·崧高》「亹亹申伯」。",
       "referent_role": "third_person",
       "start": 401,
@@ -86,7 +45,8 @@
       "chapter_id": "c-nanqishu-023-wangjian",
       "book_id": "b-nanqishu-023",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-023-wangjian-ws1545488"
+      "source_id": "s-nanqishu-023-wangjian-ws1545488",
+      "quote_passage_ref": "data/corpus/nanqishu/023-wangjian.json"
     },
     {
       "id": "c-nanshi-022-wangjian:p008:r0155",
@@ -95,13 +55,13 @@
       "start": 155,
       "end": 156,
       "surface": "申",
-      "quote": "初，宋明帝紫極殿珠簾綺柱，飾以金玉，江左所未有，高帝欲以其材起宣陽門，儉與褚彥回及叔父僧虔連名表諫，上手詔酬納。宋世，宮門外六門城設竹籬，是年初，有發白虎樽言：「白門三重門，竹籬穿不完」。上感其言，改立都牆。儉又諫，上答曰：「吾欲後世無以加也。」朝廷初基，制度草創，儉問無不決。上每曰：「詩雲'惟嶽降神，生甫及申'，今天為我生儉也。」其年固請解選，見許。",
       "referent_role": "third_person",
       "note": "依該段前後稱謂。",
       "chapter_id": "c-nanshi-022-wangjian",
       "book_id": "b-nanshi-022",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-022-wangjian-ws1477957"
+      "source_id": "s-nanshi-022-wangjian-ws1477957",
+      "quote_passage_ref": "data/corpus/nanshi/022-wangjian.json"
     }
   ],
   "person_ids": [

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，子已回輿。中飯相顧，悵然動色。邦壤旣殊，離會莫測。存異山陽之居，沒非要離之側。似膠投漆中，離婁豈能識。」",
       "paragraph_ids": [
         "c-liangshu-027-luchui-complete:p004"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-027",
       "chapter_id": "c-liangshu-027-luchui-complete",
       "source_id": "s-liangshu-027-luchui-complete-ws1511478",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/027-luchui-complete.json",
+      "quote_span": [
+        419,
+        472
+      ]
     },
     {
       "number": 83,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "吠堯，而蹠之客可使刺由；況因萬乘之權，假聖王之資乎？然則荊軻之湛七族，要離之燒妻子，豈足道哉！",
       "paragraph_ids": [
         "c-shiji-083-luzou:p021"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-shiji-083",
       "chapter_id": "c-shiji-083-luzou",
       "source_id": "s-shiji-083-luzou",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/083.json",
+      "quote_span": [
+        122,
+        169
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,72 +97,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-027",
       "source_id": "s-liangshu-027-luchui-complete-ws1511478",
-      "source": {
-        "title": "梁書卷二十七·陸倕與第四子纘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "revision_id": 1511478,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十七·陸倕與第四子纘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu027-ws1511478.wikitext",
-        "raw_file_sha256": "fcb730ce00423c60dc63e01c4a6d43ecd45cf2669df595850e0abb2339acfb5f"
-      }
+      "chapter_ref": "data/corpus/liangshu/027-luchui-complete.json"
     },
     {
       "chapter_id": "c-shiji-083-luzou",
       "work_id": "w-shiji",
       "book_id": "b-shiji-083",
       "source_id": "s-shiji-083-luzou",
-      "source": {
-        "title": "史記／卷083",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷083",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷083&oldid=2089252",
-        "revision_id": 2089252,
-        "accessed_on": "2026-10-09",
-        "extent": "27段正文，自魯仲連者至太史公論贊；排除人物導覽、索隱述贊及現代版權。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [
-            {
-              "paragraph_id": "c-shiji-083-luzou:p002",
-              "witness_form": "［湣王］",
-              "body_reading": "",
-              "note": "數位增刪改讀提示另存，正文保留增改前形式，未核影像，不當已校定。"
-            },
-            {
-              "paragraph_id": "c-shiji-083-luzou:p007",
-              "witness_form": "［待］",
-              "body_reading": "",
-              "note": "數位增刪改讀提示另存，正文保留增改前形式，未核影像，不當已校定。"
-            },
-            {
-              "paragraph_id": "c-shiji-083-luzou:p009",
-              "witness_form": "（使）",
-              "body_reading": "使",
-              "note": "數位增刪改讀提示另存，正文保留增改前形式，未核影像，不當已校定。"
-            },
-            {
-              "paragraph_id": "c-shiji-083-luzou:p025",
-              "witness_form": "（巖）［藪］",
-              "body_reading": "巖",
-              "note": "數位增刪改讀提示另存，正文保留增改前形式，未核影像，不當已校定。"
-            }
-          ],
-          "extraction_note": "固定HTML與取得時版本一致，只去外緣空白；上書dd按原序；4項數位增刪改讀另存，正文保留前形，末段巖巖重複不擅校。",
-          "note": "全27段與HTML篇界已核讀；未核底本影像或現代研究，人物待逐段標註。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/083.json"
     }
   ],
   "relations": [],

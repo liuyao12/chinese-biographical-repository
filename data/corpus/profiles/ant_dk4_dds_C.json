@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "稷雖居朝右，每慚口實，乃名其子伊字懷尹，",
       "paragraph_ids": [
         "c-nanshi-031-zhangyi-brother:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-nanshi-031",
       "chapter_id": "c-nanshi-031-zhangyi-brother",
       "source_id": "s-nanshi-031-zhangyi-brother-ws8730255",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/031-zhangyi-brother.json",
+      "quote_span": [
+        0,
+        20
+      ]
     },
     {
       "number": 43,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "太清二年，侯景圍京城，嵊遣弟伊率郡兵數千人赴援。三年，宮城陷，御史中丞沈浚違難東歸。嵊往見而謂曰：「賊臣憑陵，社稷危恥，正是人臣效命之秋。今欲收集兵力，保據貴鄉。若天道無靈，忠節不展，雖復及死，誠亦無恨。」浚曰：「鄙郡雖小，仗義拒",
       "paragraph_ids": [
         "c-liangshu-043-zhangsheng:p002"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-zhangsheng",
       "source_id": "s-liangshu-043-zhangsheng-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-zhangsheng.json",
+      "quote_span": [
+        0,
+        115
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,46 +107,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-zhangsheng-ws2087360",
-      "source": {
-        "title": "張嵊",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張嵊",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-zhangsheng.json"
     },
     {
       "chapter_id": "c-nanshi-031-zhangyi-brother",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-031",
       "source_id": "s-nanshi-031-zhangyi-brother-ws8730255",
-      "source": {
-        "title": "張稷子伊字懷尹",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8730255",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=8730255",
-        "revision_id": 8730255,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張稷子伊字懷尹",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang016-complete/external/nanshi031-ws8730255.wikitext",
-        "raw_file_sha256": "5c339f68f25ea6e733b75a666cc4d3ae1ad6bbcae823d4cb203ee9b9b2e01447"
-      }
+      "chapter_ref": "data/corpus/nanshi/031-zhangyi-brother.json"
     }
   ],
   "relations": [
@@ -158,9 +134,9 @@
           "chapter_id": "c-nanshi-031-zhangyi-brother",
           "source_id": "s-nanshi-031-zhangyi-brother-ws8730255",
           "paragraph_id": "c-nanshi-031-zhangyi-brother:p001",
-          "quote": "稷雖居朝右，每慚口實，乃名其子伊字懷尹，",
           "subject_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0015",
-          "object_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0000"
+          "object_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/031-zhangyi-brother.json"
         }
       ],
       "status": "source_attested",
@@ -196,9 +172,9 @@
           "chapter_id": "c-nanshi-031-zhangyi-brother",
           "source_id": "s-nanshi-031-zhangyi-brother-ws8730255",
           "paragraph_id": "c-nanshi-031-zhangyi-brother:p001",
-          "quote": "稷雖居朝右，每慚口實，乃名其子伊字懷尹，",
           "subject_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0015",
-          "object_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0000"
+          "object_person_mention_id": "c-nanshi-031-zhangyi-brother:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/031-zhangyi-brother.json"
         }
       ],
       "status": "source_attested",

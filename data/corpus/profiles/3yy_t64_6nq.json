@@ -47,8 +47,8 @@
           "chapter_id": "c-sanguozhi-064-puyangxing-complete",
           "source_id": "s-sanguozhi-064-puyangxing-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-puyangxing-complete:p001",
-          "quote": "　　濮陽興字子元，陳留人也。父逸，漢末避亂江東，官至長沙太守。興少有士名，孫權時除上虞令，稍遷至尚書左曹，以五官中郎將使蜀，還為會稽太守。時琅邪王休居會稽，興深與相結。及休即位，徵興為太常衛將軍、平軍國事，封外黃侯。",
-          "person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015"
+          "person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-puyangxing-complete.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陸瑁字子璋，丞相遜弟也。少好學篤義。陳國陳融、陳留濮陽逸、沛郡蔣纂、廣陵袁迪等，皆單貧有志。就瑁游處，瑁割少分甘，與同豐約。及同郡徐原，爰居會稽，素不相識，臨死遺書，托以孤弱，瑁為起立墳墓，收導其子，又瑁從父績早亡，二男一女，皆數歲以還，瑁迎攝養，至長乃別",
       "paragraph_ids": [
         "c-sanguozhi-057-lumao:line074"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-lumao",
       "source_id": "s-sanguozhi-057-lumao",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-lumao.json",
+      "quote_span": [
+        0,
+        128
+      ]
     },
     {
       "number": 64,
@@ -105,7 +109,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　濮陽興字子元，陳留人也。父逸，漢末避亂江東，官至長沙太守。興少有士名，孫權時除上虞令，稍遷至尚書左曹，以五官中郎將使蜀，還為會稽太守。時琅邪王休居會稽，興深與相結。及休即位，徵興為太常衛將軍、平軍國事，封外黃侯。",
       "paragraph_ids": [
         "c-sanguozhi-064-puyangxing-complete:p001",
         "c-sanguozhi-064-puyangxing-complete:p002"
@@ -139,7 +142,12 @@
       "book_id": "b-sanguozhi-064",
       "chapter_id": "c-sanguozhi-064-puyangxing-complete",
       "source_id": "s-sanguozhi-064-puyangxing-complete-ws2263487",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/064-puyangxing-complete.json",
+      "quote_span": [
+        0,
+        108
+      ]
     }
   ],
   "table_occurrences": [],
@@ -149,50 +157,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-lumao",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第74至82行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-lumao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-lumao.json"
     },
     {
       "chapter_id": "c-sanguozhi-064-puyangxing-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-puyangxing-complete-ws2263487",
-      "source": {
-        "title": "三國志卷六十四·濮陽興及父逸",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "revision_id": 2263487,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十四·濮陽興及父逸",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/ws2263487.wikitext",
-        "raw_file_sha256": "8371077fbc5c595d04ae4f085a06a84cebc3a7b385aaaa4419d46cff2088229e"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/064-puyangxing-complete.json"
     }
   ],
   "relations": [
@@ -212,9 +184,9 @@
           "chapter_id": "c-sanguozhi-064-puyangxing-complete",
           "source_id": "s-sanguozhi-064-puyangxing-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-puyangxing-complete:p001",
-          "quote": "　　濮陽興字子元，陳留人也。父逸，漢末避亂江東，官至長沙太守。興少有士名，孫權時除上虞令，稍遷至尚書左曹，以五官中郎將使蜀，還為會稽太守。時琅邪王休居會稽，興深與相結。及休即位，徵興為太常衛將軍、平軍國事，封外黃侯。",
           "subject_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0002",
-          "object_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015"
+          "object_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-puyangxing-complete.json"
         }
       ],
       "status": "source_attested",
@@ -250,9 +222,9 @@
           "chapter_id": "c-sanguozhi-064-puyangxing-complete",
           "source_id": "s-sanguozhi-064-puyangxing-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-puyangxing-complete:p001",
-          "quote": "　　濮陽興字子元，陳留人也。父逸，漢末避亂江東，官至長沙太守。興少有士名，孫權時除上虞令，稍遷至尚書左曹，以五官中郎將使蜀，還為會稽太守。時琅邪王休居會稽，興深與相結。及休即位，徵興為太常衛將軍、平軍國事，封外黃侯。",
           "subject_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0002",
-          "object_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015"
+          "object_person_mention_id": "c-sanguozhi-064-puyangxing-complete:p001:m0015",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-puyangxing-complete.json"
         }
       ],
       "status": "source_attested",

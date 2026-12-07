@@ -46,8 +46,8 @@
           "source_id": "s-nanshi-023-wanggu-zijian-ws2478204",
           "chapter_id": "c-nanshi-023-wanggu-zijian",
           "paragraph_id": "c-nanshi-023-wanggu-zijian:p004",
-          "quote": "固清虛寡欲，居喪以孝聞。又信佛法。及丁所生母憂，遂終身蔬食，夜則坐禪，晝誦佛經。嘗聘魏，因宴饗際，請停殺一羊。羊於固前跪拜。又宴昆明池，魏人以南人嗜魚，大設罟網，固以佛法祝之，遂一鱗不獲。子寬，位侍中。",
-          "person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0095"
+          "person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0095",
+          "quote_passage_ref": "data/corpus/nanshi/023-wanggu-zijian.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子寬，官至司徒左長史、侍中。",
       "paragraph_ids": [
         "c-chenshu-021-chen21:p006"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-chenshu-021",
       "chapter_id": "c-chenshu-021-chen21",
       "source_id": "s-chenshu-021-chen21-ws1511909",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/021-chen21.json",
+      "quote_span": [
+        0,
+        14
+      ]
     },
     {
       "number": 23,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "拜。又宴昆明池，魏人以南人嗜魚，大設罟網，固以佛法祝之，遂一鱗不獲。子寬，位侍中。",
       "paragraph_ids": [
         "c-nanshi-023-wanggu-zijian:p004"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wanggu-zijian",
       "source_id": "s-nanshi-023-wanggu-zijian-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wanggu-zijian.json",
+      "quote_span": [
+        60,
+        101
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,79 +146,14 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-021",
       "source_id": "s-chenshu-021-chen21-ws1511909",
-      "source": {
-        "title": "陳書卷21·王固傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=陳書/卷21&oldid=1511909",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=陳書/卷21&oldid=1511909",
-        "revision_id": 1511909,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定數位見證，所據刻本待核，未核武英殿本。",
-        "extent": "王固傳的指定句段，用於親屬、身份、任官及紀年查核。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王固傳"
-      }
+      "chapter_ref": "data/corpus/chenshu/021-chen21.json"
     },
     {
       "chapter_id": "c-nanshi-023-wanggu-zijian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wanggu-zijian-ws2478204",
-      "source": {
-        "title": "南史卷23·王固（字子堅）及子寬",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "王固全傳及傳末子寬官歷。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                182,
-                182
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                184,
-                184
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                186,
-                186
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "181行固字子堅後至187行子寬位侍中"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wanggu-zijian.json"
     }
   ],
   "relations": [
@@ -231,8 +174,8 @@
           "chapter_id": "c-chenshu-021-chen21",
           "source_id": "s-chenshu-021-chen21-ws1511909",
           "paragraph_id": "c-chenshu-021-chen21:p005",
-          "quote": "固清虛寡慾，居喪以孝聞。又崇信佛法，及丁所生母憂，遂終身蔬食，夜則坐禪，晝誦佛經，兼習成實論義，而於玄言非所長。嘗聘於西魏，因宴饗之際，請停殺一羊，羊於固前跪拜。又宴於昆明池，魏人以南人嗜魚，大設罟網，固以佛法呪之，遂一鱗不獲。",
-          "object_person_mention_id": "c-chenshu-021-chen21:p005:m0000"
+          "object_person_mention_id": "c-chenshu-021-chen21:p005:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/021-chen21.json"
         },
         {
           "work_id": "w-chenshu",
@@ -240,8 +183,8 @@
           "chapter_id": "c-chenshu-021-chen21",
           "source_id": "s-chenshu-021-chen21-ws1511909",
           "paragraph_id": "c-chenshu-021-chen21:p006",
-          "quote": "子寬，官至司徒左長史、侍中。",
-          "subject_person_mention_id": "c-chenshu-021-chen21:p006:m0001"
+          "subject_person_mention_id": "c-chenshu-021-chen21:p006:m0001",
+          "quote_passage_ref": "data/corpus/chenshu/021-chen21.json"
         }
       ],
       "interpretation_note": "相鄰段傳主承接，父固。",
@@ -273,9 +216,9 @@
           "source_id": "s-nanshi-023-wanggu-zijian-ws2478204",
           "chapter_id": "c-nanshi-023-wanggu-zijian",
           "paragraph_id": "c-nanshi-023-wanggu-zijian:p004",
-          "quote": "固清虛寡欲，居喪以孝聞。又信佛法。及丁所生母憂，遂終身蔬食，夜則坐禪，晝誦佛經。嘗聘魏，因宴饗際，請停殺一羊。羊於固前跪拜。又宴昆明池，魏人以南人嗜魚，大設罟網，固以佛法祝之，遂一鱗不獲。子寬，位侍中。",
           "subject_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0095",
-          "object_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0057"
+          "object_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0057",
+          "quote_passage_ref": "data/corpus/nanshi/023-wanggu-zijian.json"
         }
       ],
       "status": "source_attested",
@@ -312,8 +255,8 @@
           "chapter_id": "c-chenshu-021-chen21",
           "source_id": "s-chenshu-021-chen21-ws1511909",
           "paragraph_id": "c-chenshu-021-chen21:p005",
-          "quote": "固清虛寡慾，居喪以孝聞。又崇信佛法，及丁所生母憂，遂終身蔬食，夜則坐禪，晝誦佛經，兼習成實論義，而於玄言非所長。嘗聘於西魏，因宴饗之際，請停殺一羊，羊於固前跪拜。又宴於昆明池，魏人以南人嗜魚，大設罟網，固以佛法呪之，遂一鱗不獲。",
-          "object_person_mention_id": "c-chenshu-021-chen21:p005:m0000"
+          "object_person_mention_id": "c-chenshu-021-chen21:p005:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/021-chen21.json"
         },
         {
           "work_id": "w-chenshu",
@@ -321,8 +264,8 @@
           "chapter_id": "c-chenshu-021-chen21",
           "source_id": "s-chenshu-021-chen21-ws1511909",
           "paragraph_id": "c-chenshu-021-chen21:p006",
-          "quote": "子寬，官至司徒左長史、侍中。",
-          "subject_person_mention_id": "c-chenshu-021-chen21:p006:m0001"
+          "subject_person_mention_id": "c-chenshu-021-chen21:p006:m0001",
+          "quote_passage_ref": "data/corpus/chenshu/021-chen21.json"
         }
       ],
       "interpretation_note": "相鄰段傳主承接，父固。",
@@ -354,9 +297,9 @@
           "source_id": "s-nanshi-023-wanggu-zijian-ws2478204",
           "chapter_id": "c-nanshi-023-wanggu-zijian",
           "paragraph_id": "c-nanshi-023-wanggu-zijian:p004",
-          "quote": "固清虛寡欲，居喪以孝聞。又信佛法。及丁所生母憂，遂終身蔬食，夜則坐禪，晝誦佛經。嘗聘魏，因宴饗際，請停殺一羊。羊於固前跪拜。又宴昆明池，魏人以南人嗜魚，大設罟網，固以佛法祝之，遂一鱗不獲。子寬，位侍中。",
           "subject_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0095",
-          "object_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0057"
+          "object_person_mention_id": "c-nanshi-023-wanggu-zijian:p004:m0057",
+          "quote_passage_ref": "data/corpus/nanshi/023-wanggu-zijian.json"
         }
       ],
       "status": "source_attested",

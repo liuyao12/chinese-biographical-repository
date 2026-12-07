@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "先時，靖行見姑臧城南石地，曰：「此後當起宮殿。」至張駿，於其地立南城，起宗廟，建宮殿焉。",
       "paragraph_ids": [
         "c-jinshu-060-suojing:p007"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-060",
       "chapter_id": "c-jinshu-060-suojing",
       "source_id": "s-jinshu-060-suojing-ws2413335",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/060-suojing.json",
+      "quote_span": [
+        0,
+        44
+      ]
     },
     {
       "number": 73,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "率數千人詣翼降。又遣使東至遼東，西到涼州，要給二方，欲同大舉。慕容皝、張駿並報使請期。翼雅有大志，欲以滅胡平蜀為己任，言論慷慨，形於辭色。將兵都尉錢頎陳事合旨，翼拔為五呂將軍，賜谷二百斛。時東土多賦役，百姓乃從海道人廣州，刺史鄧岳大開鼓鑄，諸夷因此知造兵器。翼表陳東境國家所",
       "paragraph_ids": [
         "c-jinshu-073-yuyi:p003"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-073",
       "chapter_id": "c-jinshu-073-yuyi",
       "source_id": "s-jinshu-073-yuyi-ws2296501",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/073-yuyi.json",
+      "quote_span": [
+        121,
+        258
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,52 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-060",
       "source_id": "s-jinshu-060-suojing-ws2413335",
-      "source": {
-        "title": "晉書卷六十·索靖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "revision_id": 2413335,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十·索靖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin060-roll/ws2413335.wikitext",
-        "raw_file_sha256": "672a23c2f4dfdcdbd4f29d98e5bc94bacbf82cba6e5759da81c2a7f6add365ef",
-        "collation_witnesses": [
-          "source-evidence/jin060-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/060-suojing.json"
     },
     {
       "chapter_id": "c-jinshu-073-yuyi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-073",
       "source_id": "s-jinshu-073-yuyi-ws2296501",
-      "source": {
-        "title": "晉書卷七十三·庾翼",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2296501",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2296501",
-        "revision_id": 2296501,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十三·庾翼",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin073-roll/ws2296501.wikitext",
-        "raw_file_sha256": "5d01ef1f3455e9e7ddf6b6e0ddfd3b318f0112dfbcc5d2dabb0ab2ab0a4b1992",
-        "collation_witnesses": [
-          "source-evidence/jin073-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/073-yuyi.json"
     }
   ],
   "relations": [],

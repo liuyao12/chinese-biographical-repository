@@ -39,8 +39,8 @@
           "chapter_id": "c-sanguozhi-053-peixuan",
           "source_id": "s-sanguozhi-053-peixuan",
           "paragraph_id": "c-sanguozhi-053-peixuan:line024",
-          "quote": "　　玄字彥黃，下邳人也，亦有學行，官至太中大夫。問子欽齊桓、晉文、夷、惠四人優劣，欽答所見，與玄相反覆，各有文理。欽與太子登遊處，登稱其翰採。",
-          "person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002"
+          "person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002",
+          "quote_passage_ref": "data/corpus/sanguozhi/053-peixuan.json"
         }
       ],
       "attestations": [
@@ -72,7 +72,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "君子哉！」騭於是條於時事業在荊州界者，諸葛瑾、陸遜、朱然、程普、潘浚，斐玄、夏侯承，衞旌，李肅、周條、石干十一人。甄別行狀，因上疏獎勸曰：",
       "paragraph_ids": [
         "c-sanguozhi-052-buzhi-complete:line092"
       ],
@@ -96,7 +95,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-buzhi-complete",
       "source_id": "s-sanguozhi-052-buzhi-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-buzhi-complete.json",
+      "quote_span": [
+        163,
+        232
+      ]
     },
     {
       "number": 53,
@@ -107,7 +111,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　玄字彥黃，下邳人也，亦有學行，官至太中大夫。問子欽齊桓、晉文、夷、惠四人優劣，欽答所見，與玄相反覆，各有文理。欽與太子登遊處，登稱其翰採。",
       "paragraph_ids": [
         "c-sanguozhi-053-peixuan:line024"
       ],
@@ -149,7 +152,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-peixuan",
       "source_id": "s-sanguozhi-053-peixuan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-peixuan.json",
+      "quote_span": [
+        0,
+        71
+      ]
     },
     {
       "number": 53,
@@ -160,7 +168,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，而穎得免罪。久之，以畯為尚書令，後卒。畯著《孝經傳》《潮水論》，又與裴玄、張承論管仲、季路。皆傳於世。",
       "paragraph_ids": [
         "c-sanguozhi-053-yanjun:line021"
       ],
@@ -184,7 +191,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-yanjun",
       "source_id": "s-sanguozhi-053-yanjun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-yanjun.json",
+      "quote_span": [
+        293,
+        345
+      ]
     }
   ],
   "table_occurrences": [],
@@ -194,82 +206,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-buzhi-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "歩騭題下全段，第84至110行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-buzhi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-buzhi-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-peixuan",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-peixuan",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第24至24行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "original_parent_heading": "嚴畯",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-peixuan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-peixuan.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-yanjun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-yanjun",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第21至21行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-yanjun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-yanjun.json"
     }
   ],
   "relations": [
@@ -288,9 +239,9 @@
           "chapter_id": "c-sanguozhi-053-peixuan",
           "source_id": "s-sanguozhi-053-peixuan",
           "paragraph_id": "c-sanguozhi-053-peixuan:line024",
-          "quote": "　　玄字彥黃，下邳人也，亦有學行，官至太中大夫。問子欽齊桓、晉文、夷、惠四人優劣，欽答所見，與玄相反覆，各有文理。欽與太子登遊處，登稱其翰採。",
           "subject_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0026",
-          "object_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002"
+          "object_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002",
+          "quote_passage_ref": "data/corpus/sanguozhi/053-peixuan.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -347,9 +298,9 @@
           "chapter_id": "c-sanguozhi-053-peixuan",
           "source_id": "s-sanguozhi-053-peixuan",
           "paragraph_id": "c-sanguozhi-053-peixuan:line024",
-          "quote": "　　玄字彥黃，下邳人也，亦有學行，官至太中大夫。問子欽齊桓、晉文、夷、惠四人優劣，欽答所見，與玄相反覆，各有文理。欽與太子登遊處，登稱其翰採。",
           "subject_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0026",
-          "object_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002"
+          "object_person_mention_id": "c-sanguozhi-053-peixuan:line024:m0002",
+          "quote_passage_ref": "data/corpus/sanguozhi/053-peixuan.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

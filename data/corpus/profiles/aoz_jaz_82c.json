@@ -36,8 +36,8 @@
           "chapter_id": "c-sanguozhi-050-he",
           "source_id": "s-sanguozhi-050-he",
           "paragraph_id": "c-sanguozhi-050-he:line058-pei02-01",
-          "quote": "《江表傳》曰：皓以張布女為美人，有寵，皓問曰：「汝父所在？」答曰：「賊以殺之。」皓大怒，棒殺之。後思其顏色，使巧工刻木作美人形象，恆置座側。問左右：「布復有女否？」答曰：「布大女適故衛尉馮朝子純。」即奪純妻入宮，大有寵，拜為左夫人，晝夜與夫人房宴，不聽朝政，使尚方以金作華燧、步搖、假髻以千數。令宮人著以相撲，朝成夕敗，輒出更作，工匠因緣偷盜，府藏為空。會夫人死，皓哀愍思念，葬於苑中，大作塚，使工匠刻柏作木人，內塚中以為兵衛，以金銀珍玩之物送葬，不可稱計。已葬之後，皓治喪於內，半年不出。國人見葬太奢麗，皆謂皓已死，所葬者是也。皓舅子何都顏狀似皓，云都代立。臨海太守奚熙信訛言，舉兵欲還誅都，都叔父植時為備海督，擊殺熙，夷三族，訛言乃息，而人心猶疑。",
-          "person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093"
+          "person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093",
+          "quote_passage_ref": "data/corpus/sanguozhi/050-he.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "張怡、林恂等謀殺峻，發覺，儀自殺，恂等伏辜。陽羨離里山大石自立。使衞尉馮朝城廣陵，拜將軍吳穰爲廣陵太守，留略爲東海太守。是歲大旱。十二月，作太廟。以馮朝爲監軍使者，督徐州諸軍事，民饑，軍士怨畔。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-liang:p009"
       ],
@@ -102,7 +101,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-liang",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json",
+      "quote_span": [
+        180,
+        277
+      ]
     },
     {
       "number": 50,
@@ -113,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "木作美人形象，恆置座側。問左右：「布復有女否？」答曰：「布大女適故衛尉馮朝子純。」即奪純妻入宮，大有寵，拜為左夫人，晝夜與夫人房宴，不聽朝政，使尚方以金作華燧、步搖、假髻以千數。令宮人著以相撲，朝成夕敗，輒出更作，工匠因緣偷盜，府藏為空。會夫人死，皓哀愍思念，葬於苑中，大作",
       "paragraph_ids": [
         "c-sanguozhi-050-he:line058-pei02-01"
       ],
@@ -137,7 +140,12 @@
       "book_id": "b-sanguozhi-050",
       "chapter_id": "c-sanguozhi-050-he",
       "source_id": "s-sanguozhi-050-he",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/050-he.json",
+      "quote_span": [
+        58,
+        195
+      ]
     }
   ],
   "table_occurrences": [],
@@ -147,54 +155,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json"
     },
     {
       "chapter_id": "c-sanguozhi-050-he",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-050",
       "source_id": "s-sanguozhi-050-he",
-      "source": {
-        "title": "三國志卷五十·吳書五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085144",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085144",
-        "revision_id": 2085144,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第58至58行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi050-consorts/sanguozhi050-ws2085144.wikitext",
-        "raw_file_sha256": "e659e249b19bdabcb106007f54dab1a9fa5bd666d3e57e21f0a6eaa37ba9b1a6",
-        "wikitext_sha256": "e659e249b19bdabcb106007f54dab1a9fa5bd666d3e57e21f0a6eaa37ba9b1a6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi050-he/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/050-he.json"
     }
   ],
   "relations": [
@@ -213,9 +181,9 @@
           "chapter_id": "c-sanguozhi-050-he",
           "source_id": "s-sanguozhi-050-he",
           "paragraph_id": "c-sanguozhi-050-he:line058-pei02-01",
-          "quote": "《江表傳》曰：皓以張布女為美人，有寵，皓問曰：「汝父所在？」答曰：「賊以殺之。」皓大怒，棒殺之。後思其顏色，使巧工刻木作美人形象，恆置座側。問左右：「布復有女否？」答曰：「布大女適故衛尉馮朝子純。」即奪純妻入宮，大有寵，拜為左夫人，晝夜與夫人房宴，不聽朝政，使尚方以金作華燧、步搖、假髻以千數。令宮人著以相撲，朝成夕敗，輒出更作，工匠因緣偷盜，府藏為空。會夫人死，皓哀愍思念，葬於苑中，大作塚，使工匠刻柏作木人，內塚中以為兵衛，以金銀珍玩之物送葬，不可稱計。已葬之後，皓治喪於內，半年不出。國人見葬太奢麗，皆謂皓已死，所葬者是也。皓舅子何都顏狀似皓，云都代立。臨海太守奚熙信訛言，舉兵欲還誅都，都叔父植時為備海督，擊殺熙，夷三族，訛言乃息，而人心猶疑。",
           "subject_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0096",
-          "object_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093"
+          "object_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093",
+          "quote_passage_ref": "data/corpus/sanguozhi/050-he.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -250,9 +218,9 @@
           "chapter_id": "c-sanguozhi-050-he",
           "source_id": "s-sanguozhi-050-he",
           "paragraph_id": "c-sanguozhi-050-he:line058-pei02-01",
-          "quote": "《江表傳》曰：皓以張布女為美人，有寵，皓問曰：「汝父所在？」答曰：「賊以殺之。」皓大怒，棒殺之。後思其顏色，使巧工刻木作美人形象，恆置座側。問左右：「布復有女否？」答曰：「布大女適故衛尉馮朝子純。」即奪純妻入宮，大有寵，拜為左夫人，晝夜與夫人房宴，不聽朝政，使尚方以金作華燧、步搖、假髻以千數。令宮人著以相撲，朝成夕敗，輒出更作，工匠因緣偷盜，府藏為空。會夫人死，皓哀愍思念，葬於苑中，大作塚，使工匠刻柏作木人，內塚中以為兵衛，以金銀珍玩之物送葬，不可稱計。已葬之後，皓治喪於內，半年不出。國人見葬太奢麗，皆謂皓已死，所葬者是也。皓舅子何都顏狀似皓，云都代立。臨海太守奚熙信訛言，舉兵欲還誅都，都叔父植時為備海督，擊殺熙，夷三族，訛言乃息，而人心猶疑。",
           "subject_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0096",
-          "object_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093"
+          "object_person_mention_id": "c-sanguozhi-050-he:line058-pei02-01:m0093",
+          "quote_passage_ref": "data/corpus/sanguozhi/050-he.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

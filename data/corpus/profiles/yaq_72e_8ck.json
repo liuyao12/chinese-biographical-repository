@@ -20,7 +20,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "餘一老翁，何足復憚乎？』乃捨之，餘咸族誅。策自討虎，虎高壘堅守，使其弟輿請和。許之。輿請獨與策會面約。旣會，策引白刃斫席，輿體動，策笑曰：『聞卿能坐躍，勦捷不常，聊戲卿耳！』輿曰：『我見刃乃然。』策知其無能也，乃以手戟投之，立死。輿有勇力，虎衆以其死也，甚懼。進攻破之。虎",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-ce:p011"
       ],
@@ -80,7 +79,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-ce",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json",
+      "quote_span": [
+        76,
+        212
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,26 +94,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫策及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫策及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json"
     }
   ],
   "relations": [
@@ -128,9 +113,9 @@
           "chapter_id": "c-sanguozhi-046-sun-ce",
           "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-ce:p011",
-          "quote": "呉録曰：「時有烏程鄒他、錢銅及前合浦太守嘉興王晟等，各聚衆萬餘或數千。引兵撲討，皆攻破之。策母呉氏曰：『晟與汝父有昇堂見妻之分，今其諸子兄弟皆已梟夷，獨餘一老翁，何足復憚乎？』乃捨之，餘咸族誅。策自討虎，虎高壘堅守，使其弟輿請和。許之。輿請獨與策會面約。旣會，策引白刃斫席，輿體動，策笑曰：『聞卿能坐躍，勦捷不常，聊戲卿耳！』輿曰：『我見刃乃然。』策知其無能也，乃以手戟投之，立死。輿有勇力，虎衆以其死也，甚懼。進攻破之。虎奔餘杭，投許昭於虜中。程普請擊昭，策曰：『許昭有義於舊君，有誠於故友，此丈夫之志也。』乃捨之。」臣松之案：許昭有義於舊君，謂濟盛憲也，事見後注。有誠於故友，則受嚴白虎也。",
           "subject_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0111",
-          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0100"
+          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0100",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-ce.json"
         }
       ],
       "status": "source_attested",
@@ -165,9 +150,9 @@
           "chapter_id": "c-sanguozhi-046-sun-ce",
           "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-ce:p011",
-          "quote": "呉録曰：「時有烏程鄒他、錢銅及前合浦太守嘉興王晟等，各聚衆萬餘或數千。引兵撲討，皆攻破之。策母呉氏曰：『晟與汝父有昇堂見妻之分，今其諸子兄弟皆已梟夷，獨餘一老翁，何足復憚乎？』乃捨之，餘咸族誅。策自討虎，虎高壘堅守，使其弟輿請和。許之。輿請獨與策會面約。旣會，策引白刃斫席，輿體動，策笑曰：『聞卿能坐躍，勦捷不常，聊戲卿耳！』輿曰：『我見刃乃然。』策知其無能也，乃以手戟投之，立死。輿有勇力，虎衆以其死也，甚懼。進攻破之。虎奔餘杭，投許昭於虜中。程普請擊昭，策曰：『許昭有義於舊君，有誠於故友，此丈夫之志也。』乃捨之。」臣松之案：許昭有義於舊君，謂濟盛憲也，事見後注。有誠於故友，則受嚴白虎也。",
           "subject_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0111",
-          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0100"
+          "object_person_mention_id": "c-sanguozhi-046-sun-ce:p011:m0100",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-ce.json"
         }
       ],
       "status": "source_attested",

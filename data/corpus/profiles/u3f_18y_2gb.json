@@ -23,7 +23,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王脩字叔治，北海營陵人也。",
       "paragraph_ids": [
         "c-sanguozhi-011-jin098-dun:opening"
       ],
@@ -56,7 +55,12 @@
       "book_id": "b-sanguozhi-011",
       "chapter_id": "c-sanguozhi-011-jin098-dun",
       "source_id": "s-sanguozhi-011-jin098-dun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/011-jin098-dun.json",
+      "quote_span": [
+        0,
+        13
+      ]
     },
     {
       "number": 50,
@@ -67,7 +71,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "奔散相失。追及玄於蕪湖，玄見藩，喜謂張須無曰：「卿州故為多士，今乃復見王叔治。」桑落之戰，藩艦被燒，全鎧入水潛行三十許步，方得登岸。義軍既迫，不復得西，乃還家。高祖素聞藩直言於殷氏，又為玄盡節，召為員外散騎侍郎，參鎮軍軍事。",
       "paragraph_ids": [
         "c-songshu-050-hufan:p003"
       ],
@@ -91,7 +94,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-hufan",
       "source_id": "s-songshu-050-hufan-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-hufan.json",
+      "quote_span": [
+        66,
+        178
+      ]
     },
     {
       "number": 98,
@@ -102,7 +110,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。前朝誅楊駿等，皆先極官刑，後聽私殯。然《春秋》許齊襄之葬紀侯，魏武義王修之哭袁譚。由斯言之，王誅加於上，私義行於下。臣以為可聽私葬，於義為弘。」昭許之，於是敦家收葬焉。含父子乘單船奔荊州刺史王舒，舒使人沈之于江，餘黨悉平。",
       "paragraph_ids": [
         "c-jinshu-098-jin033-wangji:line081"
       ],
@@ -126,7 +133,12 @@
       "book_id": "b-jinshu-098",
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json",
+      "quote_span": [
+        143,
+        255
+      ]
     }
   ],
   "table_occurrences": [],
@@ -136,76 +148,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八王敦題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-wang-han-ying/reading.json",
-          "source-evidence/jin098-wangdun-early/reading.json",
-          "source-evidence/jin098-wangdun-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json"
     },
     {
       "chapter_id": "c-sanguozhi-011-jin098-dun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-011",
       "source_id": "s-sanguozhi-011-jin098-dun",
-      "source": {
-        "title": "三國志魏書王脩傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2373044",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2373044",
-        "revision_id": 2373044,
-        "accessed_on": "2026-10-18",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "wikitext_sha256": "a9b85cc6df97f83e723cb42899788f4fe87b9133f5d6cd70e38b3c6a4edf5f12",
-        "raw_path": "source-evidence/jin098-wangdun-main/external/sg11-ws2373044.wikitext",
-        "raw_file_sha256": "a9b85cc6df97f83e723cb42899788f4fe87b9133f5d6cd70e38b3c6a4edf5f12"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/011-jin098-dun.json"
     },
     {
       "chapter_id": "c-songshu-050-hufan",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-hufan-ws2371899",
-      "source": {
-        "title": "胡藩",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "胡藩",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-hufan.json"
     }
   ],
   "relations": [],

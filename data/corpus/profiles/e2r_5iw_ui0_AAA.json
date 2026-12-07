@@ -48,8 +48,8 @@
           "chapter_id": "c-liangshu-043-weican",
           "source_id": "s-liangshu-043-weican-ws2087360",
           "paragraph_id": "c-liangshu-043-weican:p002",
-          "quote": "中大同十一年，遷通直散騎常侍，未拜，出爲持節、督衡州諸軍事、安遠將軍、衡州刺史。皇太子出餞新亭，執粲手曰：「與卿不爲久別。」太清元年，粲至州無幾，便表解職。二年，徵爲散騎常侍。粲還至廬陵，聞侯景作逆，便簡閱部下，得精卒五千，馬百匹，倍道赴援。至豫章，奉命報云「賊已出橫江」，粲卽就內史劉孝儀共謀之。孝儀曰：「必期如此，當有別敕。豈可輕信單使，妄相驚動，或恐不然。」時孝儀置酒，粲怒，以杯抵地曰：「賊已渡江，便逼宮闕，水陸俱斷，何暇有報；假令無敕，豈得自安？韋粲今日何情飲酒！」卽馳馬出，部分將發，會江州刺史當陽公大心遣使要粲，粲乃馳往見大心曰：「上游蕃鎮，江州去京最近，殿下情計，實宜在前；但中流任重，當須應接，不可闕鎮。今直且張聲勢，移鎮湓城，遣偏將賜隨，於事便足。」大心然之，遣中兵柳昕帥兵二千人隨粲。粲悉留家累於江州，以輕舸就路。至南州，粲外弟司州刺史柳仲禮亦帥步騎萬餘人至橫江，粲卽送糧仗贍給之，並散私金帛以賞其戰士。",
-          "person_mention_id": "c-liangshu-043-weican:p002:m0142"
+          "person_mention_id": "c-liangshu-043-weican:p002:m0142",
+          "quote_passage_ref": "data/corpus/liangshu/043-weican.json"
         }
       ],
       "status": "source_attested",
@@ -71,7 +71,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉潛字孝儀，秘書監孝綽弟也。",
       "paragraph_ids": [
         "c-liangshu-041-liuqian-brother:p001"
       ],
@@ -104,7 +103,12 @@
       "book_id": "b-liangshu-041",
       "chapter_id": "c-liangshu-041-liuqian-brother",
       "source_id": "s-liangshu-041-liuqian-brother-ws1512987",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/041-liuqian-brother.json",
+      "quote_span": [
+        0,
+        14
+      ]
     },
     {
       "number": 43,
@@ -115,7 +119,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "精卒五千，馬百匹，倍道赴援。至豫章，奉命報云「賊已出橫江」，粲卽就內史劉孝儀共謀之。孝儀曰：「必期如此，當有別敕。豈可輕信單使，妄相驚動，或恐不然。」時孝儀置酒，粲怒，以杯抵地曰：「賊已渡江，便逼宮闕，水陸俱斷，何暇有報；假令無敕，豈得自安？韋粲今日何情飲酒！」卽馳馬出，部分",
       "paragraph_ids": [
         "c-liangshu-043-weican:p002"
       ],
@@ -157,7 +160,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-weican",
       "source_id": "s-liangshu-043-weican-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-weican.json",
+      "quote_span": [
+        107,
+        245
+      ]
     }
   ],
   "table_occurrences": [],
@@ -167,46 +175,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-041",
       "source_id": "s-liangshu-041-liuqian-brother-ws1512987",
-      "source": {
-        "title": "劉孝儀本名潛及兄",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1512987",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1512987",
-        "revision_id": 1512987,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉孝儀本名潛及兄",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/liang041-ws1512987.wikitext",
-        "raw_file_sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f"
-      }
+      "chapter_ref": "data/corpus/liangshu/041-liuqian-brother.json"
     },
     {
       "chapter_id": "c-liangshu-043-weican",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-weican-ws2087360",
-      "source": {
-        "title": "韋粲",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "韋粲",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-weican.json"
     }
   ],
   "relations": [
@@ -233,9 +209,9 @@
           "chapter_id": "c-liangshu-041-liuqian-brother",
           "source_id": "s-liangshu-041-liuqian-brother-ws1512987",
           "paragraph_id": "c-liangshu-041-liuqian-brother:p001",
-          "quote": "劉潛字孝儀，秘書監孝綽弟也。",
           "subject_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0000",
-          "object_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0009"
+          "object_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0009",
+          "quote_passage_ref": "data/corpus/liangshu/041-liuqian-brother.json"
         }
       ],
       "status": "source_attested",
@@ -274,11 +250,11 @@
           "chapter_id": "c-liangshu-041-liuqian-brother",
           "source_id": "s-liangshu-041-liuqian-brother-ws1512987",
           "paragraph_id": "c-liangshu-041-liuqian-brother:p001",
-          "quote": "劉潛字孝儀，秘書監孝綽弟也。",
           "subject_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0000",
           "object_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0009",
           "source_term": "秘書監孝綽弟也",
-          "source_assertion_id": "a-liang043-qian-xiaochuo"
+          "source_assertion_id": "a-liang043-qian-xiaochuo",
+          "quote_passage_ref": "data/corpus/liangshu/041-liuqian-brother.json"
         },
         {
           "work_id": "w-liangshu",
@@ -286,11 +262,11 @@
           "chapter_id": "c-liangshu-033-liuhui-grandfather",
           "source_id": "s-liangshu-033-liuhui-grandfather-ws1514481",
           "paragraph_id": "c-liangshu-033-liuhui-grandfather:p001",
-          "quote": "劉孝綽字孝綽，彭城人，本名冉。祖勔，宋司空忠昭公。父繪，齊大司馬霸府從事中郎。",
           "subject_person_mention_id": "c-liangshu-033-liuhui-grandfather:p001:m0000",
           "object_person_mention_id": "c-liangshu-033-liuhui-grandfather:p001:m0026",
           "source_term": "父繪",
-          "source_assertion_id": "a-liang043-xiaochuo-hui"
+          "source_assertion_id": "a-liang043-xiaochuo-hui",
+          "quote_passage_ref": "data/corpus/liangshu/033-liuhui-grandfather.json"
         }
       ],
       "status": "contextual_provisional",
@@ -323,9 +299,9 @@
           "chapter_id": "c-liangshu-041-liuqian-brother",
           "source_id": "s-liangshu-041-liuqian-brother-ws1512987",
           "paragraph_id": "c-liangshu-041-liuqian-brother:p001",
-          "quote": "劉潛字孝儀，秘書監孝綽弟也。",
           "subject_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0000",
-          "object_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0009"
+          "object_person_mention_id": "c-liangshu-041-liuqian-brother:p001:m0009",
+          "quote_passage_ref": "data/corpus/liangshu/041-liuqian-brother.json"
         }
       ],
       "status": "source_attested",

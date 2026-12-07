@@ -23,8 +23,8 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
-          "person_mention_id": "c-jinshu-076-yutan:line105:m0114"
+          "person_mention_id": "c-jinshu-076-yutan:line105:m0114",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "attestations": [
@@ -71,8 +71,8 @@
           "chapter_id": "c-shishuoxinyu-034-jin076-yuxiaofu",
           "source_id": "s-shishuoxinyu-034-jin076-yuxiaofu",
           "paragraph_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin",
-          "quote": "嘯父，會稽人，光祿潭之孫，右將軍純之子。少歷顯位，與王廞同廢為庶人。義旗初，為會稽內史。",
-          "person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016"
+          "person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/034-jin076-yuxiaofu.json"
         }
       ],
       "attestations": [
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "嘯父，會稽人，光祿潭之孫，右將軍純之子。少歷顯位，與王廞同廢為庶人。義旗初，為會稽內史。",
       "paragraph_ids": [
         "c-shishuoxinyu-034-jin076-yuxiaofu:kin"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-shishuoxinyu-034",
       "chapter_id": "c-shishuoxinyu-034-jin076-yuxiaofu",
       "source_id": "s-shishuoxinyu-034-jin076-yuxiaofu",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/034-jin076-yuxiaofu.json",
+      "quote_span": [
+        0,
+        44
+      ]
     },
     {
       "number": 76,
@@ -153,7 +157,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
       "paragraph_ids": [
         "c-jinshu-076-yutan:line105"
       ],
@@ -186,7 +189,12 @@
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-yutan",
       "source_id": "s-jinshu-076-yutan",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/076-yutan.json",
+      "quote_span": [
+        79,
+        133
+      ]
     }
   ],
   "table_occurrences": [],
@@ -196,52 +204,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "source_id": "s-jinshu-076-yutan",
-      "source": {
-        "title": "晉書卷七十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "revision_id": 2180533,
-        "accessed_on": "2026-11-21",
-        "edition": "固定數位修訂；武英殿本另錄。",
-        "extent": "虞潭題下第97至105行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-lang-zhong-xuan-dai/external/jin076-ws2180533.wikitext",
-        "raw_file_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "wikitext_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "collation_witnesses": [
-          "source-evidence/jin076-yuxiaofu/reading.json",
-          "source-evidence/jin076-yutan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/076-yutan.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-034-jin076-yuxiaofu",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-034",
       "source_id": "s-shishuoxinyu-034-jin076-yuxiaofu",
-      "source": {
-        "title": "世說紕漏",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2004327",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2004327",
-        "revision_id": 2004327,
-        "accessed_on": "2026-11-21",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin076-yuxiaofu/external/ss-ws2004327.wikitext",
-        "raw_file_sha256": "535f7b9b6c78a0defa633ad8059f6f8719ea7d0f7aca26e6a188cdf33045938c",
-        "wikitext_sha256": "535f7b9b6c78a0defa633ad8059f6f8719ea7d0f7aca26e6a188cdf33045938c"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/034-jin076-yuxiaofu.json"
     }
   ],
   "relations": [
@@ -260,9 +230,9 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
           "subject_person_mention_id": "c-jinshu-076-yutan:line105:m0114",
-          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0009"
+          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0009",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -286,9 +256,9 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
           "subject_person_mention_id": "c-jinshu-076-yutan:line105:m0129",
-          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0125"
+          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0125",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -312,9 +282,9 @@
           "chapter_id": "c-shishuoxinyu-034-jin076-yuxiaofu",
           "source_id": "s-shishuoxinyu-034-jin076-yuxiaofu",
           "paragraph_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin",
-          "quote": "嘯父，會稽人，光祿潭之孫，右將軍純之子。少歷顯位，與王廞同廢為庶人。義旗初，為會稽內史。",
           "subject_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016"
+          "object_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/034-jin076-yuxiaofu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -350,9 +320,9 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
           "subject_person_mention_id": "c-jinshu-076-yutan:line105:m0114",
-          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0009"
+          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0009",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -376,9 +346,9 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
           "subject_person_mention_id": "c-jinshu-076-yutan:line105:m0129",
-          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0125"
+          "object_person_mention_id": "c-jinshu-076-yutan:line105:m0125",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -402,9 +372,9 @@
           "chapter_id": "c-shishuoxinyu-034-jin076-yuxiaofu",
           "source_id": "s-shishuoxinyu-034-jin076-yuxiaofu",
           "paragraph_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin",
-          "quote": "嘯父，會稽人，光祿潭之孫，右將軍純之子。少歷顯位，與王廞同廢為庶人。義旗初，為會稽內史。",
           "subject_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016"
+          "object_person_mention_id": "c-shishuoxinyu-034-jin076-yuxiaofu:kin:m0016",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/034-jin076-yuxiaofu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -429,8 +399,8 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line105",
-          "quote": "咸康中，進衛將軍。潭貌雖和弱，而內堅明，有膽決，雖屢統軍旅，而鮮有傾敗。以毋憂去職。服闕，以侍中、衛將軍徵。既至，更拜光祿大人、開府儀同三司，給親兵三百人，侍中如故。年七十九，卒於位。追贈左光祿大夫，開府、侍中如故，諡曰孝烈。子仡嗣，官至右將軍司馬。仡卒，子嘯父嗣。",
-          "person_mention_id": "c-jinshu-076-yutan:line105:m0114"
+          "person_mention_id": "c-jinshu-076-yutan:line105:m0114",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "interpretation_note": "依本來源登記。",

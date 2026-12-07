@@ -45,11 +45,12 @@ test('Qin Shihuang typed birthplace/deathplace dates survive compact export', as
 test('Han genealogy headings export sourced titles separately from surname and given name', async () => {
  const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
  const cases = [
-  ['yqp_nlb_p1p_A', {title:'高祖', surname:'劉', ming:'邦'}],
-  ['yqp_nlb_p1p_AD', {title:'趙共王', surname:'劉', ming:'恢'}],
-  ['yqp_nlb_p1p_ABC', {title:'濟北王', surname:'劉', ming:'興居'}],
-  ['yqp_nlb_p1p_AI', {title:'魯元公主', surname:'劉'}],
-  ['yqp_nlb_p1p_ABA', {title:'齊哀王', surname:'劉', ming:'襄'}]
+  ['yqp_nlb_p1p_A', {title:'高祖', dynasty:'漢', surname:'劉', ming:'邦'}],
+  ['yqp_nlb_p1p_AD', {title:'趙共王', dynasty:'漢', surname:'劉', ming:'恢'}],
+  ['yqp_nlb_p1p_ABC', {title:'濟北王', dynasty:'漢', surname:'劉', ming:'興居'}],
+  ['yqp_nlb_p1p_AI', {title:'魯元公主', dynasty:'漢', surname:'劉'}],
+  ['yqp_nlb_p1p_ABA', {title:'齊哀王', dynasty:'漢', surname:'劉', ming:'襄'}],
+  ['bq1_q58_ogk', {title:'定安公', dynasty:'新', surname:'劉', ming:'嬰'}]
  ];
  for (const [id, expected] of cases) assert.deepEqual((await g.project(await g.load(id))).name, expected);
 });

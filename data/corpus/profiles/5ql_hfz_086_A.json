@@ -47,8 +47,8 @@
           "chapter_id": "c-nanqishu-049-fangchangyu",
           "source_id": "s-nanqishu-049-fangchangyu-ws2261984",
           "paragraph_id": "c-nanqishu-049-fangchangyu:p001",
-          "quote": "沖故吏青州治中房長瑜謂孜曰：「前使君忠貫昊天，操逾松竹。郎君但當端坐畫一，以荷析薪。若天運不與，幅巾待命，以下從使君。今若隨諸人之計，非唯郢州士女失高山之望，亦恐彼所不取也。」",
-          "person_mention_id": "c-nanqishu-049-fangchangyu:p001:m0007"
+          "person_mention_id": "c-nanqishu-049-fangchangyu:p001:m0007",
+          "quote_passage_ref": "data/corpus/nanqishu/049-fangchangyu.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "chapter_id": "c-nanshi-016-fangchangyu",
           "source_id": "s-nanshi-016-fangchangyu-ws1963381",
           "paragraph_id": "c-nanshi-016-fangchangyu:p001",
-          "quote": "子長瑜，亦有義行，永明中，爲州中從事。",
-          "person_mention_id": "c-nanshi-016-fangchangyu:p001:m0001"
+          "person_mention_id": "c-nanshi-016-fangchangyu:p001:m0001",
+          "quote_passage_ref": "data/corpus/nanshi/016-fangchangyu.json"
         }
       ],
       "status": "source_attested",
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子長瑜，亦有義行，永明中，爲州中從事。",
       "paragraph_ids": [
         "c-nanshi-016-fangchangyu:p001"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-nanshi-016",
       "chapter_id": "c-nanshi-016-fangchangyu",
       "source_id": "s-nanshi-016-fangchangyu-ws1963381",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/016-fangchangyu.json",
+      "quote_span": [
+        0,
+        19
+      ]
     },
     {
       "number": 16,
@@ -153,7 +157,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "帝歎曰：「叔安節義，古人中求之耳，恨不至方伯而終。」子長瑜，亦有義行，永明中，爲州中從事。",
       "paragraph_ids": [
         "c-nanshi-016-fangshuan-changyu:p001"
       ],
@@ -177,7 +180,12 @@
       "book_id": "b-nanshi-016",
       "chapter_id": "c-nanshi-016-fangshuan-changyu",
       "source_id": "s-nanshi-016-fangshuan-changyu-ws1963381",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/016-fangshuan-changyu.json",
+      "quote_span": [
+        0,
+        45
+      ]
     },
     {
       "number": 49,
@@ -188,7 +196,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沖故吏青州治中房長瑜謂孜曰：「前使君忠貫昊天，操逾松竹。郎君但當端坐畫一，以荷析薪。若天運不與，幅巾待命，以下從使君。今若隨諸人之計，非唯郢州士女失高山之望，亦恐彼所不取也。」",
       "paragraph_ids": [
         "c-nanqishu-049-fangchangyu:p001"
       ],
@@ -212,7 +219,12 @@
       "book_id": "b-nanqishu-049",
       "chapter_id": "c-nanqishu-049-fangchangyu",
       "source_id": "s-nanqishu-049-fangchangyu-ws2261984",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/049-fangchangyu.json",
+      "quote_span": [
+        0,
+        88
+      ]
     }
   ],
   "table_occurrences": [],
@@ -222,69 +234,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-049",
       "source_id": "s-nanqishu-049-fangchangyu-ws2261984",
-      "source": {
-        "title": "房長瑜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "revision_id": 2261984,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "房長瑜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wangqiu/ws2261984.wikitext",
-        "raw_file_sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa"
-      }
+      "chapter_ref": "data/corpus/nanqishu/049-fangchangyu.json"
     },
     {
       "chapter_id": "c-nanshi-016-fangchangyu",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-016",
       "source_id": "s-nanshi-016-fangchangyu-ws1963381",
-      "source": {
-        "title": "房叔安附子長瑜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "revision_id": 1963381,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "房叔安附子長瑜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
-        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3"
-      }
+      "chapter_ref": "data/corpus/nanshi/016-fangchangyu.json"
     },
     {
       "chapter_id": "c-nanshi-016-fangshuan-changyu",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-016",
       "source_id": "s-nanshi-016-fangshuan-changyu-ws1963381",
-      "source": {
-        "title": "房叔安、子長瑜的跨附敘原句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "revision_id": 1963381,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "房叔安、子長瑜的跨附敘原句",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
-        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3"
-      }
+      "chapter_ref": "data/corpus/nanshi/016-fangshuan-changyu.json"
     }
   ],
   "relations": [
@@ -304,9 +268,9 @@
           "chapter_id": "c-nanshi-016-fangshuan-changyu",
           "source_id": "s-nanshi-016-fangshuan-changyu-ws1963381",
           "paragraph_id": "c-nanshi-016-fangshuan-changyu:p001",
-          "quote": "帝歎曰：「叔安節義，古人中求之耳，恨不至方伯而終。」子長瑜，亦有義行，永明中，爲州中從事。",
           "subject_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0027",
-          "object_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0005"
+          "object_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/016-fangshuan-changyu.json"
         }
       ],
       "status": "source_attested",
@@ -466,12 +430,12 @@
       "surface": "子",
       "person_id": "5ql_hfz_086_A",
       "referent_role": "third_person",
-      "quote": "子長瑜，亦有義行，永明中，爲州中從事。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-016-fangchangyu",
       "book_id": "b-nanshi-016",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-016-fangchangyu-ws1963381"
+      "source_id": "s-nanshi-016-fangchangyu-ws1963381",
+      "quote_passage_ref": "data/corpus/nanshi/016-fangchangyu.json"
     }
   ],
   "person_ids": [
@@ -494,9 +458,9 @@
           "chapter_id": "c-nanshi-016-fangshuan-changyu",
           "source_id": "s-nanshi-016-fangshuan-changyu-ws1963381",
           "paragraph_id": "c-nanshi-016-fangshuan-changyu:p001",
-          "quote": "帝歎曰：「叔安節義，古人中求之耳，恨不至方伯而終。」子長瑜，亦有義行，永明中，爲州中從事。",
           "subject_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0027",
-          "object_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0005"
+          "object_person_mention_id": "c-nanshi-016-fangshuan-changyu:p001:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/016-fangshuan-changyu.json"
         }
       ],
       "status": "source_attested",

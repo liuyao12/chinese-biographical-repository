@@ -22,8 +22,8 @@
           "chapter_id": "c-jinshu-076-yutan",
           "source_id": "s-jinshu-076-yutan",
           "paragraph_id": "c-jinshu-076-yutan:line101",
-          "quote": "成帝即位，出為吳興太守，秩中二千石，加輔國將軍。以討充功，進爵零縣侯。蘇峻反，加潭督三吳、晉陵、宣城、義興五郡軍事。會王師敗績，大駕逼遷，潭勢弱，不能獨振，乃固守以俟四方之舉。會陶侃等下，潭與郗鑒、王舒協同義舉。侃等假潭節、監揚州浙江西軍事。潭率衆與諸軍並勢，東西猗角。遣督護沈伊距管商于吳縣，為商所敗，潭自貶還節。",
-          "person_mention_id": "c-jinshu-076-yutan:line101:m0138"
+          "person_mention_id": "c-jinshu-076-yutan:line101:m0138",
+          "quote_passage_ref": "data/corpus/jinshu/076-yutan.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "義舉。侃等假潭節、監揚州浙江西軍事。潭率衆與諸軍並勢，東西猗角。遣督護沈伊距管商于吳縣，為商所敗，潭自貶還節。",
       "paragraph_ids": [
         "c-jinshu-076-yutan:line101"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-yutan",
       "source_id": "s-jinshu-076-yutan",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/076-yutan.json",
+      "quote_span": [
+        103,
+        158
+      ]
     }
   ],
   "table_occurrences": [],
@@ -103,28 +107,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "source_id": "s-jinshu-076-yutan",
-      "source": {
-        "title": "晉書卷七十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "revision_id": 2180533,
-        "accessed_on": "2026-11-21",
-        "edition": "固定數位修訂；武英殿本另錄。",
-        "extent": "虞潭題下第97至105行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-lang-zhong-xuan-dai/external/jin076-ws2180533.wikitext",
-        "raw_file_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "wikitext_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "collation_witnesses": [
-          "source-evidence/jin076-yuxiaofu/reading.json",
-          "source-evidence/jin076-yutan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/076-yutan.json"
     }
   ],
   "relations": [],

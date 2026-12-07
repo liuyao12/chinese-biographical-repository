@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "張玄之字祖希，呉郡太守澄之孫也。少以學顯，厯吏部尚書，出爲冠軍將軍、呉興太守。會稽内史謝玄同時之郡，論者以爲南北之望。玄之名亞謝玄，時亦稱『南北二玄』，卒於郡。",
       "paragraph_ids": [
         "c-shishuoxinyu-002-zhangzuxi:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-002",
       "chapter_id": "c-shishuoxinyu-002-zhangzuxi",
       "source_id": "s-shishuoxinyu-002-zhangzuxi-ws2567463",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/002-zhangzuxi.json",
+      "quote_span": [
+        0,
+        80
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,24 +58,7 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-002",
       "source_id": "s-shishuoxinyu-002-zhangzuxi-ws2567463",
-      "source": {
-        "title": "世說新語言語劉注引續晉陽秋張玄之字祖希",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "revision_id": 2567463,
-        "accessed_on": "2026-11-20",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "言語固定修訂第53行，劉孝標注所引《續晉陽秋》張玄之傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-descendants/external/shi-ws2567463.wikitext",
-        "raw_file_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32",
-        "wikitext_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/002-zhangzuxi.json"
     }
   ],
   "relations": [
@@ -88,9 +75,9 @@
           "source_id": "s-shishuoxinyu-002-zhangzuxi-ws2567463",
           "chapter_id": "c-shishuoxinyu-002-zhangzuxi",
           "paragraph_id": "c-shishuoxinyu-002-zhangzuxi:p001",
-          "quote": "張玄之字祖希，呉郡太守澄之孫也。少以學顯，厯吏部尚書，出爲冠軍將軍、呉興太守。會稽内史謝玄同時之郡，論者以爲南北之望。玄之名亞謝玄，時亦稱『南北二玄』，卒於郡。",
           "subject_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0011"
+          "object_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0011",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-zhangzuxi.json"
         }
       ],
       "qualifiers": {
@@ -126,9 +113,9 @@
           "source_id": "s-shishuoxinyu-002-zhangzuxi-ws2567463",
           "chapter_id": "c-shishuoxinyu-002-zhangzuxi",
           "paragraph_id": "c-shishuoxinyu-002-zhangzuxi:p001",
-          "quote": "張玄之字祖希，呉郡太守澄之孫也。少以學顯，厯吏部尚書，出爲冠軍將軍、呉興太守。會稽内史謝玄同時之郡，論者以爲南北之望。玄之名亞謝玄，時亦稱『南北二玄』，卒於郡。",
           "subject_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0011"
+          "object_person_mention_id": "c-shishuoxinyu-002-zhangzuxi:p001:m0011",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-zhangzuxi.json"
         }
       ],
       "qualifiers": {

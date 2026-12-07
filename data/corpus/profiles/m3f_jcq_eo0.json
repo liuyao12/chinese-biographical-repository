@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "都尉領兵。曹仁出濡須，戰有功，又從攻破曹休，進位裨將軍，黃龍二年卒。弟承領兵襲侯。",
       "paragraph_ids": [
         "c-sanguozhi-055-zhoutai:line050"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-zhoutai",
       "source_id": "s-sanguozhi-055-zhoutai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-zhoutai.json",
+      "quote_span": [
+        4,
+        45
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-zhoutai",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第44至50行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-zhoutai/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-zhoutai.json"
     }
   ],
   "relations": [
@@ -93,9 +77,9 @@
           "chapter_id": "c-sanguozhi-055-zhoutai",
           "source_id": "s-sanguozhi-055-zhoutai",
           "paragraph_id": "c-sanguozhi-055-zhoutai:line050",
-          "quote": "子邵以騎都尉領兵。曹仁出濡須，戰有功，又從攻破曹休，進位裨將軍，黃龍二年卒。弟承領兵襲侯。",
           "subject_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0039",
-          "object_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0001"
+          "object_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0001",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-zhoutai.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -130,9 +114,9 @@
           "chapter_id": "c-sanguozhi-055-zhoutai",
           "source_id": "s-sanguozhi-055-zhoutai",
           "paragraph_id": "c-sanguozhi-055-zhoutai:line050",
-          "quote": "子邵以騎都尉領兵。曹仁出濡須，戰有功，又從攻破曹休，進位裨將軍，黃龍二年卒。弟承領兵襲侯。",
           "subject_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0039",
-          "object_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0001"
+          "object_person_mention_id": "c-sanguozhi-055-zhoutai:line050:m0001",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-zhoutai.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

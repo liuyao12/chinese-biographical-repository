@@ -22,7 +22,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之以休為騎都尉參洪軍事太祖謂休曰汝雖參軍其實帥也洪聞此令亦委事於休備遣張飛屯固山欲斷軍後衆議狐疑休曰賊實斷道者當伏兵潛行今乃先張聲勢此其不能也宜及其未集促擊蘭蘭破則飛自走矣洪從之進兵擊蘭大破之飛果走太祖抜漢中諸軍還長安拜休中領軍文帝即王位為領軍將軍録前後功封東陽亭侯夏侯惇薨",
       "paragraph_ids": [
         "c-sanguozhi-009-caoxiu:p003"
       ],
@@ -64,7 +63,12 @@
       "book_id": "b-sanguozhi-009",
       "chapter_id": "c-sanguozhi-009-caoxiu",
       "source_id": "s-sanguozhi-009-caoxiu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/009-caoxiu.json",
+      "quote_span": [
+        69,
+        206
+      ]
     },
     {
       "number": 54,
@@ -75,7 +79,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《吳錄》曰：備謂瑜云：「仁守江陵城，城中糧多，足為疾害。使張益德將千人隨卿，卿分二千人追我，相為從夏水人截仁後，仁聞吾入必走。」瑜以二千人益之。",
       "paragraph_ids": [
         "c-sanguozhi-054-zhouyu:line025-pei01-01",
         "c-sanguozhi-054-zhouyu:line027"
@@ -109,7 +112,12 @@
       "book_id": "b-sanguozhi-054",
       "chapter_id": "c-sanguozhi-054-zhouyu",
       "source_id": "s-sanguozhi-054-zhouyu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/054-zhouyu.json",
+      "quote_span": [
+        0,
+        72
+      ]
     }
   ],
   "table_occurrences": [],
@@ -119,54 +127,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caoxiu",
-      "source": {
-        "title": "三國志卷九曹休完整本傳及附敘",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "accessed_on": "2026-10-19",
-        "edition": "四庫全書數位固定見證；未核影像",
-        "extent": "曹休本傳及肇、纂附敘與裴注引文；原行272–308，下一曹真309不含。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://github.com/kanripo/KR2a0012",
-        "rights": "古代正文與公開Kanripo轉錄",
-        "raw_sha256": "dd430a2e31130eb1c392b1e2a034686685fed0366ff713ece75226ba8cdedf03",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "刪原行尾¶與頁標並串接；各注層只移除行內注釋括號語法，原字符逐字映射；不改顔逺/襄陽/呉等字。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/009-caoxiu.json"
     },
     {
       "chapter_id": "c-sanguozhi-054-zhouyu",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-054",
       "source_id": "s-sanguozhi-054-zhouyu",
-      "source": {
-        "title": "三國志卷五十四·吳書九",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2387393",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2387393",
-        "revision_id": 2387393,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至38行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi054-generals/sanguozhi054-ws2387393.wikitext",
-        "raw_file_sha256": "391eeacf65d214ce53d6fba4c9d39933b20b8b7d10509f88e5f323eda96c7912",
-        "wikitext_sha256": "391eeacf65d214ce53d6fba4c9d39933b20b8b7d10509f88e5f323eda96c7912",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi054-zhouyu/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/054-zhouyu.json"
     }
   ],
   "relations": [],

@@ -22,7 +22,6 @@
       "raw_count": 7,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，作《西征賦》，述所經人物山水，文清旨詣，辭多不錄。征補博士，未召，以母疾輒去，官免。尋為著作郎，轉散騎侍郎，遷給事黃門侍郎。",
       "paragraph_ids": [
         "c-jinshu-055-pan-yue:p013",
         "c-jinshu-055-pan-yue:p014",
@@ -104,7 +103,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-pan-yue",
       "source_id": "s-jinshu-055-pan-yue-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-pan-yue.json",
+      "quote_span": [
+        162,
+        225
+      ]
     }
   ],
   "table_occurrences": [],
@@ -114,26 +118,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-pan-yue-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·潘岳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·潘岳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-pan-yue.json"
     }
   ],
   "relations": [
@@ -152,9 +137,9 @@
           "chapter_id": "c-jinshu-055-pan-yue",
           "source_id": "s-jinshu-055-pan-yue-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-yue:p014",
-          "quote": "岳性輕躁，趨世利，與石崇等諂事賈謐，每候其出，與崇輒望塵而拜。構湣懷之文，岳之辭也。謐二十四友，岳為其首。謐《晉書》限斷，亦岳之辭也。其母數誚之曰：「爾當知足，而幹沒不已乎？」而岳終不能改。",
           "subject_person_mention_id": "c-jinshu-055-pan-yue:p014:m0000",
-          "object_person_mention_id": "c-jinshu-055-pan-yue:p014:m0068"
+          "object_person_mention_id": "c-jinshu-055-pan-yue:p014:m0068",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-yue.json"
         }
       ],
       "status": "source_attested",
@@ -189,9 +174,9 @@
           "chapter_id": "c-jinshu-055-pan-yue",
           "source_id": "s-jinshu-055-pan-yue-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-yue:p014",
-          "quote": "岳性輕躁，趨世利，與石崇等諂事賈謐，每候其出，與崇輒望塵而拜。構湣懷之文，岳之辭也。謐二十四友，岳為其首。謐《晉書》限斷，亦岳之辭也。其母數誚之曰：「爾當知足，而幹沒不已乎？」而岳終不能改。",
           "subject_person_mention_id": "c-jinshu-055-pan-yue:p014:m0000",
-          "object_person_mention_id": "c-jinshu-055-pan-yue:p014:m0068"
+          "object_person_mention_id": "c-jinshu-055-pan-yue:p014:m0068",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-yue.json"
         }
       ],
       "status": "source_attested",

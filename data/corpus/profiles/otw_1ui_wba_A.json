@@ -46,8 +46,8 @@
           "chapter_id": "c-songshu-050-hulongshi",
           "source_id": "s-songshu-050-hulongshi-ws2371899",
           "paragraph_id": "c-songshu-050-hulongshi:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，",
-          "person_mention_id": "c-songshu-050-hulongshi:p001:m0001"
+          "person_mention_id": "c-songshu-050-hulongshi:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-hulongshi.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子隆世嗣，官至西陽太守。隆世卒，子乾秀嗣。藩庶子六十人，多不遵法度。藩第十四子遵世，為臧質寧遠參軍，去職還家，與孔熙先同逆謀，太祖以藩功臣，不欲顯其事，使江州以他事收殺之。二十四年，藩第十六子誕世、第十七子",
       "paragraph_ids": [
         "c-songshu-050-hu-fan-household:p001"
       ],
@@ -102,7 +101,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-hu-fan-household",
       "source_id": "s-songshu-050-hu-fan-household-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-hu-fan-household.json",
+      "quote_span": [
+        0,
+        103
+      ]
     },
     {
       "number": 50,
@@ -113,7 +117,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子隆世嗣，官至西陽太守。隆世卒，",
       "paragraph_ids": [
         "c-songshu-050-hulongshi:p001"
       ],
@@ -146,7 +149,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-hulongshi",
       "source_id": "s-songshu-050-hulongshi-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-hulongshi.json",
+      "quote_span": [
+        0,
+        16
+      ]
     }
   ],
   "table_occurrences": [],
@@ -156,46 +164,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-hu-fan-household-ws2371899",
-      "source": {
-        "title": "胡藩子孫及爵系",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "胡藩子孫及爵系",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-hu-fan-household.json"
     },
     {
       "chapter_id": "c-songshu-050-hulongshi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-hulongshi-ws2371899",
-      "source": {
-        "title": "胡隆世",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "胡隆世",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-hulongshi.json"
     }
   ],
   "relations": [
@@ -215,9 +191,9 @@
           "chapter_id": "c-songshu-050-hu-fan-household",
           "source_id": "s-songshu-050-hu-fan-household-ws2371899",
           "paragraph_id": "c-songshu-050-hu-fan-household:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，子乾秀嗣。藩庶子六十人，多不遵法度。藩第十四子遵世，為臧質寧遠參軍，去職還家，與孔熙先同逆謀，太祖以藩功臣，不欲顯其事，使江州以他事收殺之。二十四年，藩第十六子誕世、第十七子茂世率羣從二百餘人攻破郡縣，殺太守桓隆之、令諸葛和之，欲奉庶人義康。值交州刺史檀和之至豫章，討平之。誕世兄車騎參軍新興太守景世、景世弟寶世，詣廷尉歸罪，並徙遠州。乾秀奪國。世祖初，徙者並得還。",
           "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001",
-          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021"
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
         }
       ],
       "status": "source_attested",
@@ -242,9 +218,9 @@
           "chapter_id": "c-songshu-050-hu-fan-household",
           "source_id": "s-songshu-050-hu-fan-household-ws2371899",
           "paragraph_id": "c-songshu-050-hu-fan-household:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，子乾秀嗣。藩庶子六十人，多不遵法度。藩第十四子遵世，為臧質寧遠參軍，去職還家，與孔熙先同逆謀，太祖以藩功臣，不欲顯其事，使江州以他事收殺之。二十四年，藩第十六子誕世、第十七子茂世率羣從二百餘人攻破郡縣，殺太守桓隆之、令諸葛和之，欲奉庶人義康。值交州刺史檀和之至豫章，討平之。誕世兄車騎參軍新興太守景世、景世弟寶世，詣廷尉歸罪，並徙遠州。乾秀奪國。世祖初，徙者並得還。",
           "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0017",
-          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001"
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
         }
       ],
       "status": "source_attested",
@@ -326,9 +302,9 @@
           "chapter_id": "c-songshu-050-hu-fan-household",
           "source_id": "s-songshu-050-hu-fan-household-ws2371899",
           "paragraph_id": "c-songshu-050-hu-fan-household:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，子乾秀嗣。藩庶子六十人，多不遵法度。藩第十四子遵世，為臧質寧遠參軍，去職還家，與孔熙先同逆謀，太祖以藩功臣，不欲顯其事，使江州以他事收殺之。二十四年，藩第十六子誕世、第十七子茂世率羣從二百餘人攻破郡縣，殺太守桓隆之、令諸葛和之，欲奉庶人義康。值交州刺史檀和之至豫章，討平之。誕世兄車騎參軍新興太守景世、景世弟寶世，詣廷尉歸罪，並徙遠州。乾秀奪國。世祖初，徙者並得還。",
           "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001",
-          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021"
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
         }
       ],
       "status": "source_attested",
@@ -353,9 +329,9 @@
           "chapter_id": "c-songshu-050-hu-fan-household",
           "source_id": "s-songshu-050-hu-fan-household-ws2371899",
           "paragraph_id": "c-songshu-050-hu-fan-household:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，子乾秀嗣。藩庶子六十人，多不遵法度。藩第十四子遵世，為臧質寧遠參軍，去職還家，與孔熙先同逆謀，太祖以藩功臣，不欲顯其事，使江州以他事收殺之。二十四年，藩第十六子誕世、第十七子茂世率羣從二百餘人攻破郡縣，殺太守桓隆之、令諸葛和之，欲奉庶人義康。值交州刺史檀和之至豫章，討平之。誕世兄車騎參軍新興太守景世、景世弟寶世，詣廷尉歸罪，並徙遠州。乾秀奪國。世祖初，徙者並得還。",
           "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0017",
-          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001"
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
         }
       ],
       "status": "source_attested",
@@ -386,8 +362,8 @@
           "chapter_id": "c-songshu-050-hulongshi",
           "source_id": "s-songshu-050-hulongshi-ws2371899",
           "paragraph_id": "c-songshu-050-hulongshi:p001",
-          "quote": "子隆世嗣，官至西陽太守。隆世卒，",
-          "person_mention_id": "c-songshu-050-hulongshi:p001:m0001"
+          "person_mention_id": "c-songshu-050-hulongshi:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-hulongshi.json"
         }
       ],
       "status": "source_attested",

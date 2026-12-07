@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "宮門柱，又擊南津大橋楹。茶陵縣鴻水溢出，流漂居民二百餘家。秋七月，將軍馬茂等圖逆，夷三族。八月，大赦。遣校尉陳勳將屯田及作士三萬人鑿句容中道，自小其至雲陽西城，通會市，作邸閣。",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p105",
         "c-sanguozhi-047-sun-quan:p106"
@@ -73,7 +72,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        19,
+        107
+      ]
     },
     {
       "number": 56,
@@ -84,7 +88,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "將李興等聞然深入，率步騎六千斷然後道，然夜出逆之，軍以勝反。先是，歸義馬茂懷奸，覺誅，權深忿之。然臨行上疏曰：「馬茂小子，敢負恩養。臣今奉天威，事蒙克捷，欲令所獲，震耀遠近，方舟塞江，使足可觀，以解上下之忿。惟陛下識臣先言，責臣後效。」權時抑表不出。然既獻捷，群臣上賀，權乃",
       "paragraph_ids": [
         "c-sanguozhi-056-zhuran:line032"
       ],
@@ -117,7 +120,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-zhuran",
       "source_id": "s-sanguozhi-056-zhuran",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuran.json",
+      "quote_span": [
+        89,
+        226
+      ]
     }
   ],
   "table_occurrences": [],
@@ -127,54 +135,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     },
     {
       "chapter_id": "c-sanguozhi-056-zhuran",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-zhuran",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第22至34行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-zhuran/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuran.json"
     }
   ],
   "relations": [],
@@ -202,8 +170,8 @@
           "chapter_id": "c-sanguozhi-056-zhuran",
           "source_id": "s-sanguozhi-056-zhuran",
           "paragraph_id": "c-sanguozhi-056-zhuran:line032",
-          "quote": "　　赤烏五年，征柤中，魏將蒲忠、胡質各將數千人，忠要遮險隘。圖斷然後，質為忠繼援。時然所督兵將先四出，聞問不暇收合，便將帳下見兵八百人逆掩。忠戰不利，質等皆退。九年，復征柤中，魏將李興等聞然深入，率步騎六千斷然後道，然夜出逆之，軍以勝反。先是，歸義馬茂懷奸，覺誅，權深忿之。然臨行上疏曰：「馬茂小子，敢負恩養。臣今奉天威，事蒙克捷，欲令所獲，震耀遠近，方舟塞江，使足可觀，以解上下之忿。惟陛下識臣先言，責臣後效。」權時抑表不出。然既獻捷，群臣上賀，權乃舉酒作樂，而出然表曰：「此家前初有表，孤以為難必，今果如其言，可謂明於見事也。」遣使拜然為左大司馬、右軍師。",
-          "person_mention_id": "c-sanguozhi-056-zhuran:line032:m0124"
+          "person_mention_id": "c-sanguozhi-056-zhuran:line032:m0124",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuran.json"
         }
       ],
       "interpretation_note": "本來源所記。",

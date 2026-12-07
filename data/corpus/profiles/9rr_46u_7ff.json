@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "西大將軍、八州都督，劫孫皓子充，立爲呉王，既而殺之。來寇圮縣。帝遣將軍郭逸、郡尉宋典等討之，並以兵少未敢前。玘復率合鄕里義眾，與逸等俱進，討璯，斬之，傳首於建康。",
       "paragraph_ids": [
         "c-jinshu-058-zhou-qi:p004"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-qi",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json",
+      "quote_span": [
+        113,
+        194
+      ]
     },
     {
       "number": 69,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "若思至合肥，而王敦舉兵，詔追若思還鎮京都，進驃騎將軍，與右衛將軍郭逸夾道築壘於大桁之北。尋而石頭失守，若思與諸軍攻石頭，王師敗績。若思率麾下百餘人赴宮受詔，與公卿百官於石頭見敦。敦問若思曰：「前日之戰有餘力乎？」若思不謝而答曰：「豈敢有餘，但力不足耳。」又曰：「吾此舉",
       "paragraph_ids": [
         "c-jinshu-069-dairuosi:p004"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-jinshu-069",
       "chapter_id": "c-jinshu-069-dairuosi",
       "source_id": "s-jinshu-069-dairuosi-ws2012453",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/069-dairuosi.json",
+      "quote_span": [
+        0,
+        134
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,52 +107,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周玘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周玘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json"
     },
     {
       "chapter_id": "c-jinshu-069-dairuosi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-069",
       "source_id": "s-jinshu-069-dairuosi-ws2012453",
-      "source": {
-        "title": "晉書卷六十九·戴若思",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "revision_id": 2012453,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十九·戴若思",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin069-roll/ws2012453.wikitext",
-        "raw_file_sha256": "c1e20b58e336495080becb68c3823ada28de1d6cfd202a74c22e053615cc9adf",
-        "collation_witnesses": [
-          "source-evidence/jin069-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/069-dairuosi.json"
     }
   ],
   "relations": [],

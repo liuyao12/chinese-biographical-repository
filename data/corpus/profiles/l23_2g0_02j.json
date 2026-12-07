@@ -40,8 +40,8 @@
           "chapter_id": "c-sanguozhi-060-zhonglimu",
           "source_id": "s-sanguozhi-060-zhonglimu",
           "paragraph_id": "c-sanguozhi-060-zhonglimu:line093",
-          "quote": "　　鍾離牧字子幹，會稽山陰人，漢魯相意七世孫也。少爰居永興，躬自墾田，種稻二十餘畝。臨熟，縣民有識認之。牧曰：“本以田荒，故墾之耳。”遂以稻與縣人。縣長聞之，召民繋獄，欲繩以法，牧為之請。長曰：“君慕承宮，自行義事，僕為民主，當以法率下，何得寢公憲而從君邪？”牧曰：“此是郡界，緣君意顧，故來蹔住。今以少稻而殺此民，何心復留？”遂出裝，還山陰，長自往止之，為釋繋民。民慚懼，率妻子舂所取稻得六十斛米，送還牧，牧閉門不受。民輸置道旁，莫有取者。牧由此發名。",
-          "person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018"
+          "person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-zhonglimu.json"
         }
       ],
       "attestations": [
@@ -73,7 +73,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "必作之固非臣下辭言所屈若少留神卓然回意亦非臣下之所及也漢明帝欲起徳陽殿鍾離意諫即用其言後乃復作之殿成謂羣臣曰鍾離尚書在不得成此殿也夫王者豈憚一臣蓋為百姓也今臣曾不能少凝聖聽不及意遠矣帝於是有所減省初太祖時劉廙坐弟與魏諷謀反當誅羣言之太祖太祖曰廙名臣也吾亦欲赦之乃復位廙深徳羣羣",
       "paragraph_ids": [
         "c-sanguozhi-022-chenqun-chentai:p001"
       ],
@@ -124,7 +123,12 @@
       "book_id": "b-sanguozhi-022",
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json",
+      "quote_span": [
+        1722,
+        1860
+      ]
     },
     {
       "number": 57,
@@ -135,7 +139,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "扬子云等上书荐之，粲然传世。太尉山阴郑公，清亮质直，不畏强御。鲁相山阴锺离意，禀殊特之姿，孝家忠朝，宰县相国，所在遗惠，故取养有君子之謩，鲁国有丹书之信。及陈宫、费齐皆上契天心，功德治状，记在汉籍，有道山阴赵晔，徵士上虞王充，各洪才渊懿，学究道源，著书垂藻，骆驿百篇，释经传之",
       "paragraph_ids": [
         "c-sanguozhi-057-yufan:line031-pei01-01"
       ],
@@ -159,7 +162,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-yufan",
       "source_id": "s-sanguozhi-057-yufan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json",
+      "quote_span": [
+        490,
+        628
+      ]
     },
     {
       "number": 60,
@@ -170,7 +178,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　鍾離牧字子幹，會稽山陰人，漢魯相意七世孫也。少爰居永興，躬自墾田，種稻二十餘畝。臨熟，縣民有識認之。牧曰：“本以田荒，故墾之耳。”遂以稻與縣人。縣長聞之，召民繋獄，欲繩以法，牧為之請。長曰：“君慕承宮，自行義事，僕為民主，當以法率下，",
       "paragraph_ids": [
         "c-sanguozhi-060-zhonglimu:line093"
       ],
@@ -194,7 +201,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-zhonglimu",
       "source_id": "s-sanguozhi-060-zhonglimu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-zhonglimu.json",
+      "quote_span": [
+        0,
+        119
+      ]
     }
   ],
   "table_occurrences": [],
@@ -204,81 +216,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-022",
       "source_id": "s-sanguozhi-022-chenqun-chentai",
-      "source": {
-        "title": "三國志魏書卷二十二陳羣本傳及陳泰附傳",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_022.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "response_sha256": "3bac47f1f63c9556bc3b4087fda3cfb04f3470a267595521d236e22e58b00a3b",
-        "edition": "WYG數位轉錄，未核影像",
-        "accessed_on": "2026-10-19",
-        "extent": "固定原行60–276陳羣本傳及陳泰附傳含十四古注層；277陳矯另傳排除。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文，保留Kanripo數位轉錄歸屬。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "正文兩完整傳主分段，古注十四層另段；去¶、頁碼、古注逐行括號包裝，原字不校改。完整raw與逐字runs另存。"
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/022-chenqun-chentai.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-yufan",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-yufan",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至31行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-yufan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-zhonglimu",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-zhonglimu",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第93至99行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-zhonglimu/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-zhonglimu.json"
     }
   ],
   "relations": [
@@ -302,9 +254,9 @@
           "chapter_id": "c-sanguozhi-060-zhonglimu",
           "source_id": "s-sanguozhi-060-zhonglimu",
           "paragraph_id": "c-sanguozhi-060-zhonglimu:line093",
-          "quote": "　　鍾離牧字子幹，會稽山陰人，漢魯相意七世孫也。少爰居永興，躬自墾田，種稻二十餘畝。臨熟，縣民有識認之。牧曰：“本以田荒，故墾之耳。”遂以稻與縣人。縣長聞之，召民繋獄，欲繩以法，牧為之請。長曰：“君慕承宮，自行義事，僕為民主，當以法率下，何得寢公憲而從君邪？”牧曰：“此是郡界，緣君意顧，故來蹔住。今以少稻而殺此民，何心復留？”遂出裝，還山陰，長自往止之，為釋繋民。民慚懼，率妻子舂所取稻得六十斛米，送還牧，牧閉門不受。民輸置道旁，莫有取者。牧由此發名。",
           "subject_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0002",
-          "object_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018"
+          "object_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-zhonglimu.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -344,9 +296,9 @@
           "chapter_id": "c-sanguozhi-060-zhonglimu",
           "source_id": "s-sanguozhi-060-zhonglimu",
           "paragraph_id": "c-sanguozhi-060-zhonglimu:line093",
-          "quote": "　　鍾離牧字子幹，會稽山陰人，漢魯相意七世孫也。少爰居永興，躬自墾田，種稻二十餘畝。臨熟，縣民有識認之。牧曰：“本以田荒，故墾之耳。”遂以稻與縣人。縣長聞之，召民繋獄，欲繩以法，牧為之請。長曰：“君慕承宮，自行義事，僕為民主，當以法率下，何得寢公憲而從君邪？”牧曰：“此是郡界，緣君意顧，故來蹔住。今以少稻而殺此民，何心復留？”遂出裝，還山陰，長自往止之，為釋繋民。民慚懼，率妻子舂所取稻得六十斛米，送還牧，牧閉門不受。民輸置道旁，莫有取者。牧由此發名。",
           "subject_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0002",
-          "object_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018"
+          "object_person_mention_id": "c-sanguozhi-060-zhonglimu:line093:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-zhonglimu.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

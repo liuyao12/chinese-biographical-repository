@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "咨等，使取據。冬十月丁未，遣孫憲及丁奉、施寬等以舟兵逆據於江都，遣將軍劉丞督步騎攻胤。胤兵敗夷滅。己酉，大赦，改年。辛亥，獲呂據於新州。十一月，以綝爲大將軍、假節，封永康侯。孫憲與將軍王惇謀殺綝，事覺，綝殺惇，迫憲令自殺。十二月，使五官中郎將刁玄告亂于蜀。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-liang:p010",
         "c-sanguozhi-048-sun-liang:p015"
@@ -54,7 +53,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-liang",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json",
+      "quote_span": [
+        186,
+        314
+      ]
     },
     {
       "number": 64,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "揚崇、將軍孫諮，告以綝為亂，迫融等使有書難綝。綝不聽，表言胤反，許將軍劉丞以封爵，使率兵騎急攻圍胤。胤又劫融等使詐詔發兵。融等不從，胤皆殺之。胤顏色不變，談笑若常。或勸胤引兵至蒼龍門，「將士見公出，必皆委綝就公」。時夜已半，胤恃與據期。又難舉兵向富，乃約令部曲，說呂侯以在近",
       "paragraph_ids": [
         "c-sanguozhi-064-suncong-complete:p001"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-sanguozhi-064",
       "chapter_id": "c-sanguozhi-064-suncong-complete",
       "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/064-suncong-complete.json",
+      "quote_span": [
+        187,
+        324
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,50 +107,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json"
     },
     {
       "chapter_id": "c-sanguozhi-064-suncong-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
-      "source": {
-        "title": "三國志卷六十四·孫綝及文士傳諸人",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "revision_id": 2263487,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十四·孫綝及文士傳諸人",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/ws2263487.wikitext",
-        "raw_file_sha256": "8371077fbc5c595d04ae4f085a06a84cebc3a7b385aaaa4419d46cff2088229e"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
     }
   ],
   "relations": [],

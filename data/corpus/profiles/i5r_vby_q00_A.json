@@ -23,8 +23,8 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02",
-          "quote": "文士传曰：礼子基，无难督，以才学知名，著通语数十篇。有三子。巨字元大，有才器，初为吴偏将军，统家部曲，城夏口，吴平后，为苍梧太守。少子祐，字庆元，吴郡太守。",
-          "person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007"
+          "person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "礼子基作通语曰：礼字德嗣，弱不好弄，潜识过人。少为郡吏，年十九，守吴县丞。孙权为王，召除郎中。后与张温俱使蜀，诸葛亮甚称叹之。稍迁至零陵太守，卒官。",
       "paragraph_ids": [
         "c-sanguozhi-052-gushao-complete:line048-pei02-01",
         "c-sanguozhi-052-gushao-complete:line048-pei02-02"
@@ -104,7 +103,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-gushao-complete",
       "source_id": "s-sanguozhi-052-gushao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-gushao-complete.json",
+      "quote_span": [
+        0,
+        74
+      ]
     },
     {
       "number": 57,
@@ -115,7 +119,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "殷基《通语》载据争曰：“臣闻太子国之本根，雅性仁孝，天下归心，今卒责之，将有一朝之虑。昔晋献用骊姬而申生不存，汉武信江充而戾太子冤死。臣窃惧太子不堪其忧，虽立思子之宫，无所复及矣。”",
       "paragraph_ids": [
         "c-sanguozhi-057-zhuju:line096-pei01-01"
       ],
@@ -139,7 +142,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-zhuju",
       "source_id": "s-sanguozhi-057-zhuju",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhuju.json",
+      "quote_span": [
+        0,
+        91
+      ]
     },
     {
       "number": 59,
@@ -150,7 +158,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "殷基《通語》曰：初權旣立和爲太子，而封霸爲魯王，初拜猶同宮室，禮秩未分。羣公之議，以爲太子、國王上下有序，禮秩宜異，於是分宮別僚，而隙端開矣。自侍御賔客造爲二端，仇黨疑貳，滋延大臣。丞相陸遜、大將軍諸葛恪",
       "paragraph_ids": [
         "c-sanguozhi-059-he:line032-pei01-01"
       ],
@@ -174,7 +181,12 @@
       "book_id": "b-sanguozhi-059",
       "chapter_id": "c-sanguozhi-059-he",
       "source_id": "s-sanguozhi-059-he",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-he.json",
+      "quote_span": [
+        0,
+        102
+      ]
     }
   ],
   "table_occurrences": [],
@@ -184,82 +196,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-gushao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "顧邵題下全段，第48至48行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-gushao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-zhuju",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-zhuju",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第92至96行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-zhuju/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-zhuju.json"
     },
     {
       "chapter_id": "c-sanguozhi-059-he",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
       "source_id": "s-sanguozhi-059-he",
-      "source": {
-        "title": "三國志卷五十九·吳書十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "revision_id": 2085159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第28至36行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi059-princes/sanguozhi059-ws2085159.wikitext",
-        "raw_file_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "wikitext_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi059-he/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/059-he.json"
     }
   ],
   "relations": [
@@ -278,9 +229,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01",
-          "quote": "礼子基作通语曰：礼字德嗣，弱不好弄，潜识过人。少为郡吏，年十九，守吴县丞。孙权为王，召除郎中。后与张温俱使蜀，诸葛亮甚称叹之。稍迁至零陵太守，卒官。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0002",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -304,9 +255,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02",
-          "quote": "文士传曰：礼子基，无难督，以才学知名，著通语数十篇。有三子。巨字元大，有才器，初为吴偏将军，统家部曲，城夏口，吴平后，为苍梧太守。少子祐，字庆元，吴郡太守。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0030",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -330,9 +281,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02",
-          "quote": "文士传曰：礼子基，无难督，以才学知名，著通语数十篇。有三子。巨字元大，有才器，初为吴偏将军，统家部曲，城夏口，吴平后，为苍梧太守。少子祐，字庆元，吴郡太守。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0067",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -416,9 +367,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01",
-          "quote": "礼子基作通语曰：礼字德嗣，弱不好弄，潜识过人。少为郡吏，年十九，守吴县丞。孙权为王，召除郎中。后与张温俱使蜀，诸葛亮甚称叹之。稍迁至零陵太守，卒官。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0002",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-01:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -442,9 +393,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02",
-          "quote": "文士传曰：礼子基，无难督，以才学知名，著通语数十篇。有三子。巨字元大，有才器，初为吴偏将军，统家部曲，城夏口，吴平后，为苍梧太守。少子祐，字庆元，吴郡太守。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0030",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -468,9 +419,9 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02",
-          "quote": "文士传曰：礼子基，无难督，以才学知名，著通语数十篇。有三子。巨字元大，有才器，初为吴偏将军，统家部曲，城夏口，吴平后，为苍梧太守。少子祐，字庆元，吴郡太守。",
           "subject_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0067",
-          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007"
+          "object_person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei02-02:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

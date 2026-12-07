@@ -32,8 +32,8 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-          "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
-          "person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000"
+          "person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "本傳原作薊，不按南史遒靜改；籍貫非出生地或現代行政區。",
@@ -78,7 +78,6 @@
       "raw_count": 13,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　祖沖之字文遠，范陽薊人也。祖昌，宋大匠卿。父朔之，奉朝請。",
       "paragraph_ids": [
         "c-nanqishu-052-later-literature-complete:p029",
         "c-nanqishu-052-later-literature-complete:p030",
@@ -215,7 +214,12 @@
       "book_id": "b-nanqishu-052",
       "chapter_id": "c-nanqishu-052-later-literature-complete",
       "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/052-later-literature-complete.json",
+      "quote_span": [
+        0,
+        31
+      ]
     },
     {
       "number": 52,
@@ -226,7 +230,6 @@
       "raw_count": 18,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
       "paragraph_ids": [
         "c-nanqishu-052-zuchongzhi:p001",
         "c-nanqishu-052-zuchongzhi:p002",
@@ -411,7 +414,12 @@
       "book_id": "b-nanqishu-052",
       "chapter_id": "c-nanqishu-052-zuchongzhi",
       "source_id": "s-nanqishu-052-zuchongzhi",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/052-zuchongzhi.json",
+      "quote_span": [
+        0,
+        57
+      ]
     }
   ],
   "table_occurrences": [],
@@ -421,55 +429,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-052",
       "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
-      "source": {
-        "title": "南齊書卷五十二·王智深、陸厥、崔慰祖、祖沖之、賈淵",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371079",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371079",
-        "revision_id": 2371079,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十二·王智深、陸厥、崔慰祖、祖沖之、賈淵",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi059-wangsengru/ws2371079.wikitext",
-        "raw_file_sha256": "0d21e91bd7417b412efe653110e18a597d7858db9f48f63191b88b3bf13d1364",
-        "collation_witnesses": [
-          "source-evidence/nanqi052-roll/later-literature-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
     },
     {
       "chapter_id": "c-nanqishu-052-zuchongzhi",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-052",
       "source_id": "s-nanqishu-052-zuchongzhi",
-      "source": {
-        "title": "南齊書卷五十二祖沖之完整傳數位單元",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0017/blob/787dd9a7da495542e8f17c26c96900ce37b2c211/KR2a0017_052.txt",
-        "permalink": "https://github.com/kanripo/KR2a0017/blob/787dd9a7da495542e8f17c26c96900ce37b2c211/KR2a0017_052.txt",
-        "revision_id": "787dd9a7da495542e8f17c26c96900ce37b2c211",
-        "source_commit": "787dd9a7da495542e8f17c26c96900ce37b2c211",
-        "source_blob_sha": "cd4633717db1261dceeab439080f2e7f7c63ea9d",
-        "edition": "Kanripo BASEEDITION WYG數位轉錄；未圖校",
-        "accessed_on": "2026-10-22",
-        "extent": "完整祖沖之本傳，含長篇曆法上表；不含前王逡之及後賈淵單元。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代正文及固定Kanripo數位轉錄，保來源歸屬；非MIT字體或現代全文。",
-        "license_url": "https://www.kanripo.org/",
-        "raw_file": "sources/witnesses/KR2a0017_052-787dd9a-zuchongzhi.txt",
-        "raw_sha256": "8b7a389be3484bc05ab235b7b1a22244e7a027d5022804a12b66454f36f3e8ef",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去pb/¶/換行；全部1255可見字逐碼點保留，9段為編輯分段，數理文字不改寫/轉算/省略。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
     }
   ],
   "relations": [
@@ -489,9 +456,9 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p029",
-          "quote": "　　祖沖之字文遠，范陽薊人也。祖昌，宋大匠卿。父朔之，奉朝請。",
           "subject_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0002",
-          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0016"
+          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0016",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "status": "source_attested",
@@ -516,9 +483,9 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p029",
-          "quote": "　　祖沖之字文遠，范陽薊人也。祖昌，宋大匠卿。父朔之，奉朝請。",
           "subject_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0002",
-          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0024"
+          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "status": "source_attested",
@@ -557,9 +524,9 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-          "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
           "subject_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0018"
+          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "傳首明父／祖，兩關係分存；不把祖當父、不推生母、不填排行，未作family組裝。",
@@ -598,9 +565,9 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-          "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
           "subject_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0012"
+          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0012",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "傳首明父／祖，兩關係分存；不把祖當父、不推生母、不填排行，未作family組裝。",
@@ -635,8 +602,8 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p009",
-          "quote": "又特善算永元二年沖之卒年七十二著易老莊義釋論語孝經注九章造綴述數十篇",
-          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008"
+          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "references": [
@@ -681,7 +648,6 @@
       "additional_names": [],
       "chapter_id": "c-nanqishu-052-zuchongzhi",
       "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-      "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
@@ -690,7 +656,8 @@
       "person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-052",
-      "source_id": "s-nanqishu-052-zuchongzhi"
+      "source_id": "s-nanqishu-052-zuchongzhi",
+      "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
     }
   ],
   "source_reading_cases": [
@@ -883,9 +850,9 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p029",
-          "quote": "　　祖沖之字文遠，范陽薊人也。祖昌，宋大匠卿。父朔之，奉朝請。",
           "subject_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0002",
-          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0016"
+          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0016",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "status": "source_attested",
@@ -910,9 +877,9 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p029",
-          "quote": "　　祖沖之字文遠，范陽薊人也。祖昌，宋大匠卿。父朔之，奉朝請。",
           "subject_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0002",
-          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0024"
+          "object_person_mention_id": "c-nanqishu-052-later-literature-complete:p029:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "status": "source_attested",
@@ -951,9 +918,9 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-          "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
           "subject_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0018"
+          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "傳首明父／祖，兩關係分存；不把祖當父、不推生母、不填排行，未作family組裝。",
@@ -992,9 +959,9 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p001",
-          "quote": "祖沖之字文逺范陽薊人也祖昌宋大匠卿父朔之奉朝請沖之少稽古有機思宋孝武使直華林學省賜宅宇車服解褐南徐州迎從事公府叅軍",
           "subject_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0012"
+          "object_person_mention_id": "c-nanqishu-052-zuchongzhi:p001:m0012",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "傳首明父／祖，兩關係分存；不把祖當父、不推生母、不填排行，未作family組裝。",
@@ -1042,8 +1009,8 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p039",
-          "quote": "　　沖之解鍾律，博塞當時獨絕，莫能對者。以諸葛亮有木牛流馬，乃造一器，不因風水，施機自運，不勞人力。又造千里船，於新亭江試之，日行百餘里。於樂遊苑造水碓磨，世祖親自臨視。又特善算。永元二年，沖之卒。年七十二。著《易老莊義釋》、《論語孝經注》，《九章》造《綴述》數十篇。",
-          "person_mention_id": "c-nanqishu-052-later-literature-complete:p039:m0002"
+          "person_mention_id": "c-nanqishu-052-later-literature-complete:p039:m0002",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "age_context": {
@@ -1074,8 +1041,8 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p009",
-          "quote": "又特善算永元二年沖之卒年七十二著易老莊義釋論語孝經注九章造綴述數十篇",
-          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008"
+          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "event_context": "本句卒年報齡；不倒推生年，未自行定周歲/虛歲。",
@@ -1105,8 +1072,8 @@
           "chapter_id": "c-nanqishu-052-later-literature-complete",
           "source_id": "s-nanqishu-052-later-literature-complete-ws2371079",
           "paragraph_id": "c-nanqishu-052-later-literature-complete:p039",
-          "quote": "　　沖之解鍾律，博塞當時獨絕，莫能對者。以諸葛亮有木牛流馬，乃造一器，不因風水，施機自運，不勞人力。又造千里船，於新亭江試之，日行百餘里。於樂遊苑造水碓磨，世祖親自臨視。又特善算。永元二年，沖之卒。年七十二。著《易老莊義釋》、《論語孝經注》，《九章》造《綴述》數十篇。",
-          "person_mention_id": "c-nanqishu-052-later-literature-complete:p039:m0002"
+          "person_mention_id": "c-nanqishu-052-later-literature-complete:p039:m0002",
+          "quote_passage_ref": "data/corpus/nanqishu/052-later-literature-complete.json"
         }
       ],
       "status": "source_attested",
@@ -1138,8 +1105,8 @@
             "source_id": "s-nanqishu-052-zuchongzhi",
             "chapter_id": "c-nanqishu-052-zuchongzhi",
             "paragraph_id": "c-nanqishu-052-zuchongzhi:p009",
-            "quote": "又特善算永元二年沖之卒年七十二著易老莊義釋論語孝經注九章造綴述數十篇",
-            "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008"
+            "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008",
+            "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
           }
         ],
         "references": [
@@ -1177,8 +1144,8 @@
           "source_id": "s-nanqishu-052-zuchongzhi",
           "chapter_id": "c-nanqishu-052-zuchongzhi",
           "paragraph_id": "c-nanqishu-052-zuchongzhi:p009",
-          "quote": "又特善算永元二年沖之卒年七十二著易老莊義釋論語孝經注九章造綴述數十篇",
-          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008"
+          "person_mention_id": "c-nanqishu-052-zuchongzhi:p009:m0008",
+          "quote_passage_ref": "data/corpus/nanqishu/052-zuchongzhi.json"
         }
       ],
       "interpretation_note": "本傳明卒，地點與月日未載；報齡不倒算生年，不填其他職任終。",

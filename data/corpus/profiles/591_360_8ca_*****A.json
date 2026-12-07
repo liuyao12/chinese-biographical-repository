@@ -47,8 +47,8 @@
           "chapter_id": "c-liangshu-016-wangliang-family-clauses",
           "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
           "paragraph_id": "c-liangshu-016-wangliang-family-clauses:p004",
-          "quote": "義師至新林，內外百僚皆道迎，其未能拔者，亦間路送誠款，亮獨不遣。及城內旣定，獨推亮爲首。亮出見高祖，高祖曰：「顛而不扶，安用彼相。」而弗之罪也。霸府開，以爲大司馬長史、撫軍將軍、琅邪、清河二郡太守。梁臺建，授侍中、尚書令，固讓不拜，乃爲侍中、中書監，兼尚書令。高祖受禪，遷侍中、尚書令、中軍將軍，引參佐命，封豫寧縣公，邑二千戶。天監二年，轉左光祿大夫，侍中、中軍如故。元日朝會萬國，亮辭疾不登殿，設饌別省，而語笑自若。數日，詔公卿問訊，亮無疾色，御史中丞樂藹奏大不敬，論棄市刑。詔削爵廢爲庶人。",
-          "person_mention_id": "c-liangshu-016-wangliang-family-clauses:p004:m0227"
+          "person_mention_id": "c-liangshu-016-wangliang-family-clauses:p004:m0227",
+          "quote_passage_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p006",
-          "quote": "天監二年，轉左光祿大夫。元日朝會，亮辭疾不登殿，設饌別省，語笑自若。數日，詔公卿問訊，亮無病色。御史中丞樂藹奏亮大不敬，論棄市。詔削爵，廢為庶人。",
-          "person_mention_id": "c-nanshi-023-wangliang:p006:m0052"
+          "person_mention_id": "c-nanshi-023-wangliang:p006:m0052",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "辭疾不登殿，設饌別省，而語笑自若。數日，詔公卿問訊，亮無疾色，御史中丞樂藹奏大不敬，論棄市刑。詔削爵廢爲庶人。",
       "paragraph_ids": [
         "c-liangshu-016-wangliang-family-clauses:p004"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-liangshu-016",
       "chapter_id": "c-liangshu-016-wangliang-family-clauses",
       "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json",
+      "quote_span": [
+        192,
+        247
+      ]
     },
     {
       "number": 19,
@@ -153,7 +157,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "樂藹字蔚遠，南陽淯陽人，晉尚書令廣之六世孫，世居江陵。",
       "paragraph_ids": [
         "c-liangshu-019-yueai-guang-family:p001"
       ],
@@ -186,7 +189,12 @@
       "book_id": "b-liangshu-019",
       "chapter_id": "c-liangshu-019-yueai-guang-family",
       "source_id": "s-liangshu-019-yueai-guang-family-ws2063232",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/019-yueai-guang-family.json",
+      "quote_span": [
+        0,
+        27
+      ]
     },
     {
       "number": 23,
@@ -197,7 +205,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "亮辭疾不登殿，設饌別省，語笑自若。數日，詔公卿問訊，亮無病色。御史中丞樂藹奏亮大不敬，論棄市。詔削爵，廢為庶人。",
       "paragraph_ids": [
         "c-nanshi-023-wangliang:p006"
       ],
@@ -221,7 +228,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangliang",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json",
+      "quote_span": [
+        17,
+        73
+      ]
     }
   ],
   "table_occurrences": [],
@@ -231,134 +243,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-016",
       "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
-      "source": {
-        "title": "王亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "revision_id": 1508503,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi022-wangyun/external/liang016-ws1508503.wikitext",
-        "raw_file_sha256": "40585b42092b90ee701fe144cb1093683a0916eaa4eb4e356eec7da7e7d773e6"
-      }
+      "chapter_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
     },
     {
       "chapter_id": "c-liangshu-019-yueai-guang-family",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-019",
       "source_id": "s-liangshu-019-yueai-guang-family-ws2063232",
-      "source": {
-        "title": "梁書卷19·樂藹明稱樂廣六世孫",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2063232",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2063232",
-        "revision_id": 2063232,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangliang/ws2063232.wikitext",
-        "raw_file_sha256": "4cebf4994ce2a50d77f9ea01c1aa3258fd362543a38adb4e6504ee00f8e1d6ae",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/liangshu/019-yueai-guang-family.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangliang",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "source": {
-        "title": "南史卷23·王亮",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第36至48行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                37,
-                37
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                39,
-                39
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                41,
-                41
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                43,
-                43
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                45,
-                45
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                47,
-                47
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王誕題下王亮"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json"
     }
   ],
   "relations": [
@@ -380,9 +279,9 @@
           "source_id": "s-liangshu-019-yueai-guang-family-ws2063232",
           "chapter_id": "c-liangshu-019-yueai-guang-family",
           "paragraph_id": "c-liangshu-019-yueai-guang-family:p001",
-          "quote": "樂藹字蔚遠，南陽淯陽人，晉尚書令廣之六世孫，世居江陵。",
           "subject_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0000",
-          "object_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0016"
+          "object_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0016",
+          "quote_passage_ref": "data/corpus/liangshu/019-yueai-guang-family.json"
         }
       ],
       "status": "source_attested",
@@ -406,13 +305,13 @@
       "additional_names": [],
       "chapter_id": "c-liangshu-019-yueai-guang-family",
       "paragraph_id": "c-liangshu-019-yueai-guang-family:p001",
-      "quote": "樂藹字蔚遠，南陽淯陽人，晉尚書令廣之六世孫，世居江陵。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "樂",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-019",
-      "source_id": "s-liangshu-019-yueai-guang-family-ws2063232"
+      "source_id": "s-liangshu-019-yueai-guang-family-ws2063232",
+      "quote_passage_ref": "data/corpus/liangshu/019-yueai-guang-family.json"
     }
   ],
   "person_ids": [
@@ -437,9 +336,9 @@
           "source_id": "s-liangshu-019-yueai-guang-family-ws2063232",
           "chapter_id": "c-liangshu-019-yueai-guang-family",
           "paragraph_id": "c-liangshu-019-yueai-guang-family:p001",
-          "quote": "樂藹字蔚遠，南陽淯陽人，晉尚書令廣之六世孫，世居江陵。",
           "subject_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0000",
-          "object_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0016"
+          "object_person_mention_id": "c-liangshu-019-yueai-guang-family:p001:m0016",
+          "quote_passage_ref": "data/corpus/liangshu/019-yueai-guang-family.json"
         }
       ],
       "status": "source_attested",

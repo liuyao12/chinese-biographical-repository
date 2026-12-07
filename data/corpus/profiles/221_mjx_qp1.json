@@ -21,7 +21,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "吏部尚書崔洪薦詵為左丞。及在職，嘗以事劾洪，洪怨詵，詵以公正距之，語在《洪傳》。洪聞而慚服。",
       "paragraph_ids": [
         "c-jinshu-052-xi-shen:p011"
       ],
@@ -81,7 +80,12 @@
       "book_id": "b-jinshu-052",
       "chapter_id": "c-jinshu-052-xi-shen",
       "source_id": "s-jinshu-052-xi-shen-ws2604575",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/052-xi-shen.json",
+      "quote_span": [
+        0,
+        46
+      ]
     },
     {
       "number": 60,
@@ -92,7 +96,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。祖招，魏雁門太守。秀博辯有文才，性豪俠，弱冠得美名，為太保衛瓘、尚書崔洪所知。太康中，調補新安令，累遷司空從事中郎。與帝舅王愷素相輕侮，愷諷司隸荀愷奏秀夜在道中載高平國守士田興妻。秀即表訴被誣，論愷穢行，文辭亢厲，以譏抵外戚。于時朝臣雖多證明其行，而秀盛名美譽由是而損，遂",
       "paragraph_ids": [
         "c-jinshu-060-qianxiu:p001"
       ],
@@ -116,7 +119,12 @@
       "book_id": "b-jinshu-060",
       "chapter_id": "c-jinshu-060-qianxiu",
       "source_id": "s-jinshu-060-qianxiu-ws2413335",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/060-qianxiu.json",
+      "quote_span": [
+        13,
+        150
+      ]
     }
   ],
   "table_occurrences": [],
@@ -126,52 +134,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-052",
       "source_id": "s-jinshu-052-xi-shen-ws2604575",
-      "source": {
-        "title": "晉書卷五十二·郤詵",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "revision_id": 2604575,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十二·郤詵",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/external/jin052-ws2604575.wikitext",
-        "raw_file_sha256": "bc23c6fb49d83914c3f16c54b867415d8da7e44bee413a61cefb0c18cac5a212",
-        "collation_witnesses": [
-          "source-evidence/jin052-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/052-xi-shen.json"
     },
     {
       "chapter_id": "c-jinshu-060-qianxiu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-060",
       "source_id": "s-jinshu-060-qianxiu-ws2413335",
-      "source": {
-        "title": "晉書卷六十·牽秀",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "revision_id": 2413335,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十·牽秀",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin060-roll/ws2413335.wikitext",
-        "raw_file_sha256": "672a23c2f4dfdcdbd4f29d98e5bc94bacbf82cba6e5759da81c2a7f6add365ef",
-        "collation_witnesses": [
-          "source-evidence/jin060-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/060-qianxiu.json"
     }
   ],
   "relations": [],

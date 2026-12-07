@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "貴，蔑棄倚門之訓，乾沒不逞之間，斯才也而有斯行也，天之所賦，何其駁歟！正叔含咀藝文，履危居正，安其身而後動，契其心而後言，著論究人道之綱，裁箴懸乘輿之鑒，可謂玉質而金相者矣。孟陽鏤石之文，見奇于張敏；《蒙汜》之詠，取重于傅玄，為名流之所挹，亦當代之文宗矣。景陽摛光王府，棣萼",
       "paragraph_ids": [
         "c-jinshu-055-appraisal:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-appraisal",
       "source_id": "s-jinshu-055-appraisal-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-appraisal.json",
+      "quote_span": [
+        157,
+        294
+      ]
     },
     {
       "number": 55,
@@ -56,7 +60,6 @@
       "raw_count": 7,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "岳從子尼。尼字正叔。祖勖，漢東海相。父滿，平原內史。並以學行稱。尼少有清才，與岳俱以文章見知。性靜退不競，唯以勤學著述為事。著《安身論》以明所守，其辭曰：",
       "paragraph_ids": [
         "c-jinshu-055-pan-ni:p001",
         "c-jinshu-055-pan-ni:p018",
@@ -136,7 +139,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-pan-ni",
       "source_id": "s-jinshu-055-pan-ni-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-pan-ni.json",
+      "quote_span": [
+        0,
+        77
+      ]
     }
   ],
   "table_occurrences": [],
@@ -146,52 +154,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-appraisal-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·史評",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·史評",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-appraisal.json"
     },
     {
       "chapter_id": "c-jinshu-055-pan-ni",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-pan-ni-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·潘尼",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·潘尼",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-pan-ni.json"
     }
   ],
   "relations": [
@@ -210,9 +180,9 @@
           "chapter_id": "c-jinshu-055-pan-ni",
           "source_id": "s-jinshu-055-pan-ni-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-ni:p001",
-          "quote": "岳從子尼。尼字正叔。祖勖，漢東海相。父滿，平原內史。並以學行稱。尼少有清才，與岳俱以文章見知。性靜退不競，唯以勤學著述為事。著《安身論》以明所守，其辭曰：",
           "subject_person_mention_id": "c-jinshu-055-pan-ni:p001:m0003",
-          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0011"
+          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0011",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-ni.json"
         }
       ],
       "status": "source_attested",
@@ -236,9 +206,9 @@
           "chapter_id": "c-jinshu-055-pan-ni",
           "source_id": "s-jinshu-055-pan-ni-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-ni:p001",
-          "quote": "岳從子尼。尼字正叔。祖勖，漢東海相。父滿，平原內史。並以學行稱。尼少有清才，與岳俱以文章見知。性靜退不競，唯以勤學著述為事。著《安身論》以明所守，其辭曰：",
           "subject_person_mention_id": "c-jinshu-055-pan-ni:p001:m0003",
-          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0019"
+          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0019",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-ni.json"
         }
       ],
       "status": "source_attested",
@@ -627,9 +597,9 @@
           "chapter_id": "c-jinshu-055-pan-ni",
           "source_id": "s-jinshu-055-pan-ni-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-ni:p001",
-          "quote": "岳從子尼。尼字正叔。祖勖，漢東海相。父滿，平原內史。並以學行稱。尼少有清才，與岳俱以文章見知。性靜退不競，唯以勤學著述為事。著《安身論》以明所守，其辭曰：",
           "subject_person_mention_id": "c-jinshu-055-pan-ni:p001:m0003",
-          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0011"
+          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0011",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-ni.json"
         }
       ],
       "status": "source_attested",
@@ -653,9 +623,9 @@
           "chapter_id": "c-jinshu-055-pan-ni",
           "source_id": "s-jinshu-055-pan-ni-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-ni:p001",
-          "quote": "岳從子尼。尼字正叔。祖勖，漢東海相。父滿，平原內史。並以學行稱。尼少有清才，與岳俱以文章見知。性靜退不競，唯以勤學著述為事。著《安身論》以明所守，其辭曰：",
           "subject_person_mention_id": "c-jinshu-055-pan-ni:p001:m0003",
-          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0019"
+          "object_person_mention_id": "c-jinshu-055-pan-ni:p001:m0019",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-ni.json"
         }
       ],
       "status": "source_attested",
@@ -686,8 +656,8 @@
           "chapter_id": "c-jinshu-055-pan-ni",
           "source_id": "s-jinshu-055-pan-ni-ws2316433",
           "paragraph_id": "c-jinshu-055-pan-ni:p024",
-          "quote": "及趙王倫篡位，孫秀專政，忠良之士皆罹禍酷。尼遂疾篤，取假拜掃墳墓。聞齊王冏起義，乃赴許昌。冏引為參軍，與謀時務，兼管書記。事平，封安昌公。歷黃門侍郎、散騎常侍、侍中、秘書監。永興末，為中書令。時三王戰爭，皇家多故，尼職居顯要，從容而已。雖憂虞不及，而備嘗艱難。永嘉中，遷太常卿。洛陽將沒，攜家屬東出成皋，欲還鄉里。道遇賊，不得前，病卒於塢壁，年六十餘。",
-          "person_mention_id": "c-jinshu-055-pan-ni:p024:m0021"
+          "person_mention_id": "c-jinshu-055-pan-ni:p024:m0021",
+          "quote_passage_ref": "data/corpus/jinshu/055-pan-ni.json"
         }
       ],
       "status": "source_attested",

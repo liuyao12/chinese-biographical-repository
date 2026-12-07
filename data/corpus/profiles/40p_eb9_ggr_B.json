@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-057-yu-sons",
           "source_id": "s-sanguozhi-057-yu-sons",
           "paragraph_id": "c-sanguozhi-057-yu-sons:line034-pei02-01",
-          "quote": "《会稽典录》曰：忠字世方，翻第五子。贞固幹事，好识人物，造吴郡陆机於童龀之年，称上虞魏迁於无名之初，终皆远致，为著闻之士。交同县王岐於孤宦之族，仕进先至宜都太守，忠乃代之。晋征吴，忠与夷道监陆晏、晏弟中夏督景坚守不下，城溃被害。忠子谭，字思奥。",
-          "person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0095"
+          "person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0095",
+          "quote_passage_ref": "data/corpus/sanguozhi/057-yu-sons.json"
         }
       ],
       "attestations": [
@@ -85,8 +85,8 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line087",
-          "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數十篇也。二月壬戌，晏為王浚別軍所殺。癸亥，景亦遇害，時年三十一。景妻，孫皓適妹，與景俱張承外孫也。",
-          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005"
+          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "attestations": [
@@ -133,8 +133,8 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line087",
-          "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數十篇也。二月壬戌，晏為王浚別軍所殺。癸亥，景亦遇害，時年三十一。景妻，孫皓適妹，與景俱張承外孫也。",
-          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005"
+          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "attestations": [
@@ -166,7 +166,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。交同县王岐於孤宦之族，仕进先至宜都太守，忠乃代之。晋征吴，忠与夷道监陆晏、晏弟中夏督景坚守不下，城溃被害。忠子谭，字思奥。",
       "paragraph_ids": [
         "c-sanguozhi-057-yu-sons:line034-pei02-01"
       ],
@@ -199,7 +198,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-yu-sons",
       "source_id": "s-sanguozhi-057-yu-sons",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-yu-sons.json",
+      "quote_span": [
+        60,
+        122
+      ]
     },
     {
       "number": 58,
@@ -210,7 +214,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數",
       "paragraph_ids": [
         "c-sanguozhi-058-lukang:line087"
       ],
@@ -261,7 +264,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-lukang",
       "source_id": "s-sanguozhi-058-lukang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json",
+      "quote_span": [
+        0,
+        106
+      ]
     }
   ],
   "table_occurrences": [],
@@ -271,55 +279,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-yu-sons",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第34至34行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "original_parent_heading": "虞翻",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-yu-sons/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-yu-sons.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-lukang",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-lukang",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第60至87行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lukang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json"
     }
   ],
   "relations": [
@@ -338,9 +305,9 @@
           "chapter_id": "c-sanguozhi-057-yu-sons",
           "source_id": "s-sanguozhi-057-yu-sons",
           "paragraph_id": "c-sanguozhi-057-yu-sons:line034-pei02-01",
-          "quote": "《会稽典录》曰：忠字世方，翻第五子。贞固幹事，好识人物，造吴郡陆机於童龀之年，称上虞魏迁於无名之初，终皆远致，为著闻之士。交同县王岐於孤宦之族，仕进先至宜都太守，忠乃代之。晋征吴，忠与夷道监陆晏、晏弟中夏督景坚守不下，城溃被害。忠子谭，字思奥。",
           "subject_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0095",
-          "object_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0103"
+          "object_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0103",
+          "quote_passage_ref": "data/corpus/sanguozhi/057-yu-sons.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -364,9 +331,9 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line087",
-          "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數十篇也。二月壬戌，晏為王浚別軍所殺。癸亥，景亦遇害，時年三十一。景妻，孫皓適妹，與景俱張承外孫也。",
           "subject_person_mention_id": "c-sanguozhi-058-lukang:line087:m0005",
-          "object_person_mention_id": "c-sanguozhi-058-lukang:line087:m0021"
+          "object_person_mention_id": "c-sanguozhi-058-lukang:line087:m0021",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -402,9 +369,9 @@
           "chapter_id": "c-sanguozhi-057-yu-sons",
           "source_id": "s-sanguozhi-057-yu-sons",
           "paragraph_id": "c-sanguozhi-057-yu-sons:line034-pei02-01",
-          "quote": "《会稽典录》曰：忠字世方，翻第五子。贞固幹事，好识人物，造吴郡陆机於童龀之年，称上虞魏迁於无名之初，终皆远致，为著闻之士。交同县王岐於孤宦之族，仕进先至宜都太守，忠乃代之。晋征吴，忠与夷道监陆晏、晏弟中夏督景坚守不下，城溃被害。忠子谭，字思奥。",
           "subject_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0095",
-          "object_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0103"
+          "object_person_mention_id": "c-sanguozhi-057-yu-sons:line034-pei02-01:m0103",
+          "quote_passage_ref": "data/corpus/sanguozhi/057-yu-sons.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -428,9 +395,9 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line087",
-          "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數十篇也。二月壬戌，晏為王浚別軍所殺。癸亥，景亦遇害，時年三十一。景妻，孫皓適妹，與景俱張承外孫也。",
           "subject_person_mention_id": "c-sanguozhi-058-lukang:line087:m0005",
-          "object_person_mention_id": "c-sanguozhi-058-lukang:line087:m0021"
+          "object_person_mention_id": "c-sanguozhi-058-lukang:line087:m0021",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -455,8 +422,8 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line087",
-          "quote": "秋遂卒，子晏嗣。晏及弟景、玄、機、雲、分領抗兵。晏為裨將軍、夷道監。天紀四年，晉軍伐吳，龍驤將軍王浚順流東下。所至輒克，終如抗慮。景字士仁，以尚公主拜騎都尉，封毗陵侯，既領抗兵，拜偏將軍、中夏督，澡身好學，著書數十篇也。二月壬戌，晏為王浚別軍所殺。癸亥，景亦遇害，時年三十一。景妻，孫皓適妹，與景俱張承外孫也。",
-          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005"
+          "person_mention_id": "c-sanguozhi-058-lukang:line087:m0005",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "interpretation_note": "本來源所記。",

@@ -47,8 +47,8 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p001",
-          "quote": "高祖德皇后郗氏，諱徽，高平金鄉人也。祖紹，國子祭酒，領東海王師。父燁，太子舍人，早卒。",
-          "person_mention_id": "c-liangshu-007-xihui:p001:m0033"
+          "person_mention_id": "c-liangshu-007-xihui:p001:m0033",
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "source_id": "s-nanshi-012-xihui-ws2060595",
           "chapter_id": "c-nanshi-012-xihui",
           "paragraph_id": "c-nanshi-012-xihui:p001",
-          "quote": "武德郗皇后諱徽，高平金鄉人也。祖紹，宋國子祭酒、領東海王師。父曄，太子舍人，早卒。后母宋文帝女尋陽公主也，方娠，夢當生貴子。及后生，有赤光照室，器物盡明，家人怪之。巫言此女光高，將有所妨，乃于水濱祓除之。",
-          "person_mention_id": "c-nanshi-012-xihui:p001:m0031"
+          "person_mention_id": "c-nanshi-012-xihui:p001:m0031",
+          "quote_passage_ref": "data/corpus/nanshi/012-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -118,7 +118,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "高祖德皇后郗氏，諱徽，高平金鄉人也。祖紹，國子祭酒，領東海王師。父燁，太子舍人，早卒。",
       "paragraph_ids": [
         "c-liangshu-007-xihui:p001",
         "c-liangshu-007-xihui:p005"
@@ -170,7 +169,12 @@
       "book_id": "b-liangshu-007",
       "chapter_id": "c-liangshu-007-xihui",
       "source_id": "s-liangshu-007-xihui-ws1566494",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/007-xihui.json",
+      "quote_span": [
+        0,
+        43
+      ]
     },
     {
       "number": 12,
@@ -181,7 +185,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "武德郗皇后諱徽，高平金鄉人也。祖紹，宋國子祭酒、領東海王師。父曄，太子舍人，早卒。后母宋文帝女尋陽公主也，方娠，夢當生貴子。及后生，有赤光照室，器物盡明，家人怪之。巫言此女光高，將有所妨，乃于水濱祓除之。",
       "paragraph_ids": [
         "c-nanshi-012-xihui:p001",
         "c-nanshi-012-xihui:p002"
@@ -215,7 +218,12 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-xihui",
       "source_id": "s-nanshi-012-xihui-ws2060595",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/012-xihui.json",
+      "quote_span": [
+        0,
+        102
+      ]
     }
   ],
   "table_occurrences": [],
@@ -225,114 +233,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-007",
       "source_id": "s-liangshu-007-xihui-ws1566494",
-      "source": {
-        "title": "梁書卷7·高祖郗皇后與郗燁、尋陽公主、郗泛",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "revision_id": 1566494,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "郗皇后原題全段，包含傳內家屬受贈、降封與議諡。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu007-ws1566494.wikitext",
-        "raw_file_sha256": "21670cf990a423b37ee0c2c543213171ea42439e787c2dd671af5f6868b47e3d",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                24,
-                24
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1566494
-            },
-            {
-              "source_lines": [
-                26,
-                26
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1566494
-            },
-            {
-              "source_lines": [
-                28,
-                28
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1566494
-            },
-            {
-              "source_lines": [
-                30,
-                30
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1566494
-            }
-          ]
-        },
-        "section_locator": "高祖郗皇后與郗燁、尋陽公主、郗泛"
-      }
+      "chapter_ref": "data/corpus/liangshu/007-xihui.json"
     },
     {
       "chapter_id": "c-nanshi-012-xihui",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-xihui-ws2060595",
-      "source": {
-        "title": "南史卷12·武德郗皇后",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "revision_id": 2060595,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "郗皇后原題全段，包含傳內家屬受贈、降封與議諡。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang021-wangfen-family/ws2060595.wikitext",
-        "raw_file_sha256": "824ea646232a633c4834f212ae72df29a2a790d8c17e6792764b1d4338baf929",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                25,
-                25
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2060595
-            },
-            {
-              "source_lines": [
-                27,
-                27
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2060595
-            }
-          ]
-        },
-        "section_locator": "武德郗皇后"
-      }
+      "chapter_ref": "data/corpus/nanshi/012-xihui.json"
     }
   ],
   "relations": [
@@ -353,7 +261,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p001",
-          "quote": "高祖德皇后郗氏，諱徽，高平金鄉人也。祖紹，國子祭酒，領東海王師。父燁，太子舍人，早卒。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-xihui:p001:m0033",
           "relationship_anchor": {
@@ -361,7 +268,8 @@
             "surface": "父燁",
             "start": 32,
             "end": 34
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -387,7 +295,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_reference_id": "c-liangshu-007-xihui:p005:r0000",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0002",
           "relationship_anchor": {
@@ -395,7 +302,8 @@
             "surface": "后父燁",
             "start": 0,
             "end": 3
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -420,7 +328,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p005:m0013",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0019",
           "relationship_anchor": {
@@ -428,7 +335,8 @@
             "surface": "燁尚宋文帝女尋陽公主",
             "start": 13,
             "end": 23
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -454,7 +362,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p005:m0035",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0033",
           "relationship_anchor": {
@@ -462,7 +369,8 @@
             "surface": "燁子泛",
             "start": 33,
             "end": 36
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -488,7 +396,6 @@
           "source_id": "s-nanshi-012-xihui-ws2060595",
           "chapter_id": "c-nanshi-012-xihui",
           "paragraph_id": "c-nanshi-012-xihui:p001",
-          "quote": "武德郗皇后諱徽，高平金鄉人也。祖紹，宋國子祭酒、領東海王師。父曄，太子舍人，早卒。后母宋文帝女尋陽公主也，方娠，夢當生貴子。及后生，有赤光照室，器物盡明，家人怪之。巫言此女光高，將有所妨，乃于水濱祓除之。",
           "subject_person_mention_id": "c-nanshi-012-xihui:p001:m0006",
           "object_person_mention_id": "c-nanshi-012-xihui:p001:m0031",
           "relationship_anchor": {
@@ -496,7 +403,8 @@
             "surface": "父曄",
             "start": 30,
             "end": 32
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -535,7 +443,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p001",
-          "quote": "高祖德皇后郗氏，諱徽，高平金鄉人也。祖紹，國子祭酒，領東海王師。父燁，太子舍人，早卒。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-xihui:p001:m0033",
           "relationship_anchor": {
@@ -543,7 +450,8 @@
             "surface": "父燁",
             "start": 32,
             "end": 34
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -569,7 +477,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_reference_id": "c-liangshu-007-xihui:p005:r0000",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0002",
           "relationship_anchor": {
@@ -577,7 +484,8 @@
             "surface": "后父燁",
             "start": 0,
             "end": 3
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -602,7 +510,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p005:m0013",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0019",
           "relationship_anchor": {
@@ -610,7 +517,8 @@
             "surface": "燁尚宋文帝女尋陽公主",
             "start": 13,
             "end": 23
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -636,7 +544,6 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p005",
-          "quote": "后父燁，詔贈金紫光祿大夫。燁尚宋文帝女尋陽公主，齊初降封松滋縣君。燁子泛，中軍臨川王記室參軍。",
           "subject_person_mention_id": "c-liangshu-007-xihui:p005:m0035",
           "object_person_mention_id": "c-liangshu-007-xihui:p005:m0033",
           "relationship_anchor": {
@@ -644,7 +551,8 @@
             "surface": "燁子泛",
             "start": 33,
             "end": 36
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -670,7 +578,6 @@
           "source_id": "s-nanshi-012-xihui-ws2060595",
           "chapter_id": "c-nanshi-012-xihui",
           "paragraph_id": "c-nanshi-012-xihui:p001",
-          "quote": "武德郗皇后諱徽，高平金鄉人也。祖紹，宋國子祭酒、領東海王師。父曄，太子舍人，早卒。后母宋文帝女尋陽公主也，方娠，夢當生貴子。及后生，有赤光照室，器物盡明，家人怪之。巫言此女光高，將有所妨，乃于水濱祓除之。",
           "subject_person_mention_id": "c-nanshi-012-xihui:p001:m0006",
           "object_person_mention_id": "c-nanshi-012-xihui:p001:m0031",
           "relationship_anchor": {
@@ -678,7 +585,8 @@
             "surface": "父曄",
             "start": 30,
             "end": 32
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -709,8 +617,8 @@
           "source_id": "s-liangshu-007-xihui-ws1566494",
           "chapter_id": "c-liangshu-007-xihui",
           "paragraph_id": "c-liangshu-007-xihui:p001",
-          "quote": "高祖德皇后郗氏，諱徽，高平金鄉人也。祖紹，國子祭酒，領東海王師。父燁，太子舍人，早卒。",
-          "person_mention_id": "c-liangshu-007-xihui:p001:m0033"
+          "person_mention_id": "c-liangshu-007-xihui:p001:m0033",
+          "quote_passage_ref": "data/corpus/liangshu/007-xihui.json"
         }
       ],
       "status": "source_attested",
@@ -738,8 +646,8 @@
           "source_id": "s-nanshi-012-xihui-ws2060595",
           "chapter_id": "c-nanshi-012-xihui",
           "paragraph_id": "c-nanshi-012-xihui:p001",
-          "quote": "武德郗皇后諱徽，高平金鄉人也。祖紹，宋國子祭酒、領東海王師。父曄，太子舍人，早卒。后母宋文帝女尋陽公主也，方娠，夢當生貴子。及后生，有赤光照室，器物盡明，家人怪之。巫言此女光高，將有所妨，乃于水濱祓除之。",
-          "person_mention_id": "c-nanshi-012-xihui:p001:m0031"
+          "person_mention_id": "c-nanshi-012-xihui:p001:m0031",
+          "quote_passage_ref": "data/corpus/nanshi/012-xihui.json"
         }
       ],
       "status": "source_attested",

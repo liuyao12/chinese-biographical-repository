@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "御史中丞任昉因奏縝妄陳褒貶，請免縝官。詔可。亮因屏居閉掃，不通賓客。遭母憂，居喪盡禮。後為中書監，加散騎常侍。卒，諡煬子。",
       "paragraph_ids": [
         "c-nanshi-023-wangliang:p007"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangliang",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json",
+      "quote_span": [
+        87,
+        148
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,107 +58,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-016",
       "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
-      "source": {
-        "title": "王亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "revision_id": 1508503,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi022-wangyun/external/liang016-ws1508503.wikitext",
-        "raw_file_sha256": "40585b42092b90ee701fe144cb1093683a0916eaa4eb4e356eec7da7e7d773e6"
-      }
+      "chapter_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangliang",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "source": {
-        "title": "南史卷23·王亮",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第36至48行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                37,
-                37
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                39,
-                39
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                41,
-                41
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                43,
-                43
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                45,
-                45
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                47,
-                47
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王誕題下王亮"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json"
     }
   ],
   "relations": [
@@ -174,9 +85,9 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p007",
-          "quote": "四年，帝宴華光殿，求讜言。尚書左丞范縝起曰：「司徒謝朏本有虛名，陛下擢之如此；前尚書令王亮頗有政體，陛下棄之如彼。愚臣所不知。」帝變色曰：「卿可更餘言。」縝固執不已，帝不悅。御史中丞任昉因奏縝妄陳褒貶，請免縝官。詔可。亮因屏居閉掃，不通賓客。遭母憂，居喪盡禮。後為中書監，加散騎常侍。卒，諡煬子。",
           "subject_person_mention_id": "c-nanshi-023-wangliang:p007:m0109",
-          "object_person_mention_id": "c-nanshi-023-wangliang:p007:m0122"
+          "object_person_mention_id": "c-nanshi-023-wangliang:p007:m0122",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",
@@ -201,12 +112,12 @@
       "surface": "母",
       "person_id": "mp1_n0s_rk5",
       "referent_role": "third_person",
-      "quote": "詔聞可。璽書詰縝曰：「亮少乏才能，無聞時輩，昔經冒入羣英，相與豈薄，晚節諂事江祏，爲吏部，末協附梅蟲兒、茹法珍，遂執昏政。比屋罹禍，盡家塗炭，四海沸騰，天下橫潰，此誰之咎！食亂君之祿，不死於治世。亮協固凶黨，作威作福，靡衣玉食，女樂盈房，勢危事逼，自相吞噬。建石首題，啓靡請罪。朕錄其白旗之來，貰其旣往之咎。亮反覆不忠，姦賄彰暴，有何可論！妄相談述，具以狀對。」所詰十條，縝答支離而已。亮因屏居閉掃，不通賓客。遭母憂，居喪盡禮。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-liangshu-016-wangliang-family-clauses",
       "book_id": "b-liangshu-016",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503"
+      "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
+      "quote_passage_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
     }
   ],
   "person_ids": [
@@ -229,9 +140,9 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p007",
-          "quote": "四年，帝宴華光殿，求讜言。尚書左丞范縝起曰：「司徒謝朏本有虛名，陛下擢之如此；前尚書令王亮頗有政體，陛下棄之如彼。愚臣所不知。」帝變色曰：「卿可更餘言。」縝固執不已，帝不悅。御史中丞任昉因奏縝妄陳褒貶，請免縝官。詔可。亮因屏居閉掃，不通賓客。遭母憂，居喪盡禮。後為中書監，加散騎常侍。卒，諡煬子。",
           "subject_person_mention_id": "c-nanshi-023-wangliang:p007:m0109",
-          "object_person_mention_id": "c-nanshi-023-wangliang:p007:m0122"
+          "object_person_mention_id": "c-nanshi-023-wangliang:p007:m0122",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",
@@ -262,8 +173,8 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p007",
-          "quote": "四年，帝宴華光殿，求讜言。尚書左丞范縝起曰：「司徒謝朏本有虛名，陛下擢之如此；前尚書令王亮頗有政體，陛下棄之如彼。愚臣所不知。」帝變色曰：「卿可更餘言。」縝固執不已，帝不悅。御史中丞任昉因奏縝妄陳褒貶，請免縝官。詔可。亮因屏居閉掃，不通賓客。遭母憂，居喪盡禮。後為中書監，加散騎常侍。卒，諡煬子。",
-          "person_mention_id": "c-nanshi-023-wangliang:p007:m0122"
+          "person_mention_id": "c-nanshi-023-wangliang:p007:m0122",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",

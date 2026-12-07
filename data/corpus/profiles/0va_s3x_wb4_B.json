@@ -23,7 +23,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，素與高祖相善，梁太清中為東陽太守。侯景平後，元帝徵為少府卿。荊州陷，蕭詧署金紫光祿大夫。",
       "paragraph_ids": [
         "c-chenshu-023-shenjunli-complete:p001"
       ],
@@ -47,7 +46,12 @@
       "book_id": "b-chenshu-023",
       "chapter_id": "c-chenshu-023-shenjunli-complete",
       "source_id": "s-chenshu-023-shenjunli-complete-ws1514496",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/023-shenjunli-complete.json",
+      "quote_span": [
+        24,
+        69
+      ]
     },
     {
       "number": 48,
@@ -58,7 +62,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "蕭詧字理孫，蘭陵人也，梁武帝之孫，昭明太子統之第三子。",
       "paragraph_ids": [
         "c-zhoushu-048-shenwuhua-xiao:p001",
         "c-zhoushu-048-shenwuhua-xiao:p002",
@@ -111,7 +114,12 @@
       "book_id": "b-zhoushu-048",
       "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
       "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
-      "work_title": "周書"
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json",
+      "quote_span": [
+        0,
+        27
+      ]
     },
     {
       "number": 164,
@@ -122,7 +130,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "楊忠圍汝南，李素戰死。二月，乙亥，城陷，執邵陵攜王綸，殺之，投屍江岸；岳陽王察取而葬之。",
       "paragraph_ids": [
         "c-zizhitongjian-164-xiaolun-death:p001"
       ],
@@ -146,7 +153,12 @@
       "book_id": "b-zizhitongjian-164",
       "chapter_id": "c-zizhitongjian-164-xiaolun-death",
       "source_id": "s-zizhitongjian-164-xiaolun-death-ws2310031",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/164-xiaolun-death.json",
+      "quote_span": [
+        1,
+        45
+      ]
     }
   ],
   "table_occurrences": [],
@@ -156,74 +168,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-023",
       "source_id": "s-chenshu-023-shenjunli-complete-ws1514496",
-      "source": {
-        "title": "陳書卷二十三·沈君理與諸弟",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "revision_id": 1514496,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十三·沈君理與諸弟",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/chenshu/chenshu023-ws1514496.wikitext",
-        "raw_file_sha256": "c2a284e02e38025663289282e4f2050b5f225012ab2bec7615b33105d877a4e6"
-      }
+      "chapter_ref": "data/corpus/chenshu/023-shenjunli-complete.json"
     },
     {
       "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
       "work_id": "w-zhoushu",
       "book_id": "b-zhoushu-048",
       "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
-      "source": {
-        "title": "周書卷48·蕭氏身分與沈君公所從諸王",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2432546",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2432546",
-        "revision_id": 2432546,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "所涉人物原名、實際親屬及紀年。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-shenwuhua/ws2432546.wikitext",
-        "raw_file_sha256": "e8825437ff68bc418b92687f78479e17bd0c30c49585b732013b13d42f21cd6d",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "蕭氏身分與沈君公所從諸王"
-      }
+      "chapter_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
     },
     {
       "chapter_id": "c-zizhitongjian-164-xiaolun-death",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-164",
       "source_id": "s-zizhitongjian-164-xiaolun-death-ws2310031",
-      "source": {
-        "title": "資治通鑑卷一六四·蕭綸遇害",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2310031",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2310031",
-        "revision_id": 2310031,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "資治通鑑卷一六四·蕭綸遇害",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nan023-wangmai/ws2310031.wikitext",
-        "raw_file_sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/164-xiaolun-death.json"
     }
   ],
   "relations": [
@@ -253,7 +212,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p001",
-          "quote": "蕭詧字理孫，蘭陵人也，梁武帝之孫，昭明太子統之第三子。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p001:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p001:m0021",
           "relationship_anchor": {
@@ -261,7 +219,8 @@
             "surface": "昭明太子統之第三子",
             "start": 17,
             "end": 26
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",
@@ -296,7 +255,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p002",
-          "quote": "巋字仁遠，詧之第三子也。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p002:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p002:m0005",
           "relationship_anchor": {
@@ -304,7 +262,8 @@
             "surface": "詧之第三子",
             "start": 5,
             "end": 10
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",
@@ -339,7 +298,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p003",
-          "quote": "巖字義遠，詧第五子也。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p003:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p003:m0005",
           "relationship_anchor": {
@@ -347,7 +305,8 @@
             "surface": "詧第五子",
             "start": 5,
             "end": 9
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",
@@ -373,13 +332,13 @@
       "additional_names": [],
       "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
       "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p001",
-      "quote": "蕭詧字理孫，蘭陵人也，梁武帝之孫，昭明太子統之第三子。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "蕭",
       "work_id": "w-zhoushu",
       "book_id": "b-zhoushu-048",
-      "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546"
+      "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
+      "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
     }
   ],
   "person_ids": [
@@ -412,7 +371,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p001",
-          "quote": "蕭詧字理孫，蘭陵人也，梁武帝之孫，昭明太子統之第三子。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p001:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p001:m0021",
           "relationship_anchor": {
@@ -420,7 +378,8 @@
             "surface": "昭明太子統之第三子",
             "start": 17,
             "end": 26
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",
@@ -455,7 +414,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p002",
-          "quote": "巋字仁遠，詧之第三子也。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p002:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p002:m0005",
           "relationship_anchor": {
@@ -463,7 +421,8 @@
             "surface": "詧之第三子",
             "start": 5,
             "end": 10
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",
@@ -498,7 +457,6 @@
           "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
           "chapter_id": "c-zhoushu-048-shenwuhua-xiao",
           "paragraph_id": "c-zhoushu-048-shenwuhua-xiao:p003",
-          "quote": "巖字義遠，詧第五子也。",
           "subject_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p003:m0000",
           "object_person_mention_id": "c-zhoushu-048-shenwuhua-xiao:p003:m0005",
           "relationship_anchor": {
@@ -506,7 +464,8 @@
             "surface": "詧第五子",
             "start": 5,
             "end": 9
-          }
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
         }
       ],
       "status": "source_attested",

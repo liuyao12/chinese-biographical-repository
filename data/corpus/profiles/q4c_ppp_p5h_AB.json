@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "秋夫生道度、叔向，皆能精其業。",
       "paragraph_ids": [
         "c-nanshi-032-zilong-xu:p003",
         "c-nanshi-032-zilong-xu:p004"
@@ -54,7 +53,12 @@
       "book_id": "b-nanshi-032",
       "chapter_id": "c-nanshi-032-zilong-xu",
       "source_id": "s-nanshi-032-zilong-xu-ws1494939",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/032-zilong-xu.json",
+      "quote_span": [
+        0,
+        15
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,28 +68,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-032",
       "source_id": "s-nanshi-032-zilong-xu-ws1494939",
-      "source": {
-        "title": "南史卷32·醫者徐嗣伯、文伯的父系",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1494939",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1494939",
-        "revision_id": 1494939,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "子隆傳婚姻、紀年、報齡或用典相應原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanqi040-zilong/ws1494939.wikitext",
-        "raw_file_sha256": "15c2de7372e19c4330803394c90b8fb62ace4280a0a8b70cd6afc5ecd8c863e5",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "醫者徐嗣伯、文伯的父系"
-      }
+      "chapter_ref": "data/corpus/nanshi/032-zilong-xu.json"
     }
   ],
   "relations": [
@@ -106,7 +89,6 @@
           "source_id": "s-nanshi-032-zilong-xu-ws1494939",
           "chapter_id": "c-nanshi-032-zilong-xu",
           "paragraph_id": "c-nanshi-032-zilong-xu:p003",
-          "quote": "秋夫生道度、叔向，皆能精其業。",
           "subject_person_mention_id": "c-nanshi-032-zilong-xu:p003:m0006",
           "object_person_mention_id": "c-nanshi-032-zilong-xu:p003:m0000",
           "relationship_anchor": {
@@ -114,7 +96,8 @@
             "surface": "秋夫生道度、叔向",
             "start": 0,
             "end": 8
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/032-zilong-xu.json"
         }
       ],
       "status": "source_attested",
@@ -140,7 +123,6 @@
           "source_id": "s-nanshi-032-zilong-xu-ws1494939",
           "chapter_id": "c-nanshi-032-zilong-xu",
           "paragraph_id": "c-nanshi-032-zilong-xu:p004",
-          "quote": "道度生文伯，叔向生嗣伯。",
           "subject_person_mention_id": "c-nanshi-032-zilong-xu:p004:m0009",
           "object_person_mention_id": "c-nanshi-032-zilong-xu:p004:m0006",
           "relationship_anchor": {
@@ -148,7 +130,8 @@
             "surface": "叔向生嗣伯",
             "start": 6,
             "end": 11
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/032-zilong-xu.json"
         }
       ],
       "status": "source_attested",
@@ -186,7 +169,6 @@
           "source_id": "s-nanshi-032-zilong-xu-ws1494939",
           "chapter_id": "c-nanshi-032-zilong-xu",
           "paragraph_id": "c-nanshi-032-zilong-xu:p003",
-          "quote": "秋夫生道度、叔向，皆能精其業。",
           "subject_person_mention_id": "c-nanshi-032-zilong-xu:p003:m0006",
           "object_person_mention_id": "c-nanshi-032-zilong-xu:p003:m0000",
           "relationship_anchor": {
@@ -194,7 +176,8 @@
             "surface": "秋夫生道度、叔向",
             "start": 0,
             "end": 8
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/032-zilong-xu.json"
         }
       ],
       "status": "source_attested",
@@ -220,7 +203,6 @@
           "source_id": "s-nanshi-032-zilong-xu-ws1494939",
           "chapter_id": "c-nanshi-032-zilong-xu",
           "paragraph_id": "c-nanshi-032-zilong-xu:p004",
-          "quote": "道度生文伯，叔向生嗣伯。",
           "subject_person_mention_id": "c-nanshi-032-zilong-xu:p004:m0009",
           "object_person_mention_id": "c-nanshi-032-zilong-xu:p004:m0006",
           "relationship_anchor": {
@@ -228,7 +210,8 @@
             "surface": "叔向生嗣伯",
             "start": 6,
             "end": 11
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/032-zilong-xu.json"
         }
       ],
       "status": "source_attested",

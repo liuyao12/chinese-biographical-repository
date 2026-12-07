@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "薨，復隨孫策在淮南，從攻廬江，拔之，還俱東渡。策到橫江、當利，破張英、于麋等，轉下秣陵、湖熟、句容、曲阿，普皆有功，增兵二千，騎五十匹。進破烏程、石木、波門、陵傳、餘杭，普功爲多。策入會稽，以普爲吳郡都尉，治錢唐。後徙丹楊都尉，居石城。復討宣城、涇、安吳、陵陽、春穀諸賊，皆",
       "paragraph_ids": [
         "c-sanguozhi-055-chengpu:line014"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-chengpu",
       "source_id": "s-sanguozhi-055-chengpu",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-chengpu.json",
+      "quote_span": [
+        1,
+        138
+      ]
     },
     {
       "number": 56,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "每與升堂飲宴於太妃前。後從策攻破廬江，還俱東渡，到橫江、當利，破長英、於麋，下小丹楊、湖孰，領湖孰相。策定秣陵、曲阿，收笮融，劉繇餘眾，增範兵二千，騎五十匹。後領宛陵令，討破丹楊賊，還吳，遷都督。",
       "paragraph_ids": [
         "c-sanguozhi-056-lvfan:line045"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-lvfan",
       "source_id": "s-sanguozhi-056-lvfan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json",
+      "quote_span": [
+        167,
+        265
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,54 +98,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-chengpu",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至18行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-chengpu/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-chengpu.json"
     },
     {
       "chapter_id": "c-sanguozhi-056-lvfan",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-lvfan",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第45至53行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-lvfan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json"
     }
   ],
   "relations": [],

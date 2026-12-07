@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "伯之子虎牙，時爲直閤將軍",
       "paragraph_ids": [
         "c-liangshu-020-chen-huya-zhangchong:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-liangshu-020",
       "chapter_id": "c-liangshu-020-chen-huya-zhangchong",
       "source_id": "s-liangshu-020-chen-huya-zhangchong-ws1506948",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/020-chen-huya-zhangchong.json",
+      "quote_span": [
+        0,
+        12
+      ]
     },
     {
       "number": 43,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "思微，永元中爲江州長史，爲陳伯之所殺。",
       "paragraph_ids": [
         "c-nanqishu-043-wangsiwei:p001"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-nanqishu-043",
       "chapter_id": "c-nanqishu-043-wangsiwei",
       "source_id": "s-nanqishu-043-wangsiwei-ws2400356",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/043-wangsiwei.json",
+      "quote_span": [
+        0,
+        19
+      ]
     },
     {
       "number": 49,
@@ -91,7 +99,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "魚復侯所害。至是謙鎮盆城，聞義師東下，曰：「我家世忠貞，殞死不二。」爲陳伯之所殺。",
       "paragraph_ids": [
         "c-nanqishu-049-xiqian:p001"
       ],
@@ -115,7 +122,12 @@
       "book_id": "b-nanqishu-049",
       "chapter_id": "c-nanqishu-049-xiqian",
       "source_id": "s-nanqishu-049-xiqian-ws2261984",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/049-xiqian.json",
+      "quote_span": [
+        30,
+        71
+      ]
     }
   ],
   "table_occurrences": [],
@@ -125,74 +137,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-020",
       "source_id": "s-liangshu-020-chen-huya-zhangchong-ws1506948",
-      "source": {
-        "title": "陳伯之子虎牙",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1506948",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1506948",
-        "revision_id": 1506948,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳伯之子虎牙",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nanqi049-wanghuan-item-review/external/liangshu020-ws1506948.wikitext",
-        "raw_file_sha256": "6a92acf6c2a358b36e70faa3a4c69fe83dc8d555d5c98c79e0635f9cd2c91739"
-      }
+      "chapter_ref": "data/corpus/liangshu/020-chen-huya-zhangchong.json"
     },
     {
       "chapter_id": "c-nanqishu-043-wangsiwei",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-043",
       "source_id": "s-nanqishu-043-wangsiwei-ws2400356",
-      "source": {
-        "title": "南齊書卷43·王思微",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2400356",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2400356",
-        "revision_id": 2400356,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "王思遠傳末獨立附敘。",
-        "text_scope": "complete_embedded_account",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/witnesses/nanqi043-ws2400356.wikitext",
-        "raw_file_sha256": "7a65e9b58b508ef0dbc64a4a650c99c30dcd94f8f13ea9a23d171f539174baed",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "思微，永元中"
-      }
+      "chapter_ref": "data/corpus/nanqishu/043-wangsiwei.json"
     },
     {
       "chapter_id": "c-nanqishu-049-xiqian",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-049",
       "source_id": "s-nanqishu-049-xiqian-ws2261984",
-      "source": {
-        "title": "席謙",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "revision_id": 2261984,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "席謙",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wangqiu/ws2261984.wikitext",
-        "raw_file_sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa"
-      }
+      "chapter_ref": "data/corpus/nanqishu/049-xiqian.json"
     }
   ],
   "relations": [
@@ -212,9 +171,9 @@
           "chapter_id": "c-liangshu-020-chen-huya-zhangchong",
           "source_id": "s-liangshu-020-chen-huya-zhangchong-ws1506948",
           "paragraph_id": "c-liangshu-020-chen-huya-zhangchong:p001",
-          "quote": "伯之子虎牙，時爲直閤將軍",
           "subject_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0003",
-          "object_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0000"
+          "object_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/020-chen-huya-zhangchong.json"
         }
       ],
       "status": "source_attested",
@@ -250,9 +209,9 @@
           "chapter_id": "c-liangshu-020-chen-huya-zhangchong",
           "source_id": "s-liangshu-020-chen-huya-zhangchong-ws1506948",
           "paragraph_id": "c-liangshu-020-chen-huya-zhangchong:p001",
-          "quote": "伯之子虎牙，時爲直閤將軍",
           "subject_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0003",
-          "object_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0000"
+          "object_person_mention_id": "c-liangshu-020-chen-huya-zhangchong:p001:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/020-chen-huya-zhangchong.json"
         }
       ],
       "status": "source_attested",

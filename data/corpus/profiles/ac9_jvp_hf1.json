@@ -21,7 +21,6 @@
       "raw_count": 6,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "朱符死後，漢遣張津為交州刺史，津後又為其將區景所殺，而荊州牧劉表遣零陵賴恭代津。是時蒼梧太守史璜死，表又遣吳巨代之，與恭俱至。漢聞張津死，賜燮璽書曰：「交州絕域，南帶江海，上恩不宣，下義壅隔，知逆賊劉表又遣賴恭闚看南土，今以燮為綏南中郎將，董督七郡，領交阯太守如故。」後燮遣",
       "paragraph_ids": [
         "c-sanguozhi-049-shixie-complete:p008",
         "c-sanguozhi-049-shixie-complete:p009"
@@ -91,7 +90,12 @@
       "book_id": "b-sanguozhi-049",
       "chapter_id": "c-sanguozhi-049-shixie-complete",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json",
+      "quote_span": [
+        2,
+        139
+      ]
     },
     {
       "number": 53,
@@ -102,7 +106,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "津小檢攝，威武不足，為所陵侮，遂至殺沒。後得零陵賴恭，先輩仁謹，不曉時事。表又遣長沙吳巨為蒼梧太守。巨武夫輕悍，不為恭服。（所取）（輒）相怨恨，逐出恭，求步騭。是時津故將夷廖、錢博之徒尚多，騭以次鋤治，綱紀適定，會仍召出。呂岱既至，有士氏之變。越軍南征",
       "paragraph_ids": [
         "c-sanguozhi-053-xuezong:line047"
       ],
@@ -144,7 +147,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-xuezong",
       "source_id": "s-sanguozhi-053-xuezong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-xuezong.json",
+      "quote_span": [
+        0,
+        126
+      ]
     }
   ],
   "table_occurrences": [],
@@ -154,50 +162,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-049",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "source": {
-        "title": "三國志卷四十九·士燮及交州士氏",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "revision_id": 2075209,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十九·士燮及交州士氏",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi049-roll/ws2075209.wikitext",
-        "raw_file_sha256": "780f2eae67e7ce1a0636ce73c30c7cea2182b390af0fea6b3723a3dbaf607526"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-xuezong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-xuezong",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第39至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-xuezong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-xuezong.json"
     }
   ],
   "relations": [],

@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "武陵王贊字仲敷，明帝第九子也。",
       "paragraph_ids": [
         "c-songshu-080-zan-zhangchong:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-songshu-080",
       "chapter_id": "c-songshu-080-zan-zhangchong",
       "source_id": "s-songshu-080-zan-zhangchong-ws2261200",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/080-zan-zhangchong.json",
+      "quote_span": [
+        0,
+        15
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,46 +68,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-049",
       "source_id": "s-nanqishu-049-zhangchong-ws2261984",
-      "source": {
-        "title": "張沖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261984",
-        "revision_id": 2261984,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張沖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wangqiu/ws2261984.wikitext",
-        "raw_file_sha256": "e3c16a4e75b7ffc6b0987e68ce9ef6a2053c598271498baf5f07ed0c035e69fa"
-      }
+      "chapter_ref": "data/corpus/nanqishu/049-zhangchong.json"
     },
     {
       "chapter_id": "c-songshu-080-zan-zhangchong",
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
       "source_id": "s-songshu-080-zan-zhangchong-ws2261200",
-      "source": {
-        "title": "宋武陵王贊生父",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "revision_id": 2261200,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "宋武陵王贊生父",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu080-ws2261200.wikitext",
-        "raw_file_sha256": "4900b71a1b578913596a47b7fc1f73a48e7fe0583d7c243ea19d5672fd66b76b"
-      }
+      "chapter_ref": "data/corpus/songshu/080-zan-zhangchong.json"
     }
   ],
   "relations": [
@@ -126,9 +98,9 @@
           "chapter_id": "c-songshu-080-zan-zhangchong",
           "source_id": "s-songshu-080-zan-zhangchong-ws2261200",
           "paragraph_id": "c-songshu-080-zan-zhangchong:p001",
-          "quote": "武陵王贊字仲敷，明帝第九子也。",
           "subject_person_mention_id": "c-songshu-080-zan-zhangchong:p001:m0003",
-          "object_person_reference_id": "c-songshu-080-zan-zhangchong:p001:r0008"
+          "object_person_reference_id": "c-songshu-080-zan-zhangchong:p001:r0008",
+          "quote_passage_ref": "data/corpus/songshu/080-zan-zhangchong.json"
         }
       ],
       "status": "source_attested",
@@ -203,9 +175,9 @@
           "chapter_id": "c-songshu-080-zan-zhangchong",
           "source_id": "s-songshu-080-zan-zhangchong-ws2261200",
           "paragraph_id": "c-songshu-080-zan-zhangchong:p001",
-          "quote": "武陵王贊字仲敷，明帝第九子也。",
           "subject_person_mention_id": "c-songshu-080-zan-zhangchong:p001:m0003",
-          "object_person_reference_id": "c-songshu-080-zan-zhangchong:p001:r0008"
+          "object_person_reference_id": "c-songshu-080-zan-zhangchong:p001:r0008",
+          "quote_passage_ref": "data/corpus/songshu/080-zan-zhangchong.json"
         }
       ],
       "status": "source_attested",

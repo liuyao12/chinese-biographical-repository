@@ -23,8 +23,8 @@
           "chapter_id": "c-jinshu-076-guzhong",
           "source_id": "s-jinshu-076-guzhong",
           "paragraph_id": "c-jinshu-076-guzhong:line122",
-          "quote": "時賊党方銳，義軍沮退，人咸勸衆過浙江。衆曰：「不然。今保固紫壁，可得全錢唐以南五縣。若越他境，便為寓軍，控引無所，非長計也。」臨平人範明亦謂衆曰：「此地險要，可以制寇，不可委也。」衆乃版明為參軍。明率宗黨五百人，合諸軍，凡四千人，復進討健。健退于曲阿，留錢弘為吳令。軍次路丘，即斬弘首。衆進住吳城，遣督護硃祈等九軍，與蘭陵太守李閎共守庱亭。健遣馬流、陶陽等往攻之。閎與祈等逆擊，大破之，斬首二千餘級。",
-          "person_mention_id": "c-jinshu-076-guzhong:line122:m0152"
+          "person_mention_id": "c-jinshu-076-guzhong:line122:m0152",
+          "quote_passage_ref": "data/corpus/jinshu/076-guzhong.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "討健。健退于曲阿，留錢弘為吳令。軍次路丘，即斬弘首。衆進住吳城，遣督護硃祈等九軍，與蘭陵太守李閎共守庱亭。健遣馬流、陶陽等往攻之。閎與祈等逆擊，大破之，斬首二千餘級。",
       "paragraph_ids": [
         "c-jinshu-076-guzhong:line122"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-guzhong",
       "source_id": "s-jinshu-076-guzhong",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/076-guzhong.json",
+      "quote_span": [
+        117,
+        200
+      ]
     }
   ],
   "table_occurrences": [],
@@ -113,27 +117,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "source_id": "s-jinshu-076-guzhong",
-      "source": {
-        "title": "晉書卷七十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "revision_id": 2180533,
-        "accessed_on": "2026-11-21",
-        "edition": "固定數位修訂；武英殿本另錄。",
-        "extent": "顧衆題下第114至126行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-lang-zhong-xuan-dai/external/jin076-ws2180533.wikitext",
-        "raw_file_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "wikitext_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "collation_witnesses": [
-          "source-evidence/jin076-guzhong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/076-guzhong.json"
     }
   ],
   "relations": [],

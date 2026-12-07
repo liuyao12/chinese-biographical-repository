@@ -20,7 +20,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《会稽典录》曰：餘姚虞俊叹曰：“张惠恕才多智少，华而不实，怨之所聚，有覆家之祸，吾见其兆矣。”诸葛亮闻俊忧温，意未之信，及温放黜，亮乃叹俊之有先见。亮初闻温败，未知其故，思之数日，曰：“吾已得之矣，其人於清浊太明，善恶太分。",
       "paragraph_ids": [
         "c-sanguozhi-057-zhangwen:line058-pei01-01"
       ],
@@ -62,7 +61,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-zhangwen",
       "source_id": "s-sanguozhi-057-zhangwen",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json",
+      "quote_span": [
+        0,
+        112
+      ]
     }
   ],
   "table_occurrences": [],
@@ -72,27 +76,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-zhangwen",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第42至58行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-zhangwen/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json"
     }
   ],
   "relations": [],

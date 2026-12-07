@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "二百，屯尋陽鄂陵，與甘卓、趙誘討華軼。所統厲武將軍丁乾與軼所統武昌太守馮逸交通，訪收斬之。逸來攻訪，訪率眾擊破之。逸遁保柴桑，訪乘勝進討。軼遣其党王約、傅劄等萬餘人助逸，大戰於湓口，約等又敗。訪與甘卓等會於彭澤，與軼水軍將硃矩等戰，又敗之。軼將周廣燒城以應訪，軼眾潰，訪執軼",
       "paragraph_ids": [
         "c-jinshu-058-zhou-fang:p002"
       ],
@@ -72,7 +71,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-fang",
       "source_id": "s-jinshu-058-zhou-fang-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fang.json",
+      "quote_span": [
+        67,
+        204
+      ]
     },
     {
       "number": 61,
@@ -83,7 +87,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "典、趙誘等討之。軼遣別駕陳雄屯彭澤以距敦，自為舟軍以為外援。武昌太守馮逸次於湓口，訪擊逸，破之。前江州刺史衛展不為軼所禮，心常怏怏。至是，與豫章太守周廣為內應，潛軍襲軼，軼眾潰，奔于安城，追斬之，及其五子，傳首建鄴。",
       "paragraph_ids": [
         "c-jinshu-061-huayi:p002"
       ],
@@ -116,7 +119,12 @@
       "book_id": "b-jinshu-061",
       "chapter_id": "c-jinshu-061-huayi",
       "source_id": "s-jinshu-061-huayi-ws7903772",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/061-huayi.json",
+      "quote_span": [
+        296,
+        404
+      ]
     }
   ],
   "table_occurrences": [],
@@ -126,52 +134,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-fang-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周訪",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周訪",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fang.json"
     },
     {
       "chapter_id": "c-jinshu-061-huayi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-061",
       "source_id": "s-jinshu-061-huayi-ws7903772",
-      "source": {
-        "title": "晉書卷六十一·華軼",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=7903772",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=7903772",
-        "revision_id": 7903772,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十一·華軼",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin061-roll/ws7903772.wikitext",
-        "raw_file_sha256": "6e28403fc85f551b2aab898cac610180884ba0732a24a492f8ca514381b9978d",
-        "collation_witnesses": [
-          "source-evidence/jin061-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/061-huayi.json"
     }
   ],
   "relations": [],

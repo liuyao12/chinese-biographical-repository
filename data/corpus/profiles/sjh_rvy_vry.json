@@ -23,7 +23,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "本无私恨，无所为嫌，故詈辱之，疾恶意耳，恶不仁者，其为仁也。季武子死，曾点倚其门而歌；子晳创发，子产催令自裁。以此言之，雍不当责怀叙也。",
       "paragraph_ids": [
         "c-sanguozhi-052-guyong-complete:line042-pei02-02"
       ],
@@ -47,7 +46,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-guyong-complete",
       "source_id": "s-sanguozhi-052-guyong-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-guyong-complete.json",
+      "quote_span": [
+        159,
+        227
+      ]
     },
     {
       "number": 67,
@@ -58,7 +62,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曾蒧字皙。",
       "paragraph_ids": [
         "c-shiji-067-disciples:p078",
         "c-shiji-067-disciples:p079"
@@ -110,7 +113,12 @@
       "book_id": "b-shiji-067",
       "chapter_id": "c-shiji-067-disciples",
       "source_id": "s-shiji-067-disciples",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/067.json",
+      "quote_span": [
+        0,
+        5
+      ]
     }
   ],
   "table_occurrences": [],
@@ -120,52 +128,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-guyong-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "顧雍題下全段，第40至44行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-guyong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
     },
     {
       "chapter_id": "c-shiji-067-disciples",
       "work_id": "w-shiji",
       "book_id": "b-shiji-067",
       "source_id": "s-shiji-067-disciples",
-      "source": {
-        "title": "史記／卷067",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷067",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷067&oldid=7869003",
-        "revision_id": 7869003,
-        "accessed_on": "2026-10-09",
-        "extent": "152段正文，自孔子曰受業身通者至太史公論贊；排除ws-header中的導覽名單、後附索隱述贊及現代版權告示。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "取得時HTML與固定修訂一致，只去外緣空白；保留髙、歳、衞、漆彫、曾蒧等原字。導覽名單與正文異體不混接。",
-          "note": "全152段已核讀，人物標註待逐段處理；未核可靠底本、影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/067.json"
     }
   ],
   "relations": [],

@@ -24,8 +24,8 @@
           "chapter_id": "c-shishuoxinyu-014-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-014-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu",
-          "quote": "詡，夷甫弟也，仕至脩武令。",
-          "person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0000"
+          "person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0000",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/014-jin067-wenqiao.json"
         }
       ],
       "attestations": [
@@ -71,7 +71,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王詡字季胤，琅邪人。",
       "paragraph_ids": [
         "c-shishuoxinyu-014-jin067-wenqiao:jingushi",
         "c-shishuoxinyu-014-jin067-wenqiao:wangpu"
@@ -114,7 +113,12 @@
       "book_id": "b-shishuoxinyu-014",
       "chapter_id": "c-shishuoxinyu-014-jin067-wenqiao",
       "source_id": "s-shishuoxinyu-014-jin067-wenqiao",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/014-jin067-wenqiao.json",
+      "quote_span": [
+        0,
+        10
+      ]
     },
     {
       "number": 27,
@@ -125,7 +129,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "嶠初取高平李暅女，中取琅琊王詡女，後取廬江何邃女。",
       "paragraph_ids": [
         "c-shishuoxinyu-027-jin067-wenqiao:marriages"
       ],
@@ -149,7 +152,12 @@
       "book_id": "b-shishuoxinyu-027",
       "chapter_id": "c-shishuoxinyu-027-jin067-wenqiao",
       "source_id": "s-shishuoxinyu-027-jin067-wenqiao",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/027-jin067-wenqiao.json",
+      "quote_span": [
+        0,
+        25
+      ]
     }
   ],
   "table_occurrences": [],
@@ -159,48 +167,14 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-014",
       "source_id": "s-shishuoxinyu-014-jin067-wenqiao",
-      "source": {
-        "title": "世說新語容止",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1517689",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1517689",
-        "revision_id": 1517689,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin067-wenqiao-main/external/rong-ws1517689.wikitext",
-        "wikitext_sha256": "e705350a1dc3de5659e6775b9942ad36237b073f2302b1ce147b71a4182c05cc",
-        "raw_file_sha256": "e705350a1dc3de5659e6775b9942ad36237b073f2302b1ce147b71a4182c05cc"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/014-jin067-wenqiao.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-027-jin067-wenqiao",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-027",
       "source_id": "s-shishuoxinyu-027-jin067-wenqiao",
-      "source": {
-        "title": "世說新語假譎",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1500502",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500502",
-        "revision_id": 1500502,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin067-wenqiao-main/external/jia-ws1500502.wikitext",
-        "wikitext_sha256": "ae34dab8f33b8dc6a6c4ea6e3629966d740f35710c57740ec5e09e507c5de6a2",
-        "raw_file_sha256": "ae34dab8f33b8dc6a6c4ea6e3629966d740f35710c57740ec5e09e507c5de6a2"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/027-jin067-wenqiao.json"
     }
   ],
   "relations": [
@@ -227,9 +201,9 @@
           "chapter_id": "c-shishuoxinyu-014-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-014-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu",
-          "quote": "詡，夷甫弟也，仕至脩武令。",
           "subject_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0002"
+          "object_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0002",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/014-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -256,9 +230,9 @@
           "chapter_id": "c-shishuoxinyu-027-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-027-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages",
-          "quote": "嶠初取高平李暅女，中取琅琊王詡女，後取廬江何邃女。",
           "subject_reference_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:r0015",
-          "object_person_mention_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:m0013"
+          "object_person_mention_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:m0013",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/027-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "依據同句姓氏、其父姓名及婚次辨析女字，不登記女為姓名。",
@@ -302,9 +276,9 @@
           "chapter_id": "c-shishuoxinyu-014-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-014-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu",
-          "quote": "詡，夷甫弟也，仕至脩武令。",
           "subject_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0002"
+          "object_person_mention_id": "c-shishuoxinyu-014-jin067-wenqiao:wangpu:m0002",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/014-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -331,9 +305,9 @@
           "chapter_id": "c-shishuoxinyu-027-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-027-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages",
-          "quote": "嶠初取高平李暅女，中取琅琊王詡女，後取廬江何邃女。",
           "subject_reference_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:r0015",
-          "object_person_mention_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:m0013"
+          "object_person_mention_id": "c-shishuoxinyu-027-jin067-wenqiao:marriages:m0013",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/027-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "依據同句姓氏、其父姓名及婚次辨析女字，不登記女為姓名。",

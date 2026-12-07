@@ -26,7 +26,7 @@
           "chapter_id": "c-shiji-128-guice",
           "source_id": "s-shiji128-guice",
           "paragraph_id": "c-shiji-128-guice:p013",
-          "quote": "於是王乃使人馳而往問泉陽令曰：「漁者幾何家？名誰為豫且？豫且得龜，見夢於王，王故使我求之。」泉陽令乃使吏案籍視圖，水上漁者五十五家，上流之廬，名為豫且。泉陽令曰：「諾。」乃與使者馳而問豫且曰：「今昔汝漁何得？」豫且曰：「夜半時舉網得龜。」使者曰：「今龜安在？」曰：「在籠中。」使者曰：「王知子得龜，故使我求之。」豫且曰：「諾。」即繋龜而出之籠中，獻使者。"
+          "quote_passage_ref": "data/corpus/shiji/128.json"
         }
       ],
       "source_term": "水上漁者五十五家，上流之廬，名為豫且",
@@ -47,7 +47,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "輕出微行，從官不暇嚴，吏卒常苦之。夫君人者不重則不威，故曰龍魚服，困於豫且，白蛇自放，劉季害之，願少留意。\"策曰：\"君言是也，然時有所思，端坐悒悒，有裨諶草創之計，是以行耳。\"翻出為富春長。",
       "paragraph_ids": [
         "c-sanguozhi-057-yufan:line013"
       ],
@@ -71,7 +70,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-yufan",
       "source_id": "s-sanguozhi-057-yufan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json",
+      "quote_span": [
+        42,
+        137
+      ]
     },
     {
       "number": 128,
@@ -82,7 +86,6 @@
       "raw_count": 9,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "宋元王二年，江使神龜使於河，至於泉陽，漁者豫且舉網得而囚之。置之籠中。夜半，龜來見夢於宋元王曰：「我為江使於河，而幕網當吾路。泉陽豫且得我，我不能去。身在患中，莫可告語。王有德義，故來告訴。」元王惕然而悟。乃召博士衛平而問之曰：「今寡人夢見一丈夫",
       "paragraph_ids": [
         "c-shiji-128-guice:p012",
         "c-shiji-128-guice:p013"
@@ -179,7 +182,12 @@
       "book_id": "b-shiji-128",
       "chapter_id": "c-shiji-128-guice",
       "source_id": "s-shiji128-guice",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/128.json",
+      "quote_span": [
+        0,
+        123
+      ]
     }
   ],
   "table_occurrences": [],
@@ -189,51 +197,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-yufan",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至31行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-yufan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json"
     },
     {
       "chapter_id": "c-shiji-128-guice",
       "work_id": "w-shiji",
       "book_id": "b-shiji-128",
       "source_id": "s-shiji128-guice",
-      "source": {
-        "title": "史記／卷128",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷128",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷128&oldid=7904127",
-        "revision_id": 7904127,
-        "accessed_on": "2026-10-11",
-        "extent": "固定修訂全文95段，篇文5段、褚先生補文89段、索隱述贊1段。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "去header2、wikipedia導覽模板與現代節標；保留原字及（民）［氓］等來源校讀括號，未核影像。",
-          "note": "來源笔與帮字面疑訛；最近五個修訂皆有，不擅校改。萬畢石朱方、陰兢及周太子歷待校。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/128.json"
     }
   ],
   "relations": [],

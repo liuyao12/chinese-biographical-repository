@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "褚淵字彥回，河南陽翟人也。祖秀之，宋太常。父湛之，驃騎將軍",
       "paragraph_ids": [
         "c-nanqishu-023-chuyuan-father-grandfather:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-nanqishu-023",
       "chapter_id": "c-nanqishu-023-chuyuan-father-grandfather",
       "source_id": "s-nanqishu-023-chuyuan-father-grandfather-ws1545488",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/023-chuyuan-father-grandfather.json",
+      "quote_span": [
+        0,
+        29
+      ]
     },
     {
       "number": 28,
@@ -56,7 +60,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "湛之字休玄，秀之子也。",
       "paragraph_ids": [
         "c-nanshi-028-chuzhanzhi-son-and-sons:p001",
         "c-nanshi-028-chuzhanzhi-son-and-sons:p002"
@@ -99,7 +102,12 @@
       "book_id": "b-nanshi-028",
       "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
       "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json",
+      "quote_span": [
+        0,
+        11
+      ]
     },
     {
       "number": 52,
@@ -110,7 +118,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "秀之弟湛之字休玄",
       "paragraph_ids": [
         "c-songshu-052-chuzhanzhi-brother-and-sons:p001",
         "c-songshu-052-chuzhanzhi-brother-and-sons:p002"
@@ -153,7 +160,12 @@
       "book_id": "b-songshu-052",
       "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
       "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json",
+      "quote_span": [
+        0,
+        8
+      ]
     }
   ],
   "table_occurrences": [],
@@ -163,81 +175,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-023",
       "source_id": "s-nanqishu-023-chuyuan-father-grandfather-ws1545488",
-      "source": {
-        "title": "南齊書卷23·褚淵祖秀之、父湛之",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1545488",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545488",
-        "revision_id": 1545488,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wang/nanqi023-ws1545488.wikitext",
-        "raw_file_sha256": "aca7d279e2bec7461700ae2bfe9504272af2da8a5a13a4567635eeb30e4ec8cd",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/023-chuyuan-father-grandfather.json"
     },
     {
       "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-028",
       "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
-      "source": {
-        "title": "南史卷28·湛之為秀之子及二息彥回、澄",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
-        "revision_id": 1511857,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/song060-wang/external/ws1511857.wikitext",
-        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
     },
     {
       "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
       "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
-      "source": {
-        "title": "宋書卷52·秀之弟湛之及二息淵、澄",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "revision_id": 2190655,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
-        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
     }
   ],
   "relations": [
@@ -258,9 +210,9 @@
           "source_id": "s-nanqishu-023-chuyuan-father-grandfather-ws1545488",
           "chapter_id": "c-nanqishu-023-chuyuan-father-grandfather",
           "paragraph_id": "c-nanqishu-023-chuyuan-father-grandfather:p001",
-          "quote": "褚淵字彥回，河南陽翟人也。祖秀之，宋太常。父湛之，驃騎將軍",
           "subject_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0022"
+          "object_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanqishu/023-chuyuan-father-grandfather.json"
         }
       ],
       "status": "source_attested",
@@ -286,9 +238,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002",
-          "quote": "湛之因攜二息彥回、澄，登輕舟南奔。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0006",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -314,9 +266,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002",
-          "quote": "湛之因攜二息彥回、澄，登輕舟南奔。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0009",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -347,9 +299,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001",
-          "quote": "湛之字休玄，秀之子也。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0000",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0006"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -375,9 +327,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002",
-          "quote": "湛之因攜二息淵、澄輕船南奔。",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0006",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -403,9 +355,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002",
-          "quote": "湛之因攜二息淵、澄輕船南奔。",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0008",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -443,9 +395,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001",
-          "quote": "秀之弟湛之字休玄",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0003",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -471,12 +423,12 @@
       "additional_names": [],
       "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
       "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001",
-      "quote": "湛之字休玄，秀之子也。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-028",
-      "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857"
+      "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
+      "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
     },
     {
       "id": "nc-nan023-chuzhanzhi-湛之",
@@ -486,12 +438,12 @@
       "additional_names": [],
       "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
       "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001",
-      "quote": "秀之弟湛之字休玄",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
-      "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655"
+      "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
+      "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
     }
   ],
   "person_ids": [
@@ -515,9 +467,9 @@
           "source_id": "s-nanqishu-023-chuyuan-father-grandfather-ws1545488",
           "chapter_id": "c-nanqishu-023-chuyuan-father-grandfather",
           "paragraph_id": "c-nanqishu-023-chuyuan-father-grandfather:p001",
-          "quote": "褚淵字彥回，河南陽翟人也。祖秀之，宋太常。父湛之，驃騎將軍",
           "subject_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0022"
+          "object_person_mention_id": "c-nanqishu-023-chuyuan-father-grandfather:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanqishu/023-chuyuan-father-grandfather.json"
         }
       ],
       "status": "source_attested",
@@ -543,9 +495,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002",
-          "quote": "湛之因攜二息彥回、澄，登輕舟南奔。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0006",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -571,9 +523,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002",
-          "quote": "湛之因攜二息彥回、澄，登輕舟南奔。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0009",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -604,9 +556,9 @@
           "source_id": "s-nanshi-028-chuzhanzhi-son-and-sons-ws1511857",
           "chapter_id": "c-nanshi-028-chuzhanzhi-son-and-sons",
           "paragraph_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001",
-          "quote": "湛之字休玄，秀之子也。",
           "subject_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0000",
-          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0006"
+          "object_person_mention_id": "c-nanshi-028-chuzhanzhi-son-and-sons:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuzhanzhi-son-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -632,9 +584,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002",
-          "quote": "湛之因攜二息淵、澄輕船南奔。",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0006",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -660,9 +612,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002",
-          "quote": "湛之因攜二息淵、澄輕船南奔。",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0008",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p002:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",
@@ -700,9 +652,9 @@
           "source_id": "s-songshu-052-chuzhanzhi-brother-and-sons-ws2190655",
           "chapter_id": "c-songshu-052-chuzhanzhi-brother-and-sons",
           "paragraph_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001",
-          "quote": "秀之弟湛之字休玄",
           "subject_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0003",
-          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0000"
+          "object_person_mention_id": "c-songshu-052-chuzhanzhi-brother-and-sons:p001:m0000",
+          "quote_passage_ref": "data/corpus/songshu/052-chuzhanzhi-brother-and-sons.json"
         }
       ],
       "status": "source_attested",

@@ -36,8 +36,8 @@
           "chapter_id": "c-sanguozhi-058-luxun",
           "source_id": "s-sanguozhi-058-luxun",
           "paragraph_id": "c-sanguozhi-058-luxun:line023",
-          "quote": "黃武元年，劉備率大眾來向西界，權命遜為大都督、假節，督朱然、潘璋、宋謙、韓當、徐盛、鮮于丹、孫桓等五萬人拒之。備從巫峽、建平連圍至夷陵界，立數十屯，以金錦爵賞誘動諸夷，使將軍馮習為大督，張南為前部，輔匡，趙融、廖淳、傅肜等各為別督，先遣吳班將數千人於平地立營，欲以挑戰。諸將皆欲擊之，遜曰：「此必有譎，且觀之。」備知其計不可，乃引伏兵八千，從谷中出。遜曰：「所以不聽諸君擊班者，揣之必有巧故也。」遜上疏曰：",
-          "person_mention_id": "c-sanguozhi-058-luxun:line023:m0087"
+          "person_mention_id": "c-sanguozhi-058-luxun:line023:m0087",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-luxun.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "溧陽侯。甘寧卒，又并其軍。劉備出夷陵，璋與陸遜并力拒之，璋部下斬備護軍馮習等，所殺傷甚衆，拜平北將軍、襄陽太守。",
       "paragraph_ids": [
         "c-sanguozhi-055-panzhang:line121"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-panzhang",
       "source_id": "s-sanguozhi-055-panzhang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-panzhang.json",
+      "quote_span": [
+        71,
+        127
+      ]
     },
     {
       "number": 58,
@@ -104,7 +108,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "拒之。備從巫峽、建平連圍至夷陵界，立數十屯，以金錦爵賞誘動諸夷，使將軍馮習為大督，張南為前部，輔匡，趙融、廖淳、傅肜等各為別督，先遣吳班將數千人於平地立營，欲以挑戰。諸將皆欲擊之，遜曰：「此必有譎，且觀之。」備知其計不可，乃引伏兵八千，從谷中出。遜曰：「所以不聽諸君擊班者，",
       "paragraph_ids": [
         "c-sanguozhi-058-luxun:line023",
         "c-sanguozhi-058-luxun:line025"
@@ -138,7 +141,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-luxun",
       "source_id": "s-sanguozhi-058-luxun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json",
+      "quote_span": [
+        52,
+        189
+      ]
     }
   ],
   "table_occurrences": [],
@@ -148,55 +156,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-panzhang",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第117至125行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-panzhang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-panzhang.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-luxun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-luxun",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lu-ancestors/reading.json",
-          "source-evidence/sanguozhi058-luxun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json"
     }
   ],
   "relations": [],
@@ -224,8 +191,8 @@
           "chapter_id": "c-sanguozhi-055-panzhang",
           "source_id": "s-sanguozhi-055-panzhang",
           "paragraph_id": "c-sanguozhi-055-panzhang:line121",
-          "quote": "權征關羽，璋與朱然斷羽走道，到臨沮，住夾石。璋部下司馬馬忠禽羽，并羽子平、都督趙累等。權即分宜都巫、秭歸二縣爲固陵郡，拜璋爲太守、振威將軍，封溧陽侯。甘寧卒，又并其軍。劉備出夷陵，璋與陸遜并力拒之，璋部下斬備護軍馮習等，所殺傷甚衆，拜平北將軍、襄陽太守。",
-          "person_mention_id": "c-sanguozhi-055-panzhang:line121:m0106"
+          "person_mention_id": "c-sanguozhi-055-panzhang:line121:m0106",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-panzhang.json"
         }
       ],
       "interpretation_note": "本來源所記。",

@@ -26,7 +26,7 @@
           "source_id": "s-jinshu-010-wang080-short",
           "paragraph_id": "c-jinshu-010-wang080-short:p001",
           "person_mention_id": "c-jinshu-010-wang080-short:p001:m0021",
-          "quote": "隆安三年\n十一月甲寅，妖賊孫恩陷會稽，內史王凝之死之"
+          "quote_passage_ref": "data/corpus/jinshu/010-wang080-short.json"
         }
       ],
       "attestations": [
@@ -74,7 +74,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line086",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line086:m0016",
-          "quote": "有七子，知名者五人。玄之早卒。次凝之，亦工草隸，仕歷江州刺史、左將軍、會稽內史。王氏世事張氏五斗米道，凝之彌篤。孫恩之攻會稽，僚佐請為之備。凝之不從，方入靖室請禱，出語諸將佐曰：「吾已請大道，許鬼兵相助，賊自破矣。」既不設備，遂為孫所害。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "attestations": [
@@ -122,7 +122,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line086",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line086:m0016",
-          "quote": "有七子，知名者五人。玄之早卒。次凝之，亦工草隸，仕歷江州刺史、左將軍、會稽內史。王氏世事張氏五斗米道，凝之彌篤。孫恩之攻會稽，僚佐請為之備。凝之不從，方入靖室請禱，出語諸將佐曰：「吾已請大道，許鬼兵相助，賊自破矣。」既不設備，遂為孫所害。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "attestations": [
@@ -170,7 +170,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line086",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line086:m0016",
-          "quote": "有七子，知名者五人。玄之早卒。次凝之，亦工草隸，仕歷江州刺史、左將軍、會稽內史。王氏世事張氏五斗米道，凝之彌篤。孫恩之攻會稽，僚佐請為之備。凝之不從，方入靖室請禱，出語諸將佐曰：「吾已請大道，許鬼兵相助，賊自破矣。」既不設備，遂為孫所害。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "attestations": [
@@ -216,7 +216,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "凝之字叔平，右將軍羲之第二子也。",
       "paragraph_ids": [
         "c-shishuoxinyu-002-jin080-xizhi:secondson"
       ],
@@ -249,7 +248,12 @@
       "book_id": "b-shishuoxinyu-002",
       "chapter_id": "c-shishuoxinyu-002-jin080-xizhi",
       "source_id": "s-shishuoxinyu-002-jin080-xizhi",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin080-xizhi.json",
+      "quote_span": [
+        0,
+        16
+      ]
     },
     {
       "number": 10,
@@ -260,7 +264,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "隆安三年\n十一月甲寅，妖賊孫恩陷會稽，內史王凝之死之",
       "paragraph_ids": [
         "c-jinshu-010-wang080-short:p001"
       ],
@@ -284,7 +287,12 @@
       "book_id": "b-jinshu-010",
       "chapter_id": "c-jinshu-010-wang080-short",
       "source_id": "s-jinshu-010-wang080-short",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/010-wang080-short.json",
+      "quote_span": [
+        0,
+        26
+      ]
     },
     {
       "number": 74,
@@ -295,7 +303,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "言，交通信命，宣傳不盡，以為身計，疑誤朝算，請收付廷尉。特詔免官。尋代王凝之為中護軍。頃之，玄破仲堪、佺期，詔以修為征虜將軍、江州刺史。尋復為中護軍。玄執政，以修都督六州、右將軍、徐兗二州刺史、假節。尋進撫軍將軍，加散騎常侍。玄篡，以為撫軍大將軍，封安成王。劉裕義旗起，斬之。",
       "paragraph_ids": [
         "c-jinshu-074-huan-family:p040"
       ],
@@ -319,7 +326,12 @@
       "book_id": "b-jinshu-074",
       "chapter_id": "c-jinshu-074-huan-family",
       "source_id": "s-jinshu-074-ws1536331",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/074-huan-family.json",
+      "quote_span": [
+        269,
+        407
+      ]
     },
     {
       "number": 75,
@@ -330,7 +342,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "私祿。並取郡四姓子弟，皆充學生，課續五經。又起學台，功用彌廣，江州刺史王凝之上言曰：「豫章郡居此州之半。太守臣寧入參機省，出宰名郡，而肆其奢濁，所為狼籍。郡城先有六門，寧悉改作重樓，復更開二門，合前為八。私立下舍七所。臣伏尋宗廟之設，各有品秩，而寧自置家廟。又下十五縣，皆使左",
       "paragraph_ids": [
         "c-jinshu-075-fanning:p012"
       ],
@@ -354,7 +365,12 @@
       "book_id": "b-jinshu-075",
       "chapter_id": "c-jinshu-075-fanning",
       "source_id": "s-jinshu-075-fanning-ws2645530",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-fanning.json",
+      "quote_span": [
+        66,
+        204
+      ]
     },
     {
       "number": 80,
@@ -365,7 +381,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "有七子，知名者五人。玄之早卒。次凝之，亦工草隸，仕歷江州刺史、左將軍、會稽內史。王氏世事張氏五斗米道，凝之彌篤。孫恩之攻會稽，僚佐請為之備。凝之不從，方入靖室請禱，出語諸將佐曰：「吾已請大道，許鬼兵相助，賊自破矣。」既不設備，遂為孫所害",
       "paragraph_ids": [
         "c-jinshu-080-wangxizhi-family:line086"
       ],
@@ -407,7 +422,12 @@
       "book_id": "b-jinshu-080",
       "chapter_id": "c-jinshu-080-wangxizhi-family",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json",
+      "quote_span": [
+        0,
+        118
+      ]
     },
     {
       "number": 80,
@@ -418,7 +438,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王羲之\n子玄之　凝之　徽之\n徽之子楨之　徽之弟操之　獻之",
       "paragraph_ids": [
         "c-jinshu-080-wuying-family-head:heading"
       ],
@@ -442,7 +461,12 @@
       "book_id": "b-jinshu-080",
       "chapter_id": "c-jinshu-080-wuying-family-head",
       "source_id": "s-jinshu-080-wuying-family-head",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/080-wuying-family-head.json",
+      "quote_span": [
+        0,
+        28
+      ]
     },
     {
       "number": 96,
@@ -453,7 +477,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。",
       "paragraph_ids": [
         "c-jinshu-096-wang080-short:family",
         "c-jinshu-096-wang080-short:ningfather"
@@ -496,7 +519,12 @@
       "book_id": "b-jinshu-096",
       "chapter_id": "c-jinshu-096-wang080-short",
       "source_id": "s-jinshu-096-wang080-short",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/096-wang080-short.json",
+      "quote_span": [
+        0,
+        20
+      ]
     },
     {
       "number": 96,
@@ -507,7 +535,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王凝之妻謝氏字道韞安西將軍奕之女也聰識有才辯叔父安嘗問毛詩何句最佳道韞稱吉甫作頌穆如清風仲山甫永懷以慰其心安謂有雅人深致又嘗內集俄而雪驟下安曰何所似也安兄子朗曰散鹽空中差可擬道韞曰未若柳絮因風起安大悅",
       "paragraph_ids": [
         "c-jinshu-096-xiedaoyun-wyd:p001",
         "c-jinshu-096-xiedaoyun-wyd:p002"
@@ -550,7 +577,12 @@
       "book_id": "b-jinshu-096",
       "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
       "source_id": "s-jinshu-096-daoyun-wyd1916",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json",
+      "quote_span": [
+        0,
+        100
+      ]
     },
     {
       "number": 96,
@@ -561,7 +593,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。聰識有才辯。叔父安嘗問：「《毛詩》何句最佳？」道韞稱：「吉甫作頌，穆如清風。仲山甫永懷，以慰其心。」安謂有雅人深致。又嘗內集，俄而雪驟下，安曰：「何所似也？」安兄子朗",
       "paragraph_ids": [
         "c-jinshu-096-xiedaoyun:p001",
         "c-jinshu-096-xiedaoyun:p002"
@@ -604,7 +635,12 @@
       "book_id": "b-jinshu-096",
       "chapter_id": "c-jinshu-096-xiedaoyun",
       "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/096-xiedaoyun.json",
+      "quote_span": [
+        0,
+        103
+      ]
     }
   ],
   "table_occurrences": [],
@@ -614,235 +650,63 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-010",
       "source_id": "s-jinshu-010-wang080-short",
-      "source": {
-        "title": "晉書·安帝紀",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567072",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567072",
-        "revision_id": 2567072,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-descendants/external/jin010-ws2567072.wikitext",
-        "raw_file_sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794",
-        "wikitext_sha256": "191bbf44a05c366e9ce2ae1556f05d317245ff0d923e97e99d5aad06c81e8794"
-      }
+      "chapter_ref": "data/corpus/jinshu/010-wang080-short.json"
     },
     {
       "chapter_id": "c-jinshu-074-huan-family",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-074",
       "source_id": "s-jinshu-074-ws1536331",
-      "source": {
-        "provider": "Wikisource",
-        "revision_id": 1536331,
-        "permalink": "https://zh.wikisource.org/w/index.php?title=晉書/卷074&oldid=1536331",
-        "edition": null,
-        "image_verified": false,
-        "qualification": "固定數位傳世文字見證；未親核底本或影像，校勘ref另層。",
-        "selected_raw_start": 299,
-        "selected_raw_end": 9662,
-        "extent": "完整選定傳記單元 huan-family；非全書、非全卷",
-        "rights": "古代正文公版；維基文庫數位整理保留來源歸屬及CC BY-SA資格。",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "Balanced wiki display parser; every selected raw codepoint classified as retained visible text, explicit display markup, apparatus ref or unit/navigation metadata. Encoded ! first argument retained; all suffix after closing template preserved.",
-          "parser": "wikitext_visible.py"
-        },
-        "title": "晉書／桓彝及附桓氏家族完整單元",
-        "url": "https://zh.wikisource.org/w/index.php?title=晉書/卷074&oldid=1536331",
-        "raw_file_sha256": "7bda6727ecfc8408408ee49fb5d8a7ef3062666e54535355b3d51b8517fcd925",
-        "raw_path": "sources/jinshu/wikisource-1536331-raw.wikitext",
-        "accessed_on": "2026-10-20",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "collation_witnesses": [
-          "source-evidence/jin074-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/074-huan-family.json"
     },
     {
       "chapter_id": "c-jinshu-075-fanning",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-075",
       "source_id": "s-jinshu-075-fanning-ws2645530",
-      "source": {
-        "title": "晉書卷七十五·范寧",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "revision_id": 2645530,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十五·范寧",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin075-roll/ws2645530.wikitext",
-        "raw_file_sha256": "11d2db1eed03a9a461ce48abad661b90ba39911b13da75b3fe593dac197bc957",
-        "collation_witnesses": [
-          "source-evidence/jin075-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/075-fanning.json"
     },
     {
       "chapter_id": "c-jinshu-080-wangxizhi-family",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "source": {
-        "title": "晉書卷八十列傳第五十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "revision_id": 2603570,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位轉錄。清武英殿本另列核過葉次及異文。",
-        "extent": "由王羲之傳首至卷末書論，每段依固定修訂；小標題另存。",
-        "text_scope": "full_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin080-ws2603570.wikitext",
-        "raw_file_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0",
-        "wikitext_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
     },
     {
       "chapter_id": "c-jinshu-080-wuying-family-head",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wuying-family-head",
-      "source": {
-        "title": "武英殿本卷八十傳首雙行子目",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/NLC016-HWRB201817005-3307_%E6%99%89%E6%9B%B8_%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%8D%B7_%E9%9F%B3%E7%BE%A9%E4%B8%89%E5%8D%B7_%E7%AC%AC20%E5%86%8A.pdf#page=27",
-        "permalink": "https://upload.wikimedia.org/wikipedia/commons/3/30/NLC016-HWRB201817005-3307_%E6%99%89%E6%9B%B8_%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%8D%B7_%E9%9F%B3%E7%BE%A9%E4%B8%89%E5%8D%B7_%E7%AC%AC20%E5%86%8A.pdf#page=27",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "清刊公版古籍影像。",
-        "provider": "國家圖書館藏武英殿本",
-        "edition": "清乾隆四年校刊武英殿本，商務影印，國家圖書館藏第二十冊",
-        "extent": "卷八十第一葉上傳首，姓名下夾行小字，右小行列子，左小行列徽之子弟。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": true,
-        "image_path": "source-evidence/jin080-wang-short/print/volume20-page27.jpg",
-        "image_sha256": "a3c761811ffdc30c82d5646b03bf9aa81583bb6a131932f9100229f0dc02c868",
-        "pdf_page": 27,
-        "leaf": "一上",
-        "accessed_on": "2026-11-20"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wuying-family-head.json"
     },
     {
       "chapter_id": "c-jinshu-096-wang080-short",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-096",
       "source_id": "s-jinshu-096-wang080-short",
-      "source": {
-        "title": "晉書·列女傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
-        "revision_id": 2625341,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-yi-shi-miao/external/jin096-ws2625341.wikitext",
-        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
-        "wikitext_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5"
-      }
+      "chapter_ref": "data/corpus/jinshu/096-wang080-short.json"
     },
     {
       "chapter_id": "c-jinshu-096-xiedaoyun",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-096",
       "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
-      "source": {
-        "title": "晉書卷九十六王凝之妻謝道韞",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2625341",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2625341",
-        "revision_id": 2625341,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。所據數位底本另待校。",
-        "extent": "固定修訂第71至77行。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王凝之妻謝道韞",
-        "raw_path": "source-evidence/jin079-yi-shi-miao/external/jin096-ws2625341.wikitext",
-        "raw_file_sha256": "2a30a87df259042f1f5d783dd7b9674ff174208aae03383fad28ab3c88dbabb5",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "顯示維基連結文字，照錄原字、標點及每個轉寫字的來源位置。"
-        }
-      }
+      "chapter_ref": "data/corpus/jinshu/096-xiedaoyun.json"
     },
     {
       "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-096",
       "source_id": "s-jinshu-096-daoyun-wyd1916",
-      "source": {
-        "title": "武英殿本《晉書》卷九十六王凝之妻謝氏傳",
-        "provider": "日本永青文庫捐贈、中國國家圖書館藏商務印書館影印本，Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/NLC016-HWRB201817005-3297_%E6%99%89%E6%9B%B8_%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%8D%B7_%E9%9F%B3%E7%BE%A9%E4%B8%89%E5%8D%B7_%E7%AC%AC24%E5%86%8A.pdf",
-        "permalink": "https://commons.wikimedia.org/w/index.php?oldid=979438884",
-        "revision_id": "cbr-ai-transcription-sha256:505fb3b94d3ff23f1894b6d47f41de271453de9bd7574c3e2c60333ec3e61159",
-        "accessed_on": "2026-11-21",
-        "raw_path": "source-evidence/jin096-daoyun-wyd/wyd-columns.txt",
-        "raw_file_sha256": "505fb3b94d3ff23f1894b6d47f41de271453de9bd7574c3e2c60333ec3e61159",
-        "edition": "民國五年上海商務印書館影印清乾隆武英殿本《晉書》第24冊",
-        "extent": "九上第七欄至十下第一欄（PDF 第50至52面），另見九上第六欄獨題王凝之妻謝氏。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": true,
-        "review_status": "AI_image_transcription_draft",
-        "rights": "所據館藏古籍及自行按欄轉寫。",
-        "license_url": "https://commons.wikimedia.org/wiki/File:NLC016-HWRB201817005-3297_%E6%99%89%E6%9B%B8_%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%8D%B7_%E9%9F%B3%E7%BE%A9%E4%B8%89%E5%8D%B7_%E7%AC%AC24%E5%86%8A.pdf",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "據影印本從右至左按欄轉寫，段界供閱讀。對小名封所指刻作謝歆。玄字依通行字轉錄，原字形可核書影。"
-        }
-      }
+      "chapter_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-002-jin080-xizhi",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-002",
       "source_id": "s-shishuoxinyu-002-jin080-xizhi",
-      "source": {
-        "title": "世說新語言語",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567463",
-        "revision_id": 2567463,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-descendants/external/shi-ws2567463.wikitext",
-        "raw_file_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32",
-        "wikitext_sha256": "d8497f787b468d3b7538bc5f842fad69c4e32905f58bab290f767b553166ee32"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin080-xizhi.json"
     }
   ],
   "relations": [
@@ -861,9 +725,9 @@
           "chapter_id": "c-jinshu-096-wang080-short",
           "source_id": "s-jinshu-096-wang080-short",
           "paragraph_id": "c-jinshu-096-wang080-short:family",
-          "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。",
           "subject_person_mention_id": "c-jinshu-096-wang080-short:family:m0004",
-          "object_person_mention_id": "c-jinshu-096-wang080-short:family:m0000"
+          "object_person_mention_id": "c-jinshu-096-wang080-short:family:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-wang080-short.json"
         }
       ],
       "interpretation_note": "王凝之妻。道韞是本傳所記字。",
@@ -887,9 +751,9 @@
           "chapter_id": "c-jinshu-096-wang080-short",
           "source_id": "s-jinshu-096-wang080-short",
           "paragraph_id": "c-jinshu-096-wang080-short:ningfather",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」",
           "subject_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0002",
-          "object_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0018"
+          "object_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0018",
+          "quote_passage_ref": "data/corpus/jinshu/096-wang080-short.json"
         }
       ],
       "interpretation_note": "凝之妻還謝家，謝安以逸少子指其夫王凝之，羲之字逸少。",
@@ -913,9 +777,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p001",
-          "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。聰識有才辯。叔父安嘗問：「《毛詩》何句最佳？」道韞稱：「吉甫作頌，穆如清風。仲山甫永懷，以慰其心。」安謂有雅人深致。又嘗內集，俄而雪驟下，安曰：「何所似也？」安兄子朗曰：「散鹽空中差可擬。」道韞曰：「未若柳絮因風起。」安大悅。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0004",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "由王凝之妻讀夫婦。",
@@ -940,9 +804,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p002",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」答曰：「一門叔父則有阿大、中郎，群從兄弟復有封、胡、羯、末，不意天壤之中乃有王郎！」封謂謝韶，胡謂謝朗，羯謂謝玄，末謂謝川，皆其小字也。又嘗譏玄學植不進，曰：「為塵務經心，為天分有限邪？」凝之弟獻之嘗與賓客談議，詞理將屈，道韞遣婢白獻之曰：「欲為小郎解圍。」乃施青綾步鄣自蔽，申獻之前議，客不能屈。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0002",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0018"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0018",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "傳稱父之字，王氏譜再證。",
@@ -974,9 +838,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p002",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」答曰：「一門叔父則有阿大、中郎，群從兄弟復有封、胡、羯、末，不意天壤之中乃有王郎！」封謂謝韶，胡謂謝朗，羯謂謝玄，末謂謝川，皆其小字也。又嘗譏玄學植不進，曰：「為塵務經心，為天分有限邪？」凝之弟獻之嘗與賓客談議，詞理將屈，道韞遣婢白獻之曰：「欲為小郎解圍。」乃施青綾步鄣自蔽，申獻之前議，客不能屈。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0125",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0128"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0128",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "凝之為兄。",
@@ -1000,9 +864,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p001",
-          "quote": "王凝之妻謝氏字道韞安西將軍奕之女也聰識有才辯叔父安嘗問毛詩何句最佳道韞稱吉甫作頌穆如清風仲山甫永懷以慰其心安謂有雅人深致又嘗內集俄而雪驟下安曰何所似也安兄子朗曰散鹽空中差可擬道韞曰未若柳絮因風起安大悅",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0004",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0000"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "由王凝之妻讀夫婦。",
@@ -1027,9 +891,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p002",
-          "quote": "初適凝之還甚不樂安曰王郎逸少子不惡汝何恨也答曰一門叔父則有阿大中郎羣從兄弟復有封胡羯末不意天壤之中乃有王郎封謂謝歆胡謂謝朗羯謂謝玄末謂謝川皆其小字也又嘗議玄學植不進曰為塵務經心為天分有限邪凝之弟獻之嘗與賓客談議詞理將屈道韞遣婢白獻之曰欲為小郎解圍乃施青綾步鄣自蔽申獻之前議客不能屈",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0002",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0012"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "傳稱父之字，王氏譜再證。",
@@ -1061,9 +925,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p002",
-          "quote": "初適凝之還甚不樂安曰王郎逸少子不惡汝何恨也答曰一門叔父則有阿大中郎羣從兄弟復有封胡羯末不意天壤之中乃有王郎封謂謝歆胡謂謝朗羯謂謝玄末謂謝川皆其小字也又嘗議玄學植不進曰為塵務經心為天分有限邪凝之弟獻之嘗與賓客談議詞理將屈道韞遣婢白獻之曰欲為小郎解圍乃施青綾步鄣自蔽申獻之前議客不能屈",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0094",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0097"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0097",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "凝之為兄。",
@@ -1087,9 +951,9 @@
           "chapter_id": "c-shishuoxinyu-002-jin080-xizhi",
           "source_id": "s-shishuoxinyu-002-jin080-xizhi",
           "paragraph_id": "c-shishuoxinyu-002-jin080-xizhi:secondson",
-          "quote": "凝之字叔平，右將軍羲之第二子也。",
           "subject_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0009"
+          "object_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0009",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin080-xizhi.json"
         }
       ],
       "interpretation_note": "劉注所引王氏譜記第二子。",
@@ -1124,7 +988,7 @@
           "source_id": "s-jinshu-010-wang080-short",
           "paragraph_id": "c-jinshu-010-wang080-short:p001",
           "person_mention_id": "c-jinshu-010-wang080-short:p001:m0021",
-          "quote": "隆安三年\n十一月甲寅，妖賊孫恩陷會稽，內史王凝之死之"
+          "quote_passage_ref": "data/corpus/jinshu/010-wang080-short.json"
         }
       ],
       "references": [
@@ -1481,9 +1345,9 @@
           "chapter_id": "c-jinshu-096-wang080-short",
           "source_id": "s-jinshu-096-wang080-short",
           "paragraph_id": "c-jinshu-096-wang080-short:family",
-          "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。",
           "subject_person_mention_id": "c-jinshu-096-wang080-short:family:m0004",
-          "object_person_mention_id": "c-jinshu-096-wang080-short:family:m0000"
+          "object_person_mention_id": "c-jinshu-096-wang080-short:family:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-wang080-short.json"
         }
       ],
       "interpretation_note": "王凝之妻。道韞是本傳所記字。",
@@ -1507,9 +1371,9 @@
           "chapter_id": "c-jinshu-096-wang080-short",
           "source_id": "s-jinshu-096-wang080-short",
           "paragraph_id": "c-jinshu-096-wang080-short:ningfather",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」",
           "subject_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0002",
-          "object_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0018"
+          "object_person_mention_id": "c-jinshu-096-wang080-short:ningfather:m0018",
+          "quote_passage_ref": "data/corpus/jinshu/096-wang080-short.json"
         }
       ],
       "interpretation_note": "凝之妻還謝家，謝安以逸少子指其夫王凝之，羲之字逸少。",
@@ -1533,9 +1397,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p001",
-          "quote": "王凝之妻謝氏，字道韞，安西將軍奕之女也。聰識有才辯。叔父安嘗問：「《毛詩》何句最佳？」道韞稱：「吉甫作頌，穆如清風。仲山甫永懷，以慰其心。」安謂有雅人深致。又嘗內集，俄而雪驟下，安曰：「何所似也？」安兄子朗曰：「散鹽空中差可擬。」道韞曰：「未若柳絮因風起。」安大悅。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0004",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "由王凝之妻讀夫婦。",
@@ -1560,9 +1424,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p002",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」答曰：「一門叔父則有阿大、中郎，群從兄弟復有封、胡、羯、末，不意天壤之中乃有王郎！」封謂謝韶，胡謂謝朗，羯謂謝玄，末謂謝川，皆其小字也。又嘗譏玄學植不進，曰：「為塵務經心，為天分有限邪？」凝之弟獻之嘗與賓客談議，詞理將屈，道韞遣婢白獻之曰：「欲為小郎解圍。」乃施青綾步鄣自蔽，申獻之前議，客不能屈。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0002",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0018"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0018",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "傳稱父之字，王氏譜再證。",
@@ -1594,9 +1458,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun",
           "source_id": "s-jinshu-096-xiedaoyun-ws2625341",
           "paragraph_id": "c-jinshu-096-xiedaoyun:p002",
-          "quote": "初適凝之，還，甚不樂。安曰：「王郎，逸少子，不惡，汝何恨也？」答曰：「一門叔父則有阿大、中郎，群從兄弟復有封、胡、羯、末，不意天壤之中乃有王郎！」封謂謝韶，胡謂謝朗，羯謂謝玄，末謂謝川，皆其小字也。又嘗譏玄學植不進，曰：「為塵務經心，為天分有限邪？」凝之弟獻之嘗與賓客談議，詞理將屈，道韞遣婢白獻之曰：「欲為小郎解圍。」乃施青綾步鄣自蔽，申獻之前議，客不能屈。",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0125",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0128"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun:p002:m0128",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun.json"
         }
       ],
       "interpretation_note": "凝之為兄。",
@@ -1620,9 +1484,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p001",
-          "quote": "王凝之妻謝氏字道韞安西將軍奕之女也聰識有才辯叔父安嘗問毛詩何句最佳道韞稱吉甫作頌穆如清風仲山甫永懷以慰其心安謂有雅人深致又嘗內集俄而雪驟下安曰何所似也安兄子朗曰散鹽空中差可擬道韞曰未若柳絮因風起安大悅",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0004",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0000"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "由王凝之妻讀夫婦。",
@@ -1647,9 +1511,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p002",
-          "quote": "初適凝之還甚不樂安曰王郎逸少子不惡汝何恨也答曰一門叔父則有阿大中郎羣從兄弟復有封胡羯末不意天壤之中乃有王郎封謂謝歆胡謂謝朗羯謂謝玄末謂謝川皆其小字也又嘗議玄學植不進曰為塵務經心為天分有限邪凝之弟獻之嘗與賓客談議詞理將屈道韞遣婢白獻之曰欲為小郎解圍乃施青綾步鄣自蔽申獻之前議客不能屈",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0002",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0012"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "傳稱父之字，王氏譜再證。",
@@ -1681,9 +1545,9 @@
           "chapter_id": "c-jinshu-096-xiedaoyun-wyd",
           "source_id": "s-jinshu-096-daoyun-wyd1916",
           "paragraph_id": "c-jinshu-096-xiedaoyun-wyd:p002",
-          "quote": "初適凝之還甚不樂安曰王郎逸少子不惡汝何恨也答曰一門叔父則有阿大中郎羣從兄弟復有封胡羯末不意天壤之中乃有王郎封謂謝歆胡謂謝朗羯謂謝玄末謂謝川皆其小字也又嘗議玄學植不進曰為塵務經心為天分有限邪凝之弟獻之嘗與賓客談議詞理將屈道韞遣婢白獻之曰欲為小郎解圍乃施青綾步鄣自蔽申獻之前議客不能屈",
           "subject_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0094",
-          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0097"
+          "object_person_mention_id": "c-jinshu-096-xiedaoyun-wyd:p002:m0097",
+          "quote_passage_ref": "data/corpus/jinshu/096-xiedaoyun-wyd.json"
         }
       ],
       "interpretation_note": "凝之為兄。",
@@ -1707,9 +1571,9 @@
           "chapter_id": "c-shishuoxinyu-002-jin080-xizhi",
           "source_id": "s-shishuoxinyu-002-jin080-xizhi",
           "paragraph_id": "c-shishuoxinyu-002-jin080-xizhi:secondson",
-          "quote": "凝之字叔平，右將軍羲之第二子也。",
           "subject_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0009"
+          "object_person_mention_id": "c-shishuoxinyu-002-jin080-xizhi:secondson:m0009",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin080-xizhi.json"
         }
       ],
       "interpretation_note": "劉注所引王氏譜記第二子。",
@@ -1735,7 +1599,7 @@
           "source_id": "s-jinshu-010-wang080-short",
           "paragraph_id": "c-jinshu-010-wang080-short:p001",
           "person_mention_id": "c-jinshu-010-wang080-short:p001:m0021",
-          "quote": "隆安三年\n十一月甲寅，妖賊孫恩陷會稽，內史王凝之死之"
+          "quote_passage_ref": "data/corpus/jinshu/010-wang080-short.json"
         }
       ],
       "interpretation_note": "依此見證分記卒亡。",
@@ -1761,7 +1625,7 @@
             "source_id": "s-jinshu-010-wang080-short",
             "paragraph_id": "c-jinshu-010-wang080-short:p001",
             "person_mention_id": "c-jinshu-010-wang080-short:p001:m0021",
-            "quote": "隆安三年\n十一月甲寅，妖賊孫恩陷會稽，內史王凝之死之"
+            "quote_passage_ref": "data/corpus/jinshu/010-wang080-short.json"
           }
         ],
         "references": [
@@ -1809,7 +1673,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line086",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line086:m0016",
-          "quote": "有七子，知名者五人。玄之早卒。次凝之，亦工草隸，仕歷江州刺史、左將軍、會稽內史。王氏世事張氏五斗米道，凝之彌篤。孫恩之攻會稽，僚佐請為之備。凝之不從，方入靖室請禱，出語諸將佐曰：「吾已請大道，許鬼兵相助，賊自破矣。」既不設備，遂為孫所害。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "interpretation_note": "依此見證分記卒亡。",

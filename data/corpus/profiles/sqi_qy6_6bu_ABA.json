@@ -47,8 +47,8 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
-          "person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0000"
+          "person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "郡太守，安南將軍，封中廬公。承聖末，陳武帝殺太尉王僧辯，遣文帝攻僧辯婿杜龕，龕告難於清，引兵援龕，大敗陳文帝于呉興，追奔至晉陵。時廣州刺史歐陽頠亦同清援龕，中更改異，殺清而歸陳武帝。子猛。",
       "paragraph_ids": [
         "c-nanshi-024-wangqing:p001"
       ],
@@ -121,7 +120,12 @@
       "book_id": "b-nanshi-024",
       "chapter_id": "c-nanshi-024-wangqing",
       "source_id": "s-nanshi-024-wangqing-ws1765279",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/024-wangqing.json",
+      "quote_span": [
+        30,
+        124
+      ]
     },
     {
       "number": 46,
@@ -132,7 +136,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "龕，崱第二兄岑之子。",
       "paragraph_ids": [
         "c-liangshu-046-dukans-family-context:p002"
       ],
@@ -156,7 +159,12 @@
       "book_id": "b-liangshu-046",
       "chapter_id": "c-liangshu-046-dukans-family-context",
       "source_id": "s-liangshu-046-dukans-family-context-ws2197034",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/046-dukans-family-context.json",
+      "quote_span": [
+        0,
+        10
+      ]
     },
     {
       "number": 64,
@@ -167,7 +175,6 @@
       "raw_count": 6,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕",
       "paragraph_ids": [
         "c-nanshi-064-dukan-wife-wang:p001"
       ],
@@ -236,7 +243,12 @@
       "book_id": "b-nanshi-064",
       "chapter_id": "c-nanshi-064-dukan-wife-wang",
       "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/064-dukan-wife-wang.json",
+      "quote_span": [
+        0,
+        101
+      ]
     }
   ],
   "table_occurrences": [],
@@ -246,84 +258,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-046",
       "source_id": "s-liangshu-046-dukans-family-context-ws2197034",
-      "source": {
-        "title": "梁書卷46·杜龕家世（杜崱及杜龕傳節錄）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2197034",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2197034",
-        "revision_id": 2197034,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "杜崱傳第23行家世與杜龕傳第38行首句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi024-wangqing/ws2197034.wikitext",
-        "raw_file_sha256": "2e654fbb07ca3f9822d2da8f68189ce0be946b4279b64c32cf8a0583b0a6e2ab",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "杜龕家世（杜崱及杜龕傳節錄）"
-      }
+      "chapter_ref": "data/corpus/liangshu/046-dukans-family-context.json"
     },
     {
       "chapter_id": "c-nanshi-024-wangqing",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-024",
       "source_id": "s-nanshi-024-wangqing-ws1765279",
-      "source": {
-        "title": "南史卷24·王清（王進之子）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "revision_id": 1765279,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "第167行題進之子清，第169行為王清全傳。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi024-ws1765279.wikitext",
-        "raw_file_sha256": "8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王清（王進之子）"
-      }
+      "chapter_ref": "data/corpus/nanshi/024-wangqing.json"
     },
     {
       "chapter_id": "c-nanshi-064-dukan-wife-wang",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-064",
       "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
-      "source": {
-        "title": "南史卷64·杜龕妻王氏",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748895",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748895",
-        "revision_id": 1748895,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "杜龕附傳第77行，段內王氏自其妻王氏曰至截發出家，存完整婚親及事件上下文。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi024-wangqing/ws1748895.wikitext",
-        "raw_file_sha256": "34ed622449e6830664e6f74141319d7727706cfc14c62cd67cae772971e144ad",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "杜龕妻王氏"
-      }
+      "chapter_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
     }
   ],
   "relations": [
@@ -344,7 +293,6 @@
           "source_id": "s-liangshu-046-dukans-family-context-ws2197034",
           "chapter_id": "c-liangshu-046-dukans-family-context",
           "paragraph_id": "c-liangshu-046-dukans-family-context:p002",
-          "quote": "龕，崱第二兄岑之子。",
           "subject_person_mention_id": "c-liangshu-046-dukans-family-context:p002:m0000",
           "object_person_mention_id": "c-liangshu-046-dukans-family-context:p002:m0006",
           "relationship_anchor": {
@@ -352,7 +300,8 @@
             "surface": "岑之子",
             "start": 6,
             "end": 9
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/046-dukans-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -378,7 +327,6 @@
           "source_id": "s-nanshi-024-wangqing-ws1765279",
           "chapter_id": "c-nanshi-024-wangqing",
           "paragraph_id": "c-nanshi-024-wangqing:p001",
-          "quote": "進之子清，位散騎常侍，金紫光祿大夫，鎭東府長史，新野、東陽二郡太守，安南將軍，封中廬公。承聖末，陳武帝殺太尉王僧辯，遣文帝攻僧辯婿杜龕，龕告難於清，引兵援龕，大敗陳文帝于呉興，追奔至晉陵。時廣州刺史歐陽頠亦同清援龕，中更改異，殺清而歸陳武帝。子猛。",
           "subject_person_mention_id": "c-nanshi-024-wangqing:p001:m0065",
           "object_person_mention_id": "c-nanshi-024-wangqing:p001:m0062",
           "relationship_anchor": {
@@ -386,7 +334,8 @@
             "surface": "僧辯婿杜龕",
             "start": 62,
             "end": 67
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangqing.json"
         }
       ],
       "status": "source_attested",
@@ -412,7 +361,6 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
           "subject_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0000",
           "object_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0002",
           "relationship_anchor": {
@@ -420,7 +368,8 @@
             "surface": "龕，僧辯婿也",
             "start": 0,
             "end": 6
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",
@@ -445,7 +394,6 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
           "subject_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0106",
           "object_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0100",
           "relationship_anchor": {
@@ -453,7 +401,8 @@
             "surface": "其妻王氏",
             "start": 104,
             "end": 108
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",
@@ -480,12 +429,12 @@
       "person_id": "sqi_qy6_6bu_ABA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-      "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
       "note": "被斬者杜龕。",
       "chapter_id": "c-nanshi-064-dukan-wife-wang",
       "book_id": "b-nanshi-064",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895"
+      "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
+      "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
     }
   ],
   "person_ids": [
@@ -509,7 +458,6 @@
           "source_id": "s-liangshu-046-dukans-family-context-ws2197034",
           "chapter_id": "c-liangshu-046-dukans-family-context",
           "paragraph_id": "c-liangshu-046-dukans-family-context:p002",
-          "quote": "龕，崱第二兄岑之子。",
           "subject_person_mention_id": "c-liangshu-046-dukans-family-context:p002:m0000",
           "object_person_mention_id": "c-liangshu-046-dukans-family-context:p002:m0006",
           "relationship_anchor": {
@@ -517,7 +465,8 @@
             "surface": "岑之子",
             "start": 6,
             "end": 9
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/046-dukans-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -543,7 +492,6 @@
           "source_id": "s-nanshi-024-wangqing-ws1765279",
           "chapter_id": "c-nanshi-024-wangqing",
           "paragraph_id": "c-nanshi-024-wangqing:p001",
-          "quote": "進之子清，位散騎常侍，金紫光祿大夫，鎭東府長史，新野、東陽二郡太守，安南將軍，封中廬公。承聖末，陳武帝殺太尉王僧辯，遣文帝攻僧辯婿杜龕，龕告難於清，引兵援龕，大敗陳文帝于呉興，追奔至晉陵。時廣州刺史歐陽頠亦同清援龕，中更改異，殺清而歸陳武帝。子猛。",
           "subject_person_mention_id": "c-nanshi-024-wangqing:p001:m0065",
           "object_person_mention_id": "c-nanshi-024-wangqing:p001:m0062",
           "relationship_anchor": {
@@ -551,7 +499,8 @@
             "surface": "僧辯婿杜龕",
             "start": 62,
             "end": 67
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangqing.json"
         }
       ],
       "status": "source_attested",
@@ -577,7 +526,6 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
           "subject_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0000",
           "object_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0002",
           "relationship_anchor": {
@@ -585,7 +533,8 @@
             "surface": "龕，僧辯婿也",
             "start": 0,
             "end": 6
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",
@@ -610,7 +559,6 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
           "subject_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0106",
           "object_person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0100",
           "relationship_anchor": {
@@ -618,7 +566,8 @@
             "surface": "其妻王氏",
             "start": 104,
             "end": 108
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",
@@ -649,8 +598,8 @@
           "source_id": "s-nanshi-064-dukan-wife-wang-ws1748895",
           "chapter_id": "c-nanshi-064-dukan-wife-wang",
           "paragraph_id": "c-nanshi-064-dukan-wife-wang:p001",
-          "quote": "龕，僧辯婿也，始爲吳興太守，以陳武帝既非素貴，及爲之本郡，以法繩其宗門，無所縱舍。武帝銜之切齒。及僧辯敗，龕乃據吳興以拒之，頻敗陳文帝軍。龕好飲酒，終日恒醉，勇而無略，部將杜泰私通于文帝，説龕降文帝，龕然之。其妻王氏曰：「霸先讎隙如此，何可求和。」因出私財賞募，復大敗文帝軍。後杜泰降文帝，龕尚醉不覺，文帝遣人負出項王寺前斬之。王氏因截發出家，杜氏一門覆矣。",
-          "person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0145"
+          "person_mention_id": "c-nanshi-064-dukan-wife-wang:p001:m0145",
+          "quote_passage_ref": "data/corpus/nanshi/064-dukan-wife-wang.json"
         }
       ],
       "status": "source_attested",

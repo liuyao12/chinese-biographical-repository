@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line011-pei01-01",
-          "quote": "虞预《晋书》曰：贺氏本姓庆氏。齐伯父纯，儒学有重名，汉安帝时为侍中、江夏太守，去官，与江夏黄琼、〔广汉〕杨厚俱公车徵。避安帝父孝德皇（帝）讳，改为贺氏。齐父辅，永宁长。",
-          "person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018"
+          "person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "attestations": [
@@ -85,8 +85,8 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line011-pei01-01",
-          "quote": "虞预《晋书》曰：贺氏本姓庆氏。齐伯父纯，儒学有重名，汉安帝时为侍中、江夏太守，去官，与江夏黄琼、〔广汉〕杨厚俱公车徵。避安帝父孝德皇（帝）讳，改为贺氏。齐父辅，永宁长。",
-          "person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018"
+          "person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "attestations": [
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "虞预《晋书》曰：贺氏本姓庆氏。齐伯父纯，儒学有重名，汉安帝时为侍中、江夏太守，去官，与江夏黄琼、〔广汉〕杨厚俱公车徵。避安帝父孝德皇（帝）讳，改为贺氏。齐父辅，永宁长。",
       "paragraph_ids": [
         "c-sanguozhi-060-heqi:line011-pei01-01"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-heqi",
       "source_id": "s-sanguozhi-060-heqi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json",
+      "quote_span": [
+        0,
+        84
+      ]
     },
     {
       "number": 68,
@@ -153,7 +157,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "循，字彥先，會稽山陰人也。其先慶普，漢世傳《禮》，世所謂慶氏學。族高祖純，博學有重名，漢安帝時為侍中，避安帝父諱，改為賀氏。曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。操尚高厲，童齔不群，言行進止，必以禮",
       "paragraph_ids": [
         "c-jinshu-068-hexun:p001"
       ],
@@ -177,7 +180,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-hexun",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json",
+      "quote_span": [
+        1,
+        137
+      ]
     }
   ],
   "table_occurrences": [],
@@ -187,53 +195,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·賀循",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·賀循",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-heqi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-heqi",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至29行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-heqi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json"
     }
   ],
   "relations": [
@@ -253,9 +222,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line011-pei01-01",
-          "quote": "虞预《晋书》曰：贺氏本姓庆氏。齐伯父纯，儒学有重名，汉安帝时为侍中、江夏太守，去官，与江夏黄琼、〔广汉〕杨厚俱公车徵。避安帝父孝德皇（帝）讳，改为贺氏。齐父辅，永宁长。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0015",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "按具名兩端和本句明言之親稱定向。未名連接人留缺。",
@@ -307,9 +276,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line011-pei01-01",
-          "quote": "虞预《晋书》曰：贺氏本姓庆氏。齐伯父纯，儒学有重名，汉安帝时为侍中、江夏太守，去官，与江夏黄琼、〔广汉〕杨厚俱公车徵。避安帝父孝德皇（帝）讳，改为贺氏。齐父辅，永宁长。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0015",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line011-pei01-01:m0018",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "按具名兩端和本句明言之親稱定向。未名連接人留缺。",

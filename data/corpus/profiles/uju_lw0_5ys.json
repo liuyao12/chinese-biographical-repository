@@ -24,8 +24,8 @@
           "chapter_id": "c-jinshu-044-shijian",
           "source_id": "s-jinshu-044-shijian",
           "paragraph_id": "c-jinshu-044-shijian:line119",
-          "quote": "武帝崩，鑒與中護軍張劭監統山陵。時大司馬、汝南王亮為太傅楊駿所疑，不敢臨喪，出營城外。時有告亮欲舉兵討駿，駿大懼，白太后令帝為手詔，詔鑒及張劭使率陵兵討亮。劭，駿甥也，便率所領催鑒速發，鑒以為不然，保持之，遣人密覘視亮，已別道還許昌，於是駿止，論者稱之。山陵訖，封昌安縣侯。元康初，為太尉。年八十餘，克壯慷慨，自遇若少年，時人美之。尋薨，諡曰元。子陋，字處賤，襲封，曆屯騎校尉。",
-          "person_mention_id": "c-jinshu-044-shijian:line119:m0174"
+          "person_mention_id": "c-jinshu-044-shijian:line119:m0174",
+          "quote_passage_ref": "data/corpus/jinshu/044-shijian.json"
         }
       ],
       "attestations": [
@@ -71,7 +71,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，為太尉。年八十餘，克壯慷慨，自遇若少年，時人美之。尋薨，諡曰元。子陋，字處賤，襲封，曆屯騎校尉。",
       "paragraph_ids": [
         "c-jinshu-044-shijian:line119"
       ],
@@ -104,7 +103,12 @@
       "book_id": "b-jinshu-044",
       "chapter_id": "c-jinshu-044-shijian",
       "source_id": "s-jinshu-044-shijian",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/044-shijian.json",
+      "quote_span": [
+        139,
+        189
+      ]
     },
     {
       "number": 59,
@@ -115,7 +119,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "月至十月，朝議以乂、穎兄弟，可以辭說而釋，乃使中書令王衍行太尉，光祿勳石陋行司徒，使說穎，令與乂分陝而居，穎不從。乂因致書於穎曰：",
       "paragraph_ids": [
         "c-jinshu-059-prince-yi:p004"
       ],
@@ -139,7 +142,12 @@
       "book_id": "b-jinshu-059",
       "chapter_id": "c-jinshu-059-prince-yi",
       "source_id": "s-jinshu-059-prince-yi-ws2650517",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/059-prince-yi.json",
+      "quote_span": [
+        139,
+        204
+      ]
     },
     {
       "number": 59,
@@ -150,7 +158,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "月至十月，朝議以乂、穎兄弟，可以辭說而釋，乃使中書令王衍行太尉，光祿勳石陋行司徒，使說穎，令與乂分陝而居，穎不從。乂因致書於穎曰：",
       "paragraph_ids": [
         "c-jinshu-059-yi:p004"
       ],
@@ -174,7 +181,12 @@
       "book_id": "b-jinshu-059",
       "chapter_id": "c-jinshu-059-yi",
       "source_id": "s-jinshu-059-ws2650517-yi",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/059-yi.json",
+      "quote_span": [
+        139,
+        204
+      ]
     }
   ],
   "table_occurrences": [],
@@ -184,80 +196,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-044",
       "source_id": "s-jinshu-044-shijian",
-      "source": {
-        "title": "晉書卷四十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "revision_id": 1775345,
-        "accessed_on": "2026-11-21",
-        "extent": "固定數位題「石鑒」題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫固定修訂1775345",
-        "raw_path": "sources/jinshu/wikisource-1775345-raw.wikitext",
-        "wikitext_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "raw_file_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "collation_witnesses": [
-          "source-evidence/jin044-shijian/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/044-shijian.json"
     },
     {
       "chapter_id": "c-jinshu-059-prince-yi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-059",
       "source_id": "s-jinshu-059-prince-yi-ws2650517",
-      "source": {
-        "title": "晉書卷五十九·司馬乂",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2650517",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2650517",
-        "revision_id": 2650517,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十九·司馬乂",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin059-roll/ws2650517.wikitext",
-        "raw_file_sha256": "a83fe708c8dffc5965863d337a19fd4e7222ae41e29aa99e1c2a11ed8030d1d3",
-        "collation_witnesses": [
-          "source-evidence/jin059-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/059-prince-yi.json"
     },
     {
       "chapter_id": "c-jinshu-059-yi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-059",
       "source_id": "s-jinshu-059-ws2650517-yi",
-      "source": {
-        "title": "《晉書》卷五十九長沙厲王乂傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=晉書/卷059&oldid=2650517",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=晉書/卷059&oldid=2650517",
-        "revision_id": 2650517,
-        "accessed_on": "2026-10-21",
-        "extent": "長沙厲王乂節完整9個正文段，含子碩末段；止成都王穎節前。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄，保留來源歸屬；數位轉錄CC BY-SA 4.0。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": null,
-        "wikitext_sha256": "a83fe708c8dffc5965863d337a19fd4e7222ae41e29aa99e1c2a11ed8030d1d3",
-        "raw_file": "sources/calendar-context/jinshu059-fixed2650517.wikitext",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "展開維基連結與YL顯示字、移除quote及粗體控制字；完整數位ref註獨立留原raw位置，不作傳世正文；無校字。"
-        }
-      }
+      "chapter_ref": "data/corpus/jinshu/059-yi.json"
     }
   ],
   "relations": [
@@ -276,9 +229,9 @@
           "chapter_id": "c-jinshu-044-shijian",
           "source_id": "s-jinshu-044-shijian",
           "paragraph_id": "c-jinshu-044-shijian:line119",
-          "quote": "武帝崩，鑒與中護軍張劭監統山陵。時大司馬、汝南王亮為太傅楊駿所疑，不敢臨喪，出營城外。時有告亮欲舉兵討駿，駿大懼，白太后令帝為手詔，詔鑒及張劭使率陵兵討亮。劭，駿甥也，便率所領催鑒速發，鑒以為不然，保持之，遣人密覘視亮，已別道還許昌，於是駿止，論者稱之。山陵訖，封昌安縣侯。元康初，為太尉。年八十餘，克壯慷慨，自遇若少年，時人美之。尋薨，諡曰元。子陋，字處賤，襲封，曆屯騎校尉。",
           "subject_person_mention_id": "c-jinshu-044-shijian:line119:m0174",
-          "object_person_mention_id": "c-jinshu-044-shijian:line119:m0089"
+          "object_person_mention_id": "c-jinshu-044-shijian:line119:m0089",
+          "quote_passage_ref": "data/corpus/jinshu/044-shijian.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -313,9 +266,9 @@
           "chapter_id": "c-jinshu-044-shijian",
           "source_id": "s-jinshu-044-shijian",
           "paragraph_id": "c-jinshu-044-shijian:line119",
-          "quote": "武帝崩，鑒與中護軍張劭監統山陵。時大司馬、汝南王亮為太傅楊駿所疑，不敢臨喪，出營城外。時有告亮欲舉兵討駿，駿大懼，白太后令帝為手詔，詔鑒及張劭使率陵兵討亮。劭，駿甥也，便率所領催鑒速發，鑒以為不然，保持之，遣人密覘視亮，已別道還許昌，於是駿止，論者稱之。山陵訖，封昌安縣侯。元康初，為太尉。年八十餘，克壯慷慨，自遇若少年，時人美之。尋薨，諡曰元。子陋，字處賤，襲封，曆屯騎校尉。",
           "subject_person_mention_id": "c-jinshu-044-shijian:line119:m0174",
-          "object_person_mention_id": "c-jinshu-044-shijian:line119:m0089"
+          "object_person_mention_id": "c-jinshu-044-shijian:line119:m0089",
+          "quote_passage_ref": "data/corpus/jinshu/044-shijian.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

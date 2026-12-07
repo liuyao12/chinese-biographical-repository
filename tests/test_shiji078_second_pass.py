@@ -1,9 +1,8 @@
+from scripts.corpus_overlay import edited_inputs
 import copy
 import json
-import tempfile
 import unittest
 from pathlib import Path
-from corpus_validation_fixture import copy_validation_inputs
 from scripts.validate_corpus import parallel_event_date, validate
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,9 +42,8 @@ class ChunshenEvidenceTests(unittest.TestCase):
             self.assertNotIn('normalized_date', h['effective_period']['end'])
 
     def test_request_without_approval_cannot_be_recorded_as_granted_fief(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            copy_validation_inputs(ROOT, root)
+        with edited_inputs(ROOT):
+            root = ROOT
             path = root/'corpus/shiji/078-addresses.json'
             data = json.loads(path.read_text())
             address = next(a for a in data['assertions'] if a['id']=='pa-shiji078-005')

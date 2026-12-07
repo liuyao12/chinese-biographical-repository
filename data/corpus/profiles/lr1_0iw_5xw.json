@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "光，稱為南楚之秀。時江夏太守陶侃與敏大將錢端相距於長岐，將戰，襄陽太守皮初為步軍，使光設伏以待之，武陵太守苗光為水軍，藏舟艦于沔水。皮初等與賊交戰，光發伏兵應之，水陸同奮，賊眾大敗。弘表光有殊勳，遷材官將軍，梁州刺史。先是，秦州人鄧定等二千餘家，饑餓流入漢中，保于成固，漸為",
       "paragraph_ids": [
         "c-jinshu-057-zhang-guang:p004"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-zhang-guang",
       "source_id": "s-jinshu-057-zhang-guang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-zhang-guang.json",
+      "quote_span": [
+        36,
+        173
+      ]
     },
     {
       "number": 66,
@@ -64,7 +68,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "諸軍事，餘官如故。弘遣南蠻長史陶侃為大都護，參軍蒯恆為義軍督護，牙門將皮初為都戰帥，進據襄陽。張昌並軍圍宛，敗趙驤軍，弘退屯梁。侃、初等累戰破昌，前後斬首數萬級。及到官，昌懼而逃，其眾悉降，荊土平。",
       "paragraph_ids": [
         "c-jinshu-066-liuhong:p001",
         "c-jinshu-066-liuhong:p003"
@@ -107,7 +110,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-liuhong",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json",
+      "quote_span": [
+        211,
+        310
+      ]
     }
   ],
   "table_occurrences": [],
@@ -117,52 +125,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-zhang-guang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·張光",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·張光",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-zhang-guang.json"
     },
     {
       "chapter_id": "c-jinshu-066-liuhong",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·劉弘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·劉弘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json"
     }
   ],
   "relations": [],

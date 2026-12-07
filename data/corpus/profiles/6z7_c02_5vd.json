@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，奉宣詔恩，今普天率土備聞斯慶。」三月，遣舒、綜還，使太常張彌、執金吾許晏、將軍賀達等將兵萬人，金寶珍貨，九錫備物，乘海授淵。舉朝大臣，自丞相雍已下皆諫，以爲淵未可信，而寵待太厚。但可遣吏兵數百護送舒、綜，權終不聽。淵果斬彌等，送其首於魏，沒其兵資。權大怒，欲自征淵，尚書僕",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p080",
         "c-sanguozhi-047-sun-quan:p084"
@@ -55,7 +54,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        236,
+        373
+      ]
     },
     {
       "number": 52,
@@ -66,7 +70,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "權以公孫淵稱藩，遣張彌、許晏至遼東拜淵爲燕王。昭諫曰：\"淵背魏懼討，遠來求援，非本志也。若淵改圖，欲自明於魏，兩使不反，不亦取笑於天下乎?\"權與相反覆，昭意彌切。權不能堪，案刀而怒曰：\"呉國士人入宮則拜孤，出宮則拜君，孤之敬君，",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line022"
       ],
@@ -108,7 +111,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        0,
+        114
+      ]
     },
     {
       "number": 57,
@@ -119,7 +127,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "惡，以除勁寇之害，而增健兵之銳也。但自錯落，功不副言。然計其送兵，以比許晏，數之多少，溫不減之。用之強羸，溫不下之。至於遲速，溫不後之，故得及秋冬之月，赴有警之期，不敢忘恩而遺力也。溫之到蜀，共譽殷禮，雖臣無境外之交，亦有可原也。境外之交，謂無君命而私相從，非國事而陰相聞者",
       "paragraph_ids": [
         "c-sanguozhi-057-zhangwen:line055"
       ],
@@ -143,7 +150,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-zhangwen",
       "source_id": "s-sanguozhi-057-zhangwen",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json",
+      "quote_span": [
+        507,
+        644
+      ]
     }
   ],
   "table_occurrences": [],
@@ -153,82 +165,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     },
     {
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-zhangwen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-zhangwen",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第42至58行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-zhangwen/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json"
     }
   ],
   "relations": [],

@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-056-shiji",
           "source_id": "s-sanguozhi-056-shiji",
           "paragraph_id": "c-sanguozhi-056-shiji:line041",
-          "quote": "　　二年春，恪向新城，要績並力，而留置半州，使融兼其任。冬，恪、融被害，績復還樂鄉，假節。太平二年，拜驃騎將軍。孫綝秉政，大臣疑貳，績恐吳必擾亂，而中國乘釁，乃密書結蜀，使為並兼之慮。蜀遣右將軍閻宇將兵五千，增白帝守，以須績之後命。永安初，遷上大將軍、都護督，自巴丘上迄西陵，元興元年，就拜左大司馬。初，然為治行喪竟，乞復本姓，權不許，績以五鳳中表還為施氏，建衡二年卒。",
-          "person_mention_id": "c-sanguozhi-056-shiji:line041:m0097"
+          "person_mention_id": "c-sanguozhi-056-shiji:line041:m0097",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-shiji.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "臣疑貳，績恐吳必擾亂，而中國乘釁，乃密書結蜀，使為並兼之慮。蜀遣右將軍閻宇將兵五千，增白帝守，以須績之後命。永安初，遷上大將軍、都護督，自巴丘上迄西陵，元興元年，就拜左大司馬。初，然為治行喪竟，乞復本姓，權不許，績以五鳳中表還為施氏，建衡二年卒。",
       "paragraph_ids": [
         "c-sanguozhi-056-shiji:line041"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-shiji",
       "source_id": "s-sanguozhi-056-shiji",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-shiji.json",
+      "quote_span": [
+        62,
+        185
+      ]
     },
     {
       "number": 57,
@@ -105,7 +109,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "人稱焉。時黃皓預政，眾多附之，憲獨介然。皓恚之，左遷巴東太守。時大將軍閻宇都督巴東，拜憲領軍，為宇副貳。魏之伐蜀，召宇西還，憲守永安城。及成都敗，城中擾動，邊江長吏皆棄城走，憲斬亂者一人，百姓乃安。知劉禪降，乃率所統臨於都亭三日。吳聞蜀敗，遣將軍盛憲西上，外托救援，內欲襲憲",
       "paragraph_ids": [
         "c-jinshu-057-luo-xian:p001"
       ],
@@ -138,7 +141,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-luo-xian",
       "source_id": "s-jinshu-057-luo-xian-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-luo-xian.json",
+      "quote_span": [
+        87,
+        224
+      ]
     }
   ],
   "table_occurrences": [],
@@ -148,54 +156,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-luo-xian-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·羅憲",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·羅憲",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-luo-xian.json"
     },
     {
       "chapter_id": "c-sanguozhi-056-shiji",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-shiji",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第37至41行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "original_parent_heading": "朱然",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-shiji/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-shiji.json"
     }
   ],
   "relations": [],

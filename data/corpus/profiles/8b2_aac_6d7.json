@@ -24,7 +24,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "先父子兄弟並握兵要未易亡也凌不從臣松之以為如此言之類皆前史所不載而獨出習氏且制言法體不似於昔疑悉鑿齒所自造者也",
       "paragraph_ids": [
         "c-sanguozhi-028-wangling:unit004"
       ],
@@ -66,7 +65,12 @@
       "book_id": "b-sanguozhi-028",
       "chapter_id": "c-sanguozhi-028-wangling",
       "source_id": "s-sanguozhi-028-wangling",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/028-wangling.json",
+      "quote_span": [
+        185,
+        240
+      ]
     },
     {
       "number": 52,
@@ -77,7 +81,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "习凿齿曰：张昭於是乎不臣矣！夫臣人者，三谏不从则奉身而退，身苟不绝，何忿懟之有？且秦穆违谏，卒霸西戎，晋文暂怒，终成大业。遗誓以悔过见录，狐偃无怨绝之辞，君臣道泰，上下俱荣。今权悔往之非而求昭，后益回虑降心",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line022-pei01-01"
       ],
@@ -101,7 +104,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        0,
+        103
+      ]
     },
     {
       "number": 56,
@@ -112,7 +120,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "綽性通率，好譏調。嘗與習鑿齒共行，綽在前，顧謂鑿齒曰：「沙之汰之，瓦石在後。」鑿齒曰：「簸之揚之，糠秕在前。」",
       "paragraph_ids": [
         "c-jinshu-056-sun-chuo:p002"
       ],
@@ -154,7 +161,12 @@
       "book_id": "b-jinshu-056",
       "chapter_id": "c-jinshu-056-sun-chuo",
       "source_id": "s-jinshu-056-sun-chuo-ws1557685",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/056-sun-chuo.json",
+      "quote_span": [
+        0,
+        55
+      ]
     },
     {
       "number": 58,
@@ -165,7 +177,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "○習鑿齒曰：夫理勝者天下之所保，信順者萬人之所宗，雖大猷既喪，義聲久淪，狙詐馳於當塗，權略週乎急務，負力從橫之人，臧獲牧豎之智，未有不憑此以創功，舍茲而獨立者也。是故晉文退舍，而原城請命；穆子圍鼓，訓之以力；",
       "paragraph_ids": [
         "c-sanguozhi-058-lukang:line071-pei01-03"
       ],
@@ -189,7 +200,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-lukang",
       "source_id": "s-sanguozhi-058-lukang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json",
+      "quote_span": [
+        0,
+        104
+      ]
     }
   ],
   "table_occurrences": [],
@@ -199,111 +215,28 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-056",
       "source_id": "s-jinshu-056-sun-chuo-ws1557685",
-      "source": {
-        "title": "晉書卷五十六·孫綽",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1557685",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1557685",
-        "revision_id": 1557685,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十六·孫綽",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin056-roll/ws1557685.wikitext",
-        "raw_file_sha256": "12f9b196f2f71020610ca6dfda9f8daae6535a852e87d1f5dabe805d9b1428af",
-        "collation_witnesses": [
-          "source-evidence/jin056-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/056-sun-chuo.json"
     },
     {
       "chapter_id": "c-sanguozhi-028-wangling",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-028",
       "source_id": "s-sanguozhi-028-wangling",
-      "source": {
-        "title": "三國志／魏書卷二十八／王凌完整傳",
-        "provider": "Kanripo WYG",
-        "url": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_028.txt",
-        "permalink": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_028.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_blob": "d1d192e3e36be8919fa86563bd8e1fd82a3f4638",
-        "raw_file_sha256": "0d69bbb981b5dd31bbeee865d503179979226e2d2ce7c42aeac0fe0fc6e868f7",
-        "raw_path": "sources/sanguozhi/KR2a0012_028-214fcaf.txt",
-        "accessed_on": "2026-10-19",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "raw22–104王凌正文及裴注完整；858–865共評及引注；870–874兩清考證，不稱全卷處理",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "只去版面符號、縮排及注括號；原字與逐字raw位置保存。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/028-wangling.json"
     },
     {
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-lukang",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-lukang",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第60至87行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lukang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json"
     }
   ],
   "relations": [],

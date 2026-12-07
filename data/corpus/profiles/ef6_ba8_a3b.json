@@ -47,8 +47,8 @@
           "source_id": "s-nanshi-044-wudifive-nan-ws2027785",
           "chapter_id": "c-nanshi-044-wudifive-nan",
           "paragraph_id": "c-nanshi-044-wudifive-nan:p001",
-          "quote": "延興元年，明帝遣裴叔業就典簽柯令孫殺之，子真走入床下，令孫手牽出之，叩頭乞為奴贖死，不從，見害，年十九。",
-          "person_mention_id": "c-nanshi-044-wudifive-nan:p001:m0014"
+          "person_mention_id": "c-nanshi-044-wudifive-nan:p001:m0014",
+          "quote_passage_ref": "data/corpus/nanshi/044-wudifive-nan.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "延興元年，明帝遣裴叔業就典簽柯令孫殺之，子真走入床下，令孫手牽出之，叩頭乞為奴贖死，不從，見害，年十九。",
       "paragraph_ids": [
         "c-nanshi-044-wudifive-nan:p001"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-nanshi-044",
       "chapter_id": "c-nanshi-044-wudifive-nan",
       "source_id": "s-nanshi-044-wudifive-nan-ws2027785",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/044-wudifive-nan.json",
+      "quote_span": [
+        0,
+        52
+      ]
     }
   ],
   "table_occurrences": [],
@@ -113,28 +117,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-044",
       "source_id": "s-nanshi-044-wudifive-nan-ws2027785",
-      "source": {
-        "title": "南史卷44·子真、子罕、子倫之死與母氏",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "revision_id": 2027785,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "五王所涉母氏、死事與高帝子鈞的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/qinan-pei/nanshi044-ws2027785.wikitext",
-        "raw_file_sha256": "f660e2e62332f13dcf8c01176489591b3cd117182d7b985c3316b59dd170d9e4",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "子真、子罕、子倫之死與母氏"
-      }
+      "chapter_ref": "data/corpus/nanshi/044-wudifive-nan.json"
     }
   ],
   "relations": [],

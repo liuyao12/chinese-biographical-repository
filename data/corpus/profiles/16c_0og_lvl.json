@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，",
       "paragraph_ids": [
         "c-songshu-074-shenyouzhi-father:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-074",
       "chapter_id": "c-songshu-074-shenyouzhi-father",
       "source_id": "s-songshu-074-shenyouzhi-father-ws2118597",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/074-shenyouzhi-father.json",
+      "quote_span": [
+        0,
+        27
+      ]
     },
     {
       "number": 74,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，為衡陽王義季征西長史，兼行參軍，領隊，又隨義季鎮彭城，度征北府。",
       "paragraph_ids": [
         "c-songshu-074-wenhe-shen-family:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-074",
       "chapter_id": "c-songshu-074-wenhe-shen-family",
       "source_id": "s-songshu-074-wenhe-shen-family-ws2118597",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/074-wenhe-shen-family.json",
+      "quote_span": [
+        0,
+        59
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,50 +97,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-074",
       "source_id": "s-songshu-074-shenyouzhi-father-ws2118597",
-      "source": {
-        "title": "宋書卷74·沈攸之之父叔仁",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118597",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118597",
-        "revision_id": 2118597,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangyun/ws2118597.wikitext",
-        "raw_file_sha256": "1900ec249e70c9a19dcb779f29b392f3ff8603521083d203ce013b1023b30d7b",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/074-shenyouzhi-father.json"
     },
     {
       "chapter_id": "c-songshu-074-wenhe-shen-family",
       "work_id": "w-songshu",
       "book_id": "b-songshu-074",
       "source_id": "s-songshu-074-wenhe-shen-family-ws2118597",
-      "source": {
-        "title": "攸之傳首辨沈氏父子",
-        "revision_id": 2118597,
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118597",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118597",
-        "provider": "Wikisource",
-        "edition": "維基文庫固定轉錄",
-        "extent": "沈攸之及第三子文和的具名世系原句。",
-        "text_scope": "partial_chapter",
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "accessed_on": "2026-11-21",
-        "raw_path": "sources/songshu/song074-ws2118597-wenhe.wikitext",
-        "raw_file_sha256": "1900ec249e70c9a19dcb779f29b392f3ff8603521083d203ce013b1023b30d7b"
-      }
+      "chapter_ref": "data/corpus/songshu/074-wenhe-shen-family.json"
     }
   ],
   "relations": [
@@ -153,9 +125,9 @@
           "source_id": "s-songshu-074-shenyouzhi-father-ws2118597",
           "chapter_id": "c-songshu-074-shenyouzhi-father",
           "paragraph_id": "c-songshu-074-shenyouzhi-father:p001",
-          "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，",
           "subject_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0000",
-          "object_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0024"
+          "object_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0024",
+          "quote_passage_ref": "data/corpus/songshu/074-shenyouzhi-father.json"
         }
       ],
       "status": "source_attested",
@@ -180,9 +152,9 @@
           "source_id": "s-songshu-074-wenhe-shen-family-ws2118597",
           "chapter_id": "c-songshu-074-wenhe-shen-family",
           "paragraph_id": "c-songshu-074-wenhe-shen-family:p001",
-          "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，為衡陽王義季征西長史，兼行參軍，領隊，又隨義季鎮彭城，度征北府。",
           "subject_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0000",
-          "object_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0024"
+          "object_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0024",
+          "quote_passage_ref": "data/corpus/songshu/074-wenhe-shen-family.json"
         }
       ],
       "status": "source_attested",
@@ -219,9 +191,9 @@
           "source_id": "s-songshu-074-shenyouzhi-father-ws2118597",
           "chapter_id": "c-songshu-074-shenyouzhi-father",
           "paragraph_id": "c-songshu-074-shenyouzhi-father:p001",
-          "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，",
           "subject_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0000",
-          "object_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0024"
+          "object_person_mention_id": "c-songshu-074-shenyouzhi-father:p001:m0024",
+          "quote_passage_ref": "data/corpus/songshu/074-shenyouzhi-father.json"
         }
       ],
       "status": "source_attested",
@@ -246,9 +218,9 @@
           "source_id": "s-songshu-074-wenhe-shen-family-ws2118597",
           "chapter_id": "c-songshu-074-wenhe-shen-family",
           "paragraph_id": "c-songshu-074-wenhe-shen-family:p001",
-          "quote": "沈攸之字仲達，吳興武康人，司空慶之從父兄子也。父叔仁，為衡陽王義季征西長史，兼行參軍，領隊，又隨義季鎮彭城，度征北府。",
           "subject_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0000",
-          "object_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0024"
+          "object_person_mention_id": "c-songshu-074-wenhe-shen-family:p001:m0024",
+          "quote_passage_ref": "data/corpus/songshu/074-wenhe-shen-family.json"
         }
       ],
       "status": "source_attested",

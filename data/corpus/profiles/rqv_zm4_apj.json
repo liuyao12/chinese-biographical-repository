@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "盖所以阐崇化业，广殖清风，使苟有令性，幽明俱著，苟怀懿姿，士女同荣。故王蠋建寒松之节而齐王表其里，义姑立殊绝之操而鲁侯高其门。臣切见故鬱林太守陆绩女子鬱生，少履贞特之行，幼立匪石之节，年始十三，適同郡张白。侍庙三月，妇礼未卒，白遭罹家祸，迁死异郡。鬱生抗声昭节，义形於色，冠",
       "paragraph_ids": [
         "c-sanguozhi-057-luji:line039-pei01-02"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-luji",
       "source_id": "s-sanguozhi-057-luji",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-luji.json",
+      "quote_span": [
+        57,
+        194
+      ]
     },
     {
       "number": 82,
@@ -57,7 +61,6 @@
       "raw_count": 10,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "燕之初入齊，聞畫邑人王蠋賢，令軍中曰「環畫邑三十里無入」，以王蠋之故。已而使人謂蠋曰：「齊人多高子之義，吾以子為將，封子萬家。」蠋固謝。燕人曰：「子不聽，吾引三軍而屠畫邑。」王蠋曰：「忠臣不事二君，貞女不更二夫。齊王不聽吾諫",
       "paragraph_ids": [
         "c-shiji-082-tiandan:p009"
       ],
@@ -162,7 +165,12 @@
       "book_id": "b-shiji-082",
       "chapter_id": "c-shiji-082-tiandan",
       "source_id": "s-shiji-082-tiandan",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/082.json",
+      "quote_span": [
+        0,
+        112
+      ]
     }
   ],
   "table_occurrences": [],
@@ -172,51 +180,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-luji",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第37至39行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-luji/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-luji.json"
     },
     {
       "chapter_id": "c-shiji-082-tiandan",
       "work_id": "w-shiji",
       "book_id": "b-shiji-082",
       "source_id": "s-shiji-082-tiandan",
-      "source": {
-        "title": "史記／卷082",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷082",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷082&oldid=2529471",
-        "revision_id": 2529471,
-        "accessed_on": "2026-10-09",
-        "extent": "9段正文，自田單者至王蠋敘事；包括太史公論後法章君王后及王蠋段，排除人物導覽。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "固定HTML與取得時版本一致，只去外緣空白；全部p按原序；原字與太史公論後兩段均按數位原序保存，不擅校。",
-          "note": "全9段正文、HTML篇界及姓名首輪已核讀；未核底本影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/082.json"
     }
   ],
   "relations": [],

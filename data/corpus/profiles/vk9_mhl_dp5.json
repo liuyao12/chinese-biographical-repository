@@ -22,8 +22,8 @@
           "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
           "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
           "paragraph_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang",
-          "quote": "漢故尚書僕射王誓、鎮東將軍鄧定、平南將軍王潤、將軍隗文等皆舉兵反，眾各萬餘。桓溫自擊定，使袁喬擊文，皆破之。溫命益州刺史周撫鎮彭模，斬王誓、王潤。",
-          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang:m0020"
+          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang:m0020",
+          "quote_passage_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "四郡軍事，鎮彭模。撫擊破蜀余寇隗文、鄧定等，斬偽尚書僕射王誓、平南將軍王潤，以功遷平西將軍。隗文、鄧定等復反，立範賢子賁爲帝。初，賢爲李雄國師，以左道惑百姓，人多事之，賁遂有眾一萬。撫與龍驤將軍硃燾擊破斬之，以功進爵建城縣公。征西督護蕭敬文作亂，殺征虜將軍楊謹，據涪城，自號",
       "paragraph_ids": [
         "c-jinshu-058-zhou-fu:p002"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-fu",
       "source_id": "s-jinshu-058-zhou-fu-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fu.json",
+      "quote_span": [
+        165,
+        302
+      ]
     },
     {
       "number": 97,
@@ -104,7 +108,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "漢故尚書僕射王誓、鎮東將軍鄧定、平南將軍王潤、將軍隗文等皆舉兵反，眾各萬餘。桓溫自擊定，使袁喬擊文，皆破之。溫命益州刺史周撫鎮彭模，斬王誓、王潤。",
       "paragraph_ids": [
         "c-zizhitongjian-097-jin098-huanwen-shu:wang"
       ],
@@ -137,7 +140,12 @@
       "book_id": "b-zizhitongjian-097",
       "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
       "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json",
+      "quote_span": [
+        0,
+        73
+      ]
     }
   ],
   "table_occurrences": [],
@@ -147,56 +155,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-fu-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周撫",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周撫",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fu.json"
     },
     {
       "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-097",
       "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
-      "source": {
-        "provider": "Wikisource",
-        "revision_id": 2617598,
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2617598",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "image_verified": false,
-        "qualification": "固定數位傳世文字見證；未親核底本或影像，校勘ref另層。",
-        "selected_raw_start": 8177,
-        "selected_raw_end": 14871,
-        "extent": "下列來源節錄。",
-        "rights": "古代正文公版；維基文庫數位整理保留來源歸屬及CC BY-SA資格。",
-        "title": "資治通鑑晉穆帝永和二年至三年",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2617598",
-        "raw_file_sha256": "9d654af3907680c1e5e2ffdcfda20311527377d22f12603ae2a6ac274a6ca8f7",
-        "raw_path": "source-evidence/jin098-huanwen-shu/external/z-ws2617598.wikitext",
-        "accessed_on": "2026-10-20",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "collation_witnesses": [
-          "source-evidence/jin098-huan-four-children/reading.json"
-        ],
-        "wikitext_sha256": "9d654af3907680c1e5e2ffdcfda20311527377d22f12603ae2a6ac274a6ca8f7"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
     }
   ],
   "relations": [],
@@ -224,8 +190,8 @@
           "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
           "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
           "paragraph_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang",
-          "quote": "漢故尚書僕射王誓、鎮東將軍鄧定、平南將軍王潤、將軍隗文等皆舉兵反，眾各萬餘。桓溫自擊定，使袁喬擊文，皆破之。溫命益州刺史周撫鎮彭模，斬王誓、王潤。",
-          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang:m0020"
+          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:wang:m0020",
+          "quote_passage_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
         }
       ],
       "interpretation_note": "依本來源登記。",

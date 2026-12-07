@@ -22,8 +22,8 @@
           "chapter_id": "c-jinshu-098-jin033-wangji",
           "source_id": "s-jinshu-098-jin033-wangji",
           "paragraph_id": "c-jinshu-098-jin033-wangji:line047",
-          "quote": "及帝崩，太甯元年，敦諷朝廷徵己，明帝乃手詔徵之，語在《明帝紀》。又使兼太常應詹拜授加黃龯，班劍武賁二十人，奏事不名，入朝不趨，劍覆上殿。敦移鎮姑孰，帝使侍中阮孚齎牛酒犒勞，敦稱疾不見，使主簿受詔。以王導為司徒，敦自為揚州牧。",
-          "person_mention_id": "c-jinshu-098-jin033-wangji:line047:m0078"
+          "person_mention_id": "c-jinshu-098-jin033-wangji:line047:m0078",
+          "quote_passage_ref": "data/corpus/jinshu/098-jin033-wangji.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "才不副意，故爲諸名士所少，而無卓爾優譽。明帝深器之，於諸大臣而最任職。阮孚每謂之曰：「卿恒無閑泰，常如含瓦石，不亦勞乎？」壼曰：「諸君以道德恢弘，風流相尚，執鄙吝者，非壼而誰！」時貴游子弟多慕王澄、謝鯤爲達，壼厲色於朝曰：「悖禮傷教，罪莫斯甚！中朝傾覆，實由於此。」欲奏推之",
       "paragraph_ids": [
         "c-jinshu-070-bianhu:p010"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-jinshu-070",
       "chapter_id": "c-jinshu-070-bianhu",
       "source_id": "s-jinshu-070-bianhu-ws2595540",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/070-bianhu.json",
+      "quote_span": [
+        37,
+        174
+      ]
     },
     {
       "number": 98,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "龯，班劍武賁二十人，奏事不名，入朝不趨，劍覆上殿。敦移鎮姑孰，帝使侍中阮孚齎牛酒犒勞，敦稱疾不見，使主簿受詔。以王導為司徒，敦自為揚州牧。",
       "paragraph_ids": [
         "c-jinshu-098-jin033-wangji:line047"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-jinshu-098",
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json",
+      "quote_span": [
+        43,
+        112
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,55 +146,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-070",
       "source_id": "s-jinshu-070-bianhu-ws2595540",
-      "source": {
-        "title": "晉書卷七十·卞壼",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "revision_id": 2595540,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十·卞壼",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin070-roll/ws2595540.wikitext",
-        "raw_file_sha256": "404f84e84c40bc9d73f119d4049da370e53bc396f97804ab30ee306783dd9ef5",
-        "collation_witnesses": [
-          "source-evidence/jin070-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/070-bianhu.json"
     },
     {
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八王敦題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-wang-han-ying/reading.json",
-          "source-evidence/jin098-wangdun-early/reading.json",
-          "source-evidence/jin098-wangdun-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json"
     }
   ],
   "relations": [],

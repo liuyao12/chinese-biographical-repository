@@ -23,9 +23,22 @@ class XiangruOpeningIdentities(unittest.TestCase):
  def test_emperor_candidate_is_not_blindly_merged_into_wudi(self):
   c=read('corpus/shiji/117.json');p=next(p for p in c['paragraphs']if p['id'].endswith('p003'));ms=[m for m in p['mentions']if m['surface']in ['上','天子']];self.assertEqual(len(ms),9);self.assertEqual(sum(m['person_id']=='yqp_nlb_p1p_ACAA' for m in ms),7);self.assertEqual(sum(m['person_id'] is None for m in ms),2)
  def test_resolved_display_labels_drop_candidate_scaffolding(self):
-  people={p['id']:p for p in read('registry/persons.json')['persons']}
+  people = {p['id']: p for p in read('registry/persons.json')['persons']}
+  paragraph = read('corpus/shiji/117.json')['paragraphs'][0]
   for pid in MAPPING.values():
-   p=people[pid];self.assertNotIn('候選',p['label']);self.assertNotIn('本卷未名',p['label']);self.assertTrue(any(p['label']in a['surface']for a in p['aliases']))
+   person = people[pid]
+   self.assertNotIn('候選', person['label'])
+   self.assertNotIn('本卷未名', person['label'])
+   source_names = [m for m in paragraph['mentions'] if m['person_id'] == pid]
+   self.assertTrue(source_names, pid)
+   for mention in source_names:
+    self.assertTrue(any(a['surface'] == mention['surface']
+                        and mention['id'] in a.get('mention_ids', [])
+                        for a in person['aliases']), mention['id'])
+  jing = read('data/corpus/profiles/yqp_nlb_p1p_ACA.json')
+  self.assertEqual(jing['label'], '劉啟')
+  self.assertTrue(any(n['person_id'] == jing['id'] and n.get('surname') == '劉' and n.get('ming') == '啟'
+                      for n in jing['name_components']))
  def test_fictional_fu_speakers_and_qi_king_are_not_historical_people(self):
   c=read('corpus/shiji/117.json');p=next(p for p in c['paragraphs']if p['id'].endswith('p004'));self.assertEqual(len(p['mentions']),8);self.assertTrue(all(m['person_id']is None for m in p['mentions']));self.assertIn('故空藉此三人為辭',c['paragraphs'][2]['text'])
 if __name__=='__main__':unittest.main()

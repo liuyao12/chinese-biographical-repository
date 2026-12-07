@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "敬義官至馬頭太守，卒。子國重嗣，齊受禪，國除。鍾次子高昌男敬順，卒，子國須嗣。須卒，無子，國除。",
       "paragraph_ids": [
         "c-songshu-049-liu-zhong-sons:p002"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-songshu-049",
       "chapter_id": "c-songshu-049-liu-zhong-sons",
       "source_id": "s-songshu-049-liu-zhong-sons-ws2118585",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/049-liu-zhong-sons.json",
+      "quote_span": [
+        5,
+        53
+      ]
     },
     {
       "number": 49,
@@ -65,7 +69,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子國須嗣。須卒，無子，國除。",
       "paragraph_ids": [
         "c-songshu-049-liuguoxu:p001"
       ],
@@ -98,7 +101,12 @@
       "book_id": "b-songshu-049",
       "chapter_id": "c-songshu-049-liuguoxu",
       "source_id": "s-songshu-049-liuguoxu-ws2118585",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/049-liuguoxu.json",
+      "quote_span": [
+        0,
+        14
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,46 +116,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-049",
       "source_id": "s-songshu-049-liu-zhong-sons-ws2118585",
-      "source": {
-        "title": "劉鍾兩支世系及所受邑",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "revision_id": 2118585,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉鍾兩支世系及所受邑",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu049-ws2118585.wikitext",
-        "raw_file_sha256": "eed9933668a66e9e119824479715aab40364c8a7ac72a020f65ee759b1bb0646"
-      }
+      "chapter_ref": "data/corpus/songshu/049-liu-zhong-sons.json"
     },
     {
       "chapter_id": "c-songshu-049-liuguoxu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-049",
       "source_id": "s-songshu-049-liuguoxu-ws2118585",
-      "source": {
-        "title": "劉國須",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "revision_id": 2118585,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉國須",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu049-ws2118585.wikitext",
-        "raw_file_sha256": "eed9933668a66e9e119824479715aab40364c8a7ac72a020f65ee759b1bb0646"
-      }
+      "chapter_ref": "data/corpus/songshu/049-liuguoxu.json"
     }
   ],
   "relations": [
@@ -167,9 +143,9 @@
           "chapter_id": "c-songshu-049-liu-zhong-sons",
           "source_id": "s-songshu-049-liu-zhong-sons-ws2118585",
           "paragraph_id": "c-songshu-049-liu-zhong-sons:p002",
-          "quote": "子敬義嗣。敬義官至馬頭太守，卒。子國重嗣，齊受禪，國除。鍾次子高昌男敬順，卒，子國須嗣。須卒，無子，國除。",
           "subject_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0040",
-          "object_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0034"
+          "object_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0034",
+          "quote_passage_ref": "data/corpus/songshu/049-liu-zhong-sons.json"
         }
       ],
       "status": "source_attested",
@@ -266,9 +242,9 @@
           "chapter_id": "c-songshu-049-liu-zhong-sons",
           "source_id": "s-songshu-049-liu-zhong-sons-ws2118585",
           "paragraph_id": "c-songshu-049-liu-zhong-sons:p002",
-          "quote": "子敬義嗣。敬義官至馬頭太守，卒。子國重嗣，齊受禪，國除。鍾次子高昌男敬順，卒，子國須嗣。須卒，無子，國除。",
           "subject_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0040",
-          "object_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0034"
+          "object_person_mention_id": "c-songshu-049-liu-zhong-sons:p002:m0034",
+          "quote_passage_ref": "data/corpus/songshu/049-liu-zhong-sons.json"
         }
       ],
       "status": "source_attested",
@@ -299,8 +275,8 @@
           "chapter_id": "c-songshu-049-liuguoxu",
           "source_id": "s-songshu-049-liuguoxu-ws2118585",
           "paragraph_id": "c-songshu-049-liuguoxu:p001",
-          "quote": "子國須嗣。須卒，無子，國除。",
-          "person_mention_id": "c-songshu-049-liuguoxu:p001:m0001"
+          "person_mention_id": "c-songshu-049-liuguoxu:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/049-liuguoxu.json"
         }
       ],
       "status": "source_attested",

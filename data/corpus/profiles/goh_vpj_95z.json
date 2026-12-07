@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "高熲，字昭玄，一名敏，自雲渤海蓚人也。父賓，",
       "paragraph_ids": [
         "c-suishu-041-zhanglihua-gaojiong:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-suishu-041",
       "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
       "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
-      "work_title": "隋書"
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json",
+      "quote_span": [
+        0,
+        22
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-suishu",
       "book_id": "b-suishu-041",
       "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
-      "source": {
-        "title": "隋書卷41·高熲本傳及張麗華死事",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=11122985",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11122985",
-        "revision_id": 11122985,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "高熲異說、附註、皇子母序或作者傳首。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-zhanglihua/ws11122985.wikitext",
-        "raw_file_sha256": "90bfe48fc93d4a1a50af72264e6f3037f99494ef75c489dd82cccb7c899b8ac8",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "高熲本傳及張麗華死事"
-      }
+      "chapter_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json"
     }
   ],
   "relations": [
@@ -96,7 +79,6 @@
           "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
           "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
           "paragraph_id": "c-suishu-041-zhanglihua-gaojiong:p001",
-          "quote": "高熲，字昭玄，一名敏，自雲渤海蓚人也。父賓，",
           "subject_person_mention_id": "c-suishu-041-zhanglihua-gaojiong:p001:m0000",
           "object_person_mention_id": "c-suishu-041-zhanglihua-gaojiong:p001:m0020",
           "relationship_anchor": {
@@ -104,7 +86,8 @@
             "surface": "父賓",
             "start": 19,
             "end": 21
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json"
         }
       ],
       "status": "source_attested",
@@ -141,7 +124,6 @@
           "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
           "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
           "paragraph_id": "c-suishu-041-zhanglihua-gaojiong:p001",
-          "quote": "高熲，字昭玄，一名敏，自雲渤海蓚人也。父賓，",
           "subject_person_mention_id": "c-suishu-041-zhanglihua-gaojiong:p001:m0000",
           "object_person_mention_id": "c-suishu-041-zhanglihua-gaojiong:p001:m0020",
           "relationship_anchor": {
@@ -149,7 +131,8 @@
             "surface": "父賓",
             "start": 19,
             "end": 21
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json"
         }
       ],
       "status": "source_attested",

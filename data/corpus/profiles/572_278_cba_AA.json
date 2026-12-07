@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-059-he",
           "source_id": "s-sanguozhi-059-he",
           "paragraph_id": "c-sanguozhi-059-he:line036-pei02-01",
-          "quote": "《吳歷》曰：和四子：皓、德、謙、俊。孫休即位，封德錢唐侯，謙永安侯，俊拜騎都尉。皓在武昌，吳興施但因民之不堪命，聚萬餘人，劫謙，將至秣陵，欲立之。未至三十里住，擇吉日，但遣使以謙命詔丁固、諸葛靚。靚即斬其使。但遂前到九里，固、靚出擊，大破之。但兵裸身無鎧甲，臨陣皆披散。謙獨坐車中，遂生獲之。固不敢殺，以狀告皓，皓酖之，母子皆死。俊，張承外孫，聦明辨惠，爲遠近所稱，皓又殺之。",
-          "person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0012"
+          "person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0012",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-he.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。夫射鉤斬袪，在君爲君，遣衡還郡，勿令自疑。」己丑，封孫皓爲烏程侯，皓弟德錢唐侯，謙永安侯。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-xiu:p002"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-xiu",
       "source_id": "s-sanguozhi-048-sun-xiu-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-xiu.json",
+      "quote_span": [
+        149,
+        195
+      ]
     },
     {
       "number": 59,
@@ -105,7 +109,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《吳歷》曰：和四子：皓、德、謙、俊。孫休即位，封德錢唐侯，謙永安侯，俊拜騎都尉。皓在武昌，吳興施但因民之不堪命，聚萬餘人，劫謙，將至秣陵，欲立之。未至三十里住，擇吉日，但遣使以謙命詔丁固、諸葛靚。靚即斬其使。但遂前到九里，固、",
       "paragraph_ids": [
         "c-sanguozhi-059-he:line036-pei02-01"
       ],
@@ -138,7 +141,12 @@
       "book_id": "b-sanguozhi-059",
       "chapter_id": "c-sanguozhi-059-he",
       "source_id": "s-sanguozhi-059-he",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-he.json",
+      "quote_span": [
+        0,
+        113
+      ]
     }
   ],
   "table_occurrences": [],
@@ -148,54 +156,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-xiu-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫休",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫休",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-xiu.json"
     },
     {
       "chapter_id": "c-sanguozhi-059-he",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
       "source_id": "s-sanguozhi-059-he",
-      "source": {
-        "title": "三國志卷五十九·吳書十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "revision_id": 2085159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第28至36行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi059-princes/sanguozhi059-ws2085159.wikitext",
-        "raw_file_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "wikitext_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi059-he/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/059-he.json"
     }
   ],
   "relations": [
@@ -214,9 +182,9 @@
           "chapter_id": "c-sanguozhi-059-he",
           "source_id": "s-sanguozhi-059-he",
           "paragraph_id": "c-sanguozhi-059-he:line036-pei02-01",
-          "quote": "《吳歷》曰：和四子：皓、德、謙、俊。孫休即位，封德錢唐侯，謙永安侯，俊拜騎都尉。皓在武昌，吳興施但因民之不堪命，聚萬餘人，劫謙，將至秣陵，欲立之。未至三十里住，擇吉日，但遣使以謙命詔丁固、諸葛靚。靚即斬其使。但遂前到九里，固、靚出擊，大破之。但兵裸身無鎧甲，臨陣皆披散。謙獨坐車中，遂生獲之。固不敢殺，以狀告皓，皓酖之，母子皆死。俊，張承外孫，聦明辨惠，爲遠近所稱，皓又殺之。",
           "subject_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0012",
-          "object_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0006"
+          "object_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-he.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -251,9 +219,9 @@
           "chapter_id": "c-sanguozhi-059-he",
           "source_id": "s-sanguozhi-059-he",
           "paragraph_id": "c-sanguozhi-059-he:line036-pei02-01",
-          "quote": "《吳歷》曰：和四子：皓、德、謙、俊。孫休即位，封德錢唐侯，謙永安侯，俊拜騎都尉。皓在武昌，吳興施但因民之不堪命，聚萬餘人，劫謙，將至秣陵，欲立之。未至三十里住，擇吉日，但遣使以謙命詔丁固、諸葛靚。靚即斬其使。但遂前到九里，固、靚出擊，大破之。但兵裸身無鎧甲，臨陣皆披散。謙獨坐車中，遂生獲之。固不敢殺，以狀告皓，皓酖之，母子皆死。俊，張承外孫，聦明辨惠，爲遠近所稱，皓又殺之。",
           "subject_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0012",
-          "object_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0006"
+          "object_person_mention_id": "c-sanguozhi-059-he:line036-pei02-01:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-he.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

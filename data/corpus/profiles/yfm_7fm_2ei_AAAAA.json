@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "不釋卷。賓客或相稱美，僧虔曰：「我不患此兒無名，政恐名太盛耳。」乃手書崔子玉座右銘以貽之。丹陽尹袁粲聞其名，及見之曰：「宰相之門也。栝柏豫章雖小，已有棟樑氣矣，終當任人家國事。」言之宋明帝，選尚陽羨公主，拜駙馬都尉。帝以儉嫡母武康公主同太初巫蠱事，不可以為婦姑，欲開塚離葬。儉",
       "paragraph_ids": [
         "c-nanshi-022-wangjian:p001"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-nanshi-022",
       "chapter_id": "c-nanshi-022-wangjian",
       "source_id": "s-nanshi-022-wangjian-ws1477957",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json",
+      "quote_span": [
+        45,
+        183
+      ]
     },
     {
       "number": 52,
@@ -57,7 +61,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "中子瑗",
       "paragraph_ids": [
         "c-houhanshu-052-cuiyuan-wangjian:p007",
         "c-houhanshu-052-cuiyuan-wangjian:p008"
@@ -100,7 +103,12 @@
       "book_id": "b-houhanshu-052",
       "chapter_id": "c-houhanshu-052-cuiyuan-wangjian",
       "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json",
+      "quote_span": [
+        0,
+        3
+      ]
     }
   ],
   "table_occurrences": [],
@@ -110,54 +118,14 @@
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-052",
       "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
-      "source": {
-        "title": "後漢書/卷52·崔子玉及父系",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/後漢書/卷52",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=後漢書/卷52&oldid=1956641",
-        "edition": "固定數位見證",
-        "revision_id": 1956641,
-        "accessed_on": "2026-11-21",
-        "text_scope": "partial_chapter",
-        "extent": "所引親屬或紀年句",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wangjian-digital/houhanshu052-ws1956641.wikitext",
-        "raw_file_sha256": "df7da05b42d09d20c2b4687958eee91d2009d205db005e36507c53bcdf0efa35",
-        "rights": "原典本文及可追溯校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留傳本文字及今本補字方括；排版界符和另存的校記依原字位投影。"
-        }
-      }
+      "chapter_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json"
     },
     {
       "chapter_id": "c-nanshi-022-wangjian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-022",
       "source_id": "s-nanshi-022-wangjian-ws1477957",
-      "source": {
-        "title": "南史/卷22·王儉及王遜傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷22",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷22&oldid=1477957",
-        "edition": "固定數位見證",
-        "revision_id": 1477957,
-        "accessed_on": "2026-11-21",
-        "text_scope": "partial_chapter",
-        "extent": "本傳或單段附敘全文",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi022-ws1477957.wikitext",
-        "raw_file_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "rights": "原典本文及可追溯校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留傳本文字及今本補字方括；排版界符和另存的校記依原字位投影。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json"
     }
   ],
   "relations": [
@@ -179,8 +147,8 @@
           "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
           "chapter_id": "c-houhanshu-052-cuiyuan-wangjian",
           "paragraph_id": "c-houhanshu-052-cuiyuan-wangjian:p007",
-          "quote": "中子瑗",
-          "subject_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p007:m0002"
+          "subject_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p007:m0002",
+          "quote_passage_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -188,8 +156,8 @@
           "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
           "chapter_id": "c-houhanshu-052-cuiyuan-wangjian",
           "paragraph_id": "c-houhanshu-052-cuiyuan-wangjian:p006",
-          "quote": "駰自以遠去，不得意，遂不之官而歸。永元四年，卒於家。",
-          "object_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p006:m0000"
+          "object_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p006:m0000",
+          "quote_passage_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json"
         }
       ],
       "interpretation_note": "依固定原句核對稱謂及親屬方向。",
@@ -226,8 +194,8 @@
           "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
           "chapter_id": "c-houhanshu-052-cuiyuan-wangjian",
           "paragraph_id": "c-houhanshu-052-cuiyuan-wangjian:p007",
-          "quote": "中子瑗",
-          "subject_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p007:m0002"
+          "subject_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p007:m0002",
+          "quote_passage_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -235,8 +203,8 @@
           "source_id": "s-houhanshu-052-cuiyuan-wangjian-ws1956641",
           "chapter_id": "c-houhanshu-052-cuiyuan-wangjian",
           "paragraph_id": "c-houhanshu-052-cuiyuan-wangjian:p006",
-          "quote": "駰自以遠去，不得意，遂不之官而歸。永元四年，卒於家。",
-          "object_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p006:m0000"
+          "object_person_mention_id": "c-houhanshu-052-cuiyuan-wangjian:p006:m0000",
+          "quote_passage_ref": "data/corpus/houhanshu/052-cuiyuan-wangjian.json"
         }
       ],
       "interpretation_note": "依固定原句核對稱謂及親屬方向。",

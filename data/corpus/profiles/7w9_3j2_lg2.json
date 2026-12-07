@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "「三俊。」例拜為郎中，歷尚書郎、太子中舍人、廷尉正。恆縱酒酣暢，謂友人張翰曰：「惟酒可以忘憂，但無如作病何耳。」",
       "paragraph_ids": [
         "c-jinshu-068-gurong:p001",
         "c-jinshu-068-gurong:p013"
@@ -55,7 +54,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-gurong",
       "source_id": "s-jinshu-068-gurong-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-gurong.json",
+      "quote_span": [
+        74,
+        130
+      ]
     }
   ],
   "table_occurrences": [],
@@ -65,26 +69,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-gurong-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·顧榮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·顧榮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-gurong.json"
     }
   ],
   "relations": [],

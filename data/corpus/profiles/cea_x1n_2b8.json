@@ -49,8 +49,8 @@
           "source_id": "s-nanshi-023-wangzhi-zizhen-ws2478204",
           "chapter_id": "c-nanshi-023-wangzhi-zizhen",
           "paragraph_id": "c-nanshi-023-wangzhi-zizhen:p003",
-          "quote": "魏平荊州，侯瑱鎮盆城，與質不協，質率所部依於留異。陳永定二年，武帝命質率所部隨都督周文育討王琳。質與琳素善，或譖雲於軍中潛信交通，武帝命文育殺質，文育啟救之，獲免。文帝嗣位，以為五兵尚書。宣帝輔政，為司徒左長史。坐招聚博徒，免官。後為都官尚書。卒，諡曰安子。弟固。",
-          "person_mention_id": "c-nanshi-023-wangzhi-zizhen:p003:m0041"
+          "person_mention_id": "c-nanshi-023-wangzhi-zizhen:p003:m0041",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangzhi-zizhen.json"
         }
       ],
       "status": "source_attested",
@@ -72,7 +72,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "周文育字景德，義興陽羨人也。少孤貧，本居新安壽昌縣，姓項氏，名猛奴。",
       "paragraph_ids": [
         "c-chenshu-008-zhouwenyu-born-and-adopted-names:p001",
         "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003"
@@ -133,7 +132,12 @@
       "book_id": "b-chenshu-008",
       "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
       "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json",
+      "quote_span": [
+        0,
+        34
+      ]
     },
     {
       "number": 23,
@@ -144,7 +148,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "瑱鎮盆城，與質不協，質率所部依於留異。陳永定二年，武帝命質率所部隨都督周文育討王琳。質與琳素善，或譖雲於軍中潛信交通，武帝命文育殺質，文育啟救之，獲免。文帝嗣位，以為五兵尚書。宣帝輔政，為司徒左長史。坐招聚博徒，免官。後為都官尚書。卒，諡曰安子。弟固。",
       "paragraph_ids": [
         "c-nanshi-023-wangzhi-zizhen:p003"
       ],
@@ -186,7 +189,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangzhi-zizhen",
       "source_id": "s-nanshi-023-wangzhi-zizhen-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangzhi-zizhen.json",
+      "quote_span": [
+        6,
+        132
+      ]
     }
   ],
   "table_occurrences": [],
@@ -196,75 +204,14 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-008",
       "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
-      "source": {
-        "title": "陳書卷8·周文育本姓項與養父周薈",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1750028",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1750028",
-        "revision_id": 1750028,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
-        "raw_file_sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangzhi-zizhen",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangzhi-zizhen-ws2478204",
-      "source": {
-        "title": "南史卷23·王質（字子貞）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "177、179整行，181行從魏平荊州至弟固。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                178,
-                178
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                180,
-                180
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王勱末勱弟質之後，181行弟固以前"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangzhi-zizhen.json"
     }
   ],
   "relations": [
@@ -286,9 +233,9 @@
           "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
           "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
           "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-          "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
           "subject_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0015",
-          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000"
+          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
         }
       ],
       "status": "source_attested",
@@ -313,12 +260,12 @@
       "person_id": "cea_x1n_2b8",
       "referent_role": "third_person",
       "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-      "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
       "note": "幼時的項猛奴，是敘事用後名文育所指的受養人。",
       "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
       "book_id": "b-chenshu-008",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028"
+      "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
+      "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
     }
   ],
   "person_ids": [
@@ -343,9 +290,9 @@
           "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
           "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
           "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-          "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
           "subject_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0015",
-          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000"
+          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
         }
       ],
       "status": "source_attested",

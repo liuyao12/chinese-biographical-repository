@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "忱字長和，一名陶，泰山平陽人。世爲冠族。父繇，車騎掾。",
       "paragraph_ids": [
         "c-shishuoxinyu-005-song060-yangchen:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-005",
       "chapter_id": "c-shishuoxinyu-005-song060-yangchen",
       "source_id": "s-shishuoxinyu-005-song060-yangchen-ws2567462",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/005-song060-yangchen.json",
+      "quote_span": [
+        0,
+        27
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-005",
       "source_id": "s-shishuoxinyu-005-song060-yangchen-ws2567462",
-      "source": {
-        "title": "方正劉注《文字志》羊忱、父繇",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567462",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567462",
-        "revision_id": 2567462,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定轉錄。",
-        "extent": "只取與宋六十王韶之傳所及同人相關的具名親屬原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wangdao-main/external/fang-ws2567462.wikitext",
-        "raw_file_sha256": "fe12e14d6e67a7ed4e8b0ca80124762d30c1995b3f890783ada310c1f80cb40e",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "依已引原句保留原字，只去姓名排版界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/005-song060-yangchen.json"
     }
   ],
   "relations": [
@@ -95,9 +79,9 @@
           "chapter_id": "c-shishuoxinyu-005-song060-yangchen",
           "source_id": "s-shishuoxinyu-005-song060-yangchen-ws2567462",
           "paragraph_id": "c-shishuoxinyu-005-song060-yangchen:p001",
-          "quote": "忱字長和，一名陶，泰山平陽人。世爲冠族。父繇，車騎掾。",
           "subject_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0021"
+          "object_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0021",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/005-song060-yangchen.json"
         }
       ],
       "interpretation_note": "按傳首或譜下注中具名父祖、弟兄辨屬。",
@@ -133,9 +117,9 @@
           "chapter_id": "c-shishuoxinyu-005-song060-yangchen",
           "source_id": "s-shishuoxinyu-005-song060-yangchen-ws2567462",
           "paragraph_id": "c-shishuoxinyu-005-song060-yangchen:p001",
-          "quote": "忱字長和，一名陶，泰山平陽人。世爲冠族。父繇，車騎掾。",
           "subject_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0021"
+          "object_person_mention_id": "c-shishuoxinyu-005-song060-yangchen:p001:m0021",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/005-song060-yangchen.json"
         }
       ],
       "interpretation_note": "按傳首或譜下注中具名父祖、弟兄辨屬。",

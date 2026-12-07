@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "追贈太妃父金寶散騎常侍",
       "paragraph_ids": [
         "c-songshu-041-dinglingguang-chen-rank:p003"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-041",
       "chapter_id": "c-songshu-041-dinglingguang-chen-rank",
       "source_id": "s-songshu-041-dinglingguang-chen-rank-ws2634831",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-dinglingguang-chen-rank.json",
+      "quote_span": [
+        0,
+        11
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-041",
       "source_id": "s-songshu-041-dinglingguang-chen-rank-ws2634831",
-      "source": {
-        "title": "宋書卷41·宋明帝陳貴妃諱妙登、所生及父金寶",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
-        "revision_id": 2634831,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "具名、母子、卒日或稱爵的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu041-ws2634831.wikitext",
-        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "宋明帝陳貴妃諱妙登、所生及父金寶"
-      }
+      "chapter_ref": "data/corpus/songshu/041-dinglingguang-chen-rank.json"
     }
   ],
   "relations": [
@@ -96,7 +79,6 @@
           "source_id": "s-songshu-041-dinglingguang-chen-rank-ws2634831",
           "chapter_id": "c-songshu-041-dinglingguang-chen-rank",
           "paragraph_id": "c-songshu-041-dinglingguang-chen-rank:p003",
-          "quote": "追贈太妃父金寶散騎常侍",
           "subject_person_reference_id": "c-songshu-041-dinglingguang-chen-rank:p003:r0002",
           "object_person_mention_id": "c-songshu-041-dinglingguang-chen-rank:p003:m0005",
           "relationship_anchor": {
@@ -104,7 +86,8 @@
             "surface": "太妃父金寶",
             "start": 2,
             "end": 7
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-dinglingguang-chen-rank.json"
         }
       ],
       "status": "source_attested",
@@ -141,7 +124,6 @@
           "source_id": "s-songshu-041-dinglingguang-chen-rank-ws2634831",
           "chapter_id": "c-songshu-041-dinglingguang-chen-rank",
           "paragraph_id": "c-songshu-041-dinglingguang-chen-rank:p003",
-          "quote": "追贈太妃父金寶散騎常侍",
           "subject_person_reference_id": "c-songshu-041-dinglingguang-chen-rank:p003:r0002",
           "object_person_mention_id": "c-songshu-041-dinglingguang-chen-rank:p003:m0005",
           "relationship_anchor": {
@@ -149,7 +131,8 @@
             "surface": "太妃父金寶",
             "start": 2,
             "end": 7
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-dinglingguang-chen-rank.json"
         }
       ],
       "status": "source_attested",

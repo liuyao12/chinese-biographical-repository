@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "紹方強，而策併江東，曹公力未能逞，且欲撫之。乃以弟女配策小弟匡，又爲子彰取賁女，皆禮辟策弟權、翊，又命揚州刺史嚴象舉權茂才。",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-ce:p017"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-ce",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json",
+      "quote_span": [
+        115,
+        177
+      ]
     },
     {
       "number": 56,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "弟翊，性峭急，喜怒快意，治數責數，諭以道義。權從兄豫章太守賁，女為曹公子婦，及曹公破荊州，威震南土，賁畏懼，欲遣子入質。治聞之，求往見賁，為陳安危，賁由此遂止。權常歎治憂勤王事。性儉約，雖在富貴，車服惟供事。權優異之，自令督軍御史典屬城文書，治領四縣租稅而已。然公族子弟及",
       "paragraph_ids": [
         "c-sanguozhi-056-zhuzhi:line017"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-zhuzhi",
       "source_id": "s-sanguozhi-056-zhuzhi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuzhi.json",
+      "quote_span": [
+        5,
+        141
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,76 +97,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-029",
       "source_id": "s-liangshu-029-xiaoxu-complete-ws1538079",
-      "source": {
-        "title": "梁書卷二十九·廬陵威王蕭續",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "revision_id": 1538079,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十九·廬陵威王蕭續",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
-        "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
-      }
+      "chapter_ref": "data/corpus/liangshu/029-xiaoxu-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-046-sun-ce",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-ce-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫策及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫策及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-ce.json"
     },
     {
       "chapter_id": "c-sanguozhi-056-zhuzhi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-zhuzhi",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至19行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-zhuzhi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuzhi.json"
     }
   ],
   "relations": [
@@ -177,9 +130,9 @@
           "chapter_id": "c-sanguozhi-056-zhuzhi",
           "source_id": "s-sanguozhi-056-zhuzhi",
           "paragraph_id": "c-sanguozhi-056-zhuzhi:line017",
-          "quote": "　　初，權弟翊，性峭急，喜怒快意，治數責數，諭以道義。權從兄豫章太守賁，女為曹公子婦，及曹公破荊州，威震南土，賁畏懼，欲遣子入質。治聞之，求往見賁，為陳安危，賁由此遂止。權常歎治憂勤王事。性儉約，雖在富貴，車服惟供事。權優異之，自令督軍御史典屬城文書，治領四縣租稅而已。然公族子弟及吳四姓多出仕郡，郡吏常以千數，治率數年一遣詣王府。所遣數百人，每歲時貢獻御，權答報過厚。是時丹楊深地，頗有奸叛，亦以年向老，思戀土風，自表屯故鄣，鎮扶山越。諸父老故人，莫不詣門，治皆引進，與共飲宴，鄉黨以為榮。在故鄣歲餘，還吳。黃武三年卒，在郡三十一年，年六十九。",
           "subject_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040",
-          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0038"
+          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0038",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuzhi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -203,9 +156,9 @@
           "chapter_id": "c-sanguozhi-056-zhuzhi",
           "source_id": "s-sanguozhi-056-zhuzhi",
           "paragraph_id": "c-sanguozhi-056-zhuzhi:line017",
-          "quote": "　　初，權弟翊，性峭急，喜怒快意，治數責數，諭以道義。權從兄豫章太守賁，女為曹公子婦，及曹公破荊州，威震南土，賁畏懼，欲遣子入質。治聞之，求往見賁，為陳安危，賁由此遂止。權常歎治憂勤王事。性儉約，雖在富貴，車服惟供事。權優異之，自令督軍御史典屬城文書，治領四縣租稅而已。然公族子弟及吳四姓多出仕郡，郡吏常以千數，治率數年一遣詣王府。所遣數百人，每歲時貢獻御，權答報過厚。是時丹楊深地，頗有奸叛，亦以年向老，思戀土風，自表屯故鄣，鎮扶山越。諸父老故人，莫不詣門，治皆引進，與共飲宴，鄉黨以為榮。在故鄣歲餘，還吳。黃武三年卒，在郡三十一年，年六十九。",
           "subject_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0036",
-          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040"
+          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuzhi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -231,12 +184,12 @@
       "surface": "任城",
       "person_id": "dad_b77_b38_B",
       "referent_role": "third_person",
-      "quote": "續少英果，膂力絕人，馳射游獵，應發命中。高祖常歎曰：「此我之任城也。」嘗與臨賀王正德及胡貴通、趙伯超等馳射于高祖前，續冠于諸人，高祖大悅。三年，爲使持節、都督雍、梁、秦、沙四州諸軍事、西中郎將、雍州刺史。七年，加宣毅將軍。中大通二年，又爲使持節、都督雍、梁、秦、沙四州諸軍事、平北將軍、寧蠻校尉、雍州刺史，給鼓吹一部。續多聚馬仗，畜養驍雄，金帛內盈，倉廩外實。四年，遷安北將軍。大同元年，爲使持節、都督江州諸軍事、安南將軍、江州刺史。三年，徵爲護軍將軍、領石頭戍軍事。五年，爲驃騎將軍、開府儀同三司。又出爲使持節、都督荊郢司雍南北秦梁巴華九州諸軍事、荊州刺史。中大同二年，薨於州，時年四十四。贈司空、散騎常侍、驃騎大將軍，鼓吹一部，諡曰威。長子安嗣。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-liangshu-029-xiaoxu-complete",
       "book_id": "b-liangshu-029",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-029-xiaoxu-complete-ws1538079"
+      "source_id": "s-liangshu-029-xiaoxu-complete-ws1538079",
+      "quote_passage_ref": "data/corpus/liangshu/029-xiaoxu-complete.json"
     }
   ],
   "person_ids": [
@@ -258,9 +211,9 @@
           "chapter_id": "c-sanguozhi-056-zhuzhi",
           "source_id": "s-sanguozhi-056-zhuzhi",
           "paragraph_id": "c-sanguozhi-056-zhuzhi:line017",
-          "quote": "　　初，權弟翊，性峭急，喜怒快意，治數責數，諭以道義。權從兄豫章太守賁，女為曹公子婦，及曹公破荊州，威震南土，賁畏懼，欲遣子入質。治聞之，求往見賁，為陳安危，賁由此遂止。權常歎治憂勤王事。性儉約，雖在富貴，車服惟供事。權優異之，自令督軍御史典屬城文書，治領四縣租稅而已。然公族子弟及吳四姓多出仕郡，郡吏常以千數，治率數年一遣詣王府。所遣數百人，每歲時貢獻御，權答報過厚。是時丹楊深地，頗有奸叛，亦以年向老，思戀土風，自表屯故鄣，鎮扶山越。諸父老故人，莫不詣門，治皆引進，與共飲宴，鄉黨以為榮。在故鄣歲餘，還吳。黃武三年卒，在郡三十一年，年六十九。",
           "subject_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040",
-          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0038"
+          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0038",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuzhi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -284,9 +237,9 @@
           "chapter_id": "c-sanguozhi-056-zhuzhi",
           "source_id": "s-sanguozhi-056-zhuzhi",
           "paragraph_id": "c-sanguozhi-056-zhuzhi:line017",
-          "quote": "　　初，權弟翊，性峭急，喜怒快意，治數責數，諭以道義。權從兄豫章太守賁，女為曹公子婦，及曹公破荊州，威震南土，賁畏懼，欲遣子入質。治聞之，求往見賁，為陳安危，賁由此遂止。權常歎治憂勤王事。性儉約，雖在富貴，車服惟供事。權優異之，自令督軍御史典屬城文書，治領四縣租稅而已。然公族子弟及吳四姓多出仕郡，郡吏常以千數，治率數年一遣詣王府。所遣數百人，每歲時貢獻御，權答報過厚。是時丹楊深地，頗有奸叛，亦以年向老，思戀土風，自表屯故鄣，鎮扶山越。諸父老故人，莫不詣門，治皆引進，與共飲宴，鄉黨以為榮。在故鄣歲餘，還吳。黃武三年卒，在郡三十一年，年六十九。",
           "subject_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0036",
-          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040"
+          "object_person_mention_id": "c-sanguozhi-056-zhuzhi:line017:m0040",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuzhi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

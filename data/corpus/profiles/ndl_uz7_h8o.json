@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "東園溫明神器，朝服一具，衣一襲，錢百萬，布千匹，策贈太傳，葬加殊禮。子定王季度立，拜散騎侍郎。薨，子球之立。宋興，國除。",
       "paragraph_ids": [
         "c-jinshu-064-simazun:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-064",
       "chapter_id": "c-jinshu-064-simazun",
       "source_id": "s-jinshu-064-simazun-ws2622004",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/064-simazun.json",
+      "quote_span": [
+        261,
+        321
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,26 +58,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
       "source_id": "s-jinshu-064-simazun-ws2622004",
-      "source": {
-        "title": "晉書卷六十四·武陵王遵",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "revision_id": 2622004,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十四·武陵王遵",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin064-roll/ws2622004.wikitext",
-        "raw_file_sha256": "b4c389968a1af2d99c2a6ad4a8afa3e6a4706f845194c0ce283f41927afae31f",
-        "collation_witnesses": [
-          "source-evidence/jin064-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/064-simazun.json"
     }
   ],
   "relations": [
@@ -92,9 +77,9 @@
           "chapter_id": "c-jinshu-064-simazun",
           "source_id": "s-jinshu-064-simazun-ws2622004",
           "paragraph_id": "c-jinshu-064-simazun:p001",
-          "quote": "忠敬王遵，字茂遠。初襲封新甯，時年十二，受拜流涕，哀感左右。右將軍桓伊嘗詣遵，遵曰：「門何為通桓氏？」左右曰：「伊與桓溫疏宗，相見無嫌。」遵曰：「我聞人姓木邊，便欲殺之，況諸桓乎！」由是少稱聰慧。及晞追復封武陵王，以遵嗣，歷位散騎常侍、秘書監、太常、中領軍。桓玄用事，拜金紫光祿大夫。玄篡，貶為彭澤侯，遣之國。行次石頭，夜濤水入淮，船破，未得發。會義旗興，復還國第。朝廷稱受密詔，使遵總攝萬機，加侍中、大將軍，移入東宮，內外畢敬。遷轉百官，稱制書；又教稱令書。安帝反正，更拜太保，加班劍二十人。義熙四年薨，時年三十五，詔賜東園溫明神器，朝服一具，衣一襲，錢百萬，布千匹，策贈太傳，葬加殊禮。子定王季度立，拜散騎侍郎。薨，子球之立。宋興，國除。",
           "subject_person_mention_id": "c-jinshu-064-simazun:p001:m0296",
-          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/064-simazun.json"
         }
       ],
       "status": "source_attested",
@@ -118,9 +103,9 @@
           "chapter_id": "c-jinshu-064-simazun",
           "source_id": "s-jinshu-064-simazun-ws2622004",
           "paragraph_id": "c-jinshu-064-simazun:p001",
-          "quote": "忠敬王遵，字茂遠。初襲封新甯，時年十二，受拜流涕，哀感左右。右將軍桓伊嘗詣遵，遵曰：「門何為通桓氏？」左右曰：「伊與桓溫疏宗，相見無嫌。」遵曰：「我聞人姓木邊，便欲殺之，況諸桓乎！」由是少稱聰慧。及晞追復封武陵王，以遵嗣，歷位散騎常侍、秘書監、太常、中領軍。桓玄用事，拜金紫光祿大夫。玄篡，貶為彭澤侯，遣之國。行次石頭，夜濤水入淮，船破，未得發。會義旗興，復還國第。朝廷稱受密詔，使遵總攝萬機，加侍中、大將軍，移入東宮，內外畢敬。遷轉百官，稱制書；又教稱令書。安帝反正，更拜太保，加班劍二十人。義熙四年薨，時年三十五，詔賜東園溫明神器，朝服一具，衣一襲，錢百萬，布千匹，策贈太傳，葬加殊禮。子定王季度立，拜散騎侍郎。薨，子球之立。宋興，國除。",
           "subject_person_mention_id": "c-jinshu-064-simazun:p001:m0311",
-          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0296"
+          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0296",
+          "quote_passage_ref": "data/corpus/jinshu/064-simazun.json"
         }
       ],
       "status": "source_attested",
@@ -156,9 +141,9 @@
           "chapter_id": "c-jinshu-064-simazun",
           "source_id": "s-jinshu-064-simazun-ws2622004",
           "paragraph_id": "c-jinshu-064-simazun:p001",
-          "quote": "忠敬王遵，字茂遠。初襲封新甯，時年十二，受拜流涕，哀感左右。右將軍桓伊嘗詣遵，遵曰：「門何為通桓氏？」左右曰：「伊與桓溫疏宗，相見無嫌。」遵曰：「我聞人姓木邊，便欲殺之，況諸桓乎！」由是少稱聰慧。及晞追復封武陵王，以遵嗣，歷位散騎常侍、秘書監、太常、中領軍。桓玄用事，拜金紫光祿大夫。玄篡，貶為彭澤侯，遣之國。行次石頭，夜濤水入淮，船破，未得發。會義旗興，復還國第。朝廷稱受密詔，使遵總攝萬機，加侍中、大將軍，移入東宮，內外畢敬。遷轉百官，稱制書；又教稱令書。安帝反正，更拜太保，加班劍二十人。義熙四年薨，時年三十五，詔賜東園溫明神器，朝服一具，衣一襲，錢百萬，布千匹，策贈太傳，葬加殊禮。子定王季度立，拜散騎侍郎。薨，子球之立。宋興，國除。",
           "subject_person_mention_id": "c-jinshu-064-simazun:p001:m0296",
-          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/064-simazun.json"
         }
       ],
       "status": "source_attested",
@@ -182,9 +167,9 @@
           "chapter_id": "c-jinshu-064-simazun",
           "source_id": "s-jinshu-064-simazun-ws2622004",
           "paragraph_id": "c-jinshu-064-simazun:p001",
-          "quote": "忠敬王遵，字茂遠。初襲封新甯，時年十二，受拜流涕，哀感左右。右將軍桓伊嘗詣遵，遵曰：「門何為通桓氏？」左右曰：「伊與桓溫疏宗，相見無嫌。」遵曰：「我聞人姓木邊，便欲殺之，況諸桓乎！」由是少稱聰慧。及晞追復封武陵王，以遵嗣，歷位散騎常侍、秘書監、太常、中領軍。桓玄用事，拜金紫光祿大夫。玄篡，貶為彭澤侯，遣之國。行次石頭，夜濤水入淮，船破，未得發。會義旗興，復還國第。朝廷稱受密詔，使遵總攝萬機，加侍中、大將軍，移入東宮，內外畢敬。遷轉百官，稱制書；又教稱令書。安帝反正，更拜太保，加班劍二十人。義熙四年薨，時年三十五，詔賜東園溫明神器，朝服一具，衣一襲，錢百萬，布千匹，策贈太傳，葬加殊禮。子定王季度立，拜散騎侍郎。薨，子球之立。宋興，國除。",
           "subject_person_mention_id": "c-jinshu-064-simazun:p001:m0311",
-          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0296"
+          "object_person_mention_id": "c-jinshu-064-simazun:p001:m0296",
+          "quote_passage_ref": "data/corpus/jinshu/064-simazun.json"
         }
       ],
       "status": "source_attested",

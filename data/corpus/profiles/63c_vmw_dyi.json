@@ -47,8 +47,8 @@
           "source_id": "s-nanqishu-005-wudifive-qi5-ws1767525",
           "chapter_id": "c-nanqishu-005-wudifive-qi5",
           "paragraph_id": "c-nanqishu-005-wudifive-qi5:p003",
-          "quote": "戊戌，誅新除中軍將軍桂陽王鑠、撫軍將軍衡陽王鈞、侍中祕書監江夏王鋒、鎮軍將軍建安王子真、左將軍巴陵王子倫。",
-          "person_mention_id": "c-nanqishu-005-wudifive-qi5:p003:m0010"
+          "person_mention_id": "c-nanqishu-005-wudifive-qi5:p003:m0010",
+          "quote_passage_ref": "data/corpus/nanqishu/005-wudifive-qi5.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "戊戌，誅新除中軍將軍桂陽王鑠、撫軍將軍衡陽王鈞、侍中祕書監江夏王鋒、鎮軍將軍建安王子真、左將軍巴陵王子倫。",
       "paragraph_ids": [
         "c-nanqishu-005-wudifive-qi5:p003"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-nanqishu-005",
       "chapter_id": "c-nanqishu-005-wudifive-qi5",
       "source_id": "s-nanqishu-005-wudifive-qi5-ws1767525",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/005-wudifive-qi5.json",
+      "quote_span": [
+        0,
+        53
+      ]
     },
     {
       "number": 43,
@@ -105,7 +109,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陽丞，撫軍功曹。世祖爲中軍，引爲記室。齊臺建，遷太子中舍人。建元初，轉桂陽王友。以母老須養，出爲安成內史。還爲中書郎。衞軍王儉引爲長史，雅相禮遇。除黃門郎，兼掌吏部。尋轉太子中庶子，領驍騎將軍，轉長兼侍中。𤅢以晨昏有廢，固辭不受。世祖勑令速拜，別停朝直。",
       "paragraph_ids": [
         "c-nanqishu-043-xieyue:p003"
       ],
@@ -129,7 +132,12 @@
       "book_id": "b-nanqishu-043",
       "chapter_id": "c-nanqishu-043-xieyue",
       "source_id": "s-nanqishu043-ws2400356",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/043-xieyue.json",
+      "quote_span": [
+        19,
+        146
+      ]
     }
   ],
   "table_occurrences": [],
@@ -139,62 +147,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-005",
       "source_id": "s-nanqishu-005-wudifive-qi5-ws1767525",
-      "source": {
-        "title": "南齊書卷5·延興十月戊戌所誅五王",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1767525",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1767525",
-        "revision_id": 1767525,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "五王所涉母氏、死事與高帝子鈞的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanqishu/nanqishu005-ws1767525.wikitext",
-        "raw_file_sha256": "acb70c64b51623ed9e4d80279274cf91648e3d2253f9dd2cccfa934d4bb3bd4f",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "延興十月戊戌所誅五王"
-      }
+      "chapter_ref": "data/corpus/nanqishu/005-wudifive-qi5.json"
     },
     {
       "chapter_id": "c-nanqishu-043-xieyue",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-043",
       "source_id": "s-nanqishu043-ws2400356",
-      "source": {
-        "title": "《南齊書》卷四十三謝𤅢完整本傳（含兄顥附傳）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷43&oldid=2400356",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南齊書/卷43&oldid=2400356",
-        "revision_id": 2400356,
-        "accessed_on": "2026-10-21",
-        "extent": "原行53至67共八完整段，謝𤅢本傳含顥附傳；止王思遠傳前，非全卷。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留數位歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫數位轉錄，未核底本影像",
-        "response_sha256": "3a6a97e651528165730c9449870379efdfddd44a36b17e7600fab6060b7b24ae",
-        "wikitext_sha256": "7a65e9b58b508ef0dbc64a4a650c99c30dcd94f8f13ea9a23d171f539174baed",
-        "normalization": {
-          "character_conversion": {
-            "{{!|𤅢|左「氵」右「𦿈」}}": "𤅢"
-          },
-          "extraction_note": "僅展開字形模板與YL日期連結，去兩全形縮排；不轉瀹、不改鞭除身或爲/爲等原字。"
-        },
-        "raw_path": "sources/witnesses/nanqi043-ws2400356.wikitext",
-        "raw_file_sha256": "7a65e9b58b508ef0dbc64a4a650c99c30dcd94f8f13ea9a23d171f539174baed",
-        "collation_witnesses": [
-          "source-evidence/nanqi043-roll/xie-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/043-xieyue.json"
     }
   ],
   "relations": [],
@@ -228,8 +188,8 @@
           "source_id": "s-nanqishu-005-wudifive-qi5-ws1767525",
           "chapter_id": "c-nanqishu-005-wudifive-qi5",
           "paragraph_id": "c-nanqishu-005-wudifive-qi5:p003",
-          "quote": "戊戌，誅新除中軍將軍桂陽王鑠、撫軍將軍衡陽王鈞、侍中祕書監江夏王鋒、鎮軍將軍建安王子真、左將軍巴陵王子倫。",
-          "person_mention_id": "c-nanqishu-005-wudifive-qi5:p003:m0010"
+          "person_mention_id": "c-nanqishu-005-wudifive-qi5:p003:m0010",
+          "quote_passage_ref": "data/corpus/nanqishu/005-wudifive-qi5.json"
         }
       ],
       "status": "source_attested",

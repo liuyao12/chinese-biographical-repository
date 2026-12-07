@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曰：「使君之雄斷，當裁天下，何此不決乎！」因起如廁。諮議參軍梅陶、長史陳頒言於敦曰：「周訪與侃親姻，如左右手，安有斷人左手而右手不應者乎！」敦意遂解，於是設盛饌以餞之。侃便夜發。敦引其子瞻參軍。侃既達豫章，見周訪，流涕曰：「非卿外援，我殆不免！」侃因進至始興。",
       "paragraph_ids": [
         "c-jinshu-066-taokan:p009"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-taokan",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json",
+      "quote_span": [
+        134,
+        264
+      ]
     },
     {
       "number": 98,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "已。」以如意打唾壺為節，壺邊盡缺。及湘州刺史甘卓遷梁州，敦欲以從事中郎陳頒代卓，帝不從，更以譙王承鎮湘州。敦復上表陳古今忠臣見疑于君，而蒼蠅之人交構其間，欲以感動天子。帝愈忌憚之。俄加敦羽葆鼓吹，增從事中郎、掾屬、舍人各二人。帝以劉隗為鎮北將軍，戴若思為征西將軍，悉發揚州奴",
       "paragraph_ids": [
         "c-jinshu-098-jin033-wangji:line031"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-098",
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json",
+      "quote_span": [
+        131,
+        268
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,55 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·陶侃",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·陶侃",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json"
     },
     {
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八王敦題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-wang-han-ying/reading.json",
-          "source-evidence/jin098-wangdun-early/reading.json",
-          "source-evidence/jin098-wangdun-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json"
     }
   ],
   "relations": [],

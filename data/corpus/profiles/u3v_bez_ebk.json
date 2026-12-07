@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "雅好博古，善老、莊，不尚繁華。工草隸，善鼓琴，亭然獨立，不交當世。沛國劉瓛聞風而悅，上書薦之。爲著作佐郎，遷司空祭酒，謝病不與公卿遊。齊高帝謂王儉曰：「卿從可謂朝隱。」答曰：「臣從非敢妄同高人，直是愛閑多病耳。」經贈儉詩云：「汝家在市門，我家在南郭；汝家饒賓侶，我家多鳥雀。",
       "paragraph_ids": [
         "c-nanshi-021-wangsengyou:p003"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-nanshi-021",
       "chapter_id": "c-nanshi-021-wangsengyou",
       "source_id": "s-nanshi-021-wangsengyou-ws1752646",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/021-wangsengyou.json",
+      "quote_span": [
+        0,
+        137
+      ]
     },
     {
       "number": 54,
@@ -56,7 +60,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。與同郡顧歡同契，始寧東山開舍授學。建元中，武陵王曄爲會稽，太祖遣儒士劉瓛入東爲曄講說，京產請瓛至山舍講書，傾資供待，子栖躬自屣履，爲瓛生徒下食，其禮賢如此。孔稚珪、周顒、謝蘥竝致書以通殷懃。",
       "paragraph_ids": [
         "c-nanqishu-054-recluses-complete:p063",
         "c-nanqishu-054-recluses-complete:p075"
@@ -108,7 +111,12 @@
       "book_id": "b-nanqishu-054",
       "chapter_id": "c-nanqishu-054-recluses-complete",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/054-recluses-complete.json",
+      "quote_span": [
+        62,
+        158
+      ]
     },
     {
       "number": 55,
@@ -119,7 +127,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "：「昔陳太丘之召元方，方之爲劣。以今方古，古人何貴。」栖出京師，從儒士劉瓛受學。善清言，能彈琴飲酒，名儒貴遊多敬待之。中書郎周顒與京產書曰：「賢子學業清標，後來之秀。嗟愛之懷，豈知云已。所謂人之英彥，若己有之也。」刺史豫章王聞其名，辟議曹從事，仍轉西曹佐。竟陵王子良數致禮接",
       "paragraph_ids": [
         "c-nanqishu-055-filial-complete:p037"
       ],
@@ -143,7 +150,12 @@
       "book_id": "b-nanqishu-055",
       "chapter_id": "c-nanqishu-055-filial-complete",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/055-filial-complete.json",
+      "quote_span": [
+        46,
+        183
+      ]
     }
   ],
   "table_occurrences": [],
@@ -153,81 +165,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-054",
       "source_id": "s-nanqishu-054-recluses-complete-ws1762878",
-      "source": {
-        "title": "南齊書卷五十四·褚伯玉、顧歡等高逸列傳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1762878",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1762878",
-        "revision_id": 1762878,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十四·褚伯玉、顧歡等高逸列傳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang027-complete/external/nanqi054-ws1762878.wikitext",
-        "raw_file_sha256": "acdda954790fed4481bbfb7d99611d07a4531f390d67c5daa291fb68f6c9a976",
-        "collation_witnesses": [
-          "source-evidence/nanqi054-roll/recluses-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/054-recluses-complete.json"
     },
     {
       "chapter_id": "c-nanqishu-055-filial-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-055",
       "source_id": "s-nanqishu-055-filial-complete-ws1545598",
-      "source": {
-        "title": "南齊書卷五十五·崔懷慎、韓靈敏等孝義列傳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1545598",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1545598",
-        "revision_id": 1545598,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十五·崔懷慎、韓靈敏等孝義列傳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi055-roll/nanqishu055-ws1545598.wikitext",
-        "raw_file_sha256": "371b4c928d933faa455b0c1174986abaa3465cb96f0d8982955e9ce805cf44f6",
-        "collation_witnesses": [
-          "source-evidence/nanqi055-roll/filial-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/055-filial-complete.json"
     },
     {
       "chapter_id": "c-nanshi-021-wangsengyou",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-021",
       "source_id": "s-nanshi-021-wangsengyou-ws1752646",
-      "source": {
-        "title": "南史卷二十一·王僧佑",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "revision_id": 1752646,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定修訂1752646，武英殿本書影逐項參記。",
-        "extent": "原文第87、89、91、93行，共四原段；無獨立傳題。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王遠段後遠子僧佑字胤宗，至子籍。次分題遠子籍。",
-        "wikitext_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "raw_path": "sources/nanshi/nanshi021-ws1752646.wikitext",
-        "raw_file_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/021-wangsengyou.json"
     }
   ],
   "relations": [],

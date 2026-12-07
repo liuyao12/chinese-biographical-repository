@@ -48,8 +48,8 @@
           "chapter_id": "c-liangshu-043-jiangzisi",
           "source_id": "s-liangshu-043-jiangzisi-ws2087360",
           "paragraph_id": "c-liangshu-043-jiangzisi:p001",
-          "quote": "弟子四，歷尚書金部郎。大同初，遷右丞。兄弟性並剛烈。子四自右丞上封事，極言得失，高祖甚善之，詔尚書詳擇施行焉。左民郎沈炯、少府丞顧璵嘗奏事不允，高祖厲色呵責之；子四乃趨前代炯等對，言甚激切，高祖怒呼縛之，子四據地不受，高祖怒亦止，乃釋之。猶坐免職。",
-          "person_mention_id": "c-liangshu-043-jiangzisi:p001:m0058"
+          "person_mention_id": "c-liangshu-043-jiangzisi:p001:m0058",
+          "quote_passage_ref": "data/corpus/liangshu/043-jiangzisi.json"
         }
       ],
       "status": "source_attested",
@@ -71,7 +71,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沈炯字禮明，吳興武康人也。祖瑀，梁尋陽太守。父續，王府記室參軍。",
       "paragraph_ids": [
         "c-chenshu-019-shenjiong-grandfather:p001"
       ],
@@ -104,7 +103,12 @@
       "book_id": "b-chenshu-019",
       "chapter_id": "c-chenshu-019-shenjiong-grandfather",
       "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json",
+      "quote_span": [
+        0,
+        32
+      ]
     },
     {
       "number": 43,
@@ -115,7 +119,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "剛烈。子四自右丞上封事，極言得失，高祖甚善之，詔尚書詳擇施行焉。左民郎沈炯、少府丞顧璵嘗奏事不允，高祖厲色呵責之；子四乃趨前代炯等對，言甚激切，高祖怒呼縛之，子四據地不受，高祖怒亦止，乃釋之。猶坐免職。",
       "paragraph_ids": [
         "c-liangshu-043-jiangzisi:p001"
       ],
@@ -148,7 +151,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-jiangzisi",
       "source_id": "s-liangshu-043-jiangzisi-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-jiangzisi.json",
+      "quote_span": [
+        23,
+        124
+      ]
     }
   ],
   "table_occurrences": [],
@@ -158,46 +166,14 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-019",
       "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
-      "source": {
-        "title": "沈炯傳首祖父",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132781",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2132781",
-        "revision_id": 2132781,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "沈炯傳首祖父",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/chen019-ws2132781.wikitext",
-        "raw_file_sha256": "e41e7f3575290f98a493ff45d986818438b7a2ad067bc925bbf58d99b905f931"
-      }
+      "chapter_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json"
     },
     {
       "chapter_id": "c-liangshu-043-jiangzisi",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-jiangzisi-ws2087360",
-      "source": {
-        "title": "江子四",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "江子四",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-jiangzisi.json"
     }
   ],
   "relations": [
@@ -217,9 +193,9 @@
           "chapter_id": "c-chenshu-019-shenjiong-grandfather",
           "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
           "paragraph_id": "c-chenshu-019-shenjiong-grandfather:p001",
-          "quote": "沈炯字禮明，吳興武康人也。祖瑀，梁尋陽太守。父續，王府記室參軍。",
           "subject_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0000",
-          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0014"
+          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json"
         }
       ],
       "status": "source_attested",
@@ -244,9 +220,9 @@
           "chapter_id": "c-chenshu-019-shenjiong-grandfather",
           "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
           "paragraph_id": "c-chenshu-019-shenjiong-grandfather:p001",
-          "quote": "沈炯字禮明，吳興武康人也。祖瑀，梁尋陽太守。父續，王府記室參軍。",
           "subject_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0000",
-          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0023"
+          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0023",
+          "quote_passage_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json"
         }
       ],
       "status": "source_attested",
@@ -283,9 +259,9 @@
           "chapter_id": "c-chenshu-019-shenjiong-grandfather",
           "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
           "paragraph_id": "c-chenshu-019-shenjiong-grandfather:p001",
-          "quote": "沈炯字禮明，吳興武康人也。祖瑀，梁尋陽太守。父續，王府記室參軍。",
           "subject_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0000",
-          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0014"
+          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json"
         }
       ],
       "status": "source_attested",
@@ -310,9 +286,9 @@
           "chapter_id": "c-chenshu-019-shenjiong-grandfather",
           "source_id": "s-chenshu-019-shenjiong-grandfather-ws2132781",
           "paragraph_id": "c-chenshu-019-shenjiong-grandfather:p001",
-          "quote": "沈炯字禮明，吳興武康人也。祖瑀，梁尋陽太守。父續，王府記室參軍。",
           "subject_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0000",
-          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0023"
+          "object_person_mention_id": "c-chenshu-019-shenjiong-grandfather:p001:m0023",
+          "quote_passage_ref": "data/corpus/chenshu/019-shenjiong-grandfather.json"
         }
       ],
       "status": "source_attested",

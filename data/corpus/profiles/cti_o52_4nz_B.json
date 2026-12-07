@@ -46,8 +46,8 @@
           "chapter_id": "c-songshu-041-wangzhenfeng",
           "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
           "paragraph_id": "c-songshu-041-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。",
-          "person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0047"
+          "person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0047",
+          "quote_passage_ref": "data/corpus/songshu/041-wangzhenfeng.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "恭王皇后諱貞風琅邪臨沂人也初拜淮陽王妃明帝改封又為湘東王妃生晉陵長公主伯姒建安長公主伯媛明帝即位立為皇后上嘗宮內大集而裸婦人觀之以為歡笑后以扇鄣面獨無所言帝怒曰外舍家寒乞今共作笑樂何獨不視后曰為樂之事其方自多豈有姑姊妹集聚而裸婦人形體以此為樂外舍為歡適與此不同帝大怒令后起后",
       "paragraph_ids": [
         "c-nanshi-011-wangzhenfeng-izumo:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-nanshi-011",
       "chapter_id": "c-nanshi-011-wangzhenfeng-izumo",
       "source_id": "s-nanshi-011-wangzhenfeng-izumo",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/011-wangzhenfeng-izumo.json",
+      "quote_span": [
+        1,
+        138
+      ]
     },
     {
       "number": 11,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "貞風，琅邪臨沂人也。初拜淮陽王妃，明帝改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。明帝即位，立為皇后。上嘗宮內大集，而裸婦人觀之，以為歡笑。后以扇鄣面，獨無所言。帝怒曰：「外舍家寒乞，今共作笑樂，何獨不視。」后曰：「為樂之事，其方自多；豈有姑姊妹集聚，而裸婦人形體",
       "paragraph_ids": [
         "c-nanshi-011-wangzhenfeng:p001"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-nanshi-011",
       "chapter_id": "c-nanshi-011-wangzhenfeng",
       "source_id": "s-nanshi-011-wangzhenfeng-ws2288359",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/011-wangzhenfeng.json",
+      "quote_span": [
+        6,
+        143
+      ]
     },
     {
       "number": 41,
@@ -139,7 +147,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。",
       "paragraph_ids": [
         "c-songshu-041-wangzhenfeng:p001"
       ],
@@ -163,7 +170,12 @@
       "book_id": "b-songshu-041",
       "chapter_id": "c-songshu-041-wangzhenfeng",
       "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-wangzhenfeng.json",
+      "quote_span": [
+        12,
+        68
+      ]
     }
   ],
   "table_occurrences": [],
@@ -173,84 +185,21 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-011",
       "source_id": "s-nanshi-011-wangzhenfeng-ws2288359",
-      "source": {
-        "title": "明恭皇后王貞風傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2288359",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2288359",
-        "revision_id": 2288359,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂",
-        "extent": "固定原始檔第74、76行傳目全段。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "明恭皇后王貞風傳",
-        "raw_path": "source-evidence/nanshi022-wang/nan011-ws2288359.wikitext",
-        "raw_file_sha256": "056a4790420554786f40b92b14255aeec0a0eb168722bfeda19ad5f78f6363d4",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "各字保存固定修訂原位，分開正文、數位版校勘與按語。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/011-wangzhenfeng.json"
     },
     {
       "chapter_id": "c-nanshi-011-wangzhenfeng-izumo",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-011",
       "source_id": "s-nanshi-011-wangzhenfeng-izumo",
-      "source": {
-        "title": "弘化四年出雲藩刊本《南史》卷十一明恭皇后王貞風傳",
-        "provider": "日本國立公文書館內閣文庫藏，Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/NAJDA-280-0079_%E5%8D%97%E5%8F%B27.pdf",
-        "permalink": "https://commons.wikimedia.org/w/index.php?oldid=1298729844",
-        "revision_id": "cbr-ai-transcription-sha256:80c2b36684dc90339438687348b987e2c3388212c5127da7c3e4b85e39544fb3",
-        "accessed_on": "2026-11-21",
-        "raw_path": "source-evidence/nan011-wangzhenfeng-izumo/izumo-columns.txt",
-        "raw_file_sha256": "80c2b36684dc90339438687348b987e2c3388212c5127da7c3e4b85e39544fb3",
-        "edition": "弘化四年出雲藩刊《南史》第七冊，內閣文庫 280-0079，卷十一。",
-        "extent": "PDF第十五面右半九欄、左半九欄及第十六面右半第一、二欄，即卷十一第十二葉下至第十三葉下。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": true,
-        "review_status": "AI_image_transcription_draft",
-        "rights": "所據館藏古籍及自行按欄轉寫。",
-        "license_url": "https://commons.wikimedia.org/wiki/File:NAJDA-280-0079_%E5%8D%97%E5%8F%B27.pdf",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "依原欄自右至左轉寫。短傳另起一欄，字旁原圈點未收入正文。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/011-wangzhenfeng-izumo.json"
     },
     {
       "chapter_id": "c-songshu-041-wangzhenfeng",
       "work_id": "w-songshu",
       "book_id": "b-songshu-041",
       "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
-      "source": {
-        "title": "宋書卷四十一·明恭王皇后",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2634831",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2634831",
-        "revision_id": 2634831,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定修訂2634831，武英殿本書影逐項參記。",
-        "extent": "此為具名來源單元選集；每人的首尾與非連續邊界見 source_unit_reviews。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "清冊內各傳題及附敘字位；每段回鏈固定原檔。",
-        "wikitext_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
-        "raw_path": "source-evidence/nanshi022-wang/song041-ws2634831.wikitext",
-        "raw_file_sha256": "9bbc04376eabe39a2e58ca12fb45068b667ae57102a566f557d564efb9556d55",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "原文字位逐一對固定原檔，本文排除校勘註、連結目標及紀年模板的界符；校勘說另列。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/041-wangzhenfeng.json"
     }
   ],
   "relations": [
@@ -270,9 +219,9 @@
           "chapter_id": "c-nanshi-011-wangzhenfeng",
           "source_id": "s-nanshi-011-wangzhenfeng-ws2288359",
           "paragraph_id": "c-nanshi-011-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。初拜淮陽王妃，明帝改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。明帝即位，立為皇后。上嘗宮內大集，而裸婦人觀之，以為歡笑。后以扇鄣面，獨無所言。帝怒曰：「外舍家寒乞，今共作笑樂，何獨不視。」后曰：「為樂之事，其方自多；豈有姑姊妹集聚，而裸婦人形體，以此為樂。外舍為歡適，與此不同。」帝大怒，令后起。后兄揚州刺史景文以此事語從舅陳郡謝綽曰：「后在家為儜弱婦人，不知今段遂能剛正如此。」",
           "subject_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0041",
-          "object_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "同段生字統兩女。",
@@ -297,9 +246,9 @@
           "chapter_id": "c-nanshi-011-wangzhenfeng-izumo",
           "source_id": "s-nanshi-011-wangzhenfeng-izumo",
           "paragraph_id": "c-nanshi-011-wangzhenfeng-izumo:p001",
-          "quote": "明恭王皇后諱貞風琅邪臨沂人也初拜淮陽王妃明帝改封又為湘東王妃生晉陵長公主伯姒建安長公主伯媛明帝即位立為皇后上嘗宮內大集而裸婦人觀之以為歡笑后以扇鄣面獨無所言帝怒曰外舍家寒乞今共作笑樂何獨不視后曰為樂之事其方自多豈有姑姊妹集聚而裸婦人形體以此為樂外舍為歡適與此不同帝大怒令后起后兄揚州刺史景文以此事語從舅陳郡謝綽曰后在家為儜弱婦人不知今段遂能剛正如此",
           "subject_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0036",
-          "object_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-wangzhenfeng-izumo.json"
         }
       ],
       "interpretation_note": "同段生字統兩女。",
@@ -324,9 +273,9 @@
           "chapter_id": "c-songshu-041-wangzhenfeng",
           "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
           "paragraph_id": "c-songshu-041-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。",
           "subject_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0047",
-          "object_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "按原句、兩端稱謂與前文辨讀。",
@@ -359,7 +308,7 @@
           "chapter_id": "c-songshu-041-wangzhenfeng",
           "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
           "paragraph_id": "c-songshu-041-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。"
+          "quote_passage_ref": "data/corpus/songshu/041-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "按原句、兩端稱謂與前文辨讀。",
@@ -427,9 +376,9 @@
           "chapter_id": "c-nanshi-011-wangzhenfeng",
           "source_id": "s-nanshi-011-wangzhenfeng-ws2288359",
           "paragraph_id": "c-nanshi-011-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。初拜淮陽王妃，明帝改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。明帝即位，立為皇后。上嘗宮內大集，而裸婦人觀之，以為歡笑。后以扇鄣面，獨無所言。帝怒曰：「外舍家寒乞，今共作笑樂，何獨不視。」后曰：「為樂之事，其方自多；豈有姑姊妹集聚，而裸婦人形體，以此為樂。外舍為歡適，與此不同。」帝大怒，令后起。后兄揚州刺史景文以此事語從舅陳郡謝綽曰：「后在家為儜弱婦人，不知今段遂能剛正如此。」",
           "subject_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0041",
-          "object_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-wangzhenfeng:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "同段生字統兩女。",
@@ -454,9 +403,9 @@
           "chapter_id": "c-nanshi-011-wangzhenfeng-izumo",
           "source_id": "s-nanshi-011-wangzhenfeng-izumo",
           "paragraph_id": "c-nanshi-011-wangzhenfeng-izumo:p001",
-          "quote": "明恭王皇后諱貞風琅邪臨沂人也初拜淮陽王妃明帝改封又為湘東王妃生晉陵長公主伯姒建安長公主伯媛明帝即位立為皇后上嘗宮內大集而裸婦人觀之以為歡笑后以扇鄣面獨無所言帝怒曰外舍家寒乞今共作笑樂何獨不視后曰為樂之事其方自多豈有姑姊妹集聚而裸婦人形體以此為樂外舍為歡適與此不同帝大怒令后起后兄揚州刺史景文以此事語從舅陳郡謝綽曰后在家為儜弱婦人不知今段遂能剛正如此",
           "subject_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0036",
-          "object_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0006"
+          "object_person_mention_id": "c-nanshi-011-wangzhenfeng-izumo:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/011-wangzhenfeng-izumo.json"
         }
       ],
       "interpretation_note": "同段生字統兩女。",
@@ -481,9 +430,9 @@
           "chapter_id": "c-songshu-041-wangzhenfeng",
           "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
           "paragraph_id": "c-songshu-041-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。",
           "subject_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0047",
-          "object_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0006"
+          "object_person_mention_id": "c-songshu-041-wangzhenfeng:p001:m0006",
+          "quote_passage_ref": "data/corpus/songshu/041-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "按原句、兩端稱謂與前文辨讀。",
@@ -516,7 +465,7 @@
           "chapter_id": "c-songshu-041-wangzhenfeng",
           "source_id": "s-songshu-041-wangzhenfeng-ws2634831",
           "paragraph_id": "c-songshu-041-wangzhenfeng:p001",
-          "quote": "明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛。太宗即位，立為皇后。"
+          "quote_passage_ref": "data/corpus/songshu/041-wangzhenfeng.json"
         }
       ],
       "interpretation_note": "按原句、兩端稱謂與前文辨讀。",

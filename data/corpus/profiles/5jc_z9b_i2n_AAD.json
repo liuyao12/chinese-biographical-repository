@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "元景六弟：僧景、僧珍、叔宗、叔政、叔珍、叔仁。",
       "paragraph_ids": [
         "c-nanshi-038-liujingli-family:p001",
         "c-nanshi-038-liujingli-family:p002"
@@ -54,7 +53,12 @@
       "book_id": "b-nanshi-038",
       "chapter_id": "c-nanshi-038-liujingli-family",
       "source_id": "s-nanshi-038-liujingli-family-ws1569807",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/038-liujingli-family.json",
+      "quote_span": [
+        0,
+        23
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,23 +68,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-038",
       "source_id": "s-nanshi-038-liujingli-family-ws1569807",
-      "source": {
-        "title": "柳慶遠父叔珍及子孫",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1569807",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1569807",
-        "revision_id": 1569807,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "柳慶遠父叔珍及子孫",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan038-ws1569807.wikitext",
-        "raw_file_sha256": "a8a9ac6648fb0f6db271b0b494948ed908913b9b6bbd44af894c86486182f74a"
-      }
+      "chapter_ref": "data/corpus/nanshi/038-liujingli-family.json"
     }
   ],
   "relations": [
@@ -107,9 +95,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p001",
-          "quote": "元景六弟：僧景、僧珍、叔宗、叔政、叔珍、叔仁。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0017",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -134,9 +122,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p002",
-          "quote": "慶遠字文和，元景弟子也。父叔珍，義陽內史。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0000",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0013"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -176,11 +164,11 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p001",
-          "quote": "元景六弟：僧景、僧珍、叔宗、叔政、叔珍、叔仁。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0017",
           "object_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0000",
           "source_term": "元景六弟：僧景、僧珍、叔宗、叔政、叔珍、叔仁",
-          "source_assertion_id": "a-liang043-liushuzhen-yuanjing"
+          "source_assertion_id": "a-liang043-liushuzhen-yuanjing",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         },
         {
           "work_id": "w-songshu",
@@ -188,11 +176,11 @@
           "source_id": "s-songshu-077-liuping-wangjian-ws1997730",
           "chapter_id": "c-songshu-077-liuping-wangjian",
           "paragraph_id": "c-songshu-077-liuping-wangjian:p001",
-          "quote": "柳元景字孝仁，河東解人也。曾祖卓，自本郡遷於襄陽，官至汝南太守。祖恬，西河太守。父憑，馮翊太守。",
           "subject_person_mention_id": "c-songshu-077-liuping-wangjian:p001:m0000",
           "object_person_mention_id": "c-songshu-077-liuping-wangjian:p001:m0041",
           "source_term": "父憑",
-          "source_assertion_id": "a-songshu-077-liuping-wangjian-father"
+          "source_assertion_id": "a-songshu-077-liuping-wangjian-father",
+          "quote_passage_ref": "data/corpus/songshu/077-liuping-wangjian.json"
         }
       ],
       "status": "contextual_provisional",
@@ -225,9 +213,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p001",
-          "quote": "元景六弟：僧景、僧珍、叔宗、叔政、叔珍、叔仁。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0017",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -252,9 +240,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p002",
-          "quote": "慶遠字文和，元景弟子也。父叔珍，義陽內史。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0000",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0013"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p002:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",

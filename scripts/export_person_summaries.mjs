@@ -16,8 +16,42 @@ export async function activeIds(root) {
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate profile ID');
   return ids;
 }
+function titleClaimKey(kind, record) {
+  if (typeof record.id === 'string' && record.id) return JSON.stringify([kind, record.id]);
+  if (kind === 'name' && ['person_id','paragraph_id','title'].every(key => typeof record[key] === 'string' && record[key])) {
+    return JSON.stringify([kind, record.person_id, record.paragraph_id, record.title]);
+  }
+  return '';
+}
+
+async function loadTitleDynasties(root) {
+  let registry;
+  try { registry = JSON.parse(await fs.readFile(path.join(root, 'data/corpus/title-dynasties.json'), 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return new Map(); throw error; }
+  if (registry.schema_version !== 1 || registry.record_type !== 'title_dynasty_attributions'
+      || registry.status !== 'editorial_attribution' || !Array.isArray(registry.dynasties)) {
+    throw Error('invalid title dynasty attributions');
+  }
+  const map = new Map();
+  for (const {dynasty, claims} of registry.dynasties) {
+    if (!/^\p{Script=Han}{1,8}$/u.test(dynasty) || !Array.isArray(claims) || !claims.length) {
+      throw Error('invalid title dynasty group');
+    }
+    for (const claim of claims) {
+      const key = titleClaimKey(claim.kind, claim);
+      if (!['holding','name'].includes(claim.kind) || !key || map.has(key)) {
+        throw Error('invalid or duplicate title dynasty citation');
+      }
+      map.set(key, dynasty);
+    }
+  }
+  return map;
+}
+
 export async function generator(root) {
  const active = new Set(await activeIds(root));
+ const titleDynasties = await loadTitleDynasties(root);
+ const seenTitleClaims = new Set();
  const mod=async name=>import(pathToFileURL(path.join(CODE_ROOT,'assets',name)).href);
  const [
    {traceFamily},
@@ -109,6 +143,19 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   const displayTitle = title?.title || names?.title
     || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);
   if (displayTitle) nameFields.title = displayTitle;
+  const own = new Set(p.person_ids || [p.id]);
+  const dynasties = new Set();
+  for (const [kind, records] of [['holding', p.titles], ['name', p.name_components]]) {
+    for (const record of records || []) {
+      if (!own.has(record.person_id) || !record.title) continue;
+      if (kind === 'holding' ? record.status !== 'source_attested' || !record.evidence?.length : !record.paragraph_id) continue;
+      const key = titleClaimKey(kind, record);
+      if (!titleDynasties.has(key)) continue;
+      seenTitleClaims.add(key);
+      if (record.title === displayTitle) dynasties.add(titleDynasties.get(key));
+    }
+  }
+  if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
   if (Object.keys(nameFields).length) out.name = nameFields;
   out.aliases=out.additional_names;
 delete out.additional_names;
@@ -143,7 +190,6 @@ if(p.relative_birth_order_decisions?.length)out.qualifications.push('排行有�
 if(p.review==='source_local_candidate')out.qualifications.push('來源局部候選');
   delete out.identity_unresolved;
 delete out.identity_distinctions_present;
-  const own = new Set(p.person_ids || [p.id]);
   for (const address of p.addresses || []) {
     if (!own.has(address.person_id) || address.status !== 'source_attested'
         || !['birth_place', 'death_place'].includes(address.relation)
@@ -177,16 +223,23 @@ delete out.identity_distinctions_present;
 out.life.ages=out.life.ages.filter(e=>e.label);
   return out;
  }
- return {load,project};
+ return {load,project,assertTitleDynasties() {
+   for (const key of titleDynasties.keys()) {
+     if (!seenTitleClaims.has(key)) throw Error('unresolved title dynasty citation: ' + key);
+   }
+ }};
 }
 export async function plan(root, ids = undefined) {
+  const complete = ids === undefined;
   ids??=await activeIds(root);
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate ID');
   const g=await generator(root),out=new Map();
   for(const id of ids){const p=await g.load(id);
   if(p.id!==id)throw Error('profile ID differs from index');
   out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(await g.project(p))+'\n');
-  }return out;
+  }
+  if (complete) g.assertTitleDynasties();
+  return out;
 }
 export async function write(root) {
   const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');

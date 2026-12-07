@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "出嫁夫人之姊，權聽許之。明年，立夫人為皇后。性險妒容媚，自始至卒，譖害袁夫人等甚眾。權不豫，夫人使問中書令孫弘呂后專制故事。侍疾疲勞，因以羸疾，諸宮人伺其昏臥，共縊殺之，託言中惡。後事洩，坐死者六七人。權尋薨，合葬蔣陵。孫亮即位，以夫人姊婿譚紹為騎都尉，授兵。亮廢，紹與家屬送",
       "paragraph_ids": [
         "c-sanguozhi-050-pan:line046",
         "c-sanguozhi-050-pan:line046-pei01-01"
@@ -54,7 +53,12 @@
       "book_id": "b-sanguozhi-050",
       "chapter_id": "c-sanguozhi-050-pan",
       "source_id": "s-sanguozhi-050-pan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/050-pan.json",
+      "quote_span": [
+        83,
+        221
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,27 +68,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-050",
       "source_id": "s-sanguozhi-050-pan",
-      "source": {
-        "title": "三國志卷五十·吳書五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085144",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085144",
-        "revision_id": 2085144,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第46至46行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi050-consorts/sanguozhi050-ws2085144.wikitext",
-        "raw_file_sha256": "e659e249b19bdabcb106007f54dab1a9fa5bd666d3e57e21f0a6eaa37ba9b1a6",
-        "wikitext_sha256": "e659e249b19bdabcb106007f54dab1a9fa5bd666d3e57e21f0a6eaa37ba9b1a6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi050-pan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/050-pan.json"
     }
   ],
   "relations": [
@@ -103,9 +87,9 @@
           "chapter_id": "c-sanguozhi-050-pan",
           "source_id": "s-sanguozhi-050-pan",
           "paragraph_id": "c-sanguozhi-050-pan:line046-pei01-01",
-          "quote": "《吳錄》曰：袁夫人者，袁術女也，有節行而無子。權數以諸姬子與養之，輒不育。及步夫人薨，權欲立之。夫人自以無子，固辭不受。",
           "subject_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0006",
-          "object_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0011"
+          "object_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/050-pan.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -159,9 +143,9 @@
           "chapter_id": "c-sanguozhi-050-pan",
           "source_id": "s-sanguozhi-050-pan",
           "paragraph_id": "c-sanguozhi-050-pan:line046-pei01-01",
-          "quote": "《吳錄》曰：袁夫人者，袁術女也，有節行而無子。權數以諸姬子與養之，輒不育。及步夫人薨，權欲立之。夫人自以無子，固辭不受。",
           "subject_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0006",
-          "object_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0011"
+          "object_person_mention_id": "c-sanguozhi-050-pan:line046-pei01-01:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/050-pan.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

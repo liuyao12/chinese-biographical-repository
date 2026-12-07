@@ -4,6 +4,8 @@ import unittest
 from collections import defaultdict
 from pathlib import Path
 
+from stored_documents import read_document
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -28,12 +30,17 @@ class ProfileSourceScopesTests(unittest.TestCase):
             for row in json.loads(path.read_text())['records']:
                 if row['kind'] == 'resolved_person_occurrence_alias':
                     cls.canonical_mentions[row['duplicate_mention_id']] = row['canonical_mention_id']
-        cls.profiles = [json.loads(p.read_text()) for p in
-                        (ROOT / 'data/corpus/profiles').glob('*.json')
-                        if p.stem != 'index']
+        cls.profile_paths = sorted(
+            path for path in (ROOT / 'data/corpus/profiles').glob('*.json')
+            if path.stem != 'index'
+        )
+
+    def profiles(self):
+        for path in self.profile_paths:
+            yield read_document(path)
 
     def test_all_body_occurrences_have_exact_ids_and_complete_mention_coverage(self):
-        for profile in self.profiles:
+        for profile in self.profiles():
             own = set(profile.get('person_ids', [profile['id']]))
             expected = defaultdict(set)
             for pid in own:
@@ -70,7 +77,12 @@ class ProfileSourceScopesTests(unittest.TestCase):
                 self.assertEqual(set(o['paragraph_ids']), paragraphs)
                 self.assertIn(o['paragraph_id'], paragraphs)
                 first = next(p for p in ch['paragraphs'] if p['id'] == o['paragraph_id'])
+                self.assertTrue(o['quote'].strip(), profile['id'])
                 self.assertIn(o['quote'], first['text'])
+                cited_chapter, cited_paragraph, cited_mention = self.mentions[o['mention_id']]
+                self.assertEqual(cited_chapter['id'], ch['id'])
+                self.assertEqual(cited_paragraph['id'], first['id'])
+                self.assertIn(cited_mention['surface'], o['quote'])
             self.assertEqual(observed, dict(expected), profile['id'])
 
     def test_all_native_occurrences_cite_the_original_work_book_cell_and_revision(self):
@@ -81,7 +93,7 @@ class ProfileSourceScopesTests(unittest.TestCase):
                 tables[t['id']] = t
         cells = {c['id']: (t, row, c) for t in tables.values()
                  for f in t['fragments'] for row in f['rows'] for c in row['cells']}
-        for profile in self.profiles:
+        for profile in self.profiles():
             for o in profile['table_occurrences']:
                 t, row, cell = cells[o['cell_id']]
                 self.assertEqual(o['table_id'], t['id'])

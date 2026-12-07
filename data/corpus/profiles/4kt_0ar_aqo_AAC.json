@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "時之高第六弟之悌在侯景中。或傳之悌斬侯景，元帝使兼中書舍人黃羅漢報之高，",
       "paragraph_ids": [
         "c-nanshi-058-peizhiti-sixth-brother:p001"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-nanshi-058",
       "chapter_id": "c-nanshi-058-peizhiti-sixth-brother",
       "source_id": "s-nanshi-058-peizhiti-sixth-brother-ws513461",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/058-peizhiti-sixth-brother.json",
+      "quote_span": [
+        0,
+        36
+      ]
     }
   ],
   "table_occurrences": [],
@@ -63,23 +67,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-058",
       "source_id": "s-nanshi-058-peizhiti-sixth-brother-ws513461",
-      "source": {
-        "title": "南史卷五十八·裴之高第六弟之悌",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=513461",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=513461",
-        "revision_id": 513461,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南史卷五十八·裴之高第六弟之悌",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan058-ws513461.wikitext",
-        "raw_file_sha256": "6ea7470791ba480cec67928464d333afeca6f2bc112d80e79ab526bb6da31983"
-      }
+      "chapter_ref": "data/corpus/nanshi/058-peizhiti-sixth-brother.json"
     }
   ],
   "relations": [
@@ -107,9 +95,9 @@
           "chapter_id": "c-nanshi-058-peizhiti-sixth-brother",
           "source_id": "s-nanshi-058-peizhiti-sixth-brother-ws513461",
           "paragraph_id": "c-nanshi-058-peizhiti-sixth-brother:p001",
-          "quote": "時之高第六弟之悌在侯景中。或傳之悌斬侯景，元帝使兼中書舍人黃羅漢報之高，",
           "subject_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0006",
-          "object_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0001"
+          "object_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0001",
+          "quote_passage_ref": "data/corpus/nanshi/058-peizhiti-sixth-brother.json"
         }
       ],
       "status": "source_attested",
@@ -148,11 +136,11 @@
           "chapter_id": "c-nanshi-058-peizhiti-sixth-brother",
           "source_id": "s-nanshi-058-peizhiti-sixth-brother-ws513461",
           "paragraph_id": "c-nanshi-058-peizhiti-sixth-brother:p001",
-          "quote": "時之高第六弟之悌在侯景中。或傳之悌斬侯景，元帝使兼中書舍人黃羅漢報之高，",
           "subject_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0006",
           "object_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0001",
           "source_term": "之高第六弟之悌",
-          "source_assertion_id": "a-liang028-zhiti-brother"
+          "source_assertion_id": "a-liang028-zhiti-brother",
+          "quote_passage_ref": "data/corpus/nanshi/058-peizhiti-sixth-brother.json"
         },
         {
           "work_id": "w-liangshu",
@@ -160,11 +148,11 @@
           "chapter_id": "c-liangshu-028-peizhigao-complete",
           "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
           "paragraph_id": "c-liangshu-028-peizhigao-complete:p001",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。起家州從事、新都令、奉朝請，遷參軍。頗讀書，少負意氣，常隨叔父邃征討，所在立功，甚爲邃所器重，戎政咸以委焉。",
           "subject_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0000",
           "object_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0012",
           "source_term": "中散大夫髦之子",
-          "source_assertion_id": "a-liang028-zhigao-father"
+          "source_assertion_id": "a-liang028-zhigao-father",
+          "quote_passage_ref": "data/corpus/liangshu/028-peizhigao-complete.json"
         }
       ],
       "status": "contextual_provisional",
@@ -198,9 +186,9 @@
           "chapter_id": "c-nanshi-058-peizhiti-sixth-brother",
           "source_id": "s-nanshi-058-peizhiti-sixth-brother-ws513461",
           "paragraph_id": "c-nanshi-058-peizhiti-sixth-brother:p001",
-          "quote": "時之高第六弟之悌在侯景中。或傳之悌斬侯景，元帝使兼中書舍人黃羅漢報之高，",
           "subject_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0006",
-          "object_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0001"
+          "object_person_mention_id": "c-nanshi-058-peizhiti-sixth-brother:p001:m0001",
+          "quote_passage_ref": "data/corpus/nanshi/058-peizhiti-sixth-brother.json"
         }
       ],
       "status": "source_attested",

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "獻之娶髙平郗曇女，名道茂，後離婚。",
       "paragraph_ids": [
         "c-shishuoxinyu-001-wang080-xianzhi:wangpu"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-001",
       "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
       "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json",
+      "quote_span": [
+        0,
+        17
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,48 +58,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "source": {
-        "title": "晉書卷八十列傳第五十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "revision_id": 2603570,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位轉錄。清武英殿本另列核過葉次及異文。",
-        "extent": "由王羲之傳首至卷末書論，每段依固定修訂；小標題另存。",
-        "text_scope": "full_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin080-ws2603570.wikitext",
-        "raw_file_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0",
-        "wikitext_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-001",
       "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
-      "source": {
-        "title": "世說新語·德行",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "revision_id": 2567459,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
-        "raw_file_sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
-        "wikitext_sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json"
     }
   ],
   "relations": [
@@ -114,9 +84,9 @@
           "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
           "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
           "paragraph_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu",
-          "quote": "獻之娶髙平郗曇女，名道茂，後離婚。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010",
-          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0005"
+          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0005",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "王氏譜明記名道茂。",
@@ -140,9 +110,9 @@
           "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
           "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
           "paragraph_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu",
-          "quote": "獻之娶髙平郗曇女，名道茂，後離婚。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010"
+          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "後離婚。",
@@ -210,9 +180,9 @@
           "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
           "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
           "paragraph_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu",
-          "quote": "獻之娶髙平郗曇女，名道茂，後離婚。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010",
-          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0005"
+          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0005",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "王氏譜明記名道茂。",
@@ -236,9 +206,9 @@
           "chapter_id": "c-shishuoxinyu-001-wang080-xianzhi",
           "source_id": "s-shishuoxinyu-001-wang080-xianzhi",
           "paragraph_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu",
-          "quote": "獻之娶髙平郗曇女，名道茂，後離婚。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010"
+          "object_person_mention_id": "c-shishuoxinyu-001-wang080-xianzhi:wangpu:m0010",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "後離婚。",

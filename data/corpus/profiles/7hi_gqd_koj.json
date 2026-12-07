@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "年喪畢，讓丹朱，天下歸舜。而禹、皋陶、契、后稷、伯夷、夔、龍、倕、益、彭祖自堯時而皆舉用，未有分職。於是舜乃至於文祖，謀于四嶽，辟四門，明通四方耳目，命十二牧論帝德，行厚德，遠佞人，則蠻夷率服。舜謂四嶽曰：「有能奮庸美堯之事者，使居官相事？」皆曰：「伯禹爲司空，可美帝功。」",
       "paragraph_ids": [
         "c-shiji-001-wudi:p024"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-shiji-001",
       "chapter_id": "c-shiji-001-wudi",
       "source_id": "s-shiji-001-wudi",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/001.json",
+      "quote_span": [
+        62,
+        199
+      ]
     },
     {
       "number": 80,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "興感之由，若合一契，未嘗不臨文嗟悼，不能喻之於懷。固知一死生為虛誕，齊彭殤為妄作，後之視今，亦猶今之視昔，悲夫！故列敘時人，錄其所述，雖世殊事異，所以興懷，其致一也。後之覽者，亦將有感於斯文。",
       "paragraph_ids": [
         "c-jinshu-080-wangxizhi-family:line060"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-jinshu-080",
       "chapter_id": "c-jinshu-080-wangxizhi-family",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json",
+      "quote_span": [
+        4,
+        100
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,49 +98,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "source": {
-        "title": "晉書卷八十列傳第五十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "revision_id": 2603570,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位轉錄。清武英殿本另列核過葉次及異文。",
-        "extent": "由王羲之傳首至卷末書論，每段依固定修訂；小標題另存。",
-        "text_scope": "full_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin080-ws2603570.wikitext",
-        "raw_file_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0",
-        "wikitext_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
     },
     {
       "chapter_id": "c-shiji-001-wudi",
       "work_id": "w-shiji",
       "book_id": "b-shiji-001",
       "source_id": "s-shiji-001-wudi",
-      "source": {
-        "title": "史記／卷001",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷001",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷001&oldid=7903634",
-        "revision_id": 7903634,
-        "accessed_on": "2026-10-09",
-        "extent": "正文全文；不含現代章節標題、跨維基說明與校勘記",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫 CC BY-SA 4.0，保留署名及版本連結。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {
-            "弃": "棄",
-            "异": "異"
-          },
-          "note": "保留古代異體；移除現代註號，兩個簡體字形明記轉換。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/001.json"
     }
   ],
   "relations": [],

@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "莫由，威不在身，恩未接下，倉卒一朝，艱難總集，望其釋位扶危，不可得矣。路溫舒云：「秦有十失，其一尚存。」斯宋氏之餘風，在齊而彌弊也。",
       "paragraph_ids": [
         "c-nanqishu-040-wudi-appraisal:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-nanqishu-040",
       "chapter_id": "c-nanqishu-040-wudi-appraisal",
       "source_id": "s-nanqishu-040-wudi-appraisal-ws2272748",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/040-wudi-appraisal.json",
+      "quote_span": [
+        265,
+        331
+      ]
     },
     {
       "number": 51,
@@ -56,7 +60,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "路溫舒字長君，鉅鹿東里人也。父爲里監門。",
       "paragraph_ids": [
         "c-hanshu-051-luwenshu-qi040:p001"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-hanshu-051",
       "chapter_id": "c-hanshu-051-luwenshu-qi040",
       "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
-      "work_title": "漢書"
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/051-luwenshu-qi040.json",
+      "quote_span": [
+        0,
+        20
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,56 +107,14 @@
       "work_id": "w-hanshu",
       "book_id": "b-hanshu-051",
       "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
-      "source": {
-        "title": "漢書卷51·路溫舒家世及治獄疏",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748700",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748700",
-        "revision_id": 1748700,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "漢書傳首及路溫舒疏內齊書所引之句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanqi040-volumeclose/ws1748700.wikitext",
-        "raw_file_sha256": "ac482f35e869694b67500458a1b56c521e9e02f14d0e83a91a7c27ca8c44da08",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "路溫舒"
-      }
+      "chapter_ref": "data/corpus/hanshu/051-luwenshu-qi040.json"
     },
     {
       "chapter_id": "c-nanqishu-040-wudi-appraisal",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
       "source_id": "s-nanqishu-040-wudi-appraisal-ws2272748",
-      "source": {
-        "title": "南齊書卷40·史臣曰與贊曰",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "revision_id": 2272748,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "評贊兩段逐碼全錄，卷末數位版本註另存原位。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanqishu/nanqishu040-ws2272748.wikitext",
-        "raw_file_sha256": "5ee4445da47c28466a6c227f23c2aac3a6941a84d4e2131a050011f70e30e7ff",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "【評贊】"
-      }
+      "chapter_ref": "data/corpus/nanqishu/040-wudi-appraisal.json"
     }
   ],
   "relations": [
@@ -169,7 +135,6 @@
           "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
           "chapter_id": "c-hanshu-051-luwenshu-qi040",
           "paragraph_id": "c-hanshu-051-luwenshu-qi040:p001",
-          "quote": "路溫舒字長君，鉅鹿東里人也。父爲里監門。",
           "subject_person_mention_id": "c-hanshu-051-luwenshu-qi040:p001:m0000",
           "object_person_reference_id": "c-hanshu-051-luwenshu-qi040:p001:r0014",
           "relationship_anchor": {
@@ -177,7 +142,8 @@
             "surface": "父爲里監門",
             "start": 14,
             "end": 19
-          }
+          },
+          "quote_passage_ref": "data/corpus/hanshu/051-luwenshu-qi040.json"
         }
       ],
       "status": "source_attested",
@@ -201,13 +167,13 @@
       "additional_names": [],
       "chapter_id": "c-hanshu-051-luwenshu-qi040",
       "paragraph_id": "c-hanshu-051-luwenshu-qi040:p001",
-      "quote": "路溫舒字長君，鉅鹿東里人也。父爲里監門。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "路",
       "work_id": "w-hanshu",
       "book_id": "b-hanshu-051",
-      "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700"
+      "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
+      "quote_passage_ref": "data/corpus/hanshu/051-luwenshu-qi040.json"
     }
   ],
   "person_references": [
@@ -219,12 +185,12 @@
       "person_id": "2r8_97h_fad_A",
       "referent_role": "speaker_self",
       "paragraph_id": "c-hanshu-051-luwenshu-qi040:p002",
-      "quote": "臣聞秦有十失，其一尚存，治獄之吏是也。",
       "note": "依同段姓名、引者及所答者。",
       "chapter_id": "c-hanshu-051-luwenshu-qi040",
       "book_id": "b-hanshu-051",
       "work_id": "w-hanshu",
-      "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700"
+      "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
+      "quote_passage_ref": "data/corpus/hanshu/051-luwenshu-qi040.json"
     }
   ],
   "person_ids": [
@@ -248,7 +214,6 @@
           "source_id": "s-hanshu-051-luwenshu-qi040-ws1748700",
           "chapter_id": "c-hanshu-051-luwenshu-qi040",
           "paragraph_id": "c-hanshu-051-luwenshu-qi040:p001",
-          "quote": "路溫舒字長君，鉅鹿東里人也。父爲里監門。",
           "subject_person_mention_id": "c-hanshu-051-luwenshu-qi040:p001:m0000",
           "object_person_reference_id": "c-hanshu-051-luwenshu-qi040:p001:r0014",
           "relationship_anchor": {
@@ -256,7 +221,8 @@
             "surface": "父爲里監門",
             "start": 14,
             "end": 19
-          }
+          },
+          "quote_passage_ref": "data/corpus/hanshu/051-luwenshu-qi040.json"
         }
       ],
       "status": "source_attested",

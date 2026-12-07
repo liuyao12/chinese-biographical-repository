@@ -24,7 +24,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line116",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0097",
-          "quote": "未幾，獻之遇疾，家人為上章，道家法應首過，問其有何得失。對曰：「不覺餘事，惟憶與郗家離婚。」獻之前妻，郗曇女也。俄而卒於官。安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "attestations": [
@@ -95,8 +95,8 @@
           "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
           "chapter_id": "c-nanshi-024-wangyuezhi",
           "paragraph_id": "c-nanshi-024-wangyuezhi:p001",
-          "quote": "王悅之字少明，晉右軍將軍羲之曾孫也。祖獻之，中書令。父靖之，司徒左長史，爲劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得之。」遂不果。",
-          "person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0027"
+          "person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0027",
+          "quote_passage_ref": "data/corpus/nanshi/024-wangyuezhi.json"
         }
       ],
       "status": "source_attested",
@@ -143,8 +143,8 @@
           "source_id": "s-songshu-092-wangyue-ws2195614",
           "chapter_id": "c-songshu-092-wangyue",
           "paragraph_id": "c-songshu-092-wangyue:p001",
-          "quote": "太宗世，琅邪王悅，亦莅官清正見知。悅字少明，晉右將軍羲之曾孫也。父靖之，官至司徒左長史。靖之為劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得也。」遂不果。悅泰始中，為黃門郎，御史中丞。上以其廉介，賜良田五頃。遷尚書吏部郎，侍中，在門下，盡其心力。五年，卒官，追贈太常。初，悅為侍中，檢校御府、太官、太醫諸署，得姦巧甚多。及悅死，眾咸謂諸署詋詛之，上乃收典掌者十餘人，桎梏云送淮陰，密令渡瓜步江，投之中流。",
-          "person_mention_id": "c-songshu-092-wangyue:p001:m0033"
+          "person_mention_id": "c-songshu-092-wangyue:p001:m0033",
+          "quote_passage_ref": "data/corpus/songshu/092-wangyue.json"
         }
       ],
       "status": "source_attested",
@@ -166,7 +166,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王悅之字少明，晉右軍將軍羲之曾孫也。祖獻之，中書令。父靖之，司徒左長史，爲劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得之。」遂不果。",
       "paragraph_ids": [
         "c-nanshi-024-wangyuezhi:p001"
       ],
@@ -190,7 +189,12 @@
       "book_id": "b-nanshi-024",
       "chapter_id": "c-nanshi-024-wangyuezhi",
       "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/024-wangyuezhi.json",
+      "quote_span": [
+        0,
+        75
+      ]
     },
     {
       "number": 80,
@@ -201,7 +205,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。",
       "paragraph_ids": [
         "c-jinshu-080-wangxizhi-family:line116"
       ],
@@ -225,7 +228,12 @@
       "book_id": "b-jinshu-080",
       "chapter_id": "c-jinshu-080-wangxizhi-family",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json",
+      "quote_span": [
+        62,
+        174
+      ]
     },
     {
       "number": 92,
@@ -236,7 +244,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "太宗世，琅邪王悅，亦莅官清正見知。悅字少明，晉右將軍羲之曾孫也。父靖之，官至司徒左長史。靖之為劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得也。」遂不果。悅泰始中，為黃門郎，御史中丞。上以其廉介，賜良田五頃。遷尚書吏部郎，侍中，在門下，盡其心力。五年，卒",
       "paragraph_ids": [
         "c-songshu-092-wangyue:p001"
       ],
@@ -269,7 +276,12 @@
       "book_id": "b-songshu-092",
       "chapter_id": "c-songshu-092-wangyue",
       "source_id": "s-songshu-092-wangyue-ws2195614",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/092-wangyue.json",
+      "quote_span": [
+        0,
+        135
+      ]
     }
   ],
   "table_occurrences": [],
@@ -279,80 +291,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "source": {
-        "title": "晉書卷八十列傳第五十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "revision_id": 2603570,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位轉錄。清武英殿本另列核過葉次及異文。",
-        "extent": "由王羲之傳首至卷末書論，每段依固定修訂；小標題另存。",
-        "text_scope": "full_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin080-ws2603570.wikitext",
-        "raw_file_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0",
-        "wikitext_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
     },
     {
       "chapter_id": "c-nanshi-024-wangyuezhi",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-024",
       "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
-      "source": {
-        "title": "南史卷24·王悅之及父靖之",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "revision_id": 1765279,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "第145行題王悅之，第147至149行全傳。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi024-ws1765279.wikitext",
-        "raw_file_sha256": "8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王悅之"
-      }
+      "chapter_ref": "data/corpus/nanshi/024-wangyuezhi.json"
     },
     {
       "chapter_id": "c-songshu-092-wangyue",
       "work_id": "w-songshu",
       "book_id": "b-songshu-092",
       "source_id": "s-songshu-092-wangyue-ws2195614",
-      "source": {
-        "title": "宋書卷92·王悅（字少明，良吏附敘）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2195614",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2195614",
-        "revision_id": 2195614,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "王歆之題下第79行，太宗世琅邪王悅至投之中流，卷末史評另起。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu092-ws2195614.wikitext",
-        "raw_file_sha256": "88da739ec68f6114fdca1344b9d5b1e8e49b9cbd0cc7d07506aed3b2a5c4ec8e",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王歆之題下王悅附敘"
-      }
+      "chapter_ref": "data/corpus/songshu/092-wangyue.json"
     }
   ],
   "relations": [
@@ -371,9 +324,9 @@
           "chapter_id": "c-jinshu-080-wangxizhi-family",
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line116",
-          "quote": "未幾，獻之遇疾，家人為上章，道家法應首過，問其有何得失。對曰：「不覺餘事，惟憶與郗家離婚。」獻之前妻，郗曇女也。俄而卒於官。安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。",
           "subject_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0097",
-          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0113"
+          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0113",
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "interpretation_note": "羲之子獻之的兄子靜之。生父姓名不載。",
@@ -400,9 +353,9 @@
           "chapter_id": "c-jinshu-080-wangxizhi-family",
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line116",
-          "quote": "未幾，獻之遇疾，家人為上章，道家法應首過，問其有何得失。對曰：「不覺餘事，惟憶與郗家離婚。」獻之前妻，郗曇女也。俄而卒於官。安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。",
           "subject_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0097",
-          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0003"
+          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "interpretation_note": "獻之以兄子為嗣；未名生父、承嗣者兩條分存。",
@@ -428,7 +381,6 @@
           "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
           "chapter_id": "c-nanshi-024-wangyuezhi",
           "paragraph_id": "c-nanshi-024-wangyuezhi:p001",
-          "quote": "王悅之字少明，晉右軍將軍羲之曾孫也。祖獻之，中書令。父靖之，司徒左長史，爲劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得之。」遂不果。",
           "subject_person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0000",
           "object_person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0027",
           "relationship_anchor": {
@@ -436,7 +388,8 @@
             "surface": "父靖之",
             "start": 26,
             "end": 29
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangyuezhi.json"
         }
       ],
       "status": "source_attested",
@@ -462,7 +415,6 @@
           "source_id": "s-songshu-092-wangyue-ws2195614",
           "chapter_id": "c-songshu-092-wangyue",
           "paragraph_id": "c-songshu-092-wangyue:p001",
-          "quote": "太宗世，琅邪王悅，亦莅官清正見知。悅字少明，晉右將軍羲之曾孫也。父靖之，官至司徒左長史。靖之為劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得也。」遂不果。悅泰始中，為黃門郎，御史中丞。上以其廉介，賜良田五頃。遷尚書吏部郎，侍中，在門下，盡其心力。五年，卒官，追贈太常。初，悅為侍中，檢校御府、太官、太醫諸署，得姦巧甚多。及悅死，眾咸謂諸署詋詛之，上乃收典掌者十餘人，桎梏云送淮陰，密令渡瓜步江，投之中流。",
           "subject_person_mention_id": "c-songshu-092-wangyue:p001:m0006",
           "object_person_mention_id": "c-songshu-092-wangyue:p001:m0033",
           "relationship_anchor": {
@@ -470,7 +422,8 @@
             "surface": "父靖之",
             "start": 32,
             "end": 35
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/092-wangyue.json"
         }
       ],
       "status": "source_attested",
@@ -497,12 +450,12 @@
       "person_id": "326_faf_cd3_*A",
       "referent_role": "addressee",
       "paragraph_id": "c-nanshi-024-wangyuezhi:p001",
-      "quote": "王悅之字少明，晉右軍將軍羲之曾孫也。祖獻之，中書令。父靖之，司徒左長史，爲劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得之。」遂不果。",
       "note": "穆之答請侍中的靖之。",
       "chapter_id": "c-nanshi-024-wangyuezhi",
       "book_id": "b-nanshi-024",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-024-wangyuezhi-ws1765279"
+      "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
+      "quote_passage_ref": "data/corpus/nanshi/024-wangyuezhi.json"
     },
     {
       "id": "c-songshu-092-wangyue:p001:r0070",
@@ -512,12 +465,12 @@
       "person_id": "326_faf_cd3_*A",
       "referent_role": "addressee",
       "paragraph_id": "c-songshu-092-wangyue:p001",
-      "quote": "太宗世，琅邪王悅，亦莅官清正見知。悅字少明，晉右將軍羲之曾孫也。父靖之，官至司徒左長史。靖之為劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得也。」遂不果。悅泰始中，為黃門郎，御史中丞。上以其廉介，賜良田五頃。遷尚書吏部郎，侍中，在門下，盡其心力。五年，卒官，追贈太常。初，悅為侍中，檢校御府、太官、太醫諸署，得姦巧甚多。及悅死，眾咸謂諸署詋詛之，上乃收典掌者十餘人，桎梏云送淮陰，密令渡瓜步江，投之中流。",
       "note": "穆之答其求官者靖之。",
       "chapter_id": "c-songshu-092-wangyue",
       "book_id": "b-songshu-092",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-092-wangyue-ws2195614"
+      "source_id": "s-songshu-092-wangyue-ws2195614",
+      "quote_passage_ref": "data/corpus/songshu/092-wangyue.json"
     }
   ],
   "person_ids": [
@@ -539,9 +492,9 @@
           "chapter_id": "c-jinshu-080-wangxizhi-family",
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line116",
-          "quote": "未幾，獻之遇疾，家人為上章，道家法應首過，問其有何得失。對曰：「不覺餘事，惟憶與郗家離婚。」獻之前妻，郗曇女也。俄而卒於官。安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。",
           "subject_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0097",
-          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0113"
+          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0113",
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "interpretation_note": "羲之子獻之的兄子靜之。生父姓名不載。",
@@ -568,9 +521,9 @@
           "chapter_id": "c-jinshu-080-wangxizhi-family",
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line116",
-          "quote": "未幾，獻之遇疾，家人為上章，道家法應首過，問其有何得失。對曰：「不覺餘事，惟憶與郗家離婚。」獻之前妻，郗曇女也。俄而卒於官。安僖皇后立，以後父追贈侍中、特進、光祿大夫、太宰，諡曰憲。無子，以兄子靜之嗣，位至義興太守。時議者以為羲之草隸，江左中朝莫有及者，獻之骨力遠不及父，而頗有媚趣。桓玄雅愛其父子書，各為一帙，置左右以玩之。始羲之所與共游者許邁。",
           "subject_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0097",
-          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0003"
+          "object_person_mention_id": "c-jinshu-080-wangxizhi-family:line116:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "interpretation_note": "獻之以兄子為嗣；未名生父、承嗣者兩條分存。",
@@ -596,7 +549,6 @@
           "source_id": "s-nanshi-024-wangyuezhi-ws1765279",
           "chapter_id": "c-nanshi-024-wangyuezhi",
           "paragraph_id": "c-nanshi-024-wangyuezhi:p001",
-          "quote": "王悅之字少明，晉右軍將軍羲之曾孫也。祖獻之，中書令。父靖之，司徒左長史，爲劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得之。」遂不果。",
           "subject_person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0000",
           "object_person_mention_id": "c-nanshi-024-wangyuezhi:p001:m0027",
           "relationship_anchor": {
@@ -604,7 +556,8 @@
             "surface": "父靖之",
             "start": 26,
             "end": 29
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangyuezhi.json"
         }
       ],
       "status": "source_attested",
@@ -630,7 +583,6 @@
           "source_id": "s-songshu-092-wangyue-ws2195614",
           "chapter_id": "c-songshu-092-wangyue",
           "paragraph_id": "c-songshu-092-wangyue:p001",
-          "quote": "太宗世，琅邪王悅，亦莅官清正見知。悅字少明，晉右將軍羲之曾孫也。父靖之，官至司徒左長史。靖之為劉穆之所厚，就穆之求侍中，如此非一。穆之曰：「卿若不求，久自得也。」遂不果。悅泰始中，為黃門郎，御史中丞。上以其廉介，賜良田五頃。遷尚書吏部郎，侍中，在門下，盡其心力。五年，卒官，追贈太常。初，悅為侍中，檢校御府、太官、太醫諸署，得姦巧甚多。及悅死，眾咸謂諸署詋詛之，上乃收典掌者十餘人，桎梏云送淮陰，密令渡瓜步江，投之中流。",
           "subject_person_mention_id": "c-songshu-092-wangyue:p001:m0006",
           "object_person_mention_id": "c-songshu-092-wangyue:p001:m0033",
           "relationship_anchor": {
@@ -638,7 +590,8 @@
             "surface": "父靖之",
             "start": 32,
             "end": 35
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/092-wangyue.json"
         }
       ],
       "status": "source_attested",

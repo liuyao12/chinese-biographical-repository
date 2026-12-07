@@ -48,8 +48,8 @@
           "chapter_id": "c-suishu-067-peiyun-ancestry",
           "source_id": "s-suishu-067-peiyun-ancestry-ws2360010",
           "paragraph_id": "c-suishu-067-peiyun-ancestry:p001",
-          "quote": "裴蘊，河東聞喜人也。祖之平，梁衛將軍。父忌，陳都官尚書，",
-          "person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020"
+          "person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020",
+          "quote_passage_ref": "data/corpus/suishu/067-peiyun-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -71,7 +71,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
       "paragraph_ids": [
         "c-chenshu-025-peiji-ancestry:p001"
       ],
@@ -104,7 +103,12 @@
       "book_id": "b-chenshu-025",
       "chapter_id": "c-chenshu-025-peiji-ancestry",
       "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/025-peiji-ancestry.json",
+      "quote_span": [
+        0,
+        39
+      ]
     },
     {
       "number": 58,
@@ -115,7 +119,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "就。乃築山穿池，植以卉木，居處其中，有終焉志。天康元年卒，諡曰僖子。子忌。",
       "paragraph_ids": [
         "c-nanshi-058-peizhiping-death:p001"
       ],
@@ -139,7 +142,12 @@
       "book_id": "b-nanshi-058",
       "chapter_id": "c-nanshi-058-peizhiping-death",
       "source_id": "s-nanshi-058-peizhiping-death-ws513461",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/058-peizhiping-death.json",
+      "quote_span": [
+        61,
+        98
+      ]
     },
     {
       "number": 67,
@@ -150,7 +158,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "裴蘊，河東聞喜人也。祖之平，梁衛將軍。父忌，陳都官尚書，",
       "paragraph_ids": [
         "c-suishu-067-peiyun-ancestry:p001"
       ],
@@ -174,7 +181,12 @@
       "book_id": "b-suishu-067",
       "chapter_id": "c-suishu-067-peiyun-ancestry",
       "source_id": "s-suishu-067-peiyun-ancestry-ws2360010",
-      "work_title": "隋書"
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/067-peiyun-ancestry.json",
+      "quote_span": [
+        0,
+        28
+      ]
     }
   ],
   "table_occurrences": [],
@@ -184,69 +196,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-025",
       "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
-      "source": {
-        "title": "陳書卷二十五·裴忌祖髦父之平",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2063242",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2063242",
-        "revision_id": 2063242,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十五·裴忌祖髦父之平",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang028-complete/external/chen025-ws2063242.wikitext",
-        "raw_file_sha256": "32ecc550c68a86226aa9bd25a0194830ecfbe309e5b0b82453122ac5b595bd4a"
-      }
+      "chapter_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
     },
     {
       "chapter_id": "c-nanshi-058-peizhiping-death",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-058",
       "source_id": "s-nanshi-058-peizhiping-death-ws513461",
-      "source": {
-        "title": "南史卷五十八·裴之平卒年與子忌",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=513461",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=513461",
-        "revision_id": 513461,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南史卷五十八·裴之平卒年與子忌",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan058-ws513461.wikitext",
-        "raw_file_sha256": "6ea7470791ba480cec67928464d333afeca6f2bc112d80e79ab526bb6da31983"
-      }
+      "chapter_ref": "data/corpus/nanshi/058-peizhiping-death.json"
     },
     {
       "chapter_id": "c-suishu-067-peiyun-ancestry",
       "work_id": "w-suishu",
       "book_id": "b-suishu-067",
       "source_id": "s-suishu-067-peiyun-ancestry-ws2360010",
-      "source": {
-        "title": "隋書卷六十七·裴蘊祖之平父忌",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2360010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2360010",
-        "revision_id": 2360010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "隋書卷六十七·裴蘊祖之平父忌",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang028-complete/external/sui067-ws2360010.wikitext",
-        "raw_file_sha256": "6307167d94750cdafb15198dd192b48e74b5c591978000a109965b2679ac9f7a"
-      }
+      "chapter_ref": "data/corpus/suishu/067-peiyun-ancestry.json"
     }
   ],
   "relations": [
@@ -266,9 +230,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -293,9 +257,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -320,9 +284,9 @@
           "chapter_id": "c-suishu-067-peiyun-ancestry",
           "source_id": "s-suishu-067-peiyun-ancestry-ws2360010",
           "paragraph_id": "c-suishu-067-peiyun-ancestry:p001",
-          "quote": "裴蘊，河東聞喜人也。祖之平，梁衛將軍。父忌，陳都官尚書，",
           "subject_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0000",
-          "object_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020"
+          "object_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020",
+          "quote_passage_ref": "data/corpus/suishu/067-peiyun-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -360,9 +324,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -387,9 +351,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -414,9 +378,9 @@
           "chapter_id": "c-suishu-067-peiyun-ancestry",
           "source_id": "s-suishu-067-peiyun-ancestry-ws2360010",
           "paragraph_id": "c-suishu-067-peiyun-ancestry:p001",
-          "quote": "裴蘊，河東聞喜人也。祖之平，梁衛將軍。父忌，陳都官尚書，",
           "subject_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0000",
-          "object_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020"
+          "object_person_mention_id": "c-suishu-067-peiyun-ancestry:p001:m0020",
+          "quote_passage_ref": "data/corpus/suishu/067-peiyun-ancestry.json"
         }
       ],
       "status": "source_attested",

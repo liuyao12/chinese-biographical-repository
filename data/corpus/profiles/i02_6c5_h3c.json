@@ -39,8 +39,8 @@
           "chapter_id": "c-sanguozhi-053-zhanghong",
           "source_id": "s-sanguozhi-053-zhanghong",
           "paragraph_id": "c-sanguozhi-053-zhanghong:line012-pei02-01",
-          "quote": "吳書曰：大將軍何進、太尉硃俊、司空荀爽三府辟為掾，皆稱疾不就。",
-          "person_mention_id": "c-sanguozhi-053-zhanghong:line012-pei02-01:m0012"
+          "person_mention_id": "c-sanguozhi-053-zhanghong:line012-pei02-01:m0012",
+          "quote_passage_ref": "data/corpus/sanguozhi/053-zhanghong.json"
         }
       ],
       "attestations": [
@@ -72,7 +72,6 @@
       "raw_count": 14,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "）一旦俱發，天下響應，燔燒郡縣，殺害長吏。漢朝遣車騎將軍皇甫崧、中郎將朱儁將兵討擊之。儁表請堅爲佐軍司馬，鄕里少年隨在下邳者皆願從。堅又募諸商旅及淮泗精兵，合千許人，與儁並力奮擊，所向無前。汝穎賊困迫，走保宛城。堅身當一面，登城先入，衆乃蟻附，遂大破之。儁具以狀聞上，拜堅別",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-jian:p006",
         "c-sanguozhi-046-sun-jian:p009"
@@ -214,7 +213,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-jian",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json",
+      "quote_span": [
+        57,
+        194
+      ]
     },
     {
       "number": 53,
@@ -225,7 +229,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "吳書曰：大將軍何進、太尉硃俊、司空荀爽三府辟為掾，皆稱疾不就。",
       "paragraph_ids": [
         "c-sanguozhi-053-zhanghong:line012-pei02-01"
       ],
@@ -249,7 +252,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "source_id": "s-sanguozhi-053-zhanghong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-zhanghong.json",
+      "quote_span": [
+        0,
+        31
+      ]
     }
   ],
   "table_occurrences": [],
@@ -259,53 +267,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫堅及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫堅及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-zhanghong",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至18行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-zhanghong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-zhanghong.json"
     }
   ],
   "relations": [],

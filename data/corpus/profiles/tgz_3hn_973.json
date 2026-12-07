@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《襄阳记》曰：襄阳习温为荆州大公平。大公平，今之州都。祕过辞於温，问曰：「先君昔曰君侯当为州里议主，今果如其言，不审州里谁当复相代者？」温曰：「无过於君也。」后祕为尚书僕射，代温为公平，甚得州里之誉。",
       "paragraph_ids": [
         "c-sanguozhi-061-panjun:line018-pei01-02"
       ],
@@ -72,7 +71,12 @@
       "book_id": "b-sanguozhi-061",
       "chapter_id": "c-sanguozhi-061-panjun",
       "source_id": "s-sanguozhi-061-panjun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/061-panjun.json",
+      "quote_span": [
+        0,
+        100
+      ]
     }
   ],
   "table_occurrences": [],
@@ -82,27 +86,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-061",
       "source_id": "s-sanguozhi-061-panjun",
-      "source": {
-        "title": "三國志卷六十一·吳書十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "revision_id": 2085162,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至18行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi061-pan-lu/sanguozhi061-ws2085162.wikitext",
-        "raw_file_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "wikitext_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi061-panjun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/061-panjun.json"
     }
   ],
   "relations": [],

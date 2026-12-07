@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "懷慎庶長子榮祖，少好騎射，為高祖所知。",
       "paragraph_ids": [
         "c-songshu-045-liurongzu-chaoshi:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-045",
       "chapter_id": "c-songshu-045-liurongzu-chaoshi",
       "source_id": "s-songshu-045-liurongzu-chaoshi-ws2196532",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/045-liurongzu-chaoshi.json",
+      "quote_span": [
+        0,
+        19
+      ]
     },
     {
       "number": 47,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "餘黨為亂自請出討既行失㫖毅上表免懷肅官三年卒時年四十一追贈左將軍無子弟懷慎以子蔚祖嗣封官至江夏内史",
       "paragraph_ids": [
         "c-songshu-047-liuhuaisu:p003"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-liuhuaisu",
       "source_id": "s-songshu-047-liuhuaisu",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-liuhuaisu.json",
+      "quote_span": [
+        79,
+        128
+      ]
     },
     {
       "number": 47,
@@ -90,7 +98,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "無子，弟懷慎以子蔚祖嗣封，官至江夏內史。",
       "paragraph_ids": [
         "c-songshu-047-liuweizu:p001"
       ],
@@ -114,7 +121,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-liuweizu",
       "source_id": "s-songshu-047-liuweizu-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-liuweizu.json",
+      "quote_span": [
+        0,
+        20
+      ]
     }
   ],
   "table_occurrences": [],
@@ -124,73 +136,21 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-045",
       "source_id": "s-songshu-045-liurongzu-chaoshi-ws2196532",
-      "source": {
-        "title": "劉懷慎庶長子榮祖與朱超石",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2196532",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2196532",
-        "revision_id": 2196532,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉懷慎庶長子榮祖與朱超石",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song047-complete/external/song045-ws2196532.wikitext",
-        "raw_file_sha256": "0c57853827c85b13ab394a52dd18a550c5072ac7b94d3fb6e4881582e7008c87"
-      }
+      "chapter_ref": "data/corpus/songshu/045-liurongzu-chaoshi.json"
     },
     {
       "chapter_id": "c-songshu-047-liuhuaisu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-liuhuaisu",
-      "source": {
-        "title": "宋書／卷四十七／劉懷肅及附傳",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_047.txt",
-        "revision_id": "e80c057667e3c8684f11d5088251e10244d5a264",
-        "raw_file_sha256": "65a0020c6b4d8d37522ce325f0d28bdbec5921125cdd94e3c1f741d90b63e6f6",
-        "edition": "文淵閣四庫全書數位轉錄；未核影像",
-        "extent": "raw13–94，至孟懷玉前；完整選錄單元1535字，不含全卷餘傳及史論。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "去換行空白、¶與pb頁標；保留子月神、升卿、洛陽符昭、千萬及&KR缺字碼。"
-        },
-        "rights": "古代正文，固定數位見證；保留提供者歸屬。",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_047.txt",
-        "raw_path": "sources/songshu/KR2a0016_047-e80c057-zhangchang-reference.txt",
-        "accessed_on": "2026-10-20",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-      }
+      "chapter_ref": "data/corpus/songshu/047-liuhuaisu.json"
     },
     {
       "chapter_id": "c-songshu-047-liuweizu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-liuweizu-ws2190557",
-      "source": {
-        "title": "劉蔚祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "劉蔚祖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-liuweizu.json"
     }
   ],
   "relations": [
@@ -210,9 +170,9 @@
           "chapter_id": "c-songshu-045-liurongzu-chaoshi",
           "source_id": "s-songshu-045-liurongzu-chaoshi-ws2196532",
           "paragraph_id": "c-songshu-045-liurongzu-chaoshi:p001",
-          "quote": "懷慎庶長子榮祖，少好騎射，為高祖所知。",
           "subject_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0005",
-          "object_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0000"
+          "object_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0000",
+          "quote_passage_ref": "data/corpus/songshu/045-liurongzu-chaoshi.json"
         }
       ],
       "status": "source_attested",
@@ -245,9 +205,9 @@
           "source_id": "s-songshu-047-liuhuaisu",
           "chapter_id": "c-songshu-047-liuhuaisu",
           "paragraph_id": "c-songshu-047-liuhuaisu:p003",
-          "quote": "除通直郎仍為輔國將軍淮南歷陽二郡太守二年又領劉毅撫軍司馬軍郡如故以義功封東興縣侯食邑千户其冬桓石綏司馬國璠陳襲於胡桃山聚衆為宼懷肅率歩騎討破之江淮間羣蠻及桓氏餘黨為亂自請出討既行失㫖毅上表免懷肅官三年卒時年四十一追贈左將軍無子弟懷慎以子蔚祖嗣封官至江夏内史",
           "subject_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114",
-          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0063"
+          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0063",
+          "quote_passage_ref": "data/corpus/songshu/047-liuhuaisu.json"
         }
       ],
       "interpretation_note": "原文明示關係；哺養不作生母、嗣封不作收養，原字與錨點保留。",
@@ -271,9 +231,9 @@
           "source_id": "s-songshu-047-liuhuaisu",
           "chapter_id": "c-songshu-047-liuhuaisu",
           "paragraph_id": "c-songshu-047-liuhuaisu:p003",
-          "quote": "除通直郎仍為輔國將軍淮南歷陽二郡太守二年又領劉毅撫軍司馬軍郡如故以義功封東興縣侯食邑千户其冬桓石綏司馬國璠陳襲於胡桃山聚衆為宼懷肅率歩騎討破之江淮間羣蠻及桓氏餘黨為亂自請出討既行失㫖毅上表免懷肅官三年卒時年四十一追贈左將軍無子弟懷慎以子蔚祖嗣封官至江夏内史",
           "subject_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0118",
-          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114"
+          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114",
+          "quote_passage_ref": "data/corpus/songshu/047-liuhuaisu.json"
         }
       ],
       "interpretation_note": "原文明示關係；哺養不作生母、嗣封不作收養，原字與錨點保留。",
@@ -310,9 +270,9 @@
           "chapter_id": "c-songshu-045-liurongzu-chaoshi",
           "source_id": "s-songshu-045-liurongzu-chaoshi-ws2196532",
           "paragraph_id": "c-songshu-045-liurongzu-chaoshi:p001",
-          "quote": "懷慎庶長子榮祖，少好騎射，為高祖所知。",
           "subject_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0005",
-          "object_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0000"
+          "object_person_mention_id": "c-songshu-045-liurongzu-chaoshi:p001:m0000",
+          "quote_passage_ref": "data/corpus/songshu/045-liurongzu-chaoshi.json"
         }
       ],
       "status": "source_attested",
@@ -345,9 +305,9 @@
           "source_id": "s-songshu-047-liuhuaisu",
           "chapter_id": "c-songshu-047-liuhuaisu",
           "paragraph_id": "c-songshu-047-liuhuaisu:p003",
-          "quote": "除通直郎仍為輔國將軍淮南歷陽二郡太守二年又領劉毅撫軍司馬軍郡如故以義功封東興縣侯食邑千户其冬桓石綏司馬國璠陳襲於胡桃山聚衆為宼懷肅率歩騎討破之江淮間羣蠻及桓氏餘黨為亂自請出討既行失㫖毅上表免懷肅官三年卒時年四十一追贈左將軍無子弟懷慎以子蔚祖嗣封官至江夏内史",
           "subject_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114",
-          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0063"
+          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0063",
+          "quote_passage_ref": "data/corpus/songshu/047-liuhuaisu.json"
         }
       ],
       "interpretation_note": "原文明示關係；哺養不作生母、嗣封不作收養，原字與錨點保留。",
@@ -371,9 +331,9 @@
           "source_id": "s-songshu-047-liuhuaisu",
           "chapter_id": "c-songshu-047-liuhuaisu",
           "paragraph_id": "c-songshu-047-liuhuaisu:p003",
-          "quote": "除通直郎仍為輔國將軍淮南歷陽二郡太守二年又領劉毅撫軍司馬軍郡如故以義功封東興縣侯食邑千户其冬桓石綏司馬國璠陳襲於胡桃山聚衆為宼懷肅率歩騎討破之江淮間羣蠻及桓氏餘黨為亂自請出討既行失㫖毅上表免懷肅官三年卒時年四十一追贈左將軍無子弟懷慎以子蔚祖嗣封官至江夏内史",
           "subject_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0118",
-          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114"
+          "object_person_mention_id": "c-songshu-047-liuhuaisu:p003:m0114",
+          "quote_passage_ref": "data/corpus/songshu/047-liuhuaisu.json"
         }
       ],
       "interpretation_note": "原文明示關係；哺養不作生母、嗣封不作收養，原字與錨點保留。",

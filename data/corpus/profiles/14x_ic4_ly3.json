@@ -25,8 +25,8 @@
           "chapter_id": "c-sanguozhi-052-gushao-complete",
           "source_id": "s-sanguozhi-052-gushao-complete",
           "paragraph_id": "c-sanguozhi-052-gushao-complete:line048-pei01-01",
-          "quote": "吴录曰：敦字叔方，静字玄风，并吴郡人。敦德量渊懿，清虚淡泊，又善文辞。孙权为车骑将军，辟西曹掾，转主簿，出补海昬令，甚有惠化，年三十二卒。卜静终於剡令。",
-          "person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei01-01:m0009"
+          "person_mention_id": "c-sanguozhi-052-gushao-complete:line048-pei01-01:m0009",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
         }
       ],
       "attestations": [
@@ -72,7 +72,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "邵字孝則，博覽書傳，好樂人倫。少與舅陸績齊名，而陸遜、張敦、卜靜等皆亞焉。自州郡庶幾及四方人士，往來相見，或言議而去，或結厚而別，風聲流聞，遠近稱之。權妻以策女。年二十七，起家爲豫章太守。下車祀先賢徐孺子之墓。優待其後。禁其淫祀非禮之祭者。小吏資質佳者，輒令就學，",
       "paragraph_ids": [
         "c-sanguozhi-052-gushao-complete:line048",
         "c-sanguozhi-052-gushao-complete:line048-pei01-01"
@@ -124,7 +123,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-gushao-complete",
       "source_id": "s-sanguozhi-052-gushao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-gushao-complete.json",
+      "quote_span": [
+        0,
+        132
+      ]
     },
     {
       "number": 57,
@@ -135,7 +139,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，得自選長吏，表粲為曲阿丞，遷為長史，治有名跡。雖起孤微，與同郡陸遜、卜靜等比肩齊聲矣。孫權為車騎將軍，召為主簿，出為山陰令，還為參軍校尉。",
       "paragraph_ids": [
         "c-sanguozhi-057-wucan:line085"
       ],
@@ -159,7 +162,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-wucan",
       "source_id": "s-sanguozhi-057-wucan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-wucan.json",
+      "quote_span": [
+        34,
+        104
+      ]
     }
   ],
   "table_occurrences": [],
@@ -169,55 +177,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-gushao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "顧邵題下全段，第48至48行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-gushao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-gushao-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-057-wucan",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-wucan",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第85至89行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-wucan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-wucan.json"
     }
   ],
   "relations": [],

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "禁拜辭。司隸校尉滿奮敕河南中部收縛拜者送獄，廣即便解遣。眾人代廣危懼。孫琰說賈謐曰：「前以太子罪惡，有斯廢黜，其臣不懼嚴詔，冒罪而送。今若系之，是彰太子之善，不如釋去。」謐然其言，廣故得不坐。",
       "paragraph_ids": [
         "c-jinshu-043-leguang:line154"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-leguang",
       "source_id": "s-jinshu-043-leguang",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-leguang.json",
+      "quote_span": [
+        25,
+        121
+      ]
     },
     {
       "number": 56,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "等付河南、洛陽獄。付郡者，河南尹樂廣悉散遣之，系洛陽者猶未釋。都官從事孫琰說賈謐曰：「所以廢徙太子，以為惡故耳。東宮故臣冒罪拜辭，涕泣路次，不顧重辟，乃更彰太子之德，不如釋之。」謐語洛陽令曹攄，由是皆免。及太子薨，改葬，統作誄敘哀，為世所重。",
       "paragraph_ids": [
         "c-jinshu-056-jiang-tong:p020"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-056",
       "chapter_id": "c-jinshu-056-jiang-tong",
       "source_id": "s-jinshu-056-jiang-tong-ws1557685",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/056-jiang-tong.json",
+      "quote_span": [
+        48,
+        169
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,53 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-leguang",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-20",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第140行至第160行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-leguang-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-leguang.json"
     },
     {
       "chapter_id": "c-jinshu-056-jiang-tong",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-056",
       "source_id": "s-jinshu-056-jiang-tong-ws1557685",
-      "source": {
-        "title": "晉書卷五十六·江統",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1557685",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1557685",
-        "revision_id": 1557685,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十六·江統",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin056-roll/ws1557685.wikitext",
-        "raw_file_sha256": "12f9b196f2f71020610ca6dfda9f8daae6535a852e87d1f5dabe805d9b1428af",
-        "collation_witnesses": [
-          "source-evidence/jin056-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/056-jiang-tong.json"
     }
   ],
   "relations": [],

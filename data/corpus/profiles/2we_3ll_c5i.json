@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "父順宗",
       "paragraph_ids": [
         "c-weishu-weishou-071-peishuye-father:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-weishu-weishou-071",
       "chapter_id": "c-weishu-weishou-071-peishuye-father",
       "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/071-peishuye-father.json",
+      "quote_span": [
+        0,
+        3
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-071",
       "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
-      "source": {
-        "title": "魏書卷71·裴叔業父順宗",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2294110",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2294110",
-        "revision_id": 2294110,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wanghuan/ws2294110.wikitext",
-        "raw_file_sha256": "4d4ae2699c35d731412a61bac764781b1a15c01ce71b2ae0cffca33dae18f077",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/071-peishuye-father.json"
     }
   ],
   "relations": [
@@ -107,8 +91,8 @@
           "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
           "chapter_id": "c-weishu-weishou-071-peishuye-father",
           "paragraph_id": "c-weishu-weishou-071-peishuye-father:p001",
-          "quote": "裴叔業，河東聞喜人也。",
-          "subject_person_mention_id": "c-weishu-weishou-071-peishuye-father:p001:m0000"
+          "subject_person_mention_id": "c-weishu-weishou-071-peishuye-father:p001:m0000",
+          "quote_passage_ref": "data/corpus/weishu-weishou/071-peishuye-father.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -116,8 +100,8 @@
           "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
           "chapter_id": "c-weishu-weishou-071-peishuye-father",
           "paragraph_id": "c-weishu-weishou-071-peishuye-father:p002",
-          "quote": "父順宗",
-          "object_person_mention_id": "c-weishu-weishou-071-peishuye-father:p002:m0001"
+          "object_person_mention_id": "c-weishu-weishou-071-peishuye-father:p002:m0001",
+          "quote_passage_ref": "data/corpus/weishu-weishou/071-peishuye-father.json"
         }
       ],
       "status": "source_attested",
@@ -166,8 +150,8 @@
           "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
           "chapter_id": "c-weishu-weishou-071-peishuye-father",
           "paragraph_id": "c-weishu-weishou-071-peishuye-father:p001",
-          "quote": "裴叔業，河東聞喜人也。",
-          "subject_person_mention_id": "c-weishu-weishou-071-peishuye-father:p001:m0000"
+          "subject_person_mention_id": "c-weishu-weishou-071-peishuye-father:p001:m0000",
+          "quote_passage_ref": "data/corpus/weishu-weishou/071-peishuye-father.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -175,8 +159,8 @@
           "source_id": "s-weishu-weishou-071-peishuye-father-ws2294110",
           "chapter_id": "c-weishu-weishou-071-peishuye-father",
           "paragraph_id": "c-weishu-weishou-071-peishuye-father:p002",
-          "quote": "父順宗",
-          "object_person_mention_id": "c-weishu-weishou-071-peishuye-father:p002:m0001"
+          "object_person_mention_id": "c-weishu-weishou-071-peishuye-father:p002:m0001",
+          "quote_passage_ref": "data/corpus/weishu-weishou/071-peishuye-father.json"
         }
       ],
       "status": "source_attested",

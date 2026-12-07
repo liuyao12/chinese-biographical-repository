@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "毛喜字伯武，滎陽陽武人也。祖稱，梁散騎侍郎。父栖忠，梁尚書比部侍郎、中權司馬。",
       "paragraph_ids": [
         "c-chenshu-029-shenmiaorong-maoxi:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-chenshu-029",
       "chapter_id": "c-chenshu-029-shenmiaorong-maoxi",
       "source_id": "s-chenshu-029-shenmiaorong-maoxi-ws1511159",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/029-shenmiaorong-maoxi.json",
+      "quote_span": [
+        0,
+        39
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-029",
       "source_id": "s-chenshu-029-shenmiaorong-maoxi-ws1511159",
-      "source": {
-        "title": "陳書卷29·毛喜本傳家世",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511159",
-        "revision_id": 1511159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "所涉人物本傳的親屬、名、字及世次。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-shenmiaorong/ws1511159.wikitext",
-        "raw_file_sha256": "297ef31253da84fa457d2f40c31d3588a704a92a8a667296c7a8736bca8323dd",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "毛喜本傳家世"
-      }
+      "chapter_ref": "data/corpus/chenshu/029-shenmiaorong-maoxi.json"
     }
   ],
   "relations": [
@@ -96,7 +79,6 @@
           "source_id": "s-chenshu-029-shenmiaorong-maoxi-ws1511159",
           "chapter_id": "c-chenshu-029-shenmiaorong-maoxi",
           "paragraph_id": "c-chenshu-029-shenmiaorong-maoxi:p001",
-          "quote": "毛喜字伯武，滎陽陽武人也。祖稱，梁散騎侍郎。父栖忠，梁尚書比部侍郎、中權司馬。",
           "subject_person_mention_id": "c-chenshu-029-shenmiaorong-maoxi:p001:m0000",
           "object_person_mention_id": "c-chenshu-029-shenmiaorong-maoxi:p001:m0014",
           "relationship_anchor": {
@@ -104,7 +86,8 @@
             "surface": "祖稱",
             "start": 13,
             "end": 15
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/029-shenmiaorong-maoxi.json"
         }
       ],
       "status": "source_attested",
@@ -141,7 +124,6 @@
           "source_id": "s-chenshu-029-shenmiaorong-maoxi-ws1511159",
           "chapter_id": "c-chenshu-029-shenmiaorong-maoxi",
           "paragraph_id": "c-chenshu-029-shenmiaorong-maoxi:p001",
-          "quote": "毛喜字伯武，滎陽陽武人也。祖稱，梁散騎侍郎。父栖忠，梁尚書比部侍郎、中權司馬。",
           "subject_person_mention_id": "c-chenshu-029-shenmiaorong-maoxi:p001:m0000",
           "object_person_mention_id": "c-chenshu-029-shenmiaorong-maoxi:p001:m0014",
           "relationship_anchor": {
@@ -149,7 +131,8 @@
             "surface": "祖稱",
             "start": 13,
             "end": 15
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/029-shenmiaorong-maoxi.json"
         }
       ],
       "status": "source_attested",

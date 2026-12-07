@@ -24,8 +24,8 @@
           "chapter_id": "c-jinshu-008-jin098-huanwen-shu",
           "source_id": "s-jinshu-008-jin098-huanwen-shu",
           "paragraph_id": "c-jinshu-008-jin098-huanwen-shu:expedition",
-          "quote": "建武將軍袁喬伐蜀，拜表輒行。",
-          "person_mention_id": "c-jinshu-008-jin098-huanwen-shu:expedition:m0004"
+          "person_mention_id": "c-jinshu-008-jin098-huanwen-shu:expedition:m0004",
+          "quote_passage_ref": "data/corpus/jinshu/008-jin098-huanwen-shu.json"
         }
       ],
       "attestations": [
@@ -72,8 +72,8 @@
           "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
           "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
           "paragraph_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-head",
-          "quote": "江夏相袁喬勸之曰：",
-          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-head:m0003"
+          "person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-head:m0003",
+          "quote_passage_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
         }
       ],
       "attestations": [
@@ -119,7 +119,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "建武將軍袁喬伐蜀，拜表輒行。",
       "paragraph_ids": [
         "c-jinshu-008-jin098-huanwen-shu:expedition"
       ],
@@ -143,7 +142,12 @@
       "book_id": "b-jinshu-008",
       "chapter_id": "c-jinshu-008-jin098-huanwen-shu",
       "source_id": "s-jinshu-008-jin098-huanwen-shu",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/008-jin098-huanwen-shu.json",
+      "quote_span": [
+        0,
+        14
+      ]
     },
     {
       "number": 75,
@@ -154,7 +158,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "以為養，雖蓽門陋巷，晏如也。人未之識，惟王導深器之。後稍知名，論者比之袁羊。惔喜，還告其母。其母，聰明婦人也，謂之曰：「此非汝比，勿受之。」又有方之范汪者。惔復喜，母又不聽。及惔年德轉升，論者遂比之荀粲。尚明帝女廬陵公主。以惔雅善言理，簡文帝初作相，與王濛並為談客，俱蒙上賓",
       "paragraph_ids": [
         "c-jinshu-075-liutan:p001"
       ],
@@ -178,7 +181,12 @@
       "book_id": "b-jinshu-075",
       "chapter_id": "c-jinshu-075-liutan",
       "source_id": "s-jinshu-075-liutan-ws2645530",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-liutan.json",
+      "quote_span": [
+        105,
+        242
+      ]
     },
     {
       "number": 97,
@@ -189,7 +197,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "東將軍鄧定、平南將軍王潤、將軍隗文等皆舉兵反，眾各萬餘。桓溫自擊定，使袁喬擊文，皆破之。溫命益州刺史周撫鎮彭模，斬王誓、王潤。",
       "paragraph_ids": [
         "c-zizhitongjian-097-jin098-huanwen-shu:wang",
         "c-zizhitongjian-097-jin098-huanwen-shu:yuan-head",
@@ -233,7 +240,12 @@
       "book_id": "b-zizhitongjian-097",
       "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
       "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json",
+      "quote_span": [
+        10,
+        73
+      ]
     }
   ],
   "table_occurrences": [],
@@ -243,86 +255,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-008",
       "source_id": "s-jinshu-008-jin098-huanwen-shu",
-      "source": {
-        "provider": "Wikisource",
-        "revision_id": 2644502,
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2644502",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "image_verified": false,
-        "qualification": "固定數位傳世文字見證；未親核底本或影像，校勘ref另層。",
-        "selected_raw_start": 8177,
-        "selected_raw_end": 14871,
-        "extent": "下列來源節錄。",
-        "rights": "古代正文公版；維基文庫數位整理保留來源歸屬及CC BY-SA資格。",
-        "title": "晉書穆帝紀",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2644502",
-        "raw_file_sha256": "947547981eb6fa2796d6a66f0b2f49e0d44d8f517cbd5300eb96d84114d56a73",
-        "raw_path": "sources/calendar-context/jin008-ws2644502.wikitext",
-        "accessed_on": "2026-10-20",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "collation_witnesses": [
-          "source-evidence/jin098-huan-four-children/reading.json"
-        ],
-        "wikitext_sha256": "947547981eb6fa2796d6a66f0b2f49e0d44d8f517cbd5300eb96d84114d56a73"
-      }
+      "chapter_ref": "data/corpus/jinshu/008-jin098-huanwen-shu.json"
     },
     {
       "chapter_id": "c-jinshu-075-liutan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-075",
       "source_id": "s-jinshu-075-liutan-ws2645530",
-      "source": {
-        "title": "晉書卷七十五·劉惔",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "revision_id": 2645530,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十五·劉惔",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin075-roll/ws2645530.wikitext",
-        "raw_file_sha256": "11d2db1eed03a9a461ce48abad661b90ba39911b13da75b3fe593dac197bc957",
-        "collation_witnesses": [
-          "source-evidence/jin075-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/075-liutan.json"
     },
     {
       "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-097",
       "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
-      "source": {
-        "provider": "Wikisource",
-        "revision_id": 2617598,
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2617598",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "image_verified": false,
-        "qualification": "固定數位傳世文字見證；未親核底本或影像，校勘ref另層。",
-        "selected_raw_start": 8177,
-        "selected_raw_end": 14871,
-        "extent": "下列來源節錄。",
-        "rights": "古代正文公版；維基文庫數位整理保留來源歸屬及CC BY-SA資格。",
-        "title": "資治通鑑晉穆帝永和二年至三年",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2617598",
-        "raw_file_sha256": "9d654af3907680c1e5e2ffdcfda20311527377d22f12603ae2a6ac274a6ca8f7",
-        "raw_path": "source-evidence/jin098-huanwen-shu/external/z-ws2617598.wikitext",
-        "accessed_on": "2026-10-20",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "collation_witnesses": [
-          "source-evidence/jin098-huan-four-children/reading.json"
-        ],
-        "wikitext_sha256": "9d654af3907680c1e5e2ffdcfda20311527377d22f12603ae2a6ac274a6ca8f7"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
     }
   ],
   "relations": [
@@ -341,9 +288,9 @@
           "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
           "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
           "paragraph_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son",
-          "quote": "喬，瑰之子也。",
           "subject_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0000",
-          "object_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0002"
+          "object_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0002",
+          "quote_passage_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -394,9 +341,9 @@
           "chapter_id": "c-zizhitongjian-097-jin098-huanwen-shu",
           "source_id": "s-zizhitongjian-097-jin098-huanwen-shu",
           "paragraph_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son",
-          "quote": "喬，瑰之子也。",
           "subject_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0000",
-          "object_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0002"
+          "object_person_mention_id": "c-zizhitongjian-097-jin098-huanwen-shu:yuan-son:m0002",
+          "quote_passage_ref": "data/corpus/zizhitongjian/097-jin098-huanwen-shu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

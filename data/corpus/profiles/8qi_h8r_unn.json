@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。惠帝使監軍華宏討之，敗於障山。昌等浸盛，殺平南將軍羊伊，鎮南大將軍、新野王歆等，所在覆沒。昌別率封雲攻徐州，石冰攻揚州，刺史陳徽出奔，冰遂略有揚土。玘密欲討冰，潛結前南平內史王矩，共推呉興太守顧秘都督揚州九郡軍事，及江東人士同起義兵，斬冰所置呉興太守區山及諸長史。冰遣其將羌毒",
       "paragraph_ids": [
         "c-jinshu-058-zhou-qi:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-qi",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json",
+      "quote_span": [
+        24,
+        163
+      ]
     },
     {
       "number": 66,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "南蠻校尉、荊州刺史，率前將軍趙驤等討昌，自方城至宛、新野，所向皆平。及新野王歆之敗也，以弘代為鎮南將軍、都督荊州諸軍事，餘官如故。弘遣南蠻長史陶侃為大都護，參軍蒯恆為義軍督護，牙門將皮初為都戰帥，進據襄陽。張昌並軍圍宛，敗趙驤軍，弘退屯梁。侃、初等累戰破昌，前後斬首數萬級。及到",
       "paragraph_ids": [
         "c-jinshu-066-liuhong:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-liuhong",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json",
+      "quote_span": [
+        155,
+        294
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,52 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周玘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周玘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json"
     },
     {
       "chapter_id": "c-jinshu-066-liuhong",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·劉弘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·劉弘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json"
     }
   ],
   "relations": [],

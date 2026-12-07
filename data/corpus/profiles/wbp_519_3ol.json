@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，輒復犯車，而權每手擊以爲樂。昭雖諫爭，常笑而不答。魏黃初二年，遣使者邢貞拜權爲呉王。貞入門，不下車。昭謂貞曰：\"夫禮無不敬，故法無不行。而君敢自尊大，豈以江南寡弱，無方寸之刃故乎！\"貞即遽下車。拜昭爲綏遠將軍，封由拳侯。權於武昌，臨釣台，飲酒大醉。權使人以水灑群臣曰：\"今",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line014"
       ],
@@ -72,7 +71,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        295,
+        432
+      ]
     },
     {
       "number": 55,
@@ -83,7 +87,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "及權爲魏稱藩，魏使邢貞拜權爲吳王。權出都亭候貞，貞有驕色，張昭旣怒，而盛忿憤，顧謂同列曰：「盛等不能奮身出命，爲國家并許洛，吞巴蜀，而令吾君與貞盟，不亦辱乎！」因涕泣橫流。貞聞之，謂其旅曰：「江東將相如此，非乆下人者也。」",
       "paragraph_ids": [
         "c-sanguozhi-055-xusheng:line108"
       ],
@@ -143,7 +146,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-xusheng",
       "source_id": "s-sanguozhi-055-xusheng",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-xusheng.json",
+      "quote_span": [
+        0,
+        111
+      ]
     }
   ],
   "table_occurrences": [],
@@ -153,55 +161,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-055-xusheng",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-xusheng",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第104至114行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-xusheng/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-xusheng.json"
     }
   ],
   "relations": [],

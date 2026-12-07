@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "梁王㻱，字賢明，出繼梁王翹，官至永安太僕，與父晞俱廢。薨，子和嗣。太元中復國。薨，子珍之嗣。桓玄篡位，國人孔樸奉珍之奔于壽陽。桓玄敗，珍之歸朝廷。太將軍武陵王令曰：「梁王珍之理悟貞立，蒙險違難，撫義懷順，載",
       "paragraph_ids": [
         "c-jinshu-064-simapeng:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-jinshu-064",
       "chapter_id": "c-jinshu-064-simapeng",
       "source_id": "s-jinshu-064-simapeng-ws2622004",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/064-simapeng.json",
+      "quote_span": [
+        0,
+        103
+      ]
     },
     {
       "number": 64,
@@ -56,7 +60,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，事相連染。頃自猜懼，將成亂階。請免晞官，以王歸籓，免其世子綜官，解子㻱散騎常侍。」㻱以梁王隨晞，晞既見黜，送馬八十五匹、三百人杖以歸溫。溫又逼新蔡王晃使自誣與晞、綜及著作郎殷涓、太宰長史庾倩、掾曹秀、舍人劉彊等謀逆，遂收付廷尉，請誅之。簡文帝不許，溫於是奏徙新安郡，家屬",
       "paragraph_ids": [
         "c-jinshu-064-simaxi:p002",
         "c-jinshu-064-simaxi:p003"
@@ -90,7 +93,12 @@
       "book_id": "b-jinshu-064",
       "chapter_id": "c-jinshu-064-simaxi",
       "source_id": "s-jinshu-064-simaxi-ws2622004",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/064-simaxi.json",
+      "quote_span": [
+        79,
+        215
+      ]
     }
   ],
   "table_occurrences": [],
@@ -100,52 +108,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
       "source_id": "s-jinshu-064-simapeng-ws2622004",
-      "source": {
-        "title": "晉書卷六十四·司馬㻱",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "revision_id": 2622004,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十四·司馬㻱",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin064-roll/ws2622004.wikitext",
-        "raw_file_sha256": "b4c389968a1af2d99c2a6ad4a8afa3e6a4706f845194c0ce283f41927afae31f",
-        "collation_witnesses": [
-          "source-evidence/jin064-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/064-simapeng.json"
     },
     {
       "chapter_id": "c-jinshu-064-simaxi",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-064",
       "source_id": "s-jinshu-064-simaxi-ws2622004",
-      "source": {
-        "title": "晉書卷六十四·司馬晞",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2622004",
-        "revision_id": 2622004,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十四·司馬晞",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin064-roll/ws2622004.wikitext",
-        "raw_file_sha256": "b4c389968a1af2d99c2a6ad4a8afa3e6a4706f845194c0ce283f41927afae31f",
-        "collation_witnesses": [
-          "source-evidence/jin064-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/064-simaxi.json"
     }
   ],
   "relations": [
@@ -164,9 +134,9 @@
           "chapter_id": "c-jinshu-064-simapeng",
           "source_id": "s-jinshu-064-simapeng-ws2622004",
           "paragraph_id": "c-jinshu-064-simapeng:p001",
-          "quote": "梁王㻱，字賢明，出繼梁王翹，官至永安太僕，與父晞俱廢。薨，子和嗣。太元中復國。薨，子珍之嗣。桓玄篡位，國人孔樸奉珍之奔于壽陽。桓玄敗，珍之歸朝廷。太將軍武陵王令曰：「梁王珍之理悟貞立，蒙險違難，撫義懷順，載奔闕庭。值壽陽擾亂，在危克固，且可通直散騎郎。」累遷遊擊將軍、左衛、太常。劉裕伐姚泓，請為諮議參軍。裕將弱王室，誣其罪害之。",
           "subject_person_mention_id": "c-jinshu-064-simapeng:p001:m0030",
-          "object_person_mention_id": "c-jinshu-064-simapeng:p001:m0000"
+          "object_person_mention_id": "c-jinshu-064-simapeng:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/064-simapeng.json"
         }
       ],
       "status": "source_attested",
@@ -190,9 +160,9 @@
           "chapter_id": "c-jinshu-064-simaxi",
           "source_id": "s-jinshu-064-simaxi-ws2622004",
           "paragraph_id": "c-jinshu-064-simaxi:p003",
-          "quote": "太元六年，晞卒于新安，時年六十六。孝武帝三日臨於西堂，詔曰：「感惟摧慟，便奉迎靈柩，並改移妃應氏及故世子梁王諸喪，家屬悉還。」復下詔曰：「故前武陵王體自皇極，克己思愆。仰惟先朝仁宥之旨，豈可情禮靡寄！其追封新甯郡王，邑千戶。」晞三子：綜、㻱、遵。以遵嗣。追贈綜給事中，㻱散騎郎。十二年，追復晞武陵國，綜、㻱各復先官，㻱還繼梁國。",
           "subject_person_mention_id": "c-jinshu-064-simaxi:p003:m0119",
-          "object_person_mention_id": "c-jinshu-064-simaxi:p003:m0005"
+          "object_person_mention_id": "c-jinshu-064-simaxi:p003:m0005",
+          "quote_passage_ref": "data/corpus/jinshu/064-simaxi.json"
         }
       ],
       "status": "source_attested",
@@ -244,9 +214,9 @@
           "chapter_id": "c-jinshu-064-simapeng",
           "source_id": "s-jinshu-064-simapeng-ws2622004",
           "paragraph_id": "c-jinshu-064-simapeng:p001",
-          "quote": "梁王㻱，字賢明，出繼梁王翹，官至永安太僕，與父晞俱廢。薨，子和嗣。太元中復國。薨，子珍之嗣。桓玄篡位，國人孔樸奉珍之奔于壽陽。桓玄敗，珍之歸朝廷。太將軍武陵王令曰：「梁王珍之理悟貞立，蒙險違難，撫義懷順，載奔闕庭。值壽陽擾亂，在危克固，且可通直散騎郎。」累遷遊擊將軍、左衛、太常。劉裕伐姚泓，請為諮議參軍。裕將弱王室，誣其罪害之。",
           "subject_person_mention_id": "c-jinshu-064-simapeng:p001:m0030",
-          "object_person_mention_id": "c-jinshu-064-simapeng:p001:m0000"
+          "object_person_mention_id": "c-jinshu-064-simapeng:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/064-simapeng.json"
         }
       ],
       "status": "source_attested",
@@ -270,9 +240,9 @@
           "chapter_id": "c-jinshu-064-simaxi",
           "source_id": "s-jinshu-064-simaxi-ws2622004",
           "paragraph_id": "c-jinshu-064-simaxi:p003",
-          "quote": "太元六年，晞卒于新安，時年六十六。孝武帝三日臨於西堂，詔曰：「感惟摧慟，便奉迎靈柩，並改移妃應氏及故世子梁王諸喪，家屬悉還。」復下詔曰：「故前武陵王體自皇極，克己思愆。仰惟先朝仁宥之旨，豈可情禮靡寄！其追封新甯郡王，邑千戶。」晞三子：綜、㻱、遵。以遵嗣。追贈綜給事中，㻱散騎郎。十二年，追復晞武陵國，綜、㻱各復先官，㻱還繼梁國。",
           "subject_person_mention_id": "c-jinshu-064-simaxi:p003:m0119",
-          "object_person_mention_id": "c-jinshu-064-simaxi:p003:m0005"
+          "object_person_mention_id": "c-jinshu-064-simaxi:p003:m0005",
+          "quote_passage_ref": "data/corpus/jinshu/064-simaxi.json"
         }
       ],
       "status": "source_attested",

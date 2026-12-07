@@ -46,8 +46,8 @@
           "chapter_id": "c-songshu-047-mengzongsi",
           "source_id": "s-songshu-047-mengzongsi-ws2190557",
           "paragraph_id": "c-songshu-047-mengzongsi:p001",
-          "quote": "慧熙子宗嗣，竟陵太守，中大夫。",
-          "person_mention_id": "c-songshu-047-mengzongsi:p001:m0003"
+          "person_mention_id": "c-songshu-047-mengzongsi:p001:m0003",
+          "quote_passage_ref": "data/corpus/songshu/047-mengzongsi.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-songshu-047-mengzongsi",
           "source_id": "s-songshu-047-mengzongsi-ws2190557",
           "paragraph_id": "c-songshu-047-mengzongsi:p001",
-          "quote": "慧熙子宗嗣，竟陵太守，中大夫。",
-          "person_mention_id": "c-songshu-047-mengzongsi:p001:m0003"
+          "person_mention_id": "c-songshu-047-mengzongsi:p001:m0003",
+          "quote_passage_ref": "data/corpus/songshu/047-mengzongsi.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子元卒，無子，國除。懷玉別封陽豐男，子慧熙嗣，坐廢祭祀奪爵。慧熙子宗嗣，竟陵太守，中大夫。",
       "paragraph_ids": [
         "c-songshu-047-meng-family-passages:p003"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-meng-family-passages",
       "source_id": "s-songshu-047-meng-family-passages-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-meng-family-passages.json",
+      "quote_span": [
+        0,
+        45
+      ]
     },
     {
       "number": 47,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "慧熙子宗嗣，竟陵太守，中大夫。",
       "paragraph_ids": [
         "c-songshu-047-mengzongsi:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-mengzongsi",
       "source_id": "s-songshu-047-mengzongsi-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-mengzongsi.json",
+      "quote_span": [
+        0,
+        15
+      ]
     }
   ],
   "table_occurrences": [],
@@ -186,46 +194,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-meng-family-passages-ws2190557",
-      "source": {
-        "title": "孟氏父祖、弟兄與子嗣原詞",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孟氏父祖、弟兄與子嗣原詞",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-meng-family-passages.json"
     },
     {
       "chapter_id": "c-songshu-047-mengzongsi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-mengzongsi-ws2190557",
-      "source": {
-        "title": "孟宗嗣",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孟宗嗣",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-mengzongsi.json"
     }
   ],
   "relations": [
@@ -247,9 +223,9 @@
           "chapter_id": "c-songshu-047-meng-family-passages",
           "source_id": "s-songshu-047-meng-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-meng-family-passages:p003",
-          "quote": "子元卒，無子，國除。懷玉別封陽豐男，子慧熙嗣，坐廢祭祀奪爵。慧熙子宗嗣，竟陵太守，中大夫。",
           "subject_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0033",
-          "object_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0019"
+          "object_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0019",
+          "quote_passage_ref": "data/corpus/songshu/047-meng-family-passages.json"
         }
       ],
       "status": "source_attested",
@@ -322,9 +298,9 @@
           "chapter_id": "c-songshu-047-meng-family-passages",
           "source_id": "s-songshu-047-meng-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-meng-family-passages:p003",
-          "quote": "子元卒，無子，國除。懷玉別封陽豐男，子慧熙嗣，坐廢祭祀奪爵。慧熙子宗嗣，竟陵太守，中大夫。",
           "subject_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0033",
-          "object_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0019"
+          "object_person_mention_id": "c-songshu-047-meng-family-passages:p003:m0019",
+          "quote_passage_ref": "data/corpus/songshu/047-meng-family-passages.json"
         }
       ],
       "status": "source_attested",

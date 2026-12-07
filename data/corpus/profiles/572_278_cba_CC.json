@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line020",
-          "quote": "子璠、希，皆早卒，次子英，封吳侯。五鳳元年，英以大將軍孫峻擅權，謀誅峻，事覺自殺，國除。",
-          "person_mention_id": "c-sanguozhi-059-deng:line020:m0011"
+          "person_mention_id": "c-sanguozhi-059-deng:line020:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "五鳳元年夏，大水。秋，吳侯英謀殺峻，覺，英自殺。冬十一月，星茀于斗、牛。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-liang:p007"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-liang",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json",
+      "quote_span": [
+        0,
+        36
+      ]
     },
     {
       "number": 59,
@@ -114,7 +118,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子璠、希，皆早卒，次子英，封吳侯。五鳳元年，英以大將軍孫峻擅權，謀誅峻，事覺自殺，國除。",
       "paragraph_ids": [
         "c-sanguozhi-059-deng:line020",
         "c-sanguozhi-059-deng:line020-pei01-01"
@@ -166,7 +169,12 @@
       "book_id": "b-sanguozhi-059",
       "chapter_id": "c-sanguozhi-059-deng",
       "source_id": "s-sanguozhi-059-deng",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json",
+      "quote_span": [
+        0,
+        44
+      ]
     },
     {
       "number": 64,
@@ -177,7 +185,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，驕矜險害，多所刑殺，百姓囂然。又姦亂宮人，與公主魯班私通。五鳳元年，吳侯英謀殺峻，英事洩死。",
       "paragraph_ids": [
         "c-sanguozhi-064-sunjun-complete:p001"
       ],
@@ -210,7 +217,12 @@
       "book_id": "b-sanguozhi-064",
       "chapter_id": "c-sanguozhi-064-sunjun-complete",
       "source_id": "s-sanguozhi-064-sunjun-complete-ws2263487",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/064-sunjun-complete.json",
+      "quote_span": [
+        174,
+        221
+      ]
     }
   ],
   "table_occurrences": [],
@@ -220,77 +232,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-liang-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-liang.json"
     },
     {
       "chapter_id": "c-sanguozhi-059-deng",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
       "source_id": "s-sanguozhi-059-deng",
-      "source": {
-        "title": "三國志卷五十九·吳書十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "revision_id": 2085159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至22行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi059-princes/sanguozhi059-ws2085159.wikitext",
-        "raw_file_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "wikitext_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi059-deng/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json"
     },
     {
       "chapter_id": "c-sanguozhi-064-sunjun-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-sunjun-complete-ws2263487",
-      "source": {
-        "title": "三國志卷六十四·孫峻附吳書留贊傳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "revision_id": 2263487,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十四·孫峻附吳書留贊傳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/ws2263487.wikitext",
-        "raw_file_sha256": "8371077fbc5c595d04ae4f085a06a84cebc3a7b385aaaa4419d46cff2088229e"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/064-sunjun-complete.json"
     }
   ],
   "relations": [
@@ -309,8 +265,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line018",
-          "quote": "立凡二十一年，年三十三卒。臨終，上疏曰：「臣以無狀，嬰抱篤疾，自省微劣，懼卒隕斃。臣不自惜，念當委離供養，埋胔后土，長不復奉望宮省，朝覲日月，生無益於國，死貽陛下重慼，以此爲哽結耳。臣聞死生有命，長短自天，周晉、顏回有上智之才，而尚夭折，況臣愚陋，年過其壽，生爲國嗣，沒享榮祚，於臣已多，亦何悲恨哉！方今大事未定，逋寇未討，萬國喁喁，係命陛下，危者望安，亂者仰治。願陛下棄忘臣身，割下流之恩，脩黃老之術，篤養神光，加羞珍膳，廣開神明之慮，以定無窮之業，則率土幸賴，臣死無恨也。皇子和仁孝聦哲，德行清茂，宜早建置，以繫民望。諸葛恪才略博達，器任佐時。張休、顧譚、謝景，皆通敏有識斷，入宜委腹心，出可爲爪牙。范慎、華融矯矯壯節，有國士之風。羊衜辯捷，有專對之材。刁玄優弘，志履道真。裴欽博記，翰采足用。蔣脩、虞翻，志節分明。凡此諸臣，或宜廊廟，或任將帥，皆練時事，明習法令，守信固義，有不可奪之志。此皆陛下日月所照，選置臣宮，得與從事，備知情素，敢以陳聞。臣重惟當今方外多虞，師旅未休，當厲六軍，以圖進取。軍以人爲衆，衆以財爲寶，竊聞郡縣頗有荒殘，民物凋弊，姦亂萌生，是以法令繁滋，刑辟重切。臣聞爲政聽民，律令與時推移，誠宜與將相大臣詳擇時宜，博采衆議，寬刑輕賦，均息力役，以順民望。陸遜忠勤於時，出身憂國，謇謇在公，有匪躬之節。諸葛瑾、步隲、朱然、全琮、朱據、呂岱、吾粲、闞澤、嚴畯、張承、孫怡忠於爲國，通達治體。可令陳上便宜，蠲除苛煩，愛養士馬，撫循百姓。五年之外，十年之內，遠者歸復，近者盡力，兵不血刃，而大事可定也。臣聞『鳥之將死其鳴也哀，人之將死其言也善』，故子囊臨終，遺言戒時，君子以爲忠，豈況臣登，其能已乎？願陛下留意聽采，臣雖死之日，猶生之年也。」旣絕而後書聞，權益以摧感，言則隕涕。是歲，赤烏四年也。謝景時爲豫章太守，不勝哀情，棄官奔赴，拜表自劾。權曰：「君與太子從事，異於他吏。」使中使慰勞，聽復本職，發遣還郡。謚登曰宣太子。",
-          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815"
+          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         },
         {
           "work_id": "w-sanguozhi",
@@ -318,8 +274,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line020",
-          "quote": "子璠、希，皆早卒，次子英，封吳侯。五鳳元年，英以大將軍孫峻擅權，謀誅峻，事覺自殺，國除。",
-          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0011"
+          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         }
       ],
       "interpretation_note": "前段追謚孫登，中間夾注記葬地，正文次段以子及次子續記璠、希、英。",
@@ -398,8 +354,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line018",
-          "quote": "立凡二十一年，年三十三卒。臨終，上疏曰：「臣以無狀，嬰抱篤疾，自省微劣，懼卒隕斃。臣不自惜，念當委離供養，埋胔后土，長不復奉望宮省，朝覲日月，生無益於國，死貽陛下重慼，以此爲哽結耳。臣聞死生有命，長短自天，周晉、顏回有上智之才，而尚夭折，況臣愚陋，年過其壽，生爲國嗣，沒享榮祚，於臣已多，亦何悲恨哉！方今大事未定，逋寇未討，萬國喁喁，係命陛下，危者望安，亂者仰治。願陛下棄忘臣身，割下流之恩，脩黃老之術，篤養神光，加羞珍膳，廣開神明之慮，以定無窮之業，則率土幸賴，臣死無恨也。皇子和仁孝聦哲，德行清茂，宜早建置，以繫民望。諸葛恪才略博達，器任佐時。張休、顧譚、謝景，皆通敏有識斷，入宜委腹心，出可爲爪牙。范慎、華融矯矯壯節，有國士之風。羊衜辯捷，有專對之材。刁玄優弘，志履道真。裴欽博記，翰采足用。蔣脩、虞翻，志節分明。凡此諸臣，或宜廊廟，或任將帥，皆練時事，明習法令，守信固義，有不可奪之志。此皆陛下日月所照，選置臣宮，得與從事，備知情素，敢以陳聞。臣重惟當今方外多虞，師旅未休，當厲六軍，以圖進取。軍以人爲衆，衆以財爲寶，竊聞郡縣頗有荒殘，民物凋弊，姦亂萌生，是以法令繁滋，刑辟重切。臣聞爲政聽民，律令與時推移，誠宜與將相大臣詳擇時宜，博采衆議，寬刑輕賦，均息力役，以順民望。陸遜忠勤於時，出身憂國，謇謇在公，有匪躬之節。諸葛瑾、步隲、朱然、全琮、朱據、呂岱、吾粲、闞澤、嚴畯、張承、孫怡忠於爲國，通達治體。可令陳上便宜，蠲除苛煩，愛養士馬，撫循百姓。五年之外，十年之內，遠者歸復，近者盡力，兵不血刃，而大事可定也。臣聞『鳥之將死其鳴也哀，人之將死其言也善』，故子囊臨終，遺言戒時，君子以爲忠，豈況臣登，其能已乎？願陛下留意聽采，臣雖死之日，猶生之年也。」旣絕而後書聞，權益以摧感，言則隕涕。是歲，赤烏四年也。謝景時爲豫章太守，不勝哀情，棄官奔赴，拜表自劾。權曰：「君與太子從事，異於他吏。」使中使慰勞，聽復本職，發遣還郡。謚登曰宣太子。",
-          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815"
+          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         },
         {
           "work_id": "w-sanguozhi",
@@ -407,8 +363,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line020",
-          "quote": "子璠、希，皆早卒，次子英，封吳侯。五鳳元年，英以大將軍孫峻擅權，謀誅峻，事覺自殺，國除。",
-          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0011"
+          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         }
       ],
       "interpretation_note": "前段追謚孫登，中間夾注記葬地，正文次段以子及次子續記璠、希、英。",
@@ -441,8 +397,8 @@
           "chapter_id": "c-sanguozhi-059-deng",
           "source_id": "s-sanguozhi-059-deng",
           "paragraph_id": "c-sanguozhi-059-deng:line020",
-          "quote": "子璠、希，皆早卒，次子英，封吳侯。五鳳元年，英以大將軍孫峻擅權，謀誅峻，事覺自殺，國除。",
-          "person_mention_id": "c-sanguozhi-059-deng:line020:m0011"
+          "person_mention_id": "c-sanguozhi-059-deng:line020:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
         }
       ],
       "interpretation_note": "本來源所記。",

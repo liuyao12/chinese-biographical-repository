@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "義興人周薈為壽昌浦口戍主，見而奇之，因召與語。",
       "paragraph_ids": [
         "c-chenshu-008-zhouwenyu-born-and-adopted-names:p002",
         "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003"
@@ -55,7 +54,12 @@
       "book_id": "b-chenshu-008",
       "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
       "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json",
+      "quote_span": [
+        0,
+        23
+      ]
     }
   ],
   "table_occurrences": [],
@@ -65,27 +69,7 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-008",
       "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
-      "source": {
-        "title": "陳書卷8·周文育本姓項與養父周薈",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1750028",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1750028",
-        "revision_id": 1750028,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangzhi/ws1750028.wikitext",
-        "raw_file_sha256": "6d4b40ac1828910c7416f20d6b4419ee06d27a472cee729f77185ac11fbba1b4",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
     }
   ],
   "relations": [
@@ -107,9 +91,9 @@
           "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
           "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
           "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-          "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
           "subject_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0015",
-          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000"
+          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
         }
       ],
       "status": "source_attested",
@@ -134,12 +118,12 @@
       "person_id": "p30_vie_xvb",
       "referent_role": "third_person",
       "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-      "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
       "note": "己是請收養的周薈。",
       "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
       "book_id": "b-chenshu-008",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028"
+      "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
+      "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
     }
   ],
   "person_ids": [
@@ -164,9 +148,9 @@
           "source_id": "s-chenshu-008-zhouwenyu-born-and-adopted-names-ws1750028",
           "chapter_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names",
           "paragraph_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003",
-          "quote": "薈哀之，乃隨文育至家，就其母請文育養為己子，母遂與之。",
           "subject_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0015",
-          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000"
+          "object_person_mention_id": "c-chenshu-008-zhouwenyu-born-and-adopted-names:p003:m0000",
+          "quote_passage_ref": "data/corpus/chenshu/008-zhouwenyu-born-and-adopted-names.json"
         }
       ],
       "status": "source_attested",

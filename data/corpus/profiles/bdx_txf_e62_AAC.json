@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "伯父豫州刺史護之子襲祖為淮陽太守，孝武以事徙之嶺南，護之不食而死。",
       "paragraph_ids": [
         "c-nanshi-025-yuan-xizu:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-025",
       "chapter_id": "c-nanshi-025-yuan-xizu",
       "source_id": "s-nanshi-025-yuan-xizu-ws12757141",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/025-yuan-xizu.json",
+      "quote_span": [
+        0,
+        33
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,23 +58,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-025",
       "source_id": "s-nanshi-025-yuan-xizu-ws12757141",
-      "source": {
-        "title": "南史所載護之子襲祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "revision_id": 12757141,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南史所載護之子襲祖",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song046-wangyi-complete/external/ws12757141.wikitext",
-        "raw_file_sha256": "7c28b60e43f51d2c524ca29994d917bfea883896e31bb1cc1ec2c995a9cf9480"
-      }
+      "chapter_ref": "data/corpus/nanshi/025-yuan-xizu.json"
     }
   ],
   "relations": [
@@ -90,9 +78,9 @@
           "chapter_id": "c-nanshi-025-yuan-xizu",
           "source_id": "s-nanshi-025-yuan-xizu-ws12757141",
           "paragraph_id": "c-nanshi-025-yuan-xizu:p001",
-          "quote": "伯父豫州刺史護之子襲祖為淮陽太守，孝武以事徙之嶺南，護之不食而死。",
           "subject_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0009",
-          "object_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0006"
+          "object_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/025-yuan-xizu.json"
         }
       ],
       "status": "source_attested",
@@ -146,9 +134,9 @@
           "chapter_id": "c-nanshi-025-yuan-xizu",
           "source_id": "s-nanshi-025-yuan-xizu-ws12757141",
           "paragraph_id": "c-nanshi-025-yuan-xizu:p001",
-          "quote": "伯父豫州刺史護之子襲祖為淮陽太守，孝武以事徙之嶺南，護之不食而死。",
           "subject_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0009",
-          "object_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0006"
+          "object_person_mention_id": "c-nanshi-025-yuan-xizu:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanshi/025-yuan-xizu.json"
         }
       ],
       "status": "source_attested",

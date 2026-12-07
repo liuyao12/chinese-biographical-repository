@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
       "paragraph_ids": [
         "c-nanshi-011-zangqiyuan:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-011",
       "chapter_id": "c-nanshi-011-zangqiyuan",
       "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/011-zangqiyuan.json",
+      "quote_span": [
+        0,
+        28
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-011",
       "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
-      "source": {
-        "title": "南史卷11·武敬臧皇后世系節錄",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷11",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359",
-        "revision_id": 2288359,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位見證",
-        "extent": "祖父原句節錄",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wang/nan011-ws2288359.wikitext",
-        "raw_file_sha256": "056a4790420554786f40b92b14255aeec0a0eb168722bfeda19ad5f78f6363d4",
-        "rights": "原典古文及可追溯數位校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "人名、職稱與原字以原行投影。校記另存；年號及連結僅去數位界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/011-zangqiyuan.json"
     }
   ],
   "relations": [
@@ -96,9 +80,9 @@
           "chapter_id": "c-nanshi-011-zangqiyuan",
           "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
           "paragraph_id": "c-nanshi-011-zangqiyuan:p001",
-          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
           "subject_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0006",
-          "object_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0015"
+          "object_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0015",
+          "quote_passage_ref": "data/corpus/nanshi/011-zangqiyuan.json"
         }
       ],
       "interpretation_note": "本句祖、父均在臧氏父家世系。",
@@ -122,12 +106,12 @@
       "person_id": "0zd_9uz_t7m",
       "paragraph_id": "c-nanshi-011-zangqiyuan:p001",
       "referent_role": "third_person",
-      "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
       "note": "按本句指臧汪。",
       "chapter_id": "c-nanshi-011-zangqiyuan",
       "book_id": "b-nanshi-011",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-011-zangqiyuan-ws2288359"
+      "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-zangqiyuan.json"
     }
   ],
   "person_ids": [
@@ -152,9 +136,9 @@
           "chapter_id": "c-nanshi-011-zangqiyuan",
           "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
           "paragraph_id": "c-nanshi-011-zangqiyuan:p001",
-          "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
           "subject_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0006",
-          "object_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0015"
+          "object_person_mention_id": "c-nanshi-011-zangqiyuan:p001:m0015",
+          "quote_passage_ref": "data/corpus/nanshi/011-zangqiyuan.json"
         }
       ],
       "interpretation_note": "本句祖、父均在臧氏父家世系。",
@@ -202,10 +186,10 @@
             "chapter_id": "c-nanshi-011-zangqiyuan",
             "paragraph_id": "c-nanshi-011-zangqiyuan:p001",
             "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
-            "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
             "assertion_id": "a-nanshi-011-zangqiyuan-father",
             "scope": "同一臧后傳頭的具名父系世次",
-            "url": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359"
+            "url": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359",
+            "quote_passage_ref": "data/corpus/nanshi/011-zangqiyuan.json"
           },
           {
             "work_id": "w-nanshi",
@@ -213,10 +197,10 @@
             "chapter_id": "c-nanshi-011-zangqiyuan",
             "paragraph_id": "c-nanshi-011-zangqiyuan:p001",
             "source_id": "s-nanshi-011-zangqiyuan-ws2288359",
-            "quote": "武敬臧皇后諱愛親，東莞人也。祖汪，尚書郎，父雋，郡功曹。",
             "assertion_id": "a-nanshi-011-zangqiyuan-grandfather",
             "scope": "同一臧后傳頭的具名父系世次",
-            "url": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359"
+            "url": "https://zh.wikisource.org/w/index.php?title=南史/卷11&oldid=2288359",
+            "quote_passage_ref": "data/corpus/nanshi/011-zangqiyuan.json"
           }
         ]
       },

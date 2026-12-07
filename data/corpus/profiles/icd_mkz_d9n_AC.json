@@ -21,7 +21,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "後主二十二男：張貴妃生皇太子深、會稽王莊",
       "paragraph_ids": [
         "c-chenshu-028-zhanglihua-sons:p001",
         "c-chenshu-028-zhanglihua-sons:p005"
@@ -64,7 +63,12 @@
       "book_id": "b-chenshu-028",
       "chapter_id": "c-chenshu-028-zhanglihua-sons",
       "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/028-zhanglihua-sons.json",
+      "quote_span": [
+        0,
+        20
+      ]
     }
   ],
   "table_occurrences": [],
@@ -74,28 +78,7 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-028",
       "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
-      "source": {
-        "title": "陳書卷28·張、龔貴嬪妃所生諸子",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581394",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581394",
-        "revision_id": 2581394,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "高熲異說、附註、皇子母序或作者傳首。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi024-wangmeng/ws2581394.wikitext",
-        "raw_file_sha256": "e4a6c9d3897edce6fc1beec7f9361b161dde98145ff61c6b9b15026703f78dd6",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "張、龔貴嬪妃所生諸子"
-      }
+      "chapter_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
     }
   ],
   "relations": [
@@ -115,7 +98,6 @@
           "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
           "chapter_id": "c-chenshu-028-zhanglihua-sons",
           "paragraph_id": "c-chenshu-028-zhanglihua-sons:p001",
-          "quote": "後主二十二男：張貴妃生皇太子深、會稽王莊",
           "subject_person_mention_id": "c-chenshu-028-zhanglihua-sons:p001:m0019",
           "object_person_mention_id": "c-chenshu-028-zhanglihua-sons:p001:m0007",
           "relationship_anchor": {
@@ -123,7 +105,8 @@
             "surface": "張貴妃生",
             "start": 7,
             "end": 11
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
         }
       ],
       "status": "source_attested",
@@ -158,7 +141,6 @@
           "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
           "chapter_id": "c-chenshu-028-zhanglihua-sons",
           "paragraph_id": "c-chenshu-028-zhanglihua-sons:p005",
-          "quote": "會稽王莊字承肅，後主第八子也。",
           "subject_person_mention_id": "c-chenshu-028-zhanglihua-sons:p005:m0003",
           "object_person_reference_id": "c-chenshu-028-zhanglihua-sons:p005:r0008",
           "relationship_anchor": {
@@ -166,7 +148,8 @@
             "surface": "後主第八子",
             "start": 8,
             "end": 13
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
         }
       ],
       "status": "source_attested",
@@ -191,13 +174,13 @@
       "additional_names": [],
       "chapter_id": "c-chenshu-028-zhanglihua-sons",
       "paragraph_id": "c-chenshu-028-zhanglihua-sons:p005",
-      "quote": "會稽王莊字承肅，後主第八子也。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "陳",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-028",
-      "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394"
+      "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
+      "quote_passage_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
     }
   ],
   "person_ids": [
@@ -220,7 +203,6 @@
           "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
           "chapter_id": "c-chenshu-028-zhanglihua-sons",
           "paragraph_id": "c-chenshu-028-zhanglihua-sons:p001",
-          "quote": "後主二十二男：張貴妃生皇太子深、會稽王莊",
           "subject_person_mention_id": "c-chenshu-028-zhanglihua-sons:p001:m0019",
           "object_person_mention_id": "c-chenshu-028-zhanglihua-sons:p001:m0007",
           "relationship_anchor": {
@@ -228,7 +210,8 @@
             "surface": "張貴妃生",
             "start": 7,
             "end": 11
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
         }
       ],
       "status": "source_attested",
@@ -263,7 +246,6 @@
           "source_id": "s-chenshu-028-zhanglihua-sons-ws2581394",
           "chapter_id": "c-chenshu-028-zhanglihua-sons",
           "paragraph_id": "c-chenshu-028-zhanglihua-sons:p005",
-          "quote": "會稽王莊字承肅，後主第八子也。",
           "subject_person_mention_id": "c-chenshu-028-zhanglihua-sons:p005:m0003",
           "object_person_reference_id": "c-chenshu-028-zhanglihua-sons:p005:r0008",
           "relationship_anchor": {
@@ -271,7 +253,8 @@
             "surface": "後主第八子",
             "start": 8,
             "end": 13
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-zhanglihua-sons.json"
         }
       ],
       "status": "source_attested",

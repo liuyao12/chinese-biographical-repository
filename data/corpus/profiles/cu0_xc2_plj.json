@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "騎攻撫，撫不能守，率所領奔於武昌，坐免官。尋遷振威將軍、豫章太守，後代毌丘奧監巴東諸軍事、益州刺史、假節，將軍如故。尋進征虜將軍，加督甯州諸軍事。永和初，桓溫征蜀，進撫督梁州之漢中、巴西、梓潼、陰平四郡軍事，鎮彭模。撫擊破蜀余寇隗文、鄧定等，斬偽尚書僕射王誓、平南將軍王潤，以",
       "paragraph_ids": [
         "c-jinshu-058-zhou-fu:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-fu",
       "source_id": "s-jinshu-058-zhou-fu-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fu.json",
+      "quote_span": [
+        66,
+        204
+      ]
     },
     {
       "number": 66,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "自勝。臣間者猶為犬馬之齒尚可小延，欲為陛下西平李雄，北吞石季龍，是以遣毌丘奧於巴東，授桓宣於襄陽。良圖未敘，於此長乖！此方之任，內外之要，願陛下速選臣代使，必得良才，奉宣王猷，遵成臣志，則臣死之日猶生之年。",
       "paragraph_ids": [
         "c-jinshu-066-taokan:p018"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-taokan",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json",
+      "quote_span": [
+        192,
+        295
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,52 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-fu-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周撫",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周撫",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-fu.json"
     },
     {
       "chapter_id": "c-jinshu-066-taokan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·陶侃",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·陶侃",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json"
     }
   ],
   "relations": [],

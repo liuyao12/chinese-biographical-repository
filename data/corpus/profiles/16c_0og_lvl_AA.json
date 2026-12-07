@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "攸之第三子文和",
       "paragraph_ids": [
         "c-nanshi-037-wenhe-shen-son:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-037",
       "chapter_id": "c-nanshi-037-wenhe-shen-son",
       "source_id": "s-nanshi-037-wenhe-shen-son-ws1956596",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/037-wenhe-shen-son.json",
+      "quote_span": [
+        0,
+        7
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,23 +58,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-037",
       "source_id": "s-nanshi-037-wenhe-shen-son-ws1956596",
-      "source": {
-        "title": "沈攸之第三子文和親屬選句",
-        "revision_id": 1956596,
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1956596",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1956596",
-        "provider": "Wikisource",
-        "edition": "維基文庫固定轉錄",
-        "extent": "沈攸之及第三子文和的具名世系原句。",
-        "text_scope": "partial_chapter",
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "accessed_on": "2026-11-21",
-        "raw_path": "sources/nanshi/nanshi037-ws1956596-wenhe.wikitext",
-        "raw_file_sha256": "aca1bad1bc2a823dd460641477398e95d346f7b1692439f50d9b7917c397b808"
-      }
+      "chapter_ref": "data/corpus/nanshi/037-wenhe-shen-son.json"
     }
   ],
   "relations": [
@@ -90,9 +78,9 @@
           "source_id": "s-nanshi-037-wenhe-shen-son-ws1956596",
           "chapter_id": "c-nanshi-037-wenhe-shen-son",
           "paragraph_id": "c-nanshi-037-wenhe-shen-son:p001",
-          "quote": "攸之第三子文和",
           "subject_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0005",
-          "object_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0000"
+          "object_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/037-wenhe-shen-son.json"
         }
       ],
       "status": "source_attested",
@@ -128,9 +116,9 @@
           "source_id": "s-nanshi-037-wenhe-shen-son-ws1956596",
           "chapter_id": "c-nanshi-037-wenhe-shen-son",
           "paragraph_id": "c-nanshi-037-wenhe-shen-son:p001",
-          "quote": "攸之第三子文和",
           "subject_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0005",
-          "object_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0000"
+          "object_person_mention_id": "c-nanshi-037-wenhe-shen-son:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/037-wenhe-shen-son.json"
         }
       ],
       "status": "source_attested",

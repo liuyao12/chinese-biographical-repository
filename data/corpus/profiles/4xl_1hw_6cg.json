@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "娶吳郡孫宏，字彥達女，即驃騎秀之孫。既離好，無子歸宗。",
       "paragraph_ids": [
         "c-zhengao-020-jin080-xumai:sun"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-zhengao-020",
       "chapter_id": "c-zhengao-020-jin080-xumai",
       "source_id": "s-zhengao-020-jin080-xumai",
-      "work_title": "真誥"
+      "work_title": "真誥",
+      "chapter_ref": "data/corpus/zhengao/020-jin080-xumai.json",
+      "quote_span": [
+        0,
+        27
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,24 +68,7 @@
       "work_id": "w-zhengao",
       "book_id": "b-zhengao-020",
       "source_id": "s-zhengao-020-jin080-xumai",
-      "source": {
-        "title": "真誥卷二十·真胄世譜",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2610515",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2610515",
-        "revision_id": 2610515,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin080-xumai-appraisal/external/zh-ws2610515.wikitext",
-        "raw_file_sha256": "7da4d6c9f0302a401e5483ec79b0130c01d0651604486c7fc9c7d1da34633414",
-        "wikitext_sha256": "7da4d6c9f0302a401e5483ec79b0130c01d0651604486c7fc9c7d1da34633414"
-      }
+      "chapter_ref": "data/corpus/zhengao/020-jin080-xumai.json"
     }
   ],
   "relations": [
@@ -103,9 +90,9 @@
           "chapter_id": "c-zhengao-020-jin080-xumai",
           "source_id": "s-zhengao-020-jin080-xumai",
           "paragraph_id": "c-zhengao-020-jin080-xumai:sun",
-          "quote": "娶吳郡孫宏，字彥達女，即驃騎秀之孫。既離好，無子歸宗。",
           "object_person_mention_id": "c-zhengao-020-jin080-xumai:sun:m0003",
-          "subject_reference_id": "c-zhengao-020-jin080-xumai:sun:daughter"
+          "subject_reference_id": "c-zhengao-020-jin080-xumai:sun:daughter",
+          "quote_passage_ref": "data/corpus/zhengao/020-jin080-xumai.json"
         }
       ],
       "interpretation_note": "孫宏字彥達，所娶的女子是其女；卷八十記許邁婦孫氏。",
@@ -143,9 +130,9 @@
           "chapter_id": "c-zhengao-020-jin080-xumai",
           "source_id": "s-zhengao-020-jin080-xumai",
           "paragraph_id": "c-zhengao-020-jin080-xumai:sun",
-          "quote": "娶吳郡孫宏，字彥達女，即驃騎秀之孫。既離好，無子歸宗。",
           "object_person_mention_id": "c-zhengao-020-jin080-xumai:sun:m0003",
-          "subject_reference_id": "c-zhengao-020-jin080-xumai:sun:daughter"
+          "subject_reference_id": "c-zhengao-020-jin080-xumai:sun:daughter",
+          "quote_passage_ref": "data/corpus/zhengao/020-jin080-xumai.json"
         }
       ],
       "interpretation_note": "孫宏字彥達，所娶的女子是其女；卷八十記許邁婦孫氏。",

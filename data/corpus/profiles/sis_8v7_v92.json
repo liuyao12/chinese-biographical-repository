@@ -22,8 +22,8 @@
           "chapter_id": "c-jinshu-043-shantao",
           "source_id": "s-jinshu-043-shantao",
           "paragraph_id": "c-jinshu-043-shantao:line017",
-          "quote": "晚與尚書和逌交，又與鐘會、裴秀並申款昵。以二人居勢爭權，濤平心處中，各得其所，而俱無恨焉。遷大將軍從事中郎。鐘會作亂於蜀，而文帝將西征。時魏氏諸王公並在鄴，帝謂濤曰：「西偏吾自了之，後事深以委卿。」以本官行軍司馬，給親兵五百人，鎮鄴。",
-          "person_mention_id": "c-jinshu-043-shantao:line017:m0004"
+          "person_mention_id": "c-jinshu-043-shantao:line017:m0004",
+          "quote_passage_ref": "data/corpus/jinshu/043-shantao.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "晚與尚書和逌交，又與鐘會、裴秀並申款昵。以二人居勢爭權，濤平心處中，各得其所，而俱無恨焉。遷大將軍從事中郎。鐘會作亂於蜀，而文帝將西征。時魏氏諸王公並在鄴，帝謂濤曰：「西偏吾自了之，後事深以委卿。」以本官行軍司馬",
       "paragraph_ids": [
         "c-jinshu-043-shantao:line017"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-shantao",
       "source_id": "s-jinshu-043-shantao",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-shantao.json",
+      "quote_span": [
+        0,
+        106
+      ]
     }
   ],
   "table_occurrences": [],
@@ -103,28 +107,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-shantao",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-21",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第11行至第47行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-shan-children/reading.json",
-          "source-evidence/jin043-shantao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-shantao.json"
     }
   ],
   "relations": [],

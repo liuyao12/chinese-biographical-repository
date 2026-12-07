@@ -46,8 +46,8 @@
           "source_id": "s-nanqishu-042-wangxu-yan-ws1507997",
           "chapter_id": "c-nanqishu-042-wangxu-yan",
           "paragraph_id": "c-nanqishu-042-wangxu-yan:p001",
-          "quote": "晏弟詡，永明中爲少府卿。六年，敕位未登黃門郎，不得畜女妓。詡與射聲校尉陰玄智坐畜妓免官，禁錮十年。敕特原詡禁錮。後出爲輔國將軍、始興內史。廣州刺史劉纘爲奴所殺，詡率郡兵討之。延興元年，授詡持節廣州刺史。詡亦篤舊。晏誅，上又遣南中郎司馬蕭季敞襲詡殺之。",
-          "person_mention_id": "c-nanqishu-042-wangxu-yan:p001:m0073"
+          "person_mention_id": "c-nanqishu-042-wangxu-yan:p001:m0073",
+          "quote_passage_ref": "data/corpus/nanqishu/042-wangxu-yan.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "坐畜妓免官，禁錮十年。敕特原詡禁錮。後出爲輔國將軍、始興內史。廣州刺史劉纘爲奴所殺，詡率郡兵討之。延興元年，授詡持節廣州刺史。詡亦篤舊。晏誅，上又遣南中郎司馬蕭季敞襲詡殺之。",
       "paragraph_ids": [
         "c-nanqishu-042-wangxu-yan:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-nanqishu-042",
       "chapter_id": "c-nanqishu-042-wangxu-yan",
       "source_id": "s-nanqishu-042-wangxu-yan-ws1507997",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/042-wangxu-yan.json",
+      "quote_span": [
+        38,
+        125
+      ]
     },
     {
       "number": 57,
@@ -104,7 +108,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "永明元年冬，遣驍騎將軍劉纘、前軍將軍張謨使虜。明年冬，虜使李道固報聘，世祖於玄武湖水步軍講武，登龍舟引見之。自此歲使往來，疆埸無事。",
       "paragraph_ids": [
         "c-nanqishu-057-northern-wei-complete:p016",
         "c-nanqishu-057-northern-wei-complete:p019"
@@ -138,7 +141,12 @@
       "book_id": "b-nanqishu-057",
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
       "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json",
+      "quote_span": [
+        0,
+        66
+      ]
     }
   ],
   "table_occurrences": [],
@@ -148,54 +156,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-042",
       "source_id": "s-nanqishu-042-wangxu-yan-ws1507997",
-      "source": {
-        "title": "南齊書卷42·王詡（王晏弟）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "revision_id": 1507997,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂原第29行本傳全文。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xietiao/nanqishu042-ws1507997.wikitext",
-        "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王詡（王晏弟）"
-      }
+      "chapter_ref": "data/corpus/nanqishu/042-wangxu-yan.json"
     },
     {
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-057",
       "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
-      "source": {
-        "title": "南齊書卷五十七·北魏（原題魏虜）",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1999801",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1999801",
-        "revision_id": 1999801,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十七·北魏（原題魏虜）",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi057-roll/nanqishu057-ws1999801.wikitext",
-        "raw_file_sha256": "3296a1b29f8acdbc4725846c32054172095b4ce7199a7eb2f9dd27676d73ece7",
-        "collation_witnesses": [
-          "source-evidence/nanqi057-roll/northern-wei-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
     }
   ],
   "relations": [],
@@ -229,8 +197,8 @@
           "source_id": "s-nanqishu-042-wangxu-yan-ws1507997",
           "chapter_id": "c-nanqishu-042-wangxu-yan",
           "paragraph_id": "c-nanqishu-042-wangxu-yan:p001",
-          "quote": "晏弟詡，永明中爲少府卿。六年，敕位未登黃門郎，不得畜女妓。詡與射聲校尉陰玄智坐畜妓免官，禁錮十年。敕特原詡禁錮。後出爲輔國將軍、始興內史。廣州刺史劉纘爲奴所殺，詡率郡兵討之。延興元年，授詡持節廣州刺史。詡亦篤舊。晏誅，上又遣南中郎司馬蕭季敞襲詡殺之。",
-          "person_mention_id": "c-nanqishu-042-wangxu-yan:p001:m0073"
+          "person_mention_id": "c-nanqishu-042-wangxu-yan:p001:m0073",
+          "quote_passage_ref": "data/corpus/nanqishu/042-wangxu-yan.json"
         }
       ],
       "status": "source_attested",

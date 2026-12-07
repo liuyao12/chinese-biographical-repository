@@ -47,8 +47,8 @@
           "chapter_id": "c-liangshu-029-xiaolun-complete",
           "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
           "paragraph_id": "c-liangshu-029-xiaolun-complete:p001",
-          "quote": "邵陵攜王綸字世調，高祖第六子也。少聰穎，博學善屬文，尤工尺牘。天監十三年，封邵陵郡王，邑二千戶。出爲寧遠將軍、琅邪、彭城二郡太守，遷輕車將軍、會稽太守。十八年，徵爲信威將軍。普通元年，領石頭戍軍事，尋爲江州刺史。五年，以西中郎將權攝南兗州，坐事免官奪爵。七年，拜侍中。大通元年，復封爵，尋加信威將軍，置佐史。中大通元年，爲丹陽尹。四年，爲侍中、宣惠將軍、揚州刺史。以侵漁細民，少府丞何智通以事啓聞，綸知之，令客戴子高於都巷刺殺之。智通子訴于闕下，高祖令圍綸第，捕子高，綸匿之，竟不出。坐免爲庶人。頃之，復封爵。大同元年，爲侍中、雲麾將軍。七年，出爲使持節、都督郢定霍司四州諸軍事、平西將軍、郢州刺史，遷爲安前將軍、丹陽尹。中大同元年，出爲鎮東將軍、南徐州刺史。",
-          "person_mention_id": "c-liangshu-029-xiaolun-complete:p001:m0191"
+          "person_mention_id": "c-liangshu-029-xiaolun-complete:p001:m0191",
+          "quote_passage_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "通元年，爲丹陽尹。四年，爲侍中、宣惠將軍、揚州刺史。以侵漁細民，少府丞何智通以事啓聞，綸知之，令客戴子高於都巷刺殺之。智通子訴于闕下，高祖令圍綸第，捕子高，綸匿之，竟不出。坐免爲庶人。頃之，復封爵。大同元年，爲侍中、雲麾將軍。七年，出爲使持節、都督郢定霍司四州諸軍事、平西將軍",
       "paragraph_ids": [
         "c-liangshu-029-xiaolun-complete:p001"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-liangshu-029",
       "chapter_id": "c-liangshu-029-xiaolun-complete",
       "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/029-xiaolun-complete.json",
+      "quote_span": [
+        156,
+        294
+      ]
     },
     {
       "number": 53,
@@ -105,7 +109,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "智通子敞之割炙食之",
       "paragraph_ids": [
         "c-nanshi-053-xiaolun-he-family:p001"
       ],
@@ -129,7 +132,12 @@
       "book_id": "b-nanshi-053",
       "chapter_id": "c-nanshi-053-xiaolun-he-family",
       "source_id": "s-nanshi-053-xiaolun-he-family-ws1518868",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/053-xiaolun-he-family.json",
+      "quote_span": [
+        0,
+        9
+      ]
     }
   ],
   "table_occurrences": [],
@@ -139,46 +147,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-029",
       "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
-      "source": {
-        "title": "梁書卷二十九·邵陵攜王蕭綸",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "revision_id": 1538079,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十九·邵陵攜王蕭綸",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
-        "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
-      }
+      "chapter_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
     },
     {
       "chapter_id": "c-nanshi-053-xiaolun-he-family",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-053",
       "source_id": "s-nanshi-053-xiaolun-he-family-ws1518868",
-      "source": {
-        "title": "南史卷五十三·何智通父子",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1518868",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1518868",
-        "revision_id": 1518868,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南史卷五十三·何智通父子",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan053-ws1518868.wikitext",
-        "raw_file_sha256": "3bb33e0bba56ed8f45f7f70ff5db2ad0682fa9c21031d119dce734797840c7af"
-      }
+      "chapter_ref": "data/corpus/nanshi/053-xiaolun-he-family.json"
     }
   ],
   "relations": [
@@ -198,9 +174,9 @@
           "chapter_id": "c-nanshi-053-xiaolun-he-family",
           "source_id": "s-nanshi-053-xiaolun-he-family-ws1518868",
           "paragraph_id": "c-nanshi-053-xiaolun-he-family:p001",
-          "quote": "智通子敞之割炙食之",
           "subject_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0003",
-          "object_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/053-xiaolun-he-family.json"
         }
       ],
       "status": "source_attested",
@@ -252,9 +228,9 @@
           "chapter_id": "c-nanshi-053-xiaolun-he-family",
           "source_id": "s-nanshi-053-xiaolun-he-family-ws1518868",
           "paragraph_id": "c-nanshi-053-xiaolun-he-family:p001",
-          "quote": "智通子敞之割炙食之",
           "subject_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0003",
-          "object_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-053-xiaolun-he-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/053-xiaolun-he-family.json"
         }
       ],
       "status": "source_attested",
@@ -285,8 +261,8 @@
           "chapter_id": "c-liangshu-029-xiaolun-complete",
           "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
           "paragraph_id": "c-liangshu-029-xiaolun-complete:p001",
-          "quote": "邵陵攜王綸字世調，高祖第六子也。少聰穎，博學善屬文，尤工尺牘。天監十三年，封邵陵郡王，邑二千戶。出爲寧遠將軍、琅邪、彭城二郡太守，遷輕車將軍、會稽太守。十八年，徵爲信威將軍。普通元年，領石頭戍軍事，尋爲江州刺史。五年，以西中郎將權攝南兗州，坐事免官奪爵。七年，拜侍中。大通元年，復封爵，尋加信威將軍，置佐史。中大通元年，爲丹陽尹。四年，爲侍中、宣惠將軍、揚州刺史。以侵漁細民，少府丞何智通以事啓聞，綸知之，令客戴子高於都巷刺殺之。智通子訴于闕下，高祖令圍綸第，捕子高，綸匿之，竟不出。坐免爲庶人。頃之，復封爵。大同元年，爲侍中、雲麾將軍。七年，出爲使持節、都督郢定霍司四州諸軍事、平西將軍、郢州刺史，遷爲安前將軍、丹陽尹。中大同元年，出爲鎮東將軍、南徐州刺史。",
-          "person_mention_id": "c-liangshu-029-xiaolun-complete:p001:m0191"
+          "person_mention_id": "c-liangshu-029-xiaolun-complete:p001:m0191",
+          "quote_passage_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
         }
       ],
       "status": "source_attested",

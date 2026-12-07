@@ -48,8 +48,8 @@
           "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
           "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
           "paragraph_id": "c-chenshu-028-wangmeng-commanders-context:p001",
-          "quote": "鄱陽王伯山字靜之，世祖第三子也。",
-          "person_mention_id": "c-chenshu-028-wangmeng-commanders-context:p001:m0003"
+          "person_mention_id": "c-chenshu-028-wangmeng-commanders-context:p001:m0003",
+          "quote_passage_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json"
         }
       ],
       "status": "source_attested",
@@ -71,7 +71,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "亦方雅，高宗為揚州牧，乃以為治中從事史，深被知遇。歷給事黃門侍郎，長沙鄱陽二王長史，帶尋陽太守，少府卿。太建十年卒，時年五十。贈廷尉卿，諡曰平子。",
       "paragraph_ids": [
         "c-chenshu-023-lushan-complete:p006"
       ],
@@ -95,7 +94,12 @@
       "book_id": "b-chenshu-023",
       "chapter_id": "c-chenshu-023-lushan-complete",
       "source_id": "s-chenshu-023-lushan-complete-ws1514496",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/023-lushan-complete.json",
+      "quote_span": [
+        6,
+        79
+      ]
     },
     {
       "number": 28,
@@ -106,7 +110,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "鄱陽王伯山字靜之，世祖第三子也。",
       "paragraph_ids": [
         "c-chenshu-028-wangmeng-commanders-context:p001"
       ],
@@ -139,7 +142,12 @@
       "book_id": "b-chenshu-028",
       "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
       "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json",
+      "quote_span": [
+        0,
+        16
+      ]
     }
   ],
   "table_occurrences": [],
@@ -149,117 +157,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-023",
       "source_id": "s-chenshu-023-lushan-complete-ws1514496",
-      "source": {
-        "title": "陳書卷二十三·陸繕與子姪",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1514496",
-        "revision_id": 1514496,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十三·陸繕與子姪",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/chenshu/chenshu023-ws1514496.wikitext",
-        "raw_file_sha256": "c2a284e02e38025663289282e4f2050b5f225012ab2bec7615b33105d877a4e6"
-      }
+      "chapter_ref": "data/corpus/chenshu/023-lushan-complete.json"
     },
     {
       "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-028",
       "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
-      "source": {
-        "title": "陳書卷28·鄱陽、衡陽、永陽三王傳首",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581394",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581394",
-        "revision_id": 2581394,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "取傳題、傳首父祖或君臣同指原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi024-wangmeng/ws2581394.wikitext",
-        "raw_file_sha256": "e4a6c9d3897edce6fc1beec7f9361b161dde98145ff61c6b9b15026703f78dd6",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "按原碼點投影。移除單字字形與專名模板、連結界符及校記正文；改字的圓括、方括和原字仍存。"
-        },
-        "section_locator": "鄱陽、衡陽、永陽三王傳首"
-      }
+      "chapter_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json"
     },
     {
       "chapter_id": "c-nanshi-024-wangmeng",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-024",
       "source_id": "s-nanshi-024-wangmeng-ws1765279",
-      "source": {
-        "title": "南史卷24·王猛（字世雄，本名勇）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "revision_id": 1765279,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第171行傳題，173、175、177、179、181行王猛全文。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi024-ws1765279.wikitext",
-        "raw_file_sha256": "8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "按原碼點投影。移除單字字形與專名模板、連結界符及校記正文；改字的圓括、方括和原字仍存。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                174,
-                174
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1765279
-            },
-            {
-              "source_lines": [
-                176,
-                176
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1765279
-            },
-            {
-              "source_lines": [
-                178,
-                178
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1765279
-            },
-            {
-              "source_lines": [
-                180,
-                180
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1765279
-            }
-          ]
-        },
-        "section_locator": "王猛（字世雄，本名勇）"
-      }
+      "chapter_ref": "data/corpus/nanshi/024-wangmeng.json"
     }
   ],
   "relations": [
@@ -287,7 +199,6 @@
           "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
           "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
           "paragraph_id": "c-chenshu-028-wangmeng-commanders-context:p001",
-          "quote": "鄱陽王伯山字靜之，世祖第三子也。",
           "subject_person_mention_id": "c-chenshu-028-wangmeng-commanders-context:p001:m0003",
           "object_person_reference_id": "c-chenshu-028-wangmeng-commanders-context:p001:r0009",
           "relationship_anchor": {
@@ -295,7 +206,8 @@
             "surface": "世祖第三子",
             "start": 9,
             "end": 14
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json"
         }
       ],
       "status": "source_attested",
@@ -319,13 +231,13 @@
       "additional_names": [],
       "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
       "paragraph_id": "c-chenshu-028-wangmeng-commanders-context:p001",
-      "quote": "鄱陽王伯山字靜之，世祖第三子也。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "陳",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-028",
-      "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394"
+      "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
+      "quote_passage_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json"
     }
   ],
   "person_references": [
@@ -337,12 +249,12 @@
       "person_id": "5ye_fwj_neh_A",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-024-wangmeng:p001",
-      "quote": "猛字世雄，本名勇。五歳而父清遇害，陳文帝軍度浙江，訪之，將加夷滅。母韋氏攜之遁於會稽，遂免。及長勤學不倦，博涉經史，兼習孫、呉兵法。以父遇酷，終文帝之世不聽音樂，蔬食布衣，以喪禮自處。宣帝立，乃始求位。太建初，釋褐鄱陽王府中兵參軍，再遷永陽王府録事參軍。",
       "note": "陳28伯山傳與王曇首等同爵異人分開。",
       "chapter_id": "c-nanshi-024-wangmeng",
       "book_id": "b-nanshi-024",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-024-wangmeng-ws1765279"
+      "source_id": "s-nanshi-024-wangmeng-ws1765279",
+      "quote_passage_ref": "data/corpus/nanshi/024-wangmeng.json"
     }
   ],
   "person_ids": [
@@ -373,7 +285,6 @@
           "source_id": "s-chenshu-028-wangmeng-commanders-context-ws2581394",
           "chapter_id": "c-chenshu-028-wangmeng-commanders-context",
           "paragraph_id": "c-chenshu-028-wangmeng-commanders-context:p001",
-          "quote": "鄱陽王伯山字靜之，世祖第三子也。",
           "subject_person_mention_id": "c-chenshu-028-wangmeng-commanders-context:p001:m0003",
           "object_person_reference_id": "c-chenshu-028-wangmeng-commanders-context:p001:r0009",
           "relationship_anchor": {
@@ -381,7 +292,8 @@
             "surface": "世祖第三子",
             "start": 9,
             "end": 14
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/028-wangmeng-commanders-context.json"
         }
       ],
       "status": "source_attested",

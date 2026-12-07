@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "弟也。父攸字昌達，仕宋位太宰中郎，贈給事黃門侍郎。亮以名家子，宋末選尚公主，拜駙馬都尉。歷任秘書丞。齊竟陵王子良開西邸，延才俊，以為士林館，使工圖其像，亮亦預焉。",
       "paragraph_ids": [
         "c-nanshi-023-wangliang:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangliang",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json",
+      "quote_span": [
+        8,
+        89
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,107 +58,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-016",
       "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
-      "source": {
-        "title": "王亮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "revision_id": 1508503,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王亮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi022-wangyun/external/liang016-ws1508503.wikitext",
-        "raw_file_sha256": "40585b42092b90ee701fe144cb1093683a0916eaa4eb4e356eec7da7e7d773e6"
-      }
+      "chapter_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangliang",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangliang-ws2478204",
-      "source": {
-        "title": "南史卷23·王亮",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第36至48行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                37,
-                37
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                39,
-                39
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                41,
-                41
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                43,
-                43
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                45,
-                45
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                47,
-                47
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王誕題下王亮"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangliang.json"
     }
   ],
   "relations": [
@@ -174,9 +85,9 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p001",
-          "quote": "亮字奉叔，瑩從父弟也。父攸字昌達，仕宋位太宰中郎，贈給事黃門侍郎。亮以名家子，宋末選尚公主，拜駙馬都尉。歷任秘書丞。齊竟陵王子良開西邸，延才俊，以為士林館，使工圖其像，亮亦預焉。",
           "subject_person_mention_id": "c-nanshi-023-wangliang:p001:m0033",
-          "object_person_mention_id": "c-nanshi-023-wangliang:p001:m0043"
+          "object_person_mention_id": "c-nanshi-023-wangliang:p001:m0043",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",
@@ -201,12 +112,12 @@
       "surface": "公主",
       "person_id": "zvv_mxq_4os",
       "referent_role": "third_person",
-      "quote": "亮以名家子，宋末選尚公主，拜駙馬都尉、秘書郎，累遷桂陽王文學，南郡王友，秘書丞。齊竟陵王子良開西邸，延才俊以爲士林館，使工圖畫其像，亮亦預焉。遷中書侍郎、大司馬從事中郎，出爲衡陽太守。以南土卑濕，辭不之官，遷給事黃門侍郎。尋拜晉陵太守，在職清公有美政。時齊明帝作相，聞而嘉之，引爲領軍長史，甚見賞納。及卽位，累遷太子中庶子，尚書吏部郎，詮序著稱，遷侍中。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-liangshu-016-wangliang-family-clauses",
       "book_id": "b-liangshu-016",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503"
+      "source_id": "s-liangshu-016-wangliang-family-clauses-ws1508503",
+      "quote_passage_ref": "data/corpus/liangshu/016-wangliang-family-clauses.json"
     }
   ],
   "person_ids": [
@@ -229,9 +140,9 @@
           "source_id": "s-nanshi-023-wangliang-ws2478204",
           "chapter_id": "c-nanshi-023-wangliang",
           "paragraph_id": "c-nanshi-023-wangliang:p001",
-          "quote": "亮字奉叔，瑩從父弟也。父攸字昌達，仕宋位太宰中郎，贈給事黃門侍郎。亮以名家子，宋末選尚公主，拜駙馬都尉。歷任秘書丞。齊竟陵王子良開西邸，延才俊，以為士林館，使工圖其像，亮亦預焉。",
           "subject_person_mention_id": "c-nanshi-023-wangliang:p001:m0033",
-          "object_person_mention_id": "c-nanshi-023-wangliang:p001:m0043"
+          "object_person_mention_id": "c-nanshi-023-wangliang:p001:m0043",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangliang.json"
         }
       ],
       "status": "source_attested",

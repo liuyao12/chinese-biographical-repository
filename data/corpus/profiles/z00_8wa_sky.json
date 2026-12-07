@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曰始祖，墓曰高陵。」志林曰：「堅有五子：策、權、翊、匡，呉氏所生；少子朗，庶生也，一名仁。」",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-jian:p029"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-jian",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json",
+      "quote_span": [
+        8,
+        54
+      ]
     },
     {
       "number": 51,
@@ -65,7 +69,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "坚卒至此合三十一年，匡时若尚在，本传不得云卒时年二十餘也。此盖权别生弟朗，《江表传》误以为匡也。朗之名位见《三朝录》及虞喜《志林》也。",
       "paragraph_ids": [
         "c-sanguozhi-051-kuang:line044-pei01-02"
       ],
@@ -98,7 +101,12 @@
       "book_id": "b-sanguozhi-051",
       "chapter_id": "c-sanguozhi-051-kuang",
       "source_id": "s-sanguozhi-051-kuang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/051-kuang.json",
+      "quote_span": [
+        74,
+        141
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,53 +116,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫堅及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫堅及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json"
     },
     {
       "chapter_id": "c-sanguozhi-051-kuang",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-051",
       "source_id": "s-sanguozhi-051-kuang",
-      "source": {
-        "title": "三國志卷五十一·吳書六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12758417",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12758417",
-        "revision_id": 12758417,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第44至44行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi051-clan/sanguozhi051-ws12758417.wikitext",
-        "raw_file_sha256": "89cbd6286667072bd18f4eb581c1ac60364c53d716dc37d7dc69d7a56065b053",
-        "wikitext_sha256": "89cbd6286667072bd18f4eb581c1ac60364c53d716dc37d7dc69d7a56065b053",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi051-kuang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/051-kuang.json"
     }
   ],
   "relations": [
@@ -174,9 +143,9 @@
           "chapter_id": "c-sanguozhi-046-sun-jian",
           "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-jian:p029",
-          "quote": "呉録曰：「尊堅廟曰始祖，墓曰高陵。」志林曰：「堅有五子：策、權、翊、匡，呉氏所生；少子朗，庶生也，一名仁。」",
           "subject_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0043",
-          "object_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0006"
+          "object_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-jian.json"
         }
       ],
       "status": "source_attested",
@@ -212,9 +181,9 @@
           "chapter_id": "c-sanguozhi-046-sun-jian",
           "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
           "paragraph_id": "c-sanguozhi-046-sun-jian:p029",
-          "quote": "呉録曰：「尊堅廟曰始祖，墓曰高陵。」志林曰：「堅有五子：策、權、翊、匡，呉氏所生；少子朗，庶生也，一名仁。」",
           "subject_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0043",
-          "object_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0006"
+          "object_person_mention_id": "c-sanguozhi-046-sun-jian:p029:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/046-sun-jian.json"
         }
       ],
       "status": "source_attested",

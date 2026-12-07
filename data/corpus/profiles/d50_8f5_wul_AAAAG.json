@@ -20,7 +20,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "兄子瓌、弟恕，誅吳郡太守劉遐。太祖欲以恕爲晉陵郡，岱曰：「恕未閑從政，美錦不宜濫裁。」太祖曰：「恕爲人，我所悉。且又與瓌同勳，自應有賞。」岱曰：「若以家貧賜祿，此所不論；語功推事，臣門之恥。」",
       "paragraph_ids": [
         "c-nanqishu-032-zhangshu:p001"
       ],
@@ -71,7 +70,12 @@
       "book_id": "b-nanqishu-032",
       "chapter_id": "c-nanqishu-032-zhangshu",
       "source_id": "s-nanqishu-032-zhangshu-ws1513918",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/032-zhangshu.json",
+      "quote_span": [
+        0,
+        96
+      ]
     }
   ],
   "table_occurrences": [],
@@ -81,23 +85,7 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-032",
       "source_id": "s-nanqishu-032-zhangshu-ws1513918",
-      "source": {
-        "title": "張恕",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513918",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1513918",
-        "revision_id": 1513918,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張恕",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanqishu/nanqishu032-ws1513918.wikitext",
-        "raw_file_sha256": "cc9c36ced8f64c3c359c76836ae56968c8a13c4a3b3c19a416575737314b0061"
-      }
+      "chapter_ref": "data/corpus/nanqishu/032-zhangshu.json"
     }
   ],
   "relations": [
@@ -120,9 +108,9 @@
           "chapter_id": "c-nanqishu-032-zhangshu",
           "source_id": "s-nanqishu-032-zhangshu-ws1513918",
           "paragraph_id": "c-nanqishu-032-zhangshu:p001",
-          "quote": "兄子瓌、弟恕，誅吳郡太守劉遐。太祖欲以恕爲晉陵郡，岱曰：「恕未閑從政，美錦不宜濫裁。」太祖曰：「恕爲人，我所悉。且又與瓌同勳，自應有賞。」岱曰：「若以家貧賜祿，此所不論；語功推事，臣門之恥。」",
           "subject_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0005",
-          "object_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0025"
+          "object_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0025",
+          "quote_passage_ref": "data/corpus/nanqishu/032-zhangshu.json"
         }
       ],
       "status": "source_attested",
@@ -248,11 +236,11 @@
           "chapter_id": "c-nanqishu-032-zhangshu",
           "source_id": "s-nanqishu-032-zhangshu-ws1513918",
           "paragraph_id": "c-nanqishu-032-zhangshu:p001",
-          "quote": "兄子瓌、弟恕，誅吳郡太守劉遐。太祖欲以恕爲晉陵郡，岱曰：「恕未閑從政，美錦不宜濫裁。」太祖曰：「恕爲人，我所悉。且又與瓌同勳，自應有賞。」岱曰：「若以家貧賜祿，此所不論；語功推事，臣門之恥。」",
           "subject_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0005",
           "object_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0025",
           "source_term": "兄子瓌、弟恕",
-          "source_assertion_id": "a-qi032-shu-dai"
+          "source_assertion_id": "a-qi032-shu-dai",
+          "quote_passage_ref": "data/corpus/nanqishu/032-zhangshu.json"
         },
         {
           "work_id": "w-nanqishu",
@@ -260,11 +248,11 @@
           "source_id": "s-nanqishu-032-zhangdai-family-ws1513918",
           "chapter_id": "c-nanqishu-032-zhangdai-family",
           "paragraph_id": "c-nanqishu-032-zhangdai-family:p001",
-          "quote": "張岱字景山，吳郡吳人也。祖敞，晉度支尚書，父茂度，宋金紫光祿大夫。",
           "subject_person_mention_id": "c-nanqishu-032-zhangdai-family:p001:m0000",
           "object_person_mention_id": "c-nanqishu-032-zhangdai-family:p001:m0022",
           "source_term": "父茂度",
-          "source_assertion_id": "a-nan023-wanghui_sons-dai-father"
+          "source_assertion_id": "a-nan023-wanghui_sons-dai-father",
+          "quote_passage_ref": "data/corpus/nanqishu/032-zhangdai-family.json"
         }
       ],
       "status": "contextual_provisional",
@@ -293,9 +281,9 @@
           "chapter_id": "c-nanqishu-032-zhangshu",
           "source_id": "s-nanqishu-032-zhangshu-ws1513918",
           "paragraph_id": "c-nanqishu-032-zhangshu:p001",
-          "quote": "兄子瓌、弟恕，誅吳郡太守劉遐。太祖欲以恕爲晉陵郡，岱曰：「恕未閑從政，美錦不宜濫裁。」太祖曰：「恕爲人，我所悉。且又與瓌同勳，自應有賞。」岱曰：「若以家貧賜祿，此所不論；語功推事，臣門之恥。」",
           "subject_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0005",
-          "object_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0025"
+          "object_person_mention_id": "c-nanqishu-032-zhangshu:p001:m0025",
+          "quote_passage_ref": "data/corpus/nanqishu/032-zhangshu.json"
         }
       ],
       "status": "source_attested",

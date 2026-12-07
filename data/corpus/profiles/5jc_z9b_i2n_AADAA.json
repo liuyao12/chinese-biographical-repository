@@ -46,8 +46,8 @@
           "chapter_id": "c-liangshu-043-liujingli",
           "source_id": "s-liangshu-043-liujingli-ws2087360",
           "paragraph_id": "c-liangshu-043-liujingli:p001",
-          "quote": "柳敬禮，開府儀同三司慶遠之孫。父津，太子詹事。",
-          "person_mention_id": "c-liangshu-043-liujingli:p001:m0016"
+          "person_mention_id": "c-liangshu-043-liujingli:p001:m0016",
+          "quote_passage_ref": "data/corpus/liangshu/043-liujingli.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "慶遠子 津",
       "paragraph_ids": [
         "c-nanshi-038-liujingli-family:p003",
         "c-nanshi-038-liujingli-family:p004"
@@ -103,7 +102,12 @@
       "book_id": "b-nanshi-038",
       "chapter_id": "c-nanshi-038-liujingli-family",
       "source_id": "s-nanshi-038-liujingli-family-ws1569807",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/038-liujingli-family.json",
+      "quote_span": [
+        0,
+        5
+      ]
     },
     {
       "number": 43,
@@ -114,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "柳敬禮，開府儀同三司慶遠之孫。父津，太子詹事。",
       "paragraph_ids": [
         "c-liangshu-043-liujingli-grandparent:p001"
       ],
@@ -138,7 +141,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-liujingli-grandparent",
       "source_id": "s-liangshu-043-liujingli-grandparent-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-liujingli-grandparent.json",
+      "quote_span": [
+        0,
+        23
+      ]
     },
     {
       "number": 43,
@@ -149,7 +157,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "柳敬禮，開府儀同三司慶遠之孫。父津，太子詹事。",
       "paragraph_ids": [
         "c-liangshu-043-liujingli:p001"
       ],
@@ -173,7 +180,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-liujingli",
       "source_id": "s-liangshu-043-liujingli-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-liujingli.json",
+      "quote_span": [
+        0,
+        23
+      ]
     }
   ],
   "table_occurrences": [],
@@ -183,69 +195,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-liujingli-ws2087360",
-      "source": {
-        "title": "柳敬禮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "柳敬禮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-liujingli.json"
     },
     {
       "chapter_id": "c-liangshu-043-liujingli-grandparent",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-liujingli-grandparent-ws2087360",
-      "source": {
-        "title": "柳敬禮父祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "柳敬禮父祖",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-liujingli-grandparent.json"
     },
     {
       "chapter_id": "c-nanshi-038-liujingli-family",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-038",
       "source_id": "s-nanshi-038-liujingli-family-ws1569807",
-      "source": {
-        "title": "柳慶遠父叔珍及子孫",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1569807",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1569807",
-        "revision_id": 1569807,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "柳慶遠父叔珍及子孫",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan038-ws1569807.wikitext",
-        "raw_file_sha256": "a8a9ac6648fb0f6db271b0b494948ed908913b9b6bbd44af894c86486182f74a"
-      }
+      "chapter_ref": "data/corpus/nanshi/038-liujingli-family.json"
     }
   ],
   "relations": [
@@ -265,9 +229,9 @@
           "chapter_id": "c-liangshu-043-liujingli-grandparent",
           "source_id": "s-liangshu-043-liujingli-grandparent-ws2087360",
           "paragraph_id": "c-liangshu-043-liujingli-grandparent:p001",
-          "quote": "柳敬禮，開府儀同三司慶遠之孫。父津，太子詹事。",
           "subject_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0000",
-          "object_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0016"
+          "object_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0016",
+          "quote_passage_ref": "data/corpus/liangshu/043-liujingli-grandparent.json"
         }
       ],
       "status": "source_attested",
@@ -292,9 +256,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p003",
-          "quote": "慶遠子 津",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0004",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0000"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -319,9 +283,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p004",
-          "quote": "子仲禮，勇力兼人，少有膽氣，身長八尺，眉目疏朗。初，簡文帝爲雍州刺史，津爲長史。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0001",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0035"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0035",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -359,9 +323,9 @@
           "chapter_id": "c-liangshu-043-liujingli-grandparent",
           "source_id": "s-liangshu-043-liujingli-grandparent-ws2087360",
           "paragraph_id": "c-liangshu-043-liujingli-grandparent:p001",
-          "quote": "柳敬禮，開府儀同三司慶遠之孫。父津，太子詹事。",
           "subject_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0000",
-          "object_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0016"
+          "object_person_mention_id": "c-liangshu-043-liujingli-grandparent:p001:m0016",
+          "quote_passage_ref": "data/corpus/liangshu/043-liujingli-grandparent.json"
         }
       ],
       "status": "source_attested",
@@ -386,9 +350,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p003",
-          "quote": "慶遠子 津",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0004",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0000"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p003:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",
@@ -413,9 +377,9 @@
           "chapter_id": "c-nanshi-038-liujingli-family",
           "source_id": "s-nanshi-038-liujingli-family-ws1569807",
           "paragraph_id": "c-nanshi-038-liujingli-family:p004",
-          "quote": "子仲禮，勇力兼人，少有膽氣，身長八尺，眉目疏朗。初，簡文帝爲雍州刺史，津爲長史。",
           "subject_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0001",
-          "object_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0035"
+          "object_person_mention_id": "c-nanshi-038-liujingli-family:p004:m0035",
+          "quote_passage_ref": "data/corpus/nanshi/038-liujingli-family.json"
         }
       ],
       "status": "source_attested",

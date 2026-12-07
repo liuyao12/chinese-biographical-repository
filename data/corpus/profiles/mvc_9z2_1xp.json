@@ -46,8 +46,8 @@
           "chapter_id": "c-songshu-047-tanzhi",
           "source_id": "s-songshu-047-tanzhi-ws2190557",
           "paragraph_id": "c-songshu-047-tanzhi:p003",
-          "quote": "十年，亡命司馬國璠兄弟自北徐州界聚眾數百，潛得過淮，因天夜陰闇，率百許人緣廣陵城得入，叫喚直上聽事。祗驚起，出門將處分，賊射之，傷股，乃入。祗語左右：「賊乘闇得入，欲掩我不備。但打五鼓，懼曉，必走矣。」賊聞鼓鳴，謂為曉，於是奔散，追討殺百餘人。祗降號建武將軍。十一年，進號右將軍。十二年，高祖北伐，而亡命司馬□寇涂中，秦郡太守劉基求救，分軍掩討，即破斬之。",
-          "person_mention_id": "c-songshu-047-tanzhi:p003:m0163"
+          "person_mention_id": "c-songshu-047-tanzhi:p003:m0163",
+          "quote_passage_ref": "data/corpus/songshu/047-tanzhi.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "軍。十一年，進號右將軍。十二年，高祖北伐，而亡命司馬□寇涂中，秦郡太守劉基求救，分軍掩討，即破斬之。",
       "paragraph_ids": [
         "c-songshu-047-tanzhi:p003"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-tanzhi",
       "source_id": "s-songshu-047-tanzhi-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-tanzhi.json",
+      "quote_span": [
+        128,
+        178
+      ]
     }
   ],
   "table_occurrences": [],
@@ -103,23 +107,7 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-tanzhi-ws2190557",
-      "source": {
-        "title": "檀祗",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "檀祗",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-tanzhi.json"
     }
   ],
   "relations": [],

@@ -21,7 +21,6 @@
       "raw_count": 6,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　權以交阯縣遠，乃分合浦以北為廣州，呂岱為刺史；交阯以南為交州，戴良為刺史。又遣陳時代燮為交阯太守。岱留南海，良與時俱前行到合浦，而燮子徽自署交阯太守，發宗兵拒良。良留合浦。交阯桓鄰，燮舉吏也，叩頭諫徽使迎良，徽怒，笞殺鄰。鄰兄治子發又合宗兵擊徽，徽閉門城守，治等攻之",
       "paragraph_ids": [
         "c-sanguozhi-049-shixie-complete:p010"
       ],
@@ -90,7 +89,12 @@
       "book_id": "b-sanguozhi-049",
       "chapter_id": "c-sanguozhi-049-shixie-complete",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json",
+      "quote_span": [
+        0,
+        135
+      ]
     },
     {
       "number": 60,
@@ -101,7 +105,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "徽為安遠將軍，領九真太守，以校尉陳時代燮。岱表分海南三郡為交州，以將軍戴良為刺史，海東四郡為廣州，岱自為刺史。遣良與時南入，而徽不承命，舉兵戍海口以拒良等。岱於是上疏請討徽罪，督兵三千人晨夜浮海。或謂岱曰：\"徽藉累世之恩，為一州所附，未易輕也。\"岱曰：\"今徽雖懷逆計，未虞吾",
       "paragraph_ids": [
         "c-sanguozhi-060-lvdai:line051"
       ],
@@ -152,7 +155,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-lvdai",
       "source_id": "s-sanguozhi-060-lvdai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-lvdai.json",
+      "quote_span": [
+        14,
+        151
+      ]
     }
   ],
   "table_occurrences": [],
@@ -162,50 +170,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-049",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "source": {
-        "title": "三國志卷四十九·士燮及交州士氏",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "revision_id": 2075209,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十九·士燮及交州士氏",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi049-roll/ws2075209.wikitext",
-        "raw_file_sha256": "780f2eae67e7ce1a0636ce73c30c7cea2182b390af0fea6b3723a3dbaf607526"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-lvdai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-lvdai",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第45至65行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-lvdai/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-lvdai.json"
     }
   ],
   "relations": [],

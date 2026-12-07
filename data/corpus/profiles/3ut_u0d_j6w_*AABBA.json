@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "無子，弟仙客以子微生嗣封。太祖元嘉中，有罪奪爵，徙廣州。以微生弟彥祖子佛護襲爵。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-047-meng-family-passages:p005"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-meng-family-passages",
       "source_id": "s-songshu-047-meng-family-passages-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-meng-family-passages.json",
+      "quote_span": [
+        0,
+        47
+      ]
     },
     {
       "number": 47,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "以微生弟彥祖子佛護襲爵。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-047-mengfohu:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-mengfohu",
       "source_id": "s-songshu-047-mengfohu-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-mengfohu.json",
+      "quote_span": [
+        0,
+        19
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,46 +97,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-meng-family-passages-ws2190557",
-      "source": {
-        "title": "孟氏父祖、弟兄與子嗣原詞",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孟氏父祖、弟兄與子嗣原詞",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-meng-family-passages.json"
     },
     {
       "chapter_id": "c-songshu-047-mengfohu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-mengfohu-ws2190557",
-      "source": {
-        "title": "孟佛護",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孟佛護",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-mengfohu.json"
     }
   ],
   "relations": [
@@ -148,9 +124,9 @@
           "chapter_id": "c-songshu-047-meng-family-passages",
           "source_id": "s-songshu-047-meng-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-meng-family-passages:p005",
-          "quote": "無子，弟仙客以子微生嗣封。太祖元嘉中，有罪奪爵，徙廣州。以微生弟彥祖子佛護襲爵。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0035",
-          "object_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0032"
+          "object_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0032",
+          "quote_passage_ref": "data/corpus/songshu/047-meng-family-passages.json"
         }
       ],
       "status": "source_attested",
@@ -250,9 +226,9 @@
           "chapter_id": "c-songshu-047-meng-family-passages",
           "source_id": "s-songshu-047-meng-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-meng-family-passages:p005",
-          "quote": "無子，弟仙客以子微生嗣封。太祖元嘉中，有罪奪爵，徙廣州。以微生弟彥祖子佛護襲爵。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0035",
-          "object_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0032"
+          "object_person_mention_id": "c-songshu-047-meng-family-passages:p005:m0032",
+          "quote_passage_ref": "data/corpus/songshu/047-meng-family-passages.json"
         }
       ],
       "status": "source_attested",

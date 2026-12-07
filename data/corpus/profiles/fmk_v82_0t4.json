@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "月，丞相孫邵卒。六月，以太常顧雍爲丞相。皖口言木連理。冬十二月，鄱陽賊彭綺自稱將軍，攻沒諸縣，眾數萬人。是歳地連震。",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p058",
         "c-sanguozhi-047-sun-quan:p067"
@@ -55,7 +54,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        6,
+        64
+      ]
     },
     {
       "number": 60,
@@ -66,7 +70,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "為錢唐侯相，旬月之間，斬式首及其支黨，遷丹楊西部都尉。黃武中。鄱陽大帥彭綺作亂，攻沒屬城，乃以魴為鄱陽太守，與胡綜戮力攻討，遂生禽綺，送詣武昌，加昭義校尉。被命密求山中舊族名帥為北敵所聞知者，令譎挑魏大司馬揚州牧曹休。魴答，恐民帥小丑不足仗任，事或漏洩，不能致休，乞遣親人賫",
       "paragraph_ids": [
         "c-sanguozhi-060-zhoufang:line068",
         "c-sanguozhi-060-zhoufang:line080"
@@ -127,7 +130,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-zhoufang",
       "source_id": "s-sanguozhi-060-zhoufang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-zhoufang.json",
+      "quote_span": [
+        47,
+        184
+      ]
     }
   ],
   "table_occurrences": [],
@@ -137,54 +145,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-zhoufang",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-zhoufang",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第68至90行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-zhoufang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-zhoufang.json"
     }
   ],
   "relations": [],

@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-055-ganning",
           "source_id": "s-sanguozhi-055-ganning",
           "paragraph_id": "c-sanguozhi-055-ganning:line072-pei03-01",
-          "quote": "《吳書》曰：寧將僮客八百人就劉表。表儒人，不習軍事。時諸英豪各各起兵，寧觀表事勢，終必無成，恐一朝土崩，并受其禍，欲東入吳。黃祖在夏口，軍不得過，乃留依祖，三年不禮之。權討祖，祖軍敗奔走，追兵急，寧以善射，將兵在後，射殺校尉凌操。祖旣得免，軍罷還營，待寧如初。祖都督蘇飛數薦寧，祖不用，令人化誘其客，客稍亡。寧欲去，恐不獲免，獨憂悶不知所出。飛知其意，乃要寧，爲之置酒，謂曰：「吾薦子者數矣，主不能用。日月逾邁，人生幾何，宜自遠圖，庶遇知己。」寧良久乃曰：「雖有其志，未知所由。」飛曰：「吾欲白子爲邾長，於是去就，孰與臨阪轉丸乎？」寧曰：「幸甚。」飛白祖，聽寧之縣。招懷亡客并義從者，得數百人。",
-          "person_mention_id": "c-sanguozhi-055-ganning:line072-pei03-01:m0133"
+          "person_mention_id": "c-sanguozhi-055-ganning:line072-pei03-01:m0133",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-ganning.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 11,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "寧以善射，將兵在後，射殺校尉凌操。祖旣得免，軍罷還營，待寧如初。祖都督蘇飛數薦寧，祖不用，令人化誘其客，客稍亡。寧欲去，恐不獲免，獨憂悶不知所出。飛知其意，乃要寧，爲之置酒，謂曰：「吾薦子者數矣，主不能用。日月逾邁，人生幾何，宜自遠圖，庶遇知己。」寧良久乃曰：「雖有其志，未",
       "paragraph_ids": [
         "c-sanguozhi-055-ganning:line072-pei03-01",
         "c-sanguozhi-055-ganning:line074-pei01-01"
@@ -185,7 +184,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-ganning",
       "source_id": "s-sanguozhi-055-ganning",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-ganning.json",
+      "quote_span": [
+        98,
+        235
+      ]
     }
   ],
   "table_occurrences": [],
@@ -195,27 +199,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-ganning",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第72至86行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-ganning/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-ganning.json"
     }
   ],
   "relations": [],

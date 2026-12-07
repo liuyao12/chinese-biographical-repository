@@ -46,8 +46,8 @@
           "source_id": "s-nanshi-024-wangsu-ws1765279",
           "chapter_id": "c-nanshi-024-wangsu",
           "paragraph_id": "c-nanshi-024-wangsu:p001",
-          "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十四。",
-          "person_mention_id": "c-nanshi-024-wangsu:p001:m0018"
+          "person_mention_id": "c-nanshi-024-wangsu:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanshi/024-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "source_id": "s-songshu-093-wangsu-ws1962755",
           "chapter_id": "c-songshu-093-wangsu",
           "paragraph_id": "c-songshu-093-wangsu:p001",
-          "quote": "王素字休業，琅邪臨沂人也。髙祖翹之，晉光祿大夫。",
-          "person_mention_id": "c-songshu-093-wangsu:p001:m0015"
+          "person_mention_id": "c-songshu-093-wangsu:p001:m0015",
+          "quote_passage_ref": "data/corpus/songshu/093-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十",
       "paragraph_ids": [
         "c-nanshi-024-wangsu:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-nanshi-024",
       "chapter_id": "c-nanshi-024-wangsu",
       "source_id": "s-nanshi-024-wangsu-ws1765279",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/024-wangsu.json",
+      "quote_span": [
+        0,
+        120
+      ]
     },
     {
       "number": 93,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王素字休業，琅邪臨沂人也。髙祖翹之，晉光祿大夫。",
       "paragraph_ids": [
         "c-songshu-093-wangsu:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-songshu-093",
       "chapter_id": "c-songshu-093-wangsu",
       "source_id": "s-songshu-093-wangsu-ws1962755",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/093-wangsu.json",
+      "quote_span": [
+        0,
+        24
+      ]
     }
   ],
   "table_occurrences": [],
@@ -186,56 +194,14 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-024",
       "source_id": "s-nanshi-024-wangsu-ws1765279",
-      "source": {
-        "title": "南史卷24·王素",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1765279",
-        "revision_id": 1765279,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "王素分題下197行全文。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi024-ws1765279.wikitext",
-        "raw_file_sha256": "8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王素"
-      }
+      "chapter_ref": "data/corpus/nanshi/024-wangsu.json"
     },
     {
       "chapter_id": "c-songshu-093-wangsu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-093",
       "source_id": "s-songshu-093-wangsu-ws1962755",
-      "source": {
-        "title": "宋書卷93·王素",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1962755",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1962755",
-        "revision_id": 1962755,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "王素本人傳文185、187行；189行三人另敘。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wanghuan/ws1962755.wikitext",
-        "raw_file_sha256": "006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王素"
-      }
+      "chapter_ref": "data/corpus/songshu/093-wangsu.json"
     }
   ],
   "relations": [
@@ -257,7 +223,6 @@
           "source_id": "s-nanshi-024-wangsu-ws1765279",
           "chapter_id": "c-nanshi-024-wangsu",
           "paragraph_id": "c-nanshi-024-wangsu:p001",
-          "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十四。",
           "subject_person_mention_id": "c-nanshi-024-wangsu:p001:m0000",
           "object_person_mention_id": "c-nanshi-024-wangsu:p001:m0018",
           "relationship_anchor": {
@@ -265,7 +230,8 @@
             "surface": "高祖翹之",
             "start": 16,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -292,7 +258,6 @@
           "source_id": "s-songshu-093-wangsu-ws1962755",
           "chapter_id": "c-songshu-093-wangsu",
           "paragraph_id": "c-songshu-093-wangsu:p001",
-          "quote": "王素字休業，琅邪臨沂人也。髙祖翹之，晉光祿大夫。",
           "subject_person_mention_id": "c-songshu-093-wangsu:p001:m0000",
           "object_person_mention_id": "c-songshu-093-wangsu:p001:m0015",
           "relationship_anchor": {
@@ -300,7 +265,8 @@
             "surface": "髙祖翹之",
             "start": 13,
             "end": 17
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/093-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -338,7 +304,6 @@
           "source_id": "s-nanshi-024-wangsu-ws1765279",
           "chapter_id": "c-nanshi-024-wangsu",
           "paragraph_id": "c-nanshi-024-wangsu:p001",
-          "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十四。",
           "subject_person_mention_id": "c-nanshi-024-wangsu:p001:m0000",
           "object_person_mention_id": "c-nanshi-024-wangsu:p001:m0018",
           "relationship_anchor": {
@@ -346,7 +311,8 @@
             "surface": "高祖翹之",
             "start": 16,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/024-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -373,7 +339,6 @@
           "source_id": "s-songshu-093-wangsu-ws1962755",
           "chapter_id": "c-songshu-093-wangsu",
           "paragraph_id": "c-songshu-093-wangsu:p001",
-          "quote": "王素字休業，琅邪臨沂人也。髙祖翹之，晉光祿大夫。",
           "subject_person_mention_id": "c-songshu-093-wangsu:p001:m0000",
           "object_person_mention_id": "c-songshu-093-wangsu:p001:m0015",
           "relationship_anchor": {
@@ -381,7 +346,8 @@
             "surface": "髙祖翹之",
             "start": 13,
             "end": 17
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/093-wangsu.json"
         }
       ],
       "status": "source_attested",
@@ -430,10 +396,10 @@
             "source_id": "s-nanshi-024-wangsu-ws1765279",
             "chapter_id": "c-nanshi-024-wangsu",
             "paragraph_id": "c-nanshi-024-wangsu:p001",
-            "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十四。",
             "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
             "assertion_id": "a-nanshi024-wangsu-ancestor-3",
-            "scope": "同一傳主明列相鄰世次"
+            "scope": "同一傳主明列相鄰世次",
+            "quote_passage_ref": "data/corpus/nanshi/024-wangsu.json"
           },
           {
             "work_id": "w-nanshi",
@@ -441,10 +407,10 @@
             "source_id": "s-nanshi-024-wangsu-ws1765279",
             "chapter_id": "c-nanshi-024-wangsu",
             "paragraph_id": "c-nanshi-024-wangsu:p001",
-            "quote": "素字休業，彬五世孫而逡之族子也。高祖翹之，晉光祿大夫。曾祖望之、祖泰之，並不仕。父元弘，位平固令。素少有志行，家貧母老，隱居不仕。宋孝建、大明、泰始中，屢征不就，聲譽甚高。山中有蚿聲清長，聽之使人不厭，而其形甚醜，素乃爲蚿賦以自況。卒年五十四。",
             "url": "https://zh.wikisource.org/w/index.php?oldid=1765279",
             "assertion_id": "a-nanshi024-wangsu-ancestor-4",
-            "scope": "同一傳主明列相鄰世次"
+            "scope": "同一傳主明列相鄰世次",
+            "quote_passage_ref": "data/corpus/nanshi/024-wangsu.json"
           }
         ],
         "interpretation_basis": "nanshi024_wangsu_four_ancestors"

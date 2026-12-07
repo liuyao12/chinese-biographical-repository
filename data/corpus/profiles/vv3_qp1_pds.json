@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "新安湣公主道福，簡文第三女，徐淑媛所生。適桓濟，重適王獻之。",
       "paragraph_ids": [
         "c-taipingyulan-152-wang080-xianzhi:zhongxing"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-taipingyulan-152",
       "chapter_id": "c-taipingyulan-152-wang080-xianzhi",
       "source_id": "s-taipingyulan-152-wang080-xianzhi",
-      "work_title": "太平御覽"
+      "work_title": "太平御覽",
+      "chapter_ref": "data/corpus/taipingyulan/152-wang080-xianzhi.json",
+      "quote_span": [
+        0,
+        30
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,24 +58,7 @@
       "work_id": "w-taipingyulan",
       "book_id": "b-taipingyulan-152",
       "source_id": "s-taipingyulan-152-wang080-xianzhi",
-      "source": {
-        "title": "太平御覽卷一百五十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2587414",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2587414",
-        "revision_id": 2587414,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin080-wang-xianzhi/external/yu152-ws2587414.wikitext",
-        "raw_file_sha256": "22d6bd6b8649f3889cf81443340ab9a2b61d100b0afd4fb69ad7ec0bf6be313d",
-        "wikitext_sha256": "22d6bd6b8649f3889cf81443340ab9a2b61d100b0afd4fb69ad7ec0bf6be313d"
-      }
+      "chapter_ref": "data/corpus/taipingyulan/152-wang080-xianzhi.json"
     }
   ],
   "relations": [
@@ -90,9 +77,9 @@
           "chapter_id": "c-taipingyulan-152-wang080-xianzhi",
           "source_id": "s-taipingyulan-152-wang080-xianzhi",
           "paragraph_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing",
-          "quote": "新安湣公主道福，簡文第三女，徐淑媛所生。適桓濟，重適王獻之。",
           "subject_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0000",
-          "object_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0014"
+          "object_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0014",
+          "quote_passage_ref": "data/corpus/taipingyulan/152-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "據御覽引晋中興書。",
@@ -127,9 +114,9 @@
           "chapter_id": "c-taipingyulan-152-wang080-xianzhi",
           "source_id": "s-taipingyulan-152-wang080-xianzhi",
           "paragraph_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing",
-          "quote": "新安湣公主道福，簡文第三女，徐淑媛所生。適桓濟，重適王獻之。",
           "subject_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0000",
-          "object_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0014"
+          "object_person_mention_id": "c-taipingyulan-152-wang080-xianzhi:zhongxing:m0014",
+          "quote_passage_ref": "data/corpus/taipingyulan/152-wang080-xianzhi.json"
         }
       ],
       "interpretation_note": "據御覽引晋中興書。",

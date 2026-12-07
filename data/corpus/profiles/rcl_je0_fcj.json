@@ -21,7 +21,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "普通初，魏始連和，使劉善明來聘，敕使中書舍人朱异接之，預宴者皆歸化北人。善明負其才氣，酒酣謂异曰：「南國辯學如中書者幾人？」异對曰：「异所以得接賓宴者，乃分職是司。二國通和，所敦親好；若以才辯相尚，則不容見使。」善明乃曰：「王",
       "paragraph_ids": [
         "c-liangshu-021-wangfen:p009"
       ],
@@ -81,7 +80,12 @@
       "book_id": "b-liangshu-021",
       "chapter_id": "c-liangshu-021-wangfen",
       "source_id": "s-liangshu-021-wangfen-ws1544250",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/021-wangfen.json",
+      "quote_span": [
+        0,
+        113
+      ]
     },
     {
       "number": 23,
@@ -92,7 +96,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "普通初，魏始連和，使劉善明來聘，敕中書舍人朱異接之。善明彭城舊族，氣調甚高，負其才氣，酒酣謂異曰：「南國辯學如中書者幾人？」異曰：「異所以得接賓宴，乃分職是司，若以才辯相尚，則不容見使。」善明乃曰：「王錫、張纘，北間所聞，云何",
       "paragraph_ids": [
         "c-nanshi-023-wangxi-qian:p002"
       ],
@@ -152,7 +155,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangxi-qian",
       "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangxi-qian.json",
+      "quote_span": [
+        0,
+        113
+      ]
     }
   ],
   "table_occurrences": [],
@@ -162,81 +170,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-021",
       "source_id": "s-liangshu-021-wangfen-ws1544250",
-      "source": {
-        "title": "梁書卷21·王份傳及王琳、王錫附傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=梁書/卷21&oldid=1544250",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=梁書/卷21&oldid=1544250",
-        "revision_id": 1544250,
-        "accessed_on": "2026-11-19",
-        "edition": "固定數位轉錄。傳內異文與武英殿本對讀見獨立校記。",
-        "extent": "已逐項通讀王份、王琳、王錫、王僉；以固定本原行及原有段號登錄。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王份傳及王琳、王錫附傳",
-        "raw_path": "source-evidence/nanshi022-wangci/external/liang021-ws1544250.wikitext",
-        "raw_file_sha256": "d547d5b8e194f36e62b748cdfb6f18366378bb372ffb8d5b82e721ca2ccb3fab"
-      }
+      "chapter_ref": "data/corpus/liangshu/021-wangfen.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangxi-qian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
-      "source": {
-        "title": "南史卷23·王錫（字公嘏）、王僉",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第153至159行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                154,
-                154
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                156,
-                156
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                158,
-                158
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王銓傳後，銓弟錫與錫弟僉，末接僉弟通"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangxi-qian.json"
     }
   ],
   "relations": [],
@@ -254,12 +195,12 @@
       "person_id": "rcl_je0_fcj",
       "referent_role": "third_person",
       "paragraph_id": "c-liangshu-021-wangfen:p009",
-      "quote": "普通初，魏始連和，使劉善明來聘，敕使中書舍人朱异接之，預宴者皆歸化北人。善明負其才氣，酒酣謂异曰：「南國辯學如中書者幾人？」异對曰：「异所以得接賓宴者，乃分職是司。二國通和，所敦親好；若以才辯相尚，則不容見使。」善明乃曰：「王錫、張纘，北間所聞，云何可見？」异具啓，敕卽使於南苑設宴，錫與張纘、朱异四人而已。善明造席，遍論經史，兼以嘲謔，錫、纘隨方酬對，無所稽疑，未嘗訪彼一事，善明甚相歎挹。佗日謂异曰：「一日見二賢，實副所期，不有君子，安能爲國！」",
       "note": "使者負己才氣。",
       "chapter_id": "c-liangshu-021-wangfen",
       "book_id": "b-liangshu-021",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-021-wangfen-ws1544250"
+      "source_id": "s-liangshu-021-wangfen-ws1544250",
+      "quote_passage_ref": "data/corpus/liangshu/021-wangfen.json"
     },
     {
       "id": "c-liangshu-021-wangfen:p009:r0185",
@@ -269,12 +210,12 @@
       "person_id": "rcl_je0_fcj",
       "referent_role": "third_person",
       "paragraph_id": "c-liangshu-021-wangfen:p009",
-      "quote": "普通初，魏始連和，使劉善明來聘，敕使中書舍人朱异接之，預宴者皆歸化北人。善明負其才氣，酒酣謂异曰：「南國辯學如中書者幾人？」异對曰：「异所以得接賓宴者，乃分職是司。二國通和，所敦親好；若以才辯相尚，則不容見使。」善明乃曰：「王錫、張纘，北間所聞，云何可見？」异具啓，敕卽使於南苑設宴，錫與張纘、朱异四人而已。善明造席，遍論經史，兼以嘲謔，錫、纘隨方酬對，無所稽疑，未嘗訪彼一事，善明甚相歎挹。佗日謂异曰：「一日見二賢，實副所期，不有君子，安能爲國！」",
       "note": "酬對者未反問來使。",
       "chapter_id": "c-liangshu-021-wangfen",
       "book_id": "b-liangshu-021",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-021-wangfen-ws1544250"
+      "source_id": "s-liangshu-021-wangfen-ws1544250",
+      "quote_passage_ref": "data/corpus/liangshu/021-wangfen.json"
     },
     {
       "id": "c-nanshi-023-wangxi-qian:p002:r0024",
@@ -284,12 +225,12 @@
       "person_id": "rcl_je0_fcj",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-023-wangxi-qian:p002",
-      "quote": "普通初，魏始連和，使劉善明來聘，敕中書舍人朱異接之。善明彭城舊族，氣調甚高，負其才氣，酒酣謂異曰：「南國辯學如中書者幾人？」異曰：「異所以得接賓宴，乃分職是司，若以才辯相尚，則不容見使。」善明乃曰：「王錫、張纘，北間所聞，云何可見？」異具啟聞，敕即使南苑設宴，錫與張纘、朱異四人而已。善明造席，遍論經史，兼以嘲謔。錫、纘隨方酬對，無所稽疑，善明甚相歎挹。他日謂異曰：「一日見二賢，實副所期，不有君子，安能為國。」引宴之日，敕使左右徐僧權於坐後，言則書之。",
       "note": "按本篇稱謂與宋梁諸書。",
       "chapter_id": "c-nanshi-023-wangxi-qian",
       "book_id": "b-nanshi-023",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-023-wangxi-qian-ws2478204"
+      "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangxi-qian.json"
     }
   ],
   "person_ids": [

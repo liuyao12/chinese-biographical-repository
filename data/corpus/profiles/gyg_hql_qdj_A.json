@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "尋而慕容垂圍慕容永於潞川，永窮蹙，遣其子弘求救於恢，並獻玉璽一紐，恢獻璽於台，又陳「垂若並永，其勢難測。今于國計，謂宜救永。永垂並存，自為仇讎，連雞不棲，無能為患。然後乘機雙斃，則河北可平」。孝武帝以為然，詔王恭、庾楷救之，未及發而永沒。楊佺",
       "paragraph_ids": [
         "c-jinshu-067-xitan:line117"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-067",
       "chapter_id": "c-jinshu-067-xitan",
       "source_id": "s-jinshu-067-xitan",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/067-xitan.json",
+      "quote_span": [
+        0,
+        121
+      ]
     },
     {
       "number": 108,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "西燕主永困急，遣其子常山公弘等求救於雍州刺史郗恢，並獻玉璽一紐。",
       "paragraph_ids": [
         "c-zizhitongjian-108-jin067-xitan-xihui:seal"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-zizhitongjian-108",
       "chapter_id": "c-zizhitongjian-108-jin067-xitan-xihui",
       "source_id": "s-zizhitongjian-108-jin067-xitan-xihui",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/108-jin067-xitan-xihui.json",
+      "quote_span": [
+        0,
+        32
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,51 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-067",
       "source_id": "s-jinshu-067-xitan",
-      "source": {
-        "title": "晉書卷六十七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2592755",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2592755",
-        "revision_id": 2592755,
-        "accessed_on": "2026-11-21",
-        "extent": "固定數位原題「愔弟曇」題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫固定修訂2592755",
-        "raw_path": "sources/jinshu/wikisource-2592755-raw.wikitext",
-        "wikitext_sha256": "bfbb80734b71669aaed368f54f088c89285f1acdbe70ca678745ea9684029495",
-        "raw_file_sha256": "bfbb80734b71669aaed368f54f088c89285f1acdbe70ca678745ea9684029495",
-        "collation_witnesses": [
-          "source-evidence/jin067-xitan-xihui/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/067-xitan.json"
     },
     {
       "chapter_id": "c-zizhitongjian-108-jin067-xitan-xihui",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-108",
       "source_id": "s-zizhitongjian-108-jin067-xitan-xihui",
-      "source": {
-        "title": "資治通鑑卷一〇八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1497680",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1497680",
-        "revision_id": 1497680,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin067-xitan-xihui/external/t108-ws1497680.wikitext",
-        "wikitext_sha256": "6432e6f41c68a1d1e9e5bc51fbbd60f17f6fec0294b173c6cbb2f34c3e3a87c6",
-        "raw_file_sha256": "6432e6f41c68a1d1e9e5bc51fbbd60f17f6fec0294b173c6cbb2f34c3e3a87c6"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/108-jin067-xitan-xihui.json"
     }
   ],
   "relations": [
@@ -152,9 +123,9 @@
           "chapter_id": "c-jinshu-067-xitan",
           "source_id": "s-jinshu-067-xitan",
           "paragraph_id": "c-jinshu-067-xitan:line117",
-          "quote": "尋而慕容垂圍慕容永於潞川，永窮蹙，遣其子弘求救於恢，並獻玉璽一紐，恢獻璽於台，又陳「垂若並永，其勢難測。今于國計，謂宜救永。永垂並存，自為仇讎，連雞不棲，無能為患。然後乘機雙斃，則河北可平」。孝武帝以為然，詔王恭、庾楷救之，未及發而永沒。楊佺期以疾去職。",
           "subject_person_mention_id": "c-jinshu-067-xitan:line117:m0020",
-          "object_person_mention_id": "c-jinshu-067-xitan:line117:m0013"
+          "object_person_mention_id": "c-jinshu-067-xitan:line117:m0013",
+          "quote_passage_ref": "data/corpus/jinshu/067-xitan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -178,9 +149,9 @@
           "chapter_id": "c-zizhitongjian-108-jin067-xitan-xihui",
           "source_id": "s-zizhitongjian-108-jin067-xitan-xihui",
           "paragraph_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal",
-          "quote": "西燕主永困急，遣其子常山公弘等求救於雍州刺史郗恢，並獻玉璽一紐。",
           "subject_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0013",
-          "object_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0003"
+          "object_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0003",
+          "quote_passage_ref": "data/corpus/zizhitongjian/108-jin067-xitan-xihui.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -215,9 +186,9 @@
           "chapter_id": "c-jinshu-067-xitan",
           "source_id": "s-jinshu-067-xitan",
           "paragraph_id": "c-jinshu-067-xitan:line117",
-          "quote": "尋而慕容垂圍慕容永於潞川，永窮蹙，遣其子弘求救於恢，並獻玉璽一紐，恢獻璽於台，又陳「垂若並永，其勢難測。今于國計，謂宜救永。永垂並存，自為仇讎，連雞不棲，無能為患。然後乘機雙斃，則河北可平」。孝武帝以為然，詔王恭、庾楷救之，未及發而永沒。楊佺期以疾去職。",
           "subject_person_mention_id": "c-jinshu-067-xitan:line117:m0020",
-          "object_person_mention_id": "c-jinshu-067-xitan:line117:m0013"
+          "object_person_mention_id": "c-jinshu-067-xitan:line117:m0013",
+          "quote_passage_ref": "data/corpus/jinshu/067-xitan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -241,9 +212,9 @@
           "chapter_id": "c-zizhitongjian-108-jin067-xitan-xihui",
           "source_id": "s-zizhitongjian-108-jin067-xitan-xihui",
           "paragraph_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal",
-          "quote": "西燕主永困急，遣其子常山公弘等求救於雍州刺史郗恢，並獻玉璽一紐。",
           "subject_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0013",
-          "object_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0003"
+          "object_person_mention_id": "c-zizhitongjian-108-jin067-xitan-xihui:seal:m0003",
+          "quote_passage_ref": "data/corpus/zizhitongjian/108-jin067-xitan-xihui.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

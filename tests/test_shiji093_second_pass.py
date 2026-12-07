@@ -1,8 +1,8 @@
+from scripts.corpus_overlay import edited_inputs
 # coding: utf-8
 import json
 import unittest
 from pathlib import Path
-from corpus_validation_fixture import copy_validation_inputs
 ROOT = Path(__file__).resolve().parents[1]
 
 class HanLuIdentityTests(unittest.TestCase):
@@ -206,11 +206,9 @@ class HanLuIdentityTests(unittest.TestCase):
         self.assertTrue(r['source_spelling_is_not_alias'])
 
     def test_preferred_reading_rejects_unreported_surface(self):
-        import tempfile
         from scripts.validate_corpus import validate
-        with tempfile.TemporaryDirectory() as folder:
-            target = Path(folder) / 'repo'
-            copy_validation_inputs(ROOT, target)
+        with edited_inputs(ROOT):
+            target = ROOT
             self.assertEqual(validate(target), [])
             p = target / 'corpus/shiji/093-identities.json'
             x = json.loads(p.read_text())
@@ -220,11 +218,9 @@ class HanLuIdentityTests(unittest.TestCase):
             self.assertTrue(any('首選校讀' in e for e in validate(target)))
 
     def test_preferred_reading_rejects_another_paragraph_anchor(self):
-        import tempfile
         from scripts.validate_corpus import validate
-        with tempfile.TemporaryDirectory() as folder:
-            target = Path(folder) / 'repo'
-            copy_validation_inputs(ROOT, target)
+        with edited_inputs(ROOT):
+            target = ROOT
             self.assertEqual(validate(target), [])
             p = target / 'corpus/shiji/093-identities.json'
             x = json.loads(p.read_text())

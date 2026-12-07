@@ -46,8 +46,8 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
-          "person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
       "paragraph_ids": [
         "c-chenshu-025-peiji-ancestry:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-chenshu-025",
       "chapter_id": "c-chenshu-025-peiji-ancestry",
       "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/025-peiji-ancestry.json",
+      "quote_span": [
+        0,
+        39
+      ]
     },
     {
       "number": 28,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之高字如山，邃兄中散大夫髦之子也。起家州從事、新都令、奉朝請，遷參軍。頗讀書，少負意氣，常隨叔父邃征討，所在立功，甚爲邃所器重，戎政咸以委焉。",
       "paragraph_ids": [
         "c-liangshu-028-peizhigao-complete:p001"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-liangshu-028",
       "chapter_id": "c-liangshu-028-peizhigao-complete",
       "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/028-peizhigao-complete.json",
+      "quote_span": [
+        0,
+        71
+      ]
     },
     {
       "number": 28,
@@ -139,7 +147,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之高字如山，邃兄中散大夫髦之子也。",
       "paragraph_ids": [
         "c-liangshu-028-wei-pei-first:p003"
       ],
@@ -163,7 +170,12 @@
       "book_id": "b-liangshu-028",
       "chapter_id": "c-liangshu-028-wei-pei-first",
       "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/028-wei-pei-first.json",
+      "quote_span": [
+        0,
+        17
+      ]
     }
   ],
   "table_occurrences": [],
@@ -173,69 +185,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-025",
       "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
-      "source": {
-        "title": "陳書卷二十五·裴忌祖髦父之平",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2063242",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2063242",
-        "revision_id": 2063242,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十五·裴忌祖髦父之平",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang028-complete/external/chen025-ws2063242.wikitext",
-        "raw_file_sha256": "32ecc550c68a86226aa9bd25a0194830ecfbe309e5b0b82453122ac5b595bd4a"
-      }
+      "chapter_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
     },
     {
       "chapter_id": "c-liangshu-028-peizhigao-complete",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-028",
       "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
-      "source": {
-        "title": "梁書卷二十八·裴之高與子畿",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511902",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511902",
-        "revision_id": 1511902,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十八·裴之高與子畿",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang043-complete/external/liang028-ws1511902.wikitext",
-        "raw_file_sha256": "7dddc5f314909ad5670a3b530f0c1c1c8ecc4f7748c4166a8cb5558a6b8cd080"
-      }
+      "chapter_ref": "data/corpus/liangshu/028-peizhigao-complete.json"
     },
     {
       "chapter_id": "c-liangshu-028-wei-pei-first",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-028",
       "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
-      "source": {
-        "title": "韋放與裴之高父祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511902",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511902",
-        "revision_id": 1511902,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "韋放與裴之高父祖",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/liang028-ws1511902.wikitext",
-        "raw_file_sha256": "7dddc5f314909ad5670a3b530f0c1c1c8ecc4f7748c4166a8cb5558a6b8cd080"
-      }
+      "chapter_ref": "data/corpus/liangshu/028-wei-pei-first.json"
     }
   ],
   "relations": [
@@ -255,9 +219,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -283,9 +247,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -310,9 +274,9 @@
           "chapter_id": "c-liangshu-028-peizhigao-complete",
           "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
           "paragraph_id": "c-liangshu-028-peizhigao-complete:p001",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。起家州從事、新都令、奉朝請，遷參軍。頗讀書，少負意氣，常隨叔父邃征討，所在立功，甚爲邃所器重，戎政咸以委焉。",
           "subject_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0000",
-          "object_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0012"
+          "object_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0012",
+          "quote_passage_ref": "data/corpus/liangshu/028-peizhigao-complete.json"
         }
       ],
       "status": "source_attested",
@@ -336,9 +300,9 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p003",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012",
-          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0006"
+          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0006",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         }
       ],
       "status": "source_attested",
@@ -363,9 +327,9 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p003",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0000",
-          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012"
+          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         }
       ],
       "status": "source_attested",
@@ -393,12 +357,12 @@
       "surface": "父",
       "person_id": "4kt_0ar_aqo_AA",
       "referent_role": "third_person",
-      "quote": "壽陽之役，邃卒於軍所，之高隸夏侯夔，平壽陽，仍除平北豫章長史、梁郡太守，封都城縣男，邑二百五十戶。時魏汝陰來附，敕之高應接，仍除假節、飆勇將軍、潁州刺史。士民夜反，逾城而入，之高率家僮與麾下奮擊，賊乃散走。父憂還京。起爲光遠將軍，合討陰陵盜賊，平之，以爲譙州刺史。又還爲左軍將軍，出爲南譙太守、監北徐州，遷員外散騎常侍。尋除雄信將軍、西豫州刺史，餘如故。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-liangshu-028-peizhigao-complete",
       "book_id": "b-liangshu-028",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-028-peizhigao-complete-ws1511902"
+      "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
+      "quote_passage_ref": "data/corpus/liangshu/028-peizhigao-complete.json"
     }
   ],
   "person_ids": [
@@ -424,11 +388,11 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p003",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012",
           "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0006",
           "source_term": "邃兄中散大夫髦",
-          "source_assertion_id": "a-liang043-mao-sui"
+          "source_assertion_id": "a-liang043-mao-sui",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         },
         {
           "work_id": "w-liangshu",
@@ -436,11 +400,11 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p002",
-          "quote": "裴邃字淵明，河東聞喜人，魏襄州刺史綽之後也。祖壽孫，寓居壽陽，爲宋武帝前軍長史。父仲穆，驍騎將軍。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p002:m0000",
           "object_person_mention_id": "c-liangshu-028-wei-pei-first:p002:m0041",
           "source_term": "父仲穆",
-          "source_assertion_id": "a-liang043-sui-zhongmu"
+          "source_assertion_id": "a-liang043-sui-zhongmu",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         }
       ],
       "status": "contextual_provisional",
@@ -466,9 +430,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0000",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -494,9 +458,9 @@
           "chapter_id": "c-chenshu-025-peiji-ancestry",
           "source_id": "s-chenshu-025-peiji-ancestry-ws2063242",
           "paragraph_id": "c-chenshu-025-peiji-ancestry:p001",
-          "quote": "裴忌字無畏，河東聞喜人也。祖髦，梁中散大夫。父之平，倜儻有志略，召補文德主帥。",
           "subject_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0023",
-          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014"
+          "object_person_mention_id": "c-chenshu-025-peiji-ancestry:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/025-peiji-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -521,9 +485,9 @@
           "chapter_id": "c-liangshu-028-peizhigao-complete",
           "source_id": "s-liangshu-028-peizhigao-complete-ws1511902",
           "paragraph_id": "c-liangshu-028-peizhigao-complete:p001",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。起家州從事、新都令、奉朝請，遷參軍。頗讀書，少負意氣，常隨叔父邃征討，所在立功，甚爲邃所器重，戎政咸以委焉。",
           "subject_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0000",
-          "object_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0012"
+          "object_person_mention_id": "c-liangshu-028-peizhigao-complete:p001:m0012",
+          "quote_passage_ref": "data/corpus/liangshu/028-peizhigao-complete.json"
         }
       ],
       "status": "source_attested",
@@ -547,9 +511,9 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p003",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012",
-          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0006"
+          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0006",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         }
       ],
       "status": "source_attested",
@@ -574,9 +538,9 @@
           "chapter_id": "c-liangshu-028-wei-pei-first",
           "source_id": "s-liangshu-028-wei-pei-first-ws1511902",
           "paragraph_id": "c-liangshu-028-wei-pei-first:p003",
-          "quote": "之高字如山，邃兄中散大夫髦之子也。",
           "subject_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0000",
-          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012"
+          "object_person_mention_id": "c-liangshu-028-wei-pei-first:p003:m0012",
+          "quote_passage_ref": "data/corpus/liangshu/028-wei-pei-first.json"
         }
       ],
       "status": "source_attested",

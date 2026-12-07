@@ -46,8 +46,8 @@
           "chapter_id": "c-jinshu-052-huatan-wu064-ancestry",
           "source_id": "s-jinshu-052-huatan-wu064-ancestry-ws2604575",
           "paragraph_id": "c-jinshu-052-huatan-wu064-ancestry:p001",
-          "quote": "華譚，字令思，廣陵人也。祖融，吳左將軍、錄尚書事。父諝，吳黃門郎。",
-          "person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026"
+          "person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026",
+          "quote_passage_ref": "data/corpus/jinshu/052-huatan-wu064-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-sanguozhi-064-suncong-complete",
           "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-suncong-complete:p002",
-          "quote": "文士傳曰：華融字德蕤，廣陵江都人。祖父避亂，居山陰蕊山下。時皇象亦寓居山陰，吳郡張溫來就像學，欲得所舍。或告溫曰：「蕊山下有華德蕤者，雖年少，美有令志，可舍也。」溫遂止融家，朝夕談講。俄而溫為選部尚書，乃擢融為太子庶子，遂知名顯達。融子諝，黃門郎，與融並見害。次子譚，以才辯稱，晉秘書監。",
-          "person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118"
+          "person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "華譚，字令思，廣陵人也。祖融，吳左將軍、錄尚書事。父諝，吳黃門郎。譚期歲而孤，母年十八，便守節鞠養，動勞備至。及長，好學不倦，爽慧有口辯，為鄰里所重。揚州刺史周浚引為從事史，愛其才器，待以賓友之禮。",
       "paragraph_ids": [
         "c-jinshu-052-hua-tan:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-jinshu-052",
       "chapter_id": "c-jinshu-052-hua-tan",
       "source_id": "s-jinshu-052-hua-tan-ws2604575",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/052-hua-tan.json",
+      "quote_span": [
+        0,
+        99
+      ]
     },
     {
       "number": 52,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "華譚，字令思，廣陵人也。祖融，吳左將軍、錄尚書事。父諝，吳黃門郎。",
       "paragraph_ids": [
         "c-jinshu-052-huatan-wu064-ancestry:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-jinshu-052",
       "chapter_id": "c-jinshu-052-huatan-wu064-ancestry",
       "source_id": "s-jinshu-052-huatan-wu064-ancestry-ws2604575",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/052-huatan-wu064-ancestry.json",
+      "quote_span": [
+        0,
+        33
+      ]
     },
     {
       "number": 64,
@@ -187,7 +195,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "止融家，朝夕談講。俄而溫為選部尚書，乃擢融為太子庶子，遂知名顯達。融子諝，黃門郎，與融並見害。次子譚，以才辯稱，晉秘書監。",
       "paragraph_ids": [
         "c-sanguozhi-064-suncong-complete:p002"
       ],
@@ -211,7 +218,12 @@
       "book_id": "b-sanguozhi-064",
       "chapter_id": "c-sanguozhi-064-suncong-complete",
       "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/064-suncong-complete.json",
+      "quote_span": [
+        83,
+        144
+      ]
     }
   ],
   "table_occurrences": [],
@@ -221,72 +233,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-052",
       "source_id": "s-jinshu-052-hua-tan-ws2604575",
-      "source": {
-        "title": "晉書卷五十二·華譚",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "revision_id": 2604575,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十二·華譚",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/external/jin052-ws2604575.wikitext",
-        "raw_file_sha256": "bc23c6fb49d83914c3f16c54b867415d8da7e44bee413a61cefb0c18cac5a212",
-        "collation_witnesses": [
-          "source-evidence/jin052-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/052-hua-tan.json"
     },
     {
       "chapter_id": "c-jinshu-052-huatan-wu064-ancestry",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-052",
       "source_id": "s-jinshu-052-huatan-wu064-ancestry-ws2604575",
-      "source": {
-        "title": "晉書卷五十二·華譚祖父與父親",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "revision_id": 2604575,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十二·華譚祖父與父親",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/sanguozhi064-roll/external/jin052-ws2604575.wikitext",
-        "raw_file_sha256": "bc23c6fb49d83914c3f16c54b867415d8da7e44bee413a61cefb0c18cac5a212"
-      }
+      "chapter_ref": "data/corpus/jinshu/052-huatan-wu064-ancestry.json"
     },
     {
       "chapter_id": "c-sanguozhi-064-suncong-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
-      "source": {
-        "title": "三國志卷六十四·孫綝及文士傳諸人",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "revision_id": 2263487,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十四·孫綝及文士傳諸人",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/ws2263487.wikitext",
-        "raw_file_sha256": "8371077fbc5c595d04ae4f085a06a84cebc3a7b385aaaa4419d46cff2088229e"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
     }
   ],
   "relations": [
@@ -306,9 +267,9 @@
           "chapter_id": "c-jinshu-052-huatan-wu064-ancestry",
           "source_id": "s-jinshu-052-huatan-wu064-ancestry-ws2604575",
           "paragraph_id": "c-jinshu-052-huatan-wu064-ancestry:p001",
-          "quote": "華譚，字令思，廣陵人也。祖融，吳左將軍、錄尚書事。父諝，吳黃門郎。",
           "subject_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0000",
-          "object_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026"
+          "object_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026",
+          "quote_passage_ref": "data/corpus/jinshu/052-huatan-wu064-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -333,9 +294,9 @@
           "chapter_id": "c-sanguozhi-064-suncong-complete",
           "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-suncong-complete:p002",
-          "quote": "文士傳曰：華融字德蕤，廣陵江都人。祖父避亂，居山陰蕊山下。時皇象亦寓居山陰，吳郡張溫來就像學，欲得所舍。或告溫曰：「蕊山下有華德蕤者，雖年少，美有令志，可舍也。」溫遂止融家，朝夕談講。俄而溫為選部尚書，乃擢融為太子庶子，遂知名顯達。融子諝，黃門郎，與融並見害。次子譚，以才辯稱，晉秘書監。",
           "subject_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118",
-          "object_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0005"
+          "object_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0005",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
         }
       ],
       "status": "source_attested",
@@ -372,9 +333,9 @@
           "chapter_id": "c-jinshu-052-huatan-wu064-ancestry",
           "source_id": "s-jinshu-052-huatan-wu064-ancestry-ws2604575",
           "paragraph_id": "c-jinshu-052-huatan-wu064-ancestry:p001",
-          "quote": "華譚，字令思，廣陵人也。祖融，吳左將軍、錄尚書事。父諝，吳黃門郎。",
           "subject_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0000",
-          "object_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026"
+          "object_person_mention_id": "c-jinshu-052-huatan-wu064-ancestry:p001:m0026",
+          "quote_passage_ref": "data/corpus/jinshu/052-huatan-wu064-ancestry.json"
         }
       ],
       "status": "source_attested",
@@ -399,9 +360,9 @@
           "chapter_id": "c-sanguozhi-064-suncong-complete",
           "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-suncong-complete:p002",
-          "quote": "文士傳曰：華融字德蕤，廣陵江都人。祖父避亂，居山陰蕊山下。時皇象亦寓居山陰，吳郡張溫來就像學，欲得所舍。或告溫曰：「蕊山下有華德蕤者，雖年少，美有令志，可舍也。」溫遂止融家，朝夕談講。俄而溫為選部尚書，乃擢融為太子庶子，遂知名顯達。融子諝，黃門郎，與融並見害。次子譚，以才辯稱，晉秘書監。",
           "subject_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118",
-          "object_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0005"
+          "object_person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0005",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
         }
       ],
       "status": "source_attested",
@@ -432,8 +393,8 @@
           "chapter_id": "c-sanguozhi-064-suncong-complete",
           "source_id": "s-sanguozhi-064-suncong-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-suncong-complete:p002",
-          "quote": "文士傳曰：華融字德蕤，廣陵江都人。祖父避亂，居山陰蕊山下。時皇象亦寓居山陰，吳郡張溫來就像學，欲得所舍。或告溫曰：「蕊山下有華德蕤者，雖年少，美有令志，可舍也。」溫遂止融家，朝夕談講。俄而溫為選部尚書，乃擢融為太子庶子，遂知名顯達。融子諝，黃門郎，與融並見害。次子譚，以才辯稱，晉秘書監。",
-          "person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118"
+          "person_mention_id": "c-sanguozhi-064-suncong-complete:p002:m0118",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-suncong-complete.json"
         }
       ],
       "status": "source_attested",

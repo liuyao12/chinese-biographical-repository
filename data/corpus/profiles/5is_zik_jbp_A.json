@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "刺史宗岱命為治中，喪母去職。劉弘牧荊州，引為治中。弘卒，舒率將士推弘子璠為主，討逆賊郭勱。滅之，保全一州。",
       "paragraph_ids": [
         "c-jinshu-043-guoshu:line129"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-guoshu",
       "source_id": "s-jinshu-043-guoshu",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-guoshu.json",
+      "quote_span": [
+        106,
+        159
+      ]
     },
     {
       "number": 66,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清",
       "paragraph_ids": [
         "c-jinshu-066-jin043-guoshu:succession"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-jin043-guoshu",
       "source_id": "s-jinshu-066-jin043-guoshu",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-jin043-guoshu.json",
+      "quote_span": [
+        0,
+        45
+      ]
     },
     {
       "number": 66,
@@ -90,7 +98,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，成都王穎南奔，欲之本國，弘距之。及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清，初，東海王越疑弘與劉喬貳於己，雖下節度，心未能安。及弘距穎，璠又斬勵，朝廷嘉之。越手書與璠讚美之，表贈弘新城郡公，諡曰元。",
       "paragraph_ids": [
         "c-jinshu-066-liuhong:p008",
         "c-jinshu-066-liuhong:p009"
@@ -124,7 +131,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-liuhong",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json",
+      "quote_span": [
+        0,
+        125
+      ]
     }
   ],
   "table_occurrences": [],
@@ -134,77 +146,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-guoshu",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-20",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第129行至第137行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-guoshu-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-guoshu.json"
     },
     {
       "chapter_id": "c-jinshu-066-jin043-guoshu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-jin043-guoshu",
-      "source": {
-        "title": "晉書劉弘傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "accessed_on": "2026-11-20",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin043-guoshu-main/external/j66-ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "wikitext_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa"
-      }
+      "chapter_ref": "data/corpus/jinshu/066-jin043-guoshu.json"
     },
     {
       "chapter_id": "c-jinshu-066-liuhong",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-liuhong-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·劉弘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·劉弘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-liuhong.json"
     }
   ],
   "relations": [
@@ -223,9 +179,9 @@
           "chapter_id": "c-jinshu-043-guoshu",
           "source_id": "s-jinshu-043-guoshu",
           "paragraph_id": "c-jinshu-043-guoshu:line129",
-          "quote": "郭舒，字稚行。幼請其母從師，歲餘便歸，粗識大義。鄉人少府范晷、宗人武陵太守郭景，咸稱舒當為後來之秀，終成國器。始為領軍校尉，坐擅放司馬彪，系廷尉，世多義之。刺史夏侯含辟為西曹，轉主簿。含坐事，舒自系理含，事得釋。刺史宗岱命為治中，喪母去職。劉弘牧荊州，引為治中。弘卒，舒率將士推弘子璠為主，討逆賊郭勱。滅之，保全一州。",
           "subject_person_mention_id": "c-jinshu-043-guoshu:line129:m0141",
-          "object_person_mention_id": "c-jinshu-043-guoshu:line129:m0120"
+          "object_person_mention_id": "c-jinshu-043-guoshu:line129:m0120",
+          "quote_passage_ref": "data/corpus/jinshu/043-guoshu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -249,9 +205,9 @@
           "chapter_id": "c-jinshu-066-jin043-guoshu",
           "source_id": "s-jinshu-066-jin043-guoshu",
           "paragraph_id": "c-jinshu-066-jin043-guoshu:succession",
-          "quote": "及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清",
           "subject_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0017",
-          "object_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0001"
+          "object_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0001",
+          "quote_passage_ref": "data/corpus/jinshu/066-jin043-guoshu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -275,9 +231,9 @@
           "chapter_id": "c-jinshu-066-liuhong",
           "source_id": "s-jinshu-066-liuhong-ws1527632",
           "paragraph_id": "c-jinshu-066-liuhong:p008",
-          "quote": "初，成都王穎南奔，欲之本國，弘距之。及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清，初，東海王越疑弘與劉喬貳於己，雖下節度，心未能安。及弘距穎，璠又斬勵，朝廷嘉之。越手書與璠讚美之，表贈弘新城郡公，諡曰元。",
           "subject_person_mention_id": "c-jinshu-066-liuhong:p008:m0035",
-          "object_person_mention_id": "c-jinshu-066-liuhong:p008:m0014"
+          "object_person_mention_id": "c-jinshu-066-liuhong:p008:m0014",
+          "quote_passage_ref": "data/corpus/jinshu/066-liuhong.json"
         }
       ],
       "status": "source_attested",
@@ -328,9 +284,9 @@
           "chapter_id": "c-jinshu-043-guoshu",
           "source_id": "s-jinshu-043-guoshu",
           "paragraph_id": "c-jinshu-043-guoshu:line129",
-          "quote": "郭舒，字稚行。幼請其母從師，歲餘便歸，粗識大義。鄉人少府范晷、宗人武陵太守郭景，咸稱舒當為後來之秀，終成國器。始為領軍校尉，坐擅放司馬彪，系廷尉，世多義之。刺史夏侯含辟為西曹，轉主簿。含坐事，舒自系理含，事得釋。刺史宗岱命為治中，喪母去職。劉弘牧荊州，引為治中。弘卒，舒率將士推弘子璠為主，討逆賊郭勱。滅之，保全一州。",
           "subject_person_mention_id": "c-jinshu-043-guoshu:line129:m0141",
-          "object_person_mention_id": "c-jinshu-043-guoshu:line129:m0120"
+          "object_person_mention_id": "c-jinshu-043-guoshu:line129:m0120",
+          "quote_passage_ref": "data/corpus/jinshu/043-guoshu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -354,9 +310,9 @@
           "chapter_id": "c-jinshu-066-jin043-guoshu",
           "source_id": "s-jinshu-066-jin043-guoshu",
           "paragraph_id": "c-jinshu-066-jin043-guoshu:succession",
-          "quote": "及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清",
           "subject_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0017",
-          "object_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0001"
+          "object_person_mention_id": "c-jinshu-066-jin043-guoshu:succession:m0001",
+          "quote_passage_ref": "data/corpus/jinshu/066-jin043-guoshu.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -380,9 +336,9 @@
           "chapter_id": "c-jinshu-066-liuhong",
           "source_id": "s-jinshu-066-liuhong-ws1527632",
           "paragraph_id": "c-jinshu-066-liuhong:p008",
-          "quote": "初，成都王穎南奔，欲之本國，弘距之。及弘卒，弘司馬郭勱欲推穎為主，弘子璠追遵弘志，於是墨絰率府兵計勱，戰于濁水，斬之，襄沔肅清，初，東海王越疑弘與劉喬貳於己，雖下節度，心未能安。及弘距穎，璠又斬勵，朝廷嘉之。越手書與璠讚美之，表贈弘新城郡公，諡曰元。",
           "subject_person_mention_id": "c-jinshu-066-liuhong:p008:m0035",
-          "object_person_mention_id": "c-jinshu-066-liuhong:p008:m0014"
+          "object_person_mention_id": "c-jinshu-066-liuhong:p008:m0014",
+          "quote_passage_ref": "data/corpus/jinshu/066-liuhong.json"
         }
       ],
       "status": "source_attested",

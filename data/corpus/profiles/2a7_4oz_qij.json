@@ -38,8 +38,8 @@
           "chapter_id": "c-sanguozhi-053-zhanghong",
           "source_id": "s-sanguozhi-053-zhanghong",
           "paragraph_id": "c-sanguozhi-053-zhanghong:line018-pei04-01",
-          "quote": "環氏《吳紀》曰：皓嘗問：「詩云『汎彼栢舟』，惟栢中舟乎？」尚對曰：「詩言『檜楫松舟』，則松亦中舟也。」又問：「鳥之大者惟鶴，小者惟雀乎？」尚對曰：「大者有禿鶖，小者有鷦鷯。」皓性忌勝己，而尚談論每出其表，積以致恨。後問：「孤飲酒以方誰？」尚對曰：「陛下有百觚之量。」皓云：「尚知孔丘之不王，而以孤方之！」因此發怒收尚。尚書岑昬率公卿已下百餘人，詣宮叩頭請，尚罪得減死。",
-          "person_mention_id": "c-sanguozhi-053-zhanghong:line018-pei04-01:m0161"
+          "person_mention_id": "c-sanguozhi-053-zhanghong:line018-pei04-01:m0161",
+          "quote_passage_ref": "data/corpus/sanguozhi/053-zhanghong.json"
         }
       ],
       "attestations": [
@@ -71,7 +71,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "擇無已。又激水入宮，宮人有不合意者，輒殺流之。或剥人之面，或鑿人之眼。岑昬險諛貴幸，致位九列，好興功役，衆所患苦。是以上下離心，莫爲皓盡力，蓋積惡已極，不復堪命故也。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p040",
         "c-sanguozhi-048-sun-hao:p044",
@@ -124,7 +123,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        86,
+        169
+      ]
     },
     {
       "number": 53,
@@ -135,7 +139,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "有百觚之量。」皓云：「尚知孔丘之不王，而以孤方之！」因此發怒收尚。尚書岑昬率公卿已下百餘人，詣宮叩頭請，尚罪得減死。",
       "paragraph_ids": [
         "c-sanguozhi-053-zhanghong:line018-pei04-01"
       ],
@@ -159,7 +162,12 @@
       "book_id": "b-sanguozhi-053",
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "source_id": "s-sanguozhi-053-zhanghong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/053-zhanghong.json",
+      "quote_span": [
+        126,
+        184
+      ]
     }
   ],
   "table_occurrences": [],
@@ -169,54 +177,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     },
     {
       "chapter_id": "c-sanguozhi-053-zhanghong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-053",
       "source_id": "s-sanguozhi-053-zhanghong",
-      "source": {
-        "title": "三國志卷五十三·吳書八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2086397",
-        "revision_id": 2086397,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至18行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi053-scholars/sanguozhi053-ws2086397.wikitext",
-        "raw_file_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "wikitext_sha256": "a50889bcf489ad7886d32c3e937c45ea9f9bb5032888b594400ebaeb0121a447",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi053-zhanghong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/053-zhanghong.json"
     }
   ],
   "relations": [],

@@ -22,7 +22,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "寶鼎元年正月，遣大鴻臚張儼、五官中郎將丁忠弔祭晉文帝。及還，儼道病死。忠說皓曰：「北方守戰之具不設，弋陽可襲而取。」皓訪羣臣，鎮西大將軍陸凱曰：「夫兵不得已而用之耳，且三國鼎立已來，更相侵伐，無歲寧居。今彊敵新并巴蜀，有兼土之",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p008",
         "c-sanguozhi-048-sun-hao:p009"
@@ -83,7 +82,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        0,
+        113
+      ]
     },
     {
       "number": 56,
@@ -94,7 +98,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《文士傳》曰：張惇子純與張儼及異俱童少，往見驃騎將軍朱據。據聞三人才名，欲試之，告曰：「老鄙相聞，饑渴甚矣。夫騕褭以迅驟為功，鷹隼以輕疾為妙，其為吾各賦一物，然後乃坐。」儼乃賦犬曰：「守則有威，出則有獲，韓盧、宋鵲，書名竹帛。」",
       "paragraph_ids": [
         "c-sanguozhi-056-zhuyi:line072-pei01-01"
       ],
@@ -127,7 +130,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-zhuyi",
       "source_id": "s-sanguozhi-056-zhuyi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuyi.json",
+      "quote_span": [
+        0,
+        114
+      ]
     }
   ],
   "table_occurrences": [],
@@ -137,55 +145,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     },
     {
       "chapter_id": "c-sanguozhi-056-zhuyi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-zhuyi",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第72至72行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "original_parent_heading": "朱桓",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-zhuyi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuyi.json"
     }
   ],
   "relations": [],
@@ -219,8 +186,8 @@
           "chapter_id": "c-sanguozhi-048-sun-hao",
           "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
           "paragraph_id": "c-sanguozhi-048-sun-hao:p008",
-          "quote": "寶鼎元年正月，遣大鴻臚張儼、五官中郎將丁忠弔祭晉文帝。及還，儼道病死。忠說皓曰：「北方守戰之具不設，弋陽可襲而取。」皓訪羣臣，鎮西大將軍陸凱曰：「夫兵不得已而用之耳，且三國鼎立已來，更相侵伐，無歲寧居。今彊敵新并巴蜀，有兼土之實，而遣使求親，欲息兵役，不可謂其求援於我。今敵形勢方彊，而欲徼幸求勝，未見其利也。」車騎將軍劉纂曰：「天生五才，誰能去兵？譎詐相雄，有自來矣。若其有闕，庸可棄乎？宜遣閒諜，以觀其勢。」皓陰納纂言，且以蜀新平，故不行，然遂自絕。八月，所在言得大鼎，於是改年，大赦。以陸凱爲左丞相，常侍萬彧爲右丞相。冬十月，永安山賊施但等聚衆數千人，劫皓庶弟永安侯謙出烏程，取孫和陵上鼓吹曲蓋。比至建業，衆萬餘人。丁固、諸葛靚逆之於牛屯，大戰，但等敗走。獲謙，謙自殺。分會稽爲東陽郡，分吳、丹楊爲吳興郡。以零陵北部爲邵陵郡。十二月，皓還都建業，衞將軍滕牧留鎮武昌。",
-          "person_mention_id": "c-sanguozhi-048-sun-hao:p008:m0011"
+          "person_mention_id": "c-sanguozhi-048-sun-hao:p008:m0011",
+          "quote_passage_ref": "data/corpus/sanguozhi/048-sun-hao.json"
         }
       ],
       "status": "source_attested",

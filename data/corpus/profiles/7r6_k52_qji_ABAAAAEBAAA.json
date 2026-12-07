@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，泰無子，養兄子祁，晚有子廓。",
       "paragraph_ids": [
         "c-liangshu-021-wangtai-wangyun:p004"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-021",
       "chapter_id": "c-liangshu-021-wangtai-wangyun",
       "source_id": "s-liangshu-021-wangtai-wangyun-ws1544250",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/021-wangtai-wangyun.json",
+      "quote_span": [
+        0,
+        16
+      ]
     },
     {
       "number": 22,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "衣冠屬望。未及選舉，仍疾，改除散騎常侍、左驍騎將軍，未拜，卒，諡夷。子廓。",
       "paragraph_ids": [
         "c-nanshi-022-wangtai:p003"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-nanshi-022",
       "chapter_id": "c-nanshi-022-wangtai",
       "source_id": "s-nanshi-022-wangtai-ws1477957",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/022-wangtai.json",
+      "quote_span": [
+        47,
+        84
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,56 +97,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-021",
       "source_id": "s-liangshu-021-wangtai-wangyun-ws1544250",
-      "source": {
-        "title": "梁書卷二十一王泰傳（附王慈）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=梁書/卷21&oldid=1544250",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=梁書/卷21&oldid=1544250",
-        "revision_id": 1544250,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "extent": "固定本第54、56、58、60行全傳；第54行後半附敘王慈。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wangzhi-family/external/liang021-ws1544250.wikitext",
-        "raw_file_sha256": "d547d5b8e194f36e62b748cdfb6f18366378bb372ffb8d5b82e721ca2ccb3fab",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "rights": "古代正文及維基文庫固定數位轉錄。",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "依原行所列起訖截取，保留原字及標點。"
-        }
-      }
+      "chapter_ref": "data/corpus/liangshu/021-wangtai-wangyun.json"
     },
     {
       "chapter_id": "c-nanshi-022-wangtai",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-022",
       "source_id": "s-nanshi-022-wangtai-ws1477957",
-      "source": {
-        "title": "南史卷二十二·王泰",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1477957",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477957",
-        "revision_id": 1477957,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定修訂1477957，武英殿本書影逐項參記。",
-        "extent": "逐讀第132行分題至第140行分題前。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "=====慈子 泰=====",
-        "wikitext_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "raw_path": "sources/nanshi/nanshi022-ws1477957.wikitext",
-        "raw_file_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/022-wangtai.json"
     }
   ],
   "relations": [
@@ -159,9 +125,9 @@
           "source_id": "s-liangshu-021-wangtai-wangyun-ws1544250",
           "chapter_id": "c-liangshu-021-wangtai-wangyun",
           "paragraph_id": "c-liangshu-021-wangtai-wangyun:p004",
-          "quote": "初，泰無子，養兄子祁，晚有子廓。",
           "subject_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0014",
-          "object_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0002"
+          "object_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0002",
+          "quote_passage_ref": "data/corpus/liangshu/021-wangtai-wangyun.json"
         }
       ],
       "status": "source_attested",
@@ -187,7 +153,6 @@
           "chapter_id": "c-nanshi-022-wangtai",
           "source_id": "s-nanshi-022-wangtai-ws1477957",
           "paragraph_id": "c-nanshi-022-wangtai:p003",
-          "quote": "始革大理，以泰為廷尉卿，再曆侍中，後為都官尚書。泰能接人士，故每願其居選官。頃之，為吏部尚書，衣冠屬望。未及選舉，仍疾，改除散騎常侍、左驍騎將軍，未拜，卒，諡夷。子廓。",
           "subject_person_mention_id": "c-nanshi-022-wangtai:p003:m0082",
           "object_person_mention_id": "c-nanshi-022-wangtai:p003:m0024",
           "relationship_anchor": {
@@ -195,7 +160,8 @@
             "start": 81,
             "end": 83,
             "surface": "子廓"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/022-wangtai.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -231,9 +197,9 @@
           "source_id": "s-liangshu-021-wangtai-wangyun-ws1544250",
           "chapter_id": "c-liangshu-021-wangtai-wangyun",
           "paragraph_id": "c-liangshu-021-wangtai-wangyun:p004",
-          "quote": "初，泰無子，養兄子祁，晚有子廓。",
           "subject_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0014",
-          "object_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0002"
+          "object_person_mention_id": "c-liangshu-021-wangtai-wangyun:p004:m0002",
+          "quote_passage_ref": "data/corpus/liangshu/021-wangtai-wangyun.json"
         }
       ],
       "status": "source_attested",
@@ -259,7 +225,6 @@
           "chapter_id": "c-nanshi-022-wangtai",
           "source_id": "s-nanshi-022-wangtai-ws1477957",
           "paragraph_id": "c-nanshi-022-wangtai:p003",
-          "quote": "始革大理，以泰為廷尉卿，再曆侍中，後為都官尚書。泰能接人士，故每願其居選官。頃之，為吏部尚書，衣冠屬望。未及選舉，仍疾，改除散騎常侍、左驍騎將軍，未拜，卒，諡夷。子廓。",
           "subject_person_mention_id": "c-nanshi-022-wangtai:p003:m0082",
           "object_person_mention_id": "c-nanshi-022-wangtai:p003:m0024",
           "relationship_anchor": {
@@ -267,7 +232,8 @@
             "start": 81,
             "end": 83,
             "surface": "子廓"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/022-wangtai.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "徐陵字孝穆，東海郯人也。祖超之，齊鬱林太守，梁員外散騎常侍。父摛，梁戎昭將軍、太子左衛率，贈侍中、太子詹事，諡貞子。",
       "paragraph_ids": [
         "c-chenshu-026-lushan-xuling:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-chenshu-026",
       "chapter_id": "c-chenshu-026-lushan-xuling",
       "source_id": "s-chenshu-026-lushan-xuling-ws2132678",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/026-lushan-xuling.json",
+      "quote_span": [
+        0,
+        58
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,23 +58,7 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-026",
       "source_id": "s-chenshu-026-lushan-xuling-ws2132678",
-      "source": {
-        "title": "陳書卷二十六·徐陵與父祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2132678",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2132678",
-        "revision_id": 2132678,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷二十六·徐陵與父祖",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/chenshu023-shenwanglu/chen026-ws2132678.wikitext",
-        "raw_file_sha256": "7752c2135b9fa934ad5a18a7c774c4f0a50b19ad0896d0f4958daeb99349c506"
-      }
+      "chapter_ref": "data/corpus/chenshu/026-lushan-xuling.json"
     }
   ],
   "relations": [
@@ -91,9 +79,9 @@
           "chapter_id": "c-chenshu-026-lushan-xuling",
           "source_id": "s-chenshu-026-lushan-xuling-ws2132678",
           "paragraph_id": "c-chenshu-026-lushan-xuling:p001",
-          "quote": "徐陵字孝穆，東海郯人也。祖超之，齊鬱林太守，梁員外散騎常侍。父摛，梁戎昭將軍、太子左衛率，贈侍中、太子詹事，諡貞子。",
           "subject_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0031",
-          "object_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0013"
+          "object_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0013",
+          "quote_passage_ref": "data/corpus/chenshu/026-lushan-xuling.json"
         }
       ],
       "status": "source_attested",
@@ -130,9 +118,9 @@
           "chapter_id": "c-chenshu-026-lushan-xuling",
           "source_id": "s-chenshu-026-lushan-xuling-ws2132678",
           "paragraph_id": "c-chenshu-026-lushan-xuling:p001",
-          "quote": "徐陵字孝穆，東海郯人也。祖超之，齊鬱林太守，梁員外散騎常侍。父摛，梁戎昭將軍、太子左衛率，贈侍中、太子詹事，諡貞子。",
           "subject_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0031",
-          "object_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0013"
+          "object_person_mention_id": "c-chenshu-026-lushan-xuling:p001:m0013",
+          "quote_passage_ref": "data/corpus/chenshu/026-lushan-xuling.json"
         }
       ],
       "status": "source_attested",
