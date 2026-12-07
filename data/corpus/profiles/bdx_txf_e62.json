@@ -46,8 +46,8 @@
           "chapter_id": "c-songshu-050-yuan-chang",
           "source_id": "s-songshu-050-yuan-chang-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-chang:p001",
-          "quote": "祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。",
-          "person_mention_id": "c-songshu-050-yuan-chang:p001:m0001"
+          "person_mention_id": "c-songshu-050-yuan-chang:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-chang.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-songshu-050-yuan-chang",
           "source_id": "s-songshu-050-yuan-chang-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-chang:p001",
-          "quote": "祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。",
-          "person_mention_id": "c-songshu-050-yuan-chang:p001:m0001"
+          "person_mention_id": "c-songshu-050-yuan-chang:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-chang.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "垣崇祖字敬遠，下邳人也。族姓豪彊，石虎世，自略陽徙之於鄴。曾祖敞，爲慕容德偽吏部尚書。祖苗，宋武征廣固，率部曲歸降，仍家下邳，官至龍驤將軍、汝南新蔡太守。父詢之，積射將軍，宋孝武世死事，贈冀州刺史。",
       "paragraph_ids": [
         "c-nanqishu-025-yuan-xunzhi-family:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-nanqishu-025",
       "chapter_id": "c-nanqishu-025-yuan-xunzhi-family",
       "source_id": "s-nanqishu-025-yuan-xunzhi-family-ws12827614",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/025-yuan-xunzhi-family.json",
+      "quote_span": [
+        0,
+        99
+      ]
     },
     {
       "number": 50,
@@ -152,7 +156,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "垣護之字彥宗，略陽桓道人也。祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。德兄子超襲偽位，伯父遵、父苗復見委任。",
       "paragraph_ids": [
         "c-songshu-050-xuanmo-yuanhuzhi:p001"
       ],
@@ -185,7 +188,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
       "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json",
+      "quote_span": [
+        0,
+        63
+      ]
     },
     {
       "number": 50,
@@ -196,7 +204,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。",
       "paragraph_ids": [
         "c-songshu-050-yuan-chang:p001"
       ],
@@ -229,7 +236,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-yuan-chang",
       "source_id": "s-songshu-050-yuan-chang-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-yuan-chang.json",
+      "quote_span": [
+        0,
+        30
+      ]
     }
   ],
   "table_occurrences": [],
@@ -239,69 +251,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-025",
       "source_id": "s-nanqishu-025-yuan-xunzhi-family-ws12827614",
-      "source": {
-        "title": "齊書垣崇祖父、祖及曾祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12827614",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12827614",
-        "revision_id": 12827614,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "齊書垣崇祖父、祖及曾祖",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song050-complete/external/nanqi025-ws12827614.wikitext",
-        "raw_file_sha256": "edc8b844b2981b79b9e4727d76e9a1c1260f11a890b7c262faead51dad7cd456"
-      }
+      "chapter_ref": "data/corpus/nanqishu/025-yuan-xunzhi-family.json"
     },
     {
       "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
-      "source": {
-        "title": "垣護之祖敞、父苗選句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "垣護之祖敞、父苗選句",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json"
     },
     {
       "chapter_id": "c-songshu-050-yuan-chang",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-yuan-chang-ws2371899",
-      "source": {
-        "title": "垣敞",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "垣敞",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-yuan-chang.json"
     }
   ],
   "relations": [
@@ -321,9 +285,9 @@
           "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
           "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
           "paragraph_id": "c-songshu-050-xuanmo-yuanhuzhi:p001",
-          "quote": "垣護之字彥宗，略陽桓道人也。祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。德兄子超襲偽位，伯父遵、父苗復見委任。",
           "subject_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0000",
-          "object_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0015"
+          "object_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0015",
+          "quote_passage_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json"
         }
       ],
       "status": "source_attested",
@@ -389,9 +353,9 @@
           "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
           "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
           "paragraph_id": "c-songshu-050-xuanmo-yuanhuzhi:p001",
-          "quote": "垣護之字彥宗，略陽桓道人也。祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。德兄子超襲偽位，伯父遵、父苗復見委任。",
           "subject_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0000",
-          "object_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0015"
+          "object_person_mention_id": "c-songshu-050-xuanmo-yuanhuzhi:p001:m0015",
+          "quote_passage_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json"
         }
       ],
       "status": "source_attested",
@@ -440,10 +404,10 @@
             "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
             "paragraph_id": "c-songshu-050-xuanmo-yuanhuzhi:p001",
             "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
-            "quote": "垣護之字彥宗，略陽桓道人也。祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。德兄子超襲偽位，伯父遵、父苗復見委任。",
             "assertion_id": "a-xuanmo-yuanhu-father",
             "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-            "scope": "傳主本傳同段明標祖、父。"
+            "scope": "傳主本傳同段明標祖、父。",
+            "quote_passage_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json"
           },
           {
             "work_id": "w-songshu",
@@ -451,10 +415,10 @@
             "chapter_id": "c-songshu-050-xuanmo-yuanhuzhi",
             "paragraph_id": "c-songshu-050-xuanmo-yuanhuzhi:p001",
             "source_id": "s-songshu-050-xuanmo-yuanhuzhi-ws2371899",
-            "quote": "垣護之字彥宗，略陽桓道人也。祖敞，仕苻氏，為長樂國郎中令。慕容德入青州，以敞為車騎長史。德兄子超襲偽位，伯父遵、父苗復見委任。",
             "assertion_id": "a-xuanmo-yuanhu-grandfather",
             "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-            "scope": "傳主本傳同段明標祖、父。"
+            "scope": "傳主本傳同段明標祖、父。",
+            "quote_passage_ref": "data/corpus/songshu/050-xuanmo-yuanhuzhi.json"
           }
         ]
       },

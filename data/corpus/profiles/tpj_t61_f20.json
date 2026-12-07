@@ -47,8 +47,8 @@
           "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
           "chapter_id": "c-nanshi-053-xiaozong-wangtai",
           "paragraph_id": "c-nanshi-053-xiaozong-wangtai:p002",
-          "quote": "初，綜母吳淑媛在齊東昏宮",
-          "person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004"
+          "person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004",
+          "quote_passage_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "：丁貴嬪生昭明太子統，太宗簡文皇帝，廬陵威王續；阮脩容生世祖孝元皇帝；吳淑媛生豫章王綜；董淑儀生南康簡王績；丁充華生邵陵攜王綸；葛脩容生武陵王紀。綜及紀別有傳。",
       "paragraph_ids": [
         "c-liangshu-029-eight-sons:p001"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-liangshu-029",
       "chapter_id": "c-liangshu-029-eight-sons",
       "source_id": "s-liangshu-029-eight-sons-ws1538079",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/029-eight-sons.json",
+      "quote_span": [
+        4,
+        84
+      ]
     },
     {
       "number": 53,
@@ -105,7 +109,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，綜母吳淑媛在齊東昏宮",
       "paragraph_ids": [
         "c-nanshi-053-xiaozong-wangtai:p002"
       ],
@@ -129,7 +132,12 @@
       "book_id": "b-nanshi-053",
       "chapter_id": "c-nanshi-053-xiaozong-wangtai",
       "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json",
+      "quote_span": [
+        0,
+        12
+      ]
     }
   ],
   "table_occurrences": [],
@@ -139,50 +147,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-029",
       "source_id": "s-liangshu-029-eight-sons-ws1538079",
-      "source": {
-        "title": "梁書卷二十九·高祖八男總敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "revision_id": 1538079,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十九·高祖八男總敘",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
-        "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
-      }
+      "chapter_ref": "data/corpus/liangshu/029-eight-sons.json"
     },
     {
       "chapter_id": "c-nanshi-053-xiaozong-wangtai",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-053",
       "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
-      "source": {
-        "title": "南史卷53·豫章王綜及改名贊",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1518868",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1518868",
-        "revision_id": 1518868,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang033-wangyun/ws1518868.wikitext",
-        "raw_file_sha256": "3bb33e0bba56ed8f45f7f70ff5db2ad0682fa9c21031d119dce734797840c7af",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
     }
   ],
   "relations": [
@@ -201,9 +173,9 @@
           "chapter_id": "c-liangshu-029-eight-sons",
           "source_id": "s-liangshu-029-eight-sons-ws1538079",
           "paragraph_id": "c-liangshu-029-eight-sons:p001",
-          "quote": "高祖八男：丁貴嬪生昭明太子統，太宗簡文皇帝，廬陵威王續；阮脩容生世祖孝元皇帝；吳淑媛生豫章王綜；董淑儀生南康簡王績；丁充華生邵陵攜王綸；葛脩容生武陵王紀。綜及紀別有傳。",
           "subject_person_mention_id": "c-liangshu-029-eight-sons:p001:m0043",
-          "object_person_mention_id": "c-liangshu-029-eight-sons:p001:m0039"
+          "object_person_mention_id": "c-liangshu-029-eight-sons:p001:m0039",
+          "quote_passage_ref": "data/corpus/liangshu/029-eight-sons.json"
         }
       ],
       "status": "source_attested",
@@ -228,9 +200,9 @@
           "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
           "chapter_id": "c-nanshi-053-xiaozong-wangtai",
           "paragraph_id": "c-nanshi-053-xiaozong-wangtai:p002",
-          "quote": "初，綜母吳淑媛在齊東昏宮",
           "subject_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0002",
-          "object_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004"
+          "object_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004",
+          "quote_passage_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
         }
       ],
       "status": "source_attested",
@@ -255,12 +227,12 @@
       "person_id": "tpj_t61_f20",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-053-xiaozong-wangtai:p002",
-      "quote": "初，綜母吳淑媛在齊東昏宮",
       "note": "依本段敘事及王府原卷。",
       "chapter_id": "c-nanshi-053-xiaozong-wangtai",
       "book_id": "b-nanshi-053",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868"
+      "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
+      "quote_passage_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
     }
   ],
   "person_ids": [
@@ -282,9 +254,9 @@
           "chapter_id": "c-liangshu-029-eight-sons",
           "source_id": "s-liangshu-029-eight-sons-ws1538079",
           "paragraph_id": "c-liangshu-029-eight-sons:p001",
-          "quote": "高祖八男：丁貴嬪生昭明太子統，太宗簡文皇帝，廬陵威王續；阮脩容生世祖孝元皇帝；吳淑媛生豫章王綜；董淑儀生南康簡王績；丁充華生邵陵攜王綸；葛脩容生武陵王紀。綜及紀別有傳。",
           "subject_person_mention_id": "c-liangshu-029-eight-sons:p001:m0043",
-          "object_person_mention_id": "c-liangshu-029-eight-sons:p001:m0039"
+          "object_person_mention_id": "c-liangshu-029-eight-sons:p001:m0039",
+          "quote_passage_ref": "data/corpus/liangshu/029-eight-sons.json"
         }
       ],
       "status": "source_attested",
@@ -309,9 +281,9 @@
           "source_id": "s-nanshi-053-xiaozong-wangtai-ws1518868",
           "chapter_id": "c-nanshi-053-xiaozong-wangtai",
           "paragraph_id": "c-nanshi-053-xiaozong-wangtai:p002",
-          "quote": "初，綜母吳淑媛在齊東昏宮",
           "subject_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0002",
-          "object_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004"
+          "object_person_mention_id": "c-nanshi-053-xiaozong-wangtai:p002:m0004",
+          "quote_passage_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
         }
       ],
       "status": "source_attested",

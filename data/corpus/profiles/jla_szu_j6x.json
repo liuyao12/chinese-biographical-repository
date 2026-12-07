@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "循少玩篇籍，善屬文，博覽眾書，尤精禮傳。雅有知人之鑒，拔同郡楊方於卑陋，卒成名於世。子隰，康帝時官至臨海太守。",
       "paragraph_ids": [
         "c-jinshu-068-hexun:p018"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-hexun",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json",
+      "quote_span": [
+        0,
+        55
+      ]
     },
     {
       "number": 68,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "楊方，字公回。少好學，有異才。初為郡鈴下威儀，公事之暇，輒讀《五經》，鄉邑未之知。內史諸葛恢見而奇之，待以門人之禮，由是始得周旋貴人間。時虞喜兄弟以儒學立名，雅愛方，為之延譽。恢嘗遣方為文，薦郡功曹主簿。",
       "paragraph_ids": [
         "c-jinshu-068-yangfang:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-yangfang",
       "source_id": "s-jinshu-068-yangfang-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-yangfang.json",
+      "quote_span": [
+        0,
+        102
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,52 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·賀循",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·賀循",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json"
     },
     {
       "chapter_id": "c-jinshu-068-yangfang",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-yangfang-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·楊方",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·楊方",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-yangfang.json"
     }
   ],
   "relations": [],

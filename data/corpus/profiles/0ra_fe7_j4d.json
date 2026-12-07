@@ -47,8 +47,8 @@
           "chapter_id": "c-nanqishu-027-wangjiong-anmin",
           "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangjiong-anmin:p001",
-          "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
-          "person_mention_id": "c-nanqishu-027-wangjiong-anmin:p001:m0004"
+          "person_mention_id": "c-nanqishu-027-wangjiong-anmin:p001:m0004",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "chapter_id": "c-nanshi-046-wangjiong-anmin",
           "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
           "paragraph_id": "c-nanshi-046-wangjiong-anmin:p001",
-          "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
-          "person_mention_id": "c-nanshi-046-wangjiong-anmin:p001:m0004"
+          "person_mention_id": "c-nanshi-046-wangjiong-anmin:p001:m0004",
+          "quote_passage_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
         }
       ],
       "status": "source_attested",
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
       "paragraph_ids": [
         "c-nanqishu-027-wangjiong-anmin:p001"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-nanqishu-027",
       "chapter_id": "c-nanqishu-027-wangjiong-anmin",
       "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json",
+      "quote_span": [
+        0,
+        66
+      ]
     },
     {
       "number": 46,
@@ -153,7 +157,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
       "paragraph_ids": [
         "c-nanshi-046-wangjiong-anmin:p001"
       ],
@@ -177,7 +180,12 @@
       "book_id": "b-nanshi-046",
       "chapter_id": "c-nanshi-046-wangjiong-anmin",
       "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/046-wangjiong-anmin.json",
+      "quote_span": [
+        0,
+        64
+      ]
     }
   ],
   "table_occurrences": [],
@@ -187,46 +195,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-027",
       "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
-      "source": {
-        "title": "王迥附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "revision_id": 1508012,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王迥附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
-        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd"
-      }
+      "chapter_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
     },
     {
       "chapter_id": "c-nanshi-046-wangjiong-anmin",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-046",
       "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
-      "source": {
-        "title": "王回附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748881",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748881",
-        "revision_id": 1748881,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王回附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanshi/nanshi046-ws1748881.wikitext",
-        "raw_file_sha256": "91fd37788316bd586949064c49a72b07eb587f52328cb440e8ac7357e94cb48f"
-      }
+      "chapter_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
     }
   ],
   "relations": [],
@@ -382,12 +358,12 @@
       "surface": "卿",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "addressee",
-      "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangjiong-anmin",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012"
+      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
     },
     {
       "id": "c-nanqishu-027-wangjiong-anmin:p001:r0043",
@@ -397,12 +373,12 @@
       "surface": "卿",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "addressee",
-      "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangjiong-anmin",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012"
+      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
     },
     {
       "id": "c-nanqishu-027-wangjiong-anmin:p001:r0053",
@@ -412,12 +388,12 @@
       "surface": "之",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "third_person",
-      "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangjiong-anmin",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012"
+      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
     },
     {
       "id": "c-nanqishu-027-wangjiong-anmin:p001:r0023",
@@ -427,12 +403,12 @@
       "surface": "之",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "third_person",
-      "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangjiong-anmin",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012"
+      "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
     },
     {
       "id": "c-nanshi-046-wangjiong-anmin:p001:r0028",
@@ -442,12 +418,12 @@
       "surface": "卿",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "addressee",
-      "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-046-wangjiong-anmin",
       "book_id": "b-nanshi-046",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881"
+      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
+      "quote_passage_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
     },
     {
       "id": "c-nanshi-046-wangjiong-anmin:p001:r0041",
@@ -457,12 +433,12 @@
       "surface": "卿",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "addressee",
-      "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-046-wangjiong-anmin",
       "book_id": "b-nanshi-046",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881"
+      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
+      "quote_passage_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
     },
     {
       "id": "c-nanshi-046-wangjiong-anmin:p001:r0051",
@@ -472,12 +448,12 @@
       "surface": "之",
       "person_id": "0ra_fe7_j4d",
       "referent_role": "third_person",
-      "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-046-wangjiong-anmin",
       "book_id": "b-nanshi-046",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881"
+      "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
+      "quote_passage_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
     }
   ],
   "person_ids": [
@@ -505,8 +481,8 @@
           "chapter_id": "c-nanqishu-027-wangjiong-anmin",
           "source_id": "s-nanqishu-027-wangjiong-anmin-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangjiong-anmin:p001",
-          "quote": "城局參軍王迥素為安民所親，盜絹二匹，安民流涕謂之曰：「我與卿契闊備嘗，今日犯王法，此乃卿負我也。」於軍門斬之，厚為斂祭，軍府皆震服。",
-          "person_mention_id": "c-nanqishu-027-wangjiong-anmin:p001:m0004"
+          "person_mention_id": "c-nanqishu-027-wangjiong-anmin:p001:m0004",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangjiong-anmin.json"
         }
       ],
       "status": "source_attested",
@@ -534,8 +510,8 @@
           "chapter_id": "c-nanshi-046-wangjiong-anmin",
           "source_id": "s-nanshi-046-wangjiong-anmin-ws1748881",
           "paragraph_id": "c-nanshi-046-wangjiong-anmin:p001",
-          "quote": "城局參軍王回素爲安人所親，盜絹二匹。安人流涕謂曰：「我與卿契闊備嘗，今日犯王法，乃卿負我也。」於軍門斬之，厚爲斂祭，軍府皆震服。",
-          "person_mention_id": "c-nanshi-046-wangjiong-anmin:p001:m0004"
+          "person_mention_id": "c-nanshi-046-wangjiong-anmin:p001:m0004",
+          "quote_passage_ref": "data/corpus/nanshi/046-wangjiong-anmin.json"
         }
       ],
       "status": "source_attested",

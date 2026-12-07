@@ -47,8 +47,8 @@
           "chapter_id": "c-sanguozhi-064-zhugeke-complete",
           "source_id": "s-sanguozhi-064-zhugeke-complete-ws2263487",
           "paragraph_id": "c-sanguozhi-064-zhugeke-complete:p030",
-          "quote": "　　先是，童謠曰：「諸葛恪，蘆葦單衣蔑鉤落，於何相求成子閣。」成子閣者，反語石子岡也。建業面有長陵，名曰石子岡，葬者依焉。鉤落者，校飾革帶，世謂之鉤絡帶。恪果以葦席裹其身而篾束其腰，投之於此岡。恪長子綽，騎都尉，以交關魯王事，權遣付恪，令更教誨，恪鴆殺之。中子辣，長水校尉。少子建，步兵校尉。聞恪誅，車載其母而走。峻遣騎督承追斬竦於白都。建得渡江，欲北走魏，行數千里，為追兵所逮。恪外甥都鄉侯張震及常侍朱恩等，皆夷三族。",
-          "person_mention_id": "c-sanguozhi-064-zhugeke-complete:p030:m0196"
+          "person_mention_id": "c-sanguozhi-064-zhugeke-complete:p030:m0196",
+          "quote_passage_ref": "data/corpus/sanguozhi/064-zhugeke-complete.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，篤於物類，凡在庶幾之流，無不造門，年六十七，赤烏七年卒，謚曰定侯。子震嗣。初，承喪妻，昭欲爲索諸葛瑾女，承以相與有好，難之，權聞而勸焉，遂爲婿。生女，權爲子和納之。權數令和修敬於承，執子婿之禮。震諸葛恪誅時亦死。",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangcheng-complete:line032"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangcheng-complete",
       "source_id": "s-sanguozhi-052-zhangcheng-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangcheng-complete.json",
+      "quote_span": [
+        163,
+        270
+      ]
     },
     {
       "number": 64,
@@ -114,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "承追斬竦於白都。建得渡江，欲北走魏，行數千里，為追兵所逮。恪外甥都鄉侯張震及常侍朱恩等，皆夷三族。",
       "paragraph_ids": [
         "c-sanguozhi-064-zhugeke-complete:p030"
       ],
@@ -138,7 +141,12 @@
       "book_id": "b-sanguozhi-064",
       "chapter_id": "c-sanguozhi-064-zhugeke-complete",
       "source_id": "s-sanguozhi-064-zhugeke-complete-ws2263487",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/064-zhugeke-complete.json",
+      "quote_span": [
+        161,
+        210
+      ]
     }
   ],
   "table_occurrences": [],
@@ -148,50 +156,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangcheng-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張承題下全段，第32至32行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-zhangsons/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangcheng-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-064-zhugeke-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-zhugeke-complete-ws2263487",
-      "source": {
-        "title": "三國志卷六十四·諸葛恪及綽、竦、建",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2263487",
-        "revision_id": 2263487,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十四·諸葛恪及綽、竦、建",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/ws2263487.wikitext",
-        "raw_file_sha256": "8371077fbc5c595d04ae4f085a06a84cebc3a7b385aaaa4419d46cff2088229e"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/064-zhugeke-complete.json"
     }
   ],
   "relations": [
@@ -210,9 +182,9 @@
           "chapter_id": "c-sanguozhi-052-zhangcheng-complete",
           "source_id": "s-sanguozhi-052-zhangcheng-complete",
           "paragraph_id": "c-sanguozhi-052-zhangcheng-complete:line032",
-          "quote": "承字仲嗣，少以才學知名，與諸葛瑾、歩騭、嚴畯相友善。權爲驃騎將軍，辟西曹掾，出爲長沙西部都尉。討平山寇，得精兵萬五千人。後爲濡須都督、奮威將軍，封都鄕侯，領部曲五千人。承爲人壯毅忠讜，能甄識人物，拔彭城蔡款、南陽謝景於孤微童幼，後並爲國士，款至衞尉，景豫章太守。又諸葛恪年少時，眾人奇其英才。承言終敗諸葛氏者，元遜也。勤於長進，篤於物類，凡在庶幾之流，無不造門，年六十七，赤烏七年卒，謚曰定侯。子震嗣。初，承喪妻，昭欲爲索諸葛瑾女，承以相與有好，難之，權聞而勸焉，遂爲婿。生女，權爲子和納之。權數令和修敬於承，執子婿之禮。震諸葛恪誅時亦死。",
           "subject_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0198",
-          "object_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-zhangcheng-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -264,9 +236,9 @@
           "chapter_id": "c-sanguozhi-052-zhangcheng-complete",
           "source_id": "s-sanguozhi-052-zhangcheng-complete",
           "paragraph_id": "c-sanguozhi-052-zhangcheng-complete:line032",
-          "quote": "承字仲嗣，少以才學知名，與諸葛瑾、歩騭、嚴畯相友善。權爲驃騎將軍，辟西曹掾，出爲長沙西部都尉。討平山寇，得精兵萬五千人。後爲濡須都督、奮威將軍，封都鄕侯，領部曲五千人。承爲人壯毅忠讜，能甄識人物，拔彭城蔡款、南陽謝景於孤微童幼，後並爲國士，款至衞尉，景豫章太守。又諸葛恪年少時，眾人奇其英才。承言終敗諸葛氏者，元遜也。勤於長進，篤於物類，凡在庶幾之流，無不造門，年六十七，赤烏七年卒，謚曰定侯。子震嗣。初，承喪妻，昭欲爲索諸葛瑾女，承以相與有好，難之，權聞而勸焉，遂爲婿。生女，權爲子和納之。權數令和修敬於承，執子婿之禮。震諸葛恪誅時亦死。",
           "subject_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0198",
-          "object_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-zhangcheng-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -291,8 +263,8 @@
           "chapter_id": "c-sanguozhi-052-zhangcheng-complete",
           "source_id": "s-sanguozhi-052-zhangcheng-complete",
           "paragraph_id": "c-sanguozhi-052-zhangcheng-complete:line032",
-          "quote": "承字仲嗣，少以才學知名，與諸葛瑾、歩騭、嚴畯相友善。權爲驃騎將軍，辟西曹掾，出爲長沙西部都尉。討平山寇，得精兵萬五千人。後爲濡須都督、奮威將軍，封都鄕侯，領部曲五千人。承爲人壯毅忠讜，能甄識人物，拔彭城蔡款、南陽謝景於孤微童幼，後並爲國士，款至衞尉，景豫章太守。又諸葛恪年少時，眾人奇其英才。承言終敗諸葛氏者，元遜也。勤於長進，篤於物類，凡在庶幾之流，無不造門，年六十七，赤烏七年卒，謚曰定侯。子震嗣。初，承喪妻，昭欲爲索諸葛瑾女，承以相與有好，難之，權聞而勸焉，遂爲婿。生女，權爲子和納之。權數令和修敬於承，執子婿之禮。震諸葛恪誅時亦死。",
-          "person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0198"
+          "person_mention_id": "c-sanguozhi-052-zhangcheng-complete:line032:m0198",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-zhangcheng-complete.json"
         }
       ],
       "interpretation_note": "依本來源登記。",

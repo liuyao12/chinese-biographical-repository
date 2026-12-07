@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王晙，滄州景城人，徙家於洛陽。祖有方，岷州刺史。晙弱冠明經擢第，曆遷殿中侍御史，加朝散大夫。",
       "paragraph_ids": [
         "c-jiutangshu-093-tang93:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-jiutangshu-093",
       "chapter_id": "c-jiutangshu-093-tang93",
       "source_id": "s-jiutangshu-093-tang93-ws2588711",
-      "work_title": "舊唐書"
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/093-tang93.json",
+      "quote_span": [
+        0,
+        46
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,44 +68,14 @@
       "work_id": "w-jiutangshu",
       "book_id": "b-jiutangshu-089",
       "source_id": "s-jiutangshu-089-tang89-ws2589393",
-      "source": {
-        "title": "舊唐書卷89·王方慶傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=舊唐書/卷89&oldid=2589393",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=舊唐書/卷89&oldid=2589393",
-        "revision_id": 2589393,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定數位見證；未核武英殿本書影。",
-        "extent": "王方慶傳的指定句段，用於親屬、身份、任官及紀年查核。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "王方慶傳"
-      }
+      "chapter_ref": "data/corpus/jiutangshu/089-tang89.json"
     },
     {
       "chapter_id": "c-jiutangshu-093-tang93",
       "work_id": "w-jiutangshu",
       "book_id": "b-jiutangshu-093",
       "source_id": "s-jiutangshu-093-tang93-ws2588711",
-      "source": {
-        "title": "舊唐書卷93·景城王晙傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=舊唐書/卷93&oldid=2588711",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=舊唐書/卷93&oldid=2588711",
-        "revision_id": 2588711,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定數位見證；未核武英殿本書影。",
-        "extent": "景城王晙傳的指定句段，用於親屬、身份、任官及紀年查核。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "景城王晙傳"
-      }
+      "chapter_ref": "data/corpus/jiutangshu/093-tang93.json"
     }
   ],
   "relations": [],
@@ -134,8 +108,8 @@
           "chapter_id": "c-jiutangshu-093-tang93",
           "source_id": "s-jiutangshu-093-tang93-ws2588711",
           "paragraph_id": "c-jiutangshu-093-tang93:p001",
-          "quote": "王晙，滄州景城人，徙家於洛陽。祖有方，岷州刺史。晙弱冠明經擢第，曆遷殿中侍御史，加朝散大夫。",
-          "person_mention_id": "c-jiutangshu-093-tang93:p001:m0000"
+          "person_mention_id": "c-jiutangshu-093-tang93:p001:m0000",
+          "quote_passage_ref": "data/corpus/jiutangshu/093-tang93.json"
         }
       ],
       "rationale": "同書分別記為王方慶少子與景城人、祖有方；即使同名同官，祖父家系與長傳仕歷有別。",

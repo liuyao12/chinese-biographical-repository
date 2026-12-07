@@ -1,9 +1,11 @@
 # coding: utf-8
-import json
 import unittest
 from pathlib import Path
+
+from stored_documents import read_document
+
 ROOT=Path(__file__).resolve().parents[1]
-def read(p):return json.loads((ROOT/p).read_text())
+def read(p):return read_document(ROOT / p)
 def para(n,i):return next(p for p in read(f'corpus/shiji/{n:03}.json')['paragraphs'] if p['id'].endswith(f':p{i:03}'))
 def ids(p,s):return {m['person_id'] for m in p['mentions'] if m['surface']==s and m['kind']=='person'}
 
@@ -111,7 +113,10 @@ class ZhangCourtIdentityTests(unittest.TestCase):
         self.assertEqual((m['surface'],m['kind'],m['person_id']),('太子','unresolved',None))
         proposal=c['annotation']['title_proposals'][0]
         b=read('exports/persons/yqp_nlb_p1p_AH.json')
-        self.assertIn(proposal,b['title_proposals'])
+        stored = next(row for row in b['title_proposals'] if row['id'] == proposal['id'])
+        self.assertEqual(stored, proposal)
+        self.assertFalse(any(row['title'] == proposal['title'] for row in b['title_holdings']
+                             if row['person_id'] == proposal['person_id']))
         self.assertEqual((proposal['person_id'],proposal['outcome']),('yqp_nlb_p1p_AH','not_enacted'))
         hui=read('exports/persons/yqp_nlb_p1p_AA.json')
         self.assertNotIn(m['id'],{x['id'] for x in hui['mentions']})

@@ -22,7 +22,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之節義理可觀性不好老荘之書每讀不過數十行輒棄之曰此矯誣之説不近人情必非老子所作老聃習禮仲尼所師豈設敗法之書以亂先王之敎袁生所謂家人筐篋中物不可揚於王庭也",
       "paragraph_ids": [
         "c-weishu-weishou-035-cuihao:p007"
       ],
@@ -55,7 +54,12 @@
       "book_id": "b-weishu-weishou-035",
       "chapter_id": "c-weishu-weishou-035-cuihao",
       "source_id": "s-weishu-weishou-035-cuihao",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/035-cuihao.json",
+      "quote_span": [
+        109,
+        185
+      ]
     },
     {
       "number": 57,
@@ -66,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "因難免乎末世，然權不能容，非曠宇也。陸績之於揚《玄》，是仲尼之左丘明，老聘之嚴周矣；以瑚璉之器，而作守南越，不亦賊夫人歟！張溫才藻俊茂，而智防未備，用致艱患。駱統抗明大義，辭切理至，值權方閉不開。陸瑁篤義規諫，君子有稱焉。吾粲、朱據遭罹屯蹇，以正喪身，悲夫！",
       "paragraph_ids": [
         "c-sanguozhi-057-appraisal:line099"
       ],
@@ -90,7 +93,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-appraisal",
       "source_id": "s-sanguozhi-057-appraisal",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-appraisal.json",
+      "quote_span": [
+        10,
+        139
+      ]
     }
   ],
   "table_occurrences": [],
@@ -100,56 +108,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-appraisal",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第99至99行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-appraisal/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-appraisal.json"
     },
     {
       "chapter_id": "c-weishu-weishou-035-cuihao",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-035",
       "source_id": "s-weishu-weishou-035-cuihao",
-      "source": {
-        "title": "魏書／卷三十五／崔浩",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0020/17b6525eb5aaa878b9640f5a61e90da934ce5fc4/KR2a0020_035.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0020/17b6525eb5aaa878b9640f5a61e90da934ce5fc4/KR2a0020_035.txt",
-        "revision_id": "17b6525eb5aaa878b9640f5a61e90da934ce5fc4",
-        "source_commit": "17b6525eb5aaa878b9640f5a61e90da934ce5fc4",
-        "raw_file_sha256": "190464d83516b3ce4ba11cfcde8cf2a25714bf0acfa86ec67bbf54c46fbc1422",
-        "raw_path": "sources/weishu-weishou/KR2a0020_035-17b6525.txt",
-        "accessed_on": "2026-10-20",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "完整崔浩本傳、史臣論及附清考證；不含空白、卷題、頁標",
-        "text_scope": "complete_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "只去物理空白、¶、頁標；原字及一對一座標保留。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/035-cuihao.json"
     }
   ],
   "relations": [],

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "黃武中卒。子楷，襲爵領兵。",
       "paragraph_ids": [
         "c-sanguozhi-055-xusheng:line114"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-xusheng",
       "source_id": "s-sanguozhi-055-xusheng",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-xusheng.json",
+      "quote_span": [
+        0,
+        13
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-xusheng",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第104至114行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-xusheng/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-xusheng.json"
     }
   ],
   "relations": [
@@ -93,8 +77,8 @@
           "chapter_id": "c-sanguozhi-055-xusheng",
           "source_id": "s-sanguozhi-055-xusheng",
           "paragraph_id": "c-sanguozhi-055-xusheng:line112",
-          "quote": "後魏文帝大出，有渡江之志，盛建計從建業築圍，作薄落，圍上設假樓，江中浮船。諸將以爲無益，盛不聽，固立之。文帝到廣陵，望圍愕然，彌漫數百里，而江水盛長，便引軍退。諸將乃伏。",
-          "object_person_mention_id": "c-sanguozhi-055-xusheng:line112:m0013"
+          "object_person_mention_id": "c-sanguozhi-055-xusheng:line112:m0013",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-xusheng.json"
         },
         {
           "work_id": "w-sanguozhi",
@@ -102,8 +86,8 @@
           "chapter_id": "c-sanguozhi-055-xusheng",
           "source_id": "s-sanguozhi-055-xusheng",
           "paragraph_id": "c-sanguozhi-055-xusheng:line114",
-          "quote": "黃武中卒。子楷，襲爵領兵。",
-          "subject_person_mention_id": "c-sanguozhi-055-xusheng:line114:m0006"
+          "subject_person_mention_id": "c-sanguozhi-055-xusheng:line114:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-xusheng.json"
         }
       ],
       "interpretation_note": "徐盛傳末黃武中卒，子楷襲爵。卷中正文112後有兩則夾注；主文下一段114承前。",
@@ -160,8 +144,8 @@
           "chapter_id": "c-sanguozhi-055-xusheng",
           "source_id": "s-sanguozhi-055-xusheng",
           "paragraph_id": "c-sanguozhi-055-xusheng:line112",
-          "quote": "後魏文帝大出，有渡江之志，盛建計從建業築圍，作薄落，圍上設假樓，江中浮船。諸將以爲無益，盛不聽，固立之。文帝到廣陵，望圍愕然，彌漫數百里，而江水盛長，便引軍退。諸將乃伏。",
-          "object_person_mention_id": "c-sanguozhi-055-xusheng:line112:m0013"
+          "object_person_mention_id": "c-sanguozhi-055-xusheng:line112:m0013",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-xusheng.json"
         },
         {
           "work_id": "w-sanguozhi",
@@ -169,8 +153,8 @@
           "chapter_id": "c-sanguozhi-055-xusheng",
           "source_id": "s-sanguozhi-055-xusheng",
           "paragraph_id": "c-sanguozhi-055-xusheng:line114",
-          "quote": "黃武中卒。子楷，襲爵領兵。",
-          "subject_person_mention_id": "c-sanguozhi-055-xusheng:line114:m0006"
+          "subject_person_mention_id": "c-sanguozhi-055-xusheng:line114:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-xusheng.json"
         }
       ],
       "interpretation_note": "徐盛傳末黃武中卒，子楷襲爵。卷中正文112後有兩則夾注；主文下一段114承前。",

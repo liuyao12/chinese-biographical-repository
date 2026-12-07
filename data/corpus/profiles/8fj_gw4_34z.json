@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劒乗輿中官俱止禁中又曰給事黄門侍郎六百石無員掌侍從左右給事中使關通中外應劭曰黄門侍郎每日暮向青瑣門拜謂之夕郎輿服志曰禁門曰黄闥以中人主之故號曰黄門令然則黄門郎給事黄闥之内故曰黄門郎夲既無員於此各置六人也獻帝起居注曰自誅黄門後侍中侍郎出入禁中機事頗露由是王允乃奏侍中黄門不得出",
       "paragraph_ids": [
         "c-houhanshu-009-xiandi-early:accession-zhongping06-note-03-1"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-houhanshu-009",
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/009.json",
+      "quote_span": [
+        96,
+        233
+      ]
     },
     {
       "number": 52,
@@ -57,7 +61,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "时汝南主簿应劭议宜为旧君讳，论者皆互有异同，事在《风俗通》。",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line012-pei01-01",
         "c-sanguozhi-052-zhangzhao-complete:line012-pei01-02"
@@ -91,7 +94,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        0,
+        30
+      ]
     },
     {
       "number": 62,
@@ -102,7 +110,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "舊事蕩滅，君少長五都，游臣四方，華裔成敗，皆當聞見，何不記述而有裁成？應仲遠作《風俗通》，崔子真作《政論》，蔡伯喈作《勸學篇》，史遊作《急就章》，猶皆行於世，便成沒而不朽。僕雖無才，非志不立，故疾沒世而無聞焉，所以自強不息也。況國史明乎得失之跡，俱取散悉，此可兼濟，何必圍棋然",
       "paragraph_ids": [
         "c-jinshu-062-zuna:p002"
       ],
@@ -126,7 +133,12 @@
       "book_id": "b-jinshu-062",
       "chapter_id": "c-jinshu-062-zuna",
       "source_id": "s-jinshu-062-zuna-ws2629226",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/062-zuna.json",
+      "quote_span": [
+        175,
+        313
+      ]
     }
   ],
   "table_occurrences": [],
@@ -136,81 +148,21 @@
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "source": {
-        "title": "後漢書卷九：孝獻帝紀第九（兩完整年單元）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-19",
-        "extent": "raw13–40開篇及中平六年全年；41–66初平元年全年；67起二年未收。正文、唐注、宋校獨立19容器。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；固定WYG數位見證，未校圖。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": {},
-          "source_layering": "保底本文字；僅去版面頁標／分行符／注括號，正文唐注宋校分層，逐字raw_runs可回查。"
-        },
-        "response_sha256": "e0459bbe8ebcc6a3bf0ac881302a830b7b8b77284da70faf0723686b9c9bbba5",
-        "source_blob_sha": "1d565549277da141b973c906f61aeef06cff7d7e",
-        "raw_path": "sources/houhanshu/009-kr6db36b6-xiandi-fixed.txt"
-      }
+      "chapter_ref": "data/corpus/houhanshu/009.json"
     },
     {
       "chapter_id": "c-jinshu-062-zuna",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-062",
       "source_id": "s-jinshu-062-zuna-ws2629226",
-      "source": {
-        "title": "晉書卷六十二·祖納",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629226",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629226",
-        "revision_id": 2629226,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十二·祖納",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin062-roll/ws2629226.wikitext",
-        "raw_file_sha256": "cdb75f1a3d5f12219a75831e0c8c7cfc202c1edf76086c07267a40f7251f3a7b",
-        "collation_witnesses": [
-          "source-evidence/jin062-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/062-zuna.json"
     },
     {
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     }
   ],
   "relations": [],
@@ -227,7 +179,6 @@
       "additional_names": [],
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "paragraph_id": "c-houhanshu-009-xiandi-early:accession-zhongping06-note-03-1",
-      "quote": "續漢志曰侍中比二千石無員漢官儀曰侍中左蟬右貂夲秦丞相史往来殿中故謂之侍中分掌乗輿服物下至褻器虎子之屬武帝時孔安國為侍中以其儒者特聽掌御坐唾壺朝廷榮之至東京時屬少府亦無員駕出則一人負傳國璽操斬蛇劒乗輿中官俱止禁中又曰給事黄門侍郎六百石無員掌侍從左右給事中使關通中外應劭曰黄門侍郎每日暮向青瑣門拜謂之夕郎輿服志曰禁門曰黄闥以中人主之故號曰黄門令然則黄門郎給事黄闥之内故曰黄門郎夲既無員於此各置六人也獻帝起居注曰自誅黄門後侍中侍郎出入禁中機事頗露由是王允乃奏侍中黄門不得出入不通賔客自此始也",
       "note": "依009本單元原字拆分或明名；未知構件不由registry label補齊。",
       "status": "editorial_provisional",
       "human_reviewed": false,
@@ -238,13 +189,14 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:accession-zhongping06-note-03-1",
-          "quote": "續漢志曰侍中比二千石無員漢官儀曰侍中左蟬右貂夲秦丞相史往来殿中故謂之侍中分掌乗輿服物下至褻器虎子之屬武帝時孔安國為侍中以其儒者特聽掌御坐唾壺朝廷榮之至東京時屬少府亦無員駕出則一人負傳國璽操斬蛇劒乗輿中官俱止禁中又曰給事黄門侍郎六百石無員掌侍從左右給事中使關通中外應劭曰黄門侍郎每日暮向青瑣門拜謂之夕郎輿服志曰禁門曰黄闥以中人主之故號曰黄門令然則黄門郎給事黄闥之内故曰黄門郎夲既無員於此各置六人也獻帝起居注曰自誅黄門後侍中侍郎出入禁中機事頗露由是王允乃奏侍中黄門不得出入不通賔客自此始也",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06-note-03-1:m0131"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:accession-zhongping06-note-03-1:m0131",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
-      "source_id": "s-houhanshu-009-xiandi-early"
+      "source_id": "s-houhanshu-009-xiandi-early",
+      "quote_passage_ref": "data/corpus/houhanshu/009.json"
     }
   ],
   "source_reading_cases": [

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "隗伯父訥，字令言，有人倫鑒識。初入洛，見諸名士而歎曰：「王夷甫太鮮明，樂彥輔我所敬，張茂先我所不解，周弘武巧於用短，杜方叔拙于用長。」終於司隸校尉。",
       "paragraph_ids": [
         "c-jinshu-069-liune:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-069",
       "chapter_id": "c-jinshu-069-liune",
       "source_id": "s-jinshu-069-liune-ws2012453",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/069-liune.json",
+      "quote_span": [
+        0,
+        74
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,26 +58,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-069",
       "source_id": "s-jinshu-069-liune-ws2012453",
-      "source": {
-        "title": "晉書卷六十九·劉訥",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "revision_id": 2012453,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十九·劉訥",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin069-roll/ws2012453.wikitext",
-        "raw_file_sha256": "c1e20b58e336495080becb68c3823ada28de1d6cfd202a74c22e053615cc9adf",
-        "collation_witnesses": [
-          "source-evidence/jin069-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/069-liune.json"
     }
   ],
   "relations": [
@@ -92,9 +77,9 @@
           "chapter_id": "c-jinshu-069-liune",
           "source_id": "s-jinshu-069-liune-ws2012453",
           "paragraph_id": "c-jinshu-069-liune:p001",
-          "quote": "隗伯父訥，字令言，有人倫鑒識。初入洛，見諸名士而歎曰：「王夷甫太鮮明，樂彥輔我所敬，張茂先我所不解，周弘武巧於用短，杜方叔拙于用長。」終於司隸校尉。",
           "subject_person_mention_id": "c-jinshu-069-liune:p001:m0000",
-          "object_person_mention_id": "c-jinshu-069-liune:p001:m0003"
+          "object_person_mention_id": "c-jinshu-069-liune:p001:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/069-liune.json"
         }
       ],
       "status": "source_attested",
@@ -145,9 +130,9 @@
           "chapter_id": "c-jinshu-069-liune",
           "source_id": "s-jinshu-069-liune-ws2012453",
           "paragraph_id": "c-jinshu-069-liune:p001",
-          "quote": "隗伯父訥，字令言，有人倫鑒識。初入洛，見諸名士而歎曰：「王夷甫太鮮明，樂彥輔我所敬，張茂先我所不解，周弘武巧於用短，杜方叔拙于用長。」終於司隸校尉。",
           "subject_person_mention_id": "c-jinshu-069-liune:p001:m0000",
-          "object_person_mention_id": "c-jinshu-069-liune:p001:m0003"
+          "object_person_mention_id": "c-jinshu-069-liune:p001:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/069-liune.json"
         }
       ],
       "status": "source_attested",

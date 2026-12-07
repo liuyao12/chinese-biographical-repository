@@ -1,8 +1,15 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
+import {indexDemographicReadings, summarizeDemographics} from '../assets/person-demographics.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
+// Display choices from the concluding list in 《史記·高祖本紀》 and
+// the opening of 〈楚元王世家〉. The holdings link to the original passages.
+const HAN_HEADING_HOLDINGS = new Set([
+  'th-shiji008-138', 'th-shiji008-139', 'th-shiji008-140',
+  'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001'
+]);
 export async function activeIds(root) {
   const index=JSON.parse(await fs.readFile(path.join(root,'data/corpus/profiles/index.json'),'utf8'));
   if(!Array.isArray(index.profiles))throw Error('invalid profile index');
@@ -10,8 +17,77 @@ export async function activeIds(root) {
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate profile ID');
   return ids;
 }
+function titleClaimKey(kind, record) {
+  if (typeof record.id === 'string' && record.id) return JSON.stringify([kind, record.id]);
+  if (kind === 'name' && ['person_id','paragraph_id','title'].every(key => typeof record[key] === 'string' && record[key])) {
+    return JSON.stringify([kind, record.person_id, record.paragraph_id, record.title]);
+  }
+  return '';
+}
+
+async function loadTitleDynasties(root) {
+  let registry;
+  try { registry = JSON.parse(await fs.readFile(path.join(root, 'data/corpus/title-dynasties.json'), 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return new Map(); throw error; }
+  if (registry.schema_version !== 1 || registry.record_type !== 'title_dynasty_attributions'
+      || registry.status !== 'editorial_attribution' || !Array.isArray(registry.dynasties)) {
+    throw Error('invalid title dynasty attributions');
+  }
+  const map = new Map();
+  for (const {dynasty, claims} of registry.dynasties) {
+    if (!/^\p{Script=Han}{1,8}$/u.test(dynasty) || !Array.isArray(claims) || !claims.length) {
+      throw Error('invalid title dynasty group');
+    }
+    for (const claim of claims) {
+      const key = titleClaimKey(claim.kind, claim);
+      if (!['holding','name'].includes(claim.kind) || !key || map.has(key)) {
+        throw Error('invalid or duplicate title dynasty citation');
+      }
+      map.set(key, dynasty);
+    }
+  }
+  return map;
+}
+
+function titleYear(bound) {
+  const date = bound?.normalized_date;
+  if (bound?.status !== 'source_event' || bound.normalized_date_range
+      || !Array.isArray(bound.evidence) || !bound.evidence.length
+      || !Number.isInteger(date?.era_year) || date.era_year < 1 || date.era_year > 9999
+      || !['BCE', 'CE'].includes(date.era)) return null;
+  return date.era === 'BCE' ? -date.era_year : date.era_year;
+}
+
+function boundedTitleHoldings(profile, own, titleDynasties) {
+  const rows = [];
+  for (const holding of profile.titles || []) {
+    if (!own.has(holding.person_id) || holding.status !== 'source_attested'
+        || !['imperial_rank','royal_rank','noble_rank'].includes(holding.kind)
+        || ['attestation','posthumous_grant'].includes(holding.mode)
+        || !holding.id || !holding.title || !holding.evidence?.length) continue;
+    const start = titleYear(holding.effective_period?.start);
+    const end = titleYear(holding.effective_period?.end);
+    if (start === null || end === null || end < start) continue;
+    const dynasty = titleDynasties.get(titleClaimKey('holding', holding));
+    rows.push({
+      id: holding.id, title: holding.title, kind: holding.kind, start_year: start, end_year: end,
+      ...(dynasty ? {dynasty} : {})
+    });
+  }
+  return rows.sort((a, b) => a.start_year - b.start_year || a.end_year - b.end_year
+    || a.id.localeCompare(b.id));
+}
+
 export async function generator(root) {
  const active = new Set(await activeIds(root));
+ const titleDynasties = await loadTitleDynasties(root);
+ const seenTitleClaims = new Set();
+ let demographicReadings = new Map();
+ try {
+   demographicReadings = indexDemographicReadings(JSON.parse(await fs.readFile(
+     path.join(root, 'data/corpus/demographic-readings.json'), 'utf8')));
+ } catch (error) { if (error.code !== 'ENOENT') throw error; }
+ const seenDemographicReadings = new Set();
  const mod=async name=>import(pathToFileURL(path.join(CODE_ROOT,'assets',name)).href);
  const [
    {traceFamily},
@@ -96,6 +172,30 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if(p.addresses?.length)out.addresses=p.addresses.map(x=>pick(x,['kind','place','place_name','source_term','label','status','interpretation_note']));
   const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=names?.clan_style?.value||names?.full_name||(names?`${names.surname||''}${names.ming||''}`:'');
   out.heading=title&&names&&name.canHead&&!partial&&personal?`${title.title} ${personal}`:partial?p.label:names&&name.canHead?`${names.title||''} ${personal}`.trim()||p.label:p.label;
+  // Keep the resolved components available even when a partial surname or
+  // an unresolved reading requires the reader to show the original heading.
+  const nameFields = pick(names, ['surname', 'ming', 'full_name']);
+  if (names?.clan_style?.value) nameFields.clan_style = names.clan_style.value;
+  const displayTitle = title?.title || names?.title
+    || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);
+  if (displayTitle) nameFields.title = displayTitle;
+  const own = new Set(p.person_ids || [p.id]);
+  const dynasties = new Set();
+  for (const [kind, records] of [['holding', p.titles], ['name', p.name_components]]) {
+    for (const record of records || []) {
+      if (!own.has(record.person_id) || !record.title) continue;
+      if (kind === 'holding' ? record.status !== 'source_attested' || !record.evidence?.length : !record.paragraph_id) continue;
+      const key = titleClaimKey(kind, record);
+      if (!titleDynasties.has(key)) continue;
+      seenTitleClaims.add(key);
+      if (record.title === displayTitle) dynasties.add(titleDynasties.get(key));
+    }
+  }
+  if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
+  if (Object.keys(nameFields).length) out.name = nameFields;
+  const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
+  if (titledPeriods.length) out.title_holdings = titledPeriods;
+  Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings));
   out.aliases=out.additional_names;
 delete out.additional_names;
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
@@ -105,6 +205,23 @@ delete out.life_summary;
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
 }
+
+// A single evidenced title in a royal or noble holding is suitable for a
+// genealogy heading. Several distinct grants need an editorial selection.
+function hereditaryHeadingTitle(profile) {
+  const own = new Set(profile.person_ids || [profile.id]);
+  const holdings = (profile.titles || []).filter(row => own.has(row.person_id)
+    && ['royal_rank', 'noble_rank'].includes(row.kind)
+    && row.status === 'source_attested' && row.evidence?.length);
+  const names = rows => [...new Set(rows.map(row => row.title).filter(Boolean))];
+  const preferred = names(holdings.filter(row => HAN_HEADING_HOLDINGS.has(row.id)));
+  if (preferred.length) return preferred.length === 1 ? preferred[0] : undefined;
+  const royal = holdings.filter(row => row.kind === 'royal_rank');
+  const ranks = royal.length ? royal : holdings;
+  const grants = names(ranks.filter(row => ['grant', 'transfer'].includes(row.mode)));
+  const candidates = grants.length ? grants : names(ranks.filter(row => row.mode === 'attestation'));
+  return candidates.length === 1 ? candidates[0] : undefined;
+}
   out.qualifications=[];
 if(name.coreConflict)out.qualifications.push('姓名異說');
 if(out.identity_unresolved)out.qualifications.push('身份未決');
@@ -112,7 +229,6 @@ if(p.relative_birth_order_decisions?.length)out.qualifications.push('排行有�
 if(p.review==='source_local_candidate')out.qualifications.push('來源局部候選');
   delete out.identity_unresolved;
 delete out.identity_distinctions_present;
-  const own = new Set(p.person_ids || [p.id]);
   for (const address of p.addresses || []) {
     if (!own.has(address.person_id) || address.status !== 'source_attested'
         || !['birth_place', 'death_place'].includes(address.relation)
@@ -146,21 +262,37 @@ delete out.identity_distinctions_present;
 out.life.ages=out.life.ages.filter(e=>e.label);
   return out;
  }
- return {load,project};
+ return {load,project,assertSourceReadings() {
+   for (const key of titleDynasties.keys()) {
+     if (!seenTitleClaims.has(key)) throw Error('unresolved title dynasty citation: ' + key);
+   }
+   for (const id of demographicReadings.keys()) {
+     if (!seenDemographicReadings.has(id)) throw Error('unresolved demographic citation: ' + id);
+   }
+ }};
 }
 export async function plan(root, ids = undefined) {
+  const complete = ids === undefined;
   ids??=await activeIds(root);
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate ID');
   const g=await generator(root),out=new Map();
   for(const id of ids){const p=await g.load(id);
   if(p.id!==id)throw Error('profile ID differs from index');
   out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(await g.project(p))+'\n');
-  }return out;
+  }
+ if (complete) g.assertSourceReadings();
+  return out;
 }
 export async function write(root) {
   const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');
   await fs.mkdir(directory,{recursive:true});
-  for(const[relative,text]of outputs)await fs.writeFile(path.join(root,relative),text);
+  for (const [relative, text] of outputs) {
+    const target = path.join(root, relative);
+    let previous;
+    try { previous = await fs.readFile(target, 'utf8'); }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+    if (previous !== text) await fs.writeFile(target, text);
+  }
   const active=new Set([...outputs.keys()].map(x=>path.basename(x)));
   for(const filename of await fs.readdir(directory))if(filename.endsWith('.json')&&!active.has(filename))await fs.unlink(path.join(directory,filename));
   return {summaries:outputs.size};

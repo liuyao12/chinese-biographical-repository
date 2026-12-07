@@ -22,7 +22,6 @@
       "raw_count": 9,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "吳書曰：權遣立信都尉馮熙聘於蜀，弔備喪也。熙字子柔，潁川人，馮異之後也。權之爲車騎，熙歷東曹掾，使蜀還，爲中大夫。後使於魏，文帝問曰：「吳王若欲脩宿好，宜當厲兵江關，縣旍巴蜀，而聞復遣脩好，必有變故。」熙曰：「臣聞西使直報問",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p054"
       ],
@@ -118,7 +117,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        0,
+        112
+      ]
     }
   ],
   "table_occurrences": [],
@@ -128,27 +132,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     }
   ],
   "relations": [],
@@ -182,8 +166,8 @@
           "chapter_id": "c-sanguozhi-047-sun-quan",
           "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
           "paragraph_id": "c-sanguozhi-047-sun-quan:p054",
-          "quote": "吳書曰：權遣立信都尉馮熙聘於蜀，弔備喪也。熙字子柔，潁川人，馮異之後也。權之爲車騎，熙歷東曹掾，使蜀還，爲中大夫。後使於魏，文帝問曰：「吳王若欲脩宿好，宜當厲兵江關，縣旍巴蜀，而聞復遣脩好，必有變故。」熙曰：「臣聞西使直報問，且以觀衅，非有謀也。」又曰：「聞吳國比年災旱，人物彫損，以大夫之明，觀之何如？」熙對曰：「吳王體量聰明，善於任使，賦政施役，每事必咨，教養賓旅，親賢愛士，賞不擇怨仇，而罰必加有罪，臣下皆感恩懷德，惟忠與義。帶甲百萬，穀帛如山，稻田沃野，民無饑歳，所謂金城湯池，強富之國也。以臣觀之，輕重之分，未可量也。」帝不悅，以陳群與熙同郡，使群誘之，啗以重利。熙不爲回。送至摩陂，欲困苦之。後又召還，未至，熙懼見迫不從，必危身辱命，乃引刀自刺。御者覺之，不得死。權聞之，垂涕曰：「此與蘇武何異？」竟死於魏。",
-          "person_mention_id": "c-sanguozhi-047-sun-quan:p054:m0010"
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p054:m0010",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
         }
       ],
       "status": "source_attested",

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。",
       "paragraph_ids": [
         "c-liangshu-016-zhang-family-clauses:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-016",
       "chapter_id": "c-liangshu-016-zhang-family-clauses",
       "source_id": "s-liangshu-016-zhang-family-clauses-ws1508503",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/016-zhang-family-clauses.json",
+      "quote_span": [
+        0,
+        17
+      ]
     },
     {
       "number": 16,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。至稷見害，女以身蔽刃，先父卒。",
       "paragraph_ids": [
         "c-liangshu-016-zhangchuyuan:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-liangshu-016",
       "chapter_id": "c-liangshu-016-zhangchuyuan",
       "source_id": "s-liangshu-016-zhangchuyuan-ws1508503",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/016-zhangchuyuan.json",
+      "quote_span": [
+        0,
+        32
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,46 +97,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-016",
       "source_id": "s-liangshu-016-zhang-family-clauses-ws1508503",
-      "source": {
-        "title": "張稷家人原句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "revision_id": 1508503,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張稷家人原句",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nanshi022-wangyun/external/liang016-ws1508503.wikitext",
-        "raw_file_sha256": "40585b42092b90ee701fe144cb1093683a0916eaa4eb4e356eec7da7e7d773e6"
-      }
+      "chapter_ref": "data/corpus/liangshu/016-zhang-family-clauses.json"
     },
     {
       "chapter_id": "c-liangshu-016-zhangchuyuan",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-016",
       "source_id": "s-liangshu-016-zhangchuyuan-ws1508503",
-      "source": {
-        "title": "張楚瑗",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508503",
-        "revision_id": 1508503,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張楚瑗",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi022-wangyun/external/liang016-ws1508503.wikitext",
-        "raw_file_sha256": "40585b42092b90ee701fe144cb1093683a0916eaa4eb4e356eec7da7e7d773e6"
-      }
+      "chapter_ref": "data/corpus/liangshu/016-zhangchuyuan.json"
     }
   ],
   "relations": [
@@ -151,9 +127,9 @@
           "chapter_id": "c-liangshu-016-zhang-family-clauses",
           "source_id": "s-liangshu-016-zhang-family-clauses-ws1508503",
           "paragraph_id": "c-liangshu-016-zhang-family-clauses:p002",
-          "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。",
           "subject_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0000"
+          "object_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/016-zhang-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -260,12 +236,12 @@
       "surface": "女",
       "person_id": "ant_dk4_dds_A",
       "referent_role": "third_person",
-      "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。至稷見害，女以身蔽刃，先父卒。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-liangshu-016-zhangchuyuan",
       "book_id": "b-liangshu-016",
       "work_id": "w-liangshu",
-      "source_id": "s-liangshu-016-zhangchuyuan-ws1508503"
+      "source_id": "s-liangshu-016-zhangchuyuan-ws1508503",
+      "quote_passage_ref": "data/corpus/liangshu/016-zhangchuyuan.json"
     }
   ],
   "person_ids": [
@@ -291,9 +267,9 @@
           "chapter_id": "c-liangshu-016-zhang-family-clauses",
           "source_id": "s-liangshu-016-zhang-family-clauses-ws1508503",
           "paragraph_id": "c-liangshu-016-zhang-family-clauses:p002",
-          "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。",
           "subject_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0000"
+          "object_person_mention_id": "c-liangshu-016-zhang-family-clauses:p002:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/016-zhang-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -324,8 +300,8 @@
           "chapter_id": "c-liangshu-016-zhangchuyuan",
           "source_id": "s-liangshu-016-zhangchuyuan-ws1508503",
           "paragraph_id": "c-liangshu-016-zhangchuyuan:p001",
-          "quote": "稷長女楚瑗，適會稽孔氏，無子歸宗。至稷見害，女以身蔽刃，先父卒。",
-          "person_mention_id": "c-liangshu-016-zhangchuyuan:p001:m0003"
+          "person_mention_id": "c-liangshu-016-zhangchuyuan:p001:m0003",
+          "quote_passage_ref": "data/corpus/liangshu/016-zhangchuyuan.json"
         }
       ],
       "status": "source_attested",

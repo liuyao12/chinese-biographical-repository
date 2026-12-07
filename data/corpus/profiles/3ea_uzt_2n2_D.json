@@ -46,8 +46,8 @@
           "source_id": "s-songshu-066-heshangzhi-uncle-line-ws2069104",
           "chapter_id": "c-songshu-066-heshangzhi-uncle-line",
           "paragraph_id": "c-songshu-066-heshangzhi-uncle-line:p001",
-          "quote": "何尚之字彥德，廬江灊人也。曾祖準，高尚不應徵辟。祖惔，南康太守。父叔度",
-          "person_mention_id": "c-songshu-066-heshangzhi-uncle-line:p001:m0025"
+          "person_mention_id": "c-songshu-066-heshangzhi-uncle-line:p001:m0025",
+          "quote_passage_ref": "data/corpus/songshu/066-heshangzhi-uncle-line.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "何尚之字彥德，廬江灊人也。曾祖準，高尚不應徵辟。祖惔，南康太守。父叔度",
       "paragraph_ids": [
         "c-songshu-066-heshangzhi-uncle-line:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-songshu-066",
       "chapter_id": "c-songshu-066-heshangzhi-uncle-line",
       "source_id": "s-songshu-066-heshangzhi-uncle-line-ws2069104",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/066-heshangzhi-uncle-line.json",
+      "quote_span": [
+        0,
+        35
+      ]
     },
     {
       "number": 93,
@@ -104,7 +108,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "拜散騎郎，不起。年四十七卒。昇平元年，追贈金紫光祿大夫，封晉興縣侯。子惔以父素行高潔，表讓不受。三子：放、惔、澄。放繼充。",
       "paragraph_ids": [
         "c-jinshu-093-heyu-grandfather-context:p001"
       ],
@@ -137,7 +140,12 @@
       "book_id": "b-jinshu-093",
       "chapter_id": "c-jinshu-093-heyu-grandfather-context",
       "source_id": "s-jinshu-093-heyu-grandfather-context-ws1548000",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/093-heyu-grandfather-context.json",
+      "quote_span": [
+        109,
+        170
+      ]
     },
     {
       "number": 93,
@@ -148,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "惔子元度，西陽太守；次叔度，太常卿、尚書。",
       "paragraph_ids": [
         "c-jinshu-093-heyu-he-shudu:p001"
       ],
@@ -172,7 +179,12 @@
       "book_id": "b-jinshu-093",
       "chapter_id": "c-jinshu-093-heyu-he-shudu",
       "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/093-heyu-he-shudu.json",
+      "quote_span": [
+        0,
+        21
+      ]
     }
   ],
   "table_occurrences": [],
@@ -182,81 +194,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-093",
       "source_id": "s-jinshu-093-heyu-grandfather-context-ws1548000",
-      "source": {
-        "title": "晉書卷93·何准、何澄及大司農融家系原句",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1548000",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1548000",
-        "revision_id": 1548000,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "何瑀身份所繫父系的固定原行，按原書分錄。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-chuaicontext/ws1548000.wikitext",
-        "raw_file_sha256": "8fc7f8b8a8a5a33a18c016006082a49f92e418f8fba965e1068b3e4e2016ff7e",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/jinshu/093-heyu-grandfather-context.json"
     },
     {
       "chapter_id": "c-jinshu-093-heyu-he-shudu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-093",
       "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
-      "source": {
-        "title": "晉書卷93·何惔二子",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1548000",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1548000",
-        "revision_id": 1548000,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-chuaicontext/ws1548000.wikitext",
-        "raw_file_sha256": "8fc7f8b8a8a5a33a18c016006082a49f92e418f8fba965e1068b3e4e2016ff7e",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/jinshu/093-heyu-he-shudu.json"
     },
     {
       "chapter_id": "c-songshu-066-heshangzhi-uncle-line",
       "work_id": "w-songshu",
       "book_id": "b-songshu-066",
       "source_id": "s-songshu-066-heshangzhi-uncle-line-ws2069104",
-      "source": {
-        "title": "宋書卷66·何尚之家世",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2069104",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2069104",
-        "revision_id": 2069104,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu066-ws2069104.wikitext",
-        "raw_file_sha256": "671045acf8eb033bd02cd9b1e4bd1f0b43ebe2005d0bf7b0b8706d64dce57cec",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/066-heshangzhi-uncle-line.json"
     }
   ],
   "relations": [
@@ -277,9 +229,9 @@
           "source_id": "s-jinshu-093-heyu-grandfather-context-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-grandfather-context",
           "paragraph_id": "c-jinshu-093-heyu-grandfather-context:p001",
-          "quote": "何准，字幼道，穆章皇后父也。高尚寡欲，弱冠知名，州府交辟，並不就。兄充為驃騎將軍，勸其令仕，准曰：「第五之名何滅驃騎？」准兄弟中第五，故有此言。充居宰輔之重，權傾一時，而准散帶衡門，不及人事，唯誦佛經，修營塔廟而已。徵拜散騎郎，不起。年四十七卒。昇平元年，追贈金紫光祿大夫，封晉興縣侯。子惔以父素行高潔，表讓不受。三子：放、惔、澄。放繼充。",
           "subject_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0162",
-          "object_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-grandfather-context.json"
         }
       ],
       "status": "source_attested",
@@ -305,9 +257,9 @@
           "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-he-shudu",
           "paragraph_id": "c-jinshu-093-heyu-he-shudu:p001",
-          "quote": "惔子元度，西陽太守；次叔度，太常卿、尚書。",
           "subject_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0011",
-          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-he-shudu.json"
         }
       ],
       "status": "source_attested",
@@ -333,9 +285,9 @@
           "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-he-shudu",
           "paragraph_id": "c-jinshu-093-heyu-he-shudu:p001",
-          "quote": "惔子元度，西陽太守；次叔度，太常卿、尚書。",
           "subject_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0002",
-          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-he-shudu.json"
         }
       ],
       "status": "source_attested",
@@ -374,9 +326,9 @@
           "source_id": "s-jinshu-093-heyu-grandfather-context-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-grandfather-context",
           "paragraph_id": "c-jinshu-093-heyu-grandfather-context:p001",
-          "quote": "何准，字幼道，穆章皇后父也。高尚寡欲，弱冠知名，州府交辟，並不就。兄充為驃騎將軍，勸其令仕，准曰：「第五之名何滅驃騎？」准兄弟中第五，故有此言。充居宰輔之重，權傾一時，而准散帶衡門，不及人事，唯誦佛經，修營塔廟而已。徵拜散騎郎，不起。年四十七卒。昇平元年，追贈金紫光祿大夫，封晉興縣侯。子惔以父素行高潔，表讓不受。三子：放、惔、澄。放繼充。",
           "subject_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0162",
-          "object_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-grandfather-context:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-grandfather-context.json"
         }
       ],
       "status": "source_attested",
@@ -402,9 +354,9 @@
           "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-he-shudu",
           "paragraph_id": "c-jinshu-093-heyu-he-shudu:p001",
-          "quote": "惔子元度，西陽太守；次叔度，太常卿、尚書。",
           "subject_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0011",
-          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-he-shudu.json"
         }
       ],
       "status": "source_attested",
@@ -430,9 +382,9 @@
           "source_id": "s-jinshu-093-heyu-he-shudu-ws1548000",
           "chapter_id": "c-jinshu-093-heyu-he-shudu",
           "paragraph_id": "c-jinshu-093-heyu-he-shudu:p001",
-          "quote": "惔子元度，西陽太守；次叔度，太常卿、尚書。",
           "subject_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0002",
-          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000"
+          "object_person_mention_id": "c-jinshu-093-heyu-he-shudu:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/093-heyu-he-shudu.json"
         }
       ],
       "status": "source_attested",

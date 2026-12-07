@@ -36,8 +36,8 @@
           "chapter_id": "c-sanguozhi-055-lingtong",
           "source_id": "s-sanguozhi-055-lingtong",
           "paragraph_id": "c-sanguozhi-055-lingtong:line101",
-          "quote": "二子烈、封，年各數歲，權內養於宮，愛待與諸子同，賔客進見，呼示之曰：「此吾虎子也。」及八九歲，令葛光教之讀書，十日一令乘馬，追錄統功，封烈亭侯，還其故兵。後烈有罪免，封復襲爵領兵。",
-          "person_mention_id": "c-sanguozhi-055-lingtong:line101:m0002"
+          "person_mention_id": "c-sanguozhi-055-lingtong:line101:m0002",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-lingtong.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "有二子烈、封，",
       "paragraph_ids": [
         "c-jiankang-shilu-001-lingtong-wu055:p003"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-jiankang-shilu-001",
       "chapter_id": "c-jiankang-shilu-001-lingtong-wu055",
       "source_id": "s-jiankang-shilu-001-lingtong-wu055",
-      "work_title": "建康實錄"
+      "work_title": "建康實錄",
+      "chapter_ref": "data/corpus/jiankang-shilu/001-lingtong-wu055.json",
+      "quote_span": [
+        0,
+        7
+      ]
     },
     {
       "number": 55,
@@ -104,7 +108,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "二子烈、封，年各數歲，權內養於宮，愛待與諸子同，賔客進見，呼示之曰：「此吾虎子也。」及八九歲，令葛光教之讀書，十日一令乘馬，追錄統功，封烈亭侯，還其故兵。後烈有罪免，封復襲爵領兵。",
       "paragraph_ids": [
         "c-sanguozhi-055-lingtong:line101"
       ],
@@ -146,7 +149,12 @@
       "book_id": "b-sanguozhi-055",
       "chapter_id": "c-sanguozhi-055-lingtong",
       "source_id": "s-sanguozhi-055-lingtong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/055-lingtong.json",
+      "quote_span": [
+        0,
+        90
+      ]
     }
   ],
   "table_occurrences": [],
@@ -156,50 +164,14 @@
       "work_id": "w-jiankang-shilu",
       "book_id": "b-jiankang-shilu-001",
       "source_id": "s-jiankang-shilu-001-lingtong-wu055",
-      "source": {
-        "title": "建康實錄卷一凌統卒年與賜養",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2389050",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2389050",
-        "edition": "維基文庫固定修訂",
-        "extent": "具名互證原句。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "revision_id": 2389050,
-        "raw_path": "source-evidence/sanguozhi055-roll-close/external/jiankang001-ws2389050.wikitext",
-        "wikitext_sha256": "773d7472ea358c7f40ec9ce7ace43f3644dd2c7f6f7e546010ad4721e9f8cefb",
-        "raw_file_sha256": "773d7472ea358c7f40ec9ce7ace43f3644dd2c7f6f7e546010ad4721e9f8cefb"
-      }
+      "chapter_ref": "data/corpus/jiankang-shilu/001-lingtong-wu055.json"
     },
     {
       "chapter_id": "c-sanguozhi-055-lingtong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-055",
       "source_id": "s-sanguozhi-055-lingtong",
-      "source": {
-        "title": "三國志卷五十五·吳書十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603286",
-        "revision_id": 2603286,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第89至101行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi055-commanders/sanguozhi055-ws2603286.wikitext",
-        "raw_file_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "wikitext_sha256": "af14d36115960881146ec95d5fdf1087db58e28d3ea95541bb050a8d63778f2e",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi055-lingtong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/055-lingtong.json"
     }
   ],
   "relations": [
@@ -218,9 +190,9 @@
           "chapter_id": "c-sanguozhi-055-lingtong",
           "source_id": "s-sanguozhi-055-lingtong",
           "paragraph_id": "c-sanguozhi-055-lingtong:line101",
-          "quote": "二子烈、封，年各數歲，權內養於宮，愛待與諸子同，賔客進見，呼示之曰：「此吾虎子也。」及八九歲，令葛光教之讀書，十日一令乘馬，追錄統功，封烈亭侯，還其故兵。後烈有罪免，封復襲爵領兵。",
           "subject_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0002",
-          "object_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0064"
+          "object_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0064",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-lingtong.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -255,9 +227,9 @@
           "chapter_id": "c-sanguozhi-055-lingtong",
           "source_id": "s-sanguozhi-055-lingtong",
           "paragraph_id": "c-sanguozhi-055-lingtong:line101",
-          "quote": "二子烈、封，年各數歲，權內養於宮，愛待與諸子同，賔客進見，呼示之曰：「此吾虎子也。」及八九歲，令葛光教之讀書，十日一令乘馬，追錄統功，封烈亭侯，還其故兵。後烈有罪免，封復襲爵領兵。",
           "subject_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0002",
-          "object_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0064"
+          "object_person_mention_id": "c-sanguozhi-055-lingtong:line101:m0064",
+          "quote_passage_ref": "data/corpus/sanguozhi/055-lingtong.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

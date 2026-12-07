@@ -21,7 +21,6 @@
       "raw_count": 8,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《漢晉春秋》曰：初霍弋遣楊稷、毛炅等戍，與之誓曰：「若賊圍城，未百日而降者，家屬誅；若過百日而城沒者，刺史受其罪。」稷等日未滿而糧盡，乞降於璜。璜不許，而給糧使守。吳人並諫，璜曰：「霍弋已死，無能來者，可須其糧盡，然後乃受，使彼",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p021"
       ],
@@ -108,7 +107,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        0,
+        114
+      ]
     },
     {
       "number": 57,
@@ -119,7 +123,6 @@
       "raw_count": 9,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "爨穀為交阯太守，谷又死，更遣巴西馬融代之。融病卒，南中監軍霍弋又遣犍為楊稷代融，與將軍毛炅，九真太守董元，牙門孟幹、孟通、李松、王業、爨能等，自蜀出交阯，破吳軍於古城，斬大都督修則、交州刺史劉俊。吳遣虞汜為監軍，薛珝為威南將軍、大都督，璜為蒼梧太守，距稷，戰于分水。璜敗，退",
       "paragraph_ids": [
         "c-jinshu-057-tao-huang:p001",
         "c-jinshu-057-tao-huang:p003"
@@ -216,7 +219,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-tao-huang",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json",
+      "quote_span": [
+        122,
+        259
+      ]
     }
   ],
   "table_occurrences": [],
@@ -226,53 +234,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·陶璜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·陶璜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json"
     },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     }
   ],
   "relations": [],

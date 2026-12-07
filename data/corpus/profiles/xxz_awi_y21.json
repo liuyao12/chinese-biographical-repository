@@ -25,8 +25,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "interpretation_note": "荆州刺史王叡。稱號含地名，不把任地當籍貫。 正文／唐注／宋校分層；未知日期保空，不倒生年或以死亡終止全部官職。",
@@ -73,7 +73,6 @@
       "raw_count": 8,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
       "paragraph_ids": [
         "c-houhanshu-009-xiandi-early:chuping01",
         "c-houhanshu-009-xiandi-early:chuping01-note-09-1"
@@ -161,7 +160,12 @@
       "book_id": "b-houhanshu-009",
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/009.json",
+      "quote_span": [
+        268,
+        313
+      ]
     },
     {
       "number": 46,
@@ -172,7 +176,6 @@
       "raw_count": 12,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "帝崩，卓擅朝政，橫恣京城。諸州郡並興義兵，欲以討卓。堅亦舉兵。荊州刺史王睿素遇堅無禮，堅過殺之。比至南陽，衆數萬人。南陽太守張咨聞軍至，晏然自若。堅以牛酒禮咨，咨明日亦答詣堅。酒酣，長沙主簿入白堅：「前移南陽，而道路不治，軍資不具，請收主簿推問意故。」咨大懼欲去，兵陳四周不",
       "paragraph_ids": [
         "c-sanguozhi-046-sun-jian:p013",
         "c-sanguozhi-046-sun-jian:p015"
@@ -296,7 +299,12 @@
       "book_id": "b-sanguozhi-046",
       "chapter_id": "c-sanguozhi-046-sun-jian",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json",
+      "quote_span": [
+        3,
+        140
+      ]
     }
   ],
   "table_occurrences": [],
@@ -306,53 +314,14 @@
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
       "source_id": "s-houhanshu-009-xiandi-early",
-      "source": {
-        "title": "後漢書卷九：孝獻帝紀第九（兩完整年單元）",
-        "provider": "Kanripo",
-        "url": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "permalink": "https://github.com/kanripo/KR2a0009/blob/6db36b6dcbe843b825354c22e9be9193d0137c04/KR2a0009_009.txt",
-        "revision_id": "6db36b6dcbe843b825354c22e9be9193d0137c04",
-        "accessed_on": "2026-10-19",
-        "extent": "raw13–40開篇及中平六年全年；41–66初平元年全年；67起二年未收。正文、唐注、宋校獨立19容器。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；固定WYG數位見證，未校圖。",
-        "license_url": "https://www.kanripo.org/",
-        "normalization": {
-          "character_conversion": {},
-          "source_layering": "保底本文字；僅去版面頁標／分行符／注括號，正文唐注宋校分層，逐字raw_runs可回查。"
-        },
-        "response_sha256": "e0459bbe8ebcc6a3bf0ac881302a830b7b8b77284da70faf0723686b9c9bbba5",
-        "source_blob_sha": "1d565549277da141b973c906f61aeef06cff7d7e",
-        "raw_path": "sources/houhanshu/009-kr6db36b6-xiandi-fixed.txt"
-      }
+      "chapter_ref": "data/corpus/houhanshu/009.json"
     },
     {
       "chapter_id": "c-sanguozhi-046-sun-jian",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
       "source_id": "s-sanguozhi-046-sun-jian-ws2629010",
-      "source": {
-        "title": "三國志卷四十六·孫堅及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2629010",
-        "revision_id": 2629010,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十六·孫堅及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi046-roll/ws2629010.wikitext",
-        "raw_file_sha256": "cb108c2a67ba4ee039c84910a0aa06d88685f1d1490483141968924279785ab8",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi046-roll/main-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/046-sun-jian.json"
     }
   ],
   "relations": [
@@ -369,9 +338,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-          "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0011",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -407,8 +376,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -416,8 +385,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-          "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "references": [
@@ -464,7 +433,6 @@
       "additional_names": [],
       "chapter_id": "c-houhanshu-009-xiandi-early",
       "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-      "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
       "note": "依009本單元原字拆分或明名；未知構件不由registry label補齊。",
       "status": "editorial_provisional",
       "human_reviewed": false,
@@ -476,8 +444,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-          "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -485,13 +453,14 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-009",
-      "source_id": "s-houhanshu-009-xiandi-early"
+      "source_id": "s-houhanshu-009-xiandi-early",
+      "quote_passage_ref": "data/corpus/houhanshu/009.json"
     }
   ],
   "source_reading_cases": [
@@ -527,9 +496,9 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-          "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
           "subject_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0011",
-          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004"
+          "object_person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0004",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "qualifiers": {
@@ -556,8 +525,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-          "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         },
         {
           "work_id": "w-houhanshu",
@@ -565,8 +534,8 @@
           "chapter_id": "c-houhanshu-009-xiandi-early",
           "source_id": "s-houhanshu-009-xiandi-early",
           "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-          "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
-          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042"
+          "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042",
+          "quote_passage_ref": "data/corpus/houhanshu/009.json"
         }
       ],
       "interpretation_note": "孫堅殺荆州刺史王叡。是嵗年框190；王叡另唐注飲金死，合唯一事件附證，不虛造精日。 正文／唐注／宋校分層；未知日期保空，不倒生年或以死亡終止全部官職。",
@@ -592,8 +561,8 @@
             "chapter_id": "c-houhanshu-009-xiandi-early",
             "source_id": "s-houhanshu-009-xiandi-early",
             "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01",
-            "quote": "初平元年春正月山東州郡起兵以討董卓辛亥大赦天下癸酉董卓殺𢎞農王白波賊宼東郡二月乙亥太尉黄琬司徒楊彪免庚辰董卓殺城門校尉伍瓊督軍校尉周珌以光禄勳趙謙為太尉太僕王允為司徒丁亥遷都長安董卓驅徙京師百姓悉西入關自留屯畢圭苑壬辰白虹貫日三月乙巳車駕入長安幸未央宫己酉董卓焚洛陽宫廟及人家戊午董卓殺太傅袁隗太僕袁基夷其族夏五月司空荀爽薨六月辛丑光禄大夫种拂為司空大鴻臚韓融少府隂修執金吾胡母班将作大匠吳修越騎校尉王壞安集関東後将軍袁術河内太守王匡各執而殺之唯韓融獲免董卓壞五銖錢更鑄小錢冬十一月庚戍鎮星熒惑太白合於尾是嵗有司奏和安順桓四帝無功徳不宜稱宗又恭懐敬隱恭愍三皇后並非正嫡不合稱后皆請除尊號制曰可孫堅殺荆州刺史王叡又殺南陽太守張咨",
-            "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303"
+            "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01:m0303",
+            "quote_passage_ref": "data/corpus/houhanshu/009.json"
           },
           {
             "work_id": "w-houhanshu",
@@ -601,8 +570,8 @@
             "chapter_id": "c-houhanshu-009-xiandi-early",
             "source_id": "s-houhanshu-009-xiandi-early",
             "paragraph_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1",
-            "quote": "王氏譜曰叡字通曜晉太保祥伯父也吳録曰叡素遇堅無禮堅此時欲殺叡叡曰我何罪堅曰坐無所知罪叡窮廹刮金飲之而死",
-            "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042"
+            "person_mention_id": "c-houhanshu-009-xiandi-early:chuping01-note-09-1:m0042",
+            "quote_passage_ref": "data/corpus/houhanshu/009.json"
           }
         ],
         "references": [

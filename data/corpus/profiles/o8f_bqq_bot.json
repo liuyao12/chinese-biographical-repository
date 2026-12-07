@@ -25,7 +25,7 @@
           "source_id": "s-jinshu-080-wangxizhi-family",
           "paragraph_id": "c-jinshu-080-wangxizhi-family:line120",
           "person_mention_id": "c-jinshu-080-wangxizhi-family:line120:m0088",
-          "quote": "許邁，字叔玄，一名映，丹陽句容人也。家世士族，而邁少恬靜，不慕仕進。未弱冠，嘗造郭璞，璞為之筮，遇《泰》之《大畜》，其上六爻發。璞謂曰：「君元吉自天，宜學升遐之道。」時南海太守鮑靚隱跡潛遁，人莫之知。邁乃往候之，探其至要。父母尚存，未忍違親。謂余杭懸霤山近延陵之茅山，是洞庭西門，潛通五嶽，陳安世、茅季偉常所遊處，於是立精舍於懸霤，而往來茅嶺之洞室，放絕世務，以尋仙館，朔望時節還家定省而已。父母既終，乃遣婦孫氏還家，遂攜其同志遍游名山焉。"
+          "quote_passage_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
         }
       ],
       "attestations": [
@@ -73,7 +73,7 @@
           "source_id": "s-jinshu-095-jin080-xumai",
           "paragraph_id": "c-jinshu-095-jin080-xumai:office",
           "person_mention_id": "c-jinshu-095-jin080-xumai:office:m0000",
-          "quote": "靚學兼內外，明天文河洛書，稍遷南陽中部都尉，為南海太守。"
+          "quote_passage_ref": "data/corpus/jinshu/095-jin080-xumai.json"
         }
       ],
       "attestations": [
@@ -119,7 +119,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《大畜》，其上六爻發。璞謂曰：「君元吉自天，宜學升遐之道。」時南海太守鮑靚隱跡潛遁，人莫之知。邁乃往候之，探其至要。父母尚存，未忍違親。謂余杭懸霤山近延陵之茅山，是洞庭西門，潛通五嶽，陳安世、茅季偉常所遊處，於是立精舍於懸霤，而往來茅嶺之洞室，放絕世務，以尋仙館，朔望時節還",
       "paragraph_ids": [
         "c-jinshu-080-wangxizhi-family:line120"
       ],
@@ -143,7 +142,12 @@
       "book_id": "b-jinshu-080",
       "chapter_id": "c-jinshu-080-wangxizhi-family",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json",
+      "quote_span": [
+        53,
+        190
+      ]
     },
     {
       "number": 95,
@@ -154,7 +158,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "鮑靚，字太玄，東海人也。",
       "paragraph_ids": [
         "c-jinshu-095-jin080-xumai:baojing",
         "c-jinshu-095-jin080-xumai:office"
@@ -197,7 +200,12 @@
       "book_id": "b-jinshu-095",
       "chapter_id": "c-jinshu-095-jin080-xumai",
       "source_id": "s-jinshu-095-jin080-xumai",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/095-jin080-xumai.json",
+      "quote_span": [
+        0,
+        12
+      ]
     }
   ],
   "table_occurrences": [],
@@ -207,48 +215,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-080",
       "source_id": "s-jinshu-080-wangxizhi-family",
-      "source": {
-        "title": "晉書卷八十列傳第五十",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2603570",
-        "revision_id": 2603570,
-        "accessed_on": "2026-11-20",
-        "edition": "固定數位轉錄。清武英殿本另列核過葉次及異文。",
-        "extent": "由王羲之傳首至卷末書論，每段依固定修訂；小標題另存。",
-        "text_scope": "full_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-xieyan-xiehun/witnesses/jin080-ws2603570.wikitext",
-        "raw_file_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0",
-        "wikitext_sha256": "4f3f42dd7d8ab0ca3c45e6524e4977db40332e845080367088be0419a3a0e8a0"
-      }
+      "chapter_ref": "data/corpus/jinshu/080-wangxizhi-family.json"
     },
     {
       "chapter_id": "c-jinshu-095-jin080-xumai",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-095",
       "source_id": "s-jinshu-095-jin080-xumai",
-      "source": {
-        "title": "晉書藝術傳鮑靚",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2812436",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2812436",
-        "revision_id": 2812436,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位轉錄。",
-        "extent": "固定版本的相關原句及該句所出層次，按字位核對。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin080-xumai-appraisal/external/bao-ws2812436.wikitext",
-        "raw_file_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd",
-        "wikitext_sha256": "a17a28b2983663ecb7700e8431695479d37dbd7aabb2946cca2044ffa0b713bd"
-      }
+      "chapter_ref": "data/corpus/jinshu/095-jin080-xumai.json"
     }
   ],
   "relations": [],

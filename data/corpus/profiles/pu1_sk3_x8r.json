@@ -46,8 +46,8 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
-          "person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020"
+          "person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020",
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
       "paragraph_ids": [
         "c-liangshu-007-zhangshangrou:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-liangshu-007",
       "chapter_id": "c-liangshu-007-zhangshangrou",
       "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/007-zhangshangrou.json",
+      "quote_span": [
+        0,
+        70
+      ]
     }
   ],
   "table_occurrences": [],
@@ -103,28 +107,7 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-007",
       "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
-      "source": {
-        "title": "梁書卷7·太祖張皇后與張穆之、張輿、張弘籍",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1566494",
-        "revision_id": 1566494,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "本傳兩段及父家、弟及其嗣子之末段。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu007-ws1566494.wikitext",
-        "raw_file_sha256": "21670cf990a423b37ee0c2c543213171ea42439e787c2dd671af5f6868b47e3d",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "太祖張皇后與張穆之、張輿、張弘籍"
-      }
+      "chapter_ref": "data/corpus/liangshu/007-zhangshangrou.json"
     }
   ],
   "relations": [
@@ -145,7 +128,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020",
           "relationship_anchor": {
@@ -153,7 +135,8 @@
             "surface": "祖次惠",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",
@@ -190,7 +173,6 @@
           "source_id": "s-liangshu-007-zhangshangrou-ws1566494",
           "chapter_id": "c-liangshu-007-zhangshangrou",
           "paragraph_id": "c-liangshu-007-zhangshangrou:p001",
-          "quote": "太祖獻皇后張氏，諱尚柔，范陽方城人也。祖次惠，宋濮陽太守。后母蕭氏，卽文帝從姑。后，宋元嘉中嬪於文帝，生長沙宣武王懿、永陽昭王敷，次生高祖。",
           "subject_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0009",
           "object_person_mention_id": "c-liangshu-007-zhangshangrou:p001:m0020",
           "relationship_anchor": {
@@ -198,7 +180,8 @@
             "surface": "祖次惠",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/liangshu/007-zhangshangrou.json"
         }
       ],
       "status": "source_attested",

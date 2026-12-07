@@ -48,8 +48,8 @@
           "source_id": "s-nanshi-023-wangmai-ws2478204",
           "chapter_id": "c-nanshi-023-wangmai",
           "paragraph_id": "c-nanshi-023-wangmai:p005",
-          "quote": "會魏軍至，元帝征湘州刺史宜豐侯蕭循入援，以勱監湘州。及魏平江陵，敬帝承制，以為中書令，加侍中。曆陳武帝司空、丞相長史，侍中、中書令並如故。",
-          "person_mention_id": "c-nanshi-023-wangmai:p005:m0015"
+          "person_mention_id": "c-nanshi-023-wangmai:p005:m0015",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangmai.json"
         }
       ],
       "status": "source_attested",
@@ -71,7 +71,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "及西魏寇江陵，元帝徵湘州刺史宜豐侯蕭循入援，以勱監湘州。江陵陷，敬帝承制以為中書令。紹泰元年加侍中。高祖為司空，以勱兼司空長史。高祖為丞相，(為)[勱]兼丞相長史，侍中、中書令嵭如故。時吳中遭亂，民多乏絕，乃以勱監吳興郡。及蕭勃平後，又以",
       "paragraph_ids": [
         "c-chenshu-017-wangmai-complete:p005"
       ],
@@ -95,7 +94,12 @@
       "book_id": "b-chenshu-017",
       "chapter_id": "c-chenshu-017-wangmai-complete",
       "source_id": "s-chenshu-017-wangmai-complete-ws1544244",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/017-wangmai-complete.json",
+      "quote_span": [
+        0,
+        119
+      ]
     },
     {
       "number": 23,
@@ -106,7 +110,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "會魏軍至，元帝征湘州刺史宜豐侯蕭循入援，以勱監湘州。及魏平江陵，敬帝承制，以為中書令，加侍中。曆陳武帝司空、丞相長史，侍中、中書令並如故。",
       "paragraph_ids": [
         "c-nanshi-023-wangmai:p005"
       ],
@@ -130,7 +133,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangmai",
       "source_id": "s-nanshi-023-wangmai-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangmai.json",
+      "quote_span": [
+        0,
+        69
+      ]
     },
     {
       "number": 164,
@@ -141,7 +149,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "循，恢之子也。",
       "paragraph_ids": [
         "c-zizhitongjian-164-xiaoxun-parent:p001"
       ],
@@ -165,7 +172,12 @@
       "book_id": "b-zizhitongjian-164",
       "chapter_id": "c-zizhitongjian-164-xiaoxun-parent",
       "source_id": "s-zizhitongjian-164-xiaoxun-parent-ws2310031",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/164-xiaoxun-parent.json",
+      "quote_span": [
+        0,
+        7
+      ]
     }
   ],
   "table_occurrences": [],
@@ -175,134 +187,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-017",
       "source_id": "s-chenshu-017-wangmai-complete-ws1544244",
-      "source": {
-        "title": "陳書卷十七·王通弟勱",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1544244",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1544244",
-        "revision_id": 1544244,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷十七·王通弟勱",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/chenshu/chenshu017-ws1544244.wikitext",
-        "raw_file_sha256": "8d95f1fe792049025076c024e18aec87f8fd42ac2d05afea063555680e852328"
-      }
+      "chapter_ref": "data/corpus/chenshu/017-wangmai-complete.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangmai",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangmai-ws2478204",
-      "source": {
-        "title": "南史卷23·王勱（南史字公齊）",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第163至175行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                164,
-                164
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                166,
-                166
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                168,
-                168
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                170,
-                170
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                172,
-                172
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                174,
-                174
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "通弟勱下，自勱字公齊至勱弟質。"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangmai.json"
     },
     {
       "chapter_id": "c-zizhitongjian-164-xiaoxun-parent",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-164",
       "source_id": "s-zizhitongjian-164-xiaoxun-parent-ws2310031",
-      "source": {
-        "title": "資治通鑑卷164·宜豐侯循父恢",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2310031",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2310031",
-        "revision_id": 2310031,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangmai/ws2310031.wikitext",
-        "raw_file_sha256": "2d9ca89d38bb72d3667265511ad356e8f31407ab86ee472613872f254464084a",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/164-xiaoxun-parent.json"
     }
   ],
   "relations": [
@@ -323,9 +222,9 @@
           "source_id": "s-zizhitongjian-164-xiaoxun-parent-ws2310031",
           "chapter_id": "c-zizhitongjian-164-xiaoxun-parent",
           "paragraph_id": "c-zizhitongjian-164-xiaoxun-parent:p001",
-          "quote": "循，恢之子也。",
           "subject_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0000",
-          "object_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0002"
+          "object_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0002",
+          "quote_passage_ref": "data/corpus/zizhitongjian/164-xiaoxun-parent.json"
         }
       ],
       "status": "source_attested",
@@ -350,12 +249,12 @@
       "person_id": "qvt_eq1_lcf_AAA",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-023-wangmai:p005",
-      "quote": "會魏軍至，元帝征湘州刺史宜豐侯蕭循入援，以勱監湘州。及魏平江陵，敬帝承制，以為中書令，加侍中。曆陳武帝司空、丞相長史，侍中、中書令並如故。",
       "note": "按王府、敘事時段及陳書平行傳。",
       "chapter_id": "c-nanshi-023-wangmai",
       "book_id": "b-nanshi-023",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-023-wangmai-ws2478204"
+      "source_id": "s-nanshi-023-wangmai-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangmai.json"
     }
   ],
   "person_ids": [
@@ -379,9 +278,9 @@
           "source_id": "s-zizhitongjian-164-xiaoxun-parent-ws2310031",
           "chapter_id": "c-zizhitongjian-164-xiaoxun-parent",
           "paragraph_id": "c-zizhitongjian-164-xiaoxun-parent:p001",
-          "quote": "循，恢之子也。",
           "subject_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0000",
-          "object_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0002"
+          "object_person_mention_id": "c-zizhitongjian-164-xiaoxun-parent:p001:m0002",
+          "quote_passage_ref": "data/corpus/zizhitongjian/164-xiaoxun-parent.json"
         }
       ],
       "status": "source_attested",

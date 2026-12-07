@@ -23,7 +23,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "》。奏之。敕曰：「太子中舍人陸倕所制《石闕銘》，辭義典雅，足爲佳作。昔虞丘辨物，邯鄲獻賦，賞以金帛，前史美談，可賜絹三十匹。」遷太子庶子、國子博士，母憂去職。服闋，爲中書侍郎，給事黃門侍郎，揚州別駕從事史，以疾陳解。遷鴻臚卿，入爲吏部郎，參選事。出爲雲麾晉安王長史、尋陽太守",
       "paragraph_ids": [
         "c-liangshu-027-luchui-complete:p006"
       ],
@@ -47,7 +46,12 @@
       "book_id": "b-liangshu-027",
       "chapter_id": "c-liangshu-027-luchui-complete",
       "source_id": "s-liangshu-027-luchui-complete-ws1511478",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/027-luchui-complete.json",
+      "quote_span": [
+        65,
+        202
+      ]
     },
     {
       "number": 64,
@@ -58,7 +62,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "吾丘壽王字子贛，趙人也。",
       "paragraph_ids": [
         "c-hanshu-064-luchui-shouwang:p001",
         "c-hanshu-064-luchui-shouwang:p002",
@@ -111,7 +114,12 @@
       "book_id": "b-hanshu-064a",
       "chapter_id": "c-hanshu-064-luchui-shouwang",
       "source_id": "s-hanshu-064-luchui-shouwang-ws2036400",
-      "work_title": "漢書"
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/064-luchui-shouwang.json",
+      "quote_span": [
+        0,
+        12
+      ]
     }
   ],
   "table_occurrences": [],
@@ -121,46 +129,14 @@
       "work_id": "w-hanshu",
       "book_id": "b-hanshu-064a",
       "source_id": "s-hanshu-064-luchui-shouwang-ws2036400",
-      "source": {
-        "title": "漢書卷六十四上·吾丘壽王辨鼎受金",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2036400",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2036400",
-        "revision_id": 2036400,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "漢書卷六十四上·吾丘壽王辨鼎受金",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang027-complete/external/han064a-ws2036400.wikitext",
-        "raw_file_sha256": "9f04a6192647403ade7d2a4fabfd96a21d25262b25bdd2b09d8d1551d3966be3"
-      }
+      "chapter_ref": "data/corpus/hanshu/064-luchui-shouwang.json"
     },
     {
       "chapter_id": "c-liangshu-027-luchui-complete",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-027",
       "source_id": "s-liangshu-027-luchui-complete-ws1511478",
-      "source": {
-        "title": "梁書卷二十七·陸倕與第四子纘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "revision_id": 1511478,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十七·陸倕與第四子纘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu027-ws1511478.wikitext",
-        "raw_file_sha256": "fcb730ce00423c60dc63e01c4a6d43ecd45cf2669df595850e0abb2339acfb5f"
-      }
+      "chapter_ref": "data/corpus/liangshu/027-luchui-complete.json"
     }
   ],
   "relations": [],

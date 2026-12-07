@@ -22,7 +22,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "中領軍華恆、河南尹華薈，在密縣建立行臺，以密近賊，南趣許潁。司徒左長史劉疇在密為塢主，中書令李暅、太傅參軍騶捷劉蔚、鎮軍長史周顗、司馬李述皆來赴疇。僉以鼎有才用，且手握強兵，勸籓假鼎冠軍將軍、豫州刺史，蔚等為參佐。",
       "paragraph_ids": [
         "c-jinshu-060-yanding:p001",
         "c-jinshu-060-yanding:p002"
@@ -83,7 +82,12 @@
       "book_id": "b-jinshu-060",
       "chapter_id": "c-jinshu-060-yanding",
       "source_id": "s-jinshu-060-yanding-ws2413335",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/060-yanding.json",
+      "quote_span": [
+        88,
+        195
+      ]
     },
     {
       "number": 69,
@@ -94,7 +98,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子疇，字王喬，少有美譽，善談名理。曾避亂塢壁，賈胡百數欲害之，疇無懼色，援笳而吹之，為《出塞》、《入塞》之聲，以動其遊客之思。於是群胡皆垂泣而去之。永嘉中，位至司徒左長史，尋為閻鼎所殺。司空蔡謨每歎曰：「",
       "paragraph_ids": [
         "c-jinshu-069-liuchou:p001"
       ],
@@ -136,7 +139,12 @@
       "book_id": "b-jinshu-069",
       "chapter_id": "c-jinshu-069-liuchou",
       "source_id": "s-jinshu-069-liuchou-ws2012453",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/069-liuchou.json",
+      "quote_span": [
+        0,
+        102
+      ]
     },
     {
       "number": 69,
@@ -147,7 +155,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "疇兄子劭，有才幹，辟琅邪王丞相掾。咸康世，歷御史中丞、侍中、尚書、豫章太守，秩中二千石。",
       "paragraph_ids": [
         "c-jinshu-069-liushan:p001"
       ],
@@ -171,7 +178,12 @@
       "book_id": "b-jinshu-069",
       "chapter_id": "c-jinshu-069-liushan",
       "source_id": "s-jinshu-069-liushan-ws2012453",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/069-liushan.json",
+      "quote_span": [
+        0,
+        44
+      ]
     }
   ],
   "table_occurrences": [],
@@ -181,78 +193,21 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-060",
       "source_id": "s-jinshu-060-yanding-ws2413335",
-      "source": {
-        "title": "晉書卷六十·閻鼎",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "revision_id": 2413335,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十·閻鼎",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin060-roll/ws2413335.wikitext",
-        "raw_file_sha256": "672a23c2f4dfdcdbd4f29d98e5bc94bacbf82cba6e5759da81c2a7f6add365ef",
-        "collation_witnesses": [
-          "source-evidence/jin060-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/060-yanding.json"
     },
     {
       "chapter_id": "c-jinshu-069-liuchou",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-069",
       "source_id": "s-jinshu-069-liuchou-ws2012453",
-      "source": {
-        "title": "晉書卷六十九·劉疇",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "revision_id": 2012453,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十九·劉疇",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin069-roll/ws2012453.wikitext",
-        "raw_file_sha256": "c1e20b58e336495080becb68c3823ada28de1d6cfd202a74c22e053615cc9adf",
-        "collation_witnesses": [
-          "source-evidence/jin069-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/069-liuchou.json"
     },
     {
       "chapter_id": "c-jinshu-069-liushan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-069",
       "source_id": "s-jinshu-069-liushan-ws2012453",
-      "source": {
-        "title": "晉書卷六十九·劉劭",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2012453",
-        "revision_id": 2012453,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十九·劉劭",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin069-roll/ws2012453.wikitext",
-        "raw_file_sha256": "c1e20b58e336495080becb68c3823ada28de1d6cfd202a74c22e053615cc9adf",
-        "collation_witnesses": [
-          "source-evidence/jin069-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/069-liushan.json"
     }
   ],
   "relations": [
@@ -271,9 +226,9 @@
           "chapter_id": "c-jinshu-069-liushan",
           "source_id": "s-jinshu-069-liushan-ws2012453",
           "paragraph_id": "c-jinshu-069-liushan:p001",
-          "quote": "疇兄子劭，有才幹，辟琅邪王丞相掾。咸康世，歷御史中丞、侍中、尚書、豫章太守，秩中二千石。",
           "subject_person_mention_id": "c-jinshu-069-liushan:p001:m0003",
-          "object_person_mention_id": "c-jinshu-069-liushan:p001:m0000"
+          "object_person_mention_id": "c-jinshu-069-liushan:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/069-liushan.json"
         }
       ],
       "status": "source_attested",
@@ -324,9 +279,9 @@
           "chapter_id": "c-jinshu-069-liushan",
           "source_id": "s-jinshu-069-liushan-ws2012453",
           "paragraph_id": "c-jinshu-069-liushan:p001",
-          "quote": "疇兄子劭，有才幹，辟琅邪王丞相掾。咸康世，歷御史中丞、侍中、尚書、豫章太守，秩中二千石。",
           "subject_person_mention_id": "c-jinshu-069-liushan:p001:m0003",
-          "object_person_mention_id": "c-jinshu-069-liushan:p001:m0000"
+          "object_person_mention_id": "c-jinshu-069-liushan:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/069-liushan.json"
         }
       ],
       "status": "source_attested",
@@ -357,8 +312,8 @@
           "chapter_id": "c-jinshu-069-liuchou",
           "source_id": "s-jinshu-069-liuchou-ws2012453",
           "paragraph_id": "c-jinshu-069-liuchou:p001",
-          "quote": "子疇，字王喬，少有美譽，善談名理。曾避亂塢壁，賈胡百數欲害之，疇無懼色，援笳而吹之，為《出塞》、《入塞》之聲，以動其遊客之思。於是群胡皆垂泣而去之。永嘉中，位至司徒左長史，尋為閻鼎所殺。司空蔡謨每歎曰：「若使劉王喬得南渡，司徒公之美選也。」又王導初拜司徒，謂人曰：「劉王喬若過江，我不獨拜公也。」其為名流之所推服如此。",
-          "person_mention_id": "c-jinshu-069-liuchou:p001:m0001"
+          "person_mention_id": "c-jinshu-069-liuchou:p001:m0001",
+          "quote_passage_ref": "data/corpus/jinshu/069-liuchou.json"
         }
       ],
       "status": "source_attested",

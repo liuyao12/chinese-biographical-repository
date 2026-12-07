@@ -21,7 +21,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子不請晉君而執邯鄲午，保晉陽，故書春秋曰「趙鞅以晉陽畔」。趙簡子有臣曰周舍，好直諫。周舍死，簡子毎聽朝，常不悅，大夫請罪。簡子曰：「大夫無罪。吾聞千羊之皮不如一狐之腋。諸大夫朝，徒聞唯唯，不聞周捨之鄂鄂，是以憂也。」簡子由此能附趙邑而懷晉人。",
       "paragraph_ids": [
         "c-shiji-043-zhao:p031"
       ],
@@ -63,7 +62,12 @@
       "book_id": "b-shiji-043",
       "chapter_id": "c-shiji-043-zhao",
       "source_id": "s-shiji-043-zhao",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/043.json",
+      "quote_span": [
+        5,
+        126
+      ]
     },
     {
       "number": 57,
@@ -74,7 +78,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "东，於海中遭风，多所没失，权悔之，乃令曰：“昔赵简子称诸君之唯唯，不如周舍之谔谔。虞翻亮直，善於尽言，国之周舍也。前使翻在此，此役不成。”促下问交州，翻若尚存者，给其人船，发遣还都；若以亡者，送丧还本郡，使兒子仕宦。会翻已终。",
       "paragraph_ids": [
         "c-sanguozhi-057-yufan:line029-pei02-02"
       ],
@@ -107,7 +110,12 @@
       "book_id": "b-sanguozhi-057",
       "chapter_id": "c-sanguozhi-057-yufan",
       "source_id": "s-sanguozhi-057-yufan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json",
+      "quote_span": [
+        14,
+        127
+      ]
     },
     {
       "number": 62,
@@ -118,7 +126,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之。從討羽，拜忠義校尉。儀陳謝，權令曰：\"孤雖非趙簡子，卿安得不自屈為周捨邪？\"既定荊州，都武昌，拜裨將軍，後封都亭侯，守侍中。欲復授兵，儀自以非材，固辭不受。黃武中，遣儀之皖就將軍劉邵，欲誘致曹休。休到，大破之，遷偏將軍，入闕省尚書事，外總平諸官，兼領辭訟，又令都諸公於書",
       "paragraph_ids": [
         "c-sanguozhi-062-shiyi:line011"
       ],
@@ -142,7 +149,12 @@
       "book_id": "b-sanguozhi-062",
       "chapter_id": "c-sanguozhi-062-shiyi",
       "source_id": "s-sanguozhi-062-shiyi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/062-shiyi.json",
+      "quote_span": [
+        124,
+        261
+      ]
     }
   ],
   "table_occurrences": [],
@@ -152,78 +164,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-057",
       "source_id": "s-sanguozhi-057-yufan",
-      "source": {
-        "title": "三國志卷五十七·吳書十二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638131",
-        "revision_id": 2638131,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至31行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi057-yu/sanguozhi057-ws2638131.wikitext",
-        "raw_file_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "wikitext_sha256": "6848b2dab019436efffdbf207f571e343e9a9624a7333c6767a3930163fe2f99",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi057-yufan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/057-yufan.json"
     },
     {
       "chapter_id": "c-sanguozhi-062-shiyi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-062",
       "source_id": "s-sanguozhi-062-shiyi",
-      "source": {
-        "title": "三國志卷六十二·吳書十七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2623289",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2623289",
-        "revision_id": 2623289,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至19行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi062-shi-hu/sanguozhi062-ws2623289.wikitext",
-        "raw_file_sha256": "95a124379b4fc13ef0b861043fe72cb555869267b679a85cdb840a71113867a0",
-        "wikitext_sha256": "95a124379b4fc13ef0b861043fe72cb555869267b679a85cdb840a71113867a0",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi062-shiyi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/062-shiyi.json"
     },
     {
       "chapter_id": "c-shiji-043-zhao",
       "work_id": "w-shiji",
       "book_id": "b-shiji-043",
       "source_id": "s-shiji-043-zhao",
-      "source": {
-        "title": "史記／卷043",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷043",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷043&oldid=7903603",
-        "revision_id": 7903603,
-        "accessed_on": "2026-10-09",
-        "extent": "121段正文及1段分層索隱述贊；排除2個dd導覽，只去除段落外緣空白。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "固定修訂與取得時HTML一致；保留古代異體及五世而（生）［至］趙夙等校勘符號。造父以下六世與叔帶以下五世不補闕代。",
-          "note": "已讀全121段數位正文及1段附載索隱述贊，後者另層保存；未核古籍影像、可靠底本或現代研究，首輪不是完成覆核。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/043.json"
     }
   ],
   "relations": [],
@@ -249,8 +204,8 @@
           "chapter_id": "c-shiji-043-zhao",
           "source_id": "s-shiji-043-zhao",
           "paragraph_id": "c-shiji-043-zhao:p031",
-          "quote": "孔子聞趙簡子不請晉君而執邯鄲午，保晉陽，故書春秋曰「趙鞅以晉陽畔」。趙簡子有臣曰周舍，好直諫。周舍死，簡子毎聽朝，常不悅，大夫請罪。簡子曰：「大夫無罪。吾聞千羊之皮不如一狐之腋。諸大夫朝，徒聞唯唯，不聞周捨之鄂鄂，是以憂也。」簡子由此能附趙邑而懷晉人。",
-          "person_mention_id": "c-shiji-043-zhao:m031-0040"
+          "person_mention_id": "c-shiji-043-zhao:m031-0040",
+          "quote_passage_ref": "data/corpus/shiji/043.json"
         }
       ],
       "source_term": "周舍死",

@@ -52,6 +52,84 @@
       ]
     },
     {
+      "number": 29,
+      "category": "",
+      "title": "梁書卷二十九·南康王蕭會理",
+      "paragraph_id": "c-liangshu-029-huili-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-liangshu-029-huili-complete:p002"
+      ],
+      "mention_ids": [
+        "c-liangshu-029-huili-complete:p002:m0032"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-029-huili-complete:p002:m0032": "c-liangshu-029-huili-complete:p002"
+      },
+      "mention_id": "c-liangshu-029-huili-complete:p002:m0032",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-029-huili-complete:p002:m0032",
+          "mention_ids": [
+            "c-liangshu-029-huili-complete:p002:m0032"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-029",
+      "chapter_id": "c-liangshu-029-huili-complete",
+      "source_id": "s-liangshu-029-huili-complete-ws1538079",
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/029-huili-complete.json",
+      "quote_span": [
+        0,
+        134
+      ]
+    },
+    {
+      "number": 29,
+      "category": "",
+      "title": "梁書卷二十九·廬陵威王蕭續",
+      "paragraph_id": "c-liangshu-029-xiaoxu-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-liangshu-029-xiaoxu-complete:p002"
+      ],
+      "mention_ids": [
+        "c-liangshu-029-xiaoxu-complete:p002:m0040"
+      ],
+      "mention_paragraph_ids": {
+        "c-liangshu-029-xiaoxu-complete:p002:m0040": "c-liangshu-029-xiaoxu-complete:p002"
+      },
+      "mention_id": "c-liangshu-029-xiaoxu-complete:p002:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-liangshu-029-xiaoxu-complete:p002:m0040",
+          "mention_ids": [
+            "c-liangshu-029-xiaoxu-complete:p002:m0040"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-029",
+      "chapter_id": "c-liangshu-029-xiaoxu-complete",
+      "source_id": "s-liangshu-029-xiaoxu-complete-ws1538079",
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/029-xiaoxu-complete.json",
+      "quote_span": [
+        5,
+        142
+      ]
+    },
+    {
       "number": 51,
       "category": "",
       "title": "正德養子與還本",
@@ -158,6 +236,20 @@
       "chapter_ref": "data/corpus/liangshu/022-xiaohong-sons-jingli.json"
     },
     {
+      "chapter_id": "c-liangshu-029-huili-complete",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-029",
+      "source_id": "s-liangshu-029-huili-complete-ws1538079",
+      "chapter_ref": "data/corpus/liangshu/029-huili-complete.json"
+    },
+    {
+      "chapter_id": "c-liangshu-029-xiaoxu-complete",
+      "work_id": "w-liangshu",
+      "book_id": "b-liangshu-029",
+      "source_id": "s-liangshu-029-xiaoxu-complete-ws1538079",
+      "chapter_ref": "data/corpus/liangshu/029-xiaoxu-complete.json"
+    },
+    {
       "chapter_id": "c-liangshu-055-imperial",
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-055",
@@ -199,11 +291,38 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-liang029-huili-zhengbiao-brother",
+      "subject_person_id": "tlu_uav_put",
+      "object_person_id": "m5k_t3s_umk_A",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "其兄正德"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-029",
+          "chapter_id": "c-liangshu-029-huili-complete",
+          "source_id": "s-liangshu-029-huili-complete-ws1538079",
+          "paragraph_id": "c-liangshu-029-huili-complete:p002",
+          "subject_person_mention_id": "c-liangshu-029-huili-complete:p002:m0026",
+          "object_person_mention_id": "c-liangshu-029-huili-complete:p002:m0032",
+          "quote_passage_ref": "data/corpus/liangshu/029-huili-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北徐州刺史封山侯正表應其兄正德。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
     }
   ],
   "related_people": {
     "m5k_t3s_umk": "簫宏〔臨川王，楊舒墓誌〕",
-    "m5k_t3s_umk_A": "蕭正德（字公和，臨賀王）"
+    "m5k_t3s_umk_A": "蕭正德（字公和，臨賀王）",
+    "tlu_uav_put": "蕭正表（封山侯，蕭正德弟）"
   },
   "dates": [],
   "name_components": [
@@ -301,6 +420,32 @@
       ],
       "status": "source_attested",
       "interpretation_note": "原父宏，七人名列；南51只稱七人可知。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-liang029-huili-zhengbiao-brother",
+      "subject_person_id": "tlu_uav_put",
+      "object_person_id": "m5k_t3s_umk_A",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "其兄正德"
+      },
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-029",
+          "chapter_id": "c-liangshu-029-huili-complete",
+          "source_id": "s-liangshu-029-huili-complete-ws1538079",
+          "paragraph_id": "c-liangshu-029-huili-complete:p002",
+          "subject_person_mention_id": "c-liangshu-029-huili-complete:p002:m0026",
+          "object_person_mention_id": "c-liangshu-029-huili-complete:p002:m0032",
+          "quote_passage_ref": "data/corpus/liangshu/029-huili-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北徐州刺史封山侯正表應其兄正德。",
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false

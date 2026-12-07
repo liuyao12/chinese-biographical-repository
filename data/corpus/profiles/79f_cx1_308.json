@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "忠烈，罕輩子茲！孝興之智勇，玄威之武藝，滅醜虜於河西，制凶酋於硜北，審楊欣之必敗，譏楊駿之速禍。陶璜、吾彥，逸足齊驅，毛炅屈其深謀，陸抗奇其茂略。薪楢之任，清規自遠；鼙鼓之臣，厥聲彌劭。景武，南楚秀士；元孫，累葉將門，赴死喻於登仙。效誠陳於上策，竟而俱斃，貞則斯存。",
       "paragraph_ids": [
         "c-jinshu-057-appraisal:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-appraisal",
       "source_id": "s-jinshu-057-appraisal-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-appraisal.json",
+      "quote_span": [
+        80,
+        213
+      ]
     },
     {
       "number": 57,
@@ -56,7 +60,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，涼州刺史楊欣失羌戎之和，隆陳其必敗。俄而欣為虜所沒，河西斷絕，帝每有西顧之憂，臨朝而歎曰：「誰能為我討此虜通涼州者乎？」朝臣莫對。隆進曰：「陛下若能任臣，臣能平之。」帝曰：「必能滅賊，何為不任，顧卿方略何如耳。隆",
       "paragraph_ids": [
         "c-jinshu-057-ma-long:p002"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-ma-long",
       "source_id": "s-jinshu-057-ma-long-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-ma-long.json",
+      "quote_span": [
+        0,
+        108
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,52 +107,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-appraisal-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·史評",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·史評",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-appraisal.json"
     },
     {
       "chapter_id": "c-jinshu-057-ma-long",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-ma-long-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·馬隆",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·馬隆",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-ma-long.json"
     }
   ],
   "relations": [],

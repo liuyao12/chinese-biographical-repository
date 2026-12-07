@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "叡同起義兵與慕容垂戰敗仲德被重創走與家屬相失路經大澤不能前困卧林中忽有青衣童兒騎牛行見仲德問曰食未仲德告飢兒去頃之復來携食與之仲德食畢欲行會水潦暴至莫知所如有一白狼至前仰天而號號訖銜仲德衣因渡水仲德隨之獲濟與叡相及渡河至滑臺復為翟遼所留使為將帥積年仲德欲南歸乃奔太山遼遣騎追之急",
       "paragraph_ids": [
         "c-songshu-046-wangyi:p002"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-songshu-046",
       "chapter_id": "c-songshu-046-wangyi",
       "source_id": "s-songshu-046-wangyi",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/046-wangyi.json",
+      "quote_span": [
+        25,
+        164
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,80 +68,21 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-025",
       "source_id": "s-nanshi-025-wangyi-ws12757141",
-      "source": {
-        "title": "王懿",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "revision_id": 12757141,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王懿",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/song046-wangyi-complete/external/ws12757141.wikitext",
-        "raw_file_sha256": "7c28b60e43f51d2c524ca29994d917bfea883896e31bb1cc1ec2c995a9cf9480"
-      }
+      "chapter_ref": "data/corpus/nanshi/025-wangyi.json"
     },
     {
       "chapter_id": "c-songshu-046-wangyi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
       "source_id": "s-songshu-046-wangyi",
-      "source": {
-        "title": "宋書／卷四十六／王懿",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_046.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_046.txt",
-        "revision_id": "e80c057667e3c8684f11d5088251e10244d5a264",
-        "raw_file_sha256": "9f973762548f2e077297a0621457461bf0749d0bbc81389ec7dc175f0d68e3ef",
-        "raw_path": "sources/songshu/KR2a0016_046-e80c057-identity-reference.txt",
-        "accessed_on": "2026-10-20",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "王懿（王仲德）完整傳主單元，原檔41–104行，至張邵之前；全卷僅此選段。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "去空白、¶與頁標；原字逐字座標保留。全選傳為後補傳世正文，非假定沈約原篇。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/046-wangyi.json"
     },
     {
       "chapter_id": "c-songshu-046-wangyi-ws",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
       "source_id": "s-songshu-046-wangyi-ws-ws2118581",
-      "source": {
-        "provider": "Wikisource",
-        "rights": "古代正文與維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "text_scope": "complete_biography_unit",
-        "accessed_on": "2026-11-20",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "title": "宋書卷四十六·王懿（字仲德）及王叡、王正脩附敘",
-        "extent": "第20行王懿分題至第39行張邵分題前，九原段；篇首、卷末及傳中文字所附補闕校記分層。",
-        "section_locator": "== 王懿 ==",
-        "revision_id": 2118581,
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118581",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118581",
-        "raw_path": "sources/songshu/songshu046-ws2118581.wikitext",
-        "raw_file_sha256": "3df8bb0cdbc5811a0747fcca3c9ed93d3b714bf0eee0315f6946eef8968fffdf",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "原文字位逐一對固定原檔，本文排除校勘註、連結目標及紀年模板的界符；校勘說另列。"
-        },
-        "wikitext_sha256": "3df8bb0cdbc5811a0747fcca3c9ed93d3b714bf0eee0315f6946eef8968fffdf",
-        "edition": "維基文庫固定2118581，卷末臣穆等按語已疑非約書。乾隆武英殿本影像與四庫轉錄原章另有證號。"
-      }
+      "chapter_ref": "data/corpus/songshu/046-wangyi-ws.json"
     }
   ],
   "relations": [],
@@ -229,12 +174,12 @@
       "surface": "小兒",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "仲德少沈審有意略，事母甚謹，學通陰陽，精解聲律。苻氏之敗，仲德年十七。及兄叡同起義兵，與慕容垂戰敗，仲德被重創走，與家屬相失。路經大澤，困未能去，臥林中。有一小兒青衣，年可七八歲，騎牛行，見仲德驚曰：「漢已食未？「仲德言饑，小兒去，須臾復來，得飯與之。食畢欲行，而暴雨莫知津徑，有一白狼至前，仰天而號，號訖銜仲德衣，因度水，仲德隨後得濟，與叡相及。度河至滑台，復為翟遼所留，使為將帥。積年仲德欲南歸，乃棄遼奔泰山。遼追騎急，夜行忽見前有猛炬導之，乘火行百許裏以免。晉太元末，徙居彭城。兄弟名犯晉宣、元二帝諱，故皆以字行。叡字元德。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-025-wangyi",
       "book_id": "b-nanshi-025",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-025-wangyi-ws12757141"
+      "source_id": "s-nanshi-025-wangyi-ws12757141",
+      "quote_passage_ref": "data/corpus/nanshi/025-wangyi.json"
     },
     {
       "id": "c-nanshi-025-wangyi:p001:r0112",
@@ -244,12 +189,12 @@
       "surface": "小兒",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "仲德少沈審有意略，事母甚謹，學通陰陽，精解聲律。苻氏之敗，仲德年十七。及兄叡同起義兵，與慕容垂戰敗，仲德被重創走，與家屬相失。路經大澤，困未能去，臥林中。有一小兒青衣，年可七八歲，騎牛行，見仲德驚曰：「漢已食未？「仲德言饑，小兒去，須臾復來，得飯與之。食畢欲行，而暴雨莫知津徑，有一白狼至前，仰天而號，號訖銜仲德衣，因度水，仲德隨後得濟，與叡相及。度河至滑台，復為翟遼所留，使為將帥。積年仲德欲南歸，乃棄遼奔泰山。遼追騎急，夜行忽見前有猛炬導之，乘火行百許裏以免。晉太元末，徙居彭城。兄弟名犯晉宣、元二帝諱，故皆以字行。叡字元德。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-025-wangyi",
       "book_id": "b-nanshi-025",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-025-wangyi-ws12757141"
+      "source_id": "s-nanshi-025-wangyi-ws12757141",
+      "quote_passage_ref": "data/corpus/nanshi/025-wangyi.json"
     },
     {
       "id": "c-nanshi-025-wangyi:p007:r0032",
@@ -259,12 +204,12 @@
       "surface": "童子",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "九年，又為徐州刺史。仲德三臨徐州，威德著于彭城。立佛寺，作白狼、童子像于塔中，以在河北所遇也。進號鎮北大將軍。十五年卒，諡曰桓侯。亦于廟立白狼、童子壇，每祭必祠之。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-025-wangyi",
       "book_id": "b-nanshi-025",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-025-wangyi-ws12757141"
+      "source_id": "s-nanshi-025-wangyi-ws12757141",
+      "quote_passage_ref": "data/corpus/nanshi/025-wangyi.json"
     },
     {
       "id": "c-nanshi-025-wangyi:p007:r0072",
@@ -274,12 +219,12 @@
       "surface": "童子",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "九年，又為徐州刺史。仲德三臨徐州，威德著于彭城。立佛寺，作白狼、童子像于塔中，以在河北所遇也。進號鎮北大將軍。十五年卒，諡曰桓侯。亦于廟立白狼、童子壇，每祭必祠之。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-025-wangyi",
       "book_id": "b-nanshi-025",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-025-wangyi-ws12757141"
+      "source_id": "s-nanshi-025-wangyi-ws12757141",
+      "quote_passage_ref": "data/corpus/nanshi/025-wangyi.json"
     },
     {
       "start": 74,
@@ -289,12 +234,12 @@
       "paragraph_id": "c-songshu-046-wangyi-ws:p002",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "仲德少沈審，有意略，通陰陽，解聲律。苻氏之敗，仲德年十七，與兄叡同起義兵，與慕容垂戰，敗，仲德被重創走，與家屬相失。路經大澤，不能前，困臥林中。忽有青衣童兒騎牛行，見仲德，問曰：「食未？」仲德告飢。兒去，頃之復來，攜食與之。仲德食畢欲行，會水潦暴至，莫知所如。有一白狼至前，仰天而號，號訖銜仲德衣，因渡水，仲德隨之，獲濟，與叡相及。渡河至滑臺，復為翟遼所留，使為將帥。積年，仲德欲南歸，乃奔泰山，遼遣騎追之急，夜行，忽有炬火前導，仲德隨之，行百許里，乃免。",
       "note": "本句按敘述視點回指童兒。",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "book_id": "b-songshu-046",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-046-wangyi-ws-ws2118581"
+      "source_id": "s-songshu-046-wangyi-ws-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
     },
     {
       "start": 99,
@@ -304,12 +249,12 @@
       "paragraph_id": "c-songshu-046-wangyi-ws:p002",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "仲德少沈審，有意略，通陰陽，解聲律。苻氏之敗，仲德年十七，與兄叡同起義兵，與慕容垂戰，敗，仲德被重創走，與家屬相失。路經大澤，不能前，困臥林中。忽有青衣童兒騎牛行，見仲德，問曰：「食未？」仲德告飢。兒去，頃之復來，攜食與之。仲德食畢欲行，會水潦暴至，莫知所如。有一白狼至前，仰天而號，號訖銜仲德衣，因渡水，仲德隨之，獲濟，與叡相及。渡河至滑臺，復為翟遼所留，使為將帥。積年，仲德欲南歸，乃奔泰山，遼遣騎追之急，夜行，忽有炬火前導，仲德隨之，行百許里，乃免。",
       "note": "本句按敘述視點回指童兒。",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "book_id": "b-songshu-046",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-046-wangyi-ws-ws2118581"
+      "source_id": "s-songshu-046-wangyi-ws-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
     },
     {
       "start": 46,
@@ -319,12 +264,12 @@
       "paragraph_id": "c-songshu-046-wangyi-ws:p009",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "九年，又為鎮北將軍、徐州刺史。明年，加領兗州刺史。仲德三臨徐州，威德著於彭城，立佛寺作白狼、童子像於塔中，以河北所遇也。十三年，進號鎮北大將軍。十五年，卒，諡曰桓侯。亦於廟立白狼、童子壇，每祭必祠之。子正脩嗣，為家僮所殺。",
       "note": "本句按敘述視點回指童兒。",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "book_id": "b-songshu-046",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-046-wangyi-ws-ws2118581"
+      "source_id": "s-songshu-046-wangyi-ws-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
     },
     {
       "start": 90,
@@ -334,12 +279,12 @@
       "paragraph_id": "c-songshu-046-wangyi-ws:p009",
       "person_id": "xjz_805_i1g",
       "referent_role": "third_person",
-      "quote": "九年，又為鎮北將軍、徐州刺史。明年，加領兗州刺史。仲德三臨徐州，威德著於彭城，立佛寺作白狼、童子像於塔中，以河北所遇也。十三年，進號鎮北大將軍。十五年，卒，諡曰桓侯。亦於廟立白狼、童子壇，每祭必祠之。子正脩嗣，為家僮所殺。",
       "note": "本句按敘述視點回指童兒。",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "book_id": "b-songshu-046",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-046-wangyi-ws-ws2118581"
+      "source_id": "s-songshu-046-wangyi-ws-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
     }
   ],
   "person_ids": [

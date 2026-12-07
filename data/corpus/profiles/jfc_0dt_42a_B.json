@@ -20,7 +20,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
       "paragraph_ids": [
         "c-jinshu-057-jin076-guzhong:succ"
       ],
@@ -62,7 +61,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-jin076-guzhong",
       "source_id": "s-jinshu-057-jin076-guzhong",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-jin076-guzhong.json",
+      "quote_span": [
+        0,
+        53
+      ]
     },
     {
       "number": 57,
@@ -73,7 +77,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "員外散騎常侍吾彥代璜。彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。壽乃殺長史胡肇等，又將殺帳下督梁碩，碩走得免，起兵討壽，禽之，會壽母，令鴆殺之。碩乃迎璜子蒼梧太守威領刺史，在職甚得百姓心，三年卒。威弟淑，子綏",
       "paragraph_ids": [
         "c-jinshu-057-tao-huang:p009"
       ],
@@ -106,7 +109,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-tao-huang",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json",
+      "quote_span": [
+        30,
+        166
+      ]
     }
   ],
   "table_occurrences": [],
@@ -116,50 +124,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-jin076-guzhong",
-      "source": {
-        "title": "晉書陶璜、吾彥",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "accessed_on": "2026-11-21",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin067-xilong/external/j57-ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "wikitext_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1"
-      }
+      "chapter_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
     },
     {
       "chapter_id": "c-jinshu-057-tao-huang",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·陶璜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·陶璜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json"
     }
   ],
   "relations": [
@@ -178,9 +150,9 @@
           "chapter_id": "c-jinshu-057-jin076-guzhong",
           "source_id": "s-jinshu-057-jin076-guzhong",
           "paragraph_id": "c-jinshu-057-jin076-guzhong:succ",
-          "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
           "subject_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0024",
-          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0022"
+          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0022",
+          "quote_passage_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -204,9 +176,9 @@
           "chapter_id": "c-jinshu-057-jin076-guzhong",
           "source_id": "s-jinshu-057-jin076-guzhong",
           "paragraph_id": "c-jinshu-057-jin076-guzhong:succ",
-          "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
           "subject_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0035",
-          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0033"
+          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0033",
+          "quote_passage_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -230,9 +202,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p009",
-          "quote": "在南三十年，威恩著於殊俗。及卒，舉州號哭，如喪慈親。朝廷乃以員外散騎常侍吾彥代璜。彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。壽乃殺長史胡肇等，又將殺帳下督梁碩，碩走得免，起兵討壽，禽之，會壽母，令鴆殺之。碩乃迎璜子蒼梧太守威領刺史，在職甚得百姓心，三年卒。威弟淑，子綏，後並為交州。自基至綏四世，為交州者五人。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0052"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0052",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -256,9 +228,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p009",
-          "quote": "在南三十年，威恩著於殊俗。及卒，舉州號哭，如喪慈親。朝廷乃以員外散騎常侍吾彥代璜。彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。壽乃殺長史胡肇等，又將殺帳下督梁碩，碩走得免，起兵討壽，禽之，會壽母，令鴆殺之。碩乃迎璜子蒼梧太守威領刺史，在職甚得百姓心，三年卒。威弟淑，子綏，後並為交州。自基至綏四世，為交州者五人。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p009:m0076",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -294,9 +266,9 @@
           "chapter_id": "c-jinshu-057-jin076-guzhong",
           "source_id": "s-jinshu-057-jin076-guzhong",
           "paragraph_id": "c-jinshu-057-jin076-guzhong:succ",
-          "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
           "subject_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0024",
-          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0022"
+          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0022",
+          "quote_passage_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -320,9 +292,9 @@
           "chapter_id": "c-jinshu-057-jin076-guzhong",
           "source_id": "s-jinshu-057-jin076-guzhong",
           "paragraph_id": "c-jinshu-057-jin076-guzhong:succ",
-          "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
           "subject_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0035",
-          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0033"
+          "object_person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0033",
+          "quote_passage_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -346,9 +318,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p009",
-          "quote": "在南三十年，威恩著於殊俗。及卒，舉州號哭，如喪慈親。朝廷乃以員外散騎常侍吾彥代璜。彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。壽乃殺長史胡肇等，又將殺帳下督梁碩，碩走得免，起兵討壽，禽之，會壽母，令鴆殺之。碩乃迎璜子蒼梧太守威領刺史，在職甚得百姓心，三年卒。威弟淑，子綏，後並為交州。自基至綏四世，為交州者五人。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0052"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0052",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -372,9 +344,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p009",
-          "quote": "在南三十年，威恩著於殊俗。及卒，舉州號哭，如喪慈親。朝廷乃以員外散騎常侍吾彥代璜。彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。壽乃殺長史胡肇等，又將殺帳下督梁碩，碩走得免，起兵討壽，禽之，會壽母，令鴆殺之。碩乃迎璜子蒼梧太守威領刺史，在職甚得百姓心，三年卒。威弟淑，子綏，後並為交州。自基至綏四世，為交州者五人。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p009:m0076",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p009:m0065",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -399,8 +371,8 @@
           "chapter_id": "c-jinshu-057-jin076-guzhong",
           "source_id": "s-jinshu-057-jin076-guzhong",
           "paragraph_id": "c-jinshu-057-jin076-guzhong:succ",
-          "quote": "彥卒，又以員外散騎常侍顧秘代彥。秘卒，州人逼秘子參領州事。參尋卒，參弟壽求領州，州人不聽，固求之，遂領州。",
-          "person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0024"
+          "person_mention_id": "c-jinshu-057-jin076-guzhong:succ:m0024",
+          "quote_passage_ref": "data/corpus/jinshu/057-jin076-guzhong.json"
         }
       ],
       "interpretation_note": "依本來源登記。",

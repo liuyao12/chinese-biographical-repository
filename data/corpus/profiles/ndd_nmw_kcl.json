@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
       "paragraph_ids": [
         "c-beishi-016-yuanzhan-falun:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-beishi-016",
       "chapter_id": "c-beishi-016-yuanzhan-falun",
       "source_id": "s-beishi-016-yuanzhan-falun-ws1518816",
-      "work_title": "北史"
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/016-yuanzhan-falun.json",
+      "quote_span": [
+        0,
+        28
+      ]
     },
     {
       "number": 18,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
       "paragraph_ids": [
         "c-weishu-weishou-018-yuanzhan-falun:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-weishu-weishou-018",
       "chapter_id": "c-weishu-weishou-018-yuanzhan-falun",
       "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/018-yuanzhan-falun.json",
+      "quote_span": [
+        0,
+        28
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,46 +97,14 @@
       "work_id": "w-beishi",
       "book_id": "b-beishi-016",
       "source_id": "s-beishi-016-yuanzhan-falun-ws1518816",
-      "source": {
-        "title": "北史廣陽王傳元湛附傳末",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=北史/卷016&oldid=1518816",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=北史/卷016&oldid=1518816",
-        "revision_id": 1518816,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定數位見證；本錄文的刻本底本待核。",
-        "extent": "廣陽王家傳元湛附傳末的元瑾案及元法輪復爵土兩段。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "廣陽王家傳末「湛弟瑾」及「湛子法輪」兩段，南安王傳之前。",
-        "transmission_note": "廣陽王家傳中元湛附傳末，與現存《魏書》卷十八補文共文。"
-      }
+      "chapter_ref": "data/corpus/beishi/016-yuanzhan-falun.json"
     },
     {
       "chapter_id": "c-weishu-weishou-018-yuanzhan-falun",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-018",
       "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395",
-      "source": {
-        "title": "魏書廣陽王傳元湛附傳末",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=魏書/卷18&oldid=1550395",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=魏書/卷18&oldid=1550395",
-        "revision_id": 1550395,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定數位見證；本錄文的刻本底本待核。",
-        "extent": "廣陽王家傳元湛附傳末的元瑾案及元法輪復爵土兩段。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "廣陽王家傳末「湛弟瑾」及「湛子法輪」兩段，南安王傳之前。",
-        "transmission_note": "此卷為後人補配，卷末校勘記言廣陽王傳據《北史》補，間有溢出字句。共文不計為兩份獨立證詞。"
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/018-yuanzhan-falun.json"
     }
   ],
   "relations": [
@@ -149,9 +125,9 @@
           "chapter_id": "c-beishi-016-yuanzhan-falun",
           "source_id": "s-beishi-016-yuanzhan-falun-ws1518816",
           "paragraph_id": "c-beishi-016-yuanzhan-falun:p001",
-          "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
           "subject_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0002",
-          "object_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0005"
+          "object_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0005",
+          "quote_passage_ref": "data/corpus/beishi/016-yuanzhan-falun.json"
         }
       ],
       "interpretation_note": "「紫光所生」明指法輪之生母紫光。",
@@ -176,9 +152,9 @@
           "chapter_id": "c-weishu-weishou-018-yuanzhan-falun",
           "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395",
           "paragraph_id": "c-weishu-weishou-018-yuanzhan-falun:p001",
-          "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
           "subject_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0002",
-          "object_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0005"
+          "object_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0005",
+          "quote_passage_ref": "data/corpus/weishu-weishou/018-yuanzhan-falun.json"
         }
       ],
       "interpretation_note": "「紫光所生」明指法輪之生母紫光。",
@@ -201,12 +177,12 @@
       "additional_names": [],
       "chapter_id": "c-beishi-016-yuanzhan-falun",
       "paragraph_id": "c-beishi-016-yuanzhan-falun:p001",
-      "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "work_id": "w-beishi",
       "book_id": "b-beishi-016",
-      "source_id": "s-beishi-016-yuanzhan-falun-ws1518816"
+      "source_id": "s-beishi-016-yuanzhan-falun-ws1518816",
+      "quote_passage_ref": "data/corpus/beishi/016-yuanzhan-falun.json"
     },
     {
       "id": "name-weishu-weishou018-ziguang",
@@ -216,12 +192,12 @@
       "additional_names": [],
       "chapter_id": "c-weishu-weishou-018-yuanzhan-falun",
       "paragraph_id": "c-weishu-weishou-018-yuanzhan-falun:p001",
-      "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-018",
-      "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395"
+      "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395",
+      "quote_passage_ref": "data/corpus/weishu-weishou/018-yuanzhan-falun.json"
     }
   ],
   "person_ids": [
@@ -245,9 +221,9 @@
           "chapter_id": "c-beishi-016-yuanzhan-falun",
           "source_id": "s-beishi-016-yuanzhan-falun-ws1518816",
           "paragraph_id": "c-beishi-016-yuanzhan-falun:p001",
-          "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
           "subject_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0002",
-          "object_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0005"
+          "object_person_mention_id": "c-beishi-016-yuanzhan-falun:p001:m0005",
+          "quote_passage_ref": "data/corpus/beishi/016-yuanzhan-falun.json"
         }
       ],
       "interpretation_note": "「紫光所生」明指法輪之生母紫光。",
@@ -272,9 +248,9 @@
           "chapter_id": "c-weishu-weishou-018-yuanzhan-falun",
           "source_id": "s-weishu-weishou-018-yuanzhan-falun-ws1550395",
           "paragraph_id": "c-weishu-weishou-018-yuanzhan-falun:p001",
-          "quote": "湛子法輪，紫光所生也。齊王矜湛覆滅，乃啟原之，復其爵土。",
           "subject_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0002",
-          "object_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0005"
+          "object_person_mention_id": "c-weishu-weishou-018-yuanzhan-falun:p001:m0005",
+          "quote_passage_ref": "data/corpus/weishu-weishou/018-yuanzhan-falun.json"
         }
       ],
       "interpretation_note": "「紫光所生」明指法輪之生母紫光。",

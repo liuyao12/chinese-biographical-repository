@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "女。零陵言甘露降。夏五月，城沙羨。冬十月，將軍蔣秘南討夷賊。秘所領都督廖式殺臨賀太守嚴綱等，自稱平南將軍，與弟潛共攻零陵、桂陽，及搖動交州蒼梧、鬱林諸都，眾數萬人。遣將軍呂岱、唐咨討之，歳餘皆破。",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p095"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        39,
+        137
+      ]
     },
     {
       "number": 60,
@@ -56,7 +60,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　潘濬卒，岱代浚領荊州文書，與陸遜井在武昌，故督蒲圻。頃之，廖式作亂。攻圍城邑，零陵、蒼梧、鬱林諸郡騷擾，岱自表輒行，星夜兼路。權遣使追拜岱交州牧，及遣諸將唐咨等駱驛相繼，攻討一年破之，斬式及遣諸所偽署臨賀太守費楊等，並其支黨，郡縣悉平，復還武昌。",
       "paragraph_ids": [
         "c-sanguozhi-060-lvdai:line057"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-lvdai",
       "source_id": "s-sanguozhi-060-lvdai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-lvdai.json",
+      "quote_span": [
+        0,
+        125
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,54 +107,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-lvdai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-lvdai",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第45至65行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-lvdai/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-lvdai.json"
     }
   ],
   "relations": [
@@ -165,9 +133,9 @@
           "chapter_id": "c-sanguozhi-047-sun-quan",
           "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
           "paragraph_id": "c-sanguozhi-047-sun-quan:p095",
-          "quote": "　　二年春三月，遣使者羊衜、鄭冑、將軍孫怡之遼東。擊魏守將張持、髙慮等，虜得男女。零陵言甘露降。夏五月，城沙羨。冬十月，將軍蔣秘南討夷賊。秘所領都督廖式殺臨賀太守嚴綱等，自稱平南將軍，與弟潛共攻零陵、桂陽，及搖動交州蒼梧、鬱林諸都，眾數萬人。遣將軍呂岱、唐咨討之，歳餘皆破。",
           "subject_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0094",
-          "object_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0074"
+          "object_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0074",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
         }
       ],
       "status": "source_attested",
@@ -202,9 +170,9 @@
           "chapter_id": "c-sanguozhi-047-sun-quan",
           "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
           "paragraph_id": "c-sanguozhi-047-sun-quan:p095",
-          "quote": "　　二年春三月，遣使者羊衜、鄭冑、將軍孫怡之遼東。擊魏守將張持、髙慮等，虜得男女。零陵言甘露降。夏五月，城沙羨。冬十月，將軍蔣秘南討夷賊。秘所領都督廖式殺臨賀太守嚴綱等，自稱平南將軍，與弟潛共攻零陵、桂陽，及搖動交州蒼梧、鬱林諸都，眾數萬人。遣將軍呂岱、唐咨討之，歳餘皆破。",
           "subject_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0094",
-          "object_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0074"
+          "object_person_mention_id": "c-sanguozhi-047-sun-quan:p095:m0074",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
         }
       ],
       "status": "source_attested",
@@ -229,8 +197,8 @@
           "chapter_id": "c-sanguozhi-060-lvdai",
           "source_id": "s-sanguozhi-060-lvdai",
           "paragraph_id": "c-sanguozhi-060-lvdai:line057",
-          "quote": "　　潘濬卒，岱代浚領荊州文書，與陸遜井在武昌，故督蒲圻。頃之，廖式作亂。攻圍城邑，零陵、蒼梧、鬱林諸郡騷擾，岱自表輒行，星夜兼路。權遣使追拜岱交州牧，及遣諸將唐咨等駱驛相繼，攻討一年破之，斬式及遣諸所偽署臨賀太守費楊等，並其支黨，郡縣悉平，復還武昌。",
-          "person_mention_id": "c-sanguozhi-060-lvdai:line057:m0031"
+          "person_mention_id": "c-sanguozhi-060-lvdai:line057:m0031",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-lvdai.json"
         }
       ],
       "interpretation_note": "本來源所記。",

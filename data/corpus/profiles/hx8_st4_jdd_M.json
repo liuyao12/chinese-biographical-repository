@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "文，並與始平孝敬王子鸞同生，次廬陵王子輿，與淮南王子孟同生，次南海哀王子師，與始平孝敬王子鸞同生，次淮陽思王子霄，與皇子子玄同生，次皇子子雍，與始安王子真同生，次皇子子趨，與皇子子鳳同生，次皇子子期，與皇子子衡同生，次東平王子嗣，與始安王子真同生，杜容華生皇子子悅。安陸王子",
       "paragraph_ids": [
         "c-songshu-080-yinshuyi-children:p001"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-songshu-080",
       "chapter_id": "c-songshu-080-yinshuyi-children",
       "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-children.json",
+      "quote_span": [
+        217,
+        354
+      ]
     },
     {
       "number": 80,
@@ -56,7 +60,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "次南海哀王子師與始平孝敬王子鸞同生",
       "paragraph_ids": [
         "c-songshu-080-yinshuyi-wyd:p004",
         "c-songshu-080-yinshuyi-wyd:p011"
@@ -99,7 +102,12 @@
       "book_id": "b-songshu-080",
       "chapter_id": "c-songshu-080-yinshuyi-wyd",
       "source_id": "s-songshu-080-yinshuyi-wyd1739",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-wyd.json",
+      "quote_span": [
+        0,
+        17
+      ]
     },
     {
       "number": 80,
@@ -110,7 +118,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "南海哀王子師字孝友，孝武帝第二十二子也。",
       "paragraph_ids": [
         "c-songshu-080-yinshuyi-younger-sons:p003"
       ],
@@ -143,7 +150,12 @@
       "book_id": "b-songshu-080",
       "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
       "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json",
+      "quote_span": [
+        0,
+        20
+      ]
     },
     {
       "number": 80,
@@ -154,7 +166,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "督南徐兗二州諸軍事、司徒、南徐州刺史，王如故。第十二皇女、第二十二皇子子師，俱嬰謬酷，有增酸悼，皇女可贈縣公主，子師復先封為南海王，並加徽諡。」",
       "paragraph_ids": [
         "c-songshu-080-yinshuyi-ziluan:p005"
       ],
@@ -187,7 +198,12 @@
       "book_id": "b-songshu-080",
       "chapter_id": "c-songshu-080-yinshuyi-ziluan",
       "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json",
+      "quote_span": [
+        177,
+        249
+      ]
     }
   ],
   "table_occurrences": [],
@@ -197,122 +213,28 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
       "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
-      "source": {
-        "title": "宋書卷80·孝武皇子母序與殷貴妃所出",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "revision_id": 2261200,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "母序原行，本文檔標記殷貴妃諸子的相關子句，其餘皇子的名單留待全卷單元。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu080-ws2261200.wikitext",
-        "raw_file_sha256": "4900b71a1b578913596a47b7fc1f73a48e7fe0583d7c243ea19d5672fd66b76b",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "孝武皇子母序與殷貴妃所出"
-      }
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-children.json"
     },
     {
       "chapter_id": "c-songshu-080-yinshuyi-wyd",
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
       "source_id": "s-songshu-080-yinshuyi-wyd1739",
-      "source": {
-        "title": "武英殿本《宋書》卷八十殷貴妃母子及同生子女節錄",
-        "provider": "中國國家圖書館藏本書影，Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999017142-12317_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC151%E5%86%8A.pdf",
-        "permalink": "https://commons.wikimedia.org/w/index.php?oldid=1229668893",
-        "revision_id": "cbr-ai-transcription-sha256:decae79aae97c5d073f20a297a85a6089ef8a3b6cd45b769eca114fba95e7023",
-        "accessed_on": "2026-11-21",
-        "edition": "乾隆四年武英殿刊《二十四史》第151冊",
-        "extent": "卷八十第1、2、6至9葉。節錄皇子母序、子鸞傳，以同版第九葉上繼嗣原句作獨立旁證。",
-        "text_scope": "partial_chapter",
-        "image_verified": true,
-        "review_status": "AI_image_transcription_draft",
-        "raw_path": "source-evidence/song080-yinshuyi-wyd/columns.txt",
-        "raw_file_sha256": "decae79aae97c5d073f20a297a85a6089ef8a3b6cd45b769eca114fba95e7023",
-        "rights": "國圖善本09753乾隆刊本，原書僅以館藏外鏈供查。轉寫自讀。",
-        "license_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999017142-12317_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC151%E5%86%8A.pdf",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留所讀刊本原字，分段節取，不補標點；同書數位本異字另列。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
     },
     {
       "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
       "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
-      "source": {
-        "title": "宋書卷80·齊敬王子羽、晉陵孝王子雲、南海哀王子師",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "revision_id": 2261200,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "三個傳題，兩個一段及一個二段小傳。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu080-ws2261200.wikitext",
-        "raw_file_sha256": "4900b71a1b578913596a47b7fc1f73a48e7fe0583d7c243ea19d5672fd66b76b",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                97,
-                97
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2261200
-            }
-          ]
-        },
-        "section_locator": "齊敬王子羽、晉陵孝王子雲、南海哀王子師"
-      }
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
     },
     {
       "chapter_id": "c-songshu-080-yinshuyi-ziluan",
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
       "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
-      "source": {
-        "title": "宋書卷80·始平王子鸞傳所記殷淑儀及同生弟妹",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2261200",
-        "revision_id": 2261200,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "子鸞傳四十九、五十一、五十三、五十九行及六十三行前段。帝賦及後文繼嗣留在原全卷。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/songshu/songshu080-ws2261200.wikitext",
-        "raw_file_sha256": "4900b71a1b578913596a47b7fc1f73a48e7fe0583d7c243ea19d5672fd66b76b",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "始平王子鸞傳所記殷淑儀及同生弟妹"
-      }
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
     }
   ],
   "relations": [
@@ -333,7 +255,6 @@
           "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-children",
           "paragraph_id": "c-songshu-080-yinshuyi-children:p001",
-          "quote": "孝武帝二十八男：文穆皇后生廢帝子業、豫章王子尚，陳淑媛生晉安王子勛，阮容華生安陸王子綏，徐昭容生皇子子深，何淑儀生松滋侯子房，史昭華生臨海王子頊，殷貴妃生始平孝敬王子鸞，次永嘉王子仁，與皇子子深同生，何婕妤生皇子子鳳，謝昭容生始安王子真，江婕妤生皇子子玄，史昭儀生邵陵王子元，次齊敬王子羽，與始平孝敬王子鸞同生，江美人生皇子子衡，楊婕妤生淮南王子孟，次皇子子況，與皇子子玄同生，次南平王子產，與永嘉王子仁同生，次晉陵孝王子雲，次皇子子文，並與始平孝敬王子鸞同生，次廬陵王子輿，與淮南王子孟同生，次南海哀王子師，與始平孝敬王子鸞同生，次淮陽思王子霄，與皇子子玄同生，次皇子子雍，與始安王子真同生，次皇子子趨，與皇子子鳳同生，次皇子子期，與皇子子衡同生，次東平王子嗣，與始安王子真同生，杜容華生皇子子悅。安陸王子綏、南平王子產、廬陵王子輿並出繼。皇子子深、子鳳、子玄、子衡、子況、子文、子雍未封，早夭。子趨、子期、子悅未封，為明帝所殺。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0252",
           "object_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0261",
           "relationship_anchor": {
@@ -341,7 +262,8 @@
             "surface": "次南海哀王子師，與始平孝敬王子鸞同生",
             "start": 247,
             "end": 265
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-children.json"
         }
       ],
       "status": "source_attested",
@@ -368,7 +290,6 @@
           "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-children",
           "paragraph_id": "c-songshu-080-yinshuyi-children:p001",
-          "quote": "孝武帝二十八男：文穆皇后生廢帝子業、豫章王子尚，陳淑媛生晉安王子勛，阮容華生安陸王子綏，徐昭容生皇子子深，何淑儀生松滋侯子房，史昭華生臨海王子頊，殷貴妃生始平孝敬王子鸞，次永嘉王子仁，與皇子子深同生，何婕妤生皇子子鳳，謝昭容生始安王子真，江婕妤生皇子子玄，史昭儀生邵陵王子元，次齊敬王子羽，與始平孝敬王子鸞同生，江美人生皇子子衡，楊婕妤生淮南王子孟，次皇子子況，與皇子子玄同生，次南平王子產，與永嘉王子仁同生，次晉陵孝王子雲，次皇子子文，並與始平孝敬王子鸞同生，次廬陵王子輿，與淮南王子孟同生，次南海哀王子師，與始平孝敬王子鸞同生，次淮陽思王子霄，與皇子子玄同生，次皇子子雍，與始安王子真同生，次皇子子趨，與皇子子鳳同生，次皇子子期，與皇子子衡同生，次東平王子嗣，與始安王子真同生，杜容華生皇子子悅。安陸王子綏、南平王子產、廬陵王子輿並出繼。皇子子深、子鳳、子玄、子衡、子況、子文、子雍未封，早夭。子趨、子期、子悅未封，為明帝所殺。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0252",
           "object_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0073",
           "relationship_anchor": {
@@ -376,7 +297,8 @@
             "surface": "次南海哀王子師，與始平孝敬王子鸞同生",
             "start": 247,
             "end": 265
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-children.json"
         }
       ],
       "status": "source_attested",
@@ -410,7 +332,6 @@
           "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
           "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p003",
-          "quote": "南海哀王子師字孝友，孝武帝第二十二子也。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-younger-sons:p003:m0004",
           "object_person_reference_id": "c-songshu-080-yinshuyi-younger-sons:p003:r0010",
           "relationship_anchor": {
@@ -418,7 +339,8 @@
             "surface": "孝武帝第二十二子",
             "start": 10,
             "end": 18
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
         }
       ],
       "status": "source_attested",
@@ -444,13 +366,13 @@
       "additional_names": [],
       "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
       "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p003",
-      "quote": "南海哀王子師字孝友，孝武帝第二十二子也。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "劉",
       "work_id": "w-songshu",
       "book_id": "b-songshu-080",
-      "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200"
+      "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
     }
   ],
   "person_references": [
@@ -462,12 +384,12 @@
       "person_id": "hx8_st4_jdd_M",
       "paragraph_id": "c-songshu-080-yinshuyi-wyd:p010",
       "referent_role": "third_person",
-      "quote": "子鸞臨死謂左右曰願身不復生王家同生弟妹並死仍葬京口",
       "note": "按卷八十子鸞傳、皇子母序或禮議。",
       "chapter_id": "c-songshu-080-yinshuyi-wyd",
       "book_id": "b-songshu-080",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-080-yinshuyi-wyd1739"
+      "source_id": "s-songshu-080-yinshuyi-wyd1739",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
     },
     {
       "id": "c-songshu-080-yinshuyi-younger-sons:p004:r0010",
@@ -477,12 +399,12 @@
       "person_id": "hx8_st4_jdd_M",
       "referent_role": "third_person",
       "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p004",
-      "quote": "大明七年，年四歲，封南海王，食邑二千戶。未拜，景和元年，為前廢帝所害，時年六歲。太宗即位，追諡。",
       "note": "按當段敘事主語與爵位繫人。",
       "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
       "book_id": "b-songshu-080",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200"
+      "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
     },
     {
       "id": "c-songshu-080-yinshuyi-ziluan:p005:r0044",
@@ -492,12 +414,12 @@
       "person_id": "hx8_st4_jdd_M",
       "referent_role": "third_person",
       "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
-      "quote": "帝素疾子鸞有寵，既誅羣公，乃遣使賜死，時年十歲。子鸞臨死，謂左右曰：「願身不復生王家。」同生弟妹並死，仍葬京口。太宗即位，詔曰：「夫紓寃申痛，雖往必追，緣情惻愛，感事彌遠。故使持節、都督南徐州諸軍事、撫軍將軍、南徐州刺史新安王子鸞，夙表成器，蚤延殊寵，方樹美業，克光蕃維。而凶心肆忌，奄羅橫禍，興言永傷，有兼常懷，宜旍夭秀，以雪沈魂。可贈使持節、侍中、都督南徐兗二州諸軍事、司徒、南徐州刺史，王如故。第十二皇女、第二十二皇子子師，俱嬰謬酷，有增酸悼，皇女可贈縣公主，子師復先封為南海王，並加徽諡。」",
       "note": "按當段敘事主語與爵位繫人。",
       "chapter_id": "c-songshu-080-yinshuyi-ziluan",
       "book_id": "b-songshu-080",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200"
+      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
     }
   ],
   "person_ids": [
@@ -521,7 +443,6 @@
           "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-children",
           "paragraph_id": "c-songshu-080-yinshuyi-children:p001",
-          "quote": "孝武帝二十八男：文穆皇后生廢帝子業、豫章王子尚，陳淑媛生晉安王子勛，阮容華生安陸王子綏，徐昭容生皇子子深，何淑儀生松滋侯子房，史昭華生臨海王子頊，殷貴妃生始平孝敬王子鸞，次永嘉王子仁，與皇子子深同生，何婕妤生皇子子鳳，謝昭容生始安王子真，江婕妤生皇子子玄，史昭儀生邵陵王子元，次齊敬王子羽，與始平孝敬王子鸞同生，江美人生皇子子衡，楊婕妤生淮南王子孟，次皇子子況，與皇子子玄同生，次南平王子產，與永嘉王子仁同生，次晉陵孝王子雲，次皇子子文，並與始平孝敬王子鸞同生，次廬陵王子輿，與淮南王子孟同生，次南海哀王子師，與始平孝敬王子鸞同生，次淮陽思王子霄，與皇子子玄同生，次皇子子雍，與始安王子真同生，次皇子子趨，與皇子子鳳同生，次皇子子期，與皇子子衡同生，次東平王子嗣，與始安王子真同生，杜容華生皇子子悅。安陸王子綏、南平王子產、廬陵王子輿並出繼。皇子子深、子鳳、子玄、子衡、子況、子文、子雍未封，早夭。子趨、子期、子悅未封，為明帝所殺。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0252",
           "object_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0261",
           "relationship_anchor": {
@@ -529,7 +450,8 @@
             "surface": "次南海哀王子師，與始平孝敬王子鸞同生",
             "start": 247,
             "end": 265
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-children.json"
         }
       ],
       "status": "source_attested",
@@ -556,7 +478,6 @@
           "source_id": "s-songshu-080-yinshuyi-children-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-children",
           "paragraph_id": "c-songshu-080-yinshuyi-children:p001",
-          "quote": "孝武帝二十八男：文穆皇后生廢帝子業、豫章王子尚，陳淑媛生晉安王子勛，阮容華生安陸王子綏，徐昭容生皇子子深，何淑儀生松滋侯子房，史昭華生臨海王子頊，殷貴妃生始平孝敬王子鸞，次永嘉王子仁，與皇子子深同生，何婕妤生皇子子鳳，謝昭容生始安王子真，江婕妤生皇子子玄，史昭儀生邵陵王子元，次齊敬王子羽，與始平孝敬王子鸞同生，江美人生皇子子衡，楊婕妤生淮南王子孟，次皇子子況，與皇子子玄同生，次南平王子產，與永嘉王子仁同生，次晉陵孝王子雲，次皇子子文，並與始平孝敬王子鸞同生，次廬陵王子輿，與淮南王子孟同生，次南海哀王子師，與始平孝敬王子鸞同生，次淮陽思王子霄，與皇子子玄同生，次皇子子雍，與始安王子真同生，次皇子子趨，與皇子子鳳同生，次皇子子期，與皇子子衡同生，次東平王子嗣，與始安王子真同生，杜容華生皇子子悅。安陸王子綏、南平王子產、廬陵王子輿並出繼。皇子子深、子鳳、子玄、子衡、子況、子文、子雍未封，早夭。子趨、子期、子悅未封，為明帝所殺。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0252",
           "object_person_mention_id": "c-songshu-080-yinshuyi-children:p001:m0073",
           "relationship_anchor": {
@@ -564,7 +485,8 @@
             "surface": "次南海哀王子師，與始平孝敬王子鸞同生",
             "start": 247,
             "end": 265
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-children.json"
         }
       ],
       "status": "source_attested",
@@ -598,7 +520,6 @@
           "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
           "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p003",
-          "quote": "南海哀王子師字孝友，孝武帝第二十二子也。",
           "subject_person_mention_id": "c-songshu-080-yinshuyi-younger-sons:p003:m0004",
           "object_person_reference_id": "c-songshu-080-yinshuyi-younger-sons:p003:r0010",
           "relationship_anchor": {
@@ -606,7 +527,8 @@
             "surface": "孝武帝第二十二子",
             "start": 10,
             "end": 18
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
         }
       ],
       "status": "source_attested",
@@ -641,14 +563,14 @@
           "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
           "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p004",
-          "quote": "大明七年，年四歲，封南海王，食邑二千戶。未拜，景和元年，為前廢帝所害，時年六歲。太宗即位，追諡。",
           "context": {
             "kind": "prior_paragraph_subject",
             "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p003",
             "person_mention_id": "c-songshu-080-yinshuyi-younger-sons:p003:m0004",
             "quote": "南海哀王子師字孝友",
             "intervening_paragraph_ids": []
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
         }
       ],
       "age_context": {
@@ -683,14 +605,14 @@
           "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
           "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p004",
-          "quote": "大明七年，年四歲，封南海王，食邑二千戶。未拜，景和元年，為前廢帝所害，時年六歲。太宗即位，追諡。",
           "context": {
             "kind": "prior_paragraph_subject",
             "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p003",
             "person_mention_id": "c-songshu-080-yinshuyi-younger-sons:p003:m0004",
             "quote": "南海哀王子師字孝友",
             "intervening_paragraph_ids": []
-          }
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
         }
       ],
       "age_context": {
@@ -721,8 +643,8 @@
           "source_id": "s-songshu-080-yinshuyi-younger-sons-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-younger-sons",
           "paragraph_id": "c-songshu-080-yinshuyi-younger-sons:p004",
-          "quote": "大明七年，年四歲，封南海王，食邑二千戶。未拜，景和元年，為前廢帝所害，時年六歲。太宗即位，追諡。",
-          "person_reference_id": "c-songshu-080-yinshuyi-younger-sons:p004:r0010"
+          "person_reference_id": "c-songshu-080-yinshuyi-younger-sons:p004:r0010",
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-younger-sons.json"
         }
       ],
       "status": "source_attested",
@@ -750,8 +672,8 @@
           "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
           "chapter_id": "c-songshu-080-yinshuyi-ziluan",
           "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
-          "quote": "帝素疾子鸞有寵，既誅羣公，乃遣使賜死，時年十歲。子鸞臨死，謂左右曰：「願身不復生王家。」同生弟妹並死，仍葬京口。太宗即位，詔曰：「夫紓寃申痛，雖往必追，緣情惻愛，感事彌遠。故使持節、都督南徐州諸軍事、撫軍將軍、南徐州刺史新安王子鸞，夙表成器，蚤延殊寵，方樹美業，克光蕃維。而凶心肆忌，奄羅橫禍，興言永傷，有兼常懷，宜旍夭秀，以雪沈魂。可贈使持節、侍中、都督南徐兗二州諸軍事、司徒、南徐州刺史，王如故。第十二皇女、第二十二皇子子師，俱嬰謬酷，有增酸悼，皇女可贈縣公主，子師復先封為南海王，並加徽諡。」",
-          "person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0044"
+          "person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0044",
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
         }
       ],
       "status": "source_attested",

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子獻嗣，元熙中卒，無子，祗次子朗紹封。朗卒，子宣明嗣。宣明卒，子逸嗣。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-047-tan-family-passages:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-tan-family-passages",
       "source_id": "s-songshu-047-tan-family-passages-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-tan-family-passages.json",
+      "quote_span": [
+        0,
+        42
+      ]
     },
     {
       "number": 47,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子逸嗣。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-047-tanyi:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-047",
       "chapter_id": "c-songshu-047-tanyi",
       "source_id": "s-songshu-047-tanyi-ws2190557",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/047-tanyi.json",
+      "quote_span": [
+        0,
+        11
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,46 +97,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-tan-family-passages-ws2190557",
-      "source": {
-        "title": "檀祗兄弟與西昌爵系",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "檀祗兄弟與西昌爵系",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-tan-family-passages.json"
     },
     {
       "chapter_id": "c-songshu-047-tanyi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-047",
       "source_id": "s-songshu-047-tanyi-ws2190557",
-      "source": {
-        "title": "檀逸",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190557",
-        "revision_id": 2190557,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "檀逸",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nan023-wanghui/ws2190557.wikitext",
-        "raw_file_sha256": "cc75864d017c88ec8c285b2b7772125dc7b10e0b49eed8f8dfa472db5db8cc20"
-      }
+      "chapter_ref": "data/corpus/songshu/047-tanyi.json"
     }
   ],
   "relations": [
@@ -148,9 +124,9 @@
           "chapter_id": "c-songshu-047-tan-family-passages",
           "source_id": "s-songshu-047-tan-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-tan-family-passages:p002",
-          "quote": "子獻嗣，元熙中卒，無子，祗次子朗紹封。朗卒，子宣明嗣。宣明卒，子逸嗣。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0032",
-          "object_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0023"
+          "object_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0023",
+          "quote_passage_ref": "data/corpus/songshu/047-tan-family-passages.json"
         }
       ],
       "status": "source_attested",
@@ -249,9 +225,9 @@
           "chapter_id": "c-songshu-047-tan-family-passages",
           "source_id": "s-songshu-047-tan-family-passages-ws2190557",
           "paragraph_id": "c-songshu-047-tan-family-passages:p002",
-          "quote": "子獻嗣，元熙中卒，無子，祗次子朗紹封。朗卒，子宣明嗣。宣明卒，子逸嗣。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0032",
-          "object_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0023"
+          "object_person_mention_id": "c-songshu-047-tan-family-passages:p002:m0023",
+          "quote_passage_ref": "data/corpus/songshu/047-tan-family-passages.json"
         }
       ],
       "status": "source_attested",

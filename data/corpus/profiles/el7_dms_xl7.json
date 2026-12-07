@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "尚字敬之，一名仲。父式，牂柯太守。尚少孤，依叔父憲。善屬文。荊州刺史王戎以尚及劉喬為參軍，並委任之。太康末，為梁州刺史。及趙廞反于蜀，尚表曰：「廞非雄才，必無所成，計日聽其敗耳。」乃假尚節為平西將軍、益州刺史、西戎校尉。性",
       "paragraph_ids": [
         "c-jinshu-057-luo-shang:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-luo-shang",
       "source_id": "s-jinshu-057-luo-shang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-luo-shang.json",
+      "quote_span": [
+        0,
+        111
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,26 +58,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-luo-shang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·羅尚",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·羅尚",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-luo-shang.json"
     }
   ],
   "relations": [
@@ -92,9 +77,9 @@
           "chapter_id": "c-jinshu-057-luo-shang",
           "source_id": "s-jinshu-057-luo-shang-ws2413329",
           "paragraph_id": "c-jinshu-057-luo-shang:p001",
-          "quote": "尚字敬之，一名仲。父式，牂柯太守。尚少孤，依叔父憲。善屬文。荊州刺史王戎以尚及劉喬為參軍，並委任之。太康末，為梁州刺史。及趙廞反于蜀，尚表曰：「廞非雄才，必無所成，計日聽其敗耳。」乃假尚節為平西將軍、益州刺史、西戎校尉。性貪，少斷，蜀人言曰：「尚之所愛，非邪則佞，尚之所憎，非忠則正。富擬魯、衛，家成市里；貪如豺狼，無復極已。」又曰：「蜀賊尚可，羅尚殺我。平西將軍，反更為禍。」時李特亦起於蜀，攻蜀，殺趙廞。又攻尚于成都，尚退保江陽，初，尚乞師方岳，荊州刺史宗岱率建平太守孫阜救之，次於江州，岱、阜兵盛，諸為寇所逼者，人有奮志。尚乃使兵曹從事任銳偽降，因出密宣告於外，克日俱擊，遂大破之，斬李特，傳首洛陽。特子雄僭號，都於郫城。尚遣將軍隗伯攻之，不克。俄而尚卒，雄遂據有蜀土。",
           "subject_person_mention_id": "c-jinshu-057-luo-shang:p001:m0000",
-          "object_person_mention_id": "c-jinshu-057-luo-shang:p001:m0010"
+          "object_person_mention_id": "c-jinshu-057-luo-shang:p001:m0010",
+          "quote_passage_ref": "data/corpus/jinshu/057-luo-shang.json"
         }
       ],
       "status": "source_attested",
@@ -129,9 +114,9 @@
           "chapter_id": "c-jinshu-057-luo-shang",
           "source_id": "s-jinshu-057-luo-shang-ws2413329",
           "paragraph_id": "c-jinshu-057-luo-shang:p001",
-          "quote": "尚字敬之，一名仲。父式，牂柯太守。尚少孤，依叔父憲。善屬文。荊州刺史王戎以尚及劉喬為參軍，並委任之。太康末，為梁州刺史。及趙廞反于蜀，尚表曰：「廞非雄才，必無所成，計日聽其敗耳。」乃假尚節為平西將軍、益州刺史、西戎校尉。性貪，少斷，蜀人言曰：「尚之所愛，非邪則佞，尚之所憎，非忠則正。富擬魯、衛，家成市里；貪如豺狼，無復極已。」又曰：「蜀賊尚可，羅尚殺我。平西將軍，反更為禍。」時李特亦起於蜀，攻蜀，殺趙廞。又攻尚于成都，尚退保江陽，初，尚乞師方岳，荊州刺史宗岱率建平太守孫阜救之，次於江州，岱、阜兵盛，諸為寇所逼者，人有奮志。尚乃使兵曹從事任銳偽降，因出密宣告於外，克日俱擊，遂大破之，斬李特，傳首洛陽。特子雄僭號，都於郫城。尚遣將軍隗伯攻之，不克。俄而尚卒，雄遂據有蜀土。",
           "subject_person_mention_id": "c-jinshu-057-luo-shang:p001:m0000",
-          "object_person_mention_id": "c-jinshu-057-luo-shang:p001:m0010"
+          "object_person_mention_id": "c-jinshu-057-luo-shang:p001:m0010",
+          "quote_passage_ref": "data/corpus/jinshu/057-luo-shang.json"
         }
       ],
       "status": "source_attested",

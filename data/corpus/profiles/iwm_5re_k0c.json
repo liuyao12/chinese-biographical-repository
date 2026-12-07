@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，令發兵臨江，己爲內應，翦發爲信。准在壽春，遣督護衡彥率眾而東。時敏弟昶爲廣武將軍、曆陽內史，以呉興錢廣爲司馬。玘密諷廣殺昶。玘與顧榮、甘卓等以兵攻敏，敏眾奔潰，單馬北走，獲之於江乘界，斬之於建康，夷三族。東海王越聞其名，召爲參軍。詔補尚書郎、散騎郎，並不行。元帝初鎮江左",
       "paragraph_ids": [
         "c-jinshu-058-zhou-qi:p003"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-jinshu-058",
       "chapter_id": "c-jinshu-058-zhou-qi",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json",
+      "quote_span": [
+        37,
+        173
+      ]
     },
     {
       "number": 70,
@@ -64,7 +68,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，共圖縱橫之計，遂爲其子景娶卓女，共相結託。會周玘唱義，密使錢廣攻敏弟昶，敏遣卓討廣，頓朱雀橋南。會廣殺昶，玘告丹楊太守顧榮共邀說卓。卓素敬服榮，且以昶死懷懼，良久乃從之。遂詐疾迎女，斷橋，收船南岸，共滅敏，傳首于京都。",
       "paragraph_ids": [
         "c-jinshu-070-ganzhuo:p001"
       ],
@@ -88,7 +91,12 @@
       "book_id": "b-jinshu-070",
       "chapter_id": "c-jinshu-070-ganzhuo",
       "source_id": "s-jinshu-070-ganzhuo-ws2595540",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/070-ganzhuo.json",
+      "quote_span": [
+        128,
+        238
+      ]
     }
   ],
   "table_occurrences": [],
@@ -98,52 +106,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-058",
       "source_id": "s-jinshu-058-zhou-qi-ws1775463",
-      "source": {
-        "title": "晉書卷五十八·周玘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775463",
-        "revision_id": 1775463,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十八·周玘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin058-roll/ws1775463.wikitext",
-        "raw_file_sha256": "01b260cc8d1f216f20c4cfc426037be1e3f987097d24b45303e3659b07fe9083",
-        "collation_witnesses": [
-          "source-evidence/jin058-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/058-zhou-qi.json"
     },
     {
       "chapter_id": "c-jinshu-070-ganzhuo",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-070",
       "source_id": "s-jinshu-070-ganzhuo-ws2595540",
-      "source": {
-        "title": "晉書卷七十·甘卓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "revision_id": 2595540,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十·甘卓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin070-roll/ws2595540.wikitext",
-        "raw_file_sha256": "404f84e84c40bc9d73f119d4049da370e53bc396f97804ab30ee306783dd9ef5",
-        "collation_witnesses": [
-          "source-evidence/jin070-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/070-ganzhuo.json"
     }
   ],
   "relations": [
@@ -162,9 +132,9 @@
           "chapter_id": "c-jinshu-070-ganzhuo",
           "source_id": "s-jinshu-070-ganzhuo-ws2595540",
           "paragraph_id": "c-jinshu-070-ganzhuo:p001",
-          "quote": "甘卓字季思，丹楊人，秦丞相茂之後也。曾祖寧，爲吳將。祖述，仕吳爲尚書。父昌，太子太傅。吳平，卓退居自守。郡命主簿、功曹，察孝廉，州舉秀才，爲吳王常侍。討石冰，以功賜爵都亭侯。東海王越引爲參軍，出補離狐令。卓見天下大亂，棄官東歸，前至歷陽，與陳敏相遇。敏甚悅，共圖縱橫之計，遂爲其子景娶卓女，共相結託。會周玘唱義，密使錢廣攻敏弟昶，敏遣卓討廣，頓朱雀橋南。會廣殺昶，玘告丹楊太守顧榮共邀說卓。卓素敬服榮，且以昶死懷懼，良久乃從之。遂詐疾迎女，斷橋，收船南岸，共滅敏，傳首于京都。",
           "subject_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0163",
-          "object_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0120"
+          "object_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0120",
+          "quote_passage_ref": "data/corpus/jinshu/070-ganzhuo.json"
         }
       ],
       "status": "source_attested",
@@ -199,9 +169,9 @@
           "chapter_id": "c-jinshu-070-ganzhuo",
           "source_id": "s-jinshu-070-ganzhuo-ws2595540",
           "paragraph_id": "c-jinshu-070-ganzhuo:p001",
-          "quote": "甘卓字季思，丹楊人，秦丞相茂之後也。曾祖寧，爲吳將。祖述，仕吳爲尚書。父昌，太子太傅。吳平，卓退居自守。郡命主簿、功曹，察孝廉，州舉秀才，爲吳王常侍。討石冰，以功賜爵都亭侯。東海王越引爲參軍，出補離狐令。卓見天下大亂，棄官東歸，前至歷陽，與陳敏相遇。敏甚悅，共圖縱橫之計，遂爲其子景娶卓女，共相結託。會周玘唱義，密使錢廣攻敏弟昶，敏遣卓討廣，頓朱雀橋南。會廣殺昶，玘告丹楊太守顧榮共邀說卓。卓素敬服榮，且以昶死懷懼，良久乃從之。遂詐疾迎女，斷橋，收船南岸，共滅敏，傳首于京都。",
           "subject_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0163",
-          "object_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0120"
+          "object_person_mention_id": "c-jinshu-070-ganzhuo:p001:m0120",
+          "quote_passage_ref": "data/corpus/jinshu/070-ganzhuo.json"
         }
       ],
       "status": "source_attested",

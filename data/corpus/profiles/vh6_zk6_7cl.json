@@ -39,8 +39,8 @@
           "chapter_id": "c-sanguozhi-058-luxun",
           "source_id": "s-sanguozhi-058-luxun",
           "paragraph_id": "c-sanguozhi-058-luxun:line050-pei01-01",
-          "quote": "会稽典录曰：谢渊字休德，少修德操，躬秉耒耜，既无慼容，又不易虑，由是知名。举孝廉，稍迁至建武将军，虽在戎旅，犹垂意人物。骆统子名秀，被门庭之谤，众论狐疑，莫能证明。渊闻之叹息曰：「公绪早夭，同盟所哀。闻其子志行明辩，而被闇昧之谤，望诸夫子烈然高断，而各怀迟疑，非所望也。」秀卒见明，无复瑕玷，终为显士，渊之力也。",
-          "person_mention_id": "c-sanguozhi-058-luxun:line050-pei01-01:m0006"
+          "person_mention_id": "c-sanguozhi-058-luxun:line050-pei01-01:m0006",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-luxun.json"
         }
       ],
       "attestations": [
@@ -72,7 +72,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "時謝淵、謝厷等各陳便宜，欲興利改作，以事下遜。遜議曰：",
       "paragraph_ids": [
         "c-sanguozhi-058-luxun:line050",
         "c-sanguozhi-058-luxun:line050-pei01-01"
@@ -133,7 +132,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-luxun",
       "source_id": "s-sanguozhi-058-luxun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json",
+      "quote_span": [
+        0,
+        27
+      ]
     }
   ],
   "table_occurrences": [],
@@ -143,28 +147,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-luxun",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lu-ancestors/reading.json",
-          "source-evidence/sanguozhi058-luxun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json"
     }
   ],
   "relations": [],

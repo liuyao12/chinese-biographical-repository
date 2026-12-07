@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《辨道》，上箋進之，帝親自覽焉。轉丞相軍諮祭酒，領郡大中正。譚薦干寶、范珧於朝，乃上箋求退曰：「譚聞霸主遠聽，以求才為務；僚屬量身，以審己為分。故疏廣告老，漢宣不違其志；幹木偃息，文侯就式其廬。譚無古人之賢，竊有懷遠之慕。自登清顯，出入二載，執筆無贊事之功，拾遺無補闕之績；",
       "paragraph_ids": [
         "c-jinshu-052-hua-tan:p012"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-jinshu-052",
       "chapter_id": "c-jinshu-052-hua-tan",
       "source_id": "s-jinshu-052-hua-tan-ws2604575",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/052-hua-tan.json",
+      "quote_span": [
+        35,
+        172
+      ]
     },
     {
       "number": 66,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "郎四人，掾屬十二人。侃旋于巴陵，因移鎮武昌。侃命張夔子隱為參軍，范達子珧為湘東太守，辟劉弘曾孫安為掾屬，表論梅陶，凡微時所荷，一餐咸報。",
       "paragraph_ids": [
         "c-jinshu-066-taokan:p016"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-jinshu-066",
       "chapter_id": "c-jinshu-066-taokan",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json",
+      "quote_span": [
+        402,
+        470
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,52 +98,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-052",
       "source_id": "s-jinshu-052-hua-tan-ws2604575",
-      "source": {
-        "title": "晉書卷五十二·華譚",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "revision_id": 2604575,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十二·華譚",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/external/jin052-ws2604575.wikitext",
-        "raw_file_sha256": "bc23c6fb49d83914c3f16c54b867415d8da7e44bee413a61cefb0c18cac5a212",
-        "collation_witnesses": [
-          "source-evidence/jin052-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/052-hua-tan.json"
     },
     {
       "chapter_id": "c-jinshu-066-taokan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-066",
       "source_id": "s-jinshu-066-taokan-ws1527632",
-      "source": {
-        "title": "晉書卷六十六·陶侃",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
-        "revision_id": 1527632,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十六·陶侃",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin066-roll/ws1527632.wikitext",
-        "raw_file_sha256": "6cddc694d426567aad52b2183afd501d71adab778675ef7b91850801a4ced3aa",
-        "collation_witnesses": [
-          "source-evidence/jin066-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/066-taokan.json"
     }
   ],
   "relations": [
@@ -154,9 +124,9 @@
           "chapter_id": "c-jinshu-066-taokan",
           "source_id": "s-jinshu-066-taokan-ws1527632",
           "paragraph_id": "c-jinshu-066-taokan:p016",
-          "quote": "屬後將軍郭默矯詔襲殺平南將軍劉胤，輒領江州。侃聞之曰：「此必詐也。」遣將軍宋夏、陳修率兵據湓口，侃以大軍繼進。默遣使送妓婢絹百匹，寫中詔呈侃。參佐多諫曰：「默不被詔，豈敢為此事。若進軍，宜待詔報。」侃厲色曰：「國家年小，不出胸懷。且劉胤為朝廷所禮，雖方任非才，何緣猥加極刑！郭默虓勇，所在暴掠，以大難新除，威網寬簡，欲因隙會騁其從橫耳。」發使上表討默。與王導書曰：「郭默殺方州，即用為方州；害宰相，便為宰相乎？」導答曰：「默居上流之勢，加有船艦成資，故苞含隱忍，使其有地。一月潛嚴，足下軍到，是以得風發相赴，豈非遵養時晦以定大事者邪！」侃省書笑曰：「是乃遵養時賊也。」侃既至，默將宗侯縛默父子五人及默將張醜詣侃降，侃斬默等。默在中原，數與石勒等戰，賊畏其勇，聞侃討之，兵不血刃而擒也，益畏侃。蘇峻將馮鐵殺侃子，奔于石勒，勒以為戍將。侃告勒以故，勒召而殺之。詔侃都督江州，領刺史，增置左右長史、司馬、從事中郎四人，掾屬十二人。侃旋于巴陵，因移鎮武昌。侃命張夔子隱為參軍，范達子珧為湘東太守，辟劉弘曾孫安為掾屬，表論梅陶，凡微時所荷，一餐咸報。",
           "subject_person_mention_id": "c-jinshu-066-taokan:p016:m0437",
-          "object_person_mention_id": "c-jinshu-066-taokan:p016:m0434"
+          "object_person_mention_id": "c-jinshu-066-taokan:p016:m0434",
+          "quote_passage_ref": "data/corpus/jinshu/066-taokan.json"
         }
       ],
       "status": "source_attested",
@@ -191,9 +161,9 @@
           "chapter_id": "c-jinshu-066-taokan",
           "source_id": "s-jinshu-066-taokan-ws1527632",
           "paragraph_id": "c-jinshu-066-taokan:p016",
-          "quote": "屬後將軍郭默矯詔襲殺平南將軍劉胤，輒領江州。侃聞之曰：「此必詐也。」遣將軍宋夏、陳修率兵據湓口，侃以大軍繼進。默遣使送妓婢絹百匹，寫中詔呈侃。參佐多諫曰：「默不被詔，豈敢為此事。若進軍，宜待詔報。」侃厲色曰：「國家年小，不出胸懷。且劉胤為朝廷所禮，雖方任非才，何緣猥加極刑！郭默虓勇，所在暴掠，以大難新除，威網寬簡，欲因隙會騁其從橫耳。」發使上表討默。與王導書曰：「郭默殺方州，即用為方州；害宰相，便為宰相乎？」導答曰：「默居上流之勢，加有船艦成資，故苞含隱忍，使其有地。一月潛嚴，足下軍到，是以得風發相赴，豈非遵養時晦以定大事者邪！」侃省書笑曰：「是乃遵養時賊也。」侃既至，默將宗侯縛默父子五人及默將張醜詣侃降，侃斬默等。默在中原，數與石勒等戰，賊畏其勇，聞侃討之，兵不血刃而擒也，益畏侃。蘇峻將馮鐵殺侃子，奔于石勒，勒以為戍將。侃告勒以故，勒召而殺之。詔侃都督江州，領刺史，增置左右長史、司馬、從事中郎四人，掾屬十二人。侃旋于巴陵，因移鎮武昌。侃命張夔子隱為參軍，范達子珧為湘東太守，辟劉弘曾孫安為掾屬，表論梅陶，凡微時所荷，一餐咸報。",
           "subject_person_mention_id": "c-jinshu-066-taokan:p016:m0437",
-          "object_person_mention_id": "c-jinshu-066-taokan:p016:m0434"
+          "object_person_mention_id": "c-jinshu-066-taokan:p016:m0434",
+          "quote_passage_ref": "data/corpus/jinshu/066-taokan.json"
         }
       ],
       "status": "source_attested",

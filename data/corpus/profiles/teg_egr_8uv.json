@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子啟，字榮期，雖經學不及堅，而以才義顯於當世。于時清談之士庾龢、韓伯、袁宏等，並相知友。為秘書郎，累居顯職，終於黃門侍郎。父子並有文筆傳於世。",
       "paragraph_ids": [
         "c-jinshu-075-fanjian:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-075",
       "chapter_id": "c-jinshu-075-fanjian",
       "source_id": "s-jinshu-075-fanjian-ws2645530",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-fanjian.json",
+      "quote_span": [
+        0,
+        71
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,26 +58,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-075",
       "source_id": "s-jinshu-075-fanjian-ws2645530",
-      "source": {
-        "title": "晉書卷七十五·范堅",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2645530",
-        "revision_id": 2645530,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十五·范堅",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin075-roll/ws2645530.wikitext",
-        "raw_file_sha256": "11d2db1eed03a9a461ce48abad661b90ba39911b13da75b3fe593dac197bc957",
-        "collation_witnesses": [
-          "source-evidence/jin075-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/075-fanjian.json"
     }
   ],
   "relations": [
@@ -92,9 +77,9 @@
           "chapter_id": "c-jinshu-075-fanjian",
           "source_id": "s-jinshu-075-fanjian-ws2645530",
           "paragraph_id": "c-jinshu-075-fanjian:p002",
-          "quote": "子啟，字榮期，雖經學不及堅，而以才義顯於當世。于時清談之士庾龢、韓伯、袁宏等，並相知友。為秘書郎，累居顯職，終於黃門侍郎。父子並有文筆傳於世。",
           "subject_person_mention_id": "c-jinshu-075-fanjian:p002:m0001",
-          "object_person_mention_id": "c-jinshu-075-fanjian:p002:m0012"
+          "object_person_mention_id": "c-jinshu-075-fanjian:p002:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/075-fanjian.json"
         }
       ],
       "status": "source_attested",
@@ -129,9 +114,9 @@
           "chapter_id": "c-jinshu-075-fanjian",
           "source_id": "s-jinshu-075-fanjian-ws2645530",
           "paragraph_id": "c-jinshu-075-fanjian:p002",
-          "quote": "子啟，字榮期，雖經學不及堅，而以才義顯於當世。于時清談之士庾龢、韓伯、袁宏等，並相知友。為秘書郎，累居顯職，終於黃門侍郎。父子並有文筆傳於世。",
           "subject_person_mention_id": "c-jinshu-075-fanjian:p002:m0001",
-          "object_person_mention_id": "c-jinshu-075-fanjian:p002:m0012"
+          "object_person_mention_id": "c-jinshu-075-fanjian:p002:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/075-fanjian.json"
         }
       ],
       "status": "source_attested",

@@ -23,8 +23,8 @@
           "chapter_id": "c-jinshu-044-liyin",
           "source_id": "s-jinshu-044-liyin",
           "paragraph_id": "c-jinshu-044-liyin:line042",
-          "quote": "太康三年薨，詔遣御史持節監喪致祠，諡曰成。皇太子命舍人王贊誄之，文義甚美。帝后思胤清節，詔曰：「故司徒李胤，太常彭灌，並履忠清儉，身沒，家無餘積，賜胤家錢二百萬、穀千斛，灌家半之。」三子，固、真長、修。固字萬基，散騎郎，先胤卒，固子志嗣爵。志字彥道，歷位散騎侍郎、建威將軍、陽平太守。真長位至太僕卿。修黃門侍郎、太弟中庶子。",
-          "person_mention_id": "c-jinshu-044-liyin:line042:m0056"
+          "person_mention_id": "c-jinshu-044-liyin:line042:m0056",
+          "quote_passage_ref": "data/corpus/jinshu/044-liyin.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "皇太子命舍人王贊誄之，文義甚美。帝后思胤清節，詔曰：「故司徒李胤，太常彭灌，並履忠清儉，身沒，家無餘積，賜胤家錢二百萬、穀千斛，灌家半之。」三子，固、真長、修。固字萬基，散騎郎，先胤卒，固子志嗣爵。志字彥道，歷位散騎侍郎、建威將軍、陽平太守。真長位至太僕卿。修黃門侍郎、太弟",
       "paragraph_ids": [
         "c-jinshu-044-liyin:line042"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-jinshu-044",
       "chapter_id": "c-jinshu-044-liyin",
       "source_id": "s-jinshu-044-liyin",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/044-liyin.json",
+      "quote_span": [
+        21,
+        158
+      ]
     }
   ],
   "table_occurrences": [],
@@ -113,27 +117,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-044",
       "source_id": "s-jinshu-044-liyin",
-      "source": {
-        "title": "晉書卷四十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "revision_id": 1775345,
-        "accessed_on": "2026-11-21",
-        "extent": "固定數位題「李胤」題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫固定修訂1775345",
-        "raw_path": "sources/jinshu/wikisource-1775345-raw.wikitext",
-        "wikitext_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "raw_file_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "collation_witnesses": [
-          "source-evidence/jin044-liyin-family/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/044-liyin.json"
     }
   ],
   "relations": [],

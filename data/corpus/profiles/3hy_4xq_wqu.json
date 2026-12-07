@@ -22,7 +22,7 @@
           "chapter_id": "c-shiji-004-zhou",
           "source_id": "s-shiji-004-zhou",
           "paragraph_id": "c-shiji-004-zhou:p055",
-          "quote": "三十二年，襄王崩，子頃王壬臣立。頃王六年，崩，子匡王班立。匡王六年，崩，弟瑜立，是為定王。"
+          "quote_passage_ref": "data/corpus/shiji/004.json"
         }
       ],
       "attestations": [
@@ -47,7 +47,7 @@
               "chapter_id": "c-shiji-004-zhou",
               "source_id": "s-shiji-004-zhou",
               "paragraph_id": "c-shiji-004-zhou:p055",
-              "quote": "三十二年，襄王崩，子頃王壬臣立。頃王六年，崩，子匡王班立。匡王六年，崩，弟瑜立，是為定王。"
+              "quote_passage_ref": "data/corpus/shiji/004.json"
             }
           ]
         },
@@ -73,7 +73,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "二年，襄王崩，子頃王壬臣立。頃王六年，崩，子匡王班立。匡王六年，崩，弟瑜立，是為定王。",
       "paragraph_ids": [
         "c-shiji-004-zhou:p055",
         "c-shiji-004-zhou:p056",
@@ -126,7 +125,12 @@
       "book_id": "b-shiji-004",
       "chapter_id": "c-shiji-004-zhou",
       "source_id": "s-shiji-004-zhou",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/004.json",
+      "quote_span": [
+        2,
+        45
+      ]
     },
     {
       "number": 52,
@@ -137,7 +141,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "不称其名，咸书字者，是时鲁人嘉之也。何解臣子为君父讳乎？周穆王讳满，至定王时有王孙满者，其为大夫，是臣协君也。又厉王讳胡，及庄王之子名胡，其比众多。夫类事建议，经有明据，传有徵案，然后进攻退守，万无奔北，垂示百世，永无咎失。今应劭虽上尊旧君之名，而下无所断齐，犹归之疑云。曲",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line012-pei01-02"
       ],
@@ -161,7 +164,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        269,
+        406
+      ]
     }
   ],
   "table_occurrences": [],
@@ -171,88 +179,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     },
     {
       "chapter_id": "c-shiji-004-zhou",
       "work_id": "w-shiji",
       "book_id": "b-shiji-004",
       "source_id": "s-shiji-004-zhou",
-      "source": {
-        "title": "史記／卷004",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷004",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷004&oldid=7909147",
-        "revision_id": 7909147,
-        "accessed_on": "2026-10-09",
-        "extent": "正文全文；排除註釋版導覽、現代節標題與註號；行內校勘標記另存。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫 CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [
-            {
-              "paragraph_id": "c-shiji-004-zhou:p017",
-              "witness_form": "［左］",
-              "body_reading": "",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            },
-            {
-              "paragraph_id": "c-shiji-004-zhou:p039",
-              "witness_form": "（又作湦）",
-              "body_reading": "",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            },
-            {
-              "paragraph_id": "c-shiji-004-zhou:p074",
-              "witness_form": "（賀）［資］",
-              "body_reading": "賀",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            },
-            {
-              "paragraph_id": "c-shiji-004-zhou:p082",
-              "witness_form": "（最）［聚］",
-              "body_reading": "最",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            },
-            {
-              "paragraph_id": "c-shiji-004-zhou:p085",
-              "witness_form": "（西）",
-              "body_reading": "",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            },
-            {
-              "paragraph_id": "c-shiji-004-zhou:p086",
-              "witness_form": "（我）［於］",
-              "body_reading": "我",
-              "note": "數位見證行內校勘標記另存；有兩讀時正文保存改讀前的字，不宣稱已完成校勘。"
-            }
-          ],
-          "note": "有成對改讀標記時正文保留改讀前的字；校勘符號與異讀另存，不稱已核讀底本。保留古代異體與數位見證的疑讀。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/004.json"
     }
   ],
   "relations": [
@@ -327,19 +261,19 @@
       "evidence": [
         {
           "paragraph_id": "c-shiji-004-zhou:p055",
-          "quote": "三十二年，襄王崩，子頃王壬臣立。頃王六年，崩，子匡王班立。匡王六年，崩，弟瑜立，是為定王。",
           "chapter_id": "c-shiji-004-zhou",
           "work_id": "w-shiji",
           "book_id": "b-shiji-004",
-          "source_id": "s-shiji-004-zhou"
+          "source_id": "s-shiji-004-zhou",
+          "quote_passage_ref": "data/corpus/shiji/004.json"
         },
         {
           "paragraph_id": "c-shiji-004-zhou:p063",
-          "quote": "四十二年，敬王崩，子元王仁立。元王八年，崩，子定王介立。",
           "chapter_id": "c-shiji-004-zhou",
           "work_id": "w-shiji",
           "book_id": "b-shiji-004",
-          "source_id": "s-shiji-004-zhou"
+          "source_id": "s-shiji-004-zhou",
+          "quote_passage_ref": "data/corpus/shiji/004.json"
         }
       ],
       "rationale": "本文分別稱瑜與介為定王，置於不同世代。",
@@ -417,8 +351,8 @@
           "chapter_id": "c-shiji-004-zhou",
           "source_id": "s-shiji-004-zhou",
           "paragraph_id": "c-shiji-004-zhou:p057",
-          "quote": "二十一年，定王崩，子簡王夷立。簡王十三年，晉殺其君厲公，迎子周於周，立為悼公。",
-          "person_mention_id": "c-shiji-004-zhou:m057-0005"
+          "person_mention_id": "c-shiji-004-zhou:m057-0005",
+          "quote_passage_ref": "data/corpus/shiji/004.json"
         }
       ],
       "source_term": "定王崩",

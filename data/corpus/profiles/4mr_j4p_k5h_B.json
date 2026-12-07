@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "洽文集行於世。子伯淮、仲舉。",
       "paragraph_ids": [
         "c-liangshu-027-daoqia-complete:p006"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-liangshu-027",
       "chapter_id": "c-liangshu-027-daoqia-complete",
       "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/027-daoqia-complete.json",
+      "quote_span": [
+        0,
+        14
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,23 +58,7 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-027",
       "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
-      "source": {
-        "title": "梁書卷二十七·到洽",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "revision_id": 1511478,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十七·到洽",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu027-ws1511478.wikitext",
-        "raw_file_sha256": "fcb730ce00423c60dc63e01c4a6d43ecd45cf2669df595850e0abb2339acfb5f"
-      }
+      "chapter_ref": "data/corpus/liangshu/027-daoqia-complete.json"
     }
   ],
   "relations": [
@@ -90,9 +78,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p006",
-          "quote": "洽文集行於世。子伯淮、仲舉。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0008",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0000"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -128,9 +116,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p006",
-          "quote": "洽文集行於世。子伯淮、仲舉。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0008",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0000"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p006:m0000",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",

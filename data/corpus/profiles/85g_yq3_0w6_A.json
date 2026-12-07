@@ -46,8 +46,8 @@
           "chapter_id": "c-nanqishu-027-wangxuanzai",
           "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
-          "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
-          "person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023"
+          "person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-nanshi-016-wangxuanzai",
           "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanzai:p001",
-          "quote": "玄載字彦休，玄謨從弟也。父蕤，東莞太守。玄載仕宋，位益州刺史。沈攸之之難，玄載起義，送誠于齊髙帝，封鄂縣子。齊建元元年，爲左戸尚書。永明四年，位兗州刺史，卒官。諡烈子。",
-          "person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013"
+          "person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "玄載字彦休，玄謨從弟也。父蕤，東莞太守。玄載仕宋，位益州刺史。沈攸之之難，玄載起義，送誠于齊髙帝，封鄂縣子。齊建元元年，爲左戸尚書。永明四年，位兗州刺史，卒官。諡烈子。",
       "paragraph_ids": [
         "c-nanshi-016-wangxuanzai:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-nanshi-016",
       "chapter_id": "c-nanshi-016-wangxuanzai",
       "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/016-wangxuanzai.json",
+      "quote_span": [
+        0,
+        84
+      ]
     },
     {
       "number": 27,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
       "paragraph_ids": [
         "c-nanqishu-027-wangxuanzai:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-nanqishu-027",
       "chapter_id": "c-nanqishu-027-wangxuanzai",
       "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/027-wangxuanzai.json",
+      "quote_span": [
+        0,
+        30
+      ]
     }
   ],
   "table_occurrences": [],
@@ -186,46 +194,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-027",
       "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
-      "source": {
-        "title": "王玄載傳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "revision_id": 1508012,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王玄載傳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
-        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd"
-      }
+      "chapter_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
     },
     {
       "chapter_id": "c-nanshi-016-wangxuanzai",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-016",
       "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
-      "source": {
-        "title": "王玄謨傳玄載附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "revision_id": 1963381,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王玄謨傳玄載附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
-        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3"
-      }
+      "chapter_ref": "data/corpus/nanshi/016-wangxuanzai.json"
     }
   ],
   "relations": [
@@ -245,9 +221,9 @@
           "chapter_id": "c-nanqishu-027-wangxuanzai",
           "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
-          "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
           "subject_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023"
+          "object_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -272,9 +248,9 @@
           "chapter_id": "c-nanshi-016-wangxuanzai",
           "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanzai:p001",
-          "quote": "玄載字彦休，玄謨從弟也。父蕤，東莞太守。玄載仕宋，位益州刺史。沈攸之之難，玄載起義，送誠于齊髙帝，封鄂縣子。齊建元元年，爲左戸尚書。永明四年，位兗州刺史，卒官。諡烈子。",
           "subject_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0000",
-          "object_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013"
+          "object_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -299,12 +275,12 @@
       "surface": "父",
       "person_id": "85g_yq3_0w6_A",
       "referent_role": "third_person",
-      "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanqishu-027-wangxuanzai",
       "book_id": "b-nanqishu-027",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-027-wangxuanzai-ws1508012"
+      "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
+      "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
     },
     {
       "id": "c-nanshi-016-wangxuanzai:p001:r0012",
@@ -314,12 +290,12 @@
       "surface": "父",
       "person_id": "85g_yq3_0w6_A",
       "referent_role": "third_person",
-      "quote": "玄載字彦休，玄謨從弟也。父蕤，東莞太守。玄載仕宋，位益州刺史。沈攸之之難，玄載起義，送誠于齊髙帝，封鄂縣子。齊建元元年，爲左戸尚書。永明四年，位兗州刺史，卒官。諡烈子。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-016-wangxuanzai",
       "book_id": "b-nanshi-016",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-016-wangxuanzai-ws1963381"
+      "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
+      "quote_passage_ref": "data/corpus/nanshi/016-wangxuanzai.json"
     }
   ],
   "person_ids": [
@@ -342,9 +318,9 @@
           "chapter_id": "c-nanqishu-027-wangxuanzai",
           "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
-          "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
           "subject_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023"
+          "object_person_mention_id": "c-nanqishu-027-wangxuanzai:p001:m0023",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -369,9 +345,9 @@
           "chapter_id": "c-nanshi-016-wangxuanzai",
           "source_id": "s-nanshi-016-wangxuanzai-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanzai:p001",
-          "quote": "玄載字彦休，玄謨從弟也。父蕤，東莞太守。玄載仕宋，位益州刺史。沈攸之之難，玄載起義，送誠于齊髙帝，封鄂縣子。齊建元元年，爲左戸尚書。永明四年，位兗州刺史，卒官。諡烈子。",
           "subject_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0000",
-          "object_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013"
+          "object_person_mention_id": "c-nanshi-016-wangxuanzai:p001:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanzai.json"
         }
       ],
       "status": "source_attested",
@@ -405,10 +381,10 @@
           "chapter_id": "c-nanqishu-027-wangxuanzai",
           "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
           "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
-          "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
           "assertion_id": "a-xuanmo-zai-father",
           "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-          "scope": "原傳首祖與父兩處具名，所證同一傳主。"
+          "scope": "原傳首祖與父兩處具名，所證同一傳主。",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
         },
         {
           "work_id": "w-nanqishu",
@@ -416,10 +392,10 @@
           "chapter_id": "c-nanqishu-027-wangxuanzai",
           "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
           "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
-          "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
           "assertion_id": "a-xuanmo-zai-grandfather",
           "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-          "scope": "原傳首祖與父兩處具名，所證同一傳主。"
+          "scope": "原傳首祖與父兩處具名，所證同一傳主。",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
         }
       ]
     },
@@ -453,10 +429,10 @@
             "chapter_id": "c-nanqishu-027-wangxuanmiao",
             "paragraph_id": "c-nanqishu-027-wangxuanmiao:p001",
             "source_id": "s-nanqishu-027-wangxuanmiao-ws1508012",
-            "quote": "玄載弟玄邈，字彥遠。初為驃騎行軍參軍，太子左積弩將軍，射聲校尉。泰始初，遷輔國將軍、清河廣川二郡太守，幽州刺史。青州刺史沈文秀反，玄邈欲向朝廷，慮見掩襲，乃詣文秀求安軍頓。文秀令頓城外。玄邈卽立營壘，至夜拔軍南奔赴義。比曉，文秀追不復及。明帝以為持節、都督青州、青州刺史，將軍如故。",
             "scope": "齊書27王玄載明父與玄邈明兄。",
             "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-            "assertion_id": "a-xuanmo-miao-qi-older"
+            "assertion_id": "a-xuanmo-miao-qi-older",
+            "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanmiao.json"
           },
           {
             "work_id": "w-nanqishu",
@@ -464,10 +440,10 @@
             "chapter_id": "c-nanqishu-027-wangxuanzai",
             "paragraph_id": "c-nanqishu-027-wangxuanzai:p001",
             "source_id": "s-nanqishu-027-wangxuanzai-ws1508012",
-            "quote": "王玄載，字彥休，下邳人也。祖宰，偽北地太守。父蕤，東莞太守。",
             "scope": "齊書27王玄載明父與玄邈明兄。",
             "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-            "assertion_id": "a-xuanmo-zai-father"
+            "assertion_id": "a-xuanmo-zai-father",
+            "quote_passage_ref": "data/corpus/nanqishu/027-wangxuanzai.json"
           }
         ]
       },

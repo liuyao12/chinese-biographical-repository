@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "張昭字子布，彭城人也。少好學，善隸書，從白侯子安受《左氏春秋》，博覽眾書，與琅邪趙昱、東海王朗俱發名友善。弱冠察孝廉，不就。與朗共論舊君諱事，州裡才士陳琳等皆稱善之。刺史陶謙舉茂才，不應，謙以爲輕己，遂見拘執。昱傾身營救，方以得免。漢末大亂，徐方士",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line012"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        0,
+        124
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     }
   ],
   "relations": [
@@ -95,9 +78,9 @@
           "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
           "source_id": "s-sanguozhi-052-zhangzhao-complete",
           "paragraph_id": "c-sanguozhi-052-zhangzhao-complete:line012",
-          "quote": "張昭字子布，彭城人也。少好學，善隸書，從白侯子安受《左氏春秋》，博覽眾書，與琅邪趙昱、東海王朗俱發名友善。弱冠察孝廉，不就。與朗共論舊君諱事，州裡才士陳琳等皆稱善之。刺史陶謙舉茂才，不應，謙以爲輕己，遂見拘執。昱傾身營救，方以得免。漢末大亂，徐方士民多避難揚土，昭皆南渡江。孫策創業，命昭爲長史、撫軍中郎將，升堂拜母，如比肩之舊，文武之事，一以委昭。昭每得北方士大夫書疏，專歸美於昭，昭欲嘿而不宣則懼有私，宣之則恐非宜，進退不安。策聞之，歡笑曰：\"昔管仲相齊，一則仲父，二則仲父，而桓公爲霸者宗。今子布賢，我能用之，其功名獨不在我乎!\"，",
           "subject_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0000",
-          "object_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0020"
+          "object_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0020",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -133,9 +116,9 @@
           "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
           "source_id": "s-sanguozhi-052-zhangzhao-complete",
           "paragraph_id": "c-sanguozhi-052-zhangzhao-complete:line012",
-          "quote": "張昭字子布，彭城人也。少好學，善隸書，從白侯子安受《左氏春秋》，博覽眾書，與琅邪趙昱、東海王朗俱發名友善。弱冠察孝廉，不就。與朗共論舊君諱事，州裡才士陳琳等皆稱善之。刺史陶謙舉茂才，不應，謙以爲輕己，遂見拘執。昱傾身營救，方以得免。漢末大亂，徐方士民多避難揚土，昭皆南渡江。孫策創業，命昭爲長史、撫軍中郎將，升堂拜母，如比肩之舊，文武之事，一以委昭。昭每得北方士大夫書疏，專歸美於昭，昭欲嘿而不宣則懼有私，宣之則恐非宜，進退不安。策聞之，歡笑曰：\"昔管仲相齊，一則仲父，二則仲父，而桓公爲霸者宗。今子布賢，我能用之，其功名獨不在我乎!\"，",
           "subject_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0000",
-          "object_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0020"
+          "object_person_mention_id": "c-sanguozhi-052-zhangzhao-complete:line012:m0020",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

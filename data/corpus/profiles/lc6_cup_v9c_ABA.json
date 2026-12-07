@@ -23,7 +23,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p050",
-          "quote": "釐公元年，以汶陽鄪封季友。季友爲相。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "attestations": [
@@ -121,8 +121,8 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p046",
-          "quote": "先時慶父與哀姜私通，欲立哀姜娣子開。及莊公卒而季友立斑，十月己未，慶父使圉人犖殺魯公子斑於黨氏。季友奔陳。慶父竟立莊公子開，是爲湣公。",
-          "person_mention_id": "c-shiji-033-lu:m046-0023"
+          "person_mention_id": "c-shiji-033-lu:m046-0023",
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "source_term": "季友奔陳",
@@ -143,7 +143,6 @@
       "raw_count": 20,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "莊公有三弟，長曰慶父，次曰叔牙，次曰季友。莊公取齊女爲夫人曰哀姜。哀姜無子。哀姜娣曰叔姜，生子開。莊公無適嗣，愛孟女，欲立其子斑。莊公病，而問嗣於弟叔牙。叔牙曰：『一繼一及，魯之常也。慶父在，可爲嗣，君何憂？』莊公患叔牙欲立慶父，退而問季友",
       "paragraph_ids": [
         "c-shiji-033-lu:p045",
         "c-shiji-033-lu:p046",
@@ -344,7 +343,12 @@
       "book_id": "b-shiji-033",
       "chapter_id": "c-shiji-033-lu",
       "source_id": "s-shiji-033-lu",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/033.json",
+      "quote_span": [
+        0,
+        120
+      ]
     },
     {
       "number": 52,
@@ -355,7 +359,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "讳，不讳者，盖名之谓，属绝之义，不拘於协，况乃古君五十六哉！邾子会盟，季友来归，不称其名，咸书字者，是时鲁人嘉之也。何解臣子为君父讳乎？周穆王讳满，至定王时有王孙满者，其为大夫，是臣协君也。又厉王讳胡，及庄王之子名胡，其比众多。夫类事建议，经有明据，传有徵案，然后进攻退守，",
       "paragraph_ids": [
         "c-sanguozhi-052-zhangzhao-complete:line012-pei01-02"
       ],
@@ -379,7 +382,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-zhangzhao-complete",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json",
+      "quote_span": [
+        229,
+        366
+      ]
     }
   ],
   "table_occurrences": [],
@@ -389,57 +397,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-zhangzhao-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "張昭題下全段，第12至24行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-zhangzhao/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     },
     {
       "chapter_id": "c-shiji-033-lu",
       "work_id": "w-shiji",
       "book_id": "b-shiji-033",
       "source_id": "s-shiji-033-lu",
-      "source": {
-        "title": "史記／魯周公世家",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/魯周公世家",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/魯周公世家&oldid=7909289",
-        "revision_id": 7909289,
-        "accessed_on": "2026-10-09",
-        "extent": "正文102個p區塊，自周公旦者至太史公論贊；排除導覽dd、現代版權告示及轉向頁。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {
-            "笔": "筆",
-            "鸮": "鴞",
-            "龂": "齗",
-            "龁": "齕"
-          },
-          "editorial_readings": [],
-          "extraction_note": "卷033頁為轉向（版本2180467），實讀目標魯周公世家版本7909289。保留矦、歬、髙、爲等異體及校勘符號。",
-          "note": "固定正文與實讀HTML一致。筆昔疑讀未改作其他字；真公記事接武公九年，未補中間文字或武公名。全102段首輪，未核影像、底本及現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/033.json"
     }
   ],
   "relations": [
@@ -454,7 +419,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p045",
-          "quote": "莊公有三弟，長曰慶父，次曰叔牙，次曰季友。莊公取齊女爲夫人曰哀姜。哀姜無子。哀姜娣曰叔姜，生子開。莊公無適嗣，愛孟女，欲立其子斑。莊公病，而問嗣於弟叔牙。叔牙曰：『一繼一及，魯之常也。慶父在，可爲嗣，君何憂？』莊公患叔牙欲立慶父，退而問季友。季友曰：『請以死立斑也。』莊公曰：『曩者叔牙欲立慶父，柰何？』季友以莊公命命牙待於鍼巫氏，使鍼季劫飲叔牙以鴆，曰：『飲此則有後奉祀；不然，死且無後。』牙遂飲鴆而死，魯立其子爲叔孫氏。八月癸亥，莊公卒，季友竟立子斑爲君，如莊公命。侍喪，舍于黨氏。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {
@@ -486,7 +451,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p049",
-          "quote": "季友母陳女，故亡在陳，陳故佐送季友及子申。季友之將生也，父魯桓公使人卜之，曰：『男也，其名曰「友」，閒于兩社，爲公室輔。季友亡，則魯不昌。』及生，有文在掌曰『友』，遂以名之，號爲成季。其後爲季氏，慶父後爲孟氏也。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {
@@ -507,7 +472,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p049",
-          "quote": "季友母陳女，故亡在陳，陳故佐送季友及子申。季友之將生也，父魯桓公使人卜之，曰：『男也，其名曰「友」，閒于兩社，爲公室輔。季友亡，則魯不昌。』及生，有文在掌曰『友』，遂以名之，號爲成季。其後爲季氏，慶父後爲孟氏也。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {
@@ -541,7 +506,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p045",
-          "quote": "莊公有三弟，長曰慶父，次曰叔牙，次曰季友。莊公取齊女爲夫人曰哀姜。哀姜無子。哀姜娣曰叔姜，生子開。莊公無適嗣，愛孟女，欲立其子斑。莊公病，而問嗣於弟叔牙。叔牙曰：『一繼一及，魯之常也。慶父在，可爲嗣，君何憂？』莊公患叔牙欲立慶父，退而問季友。季友曰：『請以死立斑也。』莊公曰：『曩者叔牙欲立慶父，柰何？』季友以莊公命命牙待於鍼巫氏，使鍼季劫飲叔牙以鴆，曰：『飲此則有後奉祀；不然，死且無後。』牙遂飲鴆而死，魯立其子爲叔孫氏。八月癸亥，莊公卒，季友竟立子斑爲君，如莊公命。侍喪，舍于黨氏。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {
@@ -573,7 +538,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p049",
-          "quote": "季友母陳女，故亡在陳，陳故佐送季友及子申。季友之將生也，父魯桓公使人卜之，曰：『男也，其名曰「友」，閒于兩社，爲公室輔。季友亡，則魯不昌。』及生，有文在掌曰『友』，遂以名之，號爲成季。其後爲季氏，慶父後爲孟氏也。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {
@@ -594,7 +559,7 @@
           "chapter_id": "c-shiji-033-lu",
           "source_id": "s-shiji-033-lu",
           "paragraph_id": "c-shiji-033-lu:p049",
-          "quote": "季友母陳女，故亡在陳，陳故佐送季友及子申。季友之將生也，父魯桓公使人卜之，曰：『男也，其名曰「友」，閒于兩社，爲公室輔。季友亡，則魯不昌。』及生，有文在掌曰『友』，遂以名之，號爲成季。其後爲季氏，慶父後爲孟氏也。"
+          "quote_passage_ref": "data/corpus/shiji/033.json"
         }
       ],
       "qualifiers": {

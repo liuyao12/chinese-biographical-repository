@@ -100,8 +100,8 @@
           "source_id": "s-sanguozhi-026-guohuai",
           "chapter_id": "c-sanguozhi-026-guohuai",
           "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-          "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
-          "person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048"
+          "person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
+          "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
         }
       ],
       "attestations": [
@@ -147,8 +147,8 @@
           "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
           "source_id": "s-shishuoxinyu-010-jin043-wangyan",
           "paragraph_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong",
-          "quote": "郭豫字太寧，太原人。仕至相國參軍，知名。早卒。",
-          "person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong:m0000"
+          "person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong:m0000",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json"
         }
       ],
       "attestations": [
@@ -194,7 +194,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王夷甫婦，郭泰寧女，",
       "paragraph_ids": [
         "c-shishuoxinyu-010-jin043-wangyan:family",
         "c-shishuoxinyu-010-jin043-wangyan:zhugong"
@@ -237,7 +236,12 @@
       "book_id": "b-shishuoxinyu-010",
       "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
       "source_id": "s-shishuoxinyu-010-jin043-wangyan",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json",
+      "quote_span": [
+        0,
+        10
+      ]
     },
     {
       "number": 26,
@@ -248,7 +252,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
       "paragraph_ids": [
         "c-sanguozhi-026-guohuai:unit016"
       ],
@@ -281,7 +284,12 @@
       "book_id": "b-sanguozhi-026",
       "chapter_id": "c-sanguozhi-026-guohuai",
       "source_id": "s-sanguozhi-026-guohuai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json",
+      "quote_span": [
+        13,
+        99
+      ]
     }
   ],
   "table_occurrences": [],
@@ -291,55 +299,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-026",
       "source_id": "s-sanguozhi-026-guohuai",
-      "source": {
-        "title": "三國志／魏書卷二十六／郭淮傳",
-        "provider": "Kanripo WYG",
-        "url": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "permalink": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_blob": "99d0bad47453cda17150ad08d87eefe461707ba9",
-        "raw_file_sha256": "6764b2f841c384aec769c7ceea35deddf8bd05c56d1743b9fc77e10884530590",
-        "raw_path": "sources/sanguozhi/KR2a0012_026-214fcaf.txt",
-        "accessed_on": "2026-10-22",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "302–380郭淮完整傳及三注；381–385四傳合評；395–400郭淮相關清考證。滿寵、田豫、牽招完整本傳未匯，不稱全卷完成。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；Kanripo固定數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保全部郭淮傳與三注及合評/郭淮考證；只去版面符號、縮排與注括號。緼/縕/蘊、泰業等收到原字不正字，逐行片段完整投影。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-010",
       "source_id": "s-shishuoxinyu-010-jin043-wangyan",
-      "source": {
-        "title": "世說新語規箴",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1504411",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1504411",
-        "revision_id": 1504411,
-        "accessed_on": "2026-10-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄，保留來源歸屬；數位文字依CC BY-SA 4.0。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "wikitext_sha256": "14d0a8b1fe5e9c9bd1bd4a1eff672d35a00c97ea9ac6e5b6f7c070d2aba54485",
-        "raw_file": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_path": "source-evidence/jin043-wangyan-main/external/gui-ws1504411.wikitext",
-        "raw_file_sha256": "14d0a8b1fe5e9c9bd1bd4a1eff672d35a00c97ea9ac6e5b6f7c070d2aba54485"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json"
     }
   ],
   "relations": [
@@ -418,9 +385,9 @@
           "source_id": "s-sanguozhi-026-guohuai",
           "chapter_id": "c-sanguozhi-026-guohuai",
           "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-          "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
           "subject_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
-          "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029"
+          "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029",
+          "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
         }
       ],
       "interpretation_note": "收到原文層內明示近親；祖不降為父，兄弟不補同父/生母/絕對排行，未名配偶不造名或假定兩女各婚。",
@@ -443,9 +410,9 @@
           "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
           "source_id": "s-shishuoxinyu-010-jin043-wangyan",
           "paragraph_id": "c-shishuoxinyu-010-jin043-wangyan:family",
-          "quote": "王夷甫婦，郭泰寧女，",
           "subject_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0003",
-          "object_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0005"
+          "object_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0005",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -471,7 +438,6 @@
       "chapter_id": "c-sanguozhi-026-guohuai",
       "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
       "person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
-      "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
       "status": "contextual_provisional",
       "human_reviewed": false,
       "model": null,
@@ -519,9 +485,9 @@
                 "source_id": "s-sanguozhi-026-guohuai",
                 "chapter_id": "c-sanguozhi-026-guohuai",
                 "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-                "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
                 "subject_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0007",
-                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0005"
+                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0005",
+                "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
               }
             ]
           },
@@ -539,9 +505,9 @@
                 "source_id": "s-sanguozhi-026-guohuai",
                 "chapter_id": "c-sanguozhi-026-guohuai",
                 "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-                "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
                 "subject_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029",
-                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0025"
+                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0025",
+                "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
               }
             ]
           },
@@ -559,9 +525,9 @@
                 "source_id": "s-sanguozhi-026-guohuai",
                 "chapter_id": "c-sanguozhi-026-guohuai",
                 "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-                "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
                 "subject_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
-                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029"
+                "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029",
+                "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
               }
             ]
           }
@@ -569,7 +535,8 @@
       },
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-026",
-      "source_id": "s-sanguozhi-026-guohuai"
+      "source_id": "s-sanguozhi-026-guohuai",
+      "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
     }
   ],
   "person_ids": [
@@ -651,9 +618,9 @@
           "source_id": "s-sanguozhi-026-guohuai",
           "chapter_id": "c-sanguozhi-026-guohuai",
           "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-          "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
           "subject_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
-          "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029"
+          "object_person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0029",
+          "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
         }
       ],
       "interpretation_note": "收到原文層內明示近親；祖不降為父，兄弟不補同父/生母/絕對排行，未名配偶不造名或假定兩女各婚。",
@@ -676,9 +643,9 @@
           "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
           "source_id": "s-shishuoxinyu-010-jin043-wangyan",
           "paragraph_id": "c-shishuoxinyu-010-jin043-wangyan:family",
-          "quote": "王夷甫婦，郭泰寧女，",
           "subject_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0003",
-          "object_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0005"
+          "object_person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:family:m0005",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -776,8 +743,8 @@
           "source_id": "s-sanguozhi-026-guohuai",
           "chapter_id": "c-sanguozhi-026-guohuai",
           "paragraph_id": "c-sanguozhi-026-guohuai:unit016",
-          "quote": "晉諸公贊曰淮弟配字仲南有重名位至城陽太守裴秀賈充皆配女婿子展字泰舒有器度幹用歴職著績終於太僕次弟豫字泰寧相國參軍知名早卒女適王衍配弟鎮字季南謁者僕射鎮子奕字泰業山濤啓事稱奕高簡有雅量歴位雍州刺史尚書",
-          "person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048"
+          "person_mention_id": "c-sanguozhi-026-guohuai:unit016:m0048",
+          "quote_passage_ref": "data/corpus/sanguozhi/026-guohuai.json"
         }
       ],
       "interpretation_note": "只錄該原句實際死亡者；原文未年則不借同段他人卒年，不反推生年或官爵任終。",
@@ -798,8 +765,8 @@
           "chapter_id": "c-shishuoxinyu-010-jin043-wangyan",
           "source_id": "s-shishuoxinyu-010-jin043-wangyan",
           "paragraph_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong",
-          "quote": "郭豫字太寧，太原人。仕至相國參軍，知名。早卒。",
-          "person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong:m0000"
+          "person_mention_id": "c-shishuoxinyu-010-jin043-wangyan:zhugong:m0000",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/010-jin043-wangyan.json"
         }
       ],
       "interpretation_note": "依本來源登記。",

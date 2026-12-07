@@ -1,15 +1,18 @@
 // Native table source links. Source metadata is explicit; a volume number is never a work.
 export function nativeTableURL(x) {
- const match=/^([a-z][a-z0-9-]*?)-(\d{3}[a-z]?)$/.exec(x?.table_id || '');
- if(!match)return '';
- const [,slug,number]=match,work='w-'+slug,book='b-'+slug+'-'+number,chapter='table-chapter-'+slug+'-'+number;
+ const table = x?.table_id || '';
+ const match = /^([a-z][a-z0-9-]*?)-(\d{3}[a-z]?)(-[a-z][a-z0-9-]*)?$/.exec(table);
+ if (!match) return '';
+ const [, slug, number, section] = match;
+ const work = 'w-' + slug, book = 'b-' + slug + '-' + number, chapter = 'table-chapter-' + table;
+ const shijiVolume = slug === 'shiji' && !section;
  for(const [key,value]of [['work_id',work],['book_id',book],['chapter_id',chapter]])if(x[key]!==undefined&&x[key]!==value)return '';
- if(slug!=='shiji'&&[x.work_id,x.book_id,x.chapter_id].some(v=>typeof v!=='string'||!v))return '';
+ if(!shijiVolume&&[x.work_id,x.book_id,x.chapter_id].some(v=>typeof v!=='string'||!v))return '';
  const cell=x.cell_id || x.table_cell_id || '';
- const p=slug==='shiji'?new URLSearchParams({chapter:String(Number(number)),category:'biao'}):new URLSearchParams({work,book,chapter,table:x.table_id});
+ const p=shijiVolume?new URLSearchParams({chapter:String(Number(number)),category:'biao'}):new URLSearchParams({work,book,chapter,table:x.table_id});
  if(cell)p.set('cell',cell);
  if(['horizontal','vertical'].includes(x.axis))p.set('axis',x.axis);
- return(slug==='shiji'?'shiji.html':'reader.html')+'#'+p;
+ return(shijiVolume?'shiji.html':'reader.html')+'#'+p;
 }
 export function nativeProfileURL(personId,source) {
  if(!nativeTableURL(source))return '';

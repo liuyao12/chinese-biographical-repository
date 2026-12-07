@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "嶠父襜，娶清河崔參女。",
       "paragraph_ids": [
         "c-shishuoxinyu-033-jin067-wenqiao:family"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-033",
       "chapter_id": "c-shishuoxinyu-033-jin067-wenqiao",
       "source_id": "s-shishuoxinyu-033-jin067-wenqiao",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/033-jin067-wenqiao.json",
+      "quote_span": [
+        0,
+        11
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,24 +58,7 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-033",
       "source_id": "s-shishuoxinyu-033-jin067-wenqiao",
-      "source": {
-        "title": "世說新語尤悔",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1500491",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1500491",
-        "revision_id": 1500491,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin067-wenqiao-main/external/you-ws1500491.wikitext",
-        "wikitext_sha256": "501c1702e0a5958c5d79fc609eaf2666d743c2e60f57bf3fb8465f84f6c6249c",
-        "raw_file_sha256": "501c1702e0a5958c5d79fc609eaf2666d743c2e60f57bf3fb8465f84f6c6249c"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/033-jin067-wenqiao.json"
     }
   ],
   "relations": [
@@ -93,9 +80,9 @@
           "chapter_id": "c-shishuoxinyu-033-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-033-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-033-jin067-wenqiao:family",
-          "quote": "嶠父襜，娶清河崔參女。",
           "subject_reference_id": "c-shishuoxinyu-033-jin067-wenqiao:family:r0009",
-          "object_person_mention_id": "c-shishuoxinyu-033-jin067-wenqiao:family:m0007"
+          "object_person_mention_id": "c-shishuoxinyu-033-jin067-wenqiao:family:m0007",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/033-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "依據同句姓氏、其父姓名及婚次辨析女字，不登記女為姓名。",
@@ -133,9 +120,9 @@
           "chapter_id": "c-shishuoxinyu-033-jin067-wenqiao",
           "source_id": "s-shishuoxinyu-033-jin067-wenqiao",
           "paragraph_id": "c-shishuoxinyu-033-jin067-wenqiao:family",
-          "quote": "嶠父襜，娶清河崔參女。",
           "subject_reference_id": "c-shishuoxinyu-033-jin067-wenqiao:family:r0009",
-          "object_person_mention_id": "c-shishuoxinyu-033-jin067-wenqiao:family:m0007"
+          "object_person_mention_id": "c-shishuoxinyu-033-jin067-wenqiao:family:m0007",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/033-jin067-wenqiao.json"
         }
       ],
       "interpretation_note": "依據同句姓氏、其父姓名及婚次辨析女字，不登記女為姓名。",

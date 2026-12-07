@@ -49,8 +49,8 @@
           "chapter_id": "c-liangshu-043-shenxun",
           "source_id": "s-liangshu-043-shenxun-ws2087360",
           "paragraph_id": "c-liangshu-043-shenxun:p001",
-          "quote": "沈浚字叔源，吳興武康人。祖憲，齊散騎常侍，《齊史》有傳。",
-          "person_mention_id": "c-liangshu-043-shenxun:p001:m0013"
+          "person_mention_id": "c-liangshu-043-shenxun:p001:m0013",
+          "quote_passage_ref": "data/corpus/liangshu/043-shenxun.json"
         }
       ],
       "status": "source_attested",
@@ -72,7 +72,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "憲孫浚字叔源，少涉學有才幹，仕梁曆山陰、吳、建康三縣，並有能名。",
       "paragraph_ids": [
         "c-nanshi-036-shenxun-family:p001"
       ],
@@ -96,7 +95,12 @@
       "book_id": "b-nanshi-036",
       "chapter_id": "c-nanshi-036-shenxun-family",
       "source_id": "s-nanshi-036-shenxun-family-ws1489333",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/036-shenxun-family.json",
+      "quote_span": [
+        0,
+        32
+      ]
     },
     {
       "number": 43,
@@ -107,7 +111,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沈浚字叔源，吳興武康人。祖憲，齊散騎常侍，《齊史》有傳。",
       "paragraph_ids": [
         "c-liangshu-043-shenxun:p001"
       ],
@@ -131,7 +134,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-shenxun",
       "source_id": "s-liangshu-043-shenxun-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-shenxun.json",
+      "quote_span": [
+        0,
+        28
+      ]
     },
     {
       "number": 53,
@@ -142,7 +150,6 @@
       "raw_count": 14,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
       "paragraph_ids": [
         "c-nanqishu-053-local-officials-complete:p025",
         "c-nanqishu-053-local-officials-complete:p026",
@@ -288,7 +295,12 @@
       "book_id": "b-nanqishu-053",
       "chapter_id": "c-nanqishu-053-local-officials-complete",
       "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/053-local-officials-complete.json",
+      "quote_span": [
+        0,
+        39
+      ]
     },
     {
       "number": 53,
@@ -299,7 +311,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
       "paragraph_ids": [
         "c-nanqishu-053-shenxun-family:p001"
       ],
@@ -332,7 +343,12 @@
       "book_id": "b-nanqishu-053",
       "chapter_id": "c-nanqishu-053-shenxun-family",
       "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/053-shenxun-family.json",
+      "quote_span": [
+        0,
+        37
+      ]
     }
   ],
   "table_occurrences": [],
@@ -342,23 +358,7 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-shenxun-ws2087360",
-      "source": {
-        "title": "沈浚",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "沈浚",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-shenxun.json"
     },
     {
       "chapter_id": "c-nanqishu-053-local-officials-complete",
@@ -391,46 +391,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-053",
       "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
-      "source": {
-        "title": "沈憲傳首祖父",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1501803",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1501803",
-        "revision_id": 1501803,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "沈憲傳首祖父",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/qi053-ws1501803.wikitext",
-        "raw_file_sha256": "97775eac54569041d53e5d8356e1ac0da29e57cf3728d00fe2d1212ec59ec567"
-      }
+      "chapter_ref": "data/corpus/nanqishu/053-shenxun-family.json"
     },
     {
       "chapter_id": "c-nanshi-036-shenxun-family",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-036",
       "source_id": "s-nanshi-036-shenxun-family-ws1489333",
-      "source": {
-        "title": "憲孫浚",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1489333",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1489333",
-        "revision_id": 1489333,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "憲孫浚",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan036-ws1489333.wikitext",
-        "raw_file_sha256": "959ca26a6eea08fc5abfac457051fee11e0113d49e988678082b5eaf8520e401"
-      }
+      "chapter_ref": "data/corpus/nanshi/036-shenxun-family.json"
     }
   ],
   "relations": [
@@ -450,9 +418,9 @@
           "chapter_id": "c-liangshu-043-shenxun",
           "source_id": "s-liangshu-043-shenxun-ws2087360",
           "paragraph_id": "c-liangshu-043-shenxun:p001",
-          "quote": "沈浚字叔源，吳興武康人。祖憲，齊散騎常侍，《齊史》有傳。",
           "subject_person_mention_id": "c-liangshu-043-shenxun:p001:m0000",
-          "object_person_mention_id": "c-liangshu-043-shenxun:p001:m0013"
+          "object_person_mention_id": "c-liangshu-043-shenxun:p001:m0013",
+          "quote_passage_ref": "data/corpus/liangshu/043-shenxun.json"
         }
       ],
       "status": "source_attested",
@@ -477,9 +445,9 @@
           "chapter_id": "c-nanqishu-053-local-officials-complete",
           "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
           "paragraph_id": "c-nanqishu-053-local-officials-complete:p025",
-          "quote": "　　沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0002",
-          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0016"
+          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0016",
+          "quote_passage_ref": "data/corpus/nanqishu/053-local-officials-complete.json"
         }
       ],
       "status": "source_attested",
@@ -504,9 +472,9 @@
           "chapter_id": "c-nanqishu-053-local-officials-complete",
           "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
           "paragraph_id": "c-nanqishu-053-local-officials-complete:p025",
-          "quote": "　　沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0002",
-          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0029"
+          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0029",
+          "quote_passage_ref": "data/corpus/nanqishu/053-local-officials-complete.json"
         }
       ],
       "status": "source_attested",
@@ -531,9 +499,9 @@
           "chapter_id": "c-nanqishu-053-shenxun-family",
           "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
           "paragraph_id": "c-nanqishu-053-shenxun-family:p001",
-          "quote": "沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0014"
+          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0014",
+          "quote_passage_ref": "data/corpus/nanqishu/053-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -558,9 +526,9 @@
           "chapter_id": "c-nanqishu-053-shenxun-family",
           "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
           "paragraph_id": "c-nanqishu-053-shenxun-family:p001",
-          "quote": "沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0027"
+          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0027",
+          "quote_passage_ref": "data/corpus/nanqishu/053-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -585,9 +553,9 @@
           "chapter_id": "c-nanshi-036-shenxun-family",
           "source_id": "s-nanshi-036-shenxun-family-ws1489333",
           "paragraph_id": "c-nanshi-036-shenxun-family:p001",
-          "quote": "憲孫浚字叔源，少涉學有才幹，仕梁曆山陰、吳、建康三縣，並有能名。",
           "subject_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0002",
-          "object_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/036-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -697,9 +665,9 @@
           "chapter_id": "c-liangshu-043-shenxun",
           "source_id": "s-liangshu-043-shenxun-ws2087360",
           "paragraph_id": "c-liangshu-043-shenxun:p001",
-          "quote": "沈浚字叔源，吳興武康人。祖憲，齊散騎常侍，《齊史》有傳。",
           "subject_person_mention_id": "c-liangshu-043-shenxun:p001:m0000",
-          "object_person_mention_id": "c-liangshu-043-shenxun:p001:m0013"
+          "object_person_mention_id": "c-liangshu-043-shenxun:p001:m0013",
+          "quote_passage_ref": "data/corpus/liangshu/043-shenxun.json"
         }
       ],
       "status": "source_attested",
@@ -724,9 +692,9 @@
           "chapter_id": "c-nanqishu-053-local-officials-complete",
           "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
           "paragraph_id": "c-nanqishu-053-local-officials-complete:p025",
-          "quote": "　　沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0002",
-          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0016"
+          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0016",
+          "quote_passage_ref": "data/corpus/nanqishu/053-local-officials-complete.json"
         }
       ],
       "status": "source_attested",
@@ -751,9 +719,9 @@
           "chapter_id": "c-nanqishu-053-local-officials-complete",
           "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
           "paragraph_id": "c-nanqishu-053-local-officials-complete:p025",
-          "quote": "　　沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0002",
-          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0029"
+          "object_person_mention_id": "c-nanqishu-053-local-officials-complete:p025:m0029",
+          "quote_passage_ref": "data/corpus/nanqishu/053-local-officials-complete.json"
         }
       ],
       "status": "source_attested",
@@ -778,9 +746,9 @@
           "chapter_id": "c-nanqishu-053-shenxun-family",
           "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
           "paragraph_id": "c-nanqishu-053-shenxun-family:p001",
-          "quote": "沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0014"
+          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0014",
+          "quote_passage_ref": "data/corpus/nanqishu/053-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -805,9 +773,9 @@
           "chapter_id": "c-nanqishu-053-shenxun-family",
           "source_id": "s-nanqishu-053-shenxun-family-ws1501803",
           "paragraph_id": "c-nanqishu-053-shenxun-family:p001",
-          "quote": "沈憲字彥璋，吳興武康人也。祖說道，巴西梓潼二郡太守，父璞之，北中郎行參軍。",
           "subject_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0027"
+          "object_person_mention_id": "c-nanqishu-053-shenxun-family:p001:m0027",
+          "quote_passage_ref": "data/corpus/nanqishu/053-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -832,9 +800,9 @@
           "chapter_id": "c-nanshi-036-shenxun-family",
           "source_id": "s-nanshi-036-shenxun-family-ws1489333",
           "paragraph_id": "c-nanshi-036-shenxun-family:p001",
-          "quote": "憲孫浚字叔源，少涉學有才幹，仕梁曆山陰、吳、建康三縣，並有能名。",
           "subject_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0002",
-          "object_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0000"
+          "object_person_mention_id": "c-nanshi-036-shenxun-family:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/036-shenxun-family.json"
         }
       ],
       "status": "source_attested",
@@ -865,8 +833,8 @@
           "chapter_id": "c-nanqishu-053-local-officials-complete",
           "source_id": "s-nanqishu-053-local-officials-complete-ws1501803",
           "paragraph_id": "c-nanqishu-053-local-officials-complete:p029",
-          "quote": "　　遷爲冠軍長史，行南豫州事，晉安王後軍長史、廣陵太守。西陽王子明代爲南兖州，憲仍留爲冠軍長史，太守如故，頻行州府事。永明八年，子明典籤劉道濟取府州五十人役自給，又役子明左右，及船仗贓私百萬，爲有司所奏，世祖怒，賜道濟死。憲坐不糾，免官。尋復爲長史、輔國將軍，以疾去官。除散騎常侍，未拜，卒。當世稱爲良吏。",
-          "person_mention_id": "c-nanqishu-053-local-officials-complete:p029:m0039"
+          "person_mention_id": "c-nanqishu-053-local-officials-complete:p029:m0039",
+          "quote_passage_ref": "data/corpus/nanqishu/053-local-officials-complete.json"
         }
       ],
       "status": "source_attested",

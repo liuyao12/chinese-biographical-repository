@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "導娶彭城曹韶女，名淑。",
       "paragraph_ids": [
         "c-shishuoxinyu-001-wangdao-source:caoshu"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-001",
       "chapter_id": "c-shishuoxinyu-001-wangdao-source",
       "source_id": "s-shishuoxinyu-001-wangdao-source",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/001-wangdao-source.json",
+      "quote_span": [
+        0,
+        11
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,23 +58,7 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-001",
       "source_id": "s-shishuoxinyu-001-wangdao-source",
-      "source": {
-        "title": "世說新語·德行",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "revision_id": 2567459,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定數位見證",
-        "extent": "與晉書卷六十五家支文句對讀的原文、古注節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文與維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
-        "raw_file_sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/001-wangdao-source.json"
     }
   ],
   "relations": [
@@ -90,9 +78,9 @@
           "source_id": "s-shishuoxinyu-001-wangdao-source",
           "chapter_id": "c-shishuoxinyu-001-wangdao-source",
           "paragraph_id": "c-shishuoxinyu-001-wangdao-source:caoshu",
-          "quote": "導娶彭城曹韶女，名淑。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0009",
-          "object_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0004"
+          "object_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0004",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wangdao-source.json"
         }
       ],
       "interpretation_note": "譜載王導所娶之曹氏名淑，為彭城曹韶女。",
@@ -128,9 +116,9 @@
           "source_id": "s-shishuoxinyu-001-wangdao-source",
           "chapter_id": "c-shishuoxinyu-001-wangdao-source",
           "paragraph_id": "c-shishuoxinyu-001-wangdao-source:caoshu",
-          "quote": "導娶彭城曹韶女，名淑。",
           "subject_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0009",
-          "object_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0004"
+          "object_person_mention_id": "c-shishuoxinyu-001-wangdao-source:caoshu:m0004",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-wangdao-source.json"
         }
       ],
       "interpretation_note": "譜載王導所娶之曹氏名淑，為彭城曹韶女。",

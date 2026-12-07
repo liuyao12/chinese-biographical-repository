@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子承祖嗣。承祖卒，",
       "paragraph_ids": [
         "c-songshu-050-yuan-chengzu:p001"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-yuan-chengzu",
       "source_id": "s-songshu-050-yuan-chengzu-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-yuan-chengzu.json",
+      "quote_span": [
+        0,
+        9
+      ]
     },
     {
       "number": 50,
@@ -64,7 +68,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子承祖嗣。承祖卒，子顯宗嗣。齊受禪，國除。護之次子恭祖，勇果有父風。太宗泰始初，以軍功為梁、南秦二州刺史。",
       "paragraph_ids": [
         "c-songshu-050-yuan-family-continuations:p003"
       ],
@@ -97,7 +100,12 @@
       "book_id": "b-songshu-050",
       "chapter_id": "c-songshu-050-yuan-family-continuations",
       "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-yuan-family-continuations.json",
+      "quote_span": [
+        0,
+        53
+      ]
     }
   ],
   "table_occurrences": [],
@@ -107,46 +115,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-yuan-chengzu-ws2371899",
-      "source": {
-        "title": "垣承祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "垣承祖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-yuan-chengzu.json"
     },
     {
       "chapter_id": "c-songshu-050-yuan-family-continuations",
       "work_id": "w-songshu",
       "book_id": "b-songshu-050",
       "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
-      "source": {
-        "title": "垣護之妻弟、家人與垣遵支",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2371899",
-        "revision_id": 2371899,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "垣護之妻弟、家人與垣遵支",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu050-ws2371899.wikitext",
-        "raw_file_sha256": "dcbc759b29ffb7da5f88d942343f5b1ea0b95f130240cc40cb373bad857a3638"
-      }
+      "chapter_ref": "data/corpus/songshu/050-yuan-family-continuations.json"
     }
   ],
   "relations": [
@@ -166,9 +142,9 @@
           "chapter_id": "c-songshu-050-yuan-family-continuations",
           "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-family-continuations:p003",
-          "quote": "子承祖嗣。承祖卒，子顯宗嗣。齊受禪，國除。護之次子恭祖，勇果有父風。太宗泰始初，以軍功為梁、南秦二州刺史。",
           "subject_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001",
-          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0021"
+          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-family-continuations.json"
         }
       ],
       "status": "source_attested",
@@ -193,9 +169,9 @@
           "chapter_id": "c-songshu-050-yuan-family-continuations",
           "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-family-continuations:p003",
-          "quote": "子承祖嗣。承祖卒，子顯宗嗣。齊受禪，國除。護之次子恭祖，勇果有父風。太宗泰始初，以軍功為梁、南秦二州刺史。",
           "subject_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0010",
-          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001"
+          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-family-continuations.json"
         }
       ],
       "status": "source_attested",
@@ -276,9 +252,9 @@
           "chapter_id": "c-songshu-050-yuan-family-continuations",
           "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-family-continuations:p003",
-          "quote": "子承祖嗣。承祖卒，子顯宗嗣。齊受禪，國除。護之次子恭祖，勇果有父風。太宗泰始初，以軍功為梁、南秦二州刺史。",
           "subject_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001",
-          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0021"
+          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-family-continuations.json"
         }
       ],
       "status": "source_attested",
@@ -303,9 +279,9 @@
           "chapter_id": "c-songshu-050-yuan-family-continuations",
           "source_id": "s-songshu-050-yuan-family-continuations-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-family-continuations:p003",
-          "quote": "子承祖嗣。承祖卒，子顯宗嗣。齊受禪，國除。護之次子恭祖，勇果有父風。太宗泰始初，以軍功為梁、南秦二州刺史。",
           "subject_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0010",
-          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001"
+          "object_person_mention_id": "c-songshu-050-yuan-family-continuations:p003:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-family-continuations.json"
         }
       ],
       "status": "source_attested",
@@ -336,8 +312,8 @@
           "chapter_id": "c-songshu-050-yuan-chengzu",
           "source_id": "s-songshu-050-yuan-chengzu-ws2371899",
           "paragraph_id": "c-songshu-050-yuan-chengzu:p001",
-          "quote": "子承祖嗣。承祖卒，",
-          "person_mention_id": "c-songshu-050-yuan-chengzu:p001:m0001"
+          "person_mention_id": "c-songshu-050-yuan-chengzu:p001:m0001",
+          "quote_passage_ref": "data/corpus/songshu/050-yuan-chengzu.json"
         }
       ],
       "status": "source_attested",

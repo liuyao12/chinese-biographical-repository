@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "。先是劉纘再使虜，太后馮氏悅而親之。馮氏有計略，作皇誥十八篇，偽左僕射李思沖稱史臣注解。是歲，馮氏死。八年，世祖還隔城所俘獲二千餘人。",
       "paragraph_ids": [
         "c-nanqishu-057-northern-wei-complete:p019",
         "c-nanqishu-057-northern-wei-complete:p025"
@@ -55,7 +54,12 @@
       "book_id": "b-nanqishu-057",
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
       "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json",
+      "quote_span": [
+        15,
+        82
+      ]
     },
     {
       "number": 58,
@@ -66,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "得望我鑣塵。況東夷小貊，臣屬朝廷，今日乃敢與我躡踵。」思斅謂偽南部尚書李思沖曰：「我聖朝處魏使，未嘗與小國列，卿亦應知。」思沖曰：「實如此。但主副不得升殿耳。此閒坐起甚高，足以相報。」思斅曰：「李道固昔使，正以衣冠致隔耳。魏國必纓冕而至，豈容見黜。」幼明又謂虜主曰：「二國相亞",
       "paragraph_ids": [
         "c-nanqishu-058-southern-and-eastern-complete:p013"
       ],
@@ -99,7 +102,12 @@
       "book_id": "b-nanqishu-058",
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json",
+      "quote_span": [
+        93,
+        231
+      ]
     }
   ],
   "table_occurrences": [],
@@ -109,52 +117,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-057",
       "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
-      "source": {
-        "title": "南齊書卷五十七·北魏（原題魏虜）",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1999801",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1999801",
-        "revision_id": 1999801,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十七·北魏（原題魏虜）",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi057-roll/nanqishu057-ws1999801.wikitext",
-        "raw_file_sha256": "3296a1b29f8acdbc4725846c32054172095b4ce7199a7eb2f9dd27676d73ece7",
-        "collation_witnesses": [
-          "source-evidence/nanqi057-roll/northern-wei-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
     },
     {
       "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-058",
       "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
-      "source": {
-        "title": "南齊書卷五十八·諸國與交州（高麗、百濟存文）",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2638629",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2638629",
-        "revision_id": 2638629,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十八·諸國與交州（高麗、百濟存文）",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi058-roll/nanqishu058-ws2638629.wikitext",
-        "raw_file_sha256": "b313a1306cbb63a8c2926e3d1424d0ff99995cf4a2272d4bb3ac86e01c5a7dfc",
-        "collation_witnesses": [
-          "source-evidence/nanqi058-roll/countries-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json"
     }
   ],
   "relations": [],

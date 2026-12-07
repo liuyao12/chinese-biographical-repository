@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "詵母病，苦無車，及亡，不欲車載柩，家貧無以市馬，乃於所住堂北壁外假葬，開戶，朝夕拜哭。養雞種蒜，竭其方術。喪過三年，得馬八匹，輿柩至塚，負土成墳。未畢，召為征東參軍。徙尚書郎，轉車騎從事中郎。",
       "paragraph_ids": [
         "c-jinshu-052-xi-shen:p010"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-052",
       "chapter_id": "c-jinshu-052-xi-shen",
       "source_id": "s-jinshu-052-xi-shen-ws2604575",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/052-xi-shen.json",
+      "quote_span": [
+        0,
+        96
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,26 +58,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-052",
       "source_id": "s-jinshu-052-xi-shen-ws2604575",
-      "source": {
-        "title": "晉書卷五十二·郤詵",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2604575",
-        "revision_id": 2604575,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十二·郤詵",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi064-roll/external/jin052-ws2604575.wikitext",
-        "raw_file_sha256": "bc23c6fb49d83914c3f16c54b867415d8da7e44bee413a61cefb0c18cac5a212",
-        "collation_witnesses": [
-          "source-evidence/jin052-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/052-xi-shen.json"
     }
   ],
   "relations": [
@@ -92,9 +77,9 @@
           "chapter_id": "c-jinshu-052-xi-shen",
           "source_id": "s-jinshu-052-xi-shen-ws2604575",
           "paragraph_id": "c-jinshu-052-xi-shen:p010",
-          "quote": "詵母病，苦無車，及亡，不欲車載柩，家貧無以市馬，乃於所住堂北壁外假葬，開戶，朝夕拜哭。養雞種蒜，竭其方術。喪過三年，得馬八匹，輿柩至塚，負土成墳。未畢，召為征東參軍。徙尚書郎，轉車騎從事中郎。",
           "subject_person_mention_id": "c-jinshu-052-xi-shen:p010:m0000",
-          "object_person_mention_id": "c-jinshu-052-xi-shen:p010:m0001"
+          "object_person_mention_id": "c-jinshu-052-xi-shen:p010:m0001",
+          "quote_passage_ref": "data/corpus/jinshu/052-xi-shen.json"
         }
       ],
       "status": "source_attested",
@@ -129,9 +114,9 @@
           "chapter_id": "c-jinshu-052-xi-shen",
           "source_id": "s-jinshu-052-xi-shen-ws2604575",
           "paragraph_id": "c-jinshu-052-xi-shen:p010",
-          "quote": "詵母病，苦無車，及亡，不欲車載柩，家貧無以市馬，乃於所住堂北壁外假葬，開戶，朝夕拜哭。養雞種蒜，竭其方術。喪過三年，得馬八匹，輿柩至塚，負土成墳。未畢，召為征東參軍。徙尚書郎，轉車騎從事中郎。",
           "subject_person_mention_id": "c-jinshu-052-xi-shen:p010:m0000",
-          "object_person_mention_id": "c-jinshu-052-xi-shen:p010:m0001"
+          "object_person_mention_id": "c-jinshu-052-xi-shen:p010:m0001",
+          "quote_passage_ref": "data/corpus/jinshu/052-xi-shen.json"
         }
       ],
       "status": "source_attested",

@@ -38,8 +38,8 @@
           "chapter_id": "c-sanguozhi-063-liudun",
           "source_id": "s-sanguozhi-063-liudun",
           "paragraph_id": "c-sanguozhi-063-liudun:line030",
-          "quote": "劉惇字子仁，平原人也。遭亂避地，客游廬陵，事孫輔。以明天官達占數顯於南土。每有水旱寇賊，皆先時處期，無不中者。輔異焉，以爲軍師，軍中咸敬事之，號曰神明。",
-          "person_mention_id": "c-sanguozhi-063-liudun:line030:m0000"
+          "person_mention_id": "c-sanguozhi-063-liudun:line030:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/063-liudun.json"
         }
       ],
       "attestations": [
@@ -71,7 +71,6 @@
       "raw_count": 7,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉惇字子仁，平原人也。遭亂避地，客游廬陵，事孫輔。以明天官達占數顯於南土。每有水旱寇賊，皆先時處期，無不中者。輔異焉，以爲軍師，軍中咸敬事之，號曰神明。",
       "paragraph_ids": [
         "c-sanguozhi-063-liudun:line030",
         "c-sanguozhi-063-liudun:line032",
@@ -151,7 +150,12 @@
       "book_id": "b-sanguozhi-063",
       "chapter_id": "c-sanguozhi-063-liudun",
       "source_id": "s-sanguozhi-063-liudun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/063-liudun.json",
+      "quote_span": [
+        0,
+        76
+      ]
     },
     {
       "number": 63,
@@ -162,7 +166,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "點素，因就以作蠅。既進御，權以爲生蠅，舉手彈之。孤城鄭嫗能相人，及範、惇、達八人，世皆稱妙，謂之八絕云。",
       "paragraph_ids": [
         "c-sanguozhi-063-zhaoda:line043-pei01-01"
       ],
@@ -186,7 +189,12 @@
       "book_id": "b-sanguozhi-063",
       "chapter_id": "c-sanguozhi-063-zhaoda",
       "source_id": "s-sanguozhi-063-zhaoda",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/063-zhaoda.json",
+      "quote_span": [
+        109,
+        161
+      ]
     }
   ],
   "table_occurrences": [],
@@ -196,54 +204,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-063",
       "source_id": "s-sanguozhi-063-liudun",
-      "source": {
-        "title": "三國志卷六十三·吳書十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "revision_id": 2188657,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第30至34行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi063-wu-liu-zhao/sanguozhi063-ws2188657.wikitext",
-        "raw_file_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "wikitext_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi063-liudun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/063-liudun.json"
     },
     {
       "chapter_id": "c-sanguozhi-063-zhaoda",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-063",
       "source_id": "s-sanguozhi-063-zhaoda",
-      "source": {
-        "title": "三國志卷六十三·吳書十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "revision_id": 2188657,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第37至43行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi063-wu-liu-zhao/sanguozhi063-ws2188657.wikitext",
-        "raw_file_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "wikitext_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi063-zhaoda/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/063-zhaoda.json"
     }
   ],
   "relations": [],

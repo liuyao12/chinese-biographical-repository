@@ -20,7 +20,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "以飾非；矜人臣以能，高天下以聲，以為皆出己之下。好酒淫樂，嬖於婦人。愛妲己，妲己之言是從。於是使師涓作新淫聲，北里之舞，靡靡之樂。厚賦稅以實鹿臺之錢，而盈鉅橋之粟。益收狗馬奇物，充仞宮室。益廣沙丘苑臺，多取野獸蜚鳥置其中。慢於鬼神。大㝡樂戲於沙丘，以酒為池，縣肉為林，使男女",
       "paragraph_ids": [
         "c-shiji-003-yin:p028",
         "c-shiji-003-yin:p031"
@@ -63,7 +62,12 @@
       "book_id": "b-shiji-003",
       "chapter_id": "c-shiji-003-yin",
       "source_id": "s-shiji-003-yin",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/003.json",
+      "quote_span": [
+        30,
+        167
+      ]
     },
     {
       "number": 41,
@@ -74,7 +78,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "諮稟，皆取斷於熲。及陳平，晉王欲納陳主寵姬張麗華。熲曰：「武王滅殷，戮妲己。今平陳國，不宜取麗華。」乃命斬之，王甚不悅。",
       "paragraph_ids": [
         "c-suishu-041-zhanglihua-gaojiong:p002"
       ],
@@ -98,7 +101,12 @@
       "book_id": "b-suishu-041",
       "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
       "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
-      "work_title": "隋書"
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json",
+      "quote_span": [
+        21,
+        81
+      ]
     },
     {
       "number": 72,
@@ -109,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，三軍皆取斷於熲。及陳平，晉王欲納陳主寵姬張麗華。熲曰：「武王滅殷，戮妲己。今平陳國，不宜取麗華。」乃命斬之。王甚不悅。",
       "paragraph_ids": [
         "c-beishi-072-zhanglihua-gaojiong:p001"
       ],
@@ -133,7 +140,12 @@
       "book_id": "b-beishi-072",
       "chapter_id": "c-beishi-072-zhanglihua-gaojiong",
       "source_id": "s-beishi-072-zhanglihua-gaojiong-ws1153541",
-      "work_title": "北史"
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/072-zhanglihua-gaojiong.json",
+      "quote_span": [
+        18,
+        78
+      ]
     },
     {
       "number": 177,
@@ -144,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "德弘為晉王廣記室，廣使德弘馳詣熲所，令留張麗華，熲曰：「昔太公蒙面以斬妲己，今豈可留麗華！」乃斬之於青溪。德弘還報，廣變色曰：「昔人云，『無德不報』，我必有以報高公矣！」由是恨熲。",
       "paragraph_ids": [
         "c-zizhitongjian-177-zhanglihua-gaojiong:p001"
       ],
@@ -168,7 +179,12 @@
       "book_id": "b-zizhitongjian-177",
       "chapter_id": "c-zizhitongjian-177-zhanglihua-gaojiong",
       "source_id": "s-zizhitongjian-177-zhanglihua-gaojiong-ws1960991",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/177-zhanglihua-gaojiong.json",
+      "quote_span": [
+        9,
+        99
+      ]
     }
   ],
   "table_occurrences": [],
@@ -178,108 +194,28 @@
       "work_id": "w-beishi",
       "book_id": "b-beishi-072",
       "source_id": "s-beishi-072-zhanglihua-gaojiong-ws1153541",
-      "source": {
-        "title": "北史卷72·高熲傳斬令",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1153541",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1153541",
-        "revision_id": 1153541,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "高熲異說、附註、皇子母序或作者傳首。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-zhanglihua/ws1153541.wikitext",
-        "raw_file_sha256": "09580259b057294c7e3106e6cedf2ad7a4ec759458068f48830dd0dbc75cdbb8",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "高熲傳斬令"
-      }
+      "chapter_ref": "data/corpus/beishi/072-zhanglihua-gaojiong.json"
     },
     {
       "chapter_id": "c-shiji-003-yin",
       "work_id": "w-shiji",
       "book_id": "b-shiji-003",
       "source_id": "s-shiji-003-yin",
-      "source": {
-        "title": "史記／卷003",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷003",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷003&oldid=7909145",
-        "revision_id": 7909145,
-        "accessed_on": "2026-10-09",
-        "extent": "正文全文；不含現代章節標題與註號。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫 CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {
-            "弃": "棄"
-          },
-          "note": "只轉換棄字字形；保留中𤳹、筑、犇等來源字形，移除現代註號。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/003.json"
     },
     {
       "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
       "work_id": "w-suishu",
       "book_id": "b-suishu-041",
       "source_id": "s-suishu-041-zhanglihua-gaojiong-ws11122985",
-      "source": {
-        "title": "隋書卷41·高熲本傳及張麗華死事",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=11122985",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11122985",
-        "revision_id": 11122985,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "高熲異說、附註、皇子母序或作者傳首。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-zhanglihua/ws11122985.wikitext",
-        "raw_file_sha256": "90bfe48fc93d4a1a50af72264e6f3037f99494ef75c489dd82cccb7c899b8ac8",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "高熲本傳及張麗華死事"
-      }
+      "chapter_ref": "data/corpus/suishu/041-zhanglihua-gaojiong.json"
     },
     {
       "chapter_id": "c-zizhitongjian-177-zhanglihua-gaojiong",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-177",
       "source_id": "s-zizhitongjian-177-zhanglihua-gaojiong-ws1960991",
-      "source": {
-        "title": "資治通鑑卷177·高熲、德弘及晉王廣",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1960991",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1960991",
-        "revision_id": 1960991,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "高熲異說、附註、皇子母序或作者傳首。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan012-zhanglihua/ws1960991.wikitext",
-        "raw_file_sha256": "439262b1142053d14279201a7b6231454f49aa246c51bda007a706e412765a1c",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "高熲、德弘及晉王廣"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/177-zhanglihua-gaojiong.json"
     }
   ],
   "relations": [],
@@ -305,8 +241,8 @@
           "chapter_id": "c-shiji-003-yin",
           "source_id": "s-shiji-003-yin",
           "paragraph_id": "c-shiji-003-yin:p031",
-          "quote": "紂愈淫亂不止。微子數諫不聽，乃與大師、少師謀，遂去。比干曰：「為人臣者，不得不以死爭。」迺強諫紂。紂怒曰：「吾聞聖人心有七竅。」剖比干，觀其心。箕子懼，乃詳狂為奴，紂又囚之。殷之大師、少師乃持其祭樂器奔周。周武王於是遂率諸侯伐紂。紂亦發兵距之牧野。甲子日，紂兵敗。紂走，入登鹿臺，衣其寶玉衣，赴火而死。周武王遂斬紂頭，縣之大白旗。殺妲己。釋箕子之囚，封比干之墓，表商容之閭。封紂子武庚祿父，以續殷祀，令修行盤庚之政。殷民大說。於是周武王為天子。其後世貶帝號，號為王。而封殷後為諸侯，屬周。",
-          "person_mention_id": "c-shiji-003-yin:m031-0166"
+          "person_mention_id": "c-shiji-003-yin:m031-0166",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
         }
       ],
       "source_term": "殺妲己",

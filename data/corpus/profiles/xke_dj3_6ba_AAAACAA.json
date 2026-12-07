@@ -47,8 +47,8 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
-          "person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003"
+          "person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
-          "person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017"
+          "person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -118,7 +118,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王憲，發口所言，恒同科律。王藻雖復強佷，頗經學涉，戲笑之事，遂為冤魂。褚曖憂憤，用致夭絕，傷理害義，難以具聞。夫螽斯之德，實致克昌，專妒之行，有妨繁衍。是以尚主之門，往往絕嗣，駙馬之身，通離釁咎。以臣凡弱，何以克堪。必將毀族淪門，豈伊身眚？前後嬰此，其人雖眾，然皆患彰遐邇，",
       "paragraph_ids": [
         "c-nanshi-023-wangzao:p003"
       ],
@@ -142,7 +141,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangzao",
       "source_id": "s-nanshi-023-wangzao-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangzao.json",
+      "quote_span": [
+        602,
+        739
+      ]
     },
     {
       "number": 28,
@@ -153,7 +157,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
       "paragraph_ids": [
         "c-nanshi-028-chuai-family-clauses:p002"
       ],
@@ -177,7 +180,12 @@
       "book_id": "b-nanshi-028",
       "chapter_id": "c-nanshi-028-chuai-family-clauses",
       "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/028-chuai-family-clauses.json",
+      "quote_span": [
+        0,
+        28
+      ]
     },
     {
       "number": 52,
@@ -188,7 +196,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
       "paragraph_ids": [
         "c-songshu-052-chuai-family-clauses:p002"
       ],
@@ -212,7 +219,12 @@
       "book_id": "b-songshu-052",
       "chapter_id": "c-songshu-052-chuai-family-clauses",
       "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/052-chuai-family-clauses.json",
+      "quote_span": [
+        0,
+        41
+      ]
     }
   ],
   "table_occurrences": [],
@@ -222,111 +234,21 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangzao-ws2478204",
-      "source": {
-        "title": "南史卷23·王藻",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定2478204王誕題內第14至20行，長子藻至元徽中臨川主請歸王族。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                15,
-                15
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                17,
-                17
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                19,
-                19
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王誕題內王藻附傳"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangzao.json"
     },
     {
       "chapter_id": "c-nanshi-028-chuai-family-clauses",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-028",
       "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
-      "source": {
-        "title": "南史卷28·褚裕之名、字、父及孫曖婚配原句",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511857",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511857",
-        "revision_id": 1511857,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "褚裕之家系與褚曖婚配兩處原句，傳中其他段另記。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/song066-jinghong/external/ws1511857.wikitext",
-        "raw_file_sha256": "862bfd1fd96759a432eb04b0847f9b463f270a246acbd3c20c826e4f175e9bd7",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
     },
     {
       "chapter_id": "c-songshu-052-chuai-family-clauses",
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
       "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
-      "source": {
-        "title": "宋書卷52·褚叔度、子寂之與孫曖系譜原句",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "revision_id": 2190655,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "褚裕之家系與褚曖婚配兩處原句，傳中其他段另記。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
-        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
     }
   ],
   "relations": [
@@ -347,9 +269,9 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -374,9 +296,9 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0011"
+          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -402,9 +324,9 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
-          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0005"
+          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0005",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -429,9 +351,9 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
-          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0025"
+          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0025",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -469,9 +391,9 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0000"
+          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -496,9 +418,9 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
-          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0011"
+          "object_person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -524,9 +446,9 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
-          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0005"
+          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0005",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -551,9 +473,9 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
           "subject_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
-          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0025"
+          "object_person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0025",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -584,8 +506,8 @@
           "source_id": "s-nanshi-023-wangzao-ws2478204",
           "chapter_id": "c-nanshi-023-wangzao",
           "paragraph_id": "c-nanshi-023-wangzao:p003",
-          "quote": "自晉氏以來，配尚王姬者，雖累經美胄，亟有名才。至如王敦懾氣，桓溫斂威，真長佯愚以求免，子敬灸足以違禍，王偃無仲都之質，而裸雪於北階，何瑀闕龍工之姿，而投軀于深井，謝莊殆自害于蒙叟，殷沖幾不免于強鉏。彼數人者，非無才意，而勢屈於崇貴，事隔于聞覽，吞悲茹氣，無所逃訴。制勒甚於僕隸，防閑過於婢妾，往來出入，人理之常，當待賓客，朋從之義；而令掃轍息駕，無窺門之期，廢筵抽席，絕接對之理。非唯交友離異，乃亦兄弟疏闊。第令受酒肉之賜，制以動靜，監子待錢帛之私，節其言笑。姆奶爭媚，相勸以嚴，尼媼競前，相諂以急。第令必凡庸下才，監子皆葭萌愚豎。議舉止則未閑是非，聽言語則謬於虛實。姆奶敢恃耆舊，唯贊妒忌，尼媼自唱多知，務檢口舌。其間又有應答問訊，卜筮師母，乃至殘餘飲食，詰辯與誰，衣被故弊，必責頭領。又出入之宜，繁省難衷，或進不獲前，或入不聽出。不入則嫌於欲疏，求出則疑有別意。召必以三晡為期，遣必以日出為限。夕不見晚魄，朝不識曙星。至於夜步月而弄琴，晝拱袂而披卷，一生之內，與此長乖。又聲影裁聞，則少婢奔迸，裾袂向席，則醜老叢來。左右整刷，以疑寵見嫌，賓客未冠，以少容致斥。禮有列媵，象有貫魚，本無嫚嫡之嫌，豈有輕婦之誚？今義絕傍私，虔恭正匹，而每事必言無儀適，設辭輒云輕易我。又竊聞諸主聚集，唯論夫族，緩不足為急者法，急則可為緩者師。更相扇誘，本其恒意，不可貸借，固實常辭。或云野敗去，或云人笑我。雖曰家事，有甚王憲，發口所言，恒同科律。王藻雖復強佷，頗經學涉，戲笑之事，遂為冤魂。褚曖憂憤，用致夭絕，傷理害義，難以具聞。夫螽斯之德，實致克昌，專妒之行，有妨繁衍。是以尚主之門，往往絕嗣，駙馬之身，通離釁咎。以臣凡弱，何以克堪。必將毀族淪門，豈伊身眚？前後嬰此，其人雖眾，然皆患彰遐邇，事隔天朝，故吞言咽理，無敢論訴。",
-          "person_mention_id": "c-nanshi-023-wangzao:p003:m0637"
+          "person_mention_id": "c-nanshi-023-wangzao:p003:m0637",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangzao.json"
         }
       ],
       "status": "source_attested",
@@ -613,8 +535,8 @@
           "source_id": "s-nanshi-028-chuai-family-clauses-ws1511857",
           "chapter_id": "c-nanshi-028-chuai-family-clauses",
           "paragraph_id": "c-nanshi-028-chuai-family-clauses:p002",
-          "quote": "寂之子曖尚宋文帝第六女琅邪貞長公主，位太宰參軍，亦早卒。",
-          "person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003"
+          "person_mention_id": "c-nanshi-028-chuai-family-clauses:p002:m0003",
+          "quote_passage_ref": "data/corpus/nanshi/028-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",
@@ -642,8 +564,8 @@
           "source_id": "s-songshu-052-chuai-family-clauses-ws2190655",
           "chapter_id": "c-songshu-052-chuai-family-clauses",
           "paragraph_id": "c-songshu-052-chuai-family-clauses:p002",
-          "quote": "叔度第二子寂之，著作佐郎，早卒。子曖，尚太祖第六女琅邪貞長公主，太宰參軍，亦早卒。",
-          "person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017"
+          "person_mention_id": "c-songshu-052-chuai-family-clauses:p002:m0017",
+          "quote_passage_ref": "data/corpus/songshu/052-chuai-family-clauses.json"
         }
       ],
       "status": "source_attested",

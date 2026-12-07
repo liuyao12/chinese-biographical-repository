@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "華著《博物志》十篇，及文章並行於世。二子：禕、韙。",
       "paragraph_ids": [
         "c-jinshu-036-zhangshangrou-forebears:p001",
         "c-jinshu-036-zhangshangrou-forebears:p002"
@@ -73,7 +72,12 @@
       "book_id": "b-jinshu-036",
       "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
       "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json",
+      "quote_span": [
+        0,
+        25
+      ]
     },
     {
       "number": 53,
@@ -84,7 +88,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "瓘息庭、司空泰息略、太子太傅楊濟息毖、太子少師裴楷息憲、太子少傅張華息禕、尚書令華暠息恆與太子游處，以相輔導焉。",
       "paragraph_ids": [
         "c-jinshu-053-minhuai-yu:p002"
       ],
@@ -108,7 +111,12 @@
       "book_id": "b-jinshu-053",
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/053-minhuai-yu.json",
+      "quote_span": [
+        164,
+        220
+      ]
     }
   ],
   "table_occurrences": [],
@@ -118,54 +126,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-036",
       "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
-      "source": {
-        "title": "晉書卷36·張華二子與張禕子輿",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2108231",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2108231",
-        "revision_id": 2108231,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "張華傳末二子、禕韙附述及張輿全段。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/jin044-wenxian/external/j36-ws2108231.wikitext",
-        "raw_file_sha256": "bd8c83b4af6103dd70fc16a72fd25d06aac33d8b06a37d93aa6ddeb8dfb10ac0",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "張華與子禕、韙"
-      }
+      "chapter_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
     },
     {
       "chapter_id": "c-jinshu-053-minhuai-yu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-053",
       "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
-      "source": {
-        "title": "晉書卷五十三·愍懷太子",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595666",
-        "revision_id": 2595666,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十三·愍懷太子",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin096-wanghuifeng/external/ws53-ws2595666.wikitext",
-        "raw_file_sha256": "6164fe2fb3f9c2033f45f7bf35b2b32b7c32ac5884fb65f9511b7e7ef0af8968",
-        "collation_witnesses": [
-          "source-evidence/jin053-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/053-minhuai-yu.json"
     }
   ],
   "relations": [
@@ -186,7 +154,6 @@
           "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
           "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
           "paragraph_id": "c-jinshu-036-zhangshangrou-forebears:p001",
-          "quote": "華著《博物志》十篇，及文章並行於世。二子：禕、韙。",
           "subject_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p001:m0021",
           "object_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p001:m0000",
           "relationship_anchor": {
@@ -194,7 +161,8 @@
             "surface": "二子",
             "start": 18,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
         }
       ],
       "status": "source_attested",
@@ -220,7 +188,6 @@
           "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
           "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
           "paragraph_id": "c-jinshu-036-zhangshangrou-forebears:p002",
-          "quote": "禕字彥仲，好學，謙敬有父風，歷位散騎常侍。韙儒博，曉天文，散騎侍郎。同時遇害。禕子輿，字公安，襲華爵。避難過江，辟丞相掾、太子舍人。",
           "subject_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p002:m0041",
           "object_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p002:m0039",
           "relationship_anchor": {
@@ -228,7 +195,8 @@
             "surface": "禕子輿",
             "start": 39,
             "end": 42
-          }
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
         }
       ],
       "status": "source_attested",
@@ -252,9 +220,9 @@
           "chapter_id": "c-jinshu-053-minhuai-yu",
           "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
           "paragraph_id": "c-jinshu-053-minhuai-yu:p002",
-          "quote": "時望氣者言廣陵有天子氣，故封為廣陵王，邑五萬戶。以劉寔為師，孟珩為友，楊准、馮蓀為文學。惠帝即位，立為皇太子。盛選德望以為師傅，以何劭為太師，王戎為太傅，楊濟為太保，裴楷為少師，張華為少傅，和嶠為少保。元康元年，出就東宮，又詔曰：「遹尚幼蒙，今出東宮，惟當賴師傅群賢之訓。其遊處左右，宜得正人使共周旋，能相長益者。」於是使太保衛瓘息庭、司空泰息略、太子太傅楊濟息毖、太子少師裴楷息憲、太子少傅張華息禕、尚書令華暠息恆與太子游處，以相輔導焉。",
           "subject_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0199",
-          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0089"
+          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0089",
+          "quote_passage_ref": "data/corpus/jinshu/053-minhuai-yu.json"
         }
       ],
       "status": "source_attested",
@@ -279,13 +247,13 @@
       "additional_names": [],
       "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
       "paragraph_id": "c-jinshu-036-zhangshangrou-forebears:p002",
-      "quote": "禕字彥仲，好學，謙敬有父風，歷位散騎常侍。韙儒博，曉天文，散騎侍郎。同時遇害。禕子輿，字公安，襲華爵。避難過江，辟丞相掾、太子舍人。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "張",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-036",
-      "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231"
+      "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
+      "quote_passage_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
     }
   ],
   "person_ids": [
@@ -309,7 +277,6 @@
           "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
           "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
           "paragraph_id": "c-jinshu-036-zhangshangrou-forebears:p001",
-          "quote": "華著《博物志》十篇，及文章並行於世。二子：禕、韙。",
           "subject_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p001:m0021",
           "object_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p001:m0000",
           "relationship_anchor": {
@@ -317,7 +284,8 @@
             "surface": "二子",
             "start": 18,
             "end": 20
-          }
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
         }
       ],
       "status": "source_attested",
@@ -343,7 +311,6 @@
           "source_id": "s-jinshu-036-zhangshangrou-forebears-ws2108231",
           "chapter_id": "c-jinshu-036-zhangshangrou-forebears",
           "paragraph_id": "c-jinshu-036-zhangshangrou-forebears:p002",
-          "quote": "禕字彥仲，好學，謙敬有父風，歷位散騎常侍。韙儒博，曉天文，散騎侍郎。同時遇害。禕子輿，字公安，襲華爵。避難過江，辟丞相掾、太子舍人。",
           "subject_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p002:m0041",
           "object_person_mention_id": "c-jinshu-036-zhangshangrou-forebears:p002:m0039",
           "relationship_anchor": {
@@ -351,7 +318,8 @@
             "surface": "禕子輿",
             "start": 39,
             "end": 42
-          }
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-zhangshangrou-forebears.json"
         }
       ],
       "status": "source_attested",
@@ -375,9 +343,9 @@
           "chapter_id": "c-jinshu-053-minhuai-yu",
           "source_id": "s-jinshu-053-minhuai-yu-ws2595666",
           "paragraph_id": "c-jinshu-053-minhuai-yu:p002",
-          "quote": "時望氣者言廣陵有天子氣，故封為廣陵王，邑五萬戶。以劉寔為師，孟珩為友，楊准、馮蓀為文學。惠帝即位，立為皇太子。盛選德望以為師傅，以何劭為太師，王戎為太傅，楊濟為太保，裴楷為少師，張華為少傅，和嶠為少保。元康元年，出就東宮，又詔曰：「遹尚幼蒙，今出東宮，惟當賴師傅群賢之訓。其遊處左右，宜得正人使共周旋，能相長益者。」於是使太保衛瓘息庭、司空泰息略、太子太傅楊濟息毖、太子少師裴楷息憲、太子少傅張華息禕、尚書令華暠息恆與太子游處，以相輔導焉。",
           "subject_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0199",
-          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0089"
+          "object_person_mention_id": "c-jinshu-053-minhuai-yu:p002:m0089",
+          "quote_passage_ref": "data/corpus/jinshu/053-minhuai-yu.json"
         }
       ],
       "status": "source_attested",

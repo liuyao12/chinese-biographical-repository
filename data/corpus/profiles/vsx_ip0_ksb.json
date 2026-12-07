@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-056-zhuran",
           "source_id": "s-sanguozhi-056-zhuran",
           "paragraph_id": "c-sanguozhi-056-zhuran:line028",
-          "quote": "　　魏遣曹真、夏侯尚、張郃等攻江陵，魏文帝自住宛，為其勢援，連屯圍城。權遣將軍孫盛督萬人備州上，立圍塢，為然外救。郃渡兵攻盛，盛不能拒，即時欲退，郃據州上圍守，然中外斷絕。權遣潘璋、楊粲等解而圍不解。時然城中兵多腫病，堪戰者裁五千人。真等起土山，鑿地道，立樓櫓臨城，弓矢雨注，將士皆失色，然晏如而無恐意，方厲吏士，伺間隙攻破兩屯。魏攻圍然凡六月日，未退。江陵令姚泰領兵備城北門，見外兵盛，城中人少，谷食慾盡。因與敵交通，謀為內應。垂發，事覺，然治戮泰。尚等不能克，乃徹攻退還。由是然名震於敵國，改封當陽侯。",
-          "person_mention_id": "c-sanguozhi-056-zhuran:line028:m0039"
+          "person_mention_id": "c-sanguozhi-056-zhuran:line028:m0039",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-zhuran.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曹真、夏侯尚、張郃等攻江陵，魏文帝自住宛，為其勢援，連屯圍城。權遣將軍孫盛督萬人備州上，立圍塢，為然外救。郃渡兵攻盛，盛不能拒，即時欲退，郃據州上圍守，然中外斷絕。權遣潘璋、楊粲等解而圍不解。時然城中兵多腫病，堪戰者裁五千人。真等起土山，鑿地道，立樓櫓臨城，弓矢雨注，將士皆",
       "paragraph_ids": [
         "c-sanguozhi-056-zhuran:line028"
       ],
@@ -112,7 +111,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-zhuran",
       "source_id": "s-sanguozhi-056-zhuran",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuran.json",
+      "quote_span": [
+        4,
+        141
+      ]
     }
   ],
   "table_occurrences": [],
@@ -122,27 +126,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-zhuran",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第22至34行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-zhuran/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-zhuran.json"
     }
   ],
   "relations": [],

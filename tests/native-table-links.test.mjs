@@ -13,3 +13,17 @@ test('profile back-link returns to an actual occurrence in the same source',()=>
 test('unknown source scope never selects a different work with the same volume',()=>{const params=new URLSearchParams({work:'w-shiji',book:'b-shiji-016',chapter:'table-chapter-shiji-016',table:'hanshu-016'});assert.equal(nativeProfileReturn({table_occurrences:[source]},params),null);});
 test('requested cells outside this person occurrences fall back to its own cell',()=>{const params=new URL(nativeProfileURL('synthetic',source),'https://example.invalid/').searchParams;params.set('cell','hanshu-016-another-person');assert.equal(hash(nativeProfileReturn({table_occurrences:[source]},params).href).get('cell'),source.table_cell_id);});
 test('axis returns without changing the source',()=>{const params=new URL(nativeProfileURL('synthetic',{...source,axis:'horizontal'}),'https://example.invalid/').searchParams;const p=hash(nativeProfileReturn({table_occurrences:[source]},params).href);assert.equal(p.get('axis'),'horizontal');assert.equal(p.get('work'),'w-hanshu');});
+
+test('table sections retain the actual work, chapter and cell without altering the volume ID', () => {
+ for (const id of ['hanshu-015-shi','mingshi-101-branches','qingshigao-164-branches']) {
+  const table = JSON.parse(readFileSync(new URL('../data/historical-tables/' + id + '.json', import.meta.url)));
+  const cell = table.fragments[0].rows[0].cells[0].id;
+  const params = hash(nativeTableURL({...table.source, table_id:id, cell_id:cell}));
+  assert.equal(params.get('work'), table.source.work_id);
+  assert.equal(params.get('book'), table.source.book_id);
+  assert.equal(params.get('chapter'), table.source.chapter_id);
+  assert.equal(params.get('table'), id);
+  assert.equal(params.get('cell'), cell);
+  assert.equal(nativeTableURL({...table.source, chapter_id:table.source.chapter_id+'-wrong', table_id:id}), '');
+ }
+});

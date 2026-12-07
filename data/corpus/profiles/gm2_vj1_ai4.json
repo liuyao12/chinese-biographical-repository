@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "住海西，與強族嚴白虎交通。策自將討虎，別遣範與徐逸攻瑀於海西，梟其大將陳牧。又從攻祖郎於陵陽，太史慈於勇裡。七縣平定，拜征虜中郎將，征江夏，還平鄱陽。策薨，奔喪於吳。後權復征江夏，範與張昭留守。曹公至赤壁，與周瑜等俱拒破之，拜裨將軍，領彭澤太守，以彭澤、柴桑、歷陽為奉邑。劉",
       "paragraph_ids": [
         "c-sanguozhi-056-lvfan:line047"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-lvfan",
       "source_id": "s-sanguozhi-056-lvfan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json",
+      "quote_span": [
+        15,
+        152
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-lvfan",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第45至53行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-lvfan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json"
     }
   ],
   "relations": [],
@@ -102,8 +86,8 @@
           "chapter_id": "c-sanguozhi-056-lvfan",
           "source_id": "s-sanguozhi-056-lvfan",
           "paragraph_id": "c-sanguozhi-056-lvfan:line047",
-          "quote": "　　是時下邳陳瑀自號吳都太守，住海西，與強族嚴白虎交通。策自將討虎，別遣範與徐逸攻瑀於海西，梟其大將陳牧。又從攻祖郎於陵陽，太史慈於勇裡。七縣平定，拜征虜中郎將，征江夏，還平鄱陽。策薨，奔喪於吳。後權復征江夏，範與張昭留守。曹公至赤壁，與周瑜等俱拒破之，拜裨將軍，領彭澤太守，以彭澤、柴桑、歷陽為奉邑。劉備詣京見權，範密請留備。後遷平南將軍，屯柴桑。",
-          "person_mention_id": "c-sanguozhi-056-lvfan:line047:m0050"
+          "person_mention_id": "c-sanguozhi-056-lvfan:line047:m0050",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-lvfan.json"
         }
       ],
       "interpretation_note": "本來源所記。",

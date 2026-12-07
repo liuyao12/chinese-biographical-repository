@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，今普天率土備聞斯慶。」三月，遣舒、綜還，使太常張彌、執金吾許晏、將軍賀達等將兵萬人，金寶珍貨，九錫備物，乘海授淵。舉朝大臣，自丞相雍已下皆諫，以爲淵未可信，而寵待太厚。但可遣吏兵數百護送舒、綜，權終不聽。淵果斬彌等，送其首於魏，沒其兵資。權大怒，欲自征淵，尚書僕射薛綜等切",
       "paragraph_ids": [
         "c-sanguozhi-047-sun-quan:p080"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-sanguozhi-047",
       "chapter_id": "c-sanguozhi-047-sun-quan",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json",
+      "quote_span": [
+        241,
+        378
+      ]
     },
     {
       "number": 60,
@@ -57,7 +61,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
       "paragraph_ids": [
         "c-sanguozhi-060-heqi:line029",
         "c-sanguozhi-060-heqi:line029-pei01-01"
@@ -91,7 +94,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-heqi",
       "source_id": "s-sanguozhi-060-heqi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json",
+      "quote_span": [
+        45,
+        93
+      ]
     }
   ],
   "table_occurrences": [],
@@ -101,54 +109,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-047",
       "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
-      "source": {
-        "title": "三國志卷四十七·孫權及附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2602668",
-        "revision_id": 2602668,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十七·孫權及附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi047-roll/ws2602668.wikitext",
-        "raw_file_sha256": "947cbb6a295e8aea0056cf89cb662d648f14f4fefacdf149ea46f3ccd9c8af01",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi047-roll/main-reading.json",
-          "source-evidence/sanguozhi047-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/047-sun-quan.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-heqi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-heqi",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至29行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-heqi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json"
     }
   ],
   "relations": [
@@ -167,9 +135,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -193,9 +161,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -219,9 +187,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0072",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0036"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0036",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -277,9 +245,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -303,9 +271,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -329,9 +297,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0072",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0036"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0036",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",

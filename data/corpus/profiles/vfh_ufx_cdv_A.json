@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "字彥鸞，使持節都督青州諸軍事度支尚」書鎮東將軍青州刺史文貞侯。夫人同郡張氏。父慶之，本郡中正。」六年四女婉戀年二",
       "paragraph_ids": [
         "c-epitaph-cuihun-excerpts:p002"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-epitaph-cuihun-excerpts",
       "chapter_id": "c-epitaph-cuihun-excerpts",
       "source_id": "s-epitaph-cuihun-excerpts-10huan",
-      "work_title": "崔混墓誌"
+      "work_title": "崔混墓誌",
+      "chapter_ref": "data/corpus/epitaph-cuihun/excerpts.json",
+      "quote_span": [
+        75,
+        131
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,74 +58,14 @@
       "work_id": "w-epitaph-cuihong",
       "book_id": "b-epitaph-cuihong-excerpts",
       "source_id": "s-epitaph-cuihong-excerpts-rubbing",
-      "source": {
-        "title": "崔鴻墓誌",
-        "provider": "中國書法網〈山東出土墓誌20通〉所附拓片",
-        "url": "https://www.sohu.com/a/259439652_258370",
-        "permalink": "https://www.sohu.com/a/259439652_258370",
-        "revision_id": null,
-        "accessed_on": "2026-11-20",
-        "edition": "公開轉載拓片。",
-        "extent": "節錄誌主姓名、親屬與卒葬等條，各段起訖分別定位。",
-        "text_scope": "partial_chapter",
-        "image_verified": true,
-        "review_status": "text_checked",
-        "rights": "僅收六世紀誌文選句。現代校注、圖版及轉載頁各歸原權利人。",
-        "license_scope": "classical_inscription_text_only",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "section_locator": "崔鴻墓誌",
-        "transcription_witness": {
-          "kind": "rubbing_reproduction_excerpts",
-          "scope": "selected_classical_inscription_passages",
-          "original_object_accessed": false,
-          "original_rubbing_custody_known": false
-        },
-        "image_witnesses": [
-          {
-            "part": 1,
-            "url": "https://5b0988e595225.cdn.sohucs.com/images/20181014/10d4954009144a0786b0d12ab8f70fd7.jpeg",
-            "sha256": "eea310ef09df0cc69d6ef046d3c531216479769757eac1d4cd6ed0a50223c51b"
-          }
-        ],
-        "normalization": {
-          "character_conversion": "未作簡繁轉換。",
-          "extraction_note": "自右向左按欄釋讀；標點為編者所加。各節錄間有省略。"
-        }
-      }
+      "chapter_ref": "data/corpus/epitaph-cuihong/excerpts.json"
     },
     {
       "chapter_id": "c-epitaph-cuihun-excerpts",
       "work_id": "w-epitaph-cuihun",
       "book_id": "b-epitaph-cuihun-excerpts",
       "source_id": "s-epitaph-cuihun-excerpts-10huan",
-      "source": {
-        "title": "崔混墓誌",
-        "provider": "十環網《汉魏南北朝墓志汇》〈東魏〉",
-        "url": "https://guji.10huan.com/Article/7147_7165.html",
-        "permalink": "https://guji.10huan.com/Article/7147_7165.html",
-        "revision_id": null,
-        "accessed_on": "2026-11-20",
-        "edition": "十環網《汉魏南北朝墓志汇》〈東魏〉所載趙超錄文。",
-        "extent": "節錄誌主姓名、親屬與卒葬等條，各段起訖分別定位。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "rights": "僅收六世紀誌文選句。現代校注、圖版及轉載頁各歸原權利人。",
-        "license_scope": "classical_inscription_text_only",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "section_locator": "崔混墓誌",
-        "transcription_witness": {
-          "kind": "published_web_inscription_excerpts",
-          "reported_transcription_author": "趙超",
-          "original_stone_or_rubbing_image_verified": false,
-          "excavation_publication_plate_verified": false,
-          "capture_path": "source-evidence/cuihun-10huan/selected-passages.json"
-        },
-        "normalization": {
-          "character_conversion": "照錄網頁原字、疑字、標點及所選段內的行界符「」」。",
-          "extraction_note": "比對頁面〈東魏〉中題起「魏故鎮遠將軍秘書郎中崔君墓誌銘」的銘文；現代編者注與頁面欄目另記。"
-        }
-      }
+      "chapter_ref": "data/corpus/epitaph-cuihun/excerpts.json"
     }
   ],
   "relations": [
@@ -141,9 +85,9 @@
           "source_id": "s-epitaph-cuihun-excerpts-10huan",
           "chapter_id": "c-epitaph-cuihun-excerpts",
           "paragraph_id": "c-epitaph-cuihun-excerpts:p002",
-          "quote": "夫人南陽趙氏。父遐使持節車騎將軍豫州刺史」牟平縣開國伯襄公。亡祖敬友，字仲禮，本州治中梁郡太守。夫人平原劉氏。」父休，賓宗，寧朔將軍幽州刺史。亡父鴻，字彥鸞，使持節都督青州諸軍事度支尚」書鎮東將軍青州刺史文貞侯。夫人同郡張氏。父慶之，本郡中正。」六年四女婉戀年二",
           "subject_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0073",
-          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110"
+          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110",
+          "quote_passage_ref": "data/corpus/epitaph-cuihun/excerpts.json"
         }
       ],
       "interpretation_note": "承亡父鴻，另記其夫人。",
@@ -168,9 +112,9 @@
           "source_id": "s-epitaph-cuihun-excerpts-10huan",
           "chapter_id": "c-epitaph-cuihun-excerpts",
           "paragraph_id": "c-epitaph-cuihun-excerpts:p002",
-          "quote": "夫人南陽趙氏。父遐使持節車騎將軍豫州刺史」牟平縣開國伯襄公。亡祖敬友，字仲禮，本州治中梁郡太守。夫人平原劉氏。」父休，賓宗，寧朔將軍幽州刺史。亡父鴻，字彥鸞，使持節都督青州諸軍事度支尚」書鎮東將軍青州刺史文貞侯。夫人同郡張氏。父慶之，本郡中正。」六年四女婉戀年二",
           "subject_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110",
-          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0114"
+          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0114",
+          "quote_passage_ref": "data/corpus/epitaph-cuihun/excerpts.json"
         }
       ],
       "interpretation_note": "接續張氏；與鴻誌「君妻清河張慶之女」相對。",
@@ -238,9 +182,9 @@
           "source_id": "s-epitaph-cuihun-excerpts-10huan",
           "chapter_id": "c-epitaph-cuihun-excerpts",
           "paragraph_id": "c-epitaph-cuihun-excerpts:p002",
-          "quote": "夫人南陽趙氏。父遐使持節車騎將軍豫州刺史」牟平縣開國伯襄公。亡祖敬友，字仲禮，本州治中梁郡太守。夫人平原劉氏。」父休，賓宗，寧朔將軍幽州刺史。亡父鴻，字彥鸞，使持節都督青州諸軍事度支尚」書鎮東將軍青州刺史文貞侯。夫人同郡張氏。父慶之，本郡中正。」六年四女婉戀年二",
           "subject_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0073",
-          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110"
+          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110",
+          "quote_passage_ref": "data/corpus/epitaph-cuihun/excerpts.json"
         }
       ],
       "interpretation_note": "承亡父鴻，另記其夫人。",
@@ -265,9 +209,9 @@
           "source_id": "s-epitaph-cuihun-excerpts-10huan",
           "chapter_id": "c-epitaph-cuihun-excerpts",
           "paragraph_id": "c-epitaph-cuihun-excerpts:p002",
-          "quote": "夫人南陽趙氏。父遐使持節車騎將軍豫州刺史」牟平縣開國伯襄公。亡祖敬友，字仲禮，本州治中梁郡太守。夫人平原劉氏。」父休，賓宗，寧朔將軍幽州刺史。亡父鴻，字彥鸞，使持節都督青州諸軍事度支尚」書鎮東將軍青州刺史文貞侯。夫人同郡張氏。父慶之，本郡中正。」六年四女婉戀年二",
           "subject_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0110",
-          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0114"
+          "object_person_mention_id": "c-epitaph-cuihun-excerpts:p002:m0114",
+          "quote_passage_ref": "data/corpus/epitaph-cuihun/excerpts.json"
         }
       ],
       "interpretation_note": "接續張氏；與鴻誌「君妻清河張慶之女」相對。",

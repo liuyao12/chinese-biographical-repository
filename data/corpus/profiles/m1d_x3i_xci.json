@@ -38,8 +38,8 @@
           "chapter_id": "c-sanguozhi-062-huzong",
           "source_id": "s-sanguozhi-062-huzong",
           "paragraph_id": "c-sanguozhi-062-huzong:line040",
-          "quote": "　　二年，青州人隱蕃歸吳。上書曰：“臣聞紂為無道，微子先出。高祖寬明，陳平先入。臣年二十二，委棄封域，歸命有道，賴蒙天靈，得自全致。臣至北有日，而主者同之降人，未見精別，使臣徽言妙旨，不得上達。於邑三歎，曷惟其已。謹詣闕拜章，乞蒙引見。”權即召入。蕃謝答問，及陳時務，甚有辭觀。綜時侍坐，權問何如。綜對曰：\"蕃上書，大語有似東方朔，巧捷詭辯有似彌衡。而才皆不及。\"權又問可堪何官？綜對曰：\"未可以治民，且試以都輦小職。\"權以蕃盛論刑獄，用為廷尉監。左將軍朱據、廷尉郝普稱蕃有王佐之才，普尤與之親善，常怨歎其屈。後蕃謀叛，事覺伏誅，普見責自殺。據禁止，歷時乃解。拜綜偏將軍，兼左執法，領辭訟。遼東之事，輔吳將軍張昭以諫權言辭切至，權亦大怒，其和協彼此，使之無隙，綜有力焉。性嗜酒，酒後歡呼極意，或推引杯觴，搏擊左右。權愛其才，弗之責也。",
-          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008"
+          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/062-huzong.json"
         }
       ],
       "attestations": [
@@ -71,7 +71,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《吳書》曰：衜初爲中庶子，年二十。時廷尉監隱蕃交結豪傑，自衞將軍全琮等皆傾心敬待，惟衜及宣詔郎豫章楊迪拒絕不與通，時人咸怪之。而蕃後叛逆，衆乃服之。　",
       "paragraph_ids": [
         "c-sanguozhi-059-deng:line012-pei02-02"
       ],
@@ -104,7 +103,12 @@
       "book_id": "b-sanguozhi-059",
       "chapter_id": "c-sanguozhi-059-deng",
       "source_id": "s-sanguozhi-059-deng",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json",
+      "quote_span": [
+        0,
+        75
+      ]
     },
     {
       "number": 61,
@@ -115,7 +119,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "部曲宽纵，不奉节度，为众作殿，濬遂斩之。其奉法不惮私议，皆此类也。归义隐蕃，以口辩为豪杰所善，濬子翥亦与周旋，馈饷之。濬闻大怒，疏责翥曰：「吾受国厚恩，志报以命，尔辈在都，当念恭顺，亲贤慕善，何故与降虏交，以粮饷之？在远闻此，心震面热，惆怅累旬。疏到，急就往使受杖一百，促责",
       "paragraph_ids": [
         "c-sanguozhi-061-panjun:line014-pei04-01"
       ],
@@ -148,7 +151,12 @@
       "book_id": "b-sanguozhi-061",
       "chapter_id": "c-sanguozhi-061-panjun",
       "source_id": "s-sanguozhi-061-panjun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/061-panjun.json",
+      "quote_span": [
+        94,
+        231
+      ]
     },
     {
       "number": 62,
@@ -159,7 +167,6 @@
       "raw_count": 13,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　二年，青州人隱蕃歸吳。上書曰：“臣聞紂為無道，微子先出。高祖寬明，陳平先入。臣年二十二，委棄封域，歸命有道，賴蒙天靈，得自全致。臣至北有日，而主者同之降人，未見精別，使臣徽言妙旨，不得上達。於邑三歎，曷惟其已。謹詣闕",
       "paragraph_ids": [
         "c-sanguozhi-062-huzong:line040",
         "c-sanguozhi-062-huzong:line040-pei01-01",
@@ -293,7 +300,12 @@
       "book_id": "b-sanguozhi-062",
       "chapter_id": "c-sanguozhi-062-huzong",
       "source_id": "s-sanguozhi-062-huzong",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/062-huzong.json",
+      "quote_span": [
+        0,
+        110
+      ]
     }
   ],
   "table_occurrences": [],
@@ -303,81 +315,21 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
       "source_id": "s-sanguozhi-059-deng",
-      "source": {
-        "title": "三國志卷五十九·吳書十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085159",
-        "revision_id": 2085159,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至22行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi059-princes/sanguozhi059-ws2085159.wikitext",
-        "raw_file_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "wikitext_sha256": "2ef34ba24c5a2d61c1f4ac236905bd136212dacb0cf4efe30d4dff4ec0918bad",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi059-deng/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json"
     },
     {
       "chapter_id": "c-sanguozhi-061-panjun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-061",
       "source_id": "s-sanguozhi-061-panjun",
-      "source": {
-        "title": "三國志卷六十一·吳書十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "revision_id": 2085162,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第12至18行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi061-pan-lu/sanguozhi061-ws2085162.wikitext",
-        "raw_file_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "wikitext_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi061-panjun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/061-panjun.json"
     },
     {
       "chapter_id": "c-sanguozhi-062-huzong",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-062",
       "source_id": "s-sanguozhi-062-huzong",
-      "source": {
-        "title": "三國志卷六十二·吳書十七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2623289",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2623289",
-        "revision_id": 2623289,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第22至44行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi062-shi-hu/sanguozhi062-ws2623289.wikitext",
-        "raw_file_sha256": "95a124379b4fc13ef0b861043fe72cb555869267b679a85cdb840a71113867a0",
-        "wikitext_sha256": "95a124379b4fc13ef0b861043fe72cb555869267b679a85cdb840a71113867a0",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi062-huzong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/062-huzong.json"
     }
   ],
   "relations": [],
@@ -468,8 +420,8 @@
           "chapter_id": "c-sanguozhi-062-huzong",
           "source_id": "s-sanguozhi-062-huzong",
           "paragraph_id": "c-sanguozhi-062-huzong:line040",
-          "quote": "　　二年，青州人隱蕃歸吳。上書曰：“臣聞紂為無道，微子先出。高祖寬明，陳平先入。臣年二十二，委棄封域，歸命有道，賴蒙天靈，得自全致。臣至北有日，而主者同之降人，未見精別，使臣徽言妙旨，不得上達。於邑三歎，曷惟其已。謹詣闕拜章，乞蒙引見。”權即召入。蕃謝答問，及陳時務，甚有辭觀。綜時侍坐，權問何如。綜對曰：\"蕃上書，大語有似東方朔，巧捷詭辯有似彌衡。而才皆不及。\"權又問可堪何官？綜對曰：\"未可以治民，且試以都輦小職。\"權以蕃盛論刑獄，用為廷尉監。左將軍朱據、廷尉郝普稱蕃有王佐之才，普尤與之親善，常怨歎其屈。後蕃謀叛，事覺伏誅，普見責自殺。據禁止，歷時乃解。拜綜偏將軍，兼左執法，領辭訟。遼東之事，輔吳將軍張昭以諫權言辭切至，權亦大怒，其和協彼此，使之無隙，綜有力焉。性嗜酒，酒後歡呼極意，或推引杯觴，搏擊左右。權愛其才，弗之責也。",
-          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008"
+          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/062-huzong.json"
         }
       ],
       "interpretation_note": "按直接記年齡句注錄。",
@@ -493,8 +445,8 @@
           "chapter_id": "c-sanguozhi-061-panjun",
           "source_id": "s-sanguozhi-061-panjun",
           "paragraph_id": "c-sanguozhi-061-panjun:line014-pei04-01",
-          "quote": "吴书曰：骠骑将军步骘屯沤口，求召募诸郡以增兵。权以问濬，濬曰：「豪将在民间，耗乱为害，加骘有名势，在所所媚，不可听也。」权从之。中郎将豫章徐宗，有名士也，尝到京师，与孔融交结，然儒生诞节，部曲宽纵，不奉节度，为众作殿，濬遂斩之。其奉法不惮私议，皆此类也。归义隐蕃，以口辩为豪杰所善，濬子翥亦与周旋，馈饷之。濬闻大怒，疏责翥曰：「吾受国厚恩，志报以命，尔辈在都，当念恭顺，亲贤慕善，何故与降虏交，以粮饷之？在远闻此，心震面热，惆怅累旬。疏到，急就往使受杖一百，促责所饷。」当时人咸怪濬，而蕃果图叛诛夷，众乃归服。",
-          "person_mention_id": "c-sanguozhi-061-panjun:line014-pei04-01:m0129"
+          "person_mention_id": "c-sanguozhi-061-panjun:line014-pei04-01:m0129",
+          "quote_passage_ref": "data/corpus/sanguozhi/061-panjun.json"
         }
       ],
       "interpretation_note": "本來源所記。",
@@ -516,8 +468,8 @@
           "chapter_id": "c-sanguozhi-062-huzong",
           "source_id": "s-sanguozhi-062-huzong",
           "paragraph_id": "c-sanguozhi-062-huzong:line040",
-          "quote": "　　二年，青州人隱蕃歸吳。上書曰：“臣聞紂為無道，微子先出。高祖寬明，陳平先入。臣年二十二，委棄封域，歸命有道，賴蒙天靈，得自全致。臣至北有日，而主者同之降人，未見精別，使臣徽言妙旨，不得上達。於邑三歎，曷惟其已。謹詣闕拜章，乞蒙引見。”權即召入。蕃謝答問，及陳時務，甚有辭觀。綜時侍坐，權問何如。綜對曰：\"蕃上書，大語有似東方朔，巧捷詭辯有似彌衡。而才皆不及。\"權又問可堪何官？綜對曰：\"未可以治民，且試以都輦小職。\"權以蕃盛論刑獄，用為廷尉監。左將軍朱據、廷尉郝普稱蕃有王佐之才，普尤與之親善，常怨歎其屈。後蕃謀叛，事覺伏誅，普見責自殺。據禁止，歷時乃解。拜綜偏將軍，兼左執法，領辭訟。遼東之事，輔吳將軍張昭以諫權言辭切至，權亦大怒，其和協彼此，使之無隙，綜有力焉。性嗜酒，酒後歡呼極意，或推引杯觴，搏擊左右。權愛其才，弗之責也。",
-          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008"
+          "person_mention_id": "c-sanguozhi-062-huzong:line040:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/062-huzong.json"
         }
       ],
       "interpretation_note": "本來源所記。",
@@ -539,8 +491,8 @@
           "chapter_id": "c-sanguozhi-062-huzong",
           "source_id": "s-sanguozhi-062-huzong",
           "paragraph_id": "c-sanguozhi-062-huzong:line040-pei01-01",
-          "quote": "吴录曰：蕃有口才，魏明帝使诈叛如吴，令求作廷尉职，重案大臣以离间之。既为廷尉监，众人以据、普与蕃亲善，常车马云集，宾客盈堂。及至事觉，蕃亡走，捕得，考问党与，蕃无所言。吴主使将入，谓曰：“何乃以肌肉为人受毒乎？”蕃曰：“孙君，丈夫图事，岂有无伴！烈士死，不足相牵耳。”遂闭口而死。",
-          "person_mention_id": "c-sanguozhi-062-huzong:line040-pei01-01:m0004"
+          "person_mention_id": "c-sanguozhi-062-huzong:line040-pei01-01:m0004",
+          "quote_passage_ref": "data/corpus/sanguozhi/062-huzong.json"
         }
       ],
       "interpretation_note": "本來源所記。",

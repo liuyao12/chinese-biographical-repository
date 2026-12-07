@@ -23,7 +23,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "扶風人也以後仕進至特進光禄大夫綜字初伯後為安東将軍司馬文王長史臣松之案夏侯湛為芝銘及干寳晉紀並云爽既誅宣王即擢芝為并州刺史以綜為安東參軍與世語不同",
       "paragraph_ids": [
         "c-sanguozhi-009-caozhen:p036"
       ],
@@ -47,7 +46,12 @@
       "book_id": "b-sanguozhi-009",
       "chapter_id": "c-sanguozhi-009-caozhen",
       "source_id": "s-sanguozhi-009-caozhen",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json",
+      "quote_span": [
+        88,
+        161
+      ]
     },
     {
       "number": 55,
@@ -58,7 +62,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "史臣曰：孝若掞蔚春華，時標麗藻。睹其《抵疑》詮理，本窮通於自天；作誥敷文，流英聲於孝悌，旨深致遠，殊有大雅之風烈焉。安仁思緒雲騫，詞鋒景煥，前史儔于賈誼，先達方之士衡。賈論政范，源王化之幽賾；潘著哀詞，貫人靈之情",
       "paragraph_ids": [
         "c-jinshu-055-appraisal:p001"
       ],
@@ -82,7 +85,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-appraisal",
       "source_id": "s-jinshu-055-appraisal-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-appraisal.json",
+      "quote_span": [
+        0,
+        106
+      ]
     },
     {
       "number": 55,
@@ -93,7 +101,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "淳，字孝沖。亦有文藻，與湛俱知名。官至弋陽太守。遭中原傾覆，子侄多沒胡寇，唯息承渡江。",
       "paragraph_ids": [
         "c-jinshu-055-xiahou-chun:p001"
       ],
@@ -117,7 +124,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-xiahou-chun",
       "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-chun.json",
+      "quote_span": [
+        0,
+        43
+      ]
     },
     {
       "number": 55,
@@ -128,7 +140,6 @@
       "raw_count": 22,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "夏侯湛，字孝若，譙國譙人也。祖威，魏兗州刺史。父莊，淮南太守。湛幼有盛才，文章宏富，善構新詞，而美容觀，與潘岳友善，每行止同輿接茵，京都謂之「連璧」。",
       "paragraph_ids": [
         "c-jinshu-055-xiahou-zhan:p001",
         "c-jinshu-055-xiahou-zhan:p003",
@@ -351,7 +362,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-xiahou-zhan",
       "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-zhan.json",
+      "quote_span": [
+        0,
+        75
+      ]
     }
   ],
   "table_occurrences": [],
@@ -361,105 +377,28 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-appraisal-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·史評",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·史評",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-appraisal.json"
     },
     {
       "chapter_id": "c-jinshu-055-xiahou-chun",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·夏侯淳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·夏侯淳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-chun.json"
     },
     {
       "chapter_id": "c-jinshu-055-xiahou-zhan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·夏侯湛",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·夏侯湛",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
     },
     {
       "chapter_id": "c-sanguozhi-009-caozhen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caozhen",
-      "source": {
-        "title": "三國志卷九曹真曹爽完整本傳及裴注",
-        "provider": "Kanripo",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0012/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_009.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "accessed_on": "2026-10-20",
-        "edition": "四庫全書數位固定見證；未核影像",
-        "extent": "固定原行309–563；564夏侯尚不含。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://github.com/kanripo/KR2a0012",
-        "rights": "古代正文與公開Kanripo轉錄",
-        "raw_sha256": "dd430a2e31130eb1c392b1e2a034686685fed0366ff713ece75226ba8cdedf03",
-        "normalization": {
-          "character_conversion": "none",
-          "extraction_note": "刪¶與頁標、合併行及移除注括號語法；保眀年即位、毛椽等原字。382–384行括號誤斷的連續注句按語義整段保為裴注，原始位元組另存。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json"
     }
   ],
   "relations": [
@@ -478,9 +417,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p001",
-          "quote": "夏侯湛，字孝若，譙國譙人也。祖威，魏兗州刺史。父莊，淮南太守。湛幼有盛才，文章宏富，善構新詞，而美容觀，與潘岳友善，每行止同輿接茵，京都謂之「連璧」。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0000",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0015"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0015",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -504,9 +443,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p001",
-          "quote": "夏侯湛，字孝若，譙國譙人也。祖威，魏兗州刺史。父莊，淮南太守。湛幼有盛才，文章宏富，善構新詞，而美容觀，與潘岳友善，每行止同輿接茵，京都謂之「連璧」。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0000",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0024"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0024",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -530,9 +469,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0015",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -556,9 +495,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0017",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -582,9 +521,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0019",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -608,9 +547,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0021",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -634,9 +573,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0023",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -660,9 +599,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0025",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1014,9 +953,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p001",
-          "quote": "夏侯湛，字孝若，譙國譙人也。祖威，魏兗州刺史。父莊，淮南太守。湛幼有盛才，文章宏富，善構新詞，而美容觀，與潘岳友善，每行止同輿接茵，京都謂之「連璧」。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0000",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0015"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0015",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1040,9 +979,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p001",
-          "quote": "夏侯湛，字孝若，譙國譙人也。祖威，魏兗州刺史。父莊，淮南太守。湛幼有盛才，文章宏富，善構新詞，而美容觀，與潘岳友善，每行止同輿接茵，京都謂之「連璧」。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0000",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0024"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p001:m0024",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1066,9 +1005,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0015",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1092,9 +1031,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0017",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1118,9 +1057,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0019",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1144,9 +1083,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0021",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1170,9 +1109,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0023",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -1196,9 +1135,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0025",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",

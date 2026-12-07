@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "二年，伐滅郯，郯子奔莒。初，桓公亡時，過郯，郯無禮，故伐之。",
       "paragraph_ids": [
         "c-shiji-032-qi:p032"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shiji-032",
       "chapter_id": "c-shiji-032-qi",
       "source_id": "s-shiji-032-qi",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/032.json",
+      "quote_span": [
+        0,
+        30
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,51 +58,14 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-022",
       "source_id": "s-nanshi-022-wangjian-ws1477957",
-      "source": {
-        "title": "南史/卷22·王儉及王遜傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷22",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷22&oldid=1477957",
-        "edition": "固定數位見證",
-        "revision_id": 1477957,
-        "accessed_on": "2026-11-21",
-        "text_scope": "partial_chapter",
-        "extent": "本傳或單段附敘全文",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi022-ws1477957.wikitext",
-        "raw_file_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "rights": "原典本文及可追溯校記",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留傳本文字及今本補字方括；排版界符和另存的校記依原字位投影。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json"
     },
     {
       "chapter_id": "c-shiji-032-qi",
       "work_id": "w-shiji",
       "book_id": "b-shiji-032",
       "source_id": "s-shiji-032-qi",
-      "source": {
-        "title": "史記／卷032",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷032",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷032&oldid=445042",
-        "revision_id": 445042,
-        "accessed_on": "2026-10-09",
-        "extent": "正文85個p區塊，自太公望呂尚者至太史公論贊；排除頂部君主摘要、跨站導覽及索隱述贊。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "保留彨、薄泵、慈母、無忌等原字與姓名，未按熟知讀法改寫。",
-          "note": "固定版本與實讀HTML一致；全85段首輪標註，代詞、版本與身份覆核未完；未核底本、影像或專門研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/032.json"
     }
   ],
   "relations": [],
@@ -115,13 +82,13 @@
       "start": 58,
       "end": 60,
       "surface": "譚子",
-      "quote": "齊台建，遷尚書右僕射，領吏部，時年二十八。多所引進。時客有姓譚者，詣儉求官，儉謂曰：「齊桓滅譚，那得有君？「答曰：「譚子奔莒，所以有僕。」儉賞其善據，卒得職焉。高帝嘗從容謂儉曰：「我今日當以青溪為鴻溝。」對曰：「天應人順，庶無楚、漢之事。」",
       "referent_role": "third_person",
       "note": "依該段前後稱謂。",
       "chapter_id": "c-nanshi-022-wangjian",
       "book_id": "b-nanshi-022",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-022-wangjian-ws1477957"
+      "source_id": "s-nanshi-022-wangjian-ws1477957",
+      "quote_passage_ref": "data/corpus/nanshi/022-wangjian.json"
     }
   ],
   "person_ids": [

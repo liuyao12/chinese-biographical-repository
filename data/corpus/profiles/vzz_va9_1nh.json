@@ -20,7 +20,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "乃其心也。當共詳思之。」參軍李梁說卓曰：「昔隗囂亂隴右，竇融保河西以歸光武，今日之事，有似於此。將軍有重名於天下，但當推亡固存，坐而待之。使大將軍勝，方當崇將軍以方面之重；如其不勝，朝廷必以將軍代之。何憂不富貴，而釋此廟勝，決存亡於一戰邪！」騫謂梁曰：「光武創業，中國未平，",
       "paragraph_ids": [
         "c-jinshu-070-ganzhuo:p006"
       ],
@@ -53,7 +52,12 @@
       "book_id": "b-jinshu-070",
       "chapter_id": "c-jinshu-070-ganzhuo",
       "source_id": "s-jinshu-070-ganzhuo-ws2595540",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/070-ganzhuo.json",
+      "quote_span": [
+        343,
+        480
+      ]
     },
     {
       "number": 72,
@@ -64,7 +68,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "眚再見。日月告釁，見懼詩人，無曰天高，其鑒不遠。故宋景言善，熒惑退次；光武甯亂，呼沲結冰。此明天人之懸符，有若形影之相應。應之以德，則休祥臻；酬之以怠，則咎征作。陛下宜恭承靈譴，敬天之怒，施沛然之恩，諧玄同之化，上所以允塞天意，下所以弭息群謗。",
       "paragraph_ids": [
         "c-jinshu-072-guopu:p013"
       ],
@@ -88,7 +91,12 @@
       "book_id": "b-jinshu-072",
       "chapter_id": "c-jinshu-072-guopu",
       "source_id": "s-jinshu-072-guopu-ws2595548",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/072-guopu.json",
+      "quote_span": [
+        26,
+        148
+      ]
     }
   ],
   "table_occurrences": [],
@@ -98,52 +106,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-070",
       "source_id": "s-jinshu-070-ganzhuo-ws2595540",
-      "source": {
-        "title": "晉書卷七十·甘卓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595540",
-        "revision_id": 2595540,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十·甘卓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin070-roll/ws2595540.wikitext",
-        "raw_file_sha256": "404f84e84c40bc9d73f119d4049da370e53bc396f97804ab30ee306783dd9ef5",
-        "collation_witnesses": [
-          "source-evidence/jin070-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/070-ganzhuo.json"
     },
     {
       "chapter_id": "c-jinshu-072-guopu",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-072",
       "source_id": "s-jinshu-072-guopu-ws2595548",
-      "source": {
-        "title": "晉書卷七十二·郭璞",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595548",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595548",
-        "revision_id": 2595548,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十二·郭璞",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin072-roll/ws2595548.wikitext",
-        "raw_file_sha256": "4fa157e9f49821ae870d4ba23cf9f1254be040fd709d9407ae6f515187a6fc44",
-        "collation_witnesses": [
-          "source-evidence/jin072-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/072-guopu.json"
     }
   ],
   "relations": [],

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "廞入質，權以為武昌太守，燮、壹諸子在南者，皆拜中郎將。燮又誘導益州豪姓雍闓等，率郡人民使遙東附，權益嘉之，遷衛將軍，封龍編侯，弟壹偏將軍，都鄉侯。燮每遣使詣權，致雜香細葛，輒以千數，明珠、大貝、流離、翡翠、玳瑁、犀、象之珍，奇物異果，蕉、邪、龍眼之屬，無歲不至。壹時貢馬凡數",
       "paragraph_ids": [
         "c-sanguozhi-049-shixie-complete:p009"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-sanguozhi-049",
       "chapter_id": "c-sanguozhi-049-shixie-complete",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json",
+      "quote_span": [
+        76,
+        213
+      ]
     },
     {
       "number": 52,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，因斬徇之，威聲大震。士燮兄弟，相率供命，南土之賓，自此始也。益州大姓雍闓等殺蜀所署太守正昂，與燮相聞，求欲內附。騭因承製遣使宣恩撫納，由是加拜平戎將軍，封廣信侯。",
       "paragraph_ids": [
         "c-sanguozhi-052-buzhi-complete:line088"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-buzhi-complete",
       "source_id": "s-sanguozhi-052-buzhi-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-buzhi-complete.json",
+      "quote_span": [
+        114,
+        196
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,50 +97,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-049",
       "source_id": "s-sanguozhi-049-shixie-complete-ws2075209",
-      "source": {
-        "title": "三國志卷四十九·士燮及交州士氏",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2075209",
-        "revision_id": 2075209,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十九·士燮及交州士氏",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi049-roll/ws2075209.wikitext",
-        "raw_file_sha256": "780f2eae67e7ce1a0636ce73c30c7cea2182b390af0fea6b3723a3dbaf607526"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/049-shixie-complete.json"
     },
     {
       "chapter_id": "c-sanguozhi-052-buzhi-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-buzhi-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "歩騭題下全段，第84至110行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-buzhi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-buzhi-complete.json"
     }
   ],
   "relations": [],

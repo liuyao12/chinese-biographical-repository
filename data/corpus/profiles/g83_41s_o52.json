@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "焦度字文續，南安氐人也。祖文珪",
       "paragraph_ids": [
         "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanqishu-030",
       "chapter_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death",
       "source_id": "s-nanqishu-030-jiaodu-at-wangjingwens-death-ws1513917",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/030-jiaodu-at-wangjingwens-death.json",
+      "quote_span": [
+        0,
+        15
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,27 +58,7 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-030",
       "source_id": "s-nanqishu-030-jiaodu-at-wangjingwens-death-ws1513917",
-      "source": {
-        "title": "南齊書卷30·焦度祖及王景文死夕",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1513917",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513917",
-        "revision_id": 1513917,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wanghuan/ws1513917.wikitext",
-        "raw_file_sha256": "b2f59060c36b3af18d53cbe22c71e17453559615cecd85105e1aacef8b2d785a",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/030-jiaodu-at-wangjingwens-death.json"
     }
   ],
   "relations": [
@@ -95,9 +79,9 @@
           "source_id": "s-nanqishu-030-jiaodu-at-wangjingwens-death-ws1513917",
           "chapter_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death",
           "paragraph_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001",
-          "quote": "焦度字文續，南安氐人也。祖文珪",
           "subject_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0013"
+          "object_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0013",
+          "quote_passage_ref": "data/corpus/nanqishu/030-jiaodu-at-wangjingwens-death.json"
         }
       ],
       "status": "source_attested",
@@ -134,9 +118,9 @@
           "source_id": "s-nanqishu-030-jiaodu-at-wangjingwens-death-ws1513917",
           "chapter_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death",
           "paragraph_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001",
-          "quote": "焦度字文續，南安氐人也。祖文珪",
           "subject_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0013"
+          "object_person_mention_id": "c-nanqishu-030-jiaodu-at-wangjingwens-death:p001:m0013",
+          "quote_passage_ref": "data/corpus/nanqishu/030-jiaodu-at-wangjingwens-death.json"
         }
       ],
       "status": "source_attested",

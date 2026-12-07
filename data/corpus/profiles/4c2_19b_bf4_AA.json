@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "冠軍陳祐長史，戍金墉城，為鮮卑慕容恪所陷，不屈節見殺，追贈東陽太守。祖赤黔，廷尉卿。父叔任，少有幹質，初為揚州主簿，高祖太尉參軍，吳、山陰令，治皆有聲。朱齡石伐蜀，為齡石建威府司馬，加建威將軍。",
       "paragraph_ids": [
         "c-songshu-063-shenyanzhi-shuren:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-063",
       "chapter_id": "c-songshu-063-shenyanzhi-shuren",
       "source_id": "s-songshu-063-shenyanzhi-shuren-ws2118589",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/063-shenyanzhi-shuren.json",
+      "quote_span": [
+        33,
+        130
+      ]
     },
     {
       "number": 89,
@@ -55,7 +59,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "今定洛陽而殺沈勁，實有愧于四海。」朝廷聞而嘉之，贈東陽太守。子赤黔為大長秋。赤黔子叔任，義熙中為益州刺史。",
       "paragraph_ids": [
         "c-jinshu-089-shen-chuqian-shuren:p001"
       ],
@@ -88,7 +91,12 @@
       "book_id": "b-jinshu-089",
       "chapter_id": "c-jinshu-089-shen-chuqian-shuren",
       "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json",
+      "quote_span": [
+        0,
+        53
+      ]
     }
   ],
   "table_occurrences": [],
@@ -98,46 +106,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-089",
       "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
-      "source": {
-        "title": "沈勁、赤黔、叔任父子三代",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2835777",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2835777",
-        "revision_id": 2835777,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "沈勁、赤黔、叔任父子三代",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/jinshu/089-jishao-ws2835777.txt",
-        "raw_file_sha256": "983884326e197c3a4d3f508040dea757f67f2db7c1900d0df32df360dd1cf79a"
-      }
+      "chapter_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json"
     },
     {
       "chapter_id": "c-songshu-063-shenyanzhi-shuren",
       "work_id": "w-songshu",
       "book_id": "b-songshu-063",
       "source_id": "s-songshu-063-shenyanzhi-shuren-ws2118589",
-      "source": {
-        "title": "沈演之父叔任仕朱齡石",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118589",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118589",
-        "revision_id": 2118589,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "沈演之父叔任仕朱齡石",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/calendar-context/songshu063-fixed2118589.wikitext",
-        "raw_file_sha256": "6eb0151b62e732d5d4ab564a92b9dc62fe7f2f765b66436f8560c963a014c223"
-      }
+      "chapter_ref": "data/corpus/songshu/063-shenyanzhi-shuren.json"
     }
   ],
   "relations": [
@@ -157,9 +133,9 @@
           "chapter_id": "c-jinshu-089-shen-chuqian-shuren",
           "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
           "paragraph_id": "c-jinshu-089-shen-chuqian-shuren:p001",
-          "quote": "今定洛陽而殺沈勁，實有愧于四海。」朝廷聞而嘉之，贈東陽太守。子赤黔為大長秋。赤黔子叔任，義熙中為益州刺史。",
           "subject_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031",
-          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0006"
+          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0006",
+          "quote_passage_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json"
         }
       ],
       "status": "source_attested",
@@ -184,9 +160,9 @@
           "chapter_id": "c-jinshu-089-shen-chuqian-shuren",
           "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
           "paragraph_id": "c-jinshu-089-shen-chuqian-shuren:p001",
-          "quote": "今定洛陽而殺沈勁，實有愧于四海。」朝廷聞而嘉之，贈東陽太守。子赤黔為大長秋。赤黔子叔任，義熙中為益州刺史。",
           "subject_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0041",
-          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031"
+          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031",
+          "quote_passage_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json"
         }
       ],
       "status": "source_attested",
@@ -241,9 +217,9 @@
           "chapter_id": "c-jinshu-089-shen-chuqian-shuren",
           "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
           "paragraph_id": "c-jinshu-089-shen-chuqian-shuren:p001",
-          "quote": "今定洛陽而殺沈勁，實有愧于四海。」朝廷聞而嘉之，贈東陽太守。子赤黔為大長秋。赤黔子叔任，義熙中為益州刺史。",
           "subject_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031",
-          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0006"
+          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0006",
+          "quote_passage_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json"
         }
       ],
       "status": "source_attested",
@@ -268,9 +244,9 @@
           "chapter_id": "c-jinshu-089-shen-chuqian-shuren",
           "source_id": "s-jinshu-089-shen-chuqian-shuren-ws2835777",
           "paragraph_id": "c-jinshu-089-shen-chuqian-shuren:p001",
-          "quote": "今定洛陽而殺沈勁，實有愧于四海。」朝廷聞而嘉之，贈東陽太守。子赤黔為大長秋。赤黔子叔任，義熙中為益州刺史。",
           "subject_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0041",
-          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031"
+          "object_person_mention_id": "c-jinshu-089-shen-chuqian-shuren:p001:m0031",
+          "quote_passage_ref": "data/corpus/jinshu/089-shen-chuqian-shuren.json"
         }
       ],
       "status": "source_attested",

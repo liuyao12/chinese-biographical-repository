@@ -21,7 +21,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "、南豫州刺史，侍中如故。子卿之鎮，道中戲部伍爲水軍，上聞之，大怒，殺其典籤。遣宜都王鏗代之。子卿還第，至崩，不與相見。",
       "paragraph_ids": [
         "c-nanqishu-040-ziqing:p003"
       ],
@@ -45,7 +44,12 @@
       "book_id": "b-nanqishu-040",
       "chapter_id": "c-nanqishu-040-ziqing",
       "source_id": "s-nanqishu-040-ziqing-ws2272748",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/040-ziqing.json",
+      "quote_span": [
+        85,
+        144
+      ]
     },
     {
       "number": 44,
@@ -56,7 +60,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "之鎮，道中戲部伍為水軍，上聞大怒，殺其典簽。遣宜都王鏗代之。子卿還第，至崩不與相見。",
       "paragraph_ids": [
         "c-nanshi-044-ziqing-attendant:p001"
       ],
@@ -80,7 +83,12 @@
       "book_id": "b-nanshi-044",
       "chapter_id": "c-nanshi-044-ziqing-attendant",
       "source_id": "s-nanshi-044-ziqing-attendant-ws2027785",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/044-ziqing-attendant.json",
+      "quote_span": [
+        0,
+        42
+      ]
     }
   ],
   "table_occurrences": [],
@@ -90,85 +98,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
       "source_id": "s-nanqishu-040-ziqing-ws2272748",
-      "source": {
-        "title": "南齊書卷40·廬陵王子卿",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "revision_id": 2272748,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定傳題全段及段內相關人物。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanqishu/nanqishu040-ws2272748.wikitext",
-        "raw_file_sha256": "5ee4445da47c28466a6c227f23c2aac3a6941a84d4e2131a050011f70e30e7ff",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                101,
-                101
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2272748
-            },
-            {
-              "source_lines": [
-                103,
-                103
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2272748
-            },
-            {
-              "source_lines": [
-                105,
-                105
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2272748
-            }
-          ]
-        },
-        "section_locator": "廬陵王子卿"
-      }
+      "chapter_ref": "data/corpus/nanqishu/040-ziqing.json"
     },
     {
       "chapter_id": "c-nanshi-044-ziqing-attendant",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-044",
       "source_id": "s-nanshi-044-ziqing-attendant-ws2027785",
-      "source": {
-        "title": "南史卷44·子卿典簽及改遣宜都王鏗",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "revision_id": 2027785,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "依原句記此人親屬、爵名或受命。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/qinan-pei/nanshi044-ws2027785.wikitext",
-        "raw_file_sha256": "f660e2e62332f13dcf8c01176489591b3cd117182d7b985c3316b59dd170d9e4",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "子卿典簽及改遣宜都王鏗"
-      }
+      "chapter_ref": "data/corpus/nanshi/044-ziqing-attendant.json"
     }
   ],
   "relations": [],
@@ -202,8 +139,8 @@
           "source_id": "s-nanqishu-040-ziqing-ws2272748",
           "chapter_id": "c-nanqishu-040-ziqing",
           "paragraph_id": "c-nanqishu-040-ziqing:p003",
-          "quote": "五年，入爲侍中、撫軍將軍，未拜，仍爲中護軍，侍中如故。六年，遷秘書監，領右衞將軍，尋遷中軍將軍，侍中竝如故。十年，進號車騎將軍。俄遷使持節、都督南豫豫司三州軍事、驃騎將軍、南豫州刺史，侍中如故。子卿之鎮，道中戲部伍爲水軍，上聞之，大怒，殺其典籤。遣宜都王鏗代之。子卿還第，至崩，不與相見。",
-          "person_mention_id": "c-nanqishu-040-ziqing:p003:m0120"
+          "person_mention_id": "c-nanqishu-040-ziqing:p003:m0120",
+          "quote_passage_ref": "data/corpus/nanqishu/040-ziqing.json"
         }
       ],
       "status": "source_attested",
@@ -231,8 +168,8 @@
           "source_id": "s-nanshi-044-ziqing-attendant-ws2027785",
           "chapter_id": "c-nanshi-044-ziqing-attendant",
           "paragraph_id": "c-nanshi-044-ziqing-attendant:p001",
-          "quote": "之鎮，道中戲部伍為水軍，上聞大怒，殺其典簽。遣宜都王鏗代之。子卿還第，至崩不與相見。",
-          "person_mention_id": "c-nanshi-044-ziqing-attendant:p001:m0019"
+          "person_mention_id": "c-nanshi-044-ziqing-attendant:p001:m0019",
+          "quote_passage_ref": "data/corpus/nanshi/044-ziqing-attendant.json"
         }
       ],
       "status": "source_attested",

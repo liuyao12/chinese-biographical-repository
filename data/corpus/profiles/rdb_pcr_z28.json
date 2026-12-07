@@ -21,7 +21,6 @@
       "raw_count": 9,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "兄子文德聚眾茄蘆，宋世加以爵位。文德死，從弟僧嗣、文慶傳代之。難當族弟廣香先奔虜，元徽中，為虜攻殺文慶，以為陰平公、茄蘆鎮主。文慶從弟文弘為白水太守，屯武興，朝議以為輔國將軍、北秦州刺史、武都王仇池公。",
       "paragraph_ids": [
         "c-nanqishu-059-western-polities-complete:p017",
         "c-nanqishu-059-western-polities-complete:p018",
@@ -121,7 +120,12 @@
       "book_id": "b-nanqishu-059",
       "chapter_id": "c-nanqishu-059-western-polities-complete",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/059-western-polities-complete.json",
+      "quote_span": [
+        38,
+        139
+      ]
     }
   ],
   "table_occurrences": [],
@@ -131,26 +135,7 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-059",
       "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
-      "source": {
-        "title": "南齊書卷五十九·柔然、河南與氐羌",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748911",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748911",
-        "revision_id": 1748911,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷五十九·柔然、河南與氐羌",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanqi059-roll/nanqishu059-ws1748911.wikitext",
-        "raw_file_sha256": "ea18ba18e4cf4532645bb578a6b31fefd8209ff4084f464fa056086d0ef4bbeb",
-        "collation_witnesses": [
-          "source-evidence/nanqi059-roll/western-polities-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
     }
   ],
   "relations": [
@@ -169,9 +154,9 @@
           "chapter_id": "c-nanqishu-059-western-polities-complete",
           "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
           "paragraph_id": "c-nanqishu-059-western-polities-complete:p022",
-          "quote": "使道寶步出魏興，分軍泝墊江，俱會晉壽。太祖以文弘背叛，進廣香為持節、都督西秦州刺史。廣香子北部鎮將軍郡事炅為征虜將軍、武都太守。以難當正胤楊後起為持節、寧朔將軍、平羌校尉、北秦州刺史、武都王，鎮武興，即文弘從兄子也。",
           "subject_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0052",
-          "object_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0028"
+          "object_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0028",
+          "quote_passage_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
         }
       ],
       "status": "source_attested",
@@ -236,9 +221,9 @@
           "chapter_id": "c-nanqishu-059-western-polities-complete",
           "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
           "paragraph_id": "c-nanqishu-059-western-polities-complete:p022",
-          "quote": "使道寶步出魏興，分軍泝墊江，俱會晉壽。太祖以文弘背叛，進廣香為持節、都督西秦州刺史。廣香子北部鎮將軍郡事炅為征虜將軍、武都太守。以難當正胤楊後起為持節、寧朔將軍、平羌校尉、北秦州刺史、武都王，鎮武興，即文弘從兄子也。",
           "subject_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0052",
-          "object_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0028"
+          "object_person_mention_id": "c-nanqishu-059-western-polities-complete:p022:m0028",
+          "quote_passage_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
         }
       ],
       "status": "source_attested",
@@ -269,8 +254,8 @@
           "chapter_id": "c-nanqishu-059-western-polities-complete",
           "source_id": "s-nanqishu-059-western-polities-complete-ws1748911",
           "paragraph_id": "c-nanqishu-059-western-polities-complete:p023",
-          "quote": "三年，文弘歸降，復以為征西將軍、北秦州刺史。先是廣香病死，氐眾半奔文弘，半詣梁州刺史崔慧景。文弘遣從子後起進據白水。白水居晉壽上流，西接涪界，東帶益路，北連陰平、茄蘆，為形勝之地。晉壽太守楊公則啟經略之宜，上答曰：「文弘罪不可恕，事中政應且加恩耳。卿若能襲破白水，必加厚賞。」",
-          "person_mention_id": "c-nanqishu-059-western-polities-complete:p023:m0024"
+          "person_mention_id": "c-nanqishu-059-western-polities-complete:p023:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/059-western-polities-complete.json"
         }
       ],
       "status": "source_attested",

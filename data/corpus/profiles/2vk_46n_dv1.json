@@ -22,7 +22,6 @@
       "raw_count": 8,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "姜維出石營從彊川乃西迎治無戴留隂平太守廖化於成重山築城歛破羌保質淮欲分兵取之諸將以維衆西接彊胡化以據險分軍兩持兵勢轉弱進不制維退不拔化非計也不如合而俱西及胡蜀未接絶其内外此伐交之兵也淮曰今往取化出賊不意維必狼顧比維自致足以定化且使維疲於奔命兵",
       "paragraph_ids": [
         "c-sanguozhi-026-guohuai:unit011",
         "c-sanguozhi-026-guohuai:unit013"
@@ -110,7 +109,12 @@
       "book_id": "b-sanguozhi-026",
       "chapter_id": "c-sanguozhi-026-guohuai",
       "source_id": "s-sanguozhi-026-guohuai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json",
+      "quote_span": [
+        0,
+        121
+      ]
     },
     {
       "number": 58,
@@ -121,7 +125,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "數十屯，以金錦爵賞誘動諸夷，使將軍馮習為大督，張南為前部，輔匡，趙融、廖淳、傅肜等各為別督，先遣吳班將數千人於平地立營，欲以挑戰。諸將皆欲擊之，遜曰：「此必有譎，且觀之。」備知其計不可，乃引伏兵八千，從谷中出。遜曰：「所以不聽諸君擊班者，揣之必有巧故也。」遜上疏曰：",
       "paragraph_ids": [
         "c-sanguozhi-058-luxun:line023"
       ],
@@ -145,7 +148,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-luxun",
       "source_id": "s-sanguozhi-058-luxun",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json",
+      "quote_span": [
+        70,
+        203
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,58 +163,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-026",
       "source_id": "s-sanguozhi-026-guohuai",
-      "source": {
-        "title": "三國志／魏書卷二十六／郭淮傳",
-        "provider": "Kanripo WYG",
-        "url": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "permalink": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_blob": "99d0bad47453cda17150ad08d87eefe461707ba9",
-        "raw_file_sha256": "6764b2f841c384aec769c7ceea35deddf8bd05c56d1743b9fc77e10884530590",
-        "raw_path": "sources/sanguozhi/KR2a0012_026-214fcaf.txt",
-        "accessed_on": "2026-10-22",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "302–380郭淮完整傳及三注；381–385四傳合評；395–400郭淮相關清考證。滿寵、田豫、牽招完整本傳未匯，不稱全卷完成。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；Kanripo固定數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保全部郭淮傳與三注及合評/郭淮考證；只去版面符號、縮排與注括號。緼/縕/蘊、泰業等收到原字不正字，逐行片段完整投影。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-luxun",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-luxun",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至57行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lu-ancestors/reading.json",
-          "source-evidence/sanguozhi058-luxun/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-luxun.json"
     }
   ],
   "relations": [],

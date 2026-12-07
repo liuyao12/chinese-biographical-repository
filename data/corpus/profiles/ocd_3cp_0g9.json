@@ -47,8 +47,8 @@
           "source_id": "s-songshu-052-xiechun-ws2190655",
           "chapter_id": "c-songshu-052-xiechun",
           "paragraph_id": "c-songshu-052-xiechun:p001",
-          "quote": "景仁弟純字景懋，初為劉毅豫州別駕。毅鎮江陵，以為衞軍長史、南平相。王鎮惡率軍襲毅，已至城下，時毅疾病，佐吏皆入參承。純參承畢，已出，聞兵至，馳還入府。左右引車欲還外解，純叱之曰：「我人吏也，逃欲何之！」乃入。及毅兵敗眾散，時已暗夜，司馬毛脩之謂純曰：「君但隨僕。」純不從，扶兩人出，火光中為人所殺。純孫沈，太宗泰始初，為巴陵王休若衞軍錄事參軍、山陰令，坐事誅。",
-          "person_mention_id": "c-songshu-052-xiechun:p001:m0163"
+          "person_mention_id": "c-songshu-052-xiechun:p001:m0163",
+          "quote_passage_ref": "data/corpus/songshu/052-xiechun.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "巴陵王休若爲北徐州，未親政事，以岱爲冠軍諮議參軍，領彭城太守，行府、州、國事。後臨海王爲征虜廣州，豫章王爲車騎揚州，晉安王爲征虜南兖州，岱歷爲三府諮議、三王行事，與典籤主帥共事，事舉而情得。或謂岱曰：「主王旣幼",
       "paragraph_ids": [
         "c-nanqishu-032-zhangdai-family:p006"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-nanqishu-032",
       "chapter_id": "c-nanqishu-032-zhangdai-family",
       "source_id": "s-nanqishu-032-zhangdai-family-ws1513918",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/032-zhangdai-family.json",
+      "quote_span": [
+        0,
+        105
+      ]
     },
     {
       "number": 52,
@@ -105,7 +109,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "隨僕。」純不從，扶兩人出，火光中為人所殺。純孫沈，太宗泰始初，為巴陵王休若衞軍錄事參軍、山陰令，坐事誅。",
       "paragraph_ids": [
         "c-songshu-052-xiechun:p001"
       ],
@@ -129,7 +132,12 @@
       "book_id": "b-songshu-052",
       "chapter_id": "c-songshu-052-xiechun",
       "source_id": "s-songshu-052-xiechun-ws2190655",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/052-xiechun.json",
+      "quote_span": [
+        128,
+        180
+      ]
     },
     {
       "number": 59,
@@ -140,7 +148,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "號於尋陽召為吏部尚書與鄧琬共輔偽政事敗殺琬歸降事在琬傳復為太子庶子仍除巴陵王休若衛軍長史襄陽太守四年即代休若為雍州刺史寧逺将軍復為休若征西長史南郡太守六年太宗於巴郡置三巴校尉以補之加持節輔師将軍領巴郡太守未拜卒",
       "paragraph_ids": [
         "c-songshu-059-zhangchang:p018"
       ],
@@ -182,7 +189,12 @@
       "book_id": "b-songshu-059",
       "chapter_id": "c-songshu-059-zhangchang",
       "source_id": "s-songshu-059-zhangchang",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/059-zhangchang.json",
+      "quote_span": [
+        35,
+        140
+      ]
     }
   ],
   "table_occurrences": [],
@@ -192,224 +204,35 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-032",
       "source_id": "s-nanqishu-032-zhangdai-family-ws1513918",
-      "source": {
-        "title": "張岱",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513918",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1513918",
-        "revision_id": 1513918,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "張岱傳第32至50行，分出張鏡及張恕兩段。",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanqishu/nanqishu032-ws1513918.wikitext",
-        "raw_file_sha256": "cc9c36ced8f64c3c359c76836ae56968c8a13c4a3b3c19a416575737314b0061",
-        "section_locator": "第31行原題。傳首p001及其父祖斷言沿用。"
-      }
+      "chapter_ref": "data/corpus/nanqishu/032-zhangdai-family.json"
     },
     {
       "chapter_id": "c-nanqishu-042-wangyan",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-042",
       "source_id": "s-nanqishu-042-wangyan-ws1507997",
-      "source": {
-        "title": "南齊書卷42·王晏",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "revision_id": 1507997,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "第11至25行八段，德元27行、詡29行另見已發附傳。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xietiao/nanqishu042-ws1507997.wikitext",
-        "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王晏",
-        "related_excerpt": {
-          "chapter_id": "c-nanqishu-042-wangyan-father-and-grandfather",
-          "source_line": 11,
-          "relation": "same_digital_witness_previously_issued_excerpt"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/042-wangyan.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangyu-jingwen",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangyu-jingwen-ws2478204",
-      "source": {
-        "title": "南史卷23·王彧（字景文）及伯父智",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第101至119行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                102,
-                102
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                104,
-                104
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                106,
-                106
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                108,
-                108
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                110,
-                110
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                112,
-                112
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                114,
-                114
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                116,
-                116
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                118,
-                118
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "數位王彧原題，傳首至長子絢；絢本傳自121行起。"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangyu-jingwen.json"
     },
     {
       "chapter_id": "c-songshu-052-xiechun",
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
       "source_id": "s-songshu-052-xiechun-ws2190655",
-      "source": {
-        "title": "宋書卷52·謝純及孫沈",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2190655",
-        "revision_id": 2190655,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原修訂第46行全段，謝純及孫沈；數位分題在第45行。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi019-xie-branches/song052-ws2190655.wikitext",
-        "raw_file_sha256": "5afe94508cf8a62e351428f22721cad2eb99a309992e0eefa204456b54d327af",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留本行全部原字與標點。"
-        },
-        "section_locator": "弟 純"
-      }
+      "chapter_ref": "data/corpus/songshu/052-xiechun.json"
     },
     {
       "chapter_id": "c-songshu-059-zhangchang",
       "work_id": "w-songshu",
       "book_id": "b-songshu-059",
       "source_id": "s-songshu-059-zhangchang",
-      "source": {
-        "title": "宋書／卷五十九／張暢",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_059.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_059.txt",
-        "revision_id": "e80c057667e3c8684f11d5088251e10244d5a264",
-        "raw_file_sha256": "bfcc7c097a1bf4ccaf653367f8de331d2bd1f961edcae23ef202419a82f0a32c",
-        "raw_path": "sources/songshu/KR2a0016_059-e80c057-zhangchang-reference.txt",
-        "accessed_on": "2026-10-20",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "完整張暢及附家族單元，原檔36–258行，至何偃前；非全卷。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "只去空白、¶、頁標；保留每字原行列及父名褘／禕等異體，不把046後補異文換入。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/059-zhangchang.json"
     }
   ],
   "relations": [],
@@ -427,12 +250,12 @@
       "person_id": "ocd_3cp_0g9",
       "referent_role": "third_person",
       "paragraph_id": "c-nanqishu-042-wangyan:p002",
-      "quote": "晏，宋大明末起家臨賀王國常侍，員外郎，巴陵王征北板參軍，安成王撫軍板刑獄，隨府轉車騎。",
       "note": "按時序、詔書發言者或對照本傳。",
       "chapter_id": "c-nanqishu-042-wangyan",
       "book_id": "b-nanqishu-042",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-042-wangyan-ws1507997"
+      "source_id": "s-nanqishu-042-wangyan-ws1507997",
+      "quote_passage_ref": "data/corpus/nanqishu/042-wangyan.json"
     },
     {
       "id": "c-nanshi-023-wangyu-jingwen:p006:r0152",
@@ -442,12 +265,12 @@
       "person_id": "ocd_3cp_0g9",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-023-wangyu-jingwen:p006",
-      "quote": "景文屢辭內授，上手詔譬之曰：「尚書左僕射，卿已經此任，東宮詹事用人雖美，職次政可比中書令耳。庶姓作揚州，徐幹木、王休元、殷鐵並處之不辭，卿清令才望，何愧休元，毗贊中興，豈謝幹木，綢繆相與，何後殷鐵邪？司徒以宰相不應帶神州，遠遵先旨，京口鄉基義重，密邇畿內，又不得不用驃騎。陝西任要，由來用宗室，驃騎既去，巴陵理應居之，中流雖曰閑地，控帶三江，通接荊、郢，經塗之要，由來有重鎮。如此，則揚州自成闕刺史。卿若有辭，便不知誰應處之。此選大備與公卿疇懷，非聊爾也。」固辭詹事、領選，徙為中書令，常侍、僕射、揚州如故。又進中書監，領太子太傅，常侍、揚州如故。景文固辭太傅，上遣新除尚書右僕射褚彥回宣旨，不得已乃受拜。",
       "note": "按說話人、受話人及詔內上下文。",
       "chapter_id": "c-nanshi-023-wangyu-jingwen",
       "book_id": "b-nanshi-023",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-023-wangyu-jingwen-ws2478204"
+      "source_id": "s-nanshi-023-wangyu-jingwen-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangyu-jingwen.json"
     },
     {
       "id": "c-songshu-052-xiechun:p001:r0160",
@@ -457,12 +280,12 @@
       "person_id": "ocd_3cp_0g9",
       "referent_role": "third_person",
       "paragraph_id": "c-songshu-052-xiechun:p001",
-      "quote": "景仁弟純字景懋，初為劉毅豫州別駕。毅鎮江陵，以為衞軍長史、南平相。王鎮惡率軍襲毅，已至城下，時毅疾病，佐吏皆入參承。純參承畢，已出，聞兵至，馳還入府。左右引車欲還外解，純叱之曰：「我人吏也，逃欲何之！」乃入。及毅兵敗眾散，時已暗夜，司馬毛脩之謂純曰：「君但隨僕。」純不從，扶兩人出，火光中為人所殺。純孫沈，太宗泰始初，為巴陵王休若衞軍錄事參軍、山陰令，坐事誅。",
       "note": "本句即以名休若承其爵。",
       "chapter_id": "c-songshu-052-xiechun",
       "book_id": "b-songshu-052",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-052-xiechun-ws2190655"
+      "source_id": "s-songshu-052-xiechun-ws2190655",
+      "quote_passage_ref": "data/corpus/songshu/052-xiechun.json"
     }
   ],
   "person_ids": [

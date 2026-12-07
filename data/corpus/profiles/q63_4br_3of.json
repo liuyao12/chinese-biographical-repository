@@ -47,8 +47,8 @@
           "chapter_id": "c-nanqishu-042-jiangshi-complete",
           "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
           "paragraph_id": "c-nanqishu-042-jiangshi-complete:p001",
-          "quote": "　　江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
-          "person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024"
+          "person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/042-jiangshi-complete.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
       "paragraph_ids": [
         "c-nanqishu-042-jiangshi-complete:p001"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-nanqishu-042",
       "chapter_id": "c-nanqishu-042-jiangshi-complete",
       "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/042-jiangshi-complete.json",
+      "quote_span": [
+        0,
+        33
+      ]
     },
     {
       "number": 42,
@@ -105,7 +109,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
       "paragraph_ids": [
         "c-nanqishu-042-xietiao-jiang:p001"
       ],
@@ -129,7 +132,12 @@
       "book_id": "b-nanqishu-042",
       "chapter_id": "c-nanqishu-042-xietiao-jiang",
       "source_id": "s-nanqishu-042-xietiao-jiang-ws1507997",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/042-xietiao-jiang.json",
+      "quote_span": [
+        0,
+        31
+      ]
     },
     {
       "number": 47,
@@ -140,7 +148,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德驎，司徒右長史。祏姑爲齊高帝兄始安貞王道生妃，追諡景皇后，生齊明帝。祏少爲明帝所親，恩如兄弟。",
       "paragraph_ids": [
         "c-nanshi-047-jiangshi-maternal-kin:p001",
         "c-nanshi-047-jiangshi-maternal-kin:p002"
@@ -174,7 +181,12 @@
       "book_id": "b-nanshi-047",
       "chapter_id": "c-nanshi-047-jiangshi-maternal-kin",
       "source_id": "s-nanshi-047-jiangshi-maternal-kin-ws2598501",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/047-jiangshi-maternal-kin.json",
+      "quote_span": [
+        0,
+        70
+      ]
     }
   ],
   "table_occurrences": [],
@@ -184,77 +196,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-042",
       "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
-      "source": {
-        "title": "南齊書卷四十二·江祏、江祀、江禧、江廞與劉暄",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1507997",
-        "revision_id": 1507997,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南齊書卷四十二·江祏、江祀、江禧、江廞與劉暄",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi019-xietiao/nanqishu042-ws1507997.wikitext",
-        "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
-        "collation_witnesses": [
-          "source-evidence/nanqi042-roll/jiang-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/nanqishu/042-jiangshi-complete.json"
     },
     {
       "chapter_id": "c-nanqishu-042-xietiao-jiang",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-042",
       "source_id": "s-nanqishu-042-xietiao-jiang-ws1507997",
-      "source": {
-        "title": "南齊書/卷42·江祏父及祀、劉暄親屬原句",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷42&oldid=1507997",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南齊書/卷42&oldid=1507997",
-        "revision_id": 1507997,
-        "accessed_on": "2026-11-20",
-        "raw_path": "source-evidence/nanshi019-xietiao/nanqishu042-ws1507997.wikitext",
-        "raw_file_sha256": "0dcd8247799793e88edf3bee9a4b72eb5e0b0097a2bd2b84c8888c828c95feac",
-        "extent": "取文範圍見逐段行號及引句。",
-        "edition": "維基文庫固定數位見證。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄。",
-        "section_locator": "江祏父及祀、劉暄親屬原句"
-      }
+      "chapter_ref": "data/corpus/nanqishu/042-xietiao-jiang.json"
     },
     {
       "chapter_id": "c-nanshi-047-jiangshi-maternal-kin",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-047",
       "source_id": "s-nanshi-047-jiangshi-maternal-kin-ws2598501",
-      "source": {
-        "title": "南史卷47·江祏之姑及明帝母家",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2598501",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2598501",
-        "revision_id": 2598501,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "原王府身分、紀年或改名原句",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wangliang/ws2598501.wikitext",
-        "raw_file_sha256": "5abbc6157f38f386d0db11aeb33ddf6303cbef54248377ee0e111d2a5181ef73",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/047-jiangshi-maternal-kin.json"
     }
   ],
   "relations": [
@@ -274,9 +230,9 @@
           "chapter_id": "c-nanqishu-042-jiangshi-complete",
           "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
           "paragraph_id": "c-nanqishu-042-jiangshi-complete:p001",
-          "quote": "　　江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
           "subject_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0002",
-          "object_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024"
+          "object_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/042-jiangshi-complete.json"
         }
       ],
       "status": "source_attested",
@@ -302,9 +258,9 @@
           "chapter_id": "c-nanqishu-042-xietiao-jiang",
           "source_id": "s-nanqishu-042-xietiao-jiang-ws1507997",
           "paragraph_id": "c-nanqishu-042-xietiao-jiang:p001",
-          "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
           "subject_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0022"
+          "object_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanqishu/042-xietiao-jiang.json"
         }
       ],
       "interpretation_note": "兩端具名，據本句父子用語記。",
@@ -329,9 +285,9 @@
           "source_id": "s-nanshi-047-jiangshi-maternal-kin-ws2598501",
           "chapter_id": "c-nanshi-047-jiangshi-maternal-kin",
           "paragraph_id": "c-nanshi-047-jiangshi-maternal-kin:p001",
-          "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德驎，司徒右長史。祏姑爲齊高帝兄始安貞王道生妃，追諡景皇后，生齊明帝。祏少爲明帝所親，恩如兄弟。",
           "subject_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0000",
-          "object_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0022"
+          "object_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanshi/047-jiangshi-maternal-kin.json"
         }
       ],
       "status": "source_attested",
@@ -367,9 +323,9 @@
           "chapter_id": "c-nanqishu-042-jiangshi-complete",
           "source_id": "s-nanqishu-042-jiangshi-complete-ws1507997",
           "paragraph_id": "c-nanqishu-042-jiangshi-complete:p001",
-          "quote": "　　江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
           "subject_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0002",
-          "object_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024"
+          "object_person_mention_id": "c-nanqishu-042-jiangshi-complete:p001:m0024",
+          "quote_passage_ref": "data/corpus/nanqishu/042-jiangshi-complete.json"
         }
       ],
       "status": "source_attested",
@@ -395,9 +351,9 @@
           "chapter_id": "c-nanqishu-042-xietiao-jiang",
           "source_id": "s-nanqishu-042-xietiao-jiang-ws1507997",
           "paragraph_id": "c-nanqishu-042-xietiao-jiang:p001",
-          "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德隣，司徒右長史。",
           "subject_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0022"
+          "object_person_mention_id": "c-nanqishu-042-xietiao-jiang:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanqishu/042-xietiao-jiang.json"
         }
       ],
       "interpretation_note": "兩端具名，據本句父子用語記。",
@@ -422,9 +378,9 @@
           "source_id": "s-nanshi-047-jiangshi-maternal-kin-ws2598501",
           "chapter_id": "c-nanshi-047-jiangshi-maternal-kin",
           "paragraph_id": "c-nanshi-047-jiangshi-maternal-kin:p001",
-          "quote": "江祏字弘業，濟陽考城人也。祖遵，寧朔參軍。父德驎，司徒右長史。祏姑爲齊高帝兄始安貞王道生妃，追諡景皇后，生齊明帝。祏少爲明帝所親，恩如兄弟。",
           "subject_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0000",
-          "object_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0022"
+          "object_person_mention_id": "c-nanshi-047-jiangshi-maternal-kin:p001:m0022",
+          "quote_passage_ref": "data/corpus/nanshi/047-jiangshi-maternal-kin.json"
         }
       ],
       "status": "source_attested",

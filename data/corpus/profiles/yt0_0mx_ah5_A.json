@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "其子厚與州吁游，禁之，不可。",
       "paragraph_ids": [
         "c-zuozhuan-zhushu-002-jin076-roll-close:child",
         "c-zuozhuan-zhushu-002-jin076-roll-close:name"
@@ -55,7 +54,12 @@
       "book_id": "b-zuozhuan-zhushu-002",
       "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
       "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
-      "work_title": "春秋左傳注疏"
+      "work_title": "春秋左傳注疏",
+      "chapter_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json",
+      "quote_span": [
+        0,
+        14
+      ]
     },
     {
       "number": 76,
@@ -66,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "有禮於其君者，如孝子之養父母；無禮於其君者，如鷹鸇之逐鳥雀。是以石碏戮厚，叔向誅鮒，前史以為美譚。王敦之惡，不足矜其類。然而硃家容布，為大俠之首；酈寄載呂，興賣友之譏。亦所以激揚風俗，弘長名教。王彬艤船而厚其所薄，王舒沈江而薄其所厚，較之優劣，斷乎可知。思行、彪之厲風規於",
       "paragraph_ids": [
         "c-jinshu-076-jin076-roll-close:lun"
       ],
@@ -90,7 +93,12 @@
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-jin076-roll-close",
       "source_id": "s-jinshu-076-jin076-roll-close",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/076-jin076-roll-close.json",
+      "quote_span": [
+        10,
+        146
+      ]
     }
   ],
   "table_occurrences": [],
@@ -100,51 +108,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "source_id": "s-jinshu-076-jin076-roll-close",
-      "source": {
-        "title": "晉書卷七十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180533",
-        "revision_id": 2180533,
-        "accessed_on": "2026-11-21",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin079-lang-zhong-xuan-dai/external/jin076-ws2180533.wikitext",
-        "raw_file_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "wikitext_sha256": "872701db949f6f58ea6f183425617dfa82353177d2cc026037bfad953a60cd71",
-        "collation_witnesses": [
-          "source-evidence/jin076-roll-close/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/076-jin076-roll-close.json"
     },
     {
       "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
       "work_id": "w-zuozhuan-zhushu",
       "book_id": "b-zuozhuan-zhushu-002",
       "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
-      "source": {
-        "title": "春秋左傳注疏卷二",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2689999",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2689999",
-        "revision_id": 2689999,
-        "accessed_on": "2026-11-21",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin076-roll-close/external/zy2-ws2689999.wikitext",
-        "raw_file_sha256": "b1f17e7b05965f744a442e62632698c2dcff7ab5a660aced17e38de7ef86df66",
-        "wikitext_sha256": "b1f17e7b05965f744a442e62632698c2dcff7ab5a660aced17e38de7ef86df66"
-      }
+      "chapter_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json"
     }
   ],
   "relations": [
@@ -166,9 +137,9 @@
           "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
           "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
           "paragraph_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name",
-          "quote": "石碏使其宰獳羊肩涖殺石厚于陳。",
           "subject_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0010",
-          "object_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0000"
+          "object_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0000",
+          "quote_passage_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json"
         },
         {
           "work_id": "w-zuozhuan-zhushu",
@@ -176,8 +147,8 @@
           "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
           "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
           "paragraph_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child",
-          "quote": "其子厚與州吁游，禁之，不可。",
-          "person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child:m0002"
+          "person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child:m0002",
+          "quote_passage_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json"
         }
       ],
       "interpretation_note": "隱三石碏諫後稱其子厚，隱四具名石碏、石厚。兩句合證父子，不據史論「戮厚」獨推。",
@@ -215,9 +186,9 @@
           "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
           "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
           "paragraph_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name",
-          "quote": "石碏使其宰獳羊肩涖殺石厚于陳。",
           "subject_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0010",
-          "object_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0000"
+          "object_person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:name:m0000",
+          "quote_passage_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json"
         },
         {
           "work_id": "w-zuozhuan-zhushu",
@@ -225,8 +196,8 @@
           "chapter_id": "c-zuozhuan-zhushu-002-jin076-roll-close",
           "source_id": "s-zuozhuan-zhushu-002-jin076-roll-close",
           "paragraph_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child",
-          "quote": "其子厚與州吁游，禁之，不可。",
-          "person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child:m0002"
+          "person_mention_id": "c-zuozhuan-zhushu-002-jin076-roll-close:child:m0002",
+          "quote_passage_ref": "data/corpus/zuozhuan-zhushu/002-jin076-roll-close.json"
         }
       ],
       "interpretation_note": "隱三石碏諫後稱其子厚，隱四具名石碏、石厚。兩句合證父子，不據史論「戮厚」獨推。",

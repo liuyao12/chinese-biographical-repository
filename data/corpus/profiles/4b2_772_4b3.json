@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "明元昭哀皇后姚氏，姚興女也，興封西平長公主。太宗以后禮納之，後為夫人。",
       "paragraph_ids": [
         "c-weishu-weishou-013-mingyuanyao-marriage:p001"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-weishu-weishou-013",
       "chapter_id": "c-weishu-weishou-013-mingyuanyao-marriage",
       "source_id": "s-weishu-weishou-013-mingyuanyao-marriage-ws2100436",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/013-mingyuanyao-marriage.json",
+      "quote_span": [
+        0,
+        35
+      ]
     },
     {
       "number": 35,
@@ -57,7 +61,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "官無從得入太宗怪之命浩推其咎徴浩以為當有隣國貢嬪嬙者善應也明年姚興果獻女",
       "paragraph_ids": [
         "c-weishu-weishou-035-cuihao:p001",
         "c-weishu-weishou-035-cuihao:p004"
@@ -91,7 +94,12 @@
       "book_id": "b-weishu-weishou-035",
       "chapter_id": "c-weishu-weishou-035-cuihao",
       "source_id": "s-weishu-weishou-035-cuihao",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/035-cuihao.json",
+      "quote_span": [
+        239,
+        275
+      ]
     }
   ],
   "table_occurrences": [],
@@ -101,52 +109,14 @@
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-013",
       "source_id": "s-weishu-weishou-013-mingyuanyao-marriage-ws2100436",
-      "source": {
-        "title": "明元昭哀皇后姚氏婚姻",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2100436",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2100436",
-        "revision_id": 2100436,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "明元昭哀皇后姚氏婚姻",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song048-complete/external/wei013-ws2100436.wikitext",
-        "raw_file_sha256": "98bf4862a8b06a10e4ec129477debf59c6987276eea453fe7fa096fb65f7e740"
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/013-mingyuanyao-marriage.json"
     },
     {
       "chapter_id": "c-weishu-weishou-035-cuihao",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-035",
       "source_id": "s-weishu-weishou-035-cuihao",
-      "source": {
-        "title": "魏書／卷三十五／崔浩",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0020/17b6525eb5aaa878b9640f5a61e90da934ce5fc4/KR2a0020_035.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0020/17b6525eb5aaa878b9640f5a61e90da934ce5fc4/KR2a0020_035.txt",
-        "revision_id": "17b6525eb5aaa878b9640f5a61e90da934ce5fc4",
-        "source_commit": "17b6525eb5aaa878b9640f5a61e90da934ce5fc4",
-        "raw_file_sha256": "190464d83516b3ce4ba11cfcde8cf2a25714bf0acfa86ec67bbf54c46fbc1422",
-        "raw_path": "sources/weishu-weishou/KR2a0020_035-17b6525.txt",
-        "accessed_on": "2026-10-20",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "完整崔浩本傳、史臣論及附清考證；不含空白、卷題、頁標",
-        "text_scope": "complete_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "只去物理空白、¶、頁標；原字及一對一座標保留。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/035-cuihao.json"
     }
   ],
   "relations": [
@@ -166,9 +136,9 @@
           "chapter_id": "c-weishu-weishou-013-mingyuanyao-marriage",
           "source_id": "s-weishu-weishou-013-mingyuanyao-marriage-ws2100436",
           "paragraph_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001",
-          "quote": "明元昭哀皇后姚氏，姚興女也，興封西平長公主。太宗以后禮納之，後為夫人。",
           "subject_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0006",
-          "object_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0009"
+          "object_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0009",
+          "quote_passage_ref": "data/corpus/weishu-weishou/013-mingyuanyao-marriage.json"
         }
       ],
       "status": "source_attested",
@@ -223,9 +193,9 @@
           "chapter_id": "c-weishu-weishou-013-mingyuanyao-marriage",
           "source_id": "s-weishu-weishou-013-mingyuanyao-marriage-ws2100436",
           "paragraph_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001",
-          "quote": "明元昭哀皇后姚氏，姚興女也，興封西平長公主。太宗以后禮納之，後為夫人。",
           "subject_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0006",
-          "object_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0009"
+          "object_person_mention_id": "c-weishu-weishou-013-mingyuanyao-marriage:p001:m0009",
+          "quote_passage_ref": "data/corpus/weishu-weishou/013-mingyuanyao-marriage.json"
         }
       ],
       "status": "source_attested",

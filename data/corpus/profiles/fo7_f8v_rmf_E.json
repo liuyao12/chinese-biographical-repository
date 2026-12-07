@@ -46,8 +46,8 @@
           "source_id": "s-nanshi-023-wangying-shi-ws2478204",
           "chapter_id": "c-nanshi-023-wangying-shi",
           "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-          "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
-          "person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158"
+          "person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
       "paragraph_ids": [
         "c-nanshi-023-wangying-shi:p006"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangying-shi",
       "source_id": "s-nanshi-023-wangying-shi-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangying-shi.json",
+      "quote_span": [
+        123,
+        187
+      ]
     }
   ],
   "table_occurrences": [],
@@ -103,75 +107,7 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangying-shi-ws2478204",
-      "source": {
-        "title": "南史卷23·王瑩及少子實",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第24至34行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                25,
-                25
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                27,
-                27
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                29,
-                29
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                31,
-                31
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                33,
-                33
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王誕題內懋子瑩，以及瑩少子實附敘"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangying-shi.json"
     }
   ],
   "relations": [
@@ -192,9 +128,9 @@
           "source_id": "s-nanshi-023-wangying-shi-ws2478204",
           "chapter_id": "c-nanshi-023-wangying-shi",
           "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-          "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
           "subject_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158",
-          "object_person_reference_id": "c-nanshi-023-wangying-shi:p006:r0012"
+          "object_person_reference_id": "c-nanshi-023-wangying-shi:p006:r0012",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
         }
       ],
       "status": "source_attested",
@@ -219,9 +155,9 @@
           "source_id": "s-nanshi-023-wangying-shi-ws2478204",
           "chapter_id": "c-nanshi-023-wangying-shi",
           "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-          "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
           "subject_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0002",
-          "object_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158"
+          "object_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
         }
       ],
       "status": "source_attested",
@@ -245,13 +181,13 @@
       "additional_names": [],
       "chapter_id": "c-nanshi-023-wangying-shi",
       "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-      "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "蕭",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
-      "source_id": "s-nanshi-023-wangying-shi-ws2478204"
+      "source_id": "s-nanshi-023-wangying-shi-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
     }
   ],
   "person_references": [
@@ -263,12 +199,12 @@
       "person_id": "fo7_f8v_rmf_E",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-      "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
       "note": "依本段及早書名號。",
       "chapter_id": "c-nanshi-023-wangying-shi",
       "book_id": "b-nanshi-023",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-023-wangying-shi-ws2478204"
+      "source_id": "s-nanshi-023-wangying-shi-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
     },
     {
       "id": "c-nanshi-023-wangying-shi:p006:r0151",
@@ -278,12 +214,12 @@
       "person_id": "fo7_f8v_rmf_E",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-      "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
       "note": "依本段及早書名號。",
       "chapter_id": "c-nanshi-023-wangying-shi",
       "book_id": "b-nanshi-023",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-023-wangying-shi-ws2478204"
+      "source_id": "s-nanshi-023-wangying-shi-ws2478204",
+      "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
     }
   ],
   "person_ids": [
@@ -307,9 +243,9 @@
           "source_id": "s-nanshi-023-wangying-shi-ws2478204",
           "chapter_id": "c-nanshi-023-wangying-shi",
           "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-          "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
           "subject_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158",
-          "object_person_reference_id": "c-nanshi-023-wangying-shi:p006:r0012"
+          "object_person_reference_id": "c-nanshi-023-wangying-shi:p006:r0012",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
         }
       ],
       "status": "source_attested",
@@ -334,9 +270,9 @@
           "source_id": "s-nanshi-023-wangying-shi-ws2478204",
           "chapter_id": "c-nanshi-023-wangying-shi",
           "paragraph_id": "c-nanshi-023-wangying-shi:p006",
-          "quote": "少子實嗣。起家秘書郎，尚梁武帝女安吉公主，襲爵建城縣公，為新安太守。實從兄來郡，就求告。實與銅錢五十萬，不聽於郡及道散用。從兄密于郡市貨，還都求利。及去郡數十里，實乃知，命追之。呼從兄上岸盤頭，令卒與杖，搏頰乞原，劣得免。後為南康嗣王湘州長史、長沙郡。王三日出禊，實衣冠傾崎，王性方嚴，見之意殊惡。實稱主名謂王曰：「蕭玉志念實，殿下何見憎？」王驚赧即起。後密啟之，因此廢錮。",
           "subject_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0002",
-          "object_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158"
+          "object_person_mention_id": "c-nanshi-023-wangying-shi:p006:m0158",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangying-shi.json"
         }
       ],
       "status": "source_attested",

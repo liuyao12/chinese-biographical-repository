@@ -47,8 +47,8 @@
           "source_id": "s-nanqishu-040-zilin-ws2272748",
           "chapter_id": "c-nanqishu-040-zilin",
           "paragraph_id": "c-nanqishu-040-zilin:p001",
-          "quote": "南康王子琳字雲璋，世祖第十九子也。母荀氏，盛寵。子琳鍾愛。永明七年，封宣城王。明年，上改南康公褚蓁以封子琳。永泰元年，見殺。年十四。",
-          "person_mention_id": "c-nanqishu-040-zilin:p001:m0047"
+          "person_mention_id": "c-nanqishu-040-zilin:p001:m0047",
+          "quote_passage_ref": "data/corpus/nanqishu/040-zilin.json"
         }
       ],
       "status": "source_attested",
@@ -95,8 +95,8 @@
           "source_id": "s-nanshi-044-lastprinces-nan-ws2027785",
           "chapter_id": "c-nanshi-044-lastprinces-nan",
           "paragraph_id": "c-nanshi-044-lastprinces-nan:p005",
-          "quote": "改封南康公褚蓁為巴東公，以南康為王國封子琳。",
-          "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005"
+          "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/044-lastprinces-nan.json"
         }
       ],
       "status": "source_attested",
@@ -136,8 +136,8 @@
               "source_id": "s-nanshi-044-lastprinces-nan-ws2027785",
               "chapter_id": "c-nanshi-044-lastprinces-nan",
               "paragraph_id": "c-nanshi-044-lastprinces-nan:p005",
-              "quote": "改封南康公褚蓁為巴東公，以南康為王國封子琳。",
-              "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005"
+              "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005",
+              "quote_passage_ref": "data/corpus/nanshi/044-lastprinces-nan.json"
             }
           ]
         },
@@ -154,8 +154,8 @@
           "source_id": "s-nanshi-044-lastprinces-nan-ws2027785",
           "chapter_id": "c-nanshi-044-lastprinces-nan",
           "paragraph_id": "c-nanshi-044-lastprinces-nan:p005",
-          "quote": "改封南康公褚蓁為巴東公，以南康為王國封子琳。",
-          "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005"
+          "person_mention_id": "c-nanshi-044-lastprinces-nan:p005:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/044-lastprinces-nan.json"
         }
       ],
       "status": "source_attested",
@@ -177,7 +177,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "十九子也。母荀氏，盛寵。子琳鍾愛。永明七年，封宣城王。明年，上改南康公褚蓁以封子琳。永泰元年，見殺。年十四。",
       "paragraph_ids": [
         "c-nanqishu-040-zilin:p001"
       ],
@@ -201,7 +200,12 @@
       "book_id": "b-nanqishu-040",
       "chapter_id": "c-nanqishu-040-zilin",
       "source_id": "s-nanqishu-040-zilin-ws2272748",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/040-zilin.json",
+      "quote_span": [
+        12,
+        66
+      ]
     },
     {
       "number": 41,
@@ -212,7 +216,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "褚翔字世舉，河南陽翟人。曾祖淵，齊太宰文簡公，佐命齊室。祖蓁，太常穆子。父向，字景政。",
       "paragraph_ids": [
         "c-liangshu-041-wangcheng-chuxiang-context:p001"
       ],
@@ -236,7 +239,12 @@
       "book_id": "b-liangshu-041",
       "chapter_id": "c-liangshu-041-wangcheng-chuxiang-context",
       "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json",
+      "quote_span": [
+        0,
+        43
+      ]
     },
     {
       "number": 44,
@@ -247,7 +255,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "改封南康公褚蓁為巴東公，以南康為王國封子琳。",
       "paragraph_ids": [
         "c-nanshi-044-lastprinces-nan:p005"
       ],
@@ -271,7 +278,12 @@
       "book_id": "b-nanshi-044",
       "chapter_id": "c-nanshi-044-lastprinces-nan",
       "source_id": "s-nanshi-044-lastprinces-nan-ws2027785",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/044-lastprinces-nan.json",
+      "quote_span": [
+        0,
+        22
+      ]
     }
   ],
   "table_occurrences": [],
@@ -281,86 +293,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-041",
       "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
-      "source": {
-        "title": "褚翔傳首三代親屬",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1512987",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1512987",
-        "revision_id": 1512987,
-        "accessed_on": "2026-11-19",
-        "edition": "固定修訂1512987",
-        "extent": "傳首或正文辨親原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "第40行",
-        "wikitext_sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
-        "raw_path": "source-evidence/nanshi022-wangci/external/liang41-ws1512987.wikitext",
-        "raw_file_sha256": "c19683a05200034bc5e35a92e79d390e2653d9c6f94cc021e06719a6062a0e4f",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json"
     },
     {
       "chapter_id": "c-nanqishu-040-zilin",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-040",
       "source_id": "s-nanqishu-040-zilin-ws2272748",
-      "source": {
-        "title": "南齊書卷40·南康王子琳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2272748",
-        "revision_id": 2272748,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定傳題全段及段內相關人物。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanqishu/nanqishu040-ws2272748.wikitext",
-        "raw_file_sha256": "5ee4445da47c28466a6c227f23c2aac3a6941a84d4e2131a050011f70e30e7ff",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": []
-        },
-        "section_locator": "南康王子琳"
-      }
+      "chapter_ref": "data/corpus/nanqishu/040-zilin.json"
     },
     {
       "chapter_id": "c-nanshi-044-lastprinces-nan",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-044",
       "source_id": "s-nanshi-044-lastprinces-nan-ws2027785",
-      "source": {
-        "title": "南史卷44·七王名形、荀氏謝氏及文惠太子二子",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2027785",
-        "revision_id": 2027785,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "各原卷所載家世、紀日及本傳異文。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/qinan-pei/nanshi044-ws2027785.wikitext",
-        "raw_file_sha256": "f660e2e62332f13dcf8c01176489591b3cd117182d7b985c3316b59dd170d9e4",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "七王名形、荀氏謝氏及文惠太子二子"
-      }
+      "chapter_ref": "data/corpus/nanshi/044-lastprinces-nan.json"
     }
   ],
   "relations": [
@@ -381,9 +328,9 @@
           "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
           "chapter_id": "c-liangshu-041-wangcheng-chuxiang-context",
           "paragraph_id": "c-liangshu-041-wangcheng-chuxiang-context:p001",
-          "quote": "褚翔字世舉，河南陽翟人。曾祖淵，齊太宰文簡公，佐命齊室。祖蓁，太常穆子。父向，字景政。",
           "subject_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029",
-          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0014"
+          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0014",
+          "quote_passage_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",
@@ -408,9 +355,9 @@
           "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
           "chapter_id": "c-liangshu-041-wangcheng-chuxiang-context",
           "paragraph_id": "c-liangshu-041-wangcheng-chuxiang-context:p001",
-          "quote": "褚翔字世舉，河南陽翟人。曾祖淵，齊太宰文簡公，佐命齊室。祖蓁，太常穆子。父向，字景政。",
           "subject_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0037",
-          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029"
+          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029",
+          "quote_passage_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",
@@ -447,9 +394,9 @@
           "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
           "chapter_id": "c-liangshu-041-wangcheng-chuxiang-context",
           "paragraph_id": "c-liangshu-041-wangcheng-chuxiang-context:p001",
-          "quote": "褚翔字世舉，河南陽翟人。曾祖淵，齊太宰文簡公，佐命齊室。祖蓁，太常穆子。父向，字景政。",
           "subject_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029",
-          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0014"
+          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0014",
+          "quote_passage_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",
@@ -474,9 +421,9 @@
           "source_id": "s-liangshu-041-wangcheng-chuxiang-context-ws1512987",
           "chapter_id": "c-liangshu-041-wangcheng-chuxiang-context",
           "paragraph_id": "c-liangshu-041-wangcheng-chuxiang-context:p001",
-          "quote": "褚翔字世舉，河南陽翟人。曾祖淵，齊太宰文簡公，佐命齊室。祖蓁，太常穆子。父向，字景政。",
           "subject_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0037",
-          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029"
+          "object_person_mention_id": "c-liangshu-041-wangcheng-chuxiang-context:p001:m0029",
+          "quote_passage_ref": "data/corpus/liangshu/041-wangcheng-chuxiang-context.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",

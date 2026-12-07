@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "生樂平戾王丕；安定殤王彌闕母氏；慕容夫人生樂安宣王範；尹夫人生永昌莊王健；建甯王崇、新興王俊二王並闕母氏。",
       "paragraph_ids": [
         "c-beishi-016-kangzu-mingyuan:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-beishi-016",
       "chapter_id": "c-beishi-016-kangzu-mingyuan",
       "source_id": "s-beishi-016-kangzu-mingyuan-ws1518816",
-      "work_title": "北史"
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/016-kangzu-mingyuan.json",
+      "quote_span": [
+        22,
+        75
+      ]
     },
     {
       "number": 17,
@@ -55,7 +59,6 @@
       "raw_count": 7,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "生樂平戾王丕。安定殤王彌闕母氏。慕容夫人生樂安宣王範。尹夫人生永昌莊王健。",
       "paragraph_ids": [
         "c-weishu-weishou-017-kangzu-yongchang:p001",
         "c-weishu-weishou-017-kangzu-yongchang:p002"
@@ -134,7 +137,12 @@
       "book_id": "b-weishu-weishou-017",
       "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
       "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json",
+      "quote_span": [
+        24,
+        61
+      ]
     }
   ],
   "table_occurrences": [],
@@ -144,59 +152,14 @@
       "work_id": "w-beishi",
       "book_id": "b-beishi-016",
       "source_id": "s-beishi-016-kangzu-mingyuan-ws1518816",
-      "source": {
-        "title": "明元皇帝七男中的永昌王健",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1518816",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1518816",
-        "revision_id": 1518816,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "明元皇帝七男中的永昌王健",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song050-complete/external/beishi016-ws1518816.wikitext",
-        "raw_file_sha256": "31f16446a22a4b19b5730ceb3561bbb047a47d71283ccb08b0e30b23ded70adf"
-      }
+      "chapter_ref": "data/corpus/beishi/016-kangzu-mingyuan.json"
     },
     {
       "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-017",
       "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
-      "source": {
-        "title": "永昌王健與嗣子仁",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1550394",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1550394",
-        "revision_id": 1550394,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "永昌王健與嗣子仁",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song050-complete/external/weishu017-ws1550394.wikitext",
-        "raw_file_sha256": "8142ad75c09f413e0f0d2e3218caaadd08f3830bf21b3028bdf4bdac8418c23a",
-        "normalization": {
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                21,
-                21
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 1550394
-            }
-          ]
-        }
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json"
     }
   ],
   "relations": [
@@ -221,9 +184,9 @@
           "chapter_id": "c-beishi-016-kangzu-mingyuan",
           "source_id": "s-beishi-016-kangzu-mingyuan-ws1518816",
           "paragraph_id": "c-beishi-016-kangzu-mingyuan:p001",
-          "quote": "明元皇帝七男：杜密皇后生太武皇帝；大慕容夫人生樂平戾王丕；安定殤王彌闕母氏；慕容夫人生樂安宣王範；尹夫人生永昌莊王健；建甯王崇、新興王俊二王並闕母氏。",
           "subject_person_mention_id": "c-beishi-016-kangzu-mingyuan:p001:m0057",
-          "object_person_reference_id": "c-beishi-016-kangzu-mingyuan:p001:r0000"
+          "object_person_reference_id": "c-beishi-016-kangzu-mingyuan:p001:r0000",
+          "quote_passage_ref": "data/corpus/beishi/016-kangzu-mingyuan.json"
         }
       ],
       "reviewer": "Codex（AI代理）",
@@ -248,8 +211,8 @@
           "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
           "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
           "paragraph_id": "c-weishu-weishou-017-kangzu-yongchang:p002",
-          "quote": "永昌王健，泰常七年封。健姿貌魁壯，善弓馬，達兵法，所在征戰，常有大功。才藝比陳留桓王，而智略過之。從世祖破赫連昌，遂西略至木根山。討和龍，健別攻拔建德。後平叛胡白龍餘黨于西河。世祖襲蠕蠕，越涿邪山。車駕還，詔健殿後，蠕蠕萬騎追之，健與數十騎擊之，矢不虛發，所中皆應弦而斃，遂退。威震漠北。尋從平涼州，健功居多。又討破禿髮保周，自殺，傳首京師；復降沮渠無諱。無疾薨，諡曰莊王。",
-          "object_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p002:m0003"
+          "object_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p002:m0003",
+          "quote_passage_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -257,8 +220,8 @@
           "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
           "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
           "paragraph_id": "c-weishu-weishou-017-kangzu-yongchang:p003",
-          "quote": "子仁，襲。仁亦驍勇，有父風，世祖奇之。",
-          "subject_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p003:m0001"
+          "subject_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p003:m0001",
+          "quote_passage_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json"
         }
       ],
       "context": {
@@ -330,9 +293,9 @@
           "chapter_id": "c-beishi-016-kangzu-mingyuan",
           "source_id": "s-beishi-016-kangzu-mingyuan-ws1518816",
           "paragraph_id": "c-beishi-016-kangzu-mingyuan:p001",
-          "quote": "明元皇帝七男：杜密皇后生太武皇帝；大慕容夫人生樂平戾王丕；安定殤王彌闕母氏；慕容夫人生樂安宣王範；尹夫人生永昌莊王健；建甯王崇、新興王俊二王並闕母氏。",
           "subject_person_mention_id": "c-beishi-016-kangzu-mingyuan:p001:m0057",
-          "object_person_reference_id": "c-beishi-016-kangzu-mingyuan:p001:r0000"
+          "object_person_reference_id": "c-beishi-016-kangzu-mingyuan:p001:r0000",
+          "quote_passage_ref": "data/corpus/beishi/016-kangzu-mingyuan.json"
         }
       ],
       "reviewer": "Codex（AI代理）",
@@ -357,8 +320,8 @@
           "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
           "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
           "paragraph_id": "c-weishu-weishou-017-kangzu-yongchang:p002",
-          "quote": "永昌王健，泰常七年封。健姿貌魁壯，善弓馬，達兵法，所在征戰，常有大功。才藝比陳留桓王，而智略過之。從世祖破赫連昌，遂西略至木根山。討和龍，健別攻拔建德。後平叛胡白龍餘黨于西河。世祖襲蠕蠕，越涿邪山。車駕還，詔健殿後，蠕蠕萬騎追之，健與數十騎擊之，矢不虛發，所中皆應弦而斃，遂退。威震漠北。尋從平涼州，健功居多。又討破禿髮保周，自殺，傳首京師；復降沮渠無諱。無疾薨，諡曰莊王。",
-          "object_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p002:m0003"
+          "object_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p002:m0003",
+          "quote_passage_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -366,8 +329,8 @@
           "chapter_id": "c-weishu-weishou-017-kangzu-yongchang",
           "source_id": "s-weishu-weishou-017-kangzu-yongchang-ws1550394",
           "paragraph_id": "c-weishu-weishou-017-kangzu-yongchang:p003",
-          "quote": "子仁，襲。仁亦驍勇，有父風，世祖奇之。",
-          "subject_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p003:m0001"
+          "subject_person_mention_id": "c-weishu-weishou-017-kangzu-yongchang:p003:m0001",
+          "quote_passage_ref": "data/corpus/weishu-weishou/017-kangzu-yongchang.json"
         }
       ],
       "context": {

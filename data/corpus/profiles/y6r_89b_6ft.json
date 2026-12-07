@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王接，字祖遊，河東猗氏人，",
       "paragraph_ids": [
         "c-jinshu-051-wangjie-qianqi:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-jinshu-051",
       "chapter_id": "c-jinshu-051-wangjie-qianqi",
       "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/051-wangjie-qianqi.json",
+      "quote_span": [
+        0,
+        13
+      ]
     }
   ],
   "table_occurrences": [],
@@ -64,23 +68,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-051",
       "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591",
-      "source": {
-        "title": "王接與子愆期（對讀節文）",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=7904591",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=7904591",
-        "revision_id": 7904591,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王接傳首籍貫句及末段，核所自及父子。",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song092-wangxinzhi/external/ws7904591.wikitext",
-        "raw_file_sha256": "653a7d6f80a35aa08842f52a230663b6ba5ede52b8df668f06133bac6360b420"
-      }
+      "chapter_ref": "data/corpus/jinshu/051-wangjie-qianqi.json"
     }
   ],
   "relations": [
@@ -105,9 +93,9 @@
           "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591",
           "chapter_id": "c-jinshu-051-wangjie-qianqi",
           "paragraph_id": "c-jinshu-051-wangjie-qianqi:p002",
-          "quote": "長子愆期，流寓江南，緣父本意，更注《公羊》，又集《列女後傳》云。",
           "subject_person_mention_id": "c-jinshu-051-wangjie-qianqi:p002:m0002",
-          "object_person_reference_id": "c-jinshu-051-wangjie-qianqi:p002:r0011"
+          "object_person_reference_id": "c-jinshu-051-wangjie-qianqi:p002:r0011",
+          "quote_passage_ref": "data/corpus/jinshu/051-wangjie-qianqi.json"
         }
       ],
       "interpretation_note": "傳首具名王接，傳末稱愆期為長子。「緣父本意」的父回指王接。",
@@ -131,12 +119,12 @@
       "surface": "父",
       "person_id": "y6r_89b_6ft",
       "referent_role": "third_person",
-      "quote": "長子愆期，流寓江南，緣父本意，更注《公羊》，又集《列女後傳》云。",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-jinshu-051-wangjie-qianqi",
       "book_id": "b-jinshu-051",
       "work_id": "w-jinshu",
-      "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591"
+      "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591",
+      "quote_passage_ref": "data/corpus/jinshu/051-wangjie-qianqi.json"
     }
   ],
   "person_ids": [
@@ -164,9 +152,9 @@
           "source_id": "s-jinshu-051-wangjie-qianqi-ws7904591",
           "chapter_id": "c-jinshu-051-wangjie-qianqi",
           "paragraph_id": "c-jinshu-051-wangjie-qianqi:p002",
-          "quote": "長子愆期，流寓江南，緣父本意，更注《公羊》，又集《列女後傳》云。",
           "subject_person_mention_id": "c-jinshu-051-wangjie-qianqi:p002:m0002",
-          "object_person_reference_id": "c-jinshu-051-wangjie-qianqi:p002:r0011"
+          "object_person_reference_id": "c-jinshu-051-wangjie-qianqi:p002:r0011",
+          "quote_passage_ref": "data/corpus/jinshu/051-wangjie-qianqi.json"
         }
       ],
       "interpretation_note": "傳首具名王接，傳末稱愆期為長子。「緣父本意」的父回指王接。",

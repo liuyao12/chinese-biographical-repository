@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "今聖朝肇建，漸振宏綱，往段匹磾遣使求效忠節，尚未有勞，便以方州與之。今靳明等為國雪恥，欲除大逆，此之志望，皆欲附翼天飛。雖功大宜報，亦宜有以裁之，當杜漸防萌，慎之在始。中間不逞，互生事變，皆非忠義，率以一朝之榮。天下漸弊，實由於此。春秋之時，天子微弱，諸侯奢侈，晉文思崇周室",
       "paragraph_ids": [
         "c-jinshu-098-jin033-wangji:line019"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-jinshu-098",
       "chapter_id": "c-jinshu-098-jin033-wangji",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json",
+      "quote_span": [
+        59,
+        196
+      ]
     },
     {
       "number": 103,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "推尚書令靳明為盟主，",
       "paragraph_ids": [
         "c-jinshu-103-jin098-dun-early:jin-ming"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-jinshu-103",
       "chapter_id": "c-jinshu-103-jin098-dun-early",
       "source_id": "s-jinshu-103-jin098-dun-early",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/103-jin098-dun-early.json",
+      "quote_span": [
+        0,
+        10
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,53 +97,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-jin033-wangji",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八王敦題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-wang-han-ying/reading.json",
-          "source-evidence/jin098-wangdun-early/reading.json",
-          "source-evidence/jin098-wangdun-main/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-jin033-wangji.json"
     },
     {
       "chapter_id": "c-jinshu-103-jin098-dun-early",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-103",
       "source_id": "s-jinshu-103-jin098-dun-early",
-      "source": {
-        "title": "晉書劉曜載記",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614294",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614294",
-        "revision_id": 2614294,
-        "accessed_on": "2026-10-18",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "wikitext_sha256": "03d82ac6a52f542059c6eecde21509ed764e23792cbea039806ddc30590c2030",
-        "raw_path": "source-evidence/jin098-wangdun-early/external/j103-ws2614294.wikitext",
-        "raw_file_sha256": "03d82ac6a52f542059c6eecde21509ed764e23792cbea039806ddc30590c2030"
-      }
+      "chapter_ref": "data/corpus/jinshu/103-jin098-dun-early.json"
     }
   ],
   "relations": [],

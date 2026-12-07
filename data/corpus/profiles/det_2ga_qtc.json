@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "翼字子卿，陳郡人。祖奕，上谷太守。父優，車騎咨議。歴剡令、靑州刺史、少府卿，六十四而卒。",
       "paragraph_ids": [
         "c-shishuoxinyu-001-jin067-xijian:zhoupu"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-shishuoxinyu-001",
       "chapter_id": "c-shishuoxinyu-001-jin067-xijian",
       "source_id": "s-shishuoxinyu-001-jin067-xijian",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/001-jin067-xijian.json",
+      "quote_span": [
+        0,
+        44
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,24 +58,7 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-001",
       "source_id": "s-shishuoxinyu-001-jin067-xijian",
-      "source": {
-        "title": "世說新語德行",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567459",
-        "revision_id": 2567459,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin065-wang-children/external/de-ws2567459.wikitext",
-        "wikitext_sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17",
-        "raw_file_sha256": "137932a18390fbfccb1c6623467550f6b4a51ec2f8c89b5d86428eb4106b7f17"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/001-jin067-xijian.json"
     }
   ],
   "relations": [
@@ -91,9 +78,9 @@
           "chapter_id": "c-shishuoxinyu-001-jin067-xijian",
           "source_id": "s-shishuoxinyu-001-jin067-xijian",
           "paragraph_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu",
-          "quote": "翼字子卿，陳郡人。祖奕，上谷太守。父優，車騎咨議。歴剡令、靑州刺史、少府卿，六十四而卒。",
           "subject_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0010"
+          "object_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0010",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-jin067-xijian.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -129,9 +116,9 @@
           "chapter_id": "c-shishuoxinyu-001-jin067-xijian",
           "source_id": "s-shishuoxinyu-001-jin067-xijian",
           "paragraph_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu",
-          "quote": "翼字子卿，陳郡人。祖奕，上谷太守。父優，車騎咨議。歴剡令、靑州刺史、少府卿，六十四而卒。",
           "subject_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0000",
-          "object_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0010"
+          "object_person_mention_id": "c-shishuoxinyu-001-jin067-xijian:zhoupu:m0010",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/001-jin067-xijian.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

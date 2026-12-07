@@ -46,8 +46,8 @@
           "chapter_id": "c-liangshu-043-jiangziyi",
           "source_id": "s-liangshu-043-jiangziyi-ws2087360",
           "paragraph_id": "c-liangshu-043-jiangziyi:p001",
-          "quote": "江子一字元貞，濟陽考城人，晉散騎常侍統之七世孫也。父法成，天監中奉朝請。",
-          "person_mention_id": "c-liangshu-043-jiangziyi:p001:m0026"
+          "person_mention_id": "c-liangshu-043-jiangziyi:p001:m0026",
+          "quote_passage_ref": "data/corpus/liangshu/043-jiangziyi.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "江子一字元貞，濟陽考城人，晉散騎常侍統之七世孫也。父法成，天監中奉朝請。",
       "paragraph_ids": [
         "c-liangshu-043-jiangziyi:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-liangshu-043",
       "chapter_id": "c-liangshu-043-jiangziyi",
       "source_id": "s-liangshu-043-jiangziyi-ws2087360",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/043-jiangziyi.json",
+      "quote_span": [
+        0,
+        36
+      ]
     },
     {
       "number": 64,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "江子一字元亮，濟陽考城人，晉散騎常侍統之七世孫也。父法成，奉朝請。",
       "paragraph_ids": [
         "c-nanshi-064-jiangziyi-kin:p001"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-nanshi-064",
       "chapter_id": "c-nanshi-064-jiangziyi-kin",
       "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/064-jiangziyi-kin.json",
+      "quote_span": [
+        0,
+        33
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,46 +146,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-043",
       "source_id": "s-liangshu-043-jiangziyi-ws2087360",
-      "source": {
-        "title": "江子一",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2087360",
-        "revision_id": 2087360,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "江子一",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang016-complete/external/liang043-ws2087360.wikitext",
-        "raw_file_sha256": "ab1a49e1b8d3d9ab9120336efa70cf35d073bd45a713402d3d0f95ead22f9d73"
-      }
+      "chapter_ref": "data/corpus/liangshu/043-jiangziyi.json"
     },
     {
       "chapter_id": "c-nanshi-064-jiangziyi-kin",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-064",
       "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
-      "source": {
-        "title": "江氏七世孫、父與二弟",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1748895",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1748895",
-        "revision_id": 1748895,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "江氏七世孫、父與二弟",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/nan064-ws1748895.wikitext",
-        "raw_file_sha256": "34ed622449e6830664e6f74141319d7727706cfc14c62cd67cae772971e144ad"
-      }
+      "chapter_ref": "data/corpus/nanshi/064-jiangziyi-kin.json"
     }
   ],
   "relations": [
@@ -198,9 +174,9 @@
           "chapter_id": "c-nanshi-064-jiangziyi-kin",
           "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
           "paragraph_id": "c-nanshi-064-jiangziyi-kin:p001",
-          "quote": "江子一字元亮，濟陽考城人，晉散騎常侍統之七世孫也。父法成，奉朝請。",
           "subject_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026",
-          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0018"
+          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanshi/064-jiangziyi-kin.json"
         }
       ],
       "status": "source_attested",
@@ -225,9 +201,9 @@
           "chapter_id": "c-nanshi-064-jiangziyi-kin",
           "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
           "paragraph_id": "c-nanshi-064-jiangziyi-kin:p001",
-          "quote": "江子一字元亮，濟陽考城人，晉散騎常侍統之七世孫也。父法成，奉朝請。",
           "subject_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0000",
-          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026"
+          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026",
+          "quote_passage_ref": "data/corpus/nanshi/064-jiangziyi-kin.json"
         }
       ],
       "status": "source_attested",
@@ -265,9 +241,9 @@
           "chapter_id": "c-nanshi-064-jiangziyi-kin",
           "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
           "paragraph_id": "c-nanshi-064-jiangziyi-kin:p001",
-          "quote": "江子一字元亮，濟陽考城人，晉散騎常侍統之七世孫也。父法成，奉朝請。",
           "subject_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026",
-          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0018"
+          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0018",
+          "quote_passage_ref": "data/corpus/nanshi/064-jiangziyi-kin.json"
         }
       ],
       "status": "source_attested",
@@ -292,9 +268,9 @@
           "chapter_id": "c-nanshi-064-jiangziyi-kin",
           "source_id": "s-nanshi-064-jiangziyi-kin-ws1748895",
           "paragraph_id": "c-nanshi-064-jiangziyi-kin:p001",
-          "quote": "江子一字元亮，濟陽考城人，晉散騎常侍統之七世孫也。父法成，奉朝請。",
           "subject_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0000",
-          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026"
+          "object_person_mention_id": "c-nanshi-064-jiangziyi-kin:p001:m0026",
+          "quote_passage_ref": "data/corpus/nanshi/064-jiangziyi-kin.json"
         }
       ],
       "status": "source_attested",

@@ -21,7 +21,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "，與族遇於始興，未得前。馬殺南海太守劉略，逐廣州刺史徐旗。皓又遣徐陵督陶濬將七千人從西道，命交州牧陶璜部伍所領及合浦、鬱林諸郡兵，當與東西軍共擊馬。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p036",
         "c-sanguozhi-048-sun-hao:p039",
@@ -75,7 +74,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        210,
+        284
+      ]
     },
     {
       "number": 57,
@@ -86,7 +90,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
       "paragraph_ids": [
         "c-jinshu-057-tao-huang:p010"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-tao-huang",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json",
+      "quote_span": [
+        0,
+        99
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,53 +146,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·陶璜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·陶璜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json"
     },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     }
   ],
   "relations": [
@@ -203,9 +172,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0000"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -229,9 +198,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0017",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -255,9 +224,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0027",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -294,9 +263,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0000"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -320,9 +289,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0017",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -346,9 +315,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p010",
-          "quote": "璜弟濬，吳鎮南大將軍、荊州牧。濬弟抗，太子中庶子。濬子湮，字恭之；湮弟猷，字恭豫，並有名。湮至臨海太守、黃門侍郎。猷宣城內史，王導右軍長史。湮子馥，於湖令，為韓晃所殺，追贈廬江太守。抗子回，自有傳。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p010:m0027",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p010:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "虛閭權渠單于子稽侯狦既不得立",
       "paragraph_ids": [
         "c-hanshu-094-huhanye-origin:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-hanshu-094a",
       "chapter_id": "c-hanshu-094-huhanye-origin",
       "source_id": "s-hanshu-094-huhanye-origin-ws2605445",
-      "work_title": "漢書"
+      "work_title": "漢書",
+      "chapter_ref": "data/corpus/hanshu/094-huhanye-origin.json",
+      "quote_span": [
+        0,
+        14
+      ]
     }
   ],
   "table_occurrences": [],
@@ -54,28 +58,7 @@
       "work_id": "w-hanshu",
       "book_id": "b-hanshu-094a",
       "source_id": "s-hanshu-094-huhanye-origin-ws2605445",
-      "source": {
-        "title": "漢書卷94·呼韓邪單于之父及所用名",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2605445",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2605445",
-        "revision_id": 2605445,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "所標來源行內具名原句，與齊卷四十七分篇存證。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanqi047-wangrong/ws2605445.wikitext",
-        "raw_file_sha256": "8009720c2ce63f24d37002062ec0ba6ed46e187ee309ba0e94ad076183d545e6",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "呼韓邪單于之父及所用名"
-      }
+      "chapter_ref": "data/corpus/hanshu/094-huhanye-origin.json"
     }
   ],
   "relations": [
@@ -96,9 +79,9 @@
           "source_id": "s-hanshu-094-huhanye-origin-ws2605445",
           "chapter_id": "c-hanshu-094-huhanye-origin",
           "paragraph_id": "c-hanshu-094-huhanye-origin:p001",
-          "quote": "虛閭權渠單于子稽侯狦既不得立",
           "subject_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0007",
-          "object_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0000"
+          "object_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0000",
+          "quote_passage_ref": "data/corpus/hanshu/094-huhanye-origin.json"
         }
       ],
       "status": "source_attested",
@@ -135,9 +118,9 @@
           "source_id": "s-hanshu-094-huhanye-origin-ws2605445",
           "chapter_id": "c-hanshu-094-huhanye-origin",
           "paragraph_id": "c-hanshu-094-huhanye-origin:p001",
-          "quote": "虛閭權渠單于子稽侯狦既不得立",
           "subject_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0007",
-          "object_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0000"
+          "object_person_mention_id": "c-hanshu-094-huhanye-origin:p001:m0000",
+          "quote_passage_ref": "data/corpus/hanshu/094-huhanye-origin.json"
         }
       ],
       "status": "source_attested",

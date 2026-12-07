@@ -22,7 +22,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "州刺史。初，毛炅與吳軍戰，殺前部督脩則。陶璜等以炅壯勇，欲赦之。而則子允固求殺炅，炅亦不爲璜等屈，璜等怒，靣縛炅詰之，曰：「晉兵賊！」炅厲聲曰：「吳狗，何等爲賊？」吳人生剖其腹，允割其心肝，罵曰：「庸復作賊？」炅猶罵不止，曰：「尚欲斬汝孫皓，汝父何死狗也！」乃斬之。晉武帝",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p021",
         "c-sanguozhi-048-sun-hao:p036"
@@ -74,7 +73,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        228,
+        364
+      ]
     },
     {
       "number": 57,
@@ -85,7 +89,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "國，不亦可乎！」稷等期訖糧盡，救兵不至，乃納之。修則既為毛炅所殺，則子允隨璜南征，城既降，允求復仇，璜不許。炅密謀襲璜，事覺，收炅，呵曰：「晉賊！」炅厲聲曰：「吳狗！何等為賊？」允剖其腹，曰：「復能作賊不？」炅猶罵曰：「吾志殺汝孫皓，汝父何死狗也！」璜既擒稷等，並送之。稷",
       "paragraph_ids": [
         "c-jinshu-057-tao-huang:p003",
         "c-jinshu-057-tao-huang:p004"
@@ -128,7 +131,12 @@
       "book_id": "b-jinshu-057",
       "chapter_id": "c-jinshu-057-tao-huang",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json",
+      "quote_span": [
+        122,
+        258
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,53 +146,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-057",
       "source_id": "s-jinshu-057-tao-huang-ws2413329",
-      "source": {
-        "title": "晉書卷五十七·陶璜",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413329",
-        "revision_id": 2413329,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十七·陶璜",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin057-roll/ws2413329.wikitext",
-        "raw_file_sha256": "b8c7c77af7cc2d9dd644c5b5223d1ca1a7b91b46ce5e894901f37c2013340eb1",
-        "collation_witnesses": [
-          "source-evidence/jin057-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/057-tao-huang.json"
     },
     {
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     }
   ],
   "relations": [
@@ -203,9 +172,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p003",
-          "quote": "初，霍弋之遣稷、炅等，與之誓曰：「若賊圍城未百日而降者，家屬誅；若過百日救兵不至，吾受其罪。」稷等守未百日，糧盡，乞降，璜不許，給其糧使守。諸將並諫，璜曰：「霍弋已死，不能救稷等必矣，可須其日滿，然後受降，使彼得無罪，我受有義，內訓百姓，外懷鄰國，不亦可乎！」稷等期訖糧盡，救兵不至，乃納之。修則既為毛炅所殺，則子允隨璜南征，城既降，允求復仇，璜不許。炅密謀襲璜，事覺，收炅，呵曰：「晉賊！」炅厲聲曰：「吳狗！何等為賊？」允剖其腹，曰：「復能作賊不？」炅猶罵曰：「吾志殺汝孫皓，汝父何死狗也！」璜既擒稷等，並送之。稷至合浦，發病死。孟幹、爨能、李松等至建鄴，皓將殺之。或勸皓，幹等忠於所事，宜宥之以勸邊將，皓從其言，將徙之臨海。幹等志欲北歸，慮東徙轉遠，以吳人愛蜀側竹弩，言能作之，皓留付作部。後幹逃至京都，松、能為皓所殺。幹陳伐吳之計，帝乃厚加賞賜，以為日南太守。先是，以楊稷為交州刺史，毛炅為交阯太守，印緩未至而敗，即贈稷交州，炅及松能子並關內侯。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p003:m0157",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p003:m0146"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p003:m0146",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -229,9 +198,9 @@
           "chapter_id": "c-sanguozhi-048-sun-hao",
           "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
           "paragraph_id": "c-sanguozhi-048-sun-hao:p021",
-          "quote": "《漢晉春秋》曰：初霍弋遣楊稷、毛炅等戍，與之誓曰：「若賊圍城，未百日而降者，家屬誅；若過百日而城沒者，刺史受其罪。」稷等日未滿而糧盡，乞降於璜。璜不許，而給糧使守。吳人並諫，璜曰：「霍弋已死，無能來者，可須其糧盡，然後乃受，使彼來無罪，而我取有義，內訓吾民，外懷鄰國，不亦可乎！」稷、炅糧盡，救不至，乃納之。　華陽國志曰：稷，犍爲人。炅，建寧人。稷等城中食盡，死亡者半，將軍王約反降，吳人得入城，獲稷、炅，皆囚之。孫皓使送稷下都，稷至合浦，歐血死。晉追贈交州刺史。初，毛炅與吳軍戰，殺前部督脩則。陶璜等以炅壯勇，欲赦之。而則子允固求殺炅，炅亦不爲璜等屈，璜等怒，靣縛炅詰之，曰：「晉兵賊！」炅厲聲曰：「吳狗，何等爲賊？」吳人生剖其腹，允割其心肝，罵曰：「庸復作賊？」炅猶罵不止，曰：「尚欲斬汝孫皓，汝父何死狗也！」乃斬之。晉武帝聞而哀矜，即詔使炅長子襲爵，餘三子皆關內侯。此與漢晉春秋所說不同。",
           "subject_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0263",
-          "object_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0245"
+          "object_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0245",
+          "quote_passage_ref": "data/corpus/sanguozhi/048-sun-hao.json"
         }
       ],
       "status": "source_attested",
@@ -267,9 +236,9 @@
           "chapter_id": "c-jinshu-057-tao-huang",
           "source_id": "s-jinshu-057-tao-huang-ws2413329",
           "paragraph_id": "c-jinshu-057-tao-huang:p003",
-          "quote": "初，霍弋之遣稷、炅等，與之誓曰：「若賊圍城未百日而降者，家屬誅；若過百日救兵不至，吾受其罪。」稷等守未百日，糧盡，乞降，璜不許，給其糧使守。諸將並諫，璜曰：「霍弋已死，不能救稷等必矣，可須其日滿，然後受降，使彼得無罪，我受有義，內訓百姓，外懷鄰國，不亦可乎！」稷等期訖糧盡，救兵不至，乃納之。修則既為毛炅所殺，則子允隨璜南征，城既降，允求復仇，璜不許。炅密謀襲璜，事覺，收炅，呵曰：「晉賊！」炅厲聲曰：「吳狗！何等為賊？」允剖其腹，曰：「復能作賊不？」炅猶罵曰：「吾志殺汝孫皓，汝父何死狗也！」璜既擒稷等，並送之。稷至合浦，發病死。孟幹、爨能、李松等至建鄴，皓將殺之。或勸皓，幹等忠於所事，宜宥之以勸邊將，皓從其言，將徙之臨海。幹等志欲北歸，慮東徙轉遠，以吳人愛蜀側竹弩，言能作之，皓留付作部。後幹逃至京都，松、能為皓所殺。幹陳伐吳之計，帝乃厚加賞賜，以為日南太守。先是，以楊稷為交州刺史，毛炅為交阯太守，印緩未至而敗，即贈稷交州，炅及松能子並關內侯。",
           "subject_person_mention_id": "c-jinshu-057-tao-huang:p003:m0157",
-          "object_person_mention_id": "c-jinshu-057-tao-huang:p003:m0146"
+          "object_person_mention_id": "c-jinshu-057-tao-huang:p003:m0146",
+          "quote_passage_ref": "data/corpus/jinshu/057-tao-huang.json"
         }
       ],
       "status": "source_attested",
@@ -293,9 +262,9 @@
           "chapter_id": "c-sanguozhi-048-sun-hao",
           "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
           "paragraph_id": "c-sanguozhi-048-sun-hao:p021",
-          "quote": "《漢晉春秋》曰：初霍弋遣楊稷、毛炅等戍，與之誓曰：「若賊圍城，未百日而降者，家屬誅；若過百日而城沒者，刺史受其罪。」稷等日未滿而糧盡，乞降於璜。璜不許，而給糧使守。吳人並諫，璜曰：「霍弋已死，無能來者，可須其糧盡，然後乃受，使彼來無罪，而我取有義，內訓吾民，外懷鄰國，不亦可乎！」稷、炅糧盡，救不至，乃納之。　華陽國志曰：稷，犍爲人。炅，建寧人。稷等城中食盡，死亡者半，將軍王約反降，吳人得入城，獲稷、炅，皆囚之。孫皓使送稷下都，稷至合浦，歐血死。晉追贈交州刺史。初，毛炅與吳軍戰，殺前部督脩則。陶璜等以炅壯勇，欲赦之。而則子允固求殺炅，炅亦不爲璜等屈，璜等怒，靣縛炅詰之，曰：「晉兵賊！」炅厲聲曰：「吳狗，何等爲賊？」吳人生剖其腹，允割其心肝，罵曰：「庸復作賊？」炅猶罵不止，曰：「尚欲斬汝孫皓，汝父何死狗也！」乃斬之。晉武帝聞而哀矜，即詔使炅長子襲爵，餘三子皆關內侯。此與漢晉春秋所說不同。",
           "subject_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0263",
-          "object_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0245"
+          "object_person_mention_id": "c-sanguozhi-048-sun-hao:p021:m0245",
+          "quote_passage_ref": "data/corpus/sanguozhi/048-sun-hao.json"
         }
       ],
       "status": "source_attested",

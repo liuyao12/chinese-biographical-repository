@@ -22,8 +22,8 @@
           "chapter_id": "c-shishuoxinyu-007-jin098-mengjia",
           "source_id": "s-shishuoxinyu-007-jin098-mengjia",
           "paragraph_id": "c-shishuoxinyu-007-jin098-mengjia:family",
-          "quote": "嘉字萬年，江夏鄳人。曾祖父宗，呉司空。祖父揖，晉廬陵太守。宗葬武昌陽新縣，子孫家焉。",
-          "person_mention_id": "c-shishuoxinyu-007-jin098-mengjia:family:m0021"
+          "person_mention_id": "c-shishuoxinyu-007-jin098-mengjia:family:m0021",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/007-jin098-mengjia.json"
         }
       ],
       "attestations": [
@@ -70,8 +70,8 @@
           "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
           "source_id": "s-taoyuanmingji-006-jin098-mengjia",
           "paragraph_id": "c-taoyuanmingji-006-jin098-mengjia:head",
-          "quote": "君諱嘉，字萬年，江夏鄂人也。曾祖父宗，以孝行稱，仕吳司馬。祖父揖， 元康中爲廬陵太守。宗葬武昌新陽縣，子孫家焉，遂爲縣人也。",
-          "person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031"
+          "person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031",
+          "quote_passage_ref": "data/corpus/taoyuanmingji/006-jin098-mengjia.json"
         }
       ],
       "attestations": [
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "君諱嘉，字萬年，江夏鄂人也。曾祖父宗，以孝行稱，仕吳司馬。祖父揖， 元康中爲廬陵太守。宗葬武昌新陽縣，子孫家焉，遂爲縣人也。",
       "paragraph_ids": [
         "c-taoyuanmingji-006-jin098-mengjia:head"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-taoyuanmingji-006",
       "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
       "source_id": "s-taoyuanmingji-006-jin098-mengjia",
-      "work_title": "陶淵明集"
+      "work_title": "陶淵明集",
+      "chapter_ref": "data/corpus/taoyuanmingji/006-jin098-mengjia.json",
+      "quote_span": [
+        0,
+        62
+      ]
     },
     {
       "number": 7,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "嘉字萬年，江夏鄳人。曾祖父宗，呉司空。祖父揖，晉廬陵太守。宗葬武昌陽新縣，子孫家焉。",
       "paragraph_ids": [
         "c-shishuoxinyu-007-jin098-mengjia:family"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-shishuoxinyu-007",
       "chapter_id": "c-shishuoxinyu-007-jin098-mengjia",
       "source_id": "s-shishuoxinyu-007-jin098-mengjia",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/007-jin098-mengjia.json",
+      "quote_span": [
+        0,
+        42
+      ]
     }
   ],
   "table_occurrences": [],
@@ -186,58 +194,14 @@
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-007",
       "source_id": "s-shishuoxinyu-007-jin098-mengjia",
-      "source": {
-        "title": "世說新語識鑒",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2567464",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2567464",
-        "revision_id": 2567464,
-        "accessed_on": "2026-10-18",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "wikitext_sha256": "5ca982fbde04b649e0fb9fe37cfbd51f86b7a606cf2ec13dd182a9a0c120cdff",
-        "raw_path": "source-evidence/jin080-wang-xizhi/external/shi-ws2567464.wikitext",
-        "raw_file_sha256": "5ca982fbde04b649e0fb9fe37cfbd51f86b7a606cf2ec13dd182a9a0c120cdff"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/007-jin098-mengjia.json"
     },
     {
       "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
       "work_id": "w-taoyuanmingji",
       "book_id": "b-taoyuanmingji-006",
       "source_id": "s-taoyuanmingji-006-jin098-mengjia",
-      "source": {
-        "title": "陶淵明晉故征西大將軍長史孟府君傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1503606",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1503606",
-        "revision_id": 1503606,
-        "accessed_on": "2026-10-18",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "wikitext_sha256": "1b5b1aa58786fab1e3dff4ed475cdf1c188ca542f266e94da0ef1cc9a1376d74",
-        "raw_path": "source-evidence/jin098-mengjia/external/tao-ws1503606.wikitext",
-        "raw_file_sha256": "1b5b1aa58786fab1e3dff4ed475cdf1c188ca542f266e94da0ef1cc9a1376d74",
-        "collection_locator": {
-          "section": "卷六",
-          "transclusion": {
-            "witness": "toc",
-            "quote": "{{:晉故征西大將軍長史孟府君傳}}",
-            "raw_start": 123,
-            "raw_end": 141,
-            "raw_line": 12
-          }
-        }
-      }
+      "chapter_ref": "data/corpus/taoyuanmingji/006-jin098-mengjia.json"
     }
   ],
   "relations": [
@@ -256,9 +220,9 @@
           "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
           "source_id": "s-taoyuanmingji-006-jin098-mengjia",
           "paragraph_id": "c-taoyuanmingji-006-jin098-mengjia:head",
-          "quote": "君諱嘉，字萬年，江夏鄂人也。曾祖父宗，以孝行稱，仕吳司馬。祖父揖， 元康中爲廬陵太守。宗葬武昌新陽縣，子孫家焉，遂爲縣人也。",
           "subject_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0002",
-          "object_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031"
+          "object_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031",
+          "quote_passage_ref": "data/corpus/taoyuanmingji/006-jin098-mengjia.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -293,9 +257,9 @@
           "chapter_id": "c-taoyuanmingji-006-jin098-mengjia",
           "source_id": "s-taoyuanmingji-006-jin098-mengjia",
           "paragraph_id": "c-taoyuanmingji-006-jin098-mengjia:head",
-          "quote": "君諱嘉，字萬年，江夏鄂人也。曾祖父宗，以孝行稱，仕吳司馬。祖父揖， 元康中爲廬陵太守。宗葬武昌新陽縣，子孫家焉，遂爲縣人也。",
           "subject_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0002",
-          "object_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031"
+          "object_person_mention_id": "c-taoyuanmingji-006-jin098-mengjia:head:m0031",
+          "quote_passage_ref": "data/corpus/taoyuanmingji/006-jin098-mengjia.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

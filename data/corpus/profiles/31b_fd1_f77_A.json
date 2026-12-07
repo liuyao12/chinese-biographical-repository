@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "深弟寬，泰始初，爲隨郡太守。逢四方反，父玄謨在建鄴，寬棄郡自歸。以母在西，爲賊所執，請西行，遂襲破隨郡，收其母。事平，明帝嘉之，使圖寬形以上。齊永明元年，爲太常，坐于宅殺牛，免官。後卒于光祿大夫。",
       "paragraph_ids": [
         "c-nanshi-016-wangkuan-xuanmo:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanshi-016",
       "chapter_id": "c-nanshi-016-wangkuan-xuanmo",
       "source_id": "s-nanshi-016-wangkuan-xuanmo-ws1963381",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/016-wangkuan-xuanmo.json",
+      "quote_span": [
+        0,
+        98
+      ]
     },
     {
       "number": 16,
@@ -55,7 +59,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子深早卒，深子繢嗣。",
       "paragraph_ids": [
         "c-nanshi-016-wangxuanmo-heirs:p002"
       ],
@@ -88,7 +91,12 @@
       "book_id": "b-nanshi-016",
       "chapter_id": "c-nanshi-016-wangxuanmo-heirs",
       "source_id": "s-nanshi-016-wangxuanmo-heirs-ws1963381",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/016-wangxuanmo-heirs.json",
+      "quote_span": [
+        0,
+        10
+      ]
     },
     {
       "number": 76,
@@ -99,7 +107,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
       "paragraph_ids": [
         "c-songshu-076-wangxuanmo-heirs:p001"
       ],
@@ -132,7 +139,12 @@
       "book_id": "b-songshu-076",
       "chapter_id": "c-songshu-076-wangxuanmo-heirs",
       "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json",
+      "quote_span": [
+        29,
+        73
+      ]
     }
   ],
   "table_occurrences": [],
@@ -142,69 +154,21 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-016",
       "source_id": "s-nanshi-016-wangkuan-xuanmo-ws1963381",
-      "source": {
-        "title": "王玄謨傳深弟寬附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "revision_id": 1963381,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王玄謨傳深弟寬附敘",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
-        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3"
-      }
+      "chapter_ref": "data/corpus/nanshi/016-wangkuan-xuanmo.json"
     },
     {
       "chapter_id": "c-nanshi-016-wangxuanmo-heirs",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-016",
       "source_id": "s-nanshi-016-wangxuanmo-heirs-ws1963381",
-      "source": {
-        "title": "王玄謨傳末與王深、王繢附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1963381",
-        "revision_id": 1963381,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王玄謨傳末與王深、王繢附敘",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/nanshi/nanshi016-ws1963381.wikitext",
-        "raw_file_sha256": "8a252b3dacfcc3037062a5dab71748ee1d5c39a94f99ea9e61474b3fa9639ab3"
-      }
+      "chapter_ref": "data/corpus/nanshi/016-wangxuanmo-heirs.json"
     },
     {
       "chapter_id": "c-songshu-076-wangxuanmo-heirs",
       "work_id": "w-songshu",
       "book_id": "b-songshu-076",
       "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
-      "source": {
-        "title": "王玄謨傳末、子深及孫繢附敘",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1997726",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1997726",
-        "revision_id": 1997726,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王玄謨傳末、子深及孫繢附敘",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/song076-ws1997726.wikitext",
-        "raw_file_sha256": "877822cd4d2b9c8c0fbad998fe4edabb3050c9588eb3336bf3f59bc1df7bba77"
-      }
+      "chapter_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
     }
   ],
   "relations": [
@@ -231,9 +195,9 @@
           "chapter_id": "c-nanshi-016-wangkuan-xuanmo",
           "source_id": "s-nanshi-016-wangkuan-xuanmo-ws1963381",
           "paragraph_id": "c-nanshi-016-wangkuan-xuanmo:p001",
-          "quote": "深弟寬，泰始初，爲隨郡太守。逢四方反，父玄謨在建鄴，寬棄郡自歸。以母在西，爲賊所執，請西行，遂襲破隨郡，收其母。事平，明帝嘉之，使圖寬形以上。齊永明元年，爲太常，坐于宅殺牛，免官。後卒于光祿大夫。",
           "subject_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0000",
-          "object_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0002"
+          "object_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0002",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangkuan-xuanmo.json"
         }
       ],
       "status": "source_attested",
@@ -258,9 +222,9 @@
           "chapter_id": "c-nanshi-016-wangxuanmo-heirs",
           "source_id": "s-nanshi-016-wangxuanmo-heirs-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanmo-heirs:p002",
-          "quote": "子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0007",
-          "object_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0005"
+          "object_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -285,9 +249,9 @@
           "chapter_id": "c-songshu-076-wangxuanmo-heirs",
           "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
           "paragraph_id": "c-songshu-076-wangxuanmo-heirs:p001",
-          "quote": "玄謨性嚴剋少恩，而將軍宗越御下更苛酷，軍士謂之語曰：「寧作五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0070",
-          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0068"
+          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0068",
+          "quote_passage_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -312,9 +276,9 @@
           "chapter_id": "c-songshu-076-wangxuanmo-heirs",
           "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
           "paragraph_id": "c-songshu-076-wangxuanmo-heirs:p001",
-          "quote": "玄謨性嚴剋少恩，而將軍宗越御下更苛酷，軍士謂之語曰：「寧作五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0064",
-          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0035"
+          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0035",
+          "quote_passage_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -389,9 +353,9 @@
           "chapter_id": "c-nanshi-016-wangkuan-xuanmo",
           "source_id": "s-nanshi-016-wangkuan-xuanmo-ws1963381",
           "paragraph_id": "c-nanshi-016-wangkuan-xuanmo:p001",
-          "quote": "深弟寬，泰始初，爲隨郡太守。逢四方反，父玄謨在建鄴，寬棄郡自歸。以母在西，爲賊所執，請西行，遂襲破隨郡，收其母。事平，明帝嘉之，使圖寬形以上。齊永明元年，爲太常，坐于宅殺牛，免官。後卒于光祿大夫。",
           "subject_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0000",
-          "object_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0002"
+          "object_person_mention_id": "c-nanshi-016-wangkuan-xuanmo:p001:m0002",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangkuan-xuanmo.json"
         }
       ],
       "status": "source_attested",
@@ -416,9 +380,9 @@
           "chapter_id": "c-nanshi-016-wangxuanmo-heirs",
           "source_id": "s-nanshi-016-wangxuanmo-heirs-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanmo-heirs:p002",
-          "quote": "子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0007",
-          "object_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0005"
+          "object_person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -443,9 +407,9 @@
           "chapter_id": "c-songshu-076-wangxuanmo-heirs",
           "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
           "paragraph_id": "c-songshu-076-wangxuanmo-heirs:p001",
-          "quote": "玄謨性嚴剋少恩，而將軍宗越御下更苛酷，軍士謂之語曰：「寧作五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0070",
-          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0068"
+          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0068",
+          "quote_passage_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -470,9 +434,9 @@
           "chapter_id": "c-songshu-076-wangxuanmo-heirs",
           "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
           "paragraph_id": "c-songshu-076-wangxuanmo-heirs:p001",
-          "quote": "玄謨性嚴剋少恩，而將軍宗越御下更苛酷，軍士謂之語曰：「寧作五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
           "subject_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0064",
-          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0035"
+          "object_person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0035",
+          "quote_passage_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -517,8 +481,8 @@
           "chapter_id": "c-nanshi-016-wangxuanmo-heirs",
           "source_id": "s-nanshi-016-wangxuanmo-heirs-ws1963381",
           "paragraph_id": "c-nanshi-016-wangxuanmo-heirs:p002",
-          "quote": "子深早卒，深子繢嗣。",
-          "person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0001"
+          "person_mention_id": "c-nanshi-016-wangxuanmo-heirs:p002:m0001",
+          "quote_passage_ref": "data/corpus/nanshi/016-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",
@@ -546,8 +510,8 @@
           "chapter_id": "c-songshu-076-wangxuanmo-heirs",
           "source_id": "s-songshu-076-wangxuanmo-heirs-ws1997726",
           "paragraph_id": "c-songshu-076-wangxuanmo-heirs:p001",
-          "quote": "玄謨性嚴剋少恩，而將軍宗越御下更苛酷，軍士謂之語曰：「寧作五年徒，不逢王玄謨。玄謨猶自可，宗越更殺我。」年八十一薨，諡曰莊公。子深早卒，深子繢嗣。",
-          "person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0064"
+          "person_mention_id": "c-songshu-076-wangxuanmo-heirs:p001:m0064",
+          "quote_passage_ref": "data/corpus/songshu/076-wangxuanmo-heirs.json"
         }
       ],
       "status": "source_attested",

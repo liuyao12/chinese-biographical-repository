@@ -1,17 +1,17 @@
 import importlib.util
 import json
 from pathlib import Path
-import tempfile
 import unittest
-from corpus_validation_fixture import copy_validation_inputs
+from scripts.corpus_overlay import edited_inputs
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('corpus_validator',ROOT/'scripts/validate_corpus.py')
 v=importlib.util.module_from_spec(spec);spec.loader.exec_module(v)
 class CorpusTests(unittest.TestCase):
     def setUp(self):
-        self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
-        self.root=Path(self.tmp.name)
-        copy_validation_inputs(ROOT, self.root)
+        self.root = ROOT
+        overlay = edited_inputs(ROOT)
+        overlay.__enter__()
+        self.addCleanup(overlay.__exit__, None, None, None)
     def change(self,path,fn):
         p=self.root/path;d=json.loads(p.read_text());fn(d);p.write_text(json.dumps(d,ensure_ascii=False))
     def test_work_mention_cannot_link_person(self):
@@ -767,11 +767,20 @@ class CorpusTests(unittest.TestCase):
         self.change('corpus/shiji/007-titles.json',mutate)
         self.assertTrue(any('稱號用稱人物提及不符' in e for e in v.validate(self.root)))
     def test_sister_assertion_follows_subject_orientation(self):
-        people=json.loads((self.root/'registry/persons.json').read_text())['persons']
-        ids={p['label']:p['id'] for p in people}
-        claims=json.loads((self.root/'corpus/shiji/007-assertions.json').read_text())['assertions']
-        a=next(a for a in claims if a['qualifiers']['source_term']=='兄')
-        self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),(ids['呂后'],'sister',ids['周呂侯（呂后兄）']))
+        chapter = json.loads((self.root / 'corpus/shiji/007.json').read_text())
+        paragraph = next(p for p in chapter['paragraphs'] if p['id'] == 'c-shiji-007-xiangyu:p026')
+        sister = next(m for m in paragraph['mentions'] if m['id'] == 'c-shiji-007-xiangyu:m026-0002')
+        brother = next(m for m in paragraph['mentions'] if m['id'] == 'c-shiji-007-xiangyu:m026-0005')
+        clause = paragraph['text'][sister['start']:brother['end']]
+        self.assertEqual(clause, '呂后兄周呂侯')
+        claims = json.loads((self.root / 'corpus/shiji/007-assertions.json').read_text())['assertions']
+        assertion = next(a for a in claims if a['id'] == 'a-shiji007-011')
+        self.assertEqual(
+            (assertion['subject_person_id'], assertion['predicate'], assertion['object_person_id']),
+            (sister['person_id'], 'sister', brother['person_id']),
+        )
+        self.assertTrue(any(e['paragraph_id'] == paragraph['id'] and e['quote'] == clause
+                            for e in assertion['evidence']))
 
     def test_unknown_title_endpoint_cannot_hide_normalized_year(self):
         self.change('corpus/shiji/007-titles.json',lambda d:d['holdings'][0]['effective_period']['end'].update(year=207))

@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
       "paragraph_ids": [
         "c-nanqishu-039-lucheng-wangjian:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-nanqishu-039",
       "chapter_id": "c-nanqishu-039-lucheng-wangjian",
       "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json",
+      "quote_span": [
+        0,
+        29
+      ]
     },
     {
       "number": 48,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陸澄字彥深，吳郡吳人也。祖劭，臨海太守。父瑗，州從事。",
       "paragraph_ids": [
         "c-nanshi-048-lucheng-wangjian:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-nanshi-048",
       "chapter_id": "c-nanshi-048-lucheng-wangjian",
       "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/048-lucheng-wangjian.json",
+      "quote_span": [
+        0,
+        27
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,54 +97,14 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-039",
       "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
-      "source": {
-        "title": "南齊書/卷39·陸澄傳首世系",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南齊書/卷39",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南齊書/卷39&oldid=1545485",
-        "edition": "維基文庫固定數位見證",
-        "revision_id": 1545485,
-        "accessed_on": "2026-11-20",
-        "text_scope": "partial_chapter",
-        "extent": "陸澄傳首世系",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "raw_path": "source-evidence/nanqi023-wangjian/nanqishu039-ws1545485.wikitext",
-        "raw_file_sha256": "2799115a96f5ef307f642b2865f435cac2867d8cd4bd91b30b0974438429d4f8",
-        "rights": "古籍本文及可追溯數位修訂",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留數位底本的字及行內排版空白。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
     },
     {
       "chapter_id": "c-nanshi-048-lucheng-wangjian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-048",
       "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997",
-      "source": {
-        "title": "南史/卷48·陸澄傳首世系",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/wiki/南史/卷48",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=南史/卷48&oldid=2493997",
-        "edition": "維基文庫固定數位見證",
-        "revision_id": 2493997,
-        "accessed_on": "2026-11-20",
-        "text_scope": "partial_chapter",
-        "extent": "陸澄傳首世系",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "raw_path": "source-evidence/nanqi023-wangjian/nanshi048-ws2493997.wikitext",
-        "raw_file_sha256": "01210fed682c1667777f914eefd5c672d3b8d4a7221d328fda142dac11c05369",
-        "rights": "古籍本文及可追溯數位修訂",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保留數位底本的字及行內排版空白。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/048-lucheng-wangjian.json"
     }
   ],
   "relations": [
@@ -157,9 +125,9 @@
           "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
           "chapter_id": "c-nanqishu-039-lucheng-wangjian",
           "paragraph_id": "c-nanqishu-039-lucheng-wangjian:p001",
-          "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0002",
-          "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0023"
+          "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0023",
+          "quote_passage_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
         }
       ],
       "status": "source_attested",
@@ -185,9 +153,9 @@
           "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997",
           "chapter_id": "c-nanshi-048-lucheng-wangjian",
           "paragraph_id": "c-nanshi-048-lucheng-wangjian:p001",
-          "quote": "陸澄字彥深，吳郡吳人也。祖劭，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0000",
-          "object_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0021"
+          "object_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0021",
+          "quote_passage_ref": "data/corpus/nanshi/048-lucheng-wangjian.json"
         }
       ],
       "status": "source_attested",
@@ -208,7 +176,6 @@
       "id": "c-nanqishu-039-lucheng-wangjian:p001:r0022",
       "paragraph_id": "c-nanqishu-039-lucheng-wangjian:p001",
       "person_id": "77h_id3_a0i_A",
-      "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
       "note": "依本句稱謂及敘事主體。",
       "referent_role": "third_person",
       "start": 22,
@@ -217,13 +184,13 @@
       "chapter_id": "c-nanqishu-039-lucheng-wangjian",
       "book_id": "b-nanqishu-039",
       "work_id": "w-nanqishu",
-      "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485"
+      "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
+      "quote_passage_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
     },
     {
       "id": "c-nanshi-048-lucheng-wangjian:p001:r0020",
       "paragraph_id": "c-nanshi-048-lucheng-wangjian:p001",
       "person_id": "77h_id3_a0i_A",
-      "quote": "陸澄字彥深，吳郡吳人也。祖劭，臨海太守。父瑗，州從事。",
       "note": "依本句稱謂及敘事主體。",
       "referent_role": "third_person",
       "start": 20,
@@ -232,7 +199,8 @@
       "chapter_id": "c-nanshi-048-lucheng-wangjian",
       "book_id": "b-nanshi-048",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997"
+      "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997",
+      "quote_passage_ref": "data/corpus/nanshi/048-lucheng-wangjian.json"
     }
   ],
   "person_ids": [
@@ -256,9 +224,9 @@
           "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
           "chapter_id": "c-nanqishu-039-lucheng-wangjian",
           "paragraph_id": "c-nanqishu-039-lucheng-wangjian:p001",
-          "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0002",
-          "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0023"
+          "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0023",
+          "quote_passage_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
         }
       ],
       "status": "source_attested",
@@ -284,9 +252,9 @@
           "source_id": "s-nanshi-048-lucheng-wangjian-ws2493997",
           "chapter_id": "c-nanshi-048-lucheng-wangjian",
           "paragraph_id": "c-nanshi-048-lucheng-wangjian:p001",
-          "quote": "陸澄字彥深，吳郡吳人也。祖劭，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0000",
-          "object_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0021"
+          "object_person_mention_id": "c-nanshi-048-lucheng-wangjian:p001:m0021",
+          "quote_passage_ref": "data/corpus/nanshi/048-lucheng-wangjian.json"
         }
       ],
       "status": "source_attested",
@@ -320,13 +288,13 @@
           "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
           "chapter_id": "c-nanqishu-039-lucheng-wangjian",
           "paragraph_id": "c-nanqishu-039-lucheng-wangjian:p001",
-          "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0002",
           "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0023",
           "source_term": "父瑗",
           "assertion_id": "a-nanqishu-039-lucheng-wangjian-cheng-father",
           "scope": "具名親屬原句",
-          "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷39&oldid=1545485"
+          "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷39&oldid=1545485",
+          "quote_passage_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
         },
         {
           "work_id": "w-nanqishu",
@@ -334,13 +302,13 @@
           "source_id": "s-nanqishu-039-lucheng-wangjian-ws1545485",
           "chapter_id": "c-nanqishu-039-lucheng-wangjian",
           "paragraph_id": "c-nanqishu-039-lucheng-wangjian:p001",
-          "quote": "　　陸澄字彥淵，吳郡吳人也。祖邵，臨海太守。父瑗，州從事。",
           "subject_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0002",
           "object_person_mention_id": "c-nanqishu-039-lucheng-wangjian:p001:m0015",
           "source_term": "祖邵",
           "assertion_id": "a-nanqishu-039-lucheng-wangjian-cheng-grandfather",
           "scope": "具名親屬原句",
-          "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷39&oldid=1545485"
+          "url": "https://zh.wikisource.org/w/index.php?title=南齊書/卷39&oldid=1545485",
+          "quote_passage_ref": "data/corpus/nanqishu/039-lucheng-wangjian.json"
         }
       ]
     },

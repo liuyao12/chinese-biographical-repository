@@ -46,8 +46,8 @@
           "chapter_id": "c-nanshi-025-wyd-wangyi-opening",
           "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
           "paragraph_id": "c-nanshi-025-wyd-wangyi-opening:p001",
-          "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏仕石季龍父苗仕苻堅皆至二千石",
-          "person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0020"
+          "person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0020",
+          "quote_passage_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-songshu-046-wangyi-ws",
           "source_id": "s-songshu-046-wangyi-ws-ws2118581",
           "paragraph_id": "c-songshu-046-wangyi-ws:p001",
-          "quote": "王懿字仲德，太原祁人。自言漢司徒允弟幽州刺史懋七世孫也。祖宏，事石季龍，父苗，事苻堅，皆為二千石。",
-          "person_mention_id": "c-songshu-046-wangyi-ws:p001:m0022"
+          "person_mention_id": "c-songshu-046-wangyi-ws:p001:m0022",
+          "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏仕石季龍父苗仕苻堅皆至二千石",
       "paragraph_ids": [
         "c-nanshi-025-wyd-wangyi-opening:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-nanshi-025",
       "chapter_id": "c-nanshi-025-wyd-wangyi-opening",
       "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json",
+      "quote_span": [
+        0,
+        41
+      ]
     },
     {
       "number": 46,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王懿字仲德，太原祁人。自言漢司徒允弟幽州刺史懋七世孫也。祖宏，事石季龍，父苗，事苻堅，皆為二千石。",
       "paragraph_ids": [
         "c-songshu-046-wangyi-ws:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-songshu-046",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "source_id": "s-songshu-046-wangyi-ws-ws2118581",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/046-wangyi-ws.json",
+      "quote_span": [
+        0,
+        49
+      ]
     },
     {
       "number": 46,
@@ -187,7 +195,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏事石季龍父苖事苻堅皆為二千石",
       "paragraph_ids": [
         "c-songshu-046-wangyi:p001"
       ],
@@ -211,7 +218,12 @@
       "book_id": "b-songshu-046",
       "chapter_id": "c-songshu-046-wangyi",
       "source_id": "s-songshu-046-wangyi",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/046-wangyi.json",
+      "quote_span": [
+        0,
+        41
+      ]
     }
   ],
   "table_occurrences": [],
@@ -221,88 +233,21 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-025",
       "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
-      "source": {
-        "title": "《南史》王懿傳武英殿本傳首",
-        "provider": "國家圖書館藏武英殿本數位影像",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/NLC892-411999017142-12361_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC247%E5%86%8A.pdf#page=49",
-        "permalink": "https://upload.wikimedia.org/wikipedia/commons/a/a5/NLC892-411999017142-12361_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E7%AC%AC247%E5%86%8A.pdf#page=49",
-        "edition": "清乾隆四年武英殿校刊《南史》卷二十五，國圖第247冊",
-        "accessed_on": "2026-11-21",
-        "extent": "第一葉上右起第七、八欄傳首，止二千石。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": true,
-        "rights": "公版古籍，據國家圖書館藏冊影像逐字轉寫。",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "raw_path": "source-evidence/nanshi025-wangyi/wyd247-wangyi-diplomatic.txt",
-        "raw_file_sha256": "9b9a01a0ff4e415e592e64cbc4096326641862ce825b9dbd865440158c803f08",
-        "pdf_sha1": "a65459e7c394a8a3a277d0274266e026405c8f4b",
-        "pdf_page": 49,
-        "leaf": "一上",
-        "half": "L",
-        "columns_from_right": [
-          7,
-          8
-        ],
-        "image_sha256": "0ea5667e7fc510ecedee33030c65789884cf954a64b35e0c0b0d427ce82ecf0a"
-      }
+      "chapter_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json"
     },
     {
       "chapter_id": "c-songshu-046-wangyi",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
       "source_id": "s-songshu-046-wangyi",
-      "source": {
-        "title": "宋書／卷四十六／王懿",
-        "provider": "Kanripo WYG",
-        "url": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_046.txt",
-        "permalink": "https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_046.txt",
-        "revision_id": "e80c057667e3c8684f11d5088251e10244d5a264",
-        "raw_file_sha256": "9f973762548f2e077297a0621457461bf0749d0bbc81389ec7dc175f0d68e3ef",
-        "raw_path": "sources/songshu/KR2a0016_046-e80c057-identity-reference.txt",
-        "accessed_on": "2026-10-20",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "王懿（王仲德）完整傳主單元，原檔41–104行，至張邵之前；全卷僅此選段。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；固定Kanripo數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "去空白、¶與頁標；原字逐字座標保留。全選傳為後補傳世正文，非假定沈約原篇。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/songshu/046-wangyi.json"
     },
     {
       "chapter_id": "c-songshu-046-wangyi-ws",
       "work_id": "w-songshu",
       "book_id": "b-songshu-046",
       "source_id": "s-songshu-046-wangyi-ws-ws2118581",
-      "source": {
-        "provider": "Wikisource",
-        "rights": "古代正文與維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "text_scope": "complete_biography_unit",
-        "accessed_on": "2026-11-20",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "title": "宋書卷四十六·王懿（字仲德）及王叡、王正脩附敘",
-        "extent": "第20行王懿分題至第39行張邵分題前，九原段；篇首、卷末及傳中文字所附補闕校記分層。",
-        "section_locator": "== 王懿 ==",
-        "revision_id": 2118581,
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118581",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118581",
-        "raw_path": "sources/songshu/songshu046-ws2118581.wikitext",
-        "raw_file_sha256": "3df8bb0cdbc5811a0747fcca3c9ed93d3b714bf0eee0315f6946eef8968fffdf",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "原文字位逐一對固定原檔，本文排除校勘註、連結目標及紀年模板的界符；校勘說另列。"
-        },
-        "wikitext_sha256": "3df8bb0cdbc5811a0747fcca3c9ed93d3b714bf0eee0315f6946eef8968fffdf",
-        "edition": "維基文庫固定2118581，卷末臣穆等按語已疑非約書。乾隆武英殿本影像與四庫轉錄原章另有證號。"
-      }
+      "chapter_ref": "data/corpus/songshu/046-wangyi-ws.json"
     }
   ],
   "relations": [
@@ -322,9 +267,9 @@
           "chapter_id": "c-nanshi-025-wyd-wangyi-opening",
           "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
           "paragraph_id": "c-nanshi-025-wyd-wangyi-opening:p001",
-          "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏仕石季龍父苗仕苻堅皆至二千石",
           "subject_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0020",
-          "object_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0014"
+          "object_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0014",
+          "quote_passage_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json"
         }
       ],
       "status": "source_attested",
@@ -357,9 +302,9 @@
           "chapter_id": "c-songshu-046-wangyi-ws",
           "source_id": "s-songshu-046-wangyi-ws-ws2118581",
           "paragraph_id": "c-songshu-046-wangyi-ws:p001",
-          "quote": "王懿字仲德，太原祁人。自言漢司徒允弟幽州刺史懋七世孫也。祖宏，事石季龍，父苗，事苻堅，皆為二千石。",
           "subject_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0022",
-          "object_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0016"
+          "object_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0016",
+          "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
         }
       ],
       "interpretation_note": "懋為允弟在王懿自敘家世中出現。",
@@ -404,12 +349,12 @@
       "surface": "弟",
       "person_id": "cqk_f8b_cjq",
       "referent_role": "third_person",
-      "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏仕石季龍父苗仕苻堅皆至二千石",
       "note": "依本段敘事、稱謂及語者受者定。",
       "chapter_id": "c-nanshi-025-wyd-wangyi-opening",
       "book_id": "b-nanshi-025",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247"
+      "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
+      "quote_passage_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json"
     },
     {
       "start": 17,
@@ -419,12 +364,12 @@
       "paragraph_id": "c-songshu-046-wangyi-ws:p001",
       "person_id": "cqk_f8b_cjq",
       "referent_role": "third_person",
-      "quote": "王懿字仲德，太原祁人。自言漢司徒允弟幽州刺史懋七世孫也。祖宏，事石季龍，父苗，事苻堅，皆為二千石。",
       "note": "本句按敘述視點回指懋。",
       "chapter_id": "c-songshu-046-wangyi-ws",
       "book_id": "b-songshu-046",
       "work_id": "w-songshu",
-      "source_id": "s-songshu-046-wangyi-ws-ws2118581"
+      "source_id": "s-songshu-046-wangyi-ws-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
     }
   ],
   "person_ids": [
@@ -447,9 +392,9 @@
           "chapter_id": "c-nanshi-025-wyd-wangyi-opening",
           "source_id": "s-nanshi-025-wyd-wangyi-opening-wyd247",
           "paragraph_id": "c-nanshi-025-wyd-wangyi-opening:p001",
-          "quote": "王懿字仲德太原祁人自言漢司徒允弟幽州刺史懋七世孫也祖宏仕石季龍父苗仕苻堅皆至二千石",
           "subject_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0020",
-          "object_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0014"
+          "object_person_mention_id": "c-nanshi-025-wyd-wangyi-opening:p001:m0014",
+          "quote_passage_ref": "data/corpus/nanshi/025-wyd-wangyi-opening.json"
         }
       ],
       "status": "source_attested",
@@ -482,9 +427,9 @@
           "chapter_id": "c-songshu-046-wangyi-ws",
           "source_id": "s-songshu-046-wangyi-ws-ws2118581",
           "paragraph_id": "c-songshu-046-wangyi-ws:p001",
-          "quote": "王懿字仲德，太原祁人。自言漢司徒允弟幽州刺史懋七世孫也。祖宏，事石季龍，父苗，事苻堅，皆為二千石。",
           "subject_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0022",
-          "object_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0016"
+          "object_person_mention_id": "c-songshu-046-wangyi-ws:p001:m0016",
+          "quote_passage_ref": "data/corpus/songshu/046-wangyi-ws.json"
         }
       ],
       "interpretation_note": "懋為允弟在王懿自敘家世中出現。",

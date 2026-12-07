@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "淳，字孝沖。亦有文藻，與湛俱知名。官至弋陽太守。遭中原傾覆，子侄多沒胡寇，唯息承渡江。",
       "paragraph_ids": [
         "c-jinshu-055-xiahou-chun:p001"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-xiahou-chun",
       "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-chun.json",
+      "quote_span": [
+        0,
+        43
+      ]
     },
     {
       "number": 55,
@@ -65,7 +69,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃",
       "paragraph_ids": [
         "c-jinshu-055-xiahou-zhan:p014",
         "c-jinshu-055-xiahou-zhan:p017"
@@ -126,7 +129,12 @@
       "book_id": "b-jinshu-055",
       "chapter_id": "c-jinshu-055-xiahou-zhan",
       "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-zhan.json",
+      "quote_span": [
+        0,
+        116
+      ]
     }
   ],
   "table_occurrences": [],
@@ -136,52 +144,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·夏侯淳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·夏侯淳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-chun.json"
     },
     {
       "chapter_id": "c-jinshu-055-xiahou-zhan",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-055",
       "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
-      "source": {
-        "title": "晉書卷五十五·夏侯湛",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2316433",
-        "revision_id": 2316433,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷五十五·夏侯湛",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin055-roll/ws2316433.wikitext",
-        "raw_file_sha256": "7ddc797e59adde73a14dda3c642a1a5c6e289e748a4ec251fe36e0ac9458a204",
-        "collation_witnesses": [
-          "source-evidence/jin055-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
     }
   ],
   "relations": [
@@ -200,9 +170,9 @@
           "chapter_id": "c-jinshu-055-xiahou-chun",
           "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-chun:p001",
-          "quote": "淳，字孝沖。亦有文藻，與湛俱知名。官至弋陽太守。遭中原傾覆，子侄多沒胡寇，唯息承渡江。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0039",
-          "object_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-chun.json"
         }
       ],
       "status": "source_attested",
@@ -226,9 +196,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0015",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",
@@ -280,9 +250,9 @@
           "chapter_id": "c-jinshu-055-xiahou-chun",
           "source_id": "s-jinshu-055-xiahou-chun-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-chun:p001",
-          "quote": "淳，字孝沖。亦有文藻，與湛俱知名。官至弋陽太守。遭中原傾覆，子侄多沒胡寇，唯息承渡江。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0039",
-          "object_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0000"
+          "object_person_mention_id": "c-jinshu-055-xiahou-chun:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-chun.json"
         }
       ],
       "status": "source_attested",
@@ -306,9 +276,9 @@
           "chapter_id": "c-jinshu-055-xiahou-zhan",
           "source_id": "s-jinshu-055-xiahou-zhan-ws2316433",
           "paragraph_id": "c-jinshu-055-xiahou-zhan:p014",
-          "quote": "惟正月才生魄，湛若曰：「咨爾弟淳、琬、瑫、謨、總、瞻：古人有言，『孝乎惟孝，友于兄弟。』『死喪之戚，兄弟孔懷。』又曰，『周之有至德也，莫如兄弟。』於戲！古之載於訓籍，傳於《詩》《書》者，厥乃不思，不可不行。爾其專乃心，一乃聽，砥礪乃性，以聽我之格言。」淳等拜手稽首。",
           "subject_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0015",
-          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007"
+          "object_person_mention_id": "c-jinshu-055-xiahou-zhan:p014:m0007",
+          "quote_passage_ref": "data/corpus/jinshu/055-xiahou-zhan.json"
         }
       ],
       "status": "source_attested",

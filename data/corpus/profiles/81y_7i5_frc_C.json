@@ -47,8 +47,8 @@
           "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
           "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
           "paragraph_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001",
-          "quote": "邵陵王綸聞之，遣其子威正侯礩將兵擊之，龍虎敗，奔於僧辯。",
-          "person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0013"
+          "person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0013",
+          "quote_passage_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json"
         }
       ],
       "status": "source_attested",
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "其強盛，乃遣王僧辯帥舟師一萬以逼綸，綸將劉龍武等降僧辯，綸軍潰，遂與子躓等十餘人輕舟走武昌。",
       "paragraph_ids": [
         "c-liangshu-029-xiaolun-complete:p008"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-liangshu-029",
       "chapter_id": "c-liangshu-029-xiaolun-complete",
       "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/029-xiaolun-complete.json",
+      "quote_span": [
+        62,
+        108
+      ]
     },
     {
       "number": 163,
@@ -105,7 +109,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "邵陵王綸聞之，遣其子威正侯礩將兵擊之，龍虎敗，奔於僧辯。",
       "paragraph_ids": [
         "c-zizhitongjian-163-xiaolun-wei-zheng:p001",
         "c-zizhitongjian-163-xiaolun-wei-zheng:p002"
@@ -139,7 +142,12 @@
       "book_id": "b-zizhitongjian-163",
       "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
       "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
-      "work_title": "資治通鑑"
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json",
+      "quote_span": [
+        0,
+        28
+      ]
     }
   ],
   "table_occurrences": [],
@@ -149,46 +157,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-029",
       "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
-      "source": {
-        "title": "梁書卷二十九·邵陵攜王蕭綸",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1538079",
-        "revision_id": 1538079,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十九·邵陵攜王蕭綸",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/liang021-wangtai/ws1538079.wikitext",
-        "raw_file_sha256": "8ee6d27e5a06b49bd70824c93abacd27719d15b8f74f9277c33f7b2969c3c055"
-      }
+      "chapter_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
     },
     {
       "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
       "work_id": "w-zizhitongjian",
       "book_id": "b-zizhitongjian-163",
       "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
-      "source": {
-        "title": "資治通鑑卷一六三·邵陵王綸子威正侯礩",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=803203",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=803203",
-        "revision_id": 803203,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "資治通鑑卷一六三·邵陵王綸子威正侯礩",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/liang043-complete/external/tongjian163-ws803203.wikitext",
-        "raw_file_sha256": "30534638f6ed18014ca5bed508f9d516a3fd7aaf199bf37d01ad2fdd4cc177a3"
-      }
+      "chapter_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json"
     }
   ],
   "relations": [
@@ -208,9 +184,9 @@
           "chapter_id": "c-liangshu-029-xiaolun-complete",
           "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
           "paragraph_id": "c-liangshu-029-xiaolun-complete:p008",
-          "quote": "世祖復書，陳河東有罪，不可解圍之狀。綸省書流涕曰：「天下之事，一至於斯！」左右聞之，莫不掩泣。於是大修器甲，將討侯景。元帝聞其強盛，乃遣王僧辯帥舟師一萬以逼綸，綸將劉龍武等降僧辯，綸軍潰，遂與子躓等十餘人輕舟走武昌。",
           "subject_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0097",
-          "object_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0018"
+          "object_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0018",
+          "quote_passage_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
         }
       ],
       "status": "source_attested",
@@ -235,9 +211,9 @@
           "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
           "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
           "paragraph_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001",
-          "quote": "邵陵王綸聞之，遣其子威正侯礩將兵擊之，龍虎敗，奔於僧辯。",
           "subject_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0013",
-          "object_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0000"
+          "object_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0000",
+          "quote_passage_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json"
         }
       ],
       "status": "source_attested",
@@ -289,9 +265,9 @@
           "chapter_id": "c-liangshu-029-xiaolun-complete",
           "source_id": "s-liangshu-029-xiaolun-complete-ws1538079",
           "paragraph_id": "c-liangshu-029-xiaolun-complete:p008",
-          "quote": "世祖復書，陳河東有罪，不可解圍之狀。綸省書流涕曰：「天下之事，一至於斯！」左右聞之，莫不掩泣。於是大修器甲，將討侯景。元帝聞其強盛，乃遣王僧辯帥舟師一萬以逼綸，綸將劉龍武等降僧辯，綸軍潰，遂與子躓等十餘人輕舟走武昌。",
           "subject_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0097",
-          "object_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0018"
+          "object_person_mention_id": "c-liangshu-029-xiaolun-complete:p008:m0018",
+          "quote_passage_ref": "data/corpus/liangshu/029-xiaolun-complete.json"
         }
       ],
       "status": "source_attested",
@@ -316,9 +292,9 @@
           "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
           "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
           "paragraph_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001",
-          "quote": "邵陵王綸聞之，遣其子威正侯礩將兵擊之，龍虎敗，奔於僧辯。",
           "subject_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0013",
-          "object_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0000"
+          "object_person_mention_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0000",
+          "quote_passage_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json"
         }
       ],
       "status": "source_attested",

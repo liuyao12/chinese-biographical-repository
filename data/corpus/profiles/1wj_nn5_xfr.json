@@ -46,8 +46,8 @@
           "source_id": "s-nanshi-059-wangsengru-ws1553912",
           "chapter_id": "c-nanshi-059-wangsengru",
           "paragraph_id": "c-nanshi-059-wangsengru:p006",
-          "quote": "僧孺工屬文，善楷隸，多識古事。侍郎全元起欲注素問，訪以砭石。僧孺答曰：「古人當以石為針，必不用鐵。說文有此砭字，許慎云：'以石刺病也。'東山經：'高氏之山多針石。'郭璞云：'可以為砭針。'春秋：'美疢不如惡石。'服子慎注云：'石，砭石也。'季世無復佳石，故以鐵代之爾。」",
-          "person_mention_id": "c-nanshi-059-wangsengru:p006:m0017"
+          "person_mention_id": "c-nanshi-059-wangsengru:p006:m0017",
+          "quote_passage_ref": "data/corpus/nanshi/059-wangsengru.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《黃帝素問》八卷全元起注。",
       "paragraph_ids": [
         "c-suishu-034-quanyuanqi-suwen:p001"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-suishu-034",
       "chapter_id": "c-suishu-034-quanyuanqi-suwen",
       "source_id": "s-suishu-034-quanyuanqi-suwen-ws2180349",
-      "work_title": "隋書"
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/034-quanyuanqi-suwen.json",
+      "quote_span": [
+        0,
+        13
+      ]
     },
     {
       "number": 59,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "僧孺工屬文，善楷隸，多識古事。侍郎全元起欲注素問，訪以砭石。僧孺答曰：「古人當以石為針，必不用鐵。說文有此砭字，許慎云：'以石刺病也。'東山經：'高氏之山多針石。'郭璞云：'可以為砭針。'春秋：'美疢不如惡石。'服子慎注云：'石，砭石也。'",
       "paragraph_ids": [
         "c-nanshi-059-wangsengru:p006"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-nanshi-059",
       "chapter_id": "c-nanshi-059-wangsengru",
       "source_id": "s-nanshi-059-wangsengru-ws1553912",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/059-wangsengru.json",
+      "quote_span": [
+        0,
+        120
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,56 +146,14 @@
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-059",
       "source_id": "s-nanshi-059-wangsengru-ws1553912",
-      "source": {
-        "title": "南史卷59·王僧孺及西邸諸人",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1553912",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1553912",
-        "revision_id": 1553912,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第82–98行，第100行另起論。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi022-wangci/external/nan59-ws1553912.wikitext",
-        "raw_file_sha256": "77045253826f6a6ef9eadbc8c866c4a316cb312d611aefd742a01c73c2804e9c",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "王僧孺"
-      }
+      "chapter_ref": "data/corpus/nanshi/059-wangsengru.json"
     },
     {
       "chapter_id": "c-suishu-034-quanyuanqi-suwen",
       "work_id": "w-suishu",
       "book_id": "b-suishu-034",
       "source_id": "s-suishu-034-quanyuanqi-suwen-ws2180349",
-      "source": {
-        "title": "隋書卷34·全元起注黃帝素問",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2180349",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2180349",
-        "revision_id": 2180349,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定原傳與譜籍著錄所引原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi059-wangsengru/ws2180349.wikitext",
-        "raw_file_sha256": "b6e530c630248d800b33354aaef3ef8335e3bc9f08c71637cc42694647efd927",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "全元起注黃帝素問"
-      }
+      "chapter_ref": "data/corpus/suishu/034-quanyuanqi-suwen.json"
     }
   ],
   "relations": [],

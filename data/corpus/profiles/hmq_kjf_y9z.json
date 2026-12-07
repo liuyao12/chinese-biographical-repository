@@ -37,8 +37,8 @@
           "chapter_id": "c-sanguozhi-056-lvfan",
           "source_id": "s-sanguozhi-056-lvfan",
           "paragraph_id": "c-sanguozhi-056-lvfan:line051",
-          "quote": "　　性好威儀，州民如陸遜、全琮及貴公子，皆修敬虔肅，不敢輕脫。其居處服飾，於時奢靡，然勤事奉法，故權悅其忠，不怪其侈。初策使範曲主財計，權時年少，私從有求，範必關白，不敢專許，當時以此見望。權守陽羨長，有所私用，策或料覆，功曹周谷輒為傅著薄書，使無譴問。權臨時悅之，及後統事，以範忠誠，厚見信任，以谷能欺更簿書，不用也。",
-          "person_mention_id": "c-sanguozhi-056-lvfan:line051:m0113"
+          "person_mention_id": "c-sanguozhi-056-lvfan:line051:m0113",
+          "quote_passage_ref": "data/corpus/sanguozhi/056-lvfan.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "範必關白，不敢專許，當時以此見望。權守陽羨長，有所私用，策或料覆，功曹周谷輒為傅著薄書，使無譴問。權臨時悅之，及後統事，以範忠誠，厚見信任，以谷能欺更簿書，不用也。",
       "paragraph_ids": [
         "c-sanguozhi-056-lvfan:line051"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-sanguozhi-056",
       "chapter_id": "c-sanguozhi-056-lvfan",
       "source_id": "s-sanguozhi-056-lvfan",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json",
+      "quote_span": [
+        78,
+        160
+      ]
     }
   ],
   "table_occurrences": [],
@@ -113,27 +117,7 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-056",
       "source_id": "s-sanguozhi-056-lvfan",
-      "source": {
-        "title": "三國志卷五十六·吳書十一",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12760859",
-        "revision_id": 12760859,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第45至53行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi056-zhu-lv/sanguozhi056-ws12760859.wikitext",
-        "raw_file_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "wikitext_sha256": "be8191ed695754812c1c3a717b335f08d1af2834fb4fd965c267942c6f747549",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi056-lvfan/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/056-lvfan.json"
     }
   ],
   "relations": [],

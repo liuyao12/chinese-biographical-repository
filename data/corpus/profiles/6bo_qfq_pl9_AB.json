@@ -46,8 +46,8 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p001",
-          "quote": "到洽字茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
-          "person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038"
+          "person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -69,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "溉字茂灌，撝弟子也。父坦，齊中書郎。溉少孤貧，與兄沼弟洽俱知名，起家王國左常侍。",
       "paragraph_ids": [
         "c-nanshi-025-daoqia-branches:p003"
       ],
@@ -93,7 +92,12 @@
       "book_id": "b-nanshi-025",
       "chapter_id": "c-nanshi-025-daoqia-branches",
       "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/025-daoqia-branches.json",
+      "quote_span": [
+        0,
+        40
+      ]
     },
     {
       "number": 27,
@@ -104,7 +108,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
       "paragraph_ids": [
         "c-liangshu-027-daoqia-complete:p001"
       ],
@@ -128,7 +131,12 @@
       "book_id": "b-liangshu-027",
       "chapter_id": "c-liangshu-027-daoqia-complete",
       "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/027-daoqia-complete.json",
+      "quote_span": [
+        3,
+        45
+      ]
     }
   ],
   "table_occurrences": [],
@@ -138,46 +146,14 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-027",
       "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
-      "source": {
-        "title": "梁書卷二十七·到洽",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511478",
-        "revision_id": 1511478,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "梁書卷二十七·到洽",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/nanshi019-xietiao/liangshu027-ws1511478.wikitext",
-        "raw_file_sha256": "fcb730ce00423c60dc63e01c4a6d43ecd45cf2669df595850e0abb2339acfb5f"
-      }
+      "chapter_ref": "data/corpus/liangshu/027-daoqia-complete.json"
     },
     {
       "chapter_id": "c-nanshi-025-daoqia-branches",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-025",
       "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
-      "source": {
-        "title": "南史卷二十五·到氏兩房",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12757141",
-        "revision_id": 12757141,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "南史卷二十五·到氏兩房",
-        "text_scope": "partial_chapter",
-        "raw_path": "source-evidence/song046-wangyi-complete/external/ws12757141.wikitext",
-        "raw_file_sha256": "7c28b60e43f51d2c524ca29994d917bfea883896e31bb1cc1ec2c995a9cf9480"
-      }
+      "chapter_ref": "data/corpus/nanshi/025-daoqia-branches.json"
     }
   ],
   "relations": [
@@ -197,9 +173,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p001",
-          "quote": "到洽字茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0000",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -225,9 +201,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p001",
-          "quote": "到洽字茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0024"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0024",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -252,9 +228,9 @@
           "chapter_id": "c-nanshi-025-daoqia-branches",
           "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
           "paragraph_id": "c-nanshi-025-daoqia-branches:p003",
-          "quote": "溉字茂灌，撝弟子也。父坦，齊中書郎。溉少孤貧，與兄沼弟洽俱知名，起家王國左常侍。",
           "subject_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0000",
-          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011"
+          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/025-daoqia-branches.json"
         }
       ],
       "status": "source_attested",
@@ -280,9 +256,9 @@
           "chapter_id": "c-nanshi-025-daoqia-branches",
           "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
           "paragraph_id": "c-nanshi-025-daoqia-branches:p003",
-          "quote": "溉字茂灌，撝弟子也。父坦，齊中書郎。溉少孤貧，與兄沼弟洽俱知名，起家王國左常侍。",
           "subject_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0025",
-          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011"
+          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/025-daoqia-branches.json"
         }
       ],
       "status": "source_attested",
@@ -321,9 +297,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p001",
-          "quote": "到洽字茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0000",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -349,9 +325,9 @@
           "chapter_id": "c-liangshu-027-daoqia-complete",
           "source_id": "s-liangshu-027-daoqia-complete-ws1511478",
           "paragraph_id": "c-liangshu-027-daoqia-complete:p001",
-          "quote": "到洽字茂㳂，彭城武原人也。宋驃騎將軍彥之曾孫。祖仲度，驃騎江夏王從事中郎。父坦，齊中書郎。",
           "subject_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0038",
-          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0024"
+          "object_person_mention_id": "c-liangshu-027-daoqia-complete:p001:m0024",
+          "quote_passage_ref": "data/corpus/liangshu/027-daoqia-complete.json"
         }
       ],
       "status": "source_attested",
@@ -376,9 +352,9 @@
           "chapter_id": "c-nanshi-025-daoqia-branches",
           "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
           "paragraph_id": "c-nanshi-025-daoqia-branches:p003",
-          "quote": "溉字茂灌，撝弟子也。父坦，齊中書郎。溉少孤貧，與兄沼弟洽俱知名，起家王國左常侍。",
           "subject_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0000",
-          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011"
+          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/025-daoqia-branches.json"
         }
       ],
       "status": "source_attested",
@@ -404,9 +380,9 @@
           "chapter_id": "c-nanshi-025-daoqia-branches",
           "source_id": "s-nanshi-025-daoqia-branches-ws12757141",
           "paragraph_id": "c-nanshi-025-daoqia-branches:p003",
-          "quote": "溉字茂灌，撝弟子也。父坦，齊中書郎。溉少孤貧，與兄沼弟洽俱知名，起家王國左常侍。",
           "subject_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0025",
-          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011"
+          "object_person_mention_id": "c-nanshi-025-daoqia-branches:p003:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/025-daoqia-branches.json"
         }
       ],
       "status": "source_attested",

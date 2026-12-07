@@ -21,7 +21,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "根也，誠宜重其食，愛其命。民安則君安，民樂則君樂。自頃年以來。君威傷於桀、紂，君明暗於奸雄，君惠閉於群孽。無災而民命盡，無為而國財空，辜無罪，賞無功，使君有謬誤之愆，天為作妖。而諸公卿媚上以求愛，因民以求饒，導君於不義，敗政於淫俗，臣竊為痛心。今鄰國交好。四邊無事，當務息",
       "paragraph_ids": [
         "c-sanguozhi-061-lukai:line026",
         "c-sanguozhi-061-lukai:line052",
@@ -65,7 +64,12 @@
       "book_id": "b-sanguozhi-061",
       "chapter_id": "c-sanguozhi-061-lukai",
       "source_id": "s-sanguozhi-061-lukai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/061-lukai.json",
+      "quote_span": [
+        48,
+        184
+      ]
     },
     {
       "number": 65,
@@ -76,7 +80,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "也！」起對曰：「在德不在險。昔三苗氏左洞庭，右彭蠡，德義不修，禹滅之。夏桀之居，左河濟，右泰華，伊闕在其南，羊腸在其北，修政不仁，湯放之。殷紂之國，左孟門，右太行，常山在其北，大河經其南，修政不德，武王殺之。由此觀之，在德不在險。若君不修德，舟中之人盡為敵國也。」武侯曰：「",
       "paragraph_ids": [
         "c-shiji-065-sun:p010"
       ],
@@ -100,7 +103,12 @@
       "book_id": "b-shiji-065",
       "chapter_id": "c-shiji-065-sun",
       "source_id": "s-shiji-065-sun",
-      "work_title": "史記"
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/065.json",
+      "quote_span": [
+        76,
+        213
+      ]
     }
   ],
   "table_occurrences": [],
@@ -110,51 +118,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-061",
       "source_id": "s-sanguozhi-061-lukai",
-      "source": {
-        "title": "三國志卷六十一·吳書十六",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085162",
-        "revision_id": 2085162,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第21至63行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi061-pan-lu/sanguozhi061-ws2085162.wikitext",
-        "raw_file_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "wikitext_sha256": "74eec1dcbe3028be24f1c3dab8c1d732070b04883c2d9f7b9c39e67345ffcc86",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi061-lukai/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/061-lukai.json"
     },
     {
       "chapter_id": "c-shiji-065-sun",
       "work_id": "w-shiji",
       "book_id": "b-shiji-065",
       "source_id": "s-shiji-065-sun",
-      "source": {
-        "title": "史記／卷065",
-        "provider": "維基文庫",
-        "url": "https://zh.wikisource.org/wiki/史記/卷065",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=史記/卷065&oldid=2567048",
-        "revision_id": 2567048,
-        "accessed_on": "2026-10-09",
-        "extent": "14段正文，排除註釋版及2段導覽，無索隱述贊。",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫CC BY-SA 4.0，保留署名及固定版本。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "normalization": {
-          "character_conversion": {},
-          "editorial_readings": [],
-          "extraction_note": "取得時HTML與固定修訂一致，只去外緣空白。已核（即封）是正文括號文字，原樣保留，不當新增授爵事件。保留控棬、搏撠、擣虛、鉆火、贏糧、戰鬬等原字。",
-          "note": "全14段已核讀，未核可靠底本、影像或現代研究。"
-        }
-      }
+      "chapter_ref": "data/corpus/shiji/065.json"
     }
   ],
   "relations": [],

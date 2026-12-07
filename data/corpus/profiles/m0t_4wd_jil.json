@@ -23,8 +23,8 @@
           "chapter_id": "c-jinshu-098-shenchong",
           "source_id": "s-jinshu-098-shenchong",
           "paragraph_id": "c-jinshu-098-shenchong:line089",
-          "quote": "初，敦參軍熊甫見敦委任鳳，將有異圖，因酒酣謂敦曰：「開國承家，小人勿用，佞幸在位，鮮不敗業。」敦作色曰：「小人阿誰？」甫無懼容，因此告歸。臨與敦別，因歌曰：「徂風飆起蓋山陵，氛霧蔽日玉石焚。往事既去可長歎，念別惆悵復會難。」敦知其諷己而不納。",
-          "person_mention_id": "c-jinshu-098-shenchong:line089:m0005"
+          "person_mention_id": "c-jinshu-098-shenchong:line089:m0005",
+          "quote_passage_ref": "data/corpus/jinshu/098-shenchong.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "初，敦參軍熊甫見敦委任鳳，將有異圖，因酒酣謂敦曰：「開國承家，小人勿用，佞幸在位，鮮不敗業。」敦作色曰：「小人阿誰？」甫無懼容，因此告歸。臨與敦別，因歌曰：「徂風飆起蓋山陵，氛霧蔽日玉石焚。往事既去可長歎，念別惆悵",
       "paragraph_ids": [
         "c-jinshu-098-shenchong:line089"
       ],
@@ -103,7 +102,12 @@
       "book_id": "b-jinshu-098",
       "chapter_id": "c-jinshu-098-shenchong",
       "source_id": "s-jinshu-098-shenchong",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/098-shenchong.json",
+      "quote_span": [
+        0,
+        107
+      ]
     }
   ],
   "table_occurrences": [],
@@ -113,27 +117,7 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-098",
       "source_id": "s-jinshu-098-shenchong",
-      "source": {
-        "title": "晉書卷九十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2614273",
-        "revision_id": 2614273,
-        "accessed_on": "2026-10-18",
-        "extent": "卷九十八沈充題下完整傳文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文及維基文庫數位轉錄；保留見證歸屬。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂2614273原文，國圖乾隆四年武英殿刊本對讀。",
-        "wikitext_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "raw_path": "sources/jinshu/wikisource-2614273-raw.wikitext",
-        "raw_file_sha256": "019eb1b16d5b12d4fac53fe1c94cb23ef4794434faa88ce8222576f948f4ca36",
-        "collation_witnesses": [
-          "source-evidence/jin098-shenchong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/098-shenchong.json"
     }
   ],
   "relations": [],

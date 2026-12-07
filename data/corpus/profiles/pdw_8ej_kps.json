@@ -8,11 +8,52 @@
   "names": [
     "光烈皇后",
     "光烈陰皇后",
-    "麗華"
+    "麗華",
+    "陰皇后",
+    "陰麗華"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 2,
+      "category": "",
+      "title": "顯宗孝明帝紀（傳首父母）",
+      "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-002-mingdi-parentage:p001"
+      ],
+      "mention_ids": [
+        "c-houhanshu-002-mingdi-parentage:p001:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-002-mingdi-parentage:p001:m0017": "c-houhanshu-002-mingdi-parentage:p001"
+      },
+      "mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "mention_ids": [
+            "c-houhanshu-002-mingdi-parentage:p001:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "chapter_id": "c-houhanshu-002-mingdi-parentage",
+      "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/002-mingdi-parentage.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    },
     {
       "number": 10,
       "category": "",
@@ -22,7 +63,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "光烈陰皇后諱麗華",
       "paragraph_ids": [
         "c-houhanshu-010-zixiang-yin:p001"
       ],
@@ -55,7 +95,51 @@
       "book_id": "b-houhanshu-010a",
       "chapter_id": "c-houhanshu-010-zixiang-yin",
       "source_id": "s-houhanshu-010-zixiang-yin-ws8737760",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010-zixiang-yin.json",
+      "quote_span": [
+        0,
+        8
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "光烈陰皇后紀（光武婚配）",
+      "paragraph_id": "c-houhanshu-010a-yin-lihua-marriage:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010a-yin-lihua-marriage:p001"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010a-yin-lihua-marriage:p001:m0047"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010a-yin-lihua-marriage:p001:m0047": "c-houhanshu-010a-yin-lihua-marriage:p001"
+      },
+      "mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0047",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0047",
+          "mention_ids": [
+            "c-houhanshu-010a-yin-lihua-marriage:p001:m0047"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "chapter_id": "c-houhanshu-010a-yin-lihua-marriage",
+      "source_id": "s-houhanshu-010a-yin-lihua-marriage-ws8737760",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010a-yin-lihua-marriage.json",
+      "quote_span": [
+        12,
+        73
+      ]
     },
     {
       "number": 42,
@@ -66,7 +150,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "恭王強、沛獻王輔、濟南安王康、阜陵質王延、中山簡王焉，許美人生楚王英，光烈皇后生顯宗、東平憲王蒼、廣陵思王荊",
       "paragraph_ids": [
         "c-houhanshu-042-zixiang-hou:p001"
       ],
@@ -90,69 +173,110 @@
       "book_id": "b-houhanshu-042",
       "chapter_id": "c-houhanshu-042-zixiang-hou",
       "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
-      "work_title": "後漢書"
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/042-zixiang-hou.json",
+      "quote_span": [
+        14,
+        68
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-houhanshu-002-mingdi-parentage",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-002",
+      "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+      "chapter_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+    },
+    {
       "chapter_id": "c-houhanshu-010-zixiang-yin",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-010a",
       "source_id": "s-houhanshu-010-zixiang-yin-ws8737760",
-      "source": {
-        "title": "後漢書卷10·光烈陰皇后名麗華",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=8737760",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=8737760",
-        "revision_id": 8737760,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "子響傳特定身分、斷事或用典的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/qi020-consort-audit/hou10-ws8737760.wikitext",
-        "raw_file_sha256": "2704d36cf6a11af9599e259603dba0ac330a092235df35061c36baa4795d396f",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "光烈陰皇后名麗華"
-      }
+      "chapter_ref": "data/corpus/houhanshu/010-zixiang-yin.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010a-yin-lihua-marriage",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "source_id": "s-houhanshu-010a-yin-lihua-marriage-ws8737760",
+      "chapter_ref": "data/corpus/houhanshu/010a-yin-lihua-marriage.json"
     },
     {
       "chapter_id": "c-houhanshu-042-zixiang-hou",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-042",
       "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
-      "source": {
-        "title": "後漢書卷42·廣陵思王荊生母、母兄及賜諡",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1549947",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1549947",
-        "revision_id": 1549947,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "子響傳特定身分、斷事或用典的原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanqi040-zixiang/ws1549947.wikitext",
-        "raw_file_sha256": "7538969260fdf5e6bc77797f163e273b0f8eae56b6383524517f08a523fecbd2",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "廣陵思王荊生母、母兄及賜諡"
-      }
+      "chapter_ref": "data/corpus/houhanshu/042-zixiang-hou.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-houhan002-mingdi-mother",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "pdw_8ej_kps",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陰皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母陰皇后"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主為顯宗，陰皇后為其生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan010a-yin-lihua-spouse",
+      "subject_person_id": "pdw_8ej_kps",
+      "object_person_id": "6c9_c43_555",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂納后於宛當成里"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-yin-lihua-marriage-ws8737760",
+          "chapter_id": "c-houhanshu-010a-yin-lihua-marriage",
+          "paragraph_id": "c-houhanshu-010a-yin-lihua-marriage:p001",
+          "subject_person_mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0047",
+          "object_person_mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-yin-lihua-marriage:p001",
+            "start": 59,
+            "end": 67,
+            "surface": "遂納后於宛當成里"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-yin-lihua-marriage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段敘事主體光武，明列欲娶陰麗華，繼言更始元年遂納后；婚配另有明文，並非由生子倒推。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nanqi040-zixiang-hou-mother",
       "subject_person_id": "6c9_c43_555_A",
@@ -169,7 +293,6 @@
           "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
           "chapter_id": "c-houhanshu-042-zixiang-hou",
           "paragraph_id": "c-houhanshu-042-zixiang-hou:p001",
-          "quote": "光武皇帝十一子：郭皇后生東海恭王強、沛獻王輔、濟南安王康、阜陵質王延、中山簡王焉，許美人生楚王英，光烈皇后生顯宗、東平憲王蒼、廣陵思王荊",
           "subject_person_mention_id": "c-houhanshu-042-zixiang-hou:p001:m0063",
           "object_person_mention_id": "c-houhanshu-042-zixiang-hou:p001:m0049",
           "relationship_anchor": {
@@ -177,7 +300,8 @@
             "surface": "光烈皇后生",
             "start": 49,
             "end": 54
-          }
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/042-zixiang-hou.json"
         }
       ],
       "status": "source_attested",
@@ -188,8 +312,10 @@
     }
   ],
   "related_people": {
+    "6c9_c43_555": "劉秀",
     "6c9_c43_555_A": "劉荊（廣陵思王）",
-    "pdw_8ej_kps": "陰麗華（漢光烈皇后）"
+    "pdw_8ej_kps": "陰麗華（漢光烈皇后）",
+    "rdh_7yg_9xk": "劉莊"
   },
   "dates": [],
   "name_components": [
@@ -200,19 +326,83 @@
       "additional_names": [],
       "chapter_id": "c-houhanshu-010-zixiang-yin",
       "paragraph_id": "c-houhanshu-010-zixiang-yin:p001",
-      "quote": "光烈陰皇后諱麗華",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "陰",
       "work_id": "w-houhanshu",
       "book_id": "b-houhanshu-010a",
-      "source_id": "s-houhanshu-010-zixiang-yin-ws8737760"
+      "source_id": "s-houhanshu-010-zixiang-yin-ws8737760",
+      "quote_passage_ref": "data/corpus/houhanshu/010-zixiang-yin.json"
     }
   ],
   "person_ids": [
     "pdw_8ej_kps"
   ],
   "preferred_relations": [
+    {
+      "id": "a-houhan002-mingdi-mother",
+      "subject_person_id": "rdh_7yg_9xk",
+      "object_person_id": "pdw_8ej_kps",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母陰皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-002",
+          "source_id": "s-houhanshu-002-mingdi-parentage-ws2565683",
+          "chapter_id": "c-houhanshu-002-mingdi-parentage",
+          "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+          "subject_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0000",
+          "object_person_mention_id": "c-houhanshu-002-mingdi-parentage:p001:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-002-mingdi-parentage:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "母陰皇后"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/002-mingdi-parentage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳主為顯宗，陰皇后為其生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhan010a-yin-lihua-spouse",
+      "subject_person_id": "pdw_8ej_kps",
+      "object_person_id": "6c9_c43_555",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂納后於宛當成里"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-010a",
+          "source_id": "s-houhanshu-010a-yin-lihua-marriage-ws8737760",
+          "chapter_id": "c-houhanshu-010a-yin-lihua-marriage",
+          "paragraph_id": "c-houhanshu-010a-yin-lihua-marriage:p001",
+          "subject_person_mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0047",
+          "object_person_mention_id": "c-houhanshu-010a-yin-lihua-marriage:p001:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-010a-yin-lihua-marriage:p001",
+            "start": 59,
+            "end": 67,
+            "surface": "遂納后於宛當成里"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/010a-yin-lihua-marriage.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本段敘事主體光武，明列欲娶陰麗華，繼言更始元年遂納后；婚配另有明文，並非由生子倒推。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nanqi040-zixiang-hou-mother",
       "subject_person_id": "6c9_c43_555_A",
@@ -229,7 +419,6 @@
           "source_id": "s-houhanshu-042-zixiang-hou-ws1549947",
           "chapter_id": "c-houhanshu-042-zixiang-hou",
           "paragraph_id": "c-houhanshu-042-zixiang-hou:p001",
-          "quote": "光武皇帝十一子：郭皇后生東海恭王強、沛獻王輔、濟南安王康、阜陵質王延、中山簡王焉，許美人生楚王英，光烈皇后生顯宗、東平憲王蒼、廣陵思王荊",
           "subject_person_mention_id": "c-houhanshu-042-zixiang-hou:p001:m0063",
           "object_person_mention_id": "c-houhanshu-042-zixiang-hou:p001:m0049",
           "relationship_anchor": {
@@ -237,7 +426,8 @@
             "surface": "光烈皇后生",
             "start": 49,
             "end": 54
-          }
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/042-zixiang-hou.json"
         }
       ],
       "status": "source_attested",

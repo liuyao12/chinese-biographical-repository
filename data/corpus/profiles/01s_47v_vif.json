@@ -39,8 +39,8 @@
           "chapter_id": "c-sanguozhi-058-lukang",
           "source_id": "s-sanguozhi-058-lukang",
           "paragraph_id": "c-sanguozhi-058-lukang:line075",
-          "quote": "夫俊乂者，國家之良寶，社稷之貴資。庶政所以倫敘，四門所以穆清也。故大司農樓玄、散騎中常侍王蕃、少府李勖，皆當世秀穎，一時顯器，既蒙初寵，從容列位，而並旋受誅殛，或圮族替祀，或投棄荒裔。蓋《周禮》有赦賢之辟，《春秋》有宥善之義。",
-          "person_mention_id": "c-sanguozhi-058-lukang:line075:m0049"
+          "person_mention_id": "c-sanguozhi-058-lukang:line075:m0049",
+          "quote_passage_ref": "data/corpus/sanguozhi/058-lukang.json"
         }
       ],
       "attestations": [
@@ -72,7 +72,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "一月，左丞相陸凱卒。遣監軍虞汜、威南將軍薛珝、蒼梧太守陶璜由荊州，監軍李勗、督軍徐存從建安海道，皆就合浦擊交阯。",
       "paragraph_ids": [
         "c-sanguozhi-048-sun-hao:p017",
         "c-sanguozhi-048-sun-hao:p018",
@@ -134,7 +133,12 @@
       "book_id": "b-sanguozhi-048",
       "chapter_id": "c-sanguozhi-048-sun-hao",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json",
+      "quote_span": [
+        34,
+        90
+      ]
     },
     {
       "number": 58,
@@ -145,7 +149,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "貴資。庶政所以倫敘，四門所以穆清也。故大司農樓玄、散騎中常侍王蕃、少府李勖，皆當世秀穎，一時顯器，既蒙初寵，從容列位，而並旋受誅殛，或圮族替祀，或投棄荒裔。蓋《周禮》有赦賢之辟，《春秋》有宥善之義。",
       "paragraph_ids": [
         "c-sanguozhi-058-lukang:line075",
         "c-sanguozhi-058-lukang:line077"
@@ -179,7 +182,12 @@
       "book_id": "b-sanguozhi-058",
       "chapter_id": "c-sanguozhi-058-lukang",
       "source_id": "s-sanguozhi-058-lukang",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json",
+      "quote_span": [
+        14,
+        113
+      ]
     }
   ],
   "table_occurrences": [],
@@ -189,54 +197,14 @@
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-048",
       "source_id": "s-sanguozhi-048-sun-hao-ws2085142",
-      "source": {
-        "title": "三國志卷四十八·孫皓",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085142",
-        "revision_id": 2085142,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷四十八·孫皓",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi048-roll/ws2085142.wikitext",
-        "raw_file_sha256": "2a0ed9c69dc827d835ac2444f18f35fb8815f54b94eb1a1346246808d18d6d1c",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi048-roll/main-reading.json",
-          "source-evidence/sanguozhi048-roll/close-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/048-sun-hao.json"
     },
     {
       "chapter_id": "c-sanguozhi-058-lukang",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-058",
       "source_id": "s-sanguozhi-058-lukang",
-      "source": {
-        "title": "三國志卷五十八·吳書十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2131313",
-        "revision_id": 2131313,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第60至87行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi058-lu/sanguozhi058-ws2131313.wikitext",
-        "raw_file_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "wikitext_sha256": "8bc2076ba31052c04c70204ac931fa655ed6b4e11c842ae2742ba05bb7b9aa10",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi058-lukang/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/058-lukang.json"
     }
   ],
   "relations": [],

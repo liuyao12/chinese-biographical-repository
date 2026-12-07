@@ -46,8 +46,8 @@
           "chapter_id": "c-nanshi-021-wangchong",
           "source_id": "s-nanshi-021-wangchong-ws1752646",
           "paragraph_id": "c-nanshi-021-wangchong:p001",
-          "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊之中，聲名籍甚。",
-          "person_mention_id": "c-nanshi-021-wangchong:p001:m0011"
+          "person_mention_id": "c-nanshi-021-wangchong:p001:m0011",
+          "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "chapter_id": "c-nanshi-021-wangxi",
           "source_id": "s-nanshi-021-wangxi-ws1752646",
           "paragraph_id": "c-nanshi-021-wangxi:p001",
-          "quote": "錫字寡光，位太子左衛率、江夏內史，高自位遇。太尉江夏王義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
-          "person_mention_id": "c-nanshi-021-wangxi:p001:m0062"
+          "person_mention_id": "c-nanshi-021-wangxi:p001:m0062",
+          "quote_passage_ref": "data/corpus/nanshi/021-wangxi.json"
         }
       ],
       "status": "source_attested",
@@ -117,7 +117,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "王沖字長深，琅邪臨沂人也。祖僧衍，齊侍中。父茂璋，梁給事黃門侍郎。沖母，梁武帝妹新安穆公主，卒於齊世，武帝以沖偏孤，深所鍾愛。年十八，起家梁祕書郎。尋為永嘉太守。入為太子舍人，以父憂去職。服闋，除太尉臨川王府外兵參軍、東宮領直。累遷",
       "paragraph_ids": [
         "c-chenshu-017-wangchong-complete:p001"
       ],
@@ -141,7 +140,12 @@
       "book_id": "b-chenshu-017",
       "chapter_id": "c-chenshu-017-wangchong-complete",
       "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json",
+      "quote_span": [
+        0,
+        116
+      ]
     },
     {
       "number": 21,
@@ -152,7 +156,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊",
       "paragraph_ids": [
         "c-nanshi-021-wangchong:p001"
       ],
@@ -176,7 +179,12 @@
       "book_id": "b-nanshi-021",
       "chapter_id": "c-nanshi-021-wangchong",
       "source_id": "s-nanshi-021-wangchong-ws1752646",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/021-wangchong.json",
+      "quote_span": [
+        0,
+        113
+      ]
     },
     {
       "number": 21,
@@ -187,7 +195,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
       "paragraph_ids": [
         "c-nanshi-021-wangxi:p001"
       ],
@@ -211,7 +218,12 @@
       "book_id": "b-nanshi-021",
       "chapter_id": "c-nanshi-021-wangxi",
       "source_id": "s-nanshi-021-wangxi-ws1752646",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/021-wangxi.json",
+      "quote_span": [
+        27,
+        75
+      ]
     }
   ],
   "table_occurrences": [],
@@ -221,81 +233,21 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-017",
       "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
-      "source": {
-        "title": "陳書卷十七·王沖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1544244",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1544244",
-        "revision_id": 1544244,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "陳書卷十七·王沖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/chenshu/chenshu017-ws1544244.wikitext",
-        "raw_file_sha256": "8d95f1fe792049025076c024e18aec87f8fd42ac2d05afea063555680e852328"
-      }
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json"
     },
     {
       "chapter_id": "c-nanshi-021-wangchong",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-021",
       "source_id": "s-nanshi-021-wangchong-ws1752646",
-      "source": {
-        "title": "南史卷二十一·王沖",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "revision_id": 1752646,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定修訂1752646，武英殿本書影逐項參記。",
-        "extent": "逐讀第109行分題至第119行分題前。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "===玄孫 -{沖}-===至====-{沖}-第十二子 瑒====之前。",
-        "wikitext_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "raw_path": "sources/nanshi/nanshi021-ws1752646.wikitext",
-        "raw_file_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/021-wangchong.json"
     },
     {
       "chapter_id": "c-nanshi-021-wangxi",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-021",
       "source_id": "s-nanshi-021-wangxi-ws1752646",
-      "source": {
-        "title": "南史卷二十一·王錫傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1752646",
-        "revision_id": 1752646,
-        "accessed_on": "2026-11-20",
-        "edition": "維基文庫固定修訂1752646，武英殿本書影逐項參記。",
-        "extent": "固定修訂1752646，數位標題37與41之間第39行完整原段。末句轉引下篇「弘少子僧達」。",
-        "text_scope": "complete_biographical_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "===弘子 錫===",
-        "wikitext_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "raw_path": "sources/nanshi/nanshi021-ws1752646.wikitext",
-        "raw_file_sha256": "d377274faea65e6901368f9d913e639bbbbc6fe6080a173be2b258e8bcfad718",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/021-wangxi.json"
     }
   ],
   "relations": [
@@ -315,9 +267,9 @@
           "chapter_id": "c-chenshu-017-wangchong-complete",
           "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
           "paragraph_id": "c-chenshu-017-wangchong-complete:p001",
-          "quote": "王沖字長深，琅邪臨沂人也。祖僧衍，齊侍中。父茂璋，梁給事黃門侍郎。沖母，梁武帝妹新安穆公主，卒於齊世，武帝以沖偏孤，深所鍾愛。年十八，起家梁祕書郎。尋為永嘉太守。入為太子舍人，以父憂去職。服闋，除太尉臨川王府外兵參軍、東宮領直。累遷太子洗馬、中舍人。出為招遠將軍、衡陽內史。遷武威將軍、安成嗣王長史、長沙內史，將軍如故。王薨於湘州，仍以沖監湘州事。入為太子庶子。遷給事黃門侍郎。大同三年，以帝甥賜爵安東亭侯，邑一百五十戶。歷明威將軍、南郡太守、太子中庶子、侍中。出監吳郡，滿歲即真。徵為通直散騎常侍，兼左民尚書。出為明威將軍、輕車當陽公府長史、江夏太守，行郢州事。遷平西邵陵王長史。轉驃騎廬陵王長史、南郡太守。王薨，行州府事。梁元帝鎮荊州，為鎮西長史，將軍、太守如故。沖性和順，事上謹肅，習於法令，政在平理，佐藩两人，鮮有失德，雖無赫赫之譽，久而見思，由是推重，累居二千石。又曉音樂，習歌舞，善與人交，貴游之中，聲名藉甚。",
           "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0000",
-          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0014"
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
         }
       ],
       "status": "source_attested",
@@ -343,7 +295,6 @@
           "chapter_id": "c-nanshi-021-wangchong",
           "source_id": "s-nanshi-021-wangchong-ws1752646",
           "paragraph_id": "c-nanshi-021-wangchong:p001",
-          "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊之中，聲名籍甚。",
           "subject_person_mention_id": "c-nanshi-021-wangchong:p001:m0002",
           "object_person_mention_id": "c-nanshi-021-wangchong:p001:m0011",
           "relationship_anchor": {
@@ -351,7 +302,8 @@
             "start": 10,
             "end": 13,
             "surface": "祖僧衍"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -376,7 +328,6 @@
           "chapter_id": "c-nanshi-021-wangchong",
           "source_id": "s-nanshi-021-wangchong-ws1752646",
           "paragraph_id": "c-nanshi-021-wangchong:p001",
-          "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊之中，聲名籍甚。",
           "subject_person_mention_id": "c-nanshi-021-wangchong:p001:m0019",
           "object_person_mention_id": "c-nanshi-021-wangchong:p001:m0011",
           "relationship_anchor": {
@@ -384,7 +335,8 @@
             "start": 10,
             "end": 21,
             "surface": "祖僧衍，位侍中。父茂璋"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -416,7 +368,6 @@
           "chapter_id": "c-nanshi-021-wangxi",
           "source_id": "s-nanshi-021-wangxi-ws1752646",
           "paragraph_id": "c-nanshi-021-wangxi:p001",
-          "quote": "錫字寡光，位太子左衛率、江夏內史，高自位遇。太尉江夏王義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
           "subject_person_mention_id": "c-nanshi-021-wangxi:p001:m0062",
           "object_person_mention_id": "c-nanshi-021-wangxi:p001:m0059",
           "relationship_anchor": {
@@ -424,7 +375,8 @@
             "start": 59,
             "end": 64,
             "surface": "僧亮弟僧衍"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangxi.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -464,7 +416,6 @@
           "chapter_id": "c-nanshi-021-wangxi",
           "source_id": "s-nanshi-021-wangxi-ws1752646",
           "paragraph_id": "c-nanshi-021-wangxi:p001",
-          "quote": "錫字寡光，位太子左衛率、江夏內史，高自位遇。太尉江夏王義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
           "subject_person_mention_id": "c-nanshi-021-wangxi:p001:m0062",
           "object_person_mention_id": "c-nanshi-021-wangxi:p001:m0059",
           "relationship_anchor": {
@@ -474,7 +425,8 @@
             "surface": "僧亮弟僧衍"
           },
           "source_assertion_id": "a-nanshi021-wangxi-39-59",
-          "source_term": "僧亮弟僧衍"
+          "source_term": "僧亮弟僧衍",
+          "quote_passage_ref": "data/corpus/nanshi/021-wangxi.json"
         },
         {
           "work_id": "w-nanshi",
@@ -482,7 +434,6 @@
           "chapter_id": "c-nanshi-021-wangxi",
           "source_id": "s-nanshi-021-wangxi-ws1752646",
           "paragraph_id": "c-nanshi-021-wangxi:p001",
-          "quote": "錫字寡光，位太子左衛率、江夏內史，高自位遇。太尉江夏王義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
           "subject_person_mention_id": "c-nanshi-021-wangxi:p001:m0046",
           "object_person_mention_id": "c-nanshi-021-wangxi:p001:m0032",
           "relationship_anchor": {
@@ -492,7 +443,8 @@
             "surface": "子僧亮"
           },
           "source_assertion_id": "a-nanshi021-wangxi-39-45",
-          "source_term": "子僧亮"
+          "source_term": "子僧亮",
+          "quote_passage_ref": "data/corpus/nanshi/021-wangxi.json"
         }
       ],
       "status": "contextual_provisional",
@@ -518,9 +470,9 @@
           "chapter_id": "c-chenshu-017-wangchong-complete",
           "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
           "paragraph_id": "c-chenshu-017-wangchong-complete:p001",
-          "quote": "王沖字長深，琅邪臨沂人也。祖僧衍，齊侍中。父茂璋，梁給事黃門侍郎。沖母，梁武帝妹新安穆公主，卒於齊世，武帝以沖偏孤，深所鍾愛。年十八，起家梁祕書郎。尋為永嘉太守。入為太子舍人，以父憂去職。服闋，除太尉臨川王府外兵參軍、東宮領直。累遷太子洗馬、中舍人。出為招遠將軍、衡陽內史。遷武威將軍、安成嗣王長史、長沙內史，將軍如故。王薨於湘州，仍以沖監湘州事。入為太子庶子。遷給事黃門侍郎。大同三年，以帝甥賜爵安東亭侯，邑一百五十戶。歷明威將軍、南郡太守、太子中庶子、侍中。出監吳郡，滿歲即真。徵為通直散騎常侍，兼左民尚書。出為明威將軍、輕車當陽公府長史、江夏太守，行郢州事。遷平西邵陵王長史。轉驃騎廬陵王長史、南郡太守。王薨，行州府事。梁元帝鎮荊州，為鎮西長史，將軍、太守如故。沖性和順，事上謹肅，習於法令，政在平理，佐藩两人，鮮有失德，雖無赫赫之譽，久而見思，由是推重，累居二千石。又曉音樂，習歌舞，善與人交，貴游之中，聲名藉甚。",
           "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0000",
-          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0014"
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0014",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
         }
       ],
       "status": "source_attested",
@@ -546,7 +498,6 @@
           "chapter_id": "c-nanshi-021-wangchong",
           "source_id": "s-nanshi-021-wangchong-ws1752646",
           "paragraph_id": "c-nanshi-021-wangchong:p001",
-          "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊之中，聲名籍甚。",
           "subject_person_mention_id": "c-nanshi-021-wangchong:p001:m0002",
           "object_person_mention_id": "c-nanshi-021-wangchong:p001:m0011",
           "relationship_anchor": {
@@ -554,7 +505,8 @@
             "start": 10,
             "end": 13,
             "surface": "祖僧衍"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -579,7 +531,6 @@
           "chapter_id": "c-nanshi-021-wangchong",
           "source_id": "s-nanshi-021-wangchong-ws1752646",
           "paragraph_id": "c-nanshi-021-wangchong:p001",
-          "quote": "沖字長深，弘玄孫也。祖僧衍，位侍中。父茂璋字胤光，仕梁位給事黃門侍郎。沖母，梁武帝妹新安公主，卒于齊世。武帝深鍾愛沖，賜爵東安亭侯。累遷侍中，南郡太守。習于法令，政號平理，雖無赫赫之譽，久而見思。曉音樂，習歌舞，善與人交，貴遊之中，聲名籍甚。",
           "subject_person_mention_id": "c-nanshi-021-wangchong:p001:m0019",
           "object_person_mention_id": "c-nanshi-021-wangchong:p001:m0011",
           "relationship_anchor": {
@@ -587,7 +538,8 @@
             "start": 10,
             "end": 21,
             "surface": "祖僧衍，位侍中。父茂璋"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",
@@ -619,7 +571,6 @@
           "chapter_id": "c-nanshi-021-wangxi",
           "source_id": "s-nanshi-021-wangxi-ws1752646",
           "paragraph_id": "c-nanshi-021-wangxi:p001",
-          "quote": "錫字寡光，位太子左衛率、江夏內史，高自位遇。太尉江夏王義恭當朝，錫箕踞大坐，殆無推敬。卒，子僧亮嗣，齊受禪，降爵爲侯。僧亮弟僧衍，位侍中。弘少子僧達。",
           "subject_person_mention_id": "c-nanshi-021-wangxi:p001:m0062",
           "object_person_mention_id": "c-nanshi-021-wangxi:p001:m0059",
           "relationship_anchor": {
@@ -627,7 +578,8 @@
             "start": 59,
             "end": 64,
             "surface": "僧亮弟僧衍"
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/021-wangxi.json"
         }
       ],
       "interpretation_note": "依原句的親屬詞、人物位置及同卷前後文。",

@@ -23,7 +23,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "醉，徑造高陽池。日莫倒載歸，茗艼無所知。復能乘駿馬，倒箸白接籬。舉手問葛彊，何如并州兒？",
       "paragraph_ids": [
         "c-shishuoxinyu-023-jin043-shanjian:gloss",
         "c-shishuoxinyu-023-jin043-shanjian:song"
@@ -57,7 +56,12 @@
       "book_id": "b-shishuoxinyu-023",
       "chapter_id": "c-shishuoxinyu-023-jin043-shanjian",
       "source_id": "s-shishuoxinyu-023-jin043-shanjian",
-      "work_title": "世說新語"
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/023-jin043-shanjian.json",
+      "quote_span": [
+        4,
+        48
+      ]
     },
     {
       "number": 43,
@@ -68,7 +72,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "許，往至高陽池。日夕倒載歸，酩酊無所知。時時能騎馬，倒著白接䍦。舉鞭問葛疆：何如并州兒？」疆家在并州，簡愛將也。",
       "paragraph_ids": [
         "c-jinshu-043-shanjian:line054"
       ],
@@ -101,7 +104,12 @@
       "book_id": "b-jinshu-043",
       "chapter_id": "c-jinshu-043-shanjian",
       "source_id": "s-jinshu-043-shanjian",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/043-shanjian.json",
+      "quote_span": [
+        116,
+        172
+      ]
     }
   ],
   "table_occurrences": [],
@@ -111,52 +119,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-043",
       "source_id": "s-jinshu-043-shanjian",
-      "source": {
-        "title": "晉書卷四十三",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2618531",
-        "revision_id": 2618531,
-        "accessed_on": "2026-11-21",
-        "edition": "使用維基文庫固定修訂，武英殿本另行對校。",
-        "extent": "自原文第50行至第56行，題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "sources/witnesses/jin043-ws2618531.wikitext",
-        "raw_file_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "wikitext_sha256": "d9ab0781004dc723ae243bb2bac47695d2736fd7b595ec472d5ffde62a04d0fe",
-        "collation_witnesses": [
-          "source-evidence/jin043-shanxia/reading.json",
-          "source-evidence/jin043-shanjian/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/043-shanjian.json"
     },
     {
       "chapter_id": "c-shishuoxinyu-023-jin043-shanjian",
       "work_id": "w-shishuoxinyu",
       "book_id": "b-shishuoxinyu-023",
       "source_id": "s-shishuoxinyu-023-jin043-shanjian",
-      "source": {
-        "title": "世說新語任誕及劉注襄陽記",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2274839",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2274839",
-        "revision_id": 2274839,
-        "accessed_on": "2026-11-21",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/jin043-wangrong-main/external/ren-ws2274839.wikitext",
-        "raw_file_sha256": "9fbdb1a23ed6e1f1510ebe52d2987873ad1ff65d027a4a55d8f64ffadeb8fdd0",
-        "wikitext_sha256": "9fbdb1a23ed6e1f1510ebe52d2987873ad1ff65d027a4a55d8f64ffadeb8fdd0"
-      }
+      "chapter_ref": "data/corpus/shishuoxinyu/023-jin043-shanjian.json"
     }
   ],
   "relations": [],

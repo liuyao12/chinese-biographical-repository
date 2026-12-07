@@ -46,8 +46,8 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
-          "person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015"
+          "person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -94,8 +94,8 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
-          "person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015"
+          "person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -122,8 +122,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
-          "quote": "長子暄，卒於尚書郎。",
-          "person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002"
+          "person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "attestations": [
@@ -166,7 +166,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
       "paragraph_ids": [
         "c-suishu-048-yangsu-family-context:p001"
       ],
@@ -190,7 +189,12 @@
       "book_id": "b-suishu-048",
       "chapter_id": "c-suishu-048-yangsu-family-context",
       "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
-      "work_title": "隋書"
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/048-yangsu-family-context.json",
+      "quote_span": [
+        0,
+        41
+      ]
     },
     {
       "number": 58,
@@ -201,7 +205,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "長子暄，卒於尚書郎。",
       "paragraph_ids": [
         "c-weishu-weishou-058-yangjin:p023",
         "c-weishu-weishou-058-yangjin:p024"
@@ -235,7 +238,12 @@
       "book_id": "b-weishu-weishou-058",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
-      "work_title": "魏書（魏收）"
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/058-yangjin.json",
+      "quote_span": [
+        0,
+        10
+      ]
     }
   ],
   "table_occurrences": [],
@@ -245,55 +253,14 @@
       "work_id": "w-suishu",
       "book_id": "b-suishu-048",
       "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
-      "source": {
-        "title": "隋書卷48·楊素傳首",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=11122997",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=11122997",
-        "revision_id": 11122997,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "取傳題、傳首父祖或君臣同指原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nanshi024-wangmeng/ws11122997.wikitext",
-        "raw_file_sha256": "303c5dfd7a5edf8d9b074daff42a53e4fecc77c8eff0a1863a52a20903517d41",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "按原碼點投影。移除單字字形與專名模板、連結界符及校記正文；改字的圓括、方括和原字仍存。"
-        },
-        "section_locator": "楊素傳首"
-      }
+      "chapter_ref": "data/corpus/suishu/048-yangsu-family-context.json"
     },
     {
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
       "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
-      "source": {
-        "title": "魏書058：津及遁逸謐遵彥、暐元讓、鈞近系完整單元",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?title=%E9%AD%8F%E6%9B%B8%2F%E5%8D%B758&oldid=2087998",
-        "permalink": "https://zh.wikisource.org/w/index.php?title=%E9%AD%8F%E6%9B%B8%2F%E5%8D%B758&oldid=2087998",
-        "revision_id": 2087998,
-        "raw_path": "sources/weishu-weishou/weishu058-ws2087998.wikitext",
-        "raw_file_sha256": "a53ae2dbced88decaa460fbf34f87bb5e65a0b37b524480cb362a3bebb1bc19d",
-        "accessed_on": "2026-10-22",
-        "edition": "維基文庫固定數位轉錄；實際版本底本未確認，未圖校",
-        "extent": "固定2087998，自順弟津節題至史評前全部26正文段、4網站現代校勘；不稱全卷。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文；數位見證及網站校勘署名依維基文庫CC BY-SA4.0與附加條款保留",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保原字與標點；段落按固定raw非空正文行。只分離網站ref校勘，原ref全文連raw位於annotation，逐字映射無摘要。"
-        }
-      }
+      "chapter_ref": "data/corpus/weishu-weishou/058-yangjin.json"
     }
   ],
   "relations": [
@@ -314,7 +281,6 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
           "subject_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0000",
           "object_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
           "relationship_anchor": {
@@ -322,7 +288,8 @@
             "surface": "祖暄",
             "start": 14,
             "end": 16
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -348,7 +315,6 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
           "subject_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0029",
           "object_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
           "relationship_anchor": {
@@ -356,7 +322,8 @@
             "surface": "祖暄，魏輔國將軍、諫議大夫。父敷",
             "start": 14,
             "end": 30
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -403,9 +370,9 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p024",
-          "quote": "暄弟穆，華州別駕。",
           "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0002",
-          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0000"
+          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0000",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。"
@@ -437,8 +404,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p022",
-          "quote": "播族弟鈞。祖暉，庫部給事，稍遷洛州刺史。卒，贈弘農公，諡曰簡。父恩，河間太守。鈞頗有幹用，自廷尉正為長水校尉、中壘將軍、洛陽令。出除中山太守，入為司徒左長史。又除徐州、東荊州刺史，還為廷尉卿。拜恒州刺史，轉懷朔鎮將。所居以強濟稱。後為撫軍將軍、七兵尚書、北道行臺。卒，贈使持節、散騎常侍、車騎大將軍、左光祿大夫、華州刺史。",
-          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003"
+          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -446,8 +413,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
-          "quote": "長子暄，卒於尚書郎。",
-          "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002"
+          "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。",
@@ -480,7 +447,6 @@
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
-      "quote": "長子暄，卒於尚書郎。",
       "status": "contextual_provisional",
       "human_reviewed": false,
       "model": null,
@@ -536,8 +502,8 @@
                 "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
                 "chapter_id": "c-weishu-weishou-058-yangjin",
                 "paragraph_id": "c-weishu-weishou-058-yangjin:p022",
-                "quote": "播族弟鈞。祖暉，庫部給事，稍遷洛州刺史。卒，贈弘農公，諡曰簡。父恩，河間太守。鈞頗有幹用，自廷尉正為長水校尉、中壘將軍、洛陽令。出除中山太守，入為司徒左長史。又除徐州、東荊州刺史，還為廷尉卿。拜恒州刺史，轉懷朔鎮將。所居以強濟稱。後為撫軍將軍、七兵尚書、北道行臺。卒，贈使持節、散騎常侍、車騎大將軍、左光祿大夫、華州刺史。",
-                "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003"
+                "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003",
+                "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
               },
               {
                 "work_id": "w-weishu-weishou",
@@ -545,8 +511,8 @@
                 "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
                 "chapter_id": "c-weishu-weishou-058-yangjin",
                 "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
-                "quote": "長子暄，卒於尚書郎。",
-                "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002"
+                "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
+                "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
               }
             ],
             "source_frames": [
@@ -573,7 +539,8 @@
       },
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
-      "source_id": "s-weishu-weishou-058-yangjin-ws2087998"
+      "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
+      "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
     }
   ],
   "person_ids": [
@@ -597,7 +564,6 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
           "subject_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0000",
           "object_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
           "relationship_anchor": {
@@ -605,7 +571,8 @@
             "surface": "祖暄",
             "start": 14,
             "end": 16
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -631,7 +598,6 @@
           "source_id": "s-suishu-048-yangsu-family-context-ws11122997",
           "chapter_id": "c-suishu-048-yangsu-family-context",
           "paragraph_id": "c-suishu-048-yangsu-family-context:p001",
-          "quote": "楊素，字處道，弘農華陰人也。祖暄，魏輔國將軍、諫議大夫。父敷，周汾州刺史，沒於齊。",
           "subject_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0029",
           "object_person_mention_id": "c-suishu-048-yangsu-family-context:p001:m0015",
           "relationship_anchor": {
@@ -639,7 +605,8 @@
             "surface": "祖暄，魏輔國將軍、諫議大夫。父敷",
             "start": 14,
             "end": 30
-          }
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-yangsu-family-context.json"
         }
       ],
       "status": "source_attested",
@@ -686,9 +653,9 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p024",
-          "quote": "暄弟穆，華州別駕。",
           "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0002",
-          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0000"
+          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p024:m0000",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。"
@@ -720,8 +687,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p022",
-          "quote": "播族弟鈞。祖暉，庫部給事，稍遷洛州刺史。卒，贈弘農公，諡曰簡。父恩，河間太守。鈞頗有幹用，自廷尉正為長水校尉、中壘將軍、洛陽令。出除中山太守，入為司徒左長史。又除徐州、東荊州刺史，還為廷尉卿。拜恒州刺史，轉懷朔鎮將。所居以強濟稱。後為撫軍將軍、七兵尚書、北道行臺。卒，贈使持節、散騎常侍、車騎大將軍、左光祿大夫、華州刺史。",
-          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003"
+          "object_person_mention_id": "c-weishu-weishou-058-yangjin:p022:m0003",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         },
         {
           "work_id": "w-weishu-weishou",
@@ -729,8 +696,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
-          "quote": "長子暄，卒於尚書郎。",
-          "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002"
+          "subject_person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。",
@@ -779,8 +746,8 @@
           "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
           "chapter_id": "c-weishu-weishou-058-yangjin",
           "paragraph_id": "c-weishu-weishou-058-yangjin:p023",
-          "quote": "長子暄，卒於尚書郎。",
-          "person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002"
+          "person_mention_id": "c-weishu-weishou-058-yangjin:p023:m0002",
+          "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
         }
       ],
       "interpretation_note": "只存本段所報死亡；未明年不借津531，河陰莊帝初保原稱未指定元年，卒官不自動成任終。虛構誘捕被殺、禧平、吞洛周/榮破與陷關西均不作死亡。"

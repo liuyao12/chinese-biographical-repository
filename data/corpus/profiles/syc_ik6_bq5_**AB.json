@@ -23,8 +23,8 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044",
-          "quote": "雍爲相十九年，年七十六，赤烏六年卒。初疾微時，權令醫趙泉視之。拜其少子濟爲騎都尉。雍聞，悲曰：「泉善別生死，吾必不起，故上欲及吾目見濟拜也。」權素服臨吊，謚曰肅侯。長子邵早卒，次子裕有篤疾，少子濟嗣，無後，絶。永安元年，詔曰：「故丞相雍，至德忠賢，輔國以禮，而侯統廢絶。朕甚愍之。其以雍次子裕襲爵爲醴陵候，以明著舊勳。」",
-          "person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0090"
+          "person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0090",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "attestations": [
@@ -71,8 +71,8 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01",
-          "quote": "吴录曰：裕一名穆，终宜都太守。裕子荣。",
-          "person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0004"
+          "person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0004",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "attestations": [
@@ -118,7 +118,6 @@
       "raw_count": 5,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "必不起，故上欲及吾目見濟拜也。」權素服臨吊，謚曰肅侯。長子邵早卒，次子裕有篤疾，少子濟嗣，無後，絶。永安元年，詔曰：「故丞相雍，至德忠賢，輔國以禮，而侯統廢絶。朕甚愍之。其以雍次子裕襲爵爲醴陵候，以明著舊勳。」",
       "paragraph_ids": [
         "c-sanguozhi-052-guyong-complete:line044",
         "c-sanguozhi-052-guyong-complete:line044-pei01-01"
@@ -179,7 +178,12 @@
       "book_id": "b-sanguozhi-052",
       "chapter_id": "c-sanguozhi-052-guyong-complete",
       "source_id": "s-sanguozhi-052-guyong-complete",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/052-guyong-complete.json",
+      "quote_span": [
+        55,
+        160
+      ]
     },
     {
       "number": 68,
@@ -190,7 +194,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "顧榮，字彥先，吳國吳人也，為南土著姓。祖雍，吳丞相。父穆，宜都太守。榮機神朗悟，弱冠仕吳，為黃門侍郎、太子輔義都尉。吳平，與陸機兄弟同入洛，時人號為「三俊。」例拜為郎中，歷尚書郎、太子中舍人、廷尉正。恆縱酒酣暢，謂友人張翰曰：「惟酒可以忘憂，但無如作病何耳",
       "paragraph_ids": [
         "c-jinshu-068-gurong:p001"
       ],
@@ -214,7 +217,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-gurong",
       "source_id": "s-jinshu-068-gurong-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-gurong.json",
+      "quote_span": [
+        0,
+        128
+      ]
     }
   ],
   "table_occurrences": [],
@@ -224,54 +232,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-gurong-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·顧榮",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·顧榮",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-gurong.json"
     },
     {
       "chapter_id": "c-sanguozhi-052-guyong-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-052",
       "source_id": "s-sanguozhi-052-guyong-complete",
-      "source": {
-        "title": "三國志卷五十二·吳書七",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2085149",
-        "revision_id": 2085149,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂；正文、裴注與注中引書分層。",
-        "extent": "顧雍題下全段，第40至44行；資料隨原注的前後次序。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/nanqi023-wangjian/sanguozhi052-ws2085149.wikitext",
-        "raw_file_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "wikitext_sha256": "3f1535985be18091725a92370766f8af67d71e26e611491b169a4e0d19dc1da9",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi052-gu-family/reading.json",
-          "source-evidence/sanguozhi052-guyong/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
     }
   ],
   "relations": [
@@ -290,9 +258,9 @@
           "chapter_id": "c-jinshu-068-gurong",
           "source_id": "s-jinshu-068-gurong-ws2581578",
           "paragraph_id": "c-jinshu-068-gurong:p001",
-          "quote": "顧榮，字彥先，吳國吳人也，為南土著姓。祖雍，吳丞相。父穆，宜都太守。榮機神朗悟，弱冠仕吳，為黃門侍郎、太子輔義都尉。吳平，與陸機兄弟同入洛，時人號為「三俊。」例拜為郎中，歷尚書郎、太子中舍人、廷尉正。恆縱酒酣暢，謂友人張翰曰：「惟酒可以忘憂，但無如作病何耳。」",
           "subject_person_mention_id": "c-jinshu-068-gurong:p001:m0000",
-          "object_person_mention_id": "c-jinshu-068-gurong:p001:m0027"
+          "object_person_mention_id": "c-jinshu-068-gurong:p001:m0027",
+          "quote_passage_ref": "data/corpus/jinshu/068-gurong.json"
         }
       ],
       "status": "source_attested",
@@ -316,9 +284,9 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044",
-          "quote": "雍爲相十九年，年七十六，赤烏六年卒。初疾微時，權令醫趙泉視之。拜其少子濟爲騎都尉。雍聞，悲曰：「泉善別生死，吾必不起，故上欲及吾目見濟拜也。」權素服臨吊，謚曰肅侯。長子邵早卒，次子裕有篤疾，少子濟嗣，無後，絶。永安元年，詔曰：「故丞相雍，至德忠賢，輔國以禮，而侯統廢絶。朕甚愍之。其以雍次子裕襲爵爲醴陵候，以明著舊勳。」",
           "subject_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0145",
-          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -342,9 +310,9 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01",
-          "quote": "吴录曰：裕一名穆，终宜都太守。裕子荣。",
           "subject_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0017",
-          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0015"
+          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0015",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -427,9 +395,9 @@
           "chapter_id": "c-jinshu-068-gurong",
           "source_id": "s-jinshu-068-gurong-ws2581578",
           "paragraph_id": "c-jinshu-068-gurong:p001",
-          "quote": "顧榮，字彥先，吳國吳人也，為南土著姓。祖雍，吳丞相。父穆，宜都太守。榮機神朗悟，弱冠仕吳，為黃門侍郎、太子輔義都尉。吳平，與陸機兄弟同入洛，時人號為「三俊。」例拜為郎中，歷尚書郎、太子中舍人、廷尉正。恆縱酒酣暢，謂友人張翰曰：「惟酒可以忘憂，但無如作病何耳。」",
           "subject_person_mention_id": "c-jinshu-068-gurong:p001:m0000",
-          "object_person_mention_id": "c-jinshu-068-gurong:p001:m0027"
+          "object_person_mention_id": "c-jinshu-068-gurong:p001:m0027",
+          "quote_passage_ref": "data/corpus/jinshu/068-gurong.json"
         }
       ],
       "status": "source_attested",
@@ -453,9 +421,9 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044",
-          "quote": "雍爲相十九年，年七十六，赤烏六年卒。初疾微時，權令醫趙泉視之。拜其少子濟爲騎都尉。雍聞，悲曰：「泉善別生死，吾必不起，故上欲及吾目見濟拜也。」權素服臨吊，謚曰肅侯。長子邵早卒，次子裕有篤疾，少子濟嗣，無後，絶。永安元年，詔曰：「故丞相雍，至德忠賢，輔國以禮，而侯統廢絶。朕甚愍之。其以雍次子裕襲爵爲醴陵候，以明著舊勳。」",
           "subject_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0145",
-          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0000"
+          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -479,9 +447,9 @@
           "chapter_id": "c-sanguozhi-052-guyong-complete",
           "source_id": "s-sanguozhi-052-guyong-complete",
           "paragraph_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01",
-          "quote": "吴录曰：裕一名穆，终宜都太守。裕子荣。",
           "subject_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0017",
-          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0015"
+          "object_person_mention_id": "c-sanguozhi-052-guyong-complete:line044-pei01-01:m0015",
+          "quote_passage_ref": "data/corpus/sanguozhi/052-guyong-complete.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

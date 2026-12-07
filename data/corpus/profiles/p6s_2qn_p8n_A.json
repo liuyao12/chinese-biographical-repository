@@ -23,8 +23,8 @@
           "chapter_id": "c-jinshu-044-zhengmo",
           "source_id": "s-jinshu-044-zhengmo",
           "paragraph_id": "c-jinshu-044-zhengmo:line028",
-          "quote": "及齊王攸當之國，下禮官議崇錫典制。博士祭酒曹志等並立異議，默容過其事，坐免。尋拜大鴻臚。遭母喪，舊制，既葬還職，默自陳懇至，久而見許。遂改法定令，聽大臣終喪，自默始也。服闋，為大司農，轉光祿勳。",
-          "person_mention_id": "c-jinshu-044-zhengmo:line028:m0021"
+          "person_mention_id": "c-jinshu-044-zhengmo:line028:m0021",
+          "quote_passage_ref": "data/corpus/jinshu/044-zhengmo.json"
         }
       ],
       "attestations": [
@@ -70,7 +70,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "及齊王攸當之國，下禮官議崇錫典制。博士祭酒曹志等並立異議，默容過其事，坐免。尋拜大鴻臚。遭母喪，舊制，既葬還職，默自陳懇至，久而見許。遂改法定令，聽大臣終喪，自默始也。服闋，為大司農，轉光祿勳。",
       "paragraph_ids": [
         "c-jinshu-044-zhengmo:line028"
       ],
@@ -94,7 +93,12 @@
       "book_id": "b-jinshu-044",
       "chapter_id": "c-jinshu-044-zhengmo",
       "source_id": "s-jinshu-044-zhengmo",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/044-zhengmo.json",
+      "quote_span": [
+        0,
+        97
+      ]
     },
     {
       "number": 50,
@@ -105,7 +109,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曹志，字允恭，譙國譙人，魏陳思王植之孽子也。",
       "paragraph_ids": [
         "c-jinshu-050-jin044-zhengmo:family",
         "c-jinshu-050-jin044-zhengmo:office"
@@ -148,7 +151,12 @@
       "book_id": "b-jinshu-050",
       "chapter_id": "c-jinshu-050-jin044-zhengmo",
       "source_id": "s-jinshu-050-jin044-zhengmo",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/050-jin044-zhengmo.json",
+      "quote_span": [
+        0,
+        22
+      ]
     }
   ],
   "table_occurrences": [],
@@ -158,51 +166,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-044",
       "source_id": "s-jinshu-044-zhengmo",
-      "source": {
-        "title": "晉書卷四十四",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1775345",
-        "revision_id": 1775345,
-        "accessed_on": "2026-11-21",
-        "extent": "固定數位題「子默」題下全文。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "維基文庫固定修訂1775345",
-        "raw_path": "sources/jinshu/wikisource-1775345-raw.wikitext",
-        "wikitext_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "raw_file_sha256": "09742e651b479fea881fd24c7734451de2b78b9f0410adda36ba210c31a0b5c8",
-        "collation_witnesses": [
-          "source-evidence/jin044-zhengmo-sons/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/044-zhengmo.json"
     },
     {
       "chapter_id": "c-jinshu-050-jin044-zhengmo",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-050",
       "source_id": "s-jinshu-050-jin044-zhengmo",
-      "source": {
-        "title": "晉書曹志、庾純傳",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2305862",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2305862",
-        "revision_id": 2305862,
-        "accessed_on": "2026-11-21",
-        "extent": "下列來源節錄。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代本文及維基文庫數位轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "edition": "固定修訂相關原文，逐字核收。",
-        "raw_path": "source-evidence/jin044-zhengmo-sons/external/j50-ws2305862.wikitext",
-        "wikitext_sha256": "3d60e62c6379fb4f5e83d87aab0347cb4ffc673627f63a3aa6bdf5a851ddeb1d",
-        "raw_file_sha256": "3d60e62c6379fb4f5e83d87aab0347cb4ffc673627f63a3aa6bdf5a851ddeb1d"
-      }
+      "chapter_ref": "data/corpus/jinshu/050-jin044-zhengmo.json"
     }
   ],
   "relations": [
@@ -221,9 +192,9 @@
           "chapter_id": "c-jinshu-050-jin044-zhengmo",
           "source_id": "s-jinshu-050-jin044-zhengmo",
           "paragraph_id": "c-jinshu-050-jin044-zhengmo:family",
-          "quote": "曹志，字允恭，譙國譙人，魏陳思王植之孽子也。",
           "subject_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0000",
-          "object_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0012"
+          "object_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/050-jin044-zhengmo.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",
@@ -258,9 +229,9 @@
           "chapter_id": "c-jinshu-050-jin044-zhengmo",
           "source_id": "s-jinshu-050-jin044-zhengmo",
           "paragraph_id": "c-jinshu-050-jin044-zhengmo:family",
-          "quote": "曹志，字允恭，譙國譙人，魏陳思王植之孽子也。",
           "subject_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0000",
-          "object_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0012"
+          "object_person_mention_id": "c-jinshu-050-jin044-zhengmo:family:m0012",
+          "quote_passage_ref": "data/corpus/jinshu/050-jin044-zhengmo.json"
         }
       ],
       "interpretation_note": "此條按本句所明言。",

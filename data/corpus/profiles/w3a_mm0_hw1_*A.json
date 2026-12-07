@@ -48,8 +48,8 @@
           "chapter_id": "c-nanqishu-027-wangshi-concordance",
           "source_id": "s-nanqishu-027-wangshi-concordance-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangshi-concordance:p008",
-          "quote": "中書舍人王道隆宣旨，以懷珍為冠軍將軍、豫章太守。",
-          "person_mention_id": "c-nanqishu-027-wangshi-concordance:p008:m0011"
+          "person_mention_id": "c-nanqishu-027-wangshi-concordance:p008:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangshi-concordance.json"
         }
       ],
       "status": "source_attested",
@@ -96,8 +96,8 @@
           "chapter_id": "c-nanqishu-027-wangshi-concordance",
           "source_id": "s-nanqishu-027-wangshi-concordance-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangshi-concordance:p008",
-          "quote": "中書舍人王道隆宣旨，以懷珍為冠軍將軍、豫章太守。",
-          "person_mention_id": "c-nanqishu-027-wangshi-concordance:p008:m0011"
+          "person_mention_id": "c-nanqishu-027-wangshi-concordance:p008:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangshi-concordance.json"
         }
       ],
       "status": "source_attested",
@@ -119,7 +119,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉懷珍字道玉，平原人，漢膠東康王後也。祖昶，宋武帝平齊，以為青州治中，至員外常侍。",
       "paragraph_ids": [
         "c-nanqishu-027-wangbi-huaizhen:p001",
         "c-nanqishu-027-wangbi-huaizhen:p002"
@@ -171,7 +170,12 @@
       "book_id": "b-nanqishu-027",
       "chapter_id": "c-nanqishu-027-wangbi-huaizhen",
       "source_id": "s-nanqishu-027-wangbi-huaizhen-ws1508012",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/027-wangbi-huaizhen.json",
+      "quote_span": [
+        0,
+        41
+      ]
     },
     {
       "number": 27,
@@ -182,7 +186,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "引軍至晉熙，偽太守閻湛拒守，劉子勛遣將王仲虯步卒萬人救之，懷珍遣馬步三千人襲擊仲虯，大破之於莫邪山，遂進壽陽。",
       "paragraph_ids": [
         "c-nanqishu-027-wangshi-concordance:p003",
         "c-nanqishu-027-wangshi-concordance:p005",
@@ -236,7 +239,12 @@
       "book_id": "b-nanqishu-027",
       "chapter_id": "c-nanqishu-027-wangshi-concordance",
       "source_id": "s-nanqishu-027-wangshi-concordance-ws1508012",
-      "work_title": "南齊書"
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/027-wangshi-concordance.json",
+      "quote_span": [
+        0,
+        55
+      ]
     },
     {
       "number": 49,
@@ -247,7 +255,6 @@
       "raw_count": 4,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "劉懷珍字道玉，平原人，漢膠東康王寄之後也。",
       "paragraph_ids": [
         "c-nanshi-049-wangbi-huaizhen:p001",
         "c-nanshi-049-wangbi-huaizhen:p002"
@@ -299,7 +306,12 @@
       "book_id": "b-nanshi-049",
       "chapter_id": "c-nanshi-049-wangbi-huaizhen",
       "source_id": "s-nanshi-049-wangbi-huaizhen-ws12945115",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/049-wangbi-huaizhen.json",
+      "quote_span": [
+        0,
+        21
+      ]
     }
   ],
   "table_occurrences": [],
@@ -309,69 +321,21 @@
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-027",
       "source_id": "s-nanqishu-027-wangbi-huaizhen-ws1508012",
-      "source": {
-        "title": "王弼及劉懷珍選句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "revision_id": 1508012,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王弼及劉懷珍選句",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
-        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd"
-      }
+      "chapter_ref": "data/corpus/nanqishu/027-wangbi-huaizhen.json"
     },
     {
       "chapter_id": "c-nanqishu-027-wangshi-concordance",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-027",
       "source_id": "s-nanqishu-027-wangshi-concordance-ws1508012",
-      "source": {
-        "title": "齊二十七其餘王氏具名選句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1508012",
-        "revision_id": 1508012,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "齊二十七其餘王氏具名選句",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/nanqishu/nanqi027-ws1508012.wikitext",
-        "raw_file_sha256": "babad7828a5a97654c1313db5b7a6eb5c19555d5639193051fd8694d9f8ecfcd"
-      }
+      "chapter_ref": "data/corpus/nanqishu/027-wangshi-concordance.json"
     },
     {
       "chapter_id": "c-nanshi-049-wangbi-huaizhen",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-049",
       "source_id": "s-nanshi-049-wangbi-huaizhen-ws12945115",
-      "source": {
-        "title": "王弼與劉懷珍門族選句",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=12945115",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=12945115",
-        "revision_id": 12945115,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "王弼與劉懷珍門族選句",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/nanshi/nanshi049-ws12945115.wikitext",
-        "raw_file_sha256": "52f1063ba9553040066fe6c2b40bfc941910c7dec969487a0c8da587296ec116"
-      }
+      "chapter_ref": "data/corpus/nanshi/049-wangbi-huaizhen.json"
     }
   ],
   "relations": [
@@ -391,9 +355,9 @@
           "chapter_id": "c-nanqishu-027-wangbi-huaizhen",
           "source_id": "s-nanqishu-027-wangbi-huaizhen-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangbi-huaizhen:p001",
-          "quote": "劉懷珍字道玉，平原人，漢膠東康王後也。祖昶，宋武帝平齊，以為青州治中，至員外常侍。",
           "subject_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0020"
+          "object_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0020",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangbi-huaizhen.json"
         }
       ],
       "status": "source_attested",
@@ -429,9 +393,9 @@
           "chapter_id": "c-nanqishu-027-wangbi-huaizhen",
           "source_id": "s-nanqishu-027-wangbi-huaizhen-ws1508012",
           "paragraph_id": "c-nanqishu-027-wangbi-huaizhen:p001",
-          "quote": "劉懷珍字道玉，平原人，漢膠東康王後也。祖昶，宋武帝平齊，以為青州治中，至員外常侍。",
           "subject_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0000",
-          "object_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0020"
+          "object_person_mention_id": "c-nanqishu-027-wangbi-huaizhen:p001:m0020",
+          "quote_passage_ref": "data/corpus/nanqishu/027-wangbi-huaizhen.json"
         }
       ],
       "status": "source_attested",

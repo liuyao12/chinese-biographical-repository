@@ -40,8 +40,8 @@
               "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
               "chapter_id": "c-nanshi-023-wangxi-qian",
               "paragraph_id": "c-nanshi-023-wangxi-qian:p001",
-              "quote": "銓弟錫字公嘏，幼而警悟，與兄弟受業，至應休散，輒獨留不起，精力不倦，致損右目。十二為國子生，十四舉清茂，除秘書郎，再遷太子洗馬。時昭明太子尚幼，武帝敕錫與秘書郎張纘使入宮，不限日數。與太子游狎，情兼師友。又敕陸倕、張率、謝舉、王規、王筠、劉孝綽、到洽、張緬為學士，十人盡一時之選。錫以戚屬，封永安侯。",
-              "person_mention_id": "c-nanshi-023-wangxi-qian:p001:m0126"
+              "person_mention_id": "c-nanshi-023-wangxi-qian:p001:m0126",
+              "quote_passage_ref": "data/corpus/nanshi/023-wangxi-qian.json"
             }
           ]
         },
@@ -58,8 +58,8 @@
           "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
           "chapter_id": "c-nanshi-023-wangxi-qian",
           "paragraph_id": "c-nanshi-023-wangxi-qian:p001",
-          "quote": "銓弟錫字公嘏，幼而警悟，與兄弟受業，至應休散，輒獨留不起，精力不倦，致損右目。十二為國子生，十四舉清茂，除秘書郎，再遷太子洗馬。時昭明太子尚幼，武帝敕錫與秘書郎張纘使入宮，不限日數。與太子游狎，情兼師友。又敕陸倕、張率、謝舉、王規、王筠、劉孝綽、到洽、張緬為學士，十人盡一時之選。錫以戚屬，封永安侯。",
-          "person_mention_id": "c-nanshi-023-wangxi-qian:p001:m0126"
+          "person_mention_id": "c-nanshi-023-wangxi-qian:p001:m0126",
+          "quote_passage_ref": "data/corpus/nanshi/023-wangxi-qian.json"
         }
       ],
       "status": "source_attested",
@@ -81,7 +81,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "去職，服闋，襲封南昌縣侯。除中書黃門侍郎，敕與陳郡殷芸、琅邪王錫、范陽張緬同侍東宮，俱為昭明太子所禮。湘東王繹時為丹陽尹，與朝士宴集，屬規為酒令。規從容曰：「江左以來，未有茲舉。」特進蕭琛、金紫光祿大夫傅昭在坐，並謂為知言。朱異嘗因酒卿規，規責以無禮。",
       "paragraph_ids": [
         "c-nanshi-022-wanggui:p002"
       ],
@@ -105,7 +104,12 @@
       "book_id": "b-nanshi-022",
       "chapter_id": "c-nanshi-022-wanggui",
       "source_id": "s-nanshi-022-wanggui-ws1477957",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/022-wanggui.json",
+      "quote_span": [
+        48,
+        174
+      ]
     },
     {
       "number": 23,
@@ -116,7 +120,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "與太子游狎，情兼師友。又敕陸倕、張率、謝舉、王規、王筠、劉孝綽、到洽、張緬為學士，十人盡一時之選。錫以戚屬，封永安侯。",
       "paragraph_ids": [
         "c-nanshi-023-wangxi-qian:p001"
       ],
@@ -140,7 +143,12 @@
       "book_id": "b-nanshi-023",
       "chapter_id": "c-nanshi-023-wangxi-qian",
       "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/023-wangxi-qian.json",
+      "quote_span": [
+        91,
+        150
+      ]
     },
     {
       "number": 34,
@@ -151,7 +159,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "張緬字元長，車騎將軍弘策子也。",
       "paragraph_ids": [
         "c-liangshu-034-wanggui-zhangmian:p001"
       ],
@@ -184,7 +191,12 @@
       "book_id": "b-liangshu-034",
       "chapter_id": "c-liangshu-034-wanggui-zhangmian",
       "source_id": "s-liangshu-034-wanggui-zhangmian-ws1511900",
-      "work_title": "梁書"
+      "work_title": "梁書",
+      "chapter_ref": "data/corpus/liangshu/034-wanggui-zhangmian.json",
+      "quote_span": [
+        0,
+        15
+      ]
     }
   ],
   "table_occurrences": [],
@@ -194,115 +206,21 @@
       "work_id": "w-liangshu",
       "book_id": "b-liangshu-034",
       "source_id": "s-liangshu-034-wanggui-zhangmian-ws1511900",
-      "source": {
-        "title": "張緬傳首辨父原句",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1511900",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1511900",
-        "revision_id": 1511900,
-        "accessed_on": "2026-11-19",
-        "edition": "固定修訂1511900",
-        "extent": "傳首或正文辨親原句。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "第11行",
-        "wikitext_sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
-        "raw_path": "source-evidence/nanshi022-wangci/external/liang34-ws1511900.wikitext",
-        "raw_file_sha256": "15d92901a0d599ceba464b2e56ce631a717b287d9c476ea589c5eedf16548337",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/liangshu/034-wanggui-zhangmian.json"
     },
     {
       "chapter_id": "c-nanshi-022-wanggui",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-022",
       "source_id": "s-nanshi-022-wanggui-ws1477957",
-      "source": {
-        "title": "南史卷二十二·王規",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=1477957",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1477957",
-        "revision_id": 1477957,
-        "accessed_on": "2026-11-19",
-        "edition": "維基文庫固定修訂1477957，武英殿本書影逐項參記。",
-        "extent": "第64行騫子規分題至第74行末；第76行子褒沿用現役獨立附敘。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
-        "section_locator": "======騫子 規======",
-        "wikitext_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "raw_path": "sources/nanshi/nanshi022-ws1477957.wikitext",
-        "raw_file_sha256": "1fba4fa3cd43161db40d91f7330cd6cf685052cfaadb90d0a90869fd5ef3fa94",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "僅去不轉換標記的界符。"
-        }
-      }
+      "chapter_ref": "data/corpus/nanshi/022-wanggui.json"
     },
     {
       "chapter_id": "c-nanshi-023-wangxi-qian",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-023",
       "source_id": "s-nanshi-023-wangxi-qian-ws2478204",
-      "source": {
-        "title": "南史卷23·王錫（字公嘏）、王僉",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2478204",
-        "revision_id": 2478204,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "固定修訂第153至159行，含段內子孫記載。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/nanshi/nanshi023-ws2478204.wikitext",
-        "raw_file_sha256": "c54bdda206986e5d4e5331144e783f163b5823855581b9833572e1982d1d4e40",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "逐碼取原行，數位校者夾注分層另據原始字位查核。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                154,
-                154
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                156,
-                156
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            },
-            {
-              "source_lines": [
-                158,
-                158
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2478204
-            }
-          ]
-        },
-        "section_locator": "王銓傳後，銓弟錫與錫弟僉，末接僉弟通"
-      }
+      "chapter_ref": "data/corpus/nanshi/023-wangxi-qian.json"
     }
   ],
   "relations": [
@@ -323,9 +241,9 @@
           "source_id": "s-liangshu-034-wanggui-zhangmian-ws1511900",
           "chapter_id": "c-liangshu-034-wanggui-zhangmian",
           "paragraph_id": "c-liangshu-034-wanggui-zhangmian:p001",
-          "quote": "張緬字元長，車騎將軍弘策子也。",
           "subject_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0000",
-          "object_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0010"
+          "object_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0010",
+          "quote_passage_ref": "data/corpus/liangshu/034-wanggui-zhangmian.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",
@@ -361,9 +279,9 @@
           "source_id": "s-liangshu-034-wanggui-zhangmian-ws1511900",
           "chapter_id": "c-liangshu-034-wanggui-zhangmian",
           "paragraph_id": "c-liangshu-034-wanggui-zhangmian:p001",
-          "quote": "張緬字元長，車騎將軍弘策子也。",
           "subject_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0000",
-          "object_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0010"
+          "object_person_mention_id": "c-liangshu-034-wanggui-zhangmian:p001:m0010",
+          "quote_passage_ref": "data/corpus/liangshu/034-wanggui-zhangmian.json"
         }
       ],
       "interpretation_note": "原文兩個姓名與明示父子關係。",

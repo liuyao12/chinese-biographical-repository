@@ -20,7 +20,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "湮，勞臣增厲。」重贈交州刺史，將軍如故。子宗世卒，子欽公嗣。欽公卒，子彥祖嗣。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-049-sun-jigao-succession:p001"
       ],
@@ -44,7 +43,12 @@
       "book_id": "b-songshu-049",
       "chapter_id": "c-songshu-049-sun-jigao-succession",
       "source_id": "s-songshu-049-sun-jigao-succession-ws2118585",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/049-sun-jigao-succession.json",
+      "quote_span": [
+        214,
+        260
+      ]
     },
     {
       "number": 49,
@@ -55,7 +59,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "子彥祖嗣。齊受禪，國除。",
       "paragraph_ids": [
         "c-songshu-049-sunyanzu:p001"
       ],
@@ -79,7 +82,12 @@
       "book_id": "b-songshu-049",
       "chapter_id": "c-songshu-049-sunyanzu",
       "source_id": "s-songshu-049-sunyanzu-ws2118585",
-      "work_title": "宋書"
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/049-sunyanzu.json",
+      "quote_span": [
+        0,
+        12
+      ]
     }
   ],
   "table_occurrences": [],
@@ -89,46 +97,14 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-049",
       "source_id": "s-songshu-049-sun-jigao-succession-ws2118585",
-      "source": {
-        "title": "孫季高所贈官爵與子孫",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "revision_id": 2118585,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孫季高所贈官爵與子孫",
-        "text_scope": "partial_chapter",
-        "raw_path": "sources/songshu/songshu049-ws2118585.wikitext",
-        "raw_file_sha256": "eed9933668a66e9e119824479715aab40364c8a7ac72a020f65ee759b1bb0646"
-      }
+      "chapter_ref": "data/corpus/songshu/049-sun-jigao-succession.json"
     },
     {
       "chapter_id": "c-songshu-049-sunyanzu",
       "work_id": "w-songshu",
       "book_id": "b-songshu-049",
       "source_id": "s-songshu-049-sunyanzu-ws2118585",
-      "source": {
-        "title": "孫彥祖",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2118585",
-        "revision_id": 2118585,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "孫彥祖",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "sources/songshu/songshu049-ws2118585.wikitext",
-        "raw_file_sha256": "eed9933668a66e9e119824479715aab40364c8a7ac72a020f65ee759b1bb0646"
-      }
+      "chapter_ref": "data/corpus/songshu/049-sunyanzu.json"
     }
   ],
   "relations": [
@@ -148,9 +124,9 @@
           "chapter_id": "c-songshu-049-sun-jigao-succession",
           "source_id": "s-songshu-049-sun-jigao-succession-ws2118585",
           "paragraph_id": "c-songshu-049-sun-jigao-succession:p001",
-          "quote": "義熙七年四月，季高卒於晉康，時年五十三。追贈龍驤將軍、南海太守，封候官縣侯，食邑千戶。九年，高祖念季高之功，乃表曰：「孫季高嶺南之勳，已蒙褒贈。臣更思惟盧循稔惡一紀，據有全域。若令根本未拔，投奔有所，招合餘燼，猶能為虞，縣師遠討，方勤廟算。而季高汎海萬里，投命洪流，波激電邁，指日遄至，遂奄定南海，覆其巢窟，使循進退靡依，輕舟遠迸。曾不旬月，妖凶殲殄。蕩滌之功，實庸為大。往年所贈，猶為未優。愚謂宜更贈一州，即其本號，庶令忠勳不湮，勞臣增厲。」重贈交州刺史，將軍如故。子宗世卒，子欽公嗣。欽公卒，子彥祖嗣。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0249",
-          "object_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0240"
+          "object_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0240",
+          "quote_passage_ref": "data/corpus/songshu/049-sun-jigao-succession.json"
         }
       ],
       "status": "source_attested",
@@ -246,9 +222,9 @@
           "chapter_id": "c-songshu-049-sun-jigao-succession",
           "source_id": "s-songshu-049-sun-jigao-succession-ws2118585",
           "paragraph_id": "c-songshu-049-sun-jigao-succession:p001",
-          "quote": "義熙七年四月，季高卒於晉康，時年五十三。追贈龍驤將軍、南海太守，封候官縣侯，食邑千戶。九年，高祖念季高之功，乃表曰：「孫季高嶺南之勳，已蒙褒贈。臣更思惟盧循稔惡一紀，據有全域。若令根本未拔，投奔有所，招合餘燼，猶能為虞，縣師遠討，方勤廟算。而季高汎海萬里，投命洪流，波激電邁，指日遄至，遂奄定南海，覆其巢窟，使循進退靡依，輕舟遠迸。曾不旬月，妖凶殲殄。蕩滌之功，實庸為大。往年所贈，猶為未優。愚謂宜更贈一州，即其本號，庶令忠勳不湮，勞臣增厲。」重贈交州刺史，將軍如故。子宗世卒，子欽公嗣。欽公卒，子彥祖嗣。齊受禪，國除。",
           "subject_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0249",
-          "object_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0240"
+          "object_person_mention_id": "c-songshu-049-sun-jigao-succession:p001:m0240",
+          "quote_passage_ref": "data/corpus/songshu/049-sun-jigao-succession.json"
         }
       ],
       "status": "source_attested",

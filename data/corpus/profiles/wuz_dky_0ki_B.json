@@ -36,8 +36,8 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
-          "person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008"
+          "person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "attestations": [
@@ -69,7 +69,6 @@
       "raw_count": 3,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
       "paragraph_ids": [
         "c-sanguozhi-060-heqi:line029",
         "c-sanguozhi-060-heqi:line029-pei01-01"
@@ -112,7 +111,12 @@
       "book_id": "b-sanguozhi-060",
       "chapter_id": "c-sanguozhi-060-heqi",
       "source_id": "s-sanguozhi-060-heqi",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json",
+      "quote_span": [
+        48,
+        93
+      ]
     },
     {
       "number": 65,
@@ -123,7 +127,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "邵，賀齊之孫，景之子。",
       "paragraph_ids": [
         "c-sanguozhi-065-heqi-descendants-wu060:p001"
       ],
@@ -147,7 +150,12 @@
       "book_id": "b-sanguozhi-065",
       "chapter_id": "c-sanguozhi-065-heqi-descendants-wu060",
       "source_id": "s-sanguozhi-065-heqi-descendants-wu060",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/065-heqi-descendants-wu060.json",
+      "quote_span": [
+        0,
+        11
+      ]
     },
     {
       "number": 65,
@@ -158,7 +166,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《吳書》曰：邵，賀齊之孫，景之子。",
       "paragraph_ids": [
         "c-sanguozhi-065-heshao-complete:p002"
       ],
@@ -182,7 +189,12 @@
       "book_id": "b-sanguozhi-065",
       "chapter_id": "c-sanguozhi-065-heshao-complete",
       "source_id": "s-sanguozhi-065-heshao-complete-ws2589669",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/065-heshao-complete.json",
+      "quote_span": [
+        0,
+        17
+      ]
     },
     {
       "number": 68,
@@ -193,7 +205,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。",
       "paragraph_ids": [
         "c-jinshu-068-hexun-ancestry-wu060:p001"
       ],
@@ -217,7 +228,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-hexun-ancestry-wu060",
       "source_id": "s-jinshu-068-hexun-ancestry-wu060",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-hexun-ancestry-wu060.json",
+      "quote_span": [
+        0,
+        56
+      ]
     },
     {
       "number": 68,
@@ -228,7 +244,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "學有重名，漢安帝時為侍中，避安帝父諱，改為賀氏。曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。操尚高厲，童齔不群，言行進止，必以禮讓，國相丁乂請為五官掾。刺史嵇喜舉秀才，除陽羨令，以寬惠為本，不求課最。後為",
       "paragraph_ids": [
         "c-jinshu-068-hexun:p001"
       ],
@@ -252,7 +267,12 @@
       "book_id": "b-jinshu-068",
       "chapter_id": "c-jinshu-068-hexun",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json",
+      "quote_span": [
+        39,
+        175
+      ]
     }
   ],
   "table_occurrences": [],
@@ -262,122 +282,35 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-hexun-ws2581578",
-      "source": {
-        "title": "晉書卷六十八·賀循",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "revision_id": 2581578,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十八·賀循",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin068-roll/ws2581578.wikitext",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "collation_witnesses": [
-          "source-evidence/jin068-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/068-hexun.json"
     },
     {
       "chapter_id": "c-jinshu-068-hexun-ancestry-wu060",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-068",
       "source_id": "s-jinshu-068-hexun-ancestry-wu060",
-      "source": {
-        "title": "賀循傳所載齊景邵三代",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2581578",
-        "edition": "維基文庫固定修訂",
-        "extent": "具名互證原句。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "revision_id": 2581578,
-        "raw_path": "source-evidence/sanguozhi060-roll-close/external/jin068-ws2581578.wikitext",
-        "wikitext_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc",
-        "raw_file_sha256": "51c836e14087ecf3b0f6577aae470c286607c067dd0331e306b5a3c42f3d10dc"
-      }
+      "chapter_ref": "data/corpus/jinshu/068-hexun-ancestry-wu060.json"
     },
     {
       "chapter_id": "c-sanguozhi-060-heqi",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-060",
       "source_id": "s-sanguozhi-060-heqi",
-      "source": {
-        "title": "三國志卷六十·吳書十五",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2120830",
-        "revision_id": 2120830,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第11至29行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi060-he-quan/sanguozhi060-ws2120830.wikitext",
-        "raw_file_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "wikitext_sha256": "79a52b4bca550c12a1020750b4464bdc2476fcbb376e67fd22a0bc03f713e8e6",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi060-heqi/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/060-heqi.json"
     },
     {
       "chapter_id": "c-sanguozhi-065-heqi-descendants-wu060",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-065",
       "source_id": "s-sanguozhi-065-heqi-descendants-wu060",
-      "source": {
-        "title": "賀邵傳裴注引吳書祖、父",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2589669",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2589669",
-        "edition": "維基文庫固定修訂",
-        "extent": "具名互證原句。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "revision_id": 2589669,
-        "raw_path": "source-evidence/sanguozhi060-roll-close/external/sg65-ws2589669.wikitext",
-        "wikitext_sha256": "d48048d732ab04c88bf288cf4677c322d55f0f02d341fb028c1e6ef884494939",
-        "raw_file_sha256": "d48048d732ab04c88bf288cf4677c322d55f0f02d341fb028c1e6ef884494939"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/065-heqi-descendants-wu060.json"
     },
     {
       "chapter_id": "c-sanguozhi-065-heshao-complete",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-065",
       "source_id": "s-sanguozhi-065-heshao-complete-ws2589669",
-      "source": {
-        "title": "三國志卷六十五·賀邵與裴注賀循傳",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2589669",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2589669",
-        "revision_id": 2589669,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-21",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "三國志卷六十五·賀邵與裴注賀循傳",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/sanguozhi065-roll/ws2589669.wikitext",
-        "raw_file_sha256": "d48048d732ab04c88bf288cf4677c322d55f0f02d341fb028c1e6ef884494939"
-      }
+      "chapter_ref": "data/corpus/sanguozhi/065-heshao-complete.json"
     }
   ],
   "relations": [
@@ -396,9 +329,9 @@
           "chapter_id": "c-jinshu-068-hexun-ancestry-wu060",
           "source_id": "s-jinshu-068-hexun-ancestry-wu060",
           "paragraph_id": "c-jinshu-068-hexun-ancestry-wu060:p001",
-          "quote": "曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。",
           "subject_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0037",
-          "object_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0011"
+          "object_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0011",
+          "quote_passage_ref": "data/corpus/jinshu/068-hexun-ancestry-wu060.json"
         }
       ],
       "interpretation_note": "跨卷獨立釋讀及具名兩端字位。",
@@ -422,9 +355,9 @@
           "chapter_id": "c-jinshu-068-hexun",
           "source_id": "s-jinshu-068-hexun-ws2581578",
           "paragraph_id": "c-jinshu-068-hexun:p001",
-          "quote": "賀循，字彥先，會稽山陰人也。其先慶普，漢世傳《禮》，世所謂慶氏學。族高祖純，博學有重名，漢安帝時為侍中，避安帝父諱，改為賀氏。曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。操尚高厲，童齔不群，言行進止，必以禮讓，國相丁乂請為五官掾。刺史嵇喜舉秀才，除陽羨令，以寬惠為本，不求課最。後為武康令，俗多厚葬，及有拘忌回避歲月，停喪不葬者，循皆禁焉。政教大行，鄰城宗之。然無援於朝，久不進序。著作郎陸機上疏薦循曰：「伏見武康令賀循德量邃茂，才鑒清遠，服膺道素，風操凝峻，歷試二城，刑政肅穆。前蒸陽令郭訥風度簡曠，器識朗拔，通濟敏悟，才足幹事。循守下縣，編名凡悴；訥歸家巷，棲遲有年。皆出自新邦，朝無知己，居在遐外，志不自營，年時倏忽，而邈無階緒，實州党愚智所為恨恨。臣等伏思台郎所以使州，州有人，非徒以均分顯路，惠及外州而已。誠以庶士殊風，四方異俗，壅隔之害，遠國益甚。至於荊、揚二州，戶各數十萬，今揚州無郎，而荊州江南乃無一人為京城職者，誠非聖朝待四方之本心。至於才望資品，循可尚書郎，訥可太子洗馬、舍人。此乃眾望所積，非但企及清途，苟充方選也。謹條資品，乞蒙簡察。」久之，召補太子舍人。",
           "subject_person_mention_id": "c-jinshu-068-hexun:p001:m0000",
-          "object_person_mention_id": "c-jinshu-068-hexun:p001:m0074"
+          "object_person_mention_id": "c-jinshu-068-hexun:p001:m0074",
+          "quote_passage_ref": "data/corpus/jinshu/068-hexun.json"
         }
       ],
       "status": "source_attested",
@@ -448,9 +381,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -474,9 +407,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -500,9 +433,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -526,9 +459,9 @@
           "chapter_id": "c-sanguozhi-065-heqi-descendants-wu060",
           "source_id": "s-sanguozhi-065-heqi-descendants-wu060",
           "paragraph_id": "c-sanguozhi-065-heqi-descendants-wu060:p001",
-          "quote": "邵，賀齊之孫，景之子。",
           "subject_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0000",
-          "object_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0007"
+          "object_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/065-heqi-descendants-wu060.json"
         }
       ],
       "interpretation_note": "跨卷獨立釋讀及具名兩端字位。",
@@ -553,9 +486,9 @@
           "chapter_id": "c-sanguozhi-065-heshao-complete",
           "source_id": "s-sanguozhi-065-heshao-complete-ws2589669",
           "paragraph_id": "c-sanguozhi-065-heshao-complete:p002",
-          "quote": "《吳書》曰：邵，賀齊之孫，景之子。",
           "subject_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0006",
-          "object_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0013"
+          "object_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0013",
+          "quote_passage_ref": "data/corpus/sanguozhi/065-heshao-complete.json"
         }
       ],
       "status": "source_attested",
@@ -593,9 +526,9 @@
           "chapter_id": "c-jinshu-068-hexun-ancestry-wu060",
           "source_id": "s-jinshu-068-hexun-ancestry-wu060",
           "paragraph_id": "c-jinshu-068-hexun-ancestry-wu060:p001",
-          "quote": "曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。",
           "subject_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0037",
-          "object_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0011"
+          "object_person_mention_id": "c-jinshu-068-hexun-ancestry-wu060:p001:m0011",
+          "quote_passage_ref": "data/corpus/jinshu/068-hexun-ancestry-wu060.json"
         }
       ],
       "interpretation_note": "跨卷獨立釋讀及具名兩端字位。",
@@ -619,9 +552,9 @@
           "chapter_id": "c-jinshu-068-hexun",
           "source_id": "s-jinshu-068-hexun-ws2581578",
           "paragraph_id": "c-jinshu-068-hexun:p001",
-          "quote": "賀循，字彥先，會稽山陰人也。其先慶普，漢世傳《禮》，世所謂慶氏學。族高祖純，博學有重名，漢安帝時為侍中，避安帝父諱，改為賀氏。曾祖齊，仕吳為名將。祖景，滅賊校尉。父邵，中書令，為孫皓所殺，徙家屬邊郡。循少嬰家難，流放海隅，吳平，乃還本郡。操尚高厲，童齔不群，言行進止，必以禮讓，國相丁乂請為五官掾。刺史嵇喜舉秀才，除陽羨令，以寬惠為本，不求課最。後為武康令，俗多厚葬，及有拘忌回避歲月，停喪不葬者，循皆禁焉。政教大行，鄰城宗之。然無援於朝，久不進序。著作郎陸機上疏薦循曰：「伏見武康令賀循德量邃茂，才鑒清遠，服膺道素，風操凝峻，歷試二城，刑政肅穆。前蒸陽令郭訥風度簡曠，器識朗拔，通濟敏悟，才足幹事。循守下縣，編名凡悴；訥歸家巷，棲遲有年。皆出自新邦，朝無知己，居在遐外，志不自營，年時倏忽，而邈無階緒，實州党愚智所為恨恨。臣等伏思台郎所以使州，州有人，非徒以均分顯路，惠及外州而已。誠以庶士殊風，四方異俗，壅隔之害，遠國益甚。至於荊、揚二州，戶各數十萬，今揚州無郎，而荊州江南乃無一人為京城職者，誠非聖朝待四方之本心。至於才望資品，循可尚書郎，訥可太子洗馬、舍人。此乃眾望所積，非但企及清途，苟充方選也。謹條資品，乞蒙簡察。」久之，召補太子舍人。",
           "subject_person_mention_id": "c-jinshu-068-hexun:p001:m0000",
-          "object_person_mention_id": "c-jinshu-068-hexun:p001:m0074"
+          "object_person_mention_id": "c-jinshu-068-hexun:p001:m0074",
+          "quote_passage_ref": "data/corpus/jinshu/068-hexun.json"
         }
       ],
       "status": "source_attested",
@@ -645,9 +578,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0056",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -671,9 +604,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029",
-          "quote": "　　初，晉宗為戲口將，以眾叛如魏，還為蘄春太守，圖襲安樂，取其保質。權以為恥忿，因軍初罷，六月盛夏、出其不意，詔齊督麋芳、鮮于丹等襲蘄春，遂生虜宗。後四年卒，子達及弟景皆有令名，為佳將。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029:m0080",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -697,9 +630,9 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
           "subject_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0083",
-          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008"
+          "object_person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "以此來源所述兩端為據。",
@@ -723,9 +656,9 @@
           "chapter_id": "c-sanguozhi-065-heqi-descendants-wu060",
           "source_id": "s-sanguozhi-065-heqi-descendants-wu060",
           "paragraph_id": "c-sanguozhi-065-heqi-descendants-wu060:p001",
-          "quote": "邵，賀齊之孫，景之子。",
           "subject_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0000",
-          "object_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0007"
+          "object_person_mention_id": "c-sanguozhi-065-heqi-descendants-wu060:p001:m0007",
+          "quote_passage_ref": "data/corpus/sanguozhi/065-heqi-descendants-wu060.json"
         }
       ],
       "interpretation_note": "跨卷獨立釋讀及具名兩端字位。",
@@ -750,9 +683,9 @@
           "chapter_id": "c-sanguozhi-065-heshao-complete",
           "source_id": "s-sanguozhi-065-heshao-complete-ws2589669",
           "paragraph_id": "c-sanguozhi-065-heshao-complete:p002",
-          "quote": "《吳書》曰：邵，賀齊之孫，景之子。",
           "subject_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0006",
-          "object_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0013"
+          "object_person_mention_id": "c-sanguozhi-065-heshao-complete:p002:m0013",
+          "quote_passage_ref": "data/corpus/sanguozhi/065-heshao-complete.json"
         }
       ],
       "status": "source_attested",
@@ -777,8 +710,8 @@
           "chapter_id": "c-sanguozhi-060-heqi",
           "source_id": "s-sanguozhi-060-heqi",
           "paragraph_id": "c-sanguozhi-060-heqi:line029-pei01-01",
-          "quote": "《会稽典录》曰：景为灭贼校尉，御众严而有恩，兵器精饰，为当时冠绝，早卒。达颇任气，多所犯迕，故虽有征战之劳，而爵位不至，然轻财贵义，胆烈过人。子质，位至虎牙将军。景子邵，别有传。",
-          "person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008"
+          "person_mention_id": "c-sanguozhi-060-heqi:line029-pei01-01:m0008",
+          "quote_passage_ref": "data/corpus/sanguozhi/060-heqi.json"
         }
       ],
       "interpretation_note": "本來源所記。",

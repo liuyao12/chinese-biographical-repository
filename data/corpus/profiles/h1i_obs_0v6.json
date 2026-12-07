@@ -21,7 +21,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "評曰滿寵立志剛毅勇而有謀田豫居身清白規畧明練牽招秉義壯烈威績顯著郭淮方策精詳垂問秦雍而豫位止小州招終於郡守未盡其用也",
       "paragraph_ids": [
         "c-sanguozhi-026-guohuai:unit017"
       ],
@@ -54,7 +53,12 @@
       "book_id": "b-sanguozhi-026",
       "chapter_id": "c-sanguozhi-026-guohuai",
       "source_id": "s-sanguozhi-026-guohuai",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json",
+      "quote_span": [
+        0,
+        58
+      ]
     },
     {
       "number": 60,
@@ -65,7 +69,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "牽秀，字成叔，武邑觀津人也。祖招，魏雁門太守。秀博辯有文才，性豪俠，弱冠得美名，為太保衛瓘、尚書崔洪所知。太康中，調補新安令，累遷司空從事中郎。與帝舅王愷素相輕侮，愷諷司隸荀愷奏秀夜在道中載高平國守士田興妻。秀即表訴被誣，論愷穢行，",
       "paragraph_ids": [
         "c-jinshu-060-qianxiu:p001"
       ],
@@ -89,7 +92,12 @@
       "book_id": "b-jinshu-060",
       "chapter_id": "c-jinshu-060-qianxiu",
       "source_id": "s-jinshu-060-qianxiu-ws2413335",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/060-qianxiu.json",
+      "quote_span": [
+        0,
+        116
+      ]
     }
   ],
   "table_occurrences": [],
@@ -99,56 +107,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-060",
       "source_id": "s-jinshu-060-qianxiu-ws2413335",
-      "source": {
-        "title": "晉書卷六十·牽秀",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2413335",
-        "revision_id": 2413335,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷六十·牽秀",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin060-roll/ws2413335.wikitext",
-        "raw_file_sha256": "672a23c2f4dfdcdbd4f29d98e5bc94bacbf82cba6e5759da81c2a7f6add365ef",
-        "collation_witnesses": [
-          "source-evidence/jin060-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/060-qianxiu.json"
     },
     {
       "chapter_id": "c-sanguozhi-026-guohuai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-026",
       "source_id": "s-sanguozhi-026-guohuai",
-      "source": {
-        "title": "三國志／魏書卷二十六／郭淮傳",
-        "provider": "Kanripo WYG",
-        "url": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "permalink": "https://github.com/kanripo/KR2a0012/blob/214fcafa79894355909c9d8c2c1533089e7791c6/KR2a0012_026.txt",
-        "revision_id": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_commit": "214fcafa79894355909c9d8c2c1533089e7791c6",
-        "source_blob": "99d0bad47453cda17150ad08d87eefe461707ba9",
-        "raw_file_sha256": "6764b2f841c384aec769c7ceea35deddf8bd05c56d1743b9fc77e10884530590",
-        "raw_path": "sources/sanguozhi/KR2a0012_026-214fcaf.txt",
-        "accessed_on": "2026-10-22",
-        "edition": "文淵閣四庫全書數位轉錄；未圖校",
-        "extent": "302–380郭淮完整傳及三注；381–385四傳合評；395–400郭淮相關清考證。滿寵、田豫、牽招完整本傳未匯，不稱全卷完成。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rights": "古籍原文；Kanripo固定數位見證",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "保全部郭淮傳與三注及合評/郭淮考證；只去版面符號、縮排與注括號。緼/縕/蘊、泰業等收到原字不正字，逐行片段完整投影。",
-          "excerpts": []
-        }
-      }
+      "chapter_ref": "data/corpus/sanguozhi/026-guohuai.json"
     }
   ],
   "relations": [
@@ -167,9 +133,9 @@
           "chapter_id": "c-jinshu-060-qianxiu",
           "source_id": "s-jinshu-060-qianxiu-ws2413335",
           "paragraph_id": "c-jinshu-060-qianxiu:p001",
-          "quote": "牽秀，字成叔，武邑觀津人也。祖招，魏雁門太守。秀博辯有文才，性豪俠，弱冠得美名，為太保衛瓘、尚書崔洪所知。太康中，調補新安令，累遷司空從事中郎。與帝舅王愷素相輕侮，愷諷司隸荀愷奏秀夜在道中載高平國守士田興妻。秀即表訴被誣，論愷穢行，文辭亢厲，以譏抵外戚。于時朝臣雖多證明其行，而秀盛名美譽由是而損，遂坐免官。後司空張華請為長史。",
           "subject_person_mention_id": "c-jinshu-060-qianxiu:p001:m0000",
-          "object_person_mention_id": "c-jinshu-060-qianxiu:p001:m0015"
+          "object_person_mention_id": "c-jinshu-060-qianxiu:p001:m0015",
+          "quote_passage_ref": "data/corpus/jinshu/060-qianxiu.json"
         }
       ],
       "status": "source_attested",
@@ -204,9 +170,9 @@
           "chapter_id": "c-jinshu-060-qianxiu",
           "source_id": "s-jinshu-060-qianxiu-ws2413335",
           "paragraph_id": "c-jinshu-060-qianxiu:p001",
-          "quote": "牽秀，字成叔，武邑觀津人也。祖招，魏雁門太守。秀博辯有文才，性豪俠，弱冠得美名，為太保衛瓘、尚書崔洪所知。太康中，調補新安令，累遷司空從事中郎。與帝舅王愷素相輕侮，愷諷司隸荀愷奏秀夜在道中載高平國守士田興妻。秀即表訴被誣，論愷穢行，文辭亢厲，以譏抵外戚。于時朝臣雖多證明其行，而秀盛名美譽由是而損，遂坐免官。後司空張華請為長史。",
           "subject_person_mention_id": "c-jinshu-060-qianxiu:p001:m0000",
-          "object_person_mention_id": "c-jinshu-060-qianxiu:p001:m0015"
+          "object_person_mention_id": "c-jinshu-060-qianxiu:p001:m0015",
+          "quote_passage_ref": "data/corpus/jinshu/060-qianxiu.json"
         }
       ],
       "status": "source_attested",

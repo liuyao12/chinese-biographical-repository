@@ -22,7 +22,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "三月景申，皇太后崩。",
       "paragraph_ids": [
         "c-chenshu-005-zhangyaoer-annal:p001"
       ],
@@ -46,7 +45,12 @@
       "book_id": "b-chenshu-005",
       "chapter_id": "c-chenshu-005-zhangyaoer-annal",
       "source_id": "s-chenshu-005-zhangyaoer-annal-ws2374950",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/005-zhangyaoer-annal.json",
+      "quote_span": [
+        0,
+        10
+      ]
     },
     {
       "number": 7,
@@ -57,7 +61,6 @@
       "raw_count": 1,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "高祖宣皇后章氏諱要兒吳興烏程人也本姓鈕父景明為章氏所養因改焉",
       "paragraph_ids": [
         "c-chenshu-007-wuying-consorts:p004"
       ],
@@ -81,7 +84,12 @@
       "book_id": "b-chenshu-007",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "source_id": "s-chenshu-007-wuying-consorts-1739",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/007-wuying-consorts.json",
+      "quote_span": [
+        0,
+        30
+      ]
     },
     {
       "number": 7,
@@ -92,7 +100,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白",
       "paragraph_ids": [
         "c-chenshu-007-zhangyaoer:p001",
         "c-chenshu-007-zhangyaoer:p002"
@@ -126,7 +133,12 @@
       "book_id": "b-chenshu-007",
       "chapter_id": "c-chenshu-007-zhangyaoer",
       "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
-      "work_title": "陳書"
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/007-zhangyaoer.json",
+      "quote_span": [
+        0,
+        111
+      ]
     },
     {
       "number": 12,
@@ -137,7 +149,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪",
       "paragraph_ids": [
         "c-nanshi-012-zhangyaoer:p001",
         "c-nanshi-012-zhangyaoer:p003"
@@ -171,7 +182,12 @@
       "book_id": "b-nanshi-012",
       "chapter_id": "c-nanshi-012-zhangyaoer",
       "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
-      "work_title": "南史"
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/012-zhangyaoer.json",
+      "quote_span": [
+        0,
+        110
+      ]
     }
   ],
   "table_occurrences": [],
@@ -181,218 +197,42 @@
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-005",
       "source_id": "s-chenshu-005-zhangyaoer-annal-ws2374950",
-      "source": {
-        "title": "陳書卷5·宣帝紀太建二年三月皇太后崩",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2374950",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2374950",
-        "revision_id": 2374950,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "親屬、身分或紀日的旁證。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "sources/chenshu/chenshu005-ws2374950.wikitext",
-        "raw_file_sha256": "f5038d61a89224b9f4ca7922f43c6ff49c083dd1f652a6f6b1ff2fcc9435fa7f",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "宣帝紀太建二年三月皇太后崩"
-      }
+      "chapter_ref": "data/corpus/chenshu/005-zhangyaoer-annal.json"
     },
     {
       "chapter_id": "c-chenshu-007-consorts-editorial",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-007",
       "source_id": "s-chenshu-007-consorts-editorial-ws2015446",
-      "source": {
-        "title": "陳書卷7·后妃傳序與史臣曰",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2015446",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2015446",
-        "revision_id": 2015446,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "逐段會通原卷論贊及序例。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wanggu/ws2015446.wikitext",
-        "raw_file_sha256": "a4557ee8b6e3859d18b3ad123ae5a394dfe9d3556c818fc9cafcc03dae9057f1",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "后妃傳序與史臣曰",
-        "textual_layer": "historian_editorial"
-      }
+      "chapter_ref": "data/corpus/chenshu/007-consorts-editorial.json"
     },
     {
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-007",
       "source_id": "s-chenshu-007-wuying-consorts-1739",
-      "source": {
-        "title": "清乾隆四年武英殿本《陳書》卷七皇后列傳節讀及卷末考證",
-        "provider": "中國國家圖書館藏本，Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999000037-306536_%E9%99%B3%E6%9B%B8_%E7%AC%AC2%E5%86%8A.pdf",
-        "permalink": "https://commons.wikimedia.org/w/index.php?oldid=997527595",
-        "revision_id": "cbr-ai-transcription-sha256:af8dccf903767b99c9a789debedbd5e19b346e21cea98059d5bc194c76e387d9",
-        "accessed_on": "2026-11-21",
-        "edition": "清乾隆四年武英殿刻本《陳書》第二冊",
-        "extent": "第二冊第43至52面，卷題、序、六傳、魏徵補敘、史臣論節錄及卷末考證。每欄由右起數。",
-        "text_scope": "partial_chapter",
-        "image_verified": true,
-        "review_status": "AI_image_transcription_draft",
-        "raw_path": "source-evidence/chen007-wuying-consorts/columns.txt",
-        "raw_file_sha256": "af8dccf903767b99c9a789debedbd5e19b346e21cea98059d5bc194c76e387d9",
-        "license_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999000037-306536_%E9%99%B3%E6%9B%B8_%E7%AC%AC2%E5%86%8A.pdf",
-        "rights": "國圖藏清刊本，提供館藏書影連結與分欄轉寫。",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "每欄自上至下。正文不增標點。卷末考證的圈形分隔以○轉寫。"
-        }
-      }
+      "chapter_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "chapter_id": "c-chenshu-007-zhangyaoer",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-007",
       "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
-      "source": {
-        "title": "陳書卷7·高祖皇后章要兒及親屬",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2015446",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2015446",
-        "revision_id": 2015446,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "皇后完整原題全段，錢仲方女、受贈父母及鈕洽各據原句。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/nan023-wanggu/ws2015446.wikitext",
-        "raw_file_sha256": "a4557ee8b6e3859d18b3ad123ae5a394dfe9d3556c818fc9cafcc03dae9057f1",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                15,
-                15
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2015446
-            },
-            {
-              "source_lines": [
-                17,
-                17
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2015446
-            }
-          ]
-        },
-        "section_locator": "高祖皇后章要兒及親屬"
-      }
+      "chapter_ref": "data/corpus/chenshu/007-zhangyaoer.json"
     },
     {
       "chapter_id": "c-nanshi-012-consorts-editorial",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-consorts-editorial-ws2060595",
-      "source": {
-        "title": "南史卷12·后妃列傳卷末論曰",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "revision_id": 2060595,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "逐段會通原卷論贊及序例。",
-        "text_scope": "partial_chapter",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang021-wangfen-family/ws2060595.wikitext",
-        "raw_file_sha256": "824ea646232a633c4834f212ae72df29a2a790d8c17e6792764b1d4338baf929",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。"
-        },
-        "section_locator": "后妃列傳卷末論曰",
-        "textual_layer": "historian_editorial"
-      }
+      "chapter_ref": "data/corpus/nanshi/012-consorts-editorial.json"
     },
     {
       "chapter_id": "c-nanshi-012-zhangyaoer",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
       "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
-      "source": {
-        "title": "南史卷12·陳武宣章皇后及親屬",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2060595",
-        "revision_id": 2060595,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定數位轉錄",
-        "extent": "皇后完整原題全段，錢仲方女、受贈父母及鈕洽各據原句。",
-        "text_scope": "complete_biography_unit",
-        "image_verified": false,
-        "review_status": "text_checked",
-        "raw_path": "source-evidence/liang021-wangfen-family/ws2060595.wikitext",
-        "raw_file_sha256": "824ea646232a633c4834f212ae72df29a2a790d8c17e6792764b1d4338baf929",
-        "rights": "古代原典及維基文庫數位轉錄。",
-        "license_url": "https://zh.wikisource.org/wiki/Wikisource:著作權資訊",
-        "normalization": {
-          "character_conversion": {},
-          "extraction_note": "投影相應原句，保留字形；移除年號模板定界符。",
-          "verified_blank_line_gaps": [
-            {
-              "source_lines": [
-                67,
-                67
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2060595
-            },
-            {
-              "source_lines": [
-                69,
-                69
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2060595
-            },
-            {
-              "source_lines": [
-                71,
-                71
-              ],
-              "raw_quote": "",
-              "raw_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-              "revision_id": 2060595
-            }
-          ]
-        },
-        "section_locator": "陳武宣章皇后及親屬"
-      }
+      "chapter_ref": "data/corpus/nanshi/012-zhangyaoer.json"
     }
   ],
   "relations": [
@@ -412,7 +252,6 @@
           "chapter_id": "c-chenshu-007-wuying-consorts",
           "source_id": "s-chenshu-007-wuying-consorts-1739",
           "paragraph_id": "c-chenshu-007-wuying-consorts:p004",
-          "quote": "高祖宣皇后章氏諱要兒吳興烏程人也本姓鈕父景明為章氏所養因改焉",
           "subject_person_mention_id": "c-chenshu-007-wuying-consorts:p004:m0008",
           "object_person_mention_id": "c-chenshu-007-wuying-consorts:p004:m0020",
           "relationship_anchor": {
@@ -420,7 +259,8 @@
             "surface": "父景明",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
         }
       ],
       "status": "source_attested",
@@ -446,7 +286,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0024",
           "relationship_anchor": {
@@ -454,7 +293,8 @@
             "surface": "父景明",
             "start": 23,
             "end": 26
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -479,7 +319,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0050",
           "relationship_anchor": {
@@ -487,7 +326,8 @@
             "surface": "后母蘇，",
             "start": 48,
             "end": 52
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -512,7 +352,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_reference_id": "c-chenshu-007-zhangyaoer:p001:r0125",
           "relationship_anchor": {
@@ -520,7 +359,8 @@
             "surface": "後乃聘后",
             "start": 139,
             "end": 143
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -553,7 +393,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p003",
-          "quote": "后親屬無在朝者，唯族兄鈕洽官至中散大夫。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p003:m0011",
           "object_person_reference_id": "c-chenshu-007-zhangyaoer:p003:r0000",
           "relationship_anchor": {
@@ -561,7 +400,8 @@
             "surface": "族兄鈕洽",
             "start": 9,
             "end": 13
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -587,7 +427,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0022",
           "relationship_anchor": {
@@ -595,7 +434,8 @@
             "surface": "父景明",
             "start": 21,
             "end": 24
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -620,7 +460,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0037",
           "relationship_anchor": {
@@ -628,7 +467,8 @@
             "surface": "后母蘇，",
             "start": 35,
             "end": 39
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -653,7 +493,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_reference_id": "c-nanshi-012-zhangyaoer:p001:r0113",
           "relationship_anchor": {
@@ -661,7 +500,8 @@
             "surface": "後乃聘后",
             "start": 127,
             "end": 131
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -694,7 +534,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p004",
-          "quote": "后親屬無在朝者，唯本族兄鈕洽官至中散大夫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p004:m0012",
           "object_person_reference_id": "c-nanshi-012-zhangyaoer:p004:r0000",
           "relationship_anchor": {
@@ -702,7 +541,8 @@
             "surface": "族兄鈕洽",
             "start": 10,
             "end": 14
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -728,13 +568,13 @@
       "additional_names": [],
       "chapter_id": "c-chenshu-007-zhangyaoer",
       "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-      "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "章",
       "work_id": "w-chenshu",
       "book_id": "b-chenshu-007",
-      "source_id": "s-chenshu-007-zhangyaoer-ws2015446"
+      "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
+      "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
     },
     {
       "id": "nc-nan012-zhangyaoer-要兒",
@@ -743,13 +583,13 @@
       "additional_names": [],
       "chapter_id": "c-nanshi-012-zhangyaoer",
       "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-      "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "章",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-012",
-      "source_id": "s-nanshi-012-zhangyaoer-ws2060595"
+      "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
     }
   ],
   "person_references": [
@@ -761,12 +601,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-chenshu-007-consorts-editorial:p002",
-      "quote": "史臣曰：詩表關雎之德，易箸乾坤之基，然夫婦之際，人道之大倫也。若夫作儷天則，燮贊王化，則宣太后有其懿焉。",
       "note": "依同段姓名、引者及所答者。",
       "chapter_id": "c-chenshu-007-consorts-editorial",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-consorts-editorial-ws2015446"
+      "source_id": "s-chenshu-007-consorts-editorial-ws2015446",
+      "quote_passage_ref": "data/corpus/chenshu/007-consorts-editorial.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p002:r0000",
@@ -776,12 +616,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p002",
       "referent_role": "third_person",
-      "quote": "高祖章皇后世祖沈皇后廢帝王皇后高宗柳皇后後主沈皇后張貴妃",
       "note": "卷題三欄列六位女主。後主沈皇后下張貴妃字小。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p005:r0015",
@@ -791,12 +631,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p005",
       "referent_role": "third_person",
-      "quote": "高祖先娶同郡錢仲方女早卒後乃聘后",
       "note": "高祖先妻為錢仲方女，早卒後聘章后。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p006:r0006",
@@ -806,12 +646,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p006",
       "referent_role": "third_person",
-      "quote": "永定九年立為皇后",
       "note": "章后冊立，殿本、四庫數位本實作九年，兩史通行數位本作元年。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p008:r0007",
@@ -821,12 +661,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p008",
       "referent_role": "third_person",
-      "quote": "太建元年尊后為皇太后二年三月丙申崩于紫極殿時年六十五",
       "note": "章后訃日殿本刻丙申，丙字右旁似小書景，筆者未署。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p040:r0037",
@@ -836,12 +676,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p040",
       "referent_role": "third_person",
-      "quote": "史臣曰詩表關雎之德易著乾坤之基然夫婦之際人道之大倫也若夫作儷天則燮贊王化則宣太后有其懿焉",
       "note": "此起史臣論，全句論宣太后。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-wuying-consorts:p042:r0002",
@@ -851,12 +691,12 @@
       "person_id": "bb6_de0_sx1_A",
       "paragraph_id": "c-chenshu-007-wuying-consorts:p042",
       "referent_role": "third_person",
-      "quote": "高祖宣皇后章氏傳后母蘇○后監本誤後今改正",
       "note": "卷末考證自記后／後的監本異字。",
       "chapter_id": "c-chenshu-007-wuying-consorts",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-wuying-consorts-1739"
+      "source_id": "s-chenshu-007-wuying-consorts-1739",
+      "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
     },
     {
       "id": "c-chenshu-007-zhangyaoer:p002:r0151",
@@ -866,12 +706,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-chenshu-007-zhangyaoer:p002",
-      "quote": "高祖自廣州南征交阯，命后與衡陽王昌隨世祖由海道歸于長城。侯景之亂，高祖下至豫章，后為景所囚。景平，而高祖為長城縣公，后拜夫人。及高祖踐祚，永定元年立為皇后。追贈后父景明特進、金紫光祿大夫，加金章紫綬，拜后母蘇安吉縣君。二年，安吉君卒，與后父合葬吳興。明年，追封后父為廣德縣侯，邑五百戶，謚曰溫。高祖崩，后與中書舍人蔡景歷定計，祕不發喪，召世祖入纂，事在蔡景歷及侯安都傳。世祖即位，尊后為皇太后，宮曰慈訓。廢帝即位，尊后為太皇太后。光大二年，后下令黜廢帝為臨海王，命高宗嗣位。太建元年，尊后為皇太后。二年三月景申，崩于紫極殿，時年六十五。遺令喪事所須，並從儉約，諸有饋奠，不得用牲牢。其年四月，羣臣上謚曰宣太后，祔葬萬安陵。",
       "note": "依章后本傳與相關人物本傳。",
       "chapter_id": "c-chenshu-007-zhangyaoer",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-zhangyaoer-ws2015446"
+      "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
+      "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
     },
     {
       "id": "c-chenshu-007-zhangyaoer:p003:r0000",
@@ -881,12 +721,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-chenshu-007-zhangyaoer:p003",
-      "quote": "后親屬無在朝者，唯族兄鈕洽官至中散大夫。",
       "note": "依章后本傳與相關人物本傳。",
       "chapter_id": "c-chenshu-007-zhangyaoer",
       "book_id": "b-chenshu-007",
       "work_id": "w-chenshu",
-      "source_id": "s-chenshu-007-zhangyaoer-ws2015446"
+      "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
+      "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
     },
     {
       "id": "c-nanshi-012-consorts-editorial:p004:r0025",
@@ -896,12 +736,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-consorts-editorial:p004",
-      "quote": "陳武撫茲歸運，奄開帝業。若夫儷天作則，燮隆王化，則宣太后其懿焉。文、宣宮壼，無聞於喪德；後主嗣業，實敗于椒房，既曰牝晨，亦唯家之索也。",
       "note": "依同段姓名、引者及所答者。",
       "chapter_id": "c-nanshi-012-consorts-editorial",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-consorts-editorial-ws2060595"
+      "source_id": "s-nanshi-012-consorts-editorial-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-consorts-editorial.json"
     },
     {
       "id": "c-nanshi-012-zhangyaoer:p002:r0004",
@@ -911,12 +751,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhangyaoer:p002",
-      "quote": "武帝崩，后與中書舍人蔡景曆定計，秘不發喪。時衡陽獻王昌未至，召文帝。及即位，尊后為皇太后，宮曰慈訓。廢帝即位，后為太皇太后。",
       "note": "依章后本傳與相關人物本傳。",
       "chapter_id": "c-nanshi-012-zhangyaoer",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhangyaoer-ws2060595"
+      "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
     },
     {
       "id": "c-nanshi-012-zhangyaoer:p004:r0000",
@@ -926,12 +766,12 @@
       "person_id": "bb6_de0_sx1_A",
       "referent_role": "third_person",
       "paragraph_id": "c-nanshi-012-zhangyaoer:p004",
-      "quote": "后親屬無在朝者，唯本族兄鈕洽官至中散大夫。",
       "note": "依章后本傳與相關人物本傳。",
       "chapter_id": "c-nanshi-012-zhangyaoer",
       "book_id": "b-nanshi-012",
       "work_id": "w-nanshi",
-      "source_id": "s-nanshi-012-zhangyaoer-ws2060595"
+      "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
+      "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
     }
   ],
   "person_ids": [
@@ -954,7 +794,6 @@
           "chapter_id": "c-chenshu-007-wuying-consorts",
           "source_id": "s-chenshu-007-wuying-consorts-1739",
           "paragraph_id": "c-chenshu-007-wuying-consorts:p004",
-          "quote": "高祖宣皇后章氏諱要兒吳興烏程人也本姓鈕父景明為章氏所養因改焉",
           "subject_person_mention_id": "c-chenshu-007-wuying-consorts:p004:m0008",
           "object_person_mention_id": "c-chenshu-007-wuying-consorts:p004:m0020",
           "relationship_anchor": {
@@ -962,7 +801,8 @@
             "surface": "父景明",
             "start": 19,
             "end": 22
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
         }
       ],
       "status": "source_attested",
@@ -988,7 +828,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0024",
           "relationship_anchor": {
@@ -996,7 +835,8 @@
             "surface": "父景明",
             "start": 23,
             "end": 26
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1021,7 +861,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0050",
           "relationship_anchor": {
@@ -1029,7 +868,8 @@
             "surface": "后母蘇，",
             "start": 48,
             "end": 52
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1054,7 +894,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p001",
-          "quote": "高祖宣皇后章氏，諱要兒，吳興烏程人也。本姓鈕，父景明為章氏所養，因改焉。景明，梁代官至散騎侍郎。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有徵。」及期，后生而紫光照室，因失龜所在。少聰慧，美容儀，手爪長五寸，色嵭紅白，每有硋功之服，則一爪先折。高祖先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p001:m0009",
           "object_person_reference_id": "c-chenshu-007-zhangyaoer:p001:r0125",
           "relationship_anchor": {
@@ -1062,7 +901,8 @@
             "surface": "後乃聘后",
             "start": 139,
             "end": 143
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1095,7 +935,6 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p003",
-          "quote": "后親屬無在朝者，唯族兄鈕洽官至中散大夫。",
           "subject_person_mention_id": "c-chenshu-007-zhangyaoer:p003:m0011",
           "object_person_reference_id": "c-chenshu-007-zhangyaoer:p003:r0000",
           "relationship_anchor": {
@@ -1103,7 +942,8 @@
             "surface": "族兄鈕洽",
             "start": 9,
             "end": 13
-          }
+          },
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1129,7 +969,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0022",
           "relationship_anchor": {
@@ -1137,7 +976,8 @@
             "surface": "父景明",
             "start": 21,
             "end": 24
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1162,7 +1002,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0037",
           "relationship_anchor": {
@@ -1170,7 +1009,8 @@
             "surface": "后母蘇，",
             "start": 35,
             "end": 39
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1195,7 +1035,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p001",
-          "quote": "陳武宣章皇后，諱要兒，吳興烏程人。本姓鈕，父景明為章氏所養，因改姓焉。后母蘇，嘗遇道士以小龜遺己，光采五色，曰：「三年有征」。及期，后生，紫光照室，因失龜所在。后少聰慧，美容儀，手爪長五寸，色並紅白。每有期功之服，則一爪先折。武帝先娶同郡錢仲方女，早卒，後乃聘后。后善書計，能誦詩及楚辭。帝為長城縣公，后拜夫人。永定元年，立為皇后。追贈后父梁散騎侍郎景明特進、金紫光祿大夫，加金章紫綬。拜后母蘇安吉縣君。二年，安吉君卒，與后父葬吳興。明年，追封后父為廣德縣侯，諡曰溫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p001:m0008",
           "object_person_reference_id": "c-nanshi-012-zhangyaoer:p001:r0113",
           "relationship_anchor": {
@@ -1203,7 +1042,8 @@
             "surface": "後乃聘后",
             "start": 127,
             "end": 131
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1236,7 +1076,6 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p004",
-          "quote": "后親屬無在朝者，唯本族兄鈕洽官至中散大夫。",
           "subject_person_mention_id": "c-nanshi-012-zhangyaoer:p004:m0012",
           "object_person_reference_id": "c-nanshi-012-zhangyaoer:p004:r0000",
           "relationship_anchor": {
@@ -1244,7 +1083,8 @@
             "surface": "族兄鈕洽",
             "start": 10,
             "end": 14
-          }
+          },
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1279,8 +1119,8 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p002",
-          "quote": "高祖自廣州南征交阯，命后與衡陽王昌隨世祖由海道歸于長城。侯景之亂，高祖下至豫章，后為景所囚。景平，而高祖為長城縣公，后拜夫人。及高祖踐祚，永定元年立為皇后。追贈后父景明特進、金紫光祿大夫，加金章紫綬，拜后母蘇安吉縣君。二年，安吉君卒，與后父合葬吳興。明年，追封后父為廣德縣侯，邑五百戶，謚曰溫。高祖崩，后與中書舍人蔡景歷定計，祕不發喪，召世祖入纂，事在蔡景歷及侯安都傳。世祖即位，尊后為皇太后，宮曰慈訓。廢帝即位，尊后為太皇太后。光大二年，后下令黜廢帝為臨海王，命高宗嗣位。太建元年，尊后為皇太后。二年三月景申，崩于紫極殿，時年六十五。遺令喪事所須，並從儉約，諸有饋奠，不得用牲牢。其年四月，羣臣上謚曰宣太后，祔葬萬安陵。",
-          "person_mention_id": "c-chenshu-007-zhangyaoer:p002:m0301"
+          "person_mention_id": "c-chenshu-007-zhangyaoer:p002:m0301",
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "age_context": {
@@ -1315,8 +1155,8 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p003",
-          "quote": "光大二年，后下令黜廢帝為臨海王，命宣帝嗣立。太建元年，復為皇太后。二年三月丙申，崩於紫極殿，時年六十五。遺令喪事並從儉約，諸饋奠不用牲牢。其年四月，群臣上諡曰宣，祔葬萬安陵。",
-          "person_mention_id": "c-nanshi-012-zhangyaoer:p003:m0005"
+          "person_mention_id": "c-nanshi-012-zhangyaoer:p003:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "age_context": {
@@ -1348,8 +1188,8 @@
           "source_id": "s-chenshu-005-zhangyaoer-annal-ws2374950",
           "chapter_id": "c-chenshu-005-zhangyaoer-annal",
           "paragraph_id": "c-chenshu-005-zhangyaoer-annal:p001",
-          "quote": "三月景申，皇太后崩。",
-          "person_mention_id": "c-chenshu-005-zhangyaoer-annal:p001:m0005"
+          "person_mention_id": "c-chenshu-005-zhangyaoer-annal:p001:m0005",
+          "quote_passage_ref": "data/corpus/chenshu/005-zhangyaoer-annal.json"
         }
       ],
       "status": "source_attested",
@@ -1377,8 +1217,8 @@
           "chapter_id": "c-chenshu-007-wuying-consorts",
           "source_id": "s-chenshu-007-wuying-consorts-1739",
           "paragraph_id": "c-chenshu-007-wuying-consorts:p008",
-          "quote": "太建元年尊后為皇太后二年三月丙申崩于紫極殿時年六十五",
-          "person_reference_id": "c-chenshu-007-wuying-consorts:p008:r0007"
+          "person_reference_id": "c-chenshu-007-wuying-consorts:p008:r0007",
+          "quote_passage_ref": "data/corpus/chenshu/007-wuying-consorts.json"
         }
       ],
       "status": "source_attested",
@@ -1406,8 +1246,8 @@
           "source_id": "s-chenshu-007-zhangyaoer-ws2015446",
           "chapter_id": "c-chenshu-007-zhangyaoer",
           "paragraph_id": "c-chenshu-007-zhangyaoer:p002",
-          "quote": "高祖自廣州南征交阯，命后與衡陽王昌隨世祖由海道歸于長城。侯景之亂，高祖下至豫章，后為景所囚。景平，而高祖為長城縣公，后拜夫人。及高祖踐祚，永定元年立為皇后。追贈后父景明特進、金紫光祿大夫，加金章紫綬，拜后母蘇安吉縣君。二年，安吉君卒，與后父合葬吳興。明年，追封后父為廣德縣侯，邑五百戶，謚曰溫。高祖崩，后與中書舍人蔡景歷定計，祕不發喪，召世祖入纂，事在蔡景歷及侯安都傳。世祖即位，尊后為皇太后，宮曰慈訓。廢帝即位，尊后為太皇太后。光大二年，后下令黜廢帝為臨海王，命高宗嗣位。太建元年，尊后為皇太后。二年三月景申，崩于紫極殿，時年六十五。遺令喪事所須，並從儉約，諸有饋奠，不得用牲牢。其年四月，羣臣上謚曰宣太后，祔葬萬安陵。",
-          "person_reference_id": "c-chenshu-007-zhangyaoer:p002:r0151"
+          "person_reference_id": "c-chenshu-007-zhangyaoer:p002:r0151",
+          "quote_passage_ref": "data/corpus/chenshu/007-zhangyaoer.json"
         }
       ],
       "status": "source_attested",
@@ -1435,8 +1275,8 @@
           "source_id": "s-nanshi-012-zhangyaoer-ws2060595",
           "chapter_id": "c-nanshi-012-zhangyaoer",
           "paragraph_id": "c-nanshi-012-zhangyaoer:p003",
-          "quote": "光大二年，后下令黜廢帝為臨海王，命宣帝嗣立。太建元年，復為皇太后。二年三月丙申，崩於紫極殿，時年六十五。遺令喪事並從儉約，諸饋奠不用牲牢。其年四月，群臣上諡曰宣，祔葬萬安陵。",
-          "person_mention_id": "c-nanshi-012-zhangyaoer:p003:m0005"
+          "person_mention_id": "c-nanshi-012-zhangyaoer:p003:m0005",
+          "quote_passage_ref": "data/corpus/nanshi/012-zhangyaoer.json"
         }
       ],
       "status": "source_attested",

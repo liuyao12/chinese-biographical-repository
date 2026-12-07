@@ -22,7 +22,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "《抱樸子》曰：時有葛仙公者，每飲酒醉，常入人家門前陂水中臥，竟日乃出。曾從吳主別，到洌州，還遇大風，百官船多沒，仙公船亦沉淪，吳主甚悵恨。明日使人鈎求公船，而登高以望焉。久之，見公步從水上來，衣履不沾，而有酒色。既見而言曰：",
       "paragraph_ids": [
         "c-sanguozhi-063-appraisal:line046-pei01-03"
       ],
@@ -55,7 +54,12 @@
       "book_id": "b-sanguozhi-063",
       "chapter_id": "c-sanguozhi-063-appraisal",
       "source_id": "s-sanguozhi-063-appraisal",
-      "work_title": "三國志"
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/063-appraisal.json",
+      "quote_span": [
+        0,
+        112
+      ]
     },
     {
       "number": 72,
@@ -66,7 +70,6 @@
       "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
-      "quote": "問義，不遠數千里崎嶇冒涉，期於必得，遂究覽典籍，尤好神仙導養之法。從祖玄，吳時學道得仙，號曰葛仙公，以其練丹秘術授弟子鄭隱。洪就隱學，悉得其法焉。後師事南海太守上党鮑玄。玄亦內學，逆占將來，見洪深重之，以女妻洪。洪傳玄業，兼綜練醫術，凡所著撰，皆精核是非，而才章富贍。",
       "paragraph_ids": [
         "c-jinshu-072-gehong:p001"
       ],
@@ -99,7 +102,12 @@
       "book_id": "b-jinshu-072",
       "chapter_id": "c-jinshu-072-gehong",
       "source_id": "s-jinshu-072-gehong-ws2595548",
-      "work_title": "晉書"
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/072-gehong.json",
+      "quote_span": [
+        136,
+        270
+      ]
     }
   ],
   "table_occurrences": [],
@@ -109,53 +117,14 @@
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-072",
       "source_id": "s-jinshu-072-gehong-ws2595548",
-      "source": {
-        "title": "晉書卷七十二·葛洪",
-        "provider": "Wikisource",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2595548",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2595548",
-        "revision_id": 2595548,
-        "edition": "維基文庫固定修訂",
-        "accessed_on": "2026-11-22",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古代原文；數位轉錄依維基文庫授權。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "extent": "晉書卷七十二·葛洪",
-        "text_scope": "complete_biography_unit",
-        "raw_path": "source-evidence/jin072-roll/ws2595548.wikitext",
-        "raw_file_sha256": "4fa157e9f49821ae870d4ba23cf9f1254be040fd709d9407ae6f515187a6fc44",
-        "collation_witnesses": [
-          "source-evidence/jin072-roll/volume-reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/jinshu/072-gehong.json"
     },
     {
       "chapter_id": "c-sanguozhi-063-appraisal",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-063",
       "source_id": "s-sanguozhi-063-appraisal",
-      "source": {
-        "title": "三國志卷六十三·吳書十八",
-        "provider": "Wikisource",
-        "url": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2188657",
-        "revision_id": 2188657,
-        "accessed_on": "2026-11-21",
-        "edition": "維基文庫固定修訂，裴注與正文分層。",
-        "extent": "第46至46行。",
-        "text_scope": "partial_chapter",
-        "review_status": "text_checked",
-        "image_verified": false,
-        "rights": "古籍原文，維基文庫轉錄。",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "raw_path": "source-evidence/sanguozhi063-wu-liu-zhao/sanguozhi063-ws2188657.wikitext",
-        "raw_file_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "wikitext_sha256": "09476ea05c8009bbbcf1f0bab016a7fec3b22878ab03752df55992912f97344b",
-        "collation_witnesses": [
-          "source-evidence/sanguozhi063-appraisal/reading.json"
-        ]
-      }
+      "chapter_ref": "data/corpus/sanguozhi/063-appraisal.json"
     }
   ],
   "relations": [],
