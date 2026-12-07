@@ -68,12 +68,22 @@ class Concordance(unittest.TestCase):
   from unittest.mock import patch
   from scripts import export_person_bundles as exporter, calendar_wiring
   b=bundle(PID,root=R,catalog=CAT,include_provisional=True)
+  passages=exporter.PassageCatalog(R)
   with tempfile.TemporaryDirectory()as tmp:
    target=Path(tmp);(target/'registry').mkdir();(target/'registry/works.json').write_bytes((R/'registry/works.json').read_bytes())
    (target/'data/corpus').mkdir(parents=True)
    (target/'data/corpus/chapter-directory.json').write_bytes((R/'data/corpus/chapter-directory.json').read_bytes())
-   with patch.object(calendar_wiring,'export_calendar_contexts'),patch.object(exporter,'load_catalog',return_value=({PID:CAT[0][PID]},RECORDS)),patch.object(exporter,'load_assemblies',return_value=({},{})),patch.object(exporter,'bundle',return_value=b):exporter.export(target)
-   row=J(target/'exports/persons/index.json')['persons'][0];self.assertEqual(row['mention_count'],index_counts(b)['mention_count']);self.assertEqual(row['raw_mention_count'],index_counts(b)['raw_mention_count']);self.assertEqual(row['source_count'],len(b['sources']));self.assertEqual(row['most_mentioned_source_ids'],b['most_mentioned_source_ids']);self.assertIn('原始錨點完整保留',(target/'exports/persons/README.md').read_text());self.assertEqual(J(target/('exports/persons/'+PID+'.json'))['mentions'],b['mentions'])
+   with (patch.object(calendar_wiring,'export_calendar_contexts'),
+         patch.object(exporter,'load_catalog',return_value=({PID:CAT[0][PID]},RECORDS)),
+         patch.object(exporter,'load_assemblies',return_value=({},{})),
+         patch.object(exporter,'bundle',return_value=b),
+         patch.object(exporter,'PassageCatalog',return_value=passages)):
+    exporter.export(target)
+   row=J(target/'exports/persons/index.json')['persons'][0];self.assertEqual(row['mention_count'],index_counts(b)['mention_count']);self.assertEqual(row['raw_mention_count'],index_counts(b)['raw_mention_count']);self.assertEqual(row['source_count'],len(b['sources']));self.assertEqual(row['most_mentioned_source_ids'],b['most_mentioned_source_ids']);self.assertIn('原始錨點完整保留',(target/'exports/persons/README.md').read_text())
+   exported=J(target/('exports/persons/'+PID+'.json'))
+   self.assertTrue(exported['passage_refs'])
+   self.assertNotIn('passages',exported)
+   self.assertEqual(passages.expand(exported),b)
  def test_table_occurrences_not_globally_collapsed(self):
   tables=[{'id':'table1','source_id':'ts','work_id':'tw','book_id':'tb','chapter_id':'tc','table_cell_id':'cell1'},{'id':'table2','source_id':'ts','work_id':'tw','book_id':'tb','chapter_id':'tc','table_cell_id':'cell2'}];rows,most=summarize_occurrences([],tables,{},R,RECORDS);self.assertEqual(rows[0]['mention_count'],2);self.assertEqual(rows[0]['table_occurrence_count'],2)
  def assert_original_source_anchors(self,d):
