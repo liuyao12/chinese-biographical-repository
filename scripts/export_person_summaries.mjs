@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
+import {indexDemographicReadings, summarizeDemographics} from '../assets/person-demographics.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
 // Display choices from the concluding list in 《史記·高祖本紀》 and
@@ -81,6 +82,12 @@ export async function generator(root) {
  const active = new Set(await activeIds(root));
  const titleDynasties = await loadTitleDynasties(root);
  const seenTitleClaims = new Set();
+ let demographicReadings = new Map();
+ try {
+   demographicReadings = indexDemographicReadings(JSON.parse(await fs.readFile(
+     path.join(root, 'data/corpus/demographic-readings.json'), 'utf8')));
+ } catch (error) { if (error.code !== 'ENOENT') throw error; }
+ const seenDemographicReadings = new Set();
  const mod=async name=>import(pathToFileURL(path.join(CODE_ROOT,'assets',name)).href);
  const [
    {traceFamily},
@@ -188,6 +195,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if (Object.keys(nameFields).length) out.name = nameFields;
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
+  Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings));
   out.aliases=out.additional_names;
 delete out.additional_names;
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
@@ -254,9 +262,12 @@ delete out.identity_distinctions_present;
 out.life.ages=out.life.ages.filter(e=>e.label);
   return out;
  }
- return {load,project,assertTitleDynasties() {
+ return {load,project,assertSourceReadings() {
    for (const key of titleDynasties.keys()) {
      if (!seenTitleClaims.has(key)) throw Error('unresolved title dynasty citation: ' + key);
+   }
+   for (const id of demographicReadings.keys()) {
+     if (!seenDemographicReadings.has(id)) throw Error('unresolved demographic citation: ' + id);
    }
  }};
 }
@@ -269,7 +280,7 @@ export async function plan(root, ids = undefined) {
   if(p.id!==id)throw Error('profile ID differs from index');
   out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(await g.project(p))+'\n');
   }
-  if (complete) g.assertTitleDynasties();
+ if (complete) g.assertSourceReadings();
   return out;
 }
 export async function write(root) {

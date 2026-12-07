@@ -69,6 +69,23 @@ test('Han title events retain explicit boundaries and the court of the individua
  assert.equal(bang.title_holdings, undefined, 'a recorded start does not supply a missing end');
 });
 
+test('Han compact demographics preserve cited gender and the scope of attested ranks', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const read = async suffix => g.project(await g.load('yqp_nlb_p1p_' + suffix));
+ const sons = await Promise.all(['AB','AA','AH','AC','AD','AE','AF','AG'].map(read));
+ assert.deepEqual(sons.map(p => p.gender), Array(8).fill('male'));
+ assert.deepEqual(sons.map(p => p.birth_order.ordinal), [1,2,3,4,5,6,7,8]);
+ assert.ok(sons.every(p => p.birth_order.scope === 'sons_of_parent'));
+ const daughter = await read('AI');
+ assert.equal(daughter.gender, 'female');
+ assert.deepEqual(daughter.birth_order, {ordinal:1, scope:'daughters_of_parent',
+   parent_person_id:'yqp_nlb_p1p_A', assertion_id:'a-shiji089-006'});
+ assert.equal((await read('ACAH')).birth_order.ordinal, 1);
+ assert.equal((await read('ABHAAAAA')).gender, 'male');
+ assert.equal((await read('AFAA')).gender, 'female');
+ assert.equal((await read('CAB')).birth_order, undefined);
+});
+
 test('published summaries match every current profile and contain no retired endpoint', async () => {
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));
   assert.ok(result.summaries > 0);
