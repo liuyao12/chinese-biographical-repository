@@ -13,7 +13,9 @@ people.p.historicity='legendary_tradition';people.p.name_components=[{person_id:
 async function save(){for(const p of Object.values(people))await fs.writeFile(path.join(dir,p.id+'.json'),JSON.stringify(p));await fs.writeFile(path.join(dir,'index.json'),JSON.stringify({profiles:Object.keys(people).map(id=>({id}))}));}await save();
 const g=await generator(root),s=await g.project(await g.load('p'));assert.equal(s.heading,'裴秀');assert.equal(s.aliases[0].value,'季彥');assert.equal(s.family.ancestors[2][0].id,'gg');assert.equal(s.family.mother[0].id,'m');assert.equal(s.family.adoptive_father[0].id,'ad');assert.equal(s.family.spouses.length,1);assert.equal(s.family.spouses[0].marriage_status,'source_attested_divorce');assert.equal(s.family.unresolved_spouse_groups[0].id,'ug');assert.equal(s.life.ages.find(x=>x.context==='during_life').label.includes('60'),false);assert.ok(s.life.ages.some(x=>x.context==='at_death'));assert.equal(s.historicity,'legendary_tradition');assert.ok(!('identity_note'in s)&&!('name_summary'in s));
 const scan=x=>{if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){assert.ok(!['evidence','sources','quote','quotes','references','steps','person'].includes(k),k);scan(v);}};scan(s);
-people.p.name_components=[{person_id:'p',surname:'裴',ming:'秀',zi:'季彥',hao:'某號',title:'鉅鹿公'}];const titled=await g.project(people.p);assert.equal(titled.heading,'鉅鹿公 裴秀');assert.ok(titled.aliases.some(x=>x.kind==='hao'&&x.value==='某號'));
+people.p.name_components=[{person_id:'p',surname:'裴',ming:'秀',zi:'季彥',hao:'某號',title:'鉅鹿公'}];const titled=await g.project(people.p);assert.equal(titled.heading,'鉅鹿公 裴秀');assert.deepEqual(titled.name,{surname:'裴',ming:'秀',title:'鉅鹿公'});assert.ok(titled.aliases.some(x=>x.kind==='hao'&&x.value==='某號'));
+people.p.name_components=[{person_id:'p',surname:'裴',title:'夫人',clan_style:{value:'裴氏'}}];assert.deepEqual((await g.project(people.p)).name,{surname:'裴',title:'夫人',clan_style:'裴氏'});
+people.p.name_components=[{surname:'裴',ming:'秀'},{surname:'裴',ming:'脩'}]; assert.deepEqual((await g.project(people.p)).name,{surname:'裴'});
 people.p.name_components=[{person_id:'p',ming:'秀',zi:'季彥'}];people.p.label='裴秀';assert.equal((await g.project(people.p)).heading,'裴秀');
 // Explicit source age approximation and typed birthplace/deathplace normalization.
 people.p.age_assertions.push({person_id:'p',source_number:'五六',value:6,approximation:{kind:'adjacent_age_numbers'},age_context:{kind:'during_life'}});
@@ -40,6 +42,17 @@ test('Qin Shihuang typed birthplace/deathplace dates survive compact export', as
  assert.ok(summary.life.death.some(row => row.year_label.includes('210')));
 });
 
+test('Han genealogy headings export sourced titles separately from surname and given name', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const cases = [
+  ['yqp_nlb_p1p_A', {title:'高祖', surname:'劉', ming:'邦'}],
+  ['yqp_nlb_p1p_AD', {title:'趙共王', surname:'劉', ming:'恢'}],
+  ['yqp_nlb_p1p_ABC', {title:'濟北王', surname:'劉', ming:'興居'}],
+  ['yqp_nlb_p1p_AI', {title:'魯元公主', surname:'劉'}],
+  ['yqp_nlb_p1p_ABA', {title:'齊哀王', surname:'劉', ming:'襄'}]
+ ];
+ for (const [id, expected] of cases) assert.deepEqual((await g.project(await g.load(id))).name, expected);
+});
 
 test('published summaries match every current profile and contain no retired endpoint', async () => {
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));

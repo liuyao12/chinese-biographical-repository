@@ -3,6 +3,12 @@ import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
+// Display choices from the concluding list in 《史記·高祖本紀》 and
+// the opening of 〈楚元王世家〉. The holdings link to the original passages.
+const HAN_HEADING_HOLDINGS = new Set([
+  'th-shiji008-138', 'th-shiji008-139', 'th-shiji008-140',
+  'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001'
+]);
 export async function activeIds(root) {
   const index=JSON.parse(await fs.readFile(path.join(root,'data/corpus/profiles/index.json'),'utf8'));
   if(!Array.isArray(index.profiles))throw Error('invalid profile index');
@@ -96,6 +102,14 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if(p.addresses?.length)out.addresses=p.addresses.map(x=>pick(x,['kind','place','place_name','source_term','label','status','interpretation_note']));
   const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=names?.clan_style?.value||names?.full_name||(names?`${names.surname||''}${names.ming||''}`:'');
   out.heading=title&&names&&name.canHead&&!partial&&personal?`${title.title} ${personal}`:partial?p.label:names&&name.canHead?`${names.title||''} ${personal}`.trim()||p.label:p.label;
+  // Keep the resolved components available even when a partial surname or
+  // an unresolved reading requires the reader to show the original heading.
+  const nameFields = pick(names, ['surname', 'ming', 'full_name']);
+  if (names?.clan_style?.value) nameFields.clan_style = names.clan_style.value;
+  const displayTitle = title?.title || names?.title
+    || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);
+  if (displayTitle) nameFields.title = displayTitle;
+  if (Object.keys(nameFields).length) out.name = nameFields;
   out.aliases=out.additional_names;
 delete out.additional_names;
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
@@ -104,6 +118,23 @@ delete out.addresses;
 delete out.life_summary;
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
+}
+
+// A single evidenced title in a royal or noble holding is suitable for a
+// genealogy heading. Several distinct grants need an editorial selection.
+function hereditaryHeadingTitle(profile) {
+  const own = new Set(profile.person_ids || [profile.id]);
+  const holdings = (profile.titles || []).filter(row => own.has(row.person_id)
+    && ['royal_rank', 'noble_rank'].includes(row.kind)
+    && row.status === 'source_attested' && row.evidence?.length);
+  const names = rows => [...new Set(rows.map(row => row.title).filter(Boolean))];
+  const preferred = names(holdings.filter(row => HAN_HEADING_HOLDINGS.has(row.id)));
+  if (preferred.length) return preferred.length === 1 ? preferred[0] : undefined;
+  const royal = holdings.filter(row => row.kind === 'royal_rank');
+  const ranks = royal.length ? royal : holdings;
+  const grants = names(ranks.filter(row => ['grant', 'transfer'].includes(row.mode)));
+  const candidates = grants.length ? grants : names(ranks.filter(row => row.mode === 'attestation'));
+  return candidates.length === 1 ? candidates[0] : undefined;
 }
   out.qualifications=[];
 if(name.coreConflict)out.qualifications.push('姓名異說');
@@ -160,7 +191,13 @@ export async function plan(root, ids = undefined) {
 export async function write(root) {
   const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');
   await fs.mkdir(directory,{recursive:true});
-  for(const[relative,text]of outputs)await fs.writeFile(path.join(root,relative),text);
+  for (const [relative, text] of outputs) {
+    const target = path.join(root, relative);
+    let previous;
+    try { previous = await fs.readFile(target, 'utf8'); }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+    if (previous !== text) await fs.writeFile(target, text);
+  }
   const active=new Set([...outputs.keys()].map(x=>path.basename(x)));
   for(const filename of await fs.readdir(directory))if(filename.endsWith('.json')&&!active.has(filename))await fs.unlink(path.join(directory,filename));
   return {summaries:outputs.size};
