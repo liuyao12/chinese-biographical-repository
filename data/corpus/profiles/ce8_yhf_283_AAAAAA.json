@@ -6,7 +6,9 @@
   "identity_note": "本批依楊堅（隋文帝）所繫傳首、原爵或出生世系；見登記中的原字錨。",
   "review": "ai_provisional",
   "names": [
-    "堅"
+    "堅",
+    "高祖",
+    "隋文帝"
   ],
   "titles": [
     {
@@ -137,10 +139,95 @@
         0,
         94
       ]
+    },
+    {
+      "number": 14,
+      "category": "",
+      "title": "《北史》卷十四　周明敬獨孤后、宣帝楊后選段",
+      "paragraph_id": "c-beishi-014-zhou-dugu-yang:xuan-empress",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-014-zhou-dugu-yang:xuan-empress"
+      ],
+      "mention_ids": [
+        "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009": "c-beishi-014-zhou-dugu-yang:xuan-empress"
+      },
+      "mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009",
+          "mention_ids": [
+            "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "chapter_id": "c-beishi-014-zhou-dugu-yang",
+      "source_id": "s-beishi-014-zhou-dugu-yang-ws7904752",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/014-zhou-dugu-yang.json",
+      "quote_span": [
+        0,
+        112
+      ]
+    },
+    {
+      "number": 36,
+      "category": "",
+      "title": "《隋書》卷36（宗室選段）",
+      "paragraph_id": "c-suishu-036-imperial:l082-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-036-imperial:l082-c000"
+      ],
+      "mention_ids": [
+        "c-suishu-036-imperial:l082-c000:m0024"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-036-imperial:l082-c000:m0024": "c-suishu-036-imperial:l082-c000"
+      },
+      "mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+          "mention_ids": [
+            "c-suishu-036-imperial:l082-c000:m0024"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "chapter_id": "c-suishu-036-imperial",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json",
+      "quote_span": [
+        0,
+        121
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-beishi-014-zhou-dugu-yang",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-014",
+      "source_id": "s-beishi-014-zhou-dugu-yang-ws7904752",
+      "chapter_ref": "data/corpus/beishi/014-zhou-dugu-yang.json"
+    },
     {
       "chapter_id": "c-chenshu-007-shenwuhua",
       "work_id": "w-chenshu",
@@ -182,9 +269,49 @@
       "book_id": "b-suishu-003",
       "source_id": "s-suishu-003-shenwuhua-yang-ws2034222",
       "chapter_ref": "data/corpus/suishu/003-shenwuhua-yang.json"
+    },
+    {
+      "chapter_id": "c-suishu-036-imperial",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-sui-yanglihua-father",
+      "subject_person_id": "ce8_yhf_283_AAAAAAB",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "隋文帝之長女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-zhou-dugu-yang-ws7904752",
+          "chapter_id": "c-beishi-014-zhou-dugu-yang",
+          "paragraph_id": "c-beishi-014-zhou-dugu-yang:xuan-empress",
+          "subject_person_mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0003",
+          "object_person_mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-zhou-dugu-yang:xuan-empress",
+            "start": 9,
+            "end": 15,
+            "surface": "隋文帝之長女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-zhou-dugu-yang.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《北史》以隋文帝長女標明生父及身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nanshi024-wangmeng-jian",
       "subject_person_id": "ce8_yhf_283_AAAAAA",
@@ -261,12 +388,46 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-yangjian",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "故以后妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 29,
+            "end": 34,
+            "surface": "故以后妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明記獨孤信以女妻高祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "ce8_yhf_283_AAAAA": "楊忠（隋文帝父）",
     "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
-    "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）"
+    "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
+    "ce8_yhf_283_AAAAAAB": "楊麗華〔隋樂平公主、周宣帝皇后〕",
+    "eh3_l41_y5p": "獨孤氏（隋文獻皇后）"
   },
   "dates": [],
   "name_components": [
@@ -417,6 +578,39 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-jiapu-sui-yanglihua-father",
+      "subject_person_id": "ce8_yhf_283_AAAAAAB",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "隋文帝之長女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-014",
+          "source_id": "s-beishi-014-zhou-dugu-yang-ws7904752",
+          "chapter_id": "c-beishi-014-zhou-dugu-yang",
+          "paragraph_id": "c-beishi-014-zhou-dugu-yang:xuan-empress",
+          "subject_person_mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0003",
+          "object_person_mention_id": "c-beishi-014-zhou-dugu-yang:xuan-empress:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-014-zhou-dugu-yang:xuan-empress",
+            "start": 9,
+            "end": 15,
+            "surface": "隋文帝之長女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/014-zhou-dugu-yang.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《北史》以隋文帝長女標明生父及身分。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-nanshi024-wangmeng-jian",
       "subject_person_id": "ce8_yhf_283_AAAAAA",
       "object_person_id": "ce8_yhf_283_AAAAA",
@@ -489,6 +683,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "隋書本紀隋煬帝之父及排行。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-yangjian",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "故以后妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 29,
+            "end": 34,
+            "surface": "故以后妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明記獨孤信以女妻高祖。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

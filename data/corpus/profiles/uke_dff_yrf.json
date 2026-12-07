@@ -20,7 +20,8 @@
     "昌明",
     "孝武皇帝",
     "曜",
-    "孝武帝長子"
+    "孝武帝長子",
+    "先皇"
   ],
   "titles": [
     {
@@ -285,6 +286,45 @@
       "quote_span": [
         0,
         51
+      ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "《晉書》卷十　安帝崩後立琅邪王遺詔",
+      "paragraph_id": "c-jinshu-010-dewen-son:edict",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-010-dewen-son:edict"
+      ],
+      "mention_ids": [
+        "c-jinshu-010-dewen-son:edict:m0128"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-010-dewen-son:edict:m0128": "c-jinshu-010-dewen-son:edict"
+      },
+      "mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+          "mention_ids": [
+            "c-jinshu-010-dewen-son:edict:m0128"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-010",
+      "chapter_id": "c-jinshu-010-dewen-son",
+      "source_id": "s-jinshu-010-dewen-son-ws2567072",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/010-dewen-son.json",
+      "quote_span": [
+        93,
+        192
       ]
     },
     {
@@ -1700,6 +1740,13 @@
       "chapter_ref": "data/corpus/jinshu/009-jin098-huanwen-succession.json"
     },
     {
+      "chapter_id": "c-jinshu-010-dewen-son",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-010",
+      "source_id": "s-jinshu-010-dewen-son-ws2567072",
+      "chapter_ref": "data/corpus/jinshu/010-dewen-son.json"
+    },
+    {
       "chapter_id": "c-jinshu-010-imperial",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-010",
@@ -2008,6 +2055,39 @@
       "model": null
     },
     {
+      "id": "a-jiapu-jin-dewen-yao-father",
+      "subject_person_id": "ije_ngm_cmj",
+      "object_person_id": "uke_dff_yrf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "琅邪王，體自先皇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-dewen-son-ws2567072",
+          "chapter_id": "c-jinshu-010-dewen-son",
+          "paragraph_id": "c-jinshu-010-dewen-son:edict",
+          "subject_person_mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+          "object_person_mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-010-dewen-son:edict",
+            "start": 122,
+            "end": 130,
+            "surface": "琅邪王，體自先皇"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/010-dewen-son.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉裕假安帝口吻下詔，以「體自先皇」稱琅邪王德文出自安帝所繼孝武帝。參《晉書》卷九孝武帝太元中封「皇子德文」爲琅邪王；假詔的來源層不混同皇帝本人發言。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-s6y-280-81r-father",
       "subject_person_id": "s6y_280_81r",
       "object_person_id": "uke_dff_yrf",
@@ -2161,6 +2241,7 @@
     "4bj_vno_7w6": "李陵容",
     "9c8_5fa_bea": "鄱陽公主（王嘏妻）",
     "dkn_ge4_286_AAAAAAAF": "晉簡文帝",
+    "ije_ngm_cmj": "晉恭帝德文",
     "s6y_280_81r": "晉安帝德宗",
     "uke_dff_yrf": "晉孝武帝"
   },
@@ -2872,6 +2953,39 @@
       ],
       "interpretation_note": "此條按本句所明言。",
       "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jin-dewen-yao-father",
+      "subject_person_id": "ije_ngm_cmj",
+      "object_person_id": "uke_dff_yrf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "琅邪王，體自先皇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-dewen-son-ws2567072",
+          "chapter_id": "c-jinshu-010-dewen-son",
+          "paragraph_id": "c-jinshu-010-dewen-son:edict",
+          "subject_person_mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+          "object_person_mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-010-dewen-son:edict",
+            "start": 122,
+            "end": 130,
+            "surface": "琅邪王，體自先皇"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/010-dewen-son.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉裕假安帝口吻下詔，以「體自先皇」稱琅邪王德文出自安帝所繼孝武帝。參《晉書》卷九孝武帝太元中封「皇子德文」爲琅邪王；假詔的來源層不混同皇帝本人發言。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "邕",
-    "髙祖長子"
+    "髙祖長子",
+    "周武帝"
   ],
   "titles": [
     {
@@ -138,10 +139,56 @@
         0,
         89
       ]
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "《舊唐書》卷51（宗室選段）",
+      "paragraph_id": "c-jiutangshu-051-imperial:l064-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-051-imperial:l064-c000"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-051-imperial:l064-c000:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-051-imperial:l064-c000:m0027": "c-jiutangshu-051-imperial:l064-c000"
+      },
+      "mention_id": "c-jiutangshu-051-imperial:l064-c000:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-051-imperial:l064-c000:m0027",
+          "mention_ids": [
+            "c-jiutangshu-051-imperial:l064-c000:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json",
+      "quote_span": [
+        0,
+        125
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json"
+    },
     {
       "chapter_id": "c-zhoushu-005-imperial",
       "work_id": "w-zhoushu",
@@ -158,6 +205,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-zhou-xiangyang-sister",
+      "subject_person_id": "fzt_h31_z7k",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "周武帝姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l064-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l064-c000:m0031",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l064-c000:m0027",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l064-c000",
+            "start": 27,
+            "end": 31,
+            "surface": "周武帝姊"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太穆皇后本傳明記襄陽長公主為周武帝姊。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-2wb-f0n-ctw-father",
       "subject_person_id": "2wb_f0n_ctw",
@@ -227,6 +306,7 @@
   ],
   "related_people": {
     "2wb_f0n_ctw": "宇文邕（周武帝）",
+    "fzt_h31_z7k": "宇文氏〔周襄陽長公主〕",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "wm6_z4u_xkj": "宇文贇（周宣帝）"
   },
@@ -265,6 +345,38 @@
     "2wb_f0n_ctw"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-zhou-xiangyang-sister",
+      "subject_person_id": "fzt_h31_z7k",
+      "object_person_id": "2wb_f0n_ctw",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "周武帝姊"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l064-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l064-c000:m0031",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l064-c000:m0027",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l064-c000",
+            "start": 27,
+            "end": 31,
+            "surface": "周武帝姊"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太穆皇后本傳明記襄陽長公主為周武帝姊。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-2wb-f0n-ctw-father",
       "subject_person_id": "2wb_f0n_ctw",

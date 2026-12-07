@@ -43,7 +43,11 @@ async function loadTitleDynasties(root) {
       if (!['holding','name'].includes(claim.kind) || !key || map.has(key)) {
         throw Error('invalid or duplicate title dynasty citation');
       }
-      map.set(key, dynasty);
+      if (claim.display_title !== undefined &&
+          (typeof claim.display_title !== 'string' || !claim.display_title.trim() || !claim.preferred_heading)) {
+        throw Error('invalid preferred display title: ' + key);
+      }
+      map.set(key, {dynasty, preferredHeading: claim.preferred_heading === true, displayTitle: claim.display_title});
     }
   }
   return map;
@@ -68,7 +72,7 @@ function boundedTitleHoldings(profile, own, titleDynasties) {
     const start = titleYear(holding.effective_period?.start);
     const end = titleYear(holding.effective_period?.end);
     if (start === null || end === null || end < start) continue;
-    const dynasty = titleDynasties.get(titleClaimKey('holding', holding));
+    const dynasty = titleDynasties.get(titleClaimKey('holding', holding))?.dynasty;
     rows.push({
       id: holding.id, title: holding.title, kind: holding.kind, start_year: start, end_year: end,
       ...(dynasty ? {dynasty} : {})
@@ -176,11 +180,10 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   // an unresolved reading requires the reader to show the original heading.
   const nameFields = pick(names, ['surname', 'ming', 'full_name']);
   if (names?.clan_style?.value) nameFields.clan_style = names.clan_style.value;
-  const displayTitle = title?.title || names?.title
+  let displayTitle = title?.title || names?.title
     || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);
-  if (displayTitle) nameFields.title = displayTitle;
   const own = new Set(p.person_ids || [p.id]);
-  const dynasties = new Set();
+  const attributions = [];
   for (const [kind, records] of [['holding', p.titles], ['name', p.name_components]]) {
     for (const record of records || []) {
       if (!own.has(record.person_id) || !record.title) continue;
@@ -188,10 +191,20 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
       const key = titleClaimKey(kind, record);
       if (!titleDynasties.has(key)) continue;
       seenTitleClaims.add(key);
-      if (record.title === displayTitle) dynasties.add(titleDynasties.get(key));
+      attributions.push({title: record.title, ...titleDynasties.get(key)});
     }
   }
-  if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
+  const preferredHeadings = new Map(attributions.filter(row => row.preferredHeading)
+    .map(row => [JSON.stringify([row.displayTitle || row.title, row.dynasty]), row]));
+  if (preferredHeadings.size === 1) {
+    const [preferred] = preferredHeadings.values();
+    displayTitle = preferred.displayTitle || preferred.title;
+    nameFields.dynasty = preferred.dynasty;
+  } else {
+    const dynasties = new Set(attributions.filter(row => row.title === displayTitle).map(row => row.dynasty));
+    if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
+  }
+  if (displayTitle) nameFields.title = displayTitle;
   if (Object.keys(nameFields).length) out.name = nameFields;
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;

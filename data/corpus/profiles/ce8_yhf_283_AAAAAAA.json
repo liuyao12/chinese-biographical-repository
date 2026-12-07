@@ -11,7 +11,8 @@
     "阿𡡉",
     "晉王",
     "晉王廣",
-    "煬帝長子"
+    "煬帝長子",
+    "煬帝"
   ],
   "titles": [],
   "addresses": [],
@@ -240,6 +241,45 @@
       ]
     },
     {
+      "number": 36,
+      "category": "",
+      "title": "《隋書》卷36（宗室選段）",
+      "paragraph_id": "c-suishu-036-imperial:l154-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-036-imperial:l154-c000"
+      ],
+      "mention_ids": [
+        "c-suishu-036-imperial:l154-c000:m0061"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-036-imperial:l154-c000:m0061": "c-suishu-036-imperial:l154-c000"
+      },
+      "mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+          "mention_ids": [
+            "c-suishu-036-imperial:l154-c000:m0061"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "chapter_id": "c-suishu-036-imperial",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json",
+      "quote_span": [
+        26,
+        120
+      ]
+    },
+    {
       "number": 41,
       "category": "",
       "title": "高熲本傳及張麗華死事",
@@ -455,6 +495,13 @@
       "chapter_ref": "data/corpus/suishu/003-shenwuhua-yang.json"
     },
     {
+      "chapter_id": "c-suishu-036-imperial",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
+    {
       "chapter_id": "c-suishu-041-zhanglihua-gaojiong",
       "work_id": "w-suishu",
       "book_id": "b-suishu-041",
@@ -521,6 +568,38 @@
       "model": null
     },
     {
+      "id": "a-jiapu-sui-xiao-yangguang",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂䇿為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 100,
+            "end": 105,
+            "surface": "遂䇿為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文先記煬帝為晉王，復記蕭氏冊為王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-e8a-akx-xv8-father",
       "subject_person_id": "e8a_akx_xv8",
       "object_person_id": "ce8_yhf_283_AAAAAAA",
@@ -557,14 +636,15 @@
   "related_people": {
     "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
     "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
-    "e8a_akx_xv8": "楊昭（隋元德太子）"
+    "e8a_akx_xv8": "楊昭（隋元德太子）",
+    "ezo_8vr_7dq": "蕭氏（隋皇后）"
   },
   "dates": [],
   "name_components": [
     {
       "id": "nc-imperial-ce8-yhf-283-AAAAAAA",
       "person_id": "ce8_yhf_283_AAAAAAA",
-      "title": null,
+      "title": "煬皇帝",
       "surname": "楊",
       "ming": "廣",
       "chapter_id": "c-suishu-003-imperial",
@@ -680,6 +760,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "隋書本紀隋煬帝之父及排行。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-xiao-yangguang",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂䇿為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 100,
+            "end": 105,
+            "surface": "遂䇿為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文先記煬帝為晉王，復記蕭氏冊為王妃。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

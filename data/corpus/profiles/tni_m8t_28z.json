@@ -9,7 +9,8 @@
     "泰",
     "太祖第三子",
     "太祖長子",
-    "太祖第四子"
+    "太祖第四子",
+    "太祖"
   ],
   "titles": [
     {
@@ -218,6 +219,45 @@
         0,
         84
       ]
+    },
+    {
+      "number": 30,
+      "category": "",
+      "title": "《周書》卷三十　竇毅尚襄陽公主",
+      "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-030-dou-yi-affinal:xiangyang"
+      ],
+      "mention_ids": [
+        "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014": "c-zhoushu-030-dou-yi-affinal:xiangyang"
+      },
+      "mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014",
+          "mention_ids": [
+            "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "chapter_id": "c-zhoushu-030-dou-yi-affinal",
+      "source_id": "s-zhoushu-030-dou-yi-affinal-ws2174762",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/030-dou-yi-affinal.json",
+      "quote_span": [
+        0,
+        32
+      ]
     }
   ],
   "table_occurrences": [],
@@ -249,6 +289,13 @@
       "book_id": "b-zhoushu-005",
       "source_id": "s-zhoushu-005-imperial-77b2c618f45b",
       "chapter_ref": "data/corpus/zhoushu/005-imperial.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-030-dou-yi-affinal",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-dou-yi-affinal-ws2174762",
+      "chapter_ref": "data/corpus/zhoushu/030-dou-yi-affinal.json"
     }
   ],
   "relations": [
@@ -350,11 +397,45 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-zhou-xiangyang-yuwentai",
+      "subject_person_id": "fzt_h31_z7k",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第五女襄陽公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-dou-yi-affinal-ws2174762",
+          "chapter_id": "c-zhoushu-030-dou-yi-affinal",
+          "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
+          "subject_person_mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0019",
+          "object_person_mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
+            "start": 14,
+            "end": 23,
+            "surface": "太祖第五女襄陽公主"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-dou-yi-affinal.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "竇毅傳明記襄陽公主為周太祖第五女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "2wb_f0n_ctw": "宇文邕（周武帝）",
     "3j0_be5_o7v": "宇文毓（周明帝）",
+    "fzt_h31_z7k": "宇文氏〔周襄陽長公主〕",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "yn5_a6z_ydr": "宇文覺（周孝閔帝）"
   },
@@ -479,6 +560,39 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhou-xiangyang-yuwentai",
+      "subject_person_id": "fzt_h31_z7k",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第五女襄陽公主",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-dou-yi-affinal-ws2174762",
+          "chapter_id": "c-zhoushu-030-dou-yi-affinal",
+          "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
+          "subject_person_mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0019",
+          "object_person_mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
+            "start": 14,
+            "end": 23,
+            "surface": "太祖第五女襄陽公主"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-dou-yi-affinal.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "竇毅傳明記襄陽公主為周太祖第五女。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

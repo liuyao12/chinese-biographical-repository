@@ -11,7 +11,8 @@
     "府公",
     "司馬徳文",
     "恭帝",
-    "德文"
+    "德文",
+    "晉恭帝"
   ],
   "titles": [
     {
@@ -161,6 +162,45 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 10,
+      "category": "",
+      "title": "《晉書》卷十　安帝崩後立琅邪王遺詔",
+      "paragraph_id": "c-jinshu-010-dewen-son:edict",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-010-dewen-son:edict"
+      ],
+      "mention_ids": [
+        "c-jinshu-010-dewen-son:edict:m0122"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-010-dewen-son:edict:m0122": "c-jinshu-010-dewen-son:edict"
+      },
+      "mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+          "mention_ids": [
+            "c-jinshu-010-dewen-son:edict:m0122"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-010",
+      "chapter_id": "c-jinshu-010-dewen-son",
+      "source_id": "s-jinshu-010-dewen-son-ws2567072",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/010-dewen-son.json",
+      "quote_span": [
+        87,
+        192
+      ]
+    },
     {
       "number": 10,
       "category": "",
@@ -315,6 +355,45 @@
       "quote_span": [
         172,
         259
+      ]
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "《宋書》卷四十一　少帝司馬皇后",
+      "paragraph_id": "c-songshu-041-sima-maoying:biography",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshu-041-sima-maoying:biography"
+      ],
+      "mention_ids": [
+        "c-songshu-041-sima-maoying:biography:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-sima-maoying:biography:m0015": "c-songshu-041-sima-maoying:biography"
+      },
+      "mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+          "mention_ids": [
+            "c-songshu-041-sima-maoying:biography:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "source_id": "s-songshu-041-sima-maoying-ws2634831",
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-sima-maoying.json",
+      "quote_span": [
+        0,
+        86
       ]
     },
     {
@@ -700,6 +779,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-010-dewen-son",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-010",
+      "source_id": "s-jinshu-010-dewen-son-ws2567072",
+      "chapter_ref": "data/corpus/jinshu/010-dewen-son.json"
+    },
+    {
       "chapter_id": "c-jinshu-010-imperial",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-010",
@@ -796,6 +882,13 @@
       "book_id": "b-nanshi-024",
       "source_id": "s-nanshi-024-wangshaozhi-wyd1739",
       "chapter_ref": "data/corpus/nanshi/024-wangshaozhi-wyd.json"
+    },
+    {
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-sima-maoying-ws2634831",
+      "chapter_ref": "data/corpus/songshu/041-sima-maoying.json"
     },
     {
       "chapter_id": "c-songshu-042-wanghong",
@@ -898,6 +991,72 @@
   ],
   "relations": [
     {
+      "id": "a-jiapu-jin-dewen-yao-father",
+      "subject_person_id": "ije_ngm_cmj",
+      "object_person_id": "uke_dff_yrf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "琅邪王，體自先皇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-dewen-son-ws2567072",
+          "chapter_id": "c-jinshu-010-dewen-son",
+          "paragraph_id": "c-jinshu-010-dewen-son:edict",
+          "subject_person_mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+          "object_person_mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-010-dewen-son:edict",
+            "start": 122,
+            "end": 130,
+            "surface": "琅邪王，體自先皇"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/010-dewen-son.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉裕假安帝口吻下詔，以「體自先皇」稱琅邪王德文出自安帝所繼孝武帝。參《晉書》卷九孝武帝太元中封「皇子德文」爲琅邪王；假詔的來源層不混同皇帝本人發言。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jin-song-maoying-father",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "ije_ngm_cmj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "晉恭帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 15,
+            "end": 19,
+            "surface": "晉恭帝女"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "海鹽公主為晉恭帝女，與劉宋同封號公主分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-song052-xiejingren-jin-adjoining-princes",
       "subject_person_id": "ije_ngm_cmj",
       "object_person_id": "s6y_280_81r",
@@ -936,7 +1095,9 @@
   ],
   "related_people": {
     "ije_ngm_cmj": "晉恭帝德文",
-    "s6y_280_81r": "晉安帝德宗"
+    "ije_ngm_cmj_A": "司馬茂英〔海鹽公主、宋少帝皇后〕",
+    "s6y_280_81r": "晉安帝德宗",
+    "uke_dff_yrf": "晉孝武帝"
   },
   "dates": [],
   "reading_decisions": [
@@ -1400,6 +1561,72 @@
     "ije_ngm_cmj"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-jin-dewen-yao-father",
+      "subject_person_id": "ije_ngm_cmj",
+      "object_person_id": "uke_dff_yrf",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "琅邪王，體自先皇",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-010",
+          "source_id": "s-jinshu-010-dewen-son-ws2567072",
+          "chapter_id": "c-jinshu-010-dewen-son",
+          "paragraph_id": "c-jinshu-010-dewen-son:edict",
+          "subject_person_mention_id": "c-jinshu-010-dewen-son:edict:m0122",
+          "object_person_mention_id": "c-jinshu-010-dewen-son:edict:m0128",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-010-dewen-son:edict",
+            "start": 122,
+            "end": 130,
+            "surface": "琅邪王，體自先皇"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/010-dewen-son.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉裕假安帝口吻下詔，以「體自先皇」稱琅邪王德文出自安帝所繼孝武帝。參《晉書》卷九孝武帝太元中封「皇子德文」爲琅邪王；假詔的來源層不混同皇帝本人發言。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jin-song-maoying-father",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "ije_ngm_cmj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "晉恭帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 15,
+            "end": 19,
+            "surface": "晉恭帝女"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "海鹽公主為晉恭帝女，與劉宋同封號公主分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-song052-xiejingren-jin-adjoining-princes",
       "subject_person_id": "ije_ngm_cmj",

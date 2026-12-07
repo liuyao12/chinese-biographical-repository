@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "id": "1i4_bdp_kyn",
+  "canonical_person_id": "1i4_bdp_kyn",
+  "label": "卞氏〔武宣皇后、曹丕生母〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "卞皇后",
+    "武宣卞皇后",
+    "后"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《三國志》卷五　武宣卞皇后、文昭甄皇后選段",
+      "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-first",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-005-imperial-consorts:bian-first",
+        "c-sanguozhi-005-imperial-consorts:bian-spouse"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-005-imperial-consorts:bian-first:m0000",
+        "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-005-imperial-consorts:bian-first:m0000": "c-sanguozhi-005-imperial-consorts:bian-first",
+        "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009": "c-sanguozhi-005-imperial-consorts:bian-spouse"
+      },
+      "mention_id": "c-sanguozhi-005-imperial-consorts:bian-first:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-005-imperial-consorts:bian-first:m0000",
+          "mention_ids": [
+            "c-sanguozhi-005-imperial-consorts:bian-first:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009",
+          "mention_ids": [
+            "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/005-imperial-consorts.json",
+      "quote_span": [
+        0,
+        17
+      ]
+    },
+    {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008": "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        0,
+        111
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "chapter_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+    },
+    {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-wei-bian-cao-cao",
+      "subject_person_id": "1i4_bdp_kyn",
+      "object_person_id": "dad_b77_b38",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太祖於譙納后爲妾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-005",
+          "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+          "chapter_id": "c-sanguozhi-005-imperial-consorts",
+          "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-spouse",
+          "subject_person_mention_id": "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009",
+          "object_person_mention_id": "c-sanguozhi-005-imperial-consorts:bian-spouse:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-spouse",
+            "start": 4,
+            "end": 12,
+            "surface": "太祖於譙納后爲妾"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卞后傳以「爲妾」明記納入家室。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-pi-mother",
+      "subject_person_id": "tix_jqk_w1o",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0012",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 15,
+            "surface": "卞皇后生文皇帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列，不與撫育關係混同。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-zhang-mother",
+      "subject_person_id": "dad_b77_b38_B",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝、任城威王彰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 21,
+            "surface": "卞皇后生文皇帝、任城威王彰"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "1i4_bdp_kyn": "卞氏〔武宣皇后、曹丕生母〕",
+    "dad_b77_b38": "魏武（引古）",
+    "dad_b77_b38_B": "曹彰〔曹操子、孫賁女夫〕",
+    "tix_jqk_w1o": "魏文帝"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiapu-1i4-bdp-kyn",
+      "person_id": "1i4_bdp_kyn",
+      "surname": "卞",
+      "ming": null,
+      "title": "武宣皇后",
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-first",
+      "person_mention_ids": [
+        "c-sanguozhi-005-imperial-consorts:bian-first:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "取原文明書姓氏及姓名。未載本名者留空。",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+    }
+  ],
+  "person_ids": [
+    "1i4_bdp_kyn"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-wei-bian-cao-cao",
+      "subject_person_id": "1i4_bdp_kyn",
+      "object_person_id": "dad_b77_b38",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太祖於譙納后爲妾"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-005",
+          "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+          "chapter_id": "c-sanguozhi-005-imperial-consorts",
+          "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-spouse",
+          "subject_person_mention_id": "c-sanguozhi-005-imperial-consorts:bian-spouse:m0009",
+          "object_person_mention_id": "c-sanguozhi-005-imperial-consorts:bian-spouse:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-005-imperial-consorts:bian-spouse",
+            "start": 4,
+            "end": 12,
+            "surface": "太祖於譙納后爲妾"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卞后傳以「爲妾」明記納入家室。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-pi-mother",
+      "subject_person_id": "tix_jqk_w1o",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0012",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 15,
+            "surface": "卞皇后生文皇帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列，不與撫育關係混同。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-zhang-mother",
+      "subject_person_id": "dad_b77_b38_B",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝、任城威王彰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 21,
+            "surface": "卞皇后生文皇帝、任城威王彰"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -90,3 +90,58 @@ test('published summaries match every current profile and contain no retired end
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));
   assert.ok(result.summaries > 0);
 });
+
+test('post-Han courts retain each title source and use the verified family relationship', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const pi = await g.project(await g.load('tix_jqk_w1o'));
+ assert.deepEqual(pi.name, {surname:'曹',ming:'丕',title:'文帝',dynasty:'魏'});
+ assert.deepEqual(pi.family.ancestors[0].map(row => row.id), ['dad_b77_b38']);
+ const fang = await g.project(await g.load('1b6_503_da8'));
+ assert.deepEqual(fang.family.ancestors[0], []);
+ assert.deepEqual(fang.family.adoptive_father.map(row => row.id), ['932_46f_026']);
+ const quan = await g.project(await g.load('572_278_cba'));
+ assert.equal(quan.gender, 'male');
+ assert.deepEqual(quan.title_holdings, [{
+  id:'th-jiapu-wu047-quan-emperor', title:'皇帝', kind:'imperial_rank',
+  start_year:229, end_year:252, dynasty:'吳'
+ }]);
+ const xiu = await g.project(await g.load('0fo_c5c_4yh'));
+ assert.equal(xiu.gender, 'male');
+ assert.equal(xiu.birth_order.ordinal, 6);
+ const wu = await g.project(await g.load('53v_rdd_jrj'));
+ assert.equal(wu.gender, 'female');
+ assert.deepEqual(wu.name, {surname:'武',ming:'曌',title:'則天皇帝',dynasty:'周'});
+ const puyi = await g.project(await g.load('38v_rqt_2j8'));
+ assert.deepEqual(puyi.name, {surname:'愛新覺羅',ming:'溥儀',title:'皇帝',dynasty:'清'});
+});
+
+test('imperial family branches include the cited parents and reciprocal cross-house marriages', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const read = async id => g.project(await g.load(id));
+ const parent = async (child, father) => {
+  assert.ok((await read(child)).family.ancestors[0].some(row => row.id === father), child);
+  assert.ok((await read(father)).family.children.some(row => row.id === child), father);
+ };
+ const married = async (a, b) => {
+  for (const [person, spouse] of [[a,b],[b,a]]) {
+   assert.ok((await read(person)).family.spouses.some(row => row.id === spouse), person);
+  }
+ };
+ await parent('gke_14h_1xk', 'dad_b77_b38');
+ await parent('gke_14h_1xk_A', 'gke_14h_1xk');
+ await parent('wyn_wp3_ghe', 'tix_jqk_w1o');
+ await parent('d6b_ea7_928', 'wyn_wp3_ghe');
+ await parent('e7e_fr5_wvl', 'ki7_rgz_3l4');
+ await married('e7e_fr5_wvl', '5f2_396_25c');
+ await parent('ije_ngm_cmj', 'uke_dff_yrf');
+ await parent('ije_ngm_cmj_A', 'ije_ngm_cmj');
+ await married('ije_ngm_cmj_A', '0ab_f5d_337');
+ await parent('ezo_8vr_7dq', '0va_s3x_wb4_BA');
+ await married('ezo_8vr_7dq', 'ce8_yhf_283_AAAAAAA');
+ await parent('ce8_yhf_283_AAAAAAB', 'ce8_yhf_283_AAAAAA');
+ await married('ce8_yhf_283_AAAAAAB', 'wm6_z4u_xkj');
+ await parent('fzt_h31_z7k', 'tni_m8t_28z');
+ await married('fzt_h31_z7k', 'qfy_ycg_1kq');
+ assert.ok((await read('lxs_fvn_fnb')).family.mother.some(row => row.id === 'fzt_h31_z7k'));
+ await married('lxs_fvn_fnb', '2b3_f0j_0m0');
+});

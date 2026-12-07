@@ -6,7 +6,8 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "霖"
+    "霖",
+    "東海定王霖"
   ],
   "titles": [],
   "addresses": [],
@@ -49,6 +50,45 @@
         0,
         36
       ]
+    },
+    {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048": "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        13,
+        90
+      ]
     }
   ],
   "table_occurrences": [],
@@ -59,6 +99,13 @@
       "book_id": "b-sanguozhi-004",
       "source_id": "s-sanguozhi-004-imperial-8746774",
       "chapter_ref": "data/corpus/sanguozhi/004-imperial.json"
+    },
+    {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
     }
   ],
   "relations": [
@@ -94,10 +141,44 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-lin-father",
+      "subject_person_id": "wyn_wp3_ghe",
+      "object_person_id": "tix_jqk_w1o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文皇帝九男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文皇帝九男"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳分列文帝諸子，仇昭儀生東海定王霖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "d6b_ea7_928": "曹髦",
+    "tix_jqk_w1o": "魏文帝",
     "wyn_wp3_ghe": "曹霖（魏東海定王）"
   },
   "dates": [],
@@ -105,7 +186,7 @@
     {
       "id": "nc-imperial-wyn-wp3-ghe",
       "person_id": "wyn_wp3_ghe",
-      "title": null,
+      "title": "東海定王",
       "surname": "曹",
       "ming": "霖",
       "chapter_id": "c-sanguozhi-004-imperial",
@@ -164,6 +245,39 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-lin-father",
+      "subject_person_id": "wyn_wp3_ghe",
+      "object_person_id": "tix_jqk_w1o",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文皇帝九男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0048",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文皇帝九男"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳分列文帝諸子，仇昭儀生東海定王霖。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

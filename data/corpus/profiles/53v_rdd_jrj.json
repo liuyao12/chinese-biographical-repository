@@ -116,6 +116,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "乙酉 → 未定"
+    },
+    {
+      "id": "th-jiapu-jiutangshu006-wu-empress-attestation",
+      "person_id": "53v_rdd_jrj",
+      "title": "皇后",
+      "kind": "imperial_rank",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "quote_passage_ref": "data/corpus/jiutangshu/006-imperial.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiapu-jiutangshu006-wu-empress-attestation:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "start": 2,
+          "end": 4,
+          "surface": "皇后",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "紀首以「則天皇后武氏」稱之。另立周稱帝記錄；不由此句推任期。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],

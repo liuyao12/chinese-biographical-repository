@@ -1,0 +1,40 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "assertions": [
+    {
+      "id": "a-jiapu-sanguozhi002-cao-pi-cao-cao-father",
+      "subject_person_id": "tix_jqk_w1o",
+      "object_person_id": "dad_b77_b38",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武帝太子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-002",
+          "source_id": "s-sanguozhi-002-imperial-7913642",
+          "chapter_id": "c-sanguozhi-002-imperial",
+          "paragraph_id": "c-sanguozhi-002-imperial:l010-c000",
+          "quote": "文皇帝諱丕，字子桓，武帝太子也。中平四年冬，生于譙。",
+          "subject_person_mention_id": "c-sanguozhi-002-imperial:l010-c000:m0004",
+          "object_person_mention_id": "c-sanguozhi-002-imperial:l010-c000:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-002-imperial:l010-c000",
+            "start": 10,
+            "end": 14,
+            "surface": "武帝太子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文帝本紀稱丕為武帝太子；武帝指曹操。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "chapter_id": "c-sanguozhi-002-imperial"
+}

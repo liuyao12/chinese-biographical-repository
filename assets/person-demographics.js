@@ -6,9 +6,9 @@ const royalTitleKinds = new Set(['imperial_rank', 'royal_rank', 'noble_rank']);
 
 function genderOfTitle(title, kind) {
   if (/(?:公主|皇后|王后|太后|夫人|貴妃|王妃|婕妤|昭儀)$/.test(title)) return 'female';
-  if (/^(?:太公|高祖|天子)$/.test(title) ||
-      /(?:皇帝|太上皇|太子)$/.test(title) ||
-      royalTitleKinds.has(kind) && /[帝王侯公]$/.test(title)) return 'male';
+  if (/^(?:高祖|天子)$/.test(title) || /[帝]$/.test(title)) return 'sovereign';
+  if (title === '太公' || /(?:太上皇|太子)$/.test(title) ||
+      royalTitleKinds.has(kind) && /[王侯公]$/.test(title)) return 'male';
 }
 
 export function summarizeDemographics(profile, readings, seenReadings) {
@@ -49,16 +49,22 @@ export function summarizeDemographics(profile, readings, seenReadings) {
     if (reading.gender) gender.add(reading.gender);
     if (reading.ordinal && !unresolvedParents.has(id)) recordOrder(relation, reading);
   }
+  let sovereignTitle = false;
   for (const title of profile.titles || []) {
     if (!own.has(title.person_id) || title.status !== 'source_attested' || !hasPassage(title)) continue;
     const sex = genderOfTitle(title.title || '', title.kind);
-    if (sex) gender.add(sex);
+    if (sex === 'sovereign') sovereignTitle = true;
+    else if (sex) gender.add(sex);
   }
   for (const record of profile.name_components || []) {
     if (!own.has(record.person_id) || !record.paragraph_id || record.status !== 'source_attested') continue;
     const sex = genderOfTitle(record.title || '');
-    if (sex) gender.add(sex);
+    if (sex === 'sovereign') sovereignTitle = true;
+    else if (sex) gender.add(sex);
   }
+  // A sovereign title alone is weak evidence. In particular, Wu Zetian held
+  // both 皇后 and 皇帝 and must retain the gender established by the former.
+  if (!gender.size && sovereignTitle) gender.add('male');
   const result = {};
   if (gender.size === 1) [result.gender] = gender;
   if (gender.size > 1) result.gender = 'unknown';

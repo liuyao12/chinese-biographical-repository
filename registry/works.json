@@ -1743,6 +1743,15 @@
           ]
         },
         {
+          "id": "b-sanguozhi-005",
+          "work_id": "w-sanguozhi",
+          "number": 5,
+          "title": "卷5",
+          "chapter_ids": [
+            "c-sanguozhi-005-imperial-consorts"
+          ]
+        },
+        {
           "id": "b-sanguozhi-009",
           "work_id": "w-sanguozhi",
           "number": 9,
@@ -1831,6 +1840,15 @@
           ]
         },
         {
+          "id": "b-sanguozhi-020",
+          "work_id": "w-sanguozhi",
+          "number": 20,
+          "title": "卷20",
+          "chapter_ids": [
+            "c-sanguozhi-020-imperial-filiation"
+          ]
+        },
+        {
           "id": "b-sanguozhi-021",
           "work_id": "w-sanguozhi",
           "number": 21,
@@ -1903,6 +1921,15 @@
           "title": "卷33",
           "chapter_ids": [
             "c-sanguozhi-033-imperial"
+          ]
+        },
+        {
+          "id": "b-sanguozhi-037",
+          "work_id": "w-sanguozhi",
+          "number": 37,
+          "title": "卷37",
+          "chapter_ids": [
+            "c-sanguozhi-037-sun-consort"
           ]
         },
         {
@@ -2659,7 +2686,8 @@
             "c-jinshu-010-wang080-xianzhi",
             "c-jinshu-010-xieyu-death",
             "c-jinshu-010-jin067-xitan-xihui",
-            "c-jinshu-010-imperial"
+            "c-jinshu-010-imperial",
+            "c-jinshu-010-dewen-son"
           ]
         },
         {
@@ -3674,7 +3702,8 @@
             "c-songshu-041-luhuinan",
             "c-songshu-041-helingwan-family",
             "c-songshu-041-dinglingguang-chen-rank",
-            "c-songshu-041-zhaoempress-anzong"
+            "c-songshu-041-zhaoempress-anzong",
+            "c-songshu-041-sima-maoying"
           ]
         },
         {
@@ -5886,6 +5915,15 @@
       "status": "in_progress",
       "expected_books": 100,
       "books": [
+        {
+          "id": "b-beishi-014",
+          "work_id": "w-beishi",
+          "number": 14,
+          "title": "卷14",
+          "chapter_ids": [
+            "c-beishi-014-zhou-dugu-yang"
+          ]
+        },
         {
           "id": "b-beishi-016",
           "work_id": "w-beishi",
@@ -10337,7 +10375,9 @@
           "work_id": "w-zhoushu",
           "number": 30,
           "title": "卷30",
-          "chapter_ids": []
+          "chapter_ids": [
+            "c-zhoushu-030-dou-yi-affinal"
+          ]
         },
         {
           "id": "b-zhoushu-031",
@@ -24743,6 +24783,25 @@
         }
       ],
       "expected_books": 1
+    },
+    {
+      "id": "w-xuhouhanshu-haojing",
+      "title": "續後漢書",
+      "author": "郝經",
+      "status": "in_progress",
+      "expected_books": null,
+      "books": [
+        {
+          "id": "b-xuhouhanshu-haojing-052",
+          "work_id": "w-xuhouhanshu-haojing",
+          "number": 52,
+          "title": "卷五十二上",
+          "chapter_ids": [
+            "c-xuhouhanshu-haojing-052-sun-furen"
+          ]
+        }
+      ],
+      "numbering_note": "據文淵閣四庫全書本卷五十二上；有卷次互異的傳本。只收孫堅家人傳本次所引選段。"
     }
   ],
   "hierarchy_note": "work＝整部著作；book＝原書卷；chapter＝卷內篇。卷與篇恰好一對一時仍分別發 ID。現代網頁便覽標題不建立古代篇 ID。"

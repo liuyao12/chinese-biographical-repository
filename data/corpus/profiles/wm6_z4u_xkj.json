@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "贇",
-    "宣帝長子"
+    "宣帝長子",
+    "周宣帝"
   ],
   "titles": [],
   "addresses": [],
@@ -89,10 +90,56 @@
         0,
         35
       ]
+    },
+    {
+      "number": 36,
+      "category": "",
+      "title": "《隋書》卷36（宗室選段）",
+      "paragraph_id": "c-suishu-036-imperial:l082-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-036-imperial:l082-c000"
+      ],
+      "mention_ids": [
+        "c-suishu-036-imperial:l082-c000:m0071"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-036-imperial:l082-c000:m0071": "c-suishu-036-imperial:l082-c000"
+      },
+      "mention_id": "c-suishu-036-imperial:l082-c000:m0071",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-036-imperial:l082-c000:m0071",
+          "mention_ids": [
+            "c-suishu-036-imperial:l082-c000:m0071"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "chapter_id": "c-suishu-036-imperial",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json",
+      "quote_span": [
+        36,
+        121
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-suishu-036-imperial",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-036",
+      "source_id": "s-suishu-036-imperial-250b9592f59c",
+      "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
     {
       "chapter_id": "c-zhoushu-007-imperial",
       "work_id": "w-zhoushu",
@@ -109,6 +156,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-zhou-yang-lihua-husband",
+      "subject_person_id": "ce8_yhf_283_AAAAAAB",
+      "object_person_id": "wm6_z4u_xkj",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "長女為周宣帝后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0068",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0071",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 68,
+            "end": 75,
+            "surface": "長女為周宣帝后"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "皇后本傳明記其長女為宣帝后；《周書》卷七明書名麗華。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-wm6-z4u-xkj-father",
       "subject_person_id": "wm6_z4u_xkj",
@@ -178,6 +257,7 @@
   ],
   "related_people": {
     "2wb_f0n_ctw": "宇文邕（周武帝）",
+    "ce8_yhf_283_AAAAAAB": "楊麗華〔隋樂平公主、周宣帝皇后〕",
     "ky2_v1r_8jw": "宇文闡（周靜帝）",
     "wm6_z4u_xkj": "宇文贇（周宣帝）"
   },
@@ -186,7 +266,7 @@
     {
       "id": "nc-imperial-wm6-z4u-xkj",
       "person_id": "wm6_z4u_xkj",
-      "title": null,
+      "title": "宣皇帝",
       "surname": "宇文",
       "ming": "贇",
       "chapter_id": "c-zhoushu-007-imperial",
@@ -216,6 +296,38 @@
     "wm6_z4u_xkj"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-zhou-yang-lihua-husband",
+      "subject_person_id": "ce8_yhf_283_AAAAAAB",
+      "object_person_id": "wm6_z4u_xkj",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "長女為周宣帝后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0068",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0071",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 68,
+            "end": 75,
+            "surface": "長女為周宣帝后"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "皇后本傳明記其長女為宣帝后；《周書》卷七明書名麗華。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-wm6-z4u-xkj-father",
       "subject_person_id": "wm6_z4u_xkj",

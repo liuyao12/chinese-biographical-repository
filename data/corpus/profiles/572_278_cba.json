@@ -33,6 +33,223 @@
   ],
   "titles": [
     {
+      "id": "th-jiapu-wu047-quan-emperor",
+      "person_id": "572_278_cba",
+      "title": "皇帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": "黃龍元年",
+          "evidence": [
+            {
+              "work_id": "w-sanguozhi",
+              "book_id": "b-sanguozhi-047",
+              "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+              "chapter_id": "c-sanguozhi-047-sun-quan",
+              "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+              "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0014",
+              "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 229,
+            "year": 229,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "黃龍元年",
+            "status": "editorial_provisional",
+            "original_quote": "　　黃龍元年春，公卿百司皆勸權正尊號。夏四月，夏口、武昌並言黃龍、鳳凰見。丙申，南郊即皇帝位。是日大赦。改年，追尊父破虜將軍堅爲武烈皇帝，母吳氏爲武烈皇后，兄討逆將軍策爲長沙桓王。吳王太子登爲皇太子。將吏皆近爵加賞。",
+            "evidence": [
+              {
+                "work_id": "w-sanguozhi",
+                "book_id": "b-sanguozhi-047",
+                "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+                "chapter_id": "c-sanguozhi-047-sun-quan",
+                "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+                "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0014",
+                "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（黃龍）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+                "quote": "黃龍",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "吳",
+                  "era_name": "黃龍",
+                  "first_year": "229",
+                  "last_year": "231"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "黃龍",
+              "source_number": "元",
+              "start_ce_year": 229,
+              "end_ce_year": 231,
+              "regnal_year": 1
+            },
+            "rationale": "依本紀所在紀年對讀教育部年號表，採中國曆年，不換算西曆月日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "source_event",
+          "event_type": "explicit_end",
+          "date_expression": "神鳳",
+          "evidence": [
+            {
+              "work_id": "w-sanguozhi",
+              "book_id": "b-sanguozhi-047",
+              "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+              "chapter_id": "c-sanguozhi-047-sun-quan",
+              "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+              "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+              "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 252,
+            "year": 252,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "source_expression": "神鳳",
+            "status": "editorial_provisional",
+            "original_quote": "　　二年春正月，立故太子和爲南陽王，居長沙。子奮爲齊王，居武昌。子休爲琅邪王，居虎林。二月，大赦，改元爲神鳳。皇后潘氏薨。諸將吏數詣王表請福，表亡去。夏四月，權薨，時年七十一，謚曰大皇帝。秋七月，葬蔣陵。",
+            "evidence": [
+              {
+                "work_id": "w-sanguozhi",
+                "book_id": "b-sanguozhi-047",
+                "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+                "chapter_id": "c-sanguozhi-047-sun-quan",
+                "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+                "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+                "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（神鳳）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+                "quote": "神鳳",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "吳",
+                  "era_name": "神鳳",
+                  "first_year": "252",
+                  "last_year": "252"
+                }
+              }
+            ],
+            "rationale": "本段二月明記改元神鳳，四月權薨。《中國歷代年號表》神鳳僅252一年；按原文年內先後定位，不換算公曆月日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        },
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiapu-wu047-quan-emperor:a01",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "start": 43,
+          "end": 45,
+          "surface": "皇帝",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0014",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "interpretation_note": "本紀明記即位及在位末次改元後的「權薨」；卷四十八「休弟亮承統」明定同年承統，不以其他職爵一律隨卒終止。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "西元229年（暫定） → 西元252年（暫定）"
+    },
+    {
+      "id": "th-jiapu-wu047-quan-posthumous",
+      "person_id": "572_278_cba",
+      "title": "大皇帝",
+      "kind": "imperial_rank",
+      "mode": "attestation",
+      "status": "source_attested",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiapu-wu047-quan-posthumous:a01",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+          "start": 90,
+          "end": 93,
+          "surface": "大皇帝",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "interpretation_note": "史文追諡用稱。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
+    {
       "id": "th-wu052-bz-12",
       "person_id": "572_278_cba",
       "title": "徐州牧",
@@ -1364,6 +1581,45 @@
       "quote_span": [
         39,
         125
+      ]
+    },
+    {
+      "number": 37,
+      "category": "",
+      "title": "《三國志》卷三十七　法正傳所見孫夫人",
+      "paragraph_id": "c-sanguozhi-037-sun-consort:sun-consort",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-037-sun-consort:sun-consort"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-037-sun-consort:sun-consort:m0060"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-037-sun-consort:sun-consort:m0060": "c-sanguozhi-037-sun-consort:sun-consort"
+      },
+      "mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0060",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0060",
+          "mention_ids": [
+            "c-sanguozhi-037-sun-consort:sun-consort:m0060"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-037",
+      "chapter_id": "c-sanguozhi-037-sun-consort",
+      "source_id": "s-sanguozhi-037-sun-consort-ws2583384",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/037-sun-consort.json",
+      "quote_span": [
+        25,
+        119
       ]
     },
     {
@@ -14177,6 +14433,13 @@
       "chapter_ref": "data/corpus/sanguozhi/028-wangling.json"
     },
     {
+      "chapter_id": "c-sanguozhi-037-sun-consort",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-037",
+      "source_id": "s-sanguozhi-037-sun-consort-ws2583384",
+      "chapter_ref": "data/corpus/sanguozhi/037-sun-consort.json"
+    },
+    {
       "chapter_id": "c-sanguozhi-046-appraisal",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
@@ -15013,6 +15276,38 @@
       "model": null
     },
     {
+      "id": "a-jiapu-wu-sun-consort-sister",
+      "subject_person_id": "e7e_fr5_wvl",
+      "object_person_id": "572_278_cba",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "孫權以妹妻先主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-037",
+          "source_id": "s-sanguozhi-037-sun-consort-ws2583384",
+          "chapter_id": "c-sanguozhi-037-sun-consort",
+          "paragraph_id": "c-sanguozhi-037-sun-consort:sun-consort",
+          "subject_person_mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0063",
+          "object_person_mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-037-sun-consort:sun-consort",
+            "start": 60,
+            "end": 67,
+            "surface": "孫權以妹妻先主"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/037-sun-consort.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明示孫權之妹；未明書生父母，保留姊妹關係。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-wu046-權-father",
       "subject_person_id": "572_278_cba",
       "object_person_id": "ki7_rgz_3l4",
@@ -15641,8 +15936,8 @@
     },
     {
       "id": "a-wu052-zj-sister",
-      "subject_person_id": "572_278_cba",
-      "object_person_id": "ahg_8sn_5ac",
+      "subject_person_id": "ahg_8sn_5ac",
+      "object_person_id": "572_278_cba",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "孫權姊婿"
@@ -15654,8 +15949,8 @@
           "chapter_id": "c-sanguozhi-052-zhugejin-complete",
           "source_id": "s-sanguozhi-052-zhugejin-complete",
           "paragraph_id": "c-sanguozhi-052-zhugejin-complete:line066",
-          "subject_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0026",
-          "object_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0028",
+          "subject_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0028",
+          "object_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0026",
           "quote_passage_ref": "data/corpus/sanguozhi/052-zhugejin-complete.json"
         }
       ],
@@ -15827,8 +16122,8 @@
     },
     {
       "id": "a-wu061-panjun-13",
-      "subject_person_id": "572_278_cba",
-      "object_person_id": "y8l_1ii_60b",
+      "subject_person_id": "y8l_1ii_60b",
+      "object_person_id": "572_278_cba",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "权以姊"
@@ -15840,8 +16135,8 @@
           "chapter_id": "c-sanguozhi-061-panjun",
           "source_id": "s-sanguozhi-061-panjun",
           "paragraph_id": "c-sanguozhi-061-panjun:line018-pei01-01",
-          "subject_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0026",
-          "object_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0028",
+          "subject_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0028",
+          "object_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0026",
           "quote_passage_ref": "data/corpus/sanguozhi/061-panjun.json"
         }
       ],
@@ -15891,6 +16186,7 @@
     "8xo_xnf_f5a": "步氏〔孫權夫人、魯班魯育母〕",
     "984_9e1_5e9_C": "全吳〔全琮小子、孫權外孫〕",
     "ahg_8sn_5ac": "孫氏〔孫權姊、弘咨妻〕",
+    "e7e_fr5_wvl": "孫氏〔孫權妹、劉備夫人〕",
     "e9c_070_567": "孫策",
     "gh6_pd9_jg0": "孫氏〔吳曆所載孫權中女、劉纂前妻〕",
     "hqp_o1w_ihy": "孫亮",
@@ -15903,7 +16199,150 @@
     "y8l_1ii_60b": "孫權姊〔吳書稱姊陳氏女之母〕",
     "yj3_o5t_p49": "孫氏〔虞潭母〕"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 252,
+      "year": 252,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "夏四月",
+      "status": "editorial_provisional",
+      "original_quote": "　　二年春正月，立故太子和爲南陽王，居長沙。子奮爲齊王，居武昌。子休爲琅邪王，居虎林。二月，大赦，改元爲神鳳。皇后潘氏薨。諸將吏數詣王表請福，表亡去。夏四月，權薨，時年七十一，謚曰大皇帝。秋七月，葬蔣陵。",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（神鳳）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+          "quote": "神鳳",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "吳",
+            "era_name": "神鳳",
+            "first_year": "252",
+            "last_year": "252"
+          }
+        }
+      ],
+      "rationale": "本段二月明記改元神鳳，四月權薨。《中國歷代年號表》神鳳僅252一年；按原文年內先後定位，不換算公曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-wu047-quan-death",
+      "person_id": "572_278_cba",
+      "date_role": "life_event",
+      "event_type": "death"
+    },
+    {
+      "era": "CE",
+      "era_year": 229,
+      "year": 229,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "黃龍元年",
+      "status": "editorial_provisional",
+      "original_quote": "　　黃龍元年春，公卿百司皆勸權正尊號。夏四月，夏口、武昌並言黃龍、鳳凰見。丙申，南郊即皇帝位。是日大赦。改年，追尊父破虜將軍堅爲武烈皇帝，母吳氏爲武烈皇后，兄討逆將軍策爲長沙桓王。吳王太子登爲皇太子。將吏皆近爵加賞。",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0014",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（黃龍）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+          "quote": "黃龍",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "吳",
+            "era_name": "黃龍",
+            "first_year": "229",
+            "last_year": "231"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "黃龍",
+        "source_number": "元",
+        "start_ce_year": 229,
+        "end_ce_year": 231,
+        "regnal_year": 1
+      },
+      "rationale": "依本紀所在紀年對讀教育部年號表，採中國曆年，不換算西曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-jiapu-wu047-quan-emperor",
+      "person_id": "572_278_cba",
+      "endpoint": "start",
+      "title": "皇帝"
+    },
+    {
+      "era": "CE",
+      "era_year": 252,
+      "year": 252,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "source_expression": "神鳳",
+      "status": "editorial_provisional",
+      "original_quote": "　　二年春正月，立故太子和爲南陽王，居長沙。子奮爲齊王，居武昌。子休爲琅邪王，居虎林。二月，大赦，改元爲神鳳。皇后潘氏薨。諸將吏數詣王表請福，表亡去。夏四月，權薨，時年七十一，謚曰大皇帝。秋七月，葬蔣陵。",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（神鳳）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+          "quote": "神鳳",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "吳",
+            "era_name": "神鳳",
+            "first_year": "252",
+            "last_year": "252"
+          }
+        }
+      ],
+      "rationale": "本段二月明記改元神鳳，四月權薨。《中國歷代年號表》神鳳僅252一年；按原文年內先後定位，不換算公曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-jiapu-wu047-quan-emperor",
+      "person_id": "572_278_cba",
+      "endpoint": "end",
+      "title": "皇帝"
+    }
+  ],
   "name_components": [
     {
       "person_id": "572_278_cba",
@@ -19353,6 +19792,38 @@
       "model": null
     },
     {
+      "id": "a-jiapu-wu-sun-consort-sister",
+      "subject_person_id": "e7e_fr5_wvl",
+      "object_person_id": "572_278_cba",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "孫權以妹妻先主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-037",
+          "source_id": "s-sanguozhi-037-sun-consort-ws2583384",
+          "chapter_id": "c-sanguozhi-037-sun-consort",
+          "paragraph_id": "c-sanguozhi-037-sun-consort:sun-consort",
+          "subject_person_mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0063",
+          "object_person_mention_id": "c-sanguozhi-037-sun-consort:sun-consort:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-037-sun-consort:sun-consort",
+            "start": 60,
+            "end": 67,
+            "surface": "孫權以妹妻先主"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/037-sun-consort.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明示孫權之妹；未明書生父母，保留姊妹關係。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-wu046-權-father",
       "subject_person_id": "572_278_cba",
       "object_person_id": "ki7_rgz_3l4",
@@ -19981,8 +20452,8 @@
     },
     {
       "id": "a-wu052-zj-sister",
-      "subject_person_id": "572_278_cba",
-      "object_person_id": "ahg_8sn_5ac",
+      "subject_person_id": "ahg_8sn_5ac",
+      "object_person_id": "572_278_cba",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "孫權姊婿"
@@ -19994,8 +20465,8 @@
           "chapter_id": "c-sanguozhi-052-zhugejin-complete",
           "source_id": "s-sanguozhi-052-zhugejin-complete",
           "paragraph_id": "c-sanguozhi-052-zhugejin-complete:line066",
-          "subject_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0026",
-          "object_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0028",
+          "subject_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0028",
+          "object_person_mention_id": "c-sanguozhi-052-zhugejin-complete:line066:m0026",
           "quote_passage_ref": "data/corpus/sanguozhi/052-zhugejin-complete.json"
         }
       ],
@@ -20167,8 +20638,8 @@
     },
     {
       "id": "a-wu061-panjun-13",
-      "subject_person_id": "572_278_cba",
-      "object_person_id": "y8l_1ii_60b",
+      "subject_person_id": "y8l_1ii_60b",
+      "object_person_id": "572_278_cba",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "权以姊"
@@ -20180,8 +20651,8 @@
           "chapter_id": "c-sanguozhi-061-panjun",
           "source_id": "s-sanguozhi-061-panjun",
           "paragraph_id": "c-sanguozhi-061-panjun:line018-pei01-01",
-          "subject_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0026",
-          "object_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0028",
+          "subject_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0028",
+          "object_person_mention_id": "c-sanguozhi-061-panjun:line018-pei01-01:m0026",
           "quote_passage_ref": "data/corpus/sanguozhi/061-panjun.json"
         }
       ],
@@ -20347,7 +20818,47 @@
       "interpretation_note": "按同段人物與次第核所屬卒事。",
       "reviewer": "Codex（AI代理）",
       "model": null,
-      "human_reviewed": false
+      "human_reviewed": false,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 252,
+        "year": 252,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "source_expression": "夏四月",
+        "status": "editorial_provisional",
+        "original_quote": "　　二年春正月，立故太子和爲南陽王，居長沙。子奮爲齊王，居武昌。子休爲琅邪王，居虎林。二月，大赦，改元爲神鳳。皇后潘氏薨。諸將吏數詣王表請福，表亡去。夏四月，權薨，時年七十一，謚曰大皇帝。秋七月，葬蔣陵。",
+        "evidence": [
+          {
+            "work_id": "w-sanguozhi",
+            "book_id": "b-sanguozhi-047",
+            "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+            "chapter_id": "c-sanguozhi-047-sun-quan",
+            "paragraph_id": "c-sanguozhi-047-sun-quan:p123",
+            "person_mention_id": "c-sanguozhi-047-sun-quan:p123:m0079",
+            "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（神鳳）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "神鳳",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "吳",
+              "era_name": "神鳳",
+              "first_year": "252",
+              "last_year": "252"
+            }
+          }
+        ],
+        "rationale": "本段二月明記改元神鳳，四月權薨。《中國歷代年號表》神鳳僅252一年；按原文年內先後定位，不換算公曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      }
     },
     {
       "id": "le-wu050-pan-1",

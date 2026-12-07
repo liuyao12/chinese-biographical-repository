@@ -16,7 +16,131 @@
     "孫府君",
     "吳武烈皇帝"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-jiapu-wu047-jian-posthumous",
+      "person_id": "ki7_rgz_3l4",
+      "title": "武烈皇帝",
+      "kind": "imperial_rank",
+      "mode": "posthumous_grant",
+      "status": "source_attested",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "posthumous_grant",
+          "date_expression": "黃龍元年",
+          "evidence": [
+            {
+              "work_id": "w-sanguozhi",
+              "book_id": "b-sanguozhi-047",
+              "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+              "chapter_id": "c-sanguozhi-047-sun-quan",
+              "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+              "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+              "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+            }
+          ],
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 229,
+            "year": 229,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "source_expression": "黃龍元年",
+            "status": "editorial_provisional",
+            "original_quote": "　　黃龍元年春，公卿百司皆勸權正尊號。夏四月，夏口、武昌並言黃龍、鳳凰見。丙申，南郊即皇帝位。是日大赦。改年，追尊父破虜將軍堅爲武烈皇帝，母吳氏爲武烈皇后，兄討逆將軍策爲長沙桓王。吳王太子登爲皇太子。將吏皆近爵加賞。",
+            "evidence": [
+              {
+                "work_id": "w-sanguozhi",
+                "book_id": "b-sanguozhi-047",
+                "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+                "chapter_id": "c-sanguozhi-047-sun-quan",
+                "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+                "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+                "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "教育部中國歷代年號表（黃龍）",
+                "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+                "quote": "黃龍",
+                "scope": "modern_era_year_equivalence_only",
+                "image_verified": false,
+                "columns": {
+                  "dynasty": "吳",
+                  "era_name": "黃龍",
+                  "first_year": "229",
+                  "last_year": "231"
+                }
+              }
+            ],
+            "regnal_year_mapping": {
+              "kind": "ce_regnal_era_span",
+              "reference_index": 0,
+              "era_name": "黃龍",
+              "source_number": "元",
+              "start_ce_year": 229,
+              "end_ce_year": 231,
+              "regnal_year": 1
+            },
+            "rationale": "依本紀所在紀年對讀教育部年號表，採中國曆年，不換算西曆月日。",
+            "reviewer": "Codex（AI 代理）",
+            "human_reviewed": false,
+            "model": null
+          }
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiapu-wu047-jian-posthumous:a01",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "start": 64,
+          "end": 68,
+          "surface": "武烈皇帝",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "interpretation_note": "孫權稱帝後追尊父親。保留原諡，不列為孫堅生前稱帝。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "posthumous_basis": {
+        "source_term": "追尊父破虜將軍堅爲武烈皇帝",
+        "evidence": [
+          {
+            "work_id": "w-sanguozhi",
+            "book_id": "b-sanguozhi-047",
+            "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+            "chapter_id": "c-sanguozhi-047-sun-quan",
+            "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+            "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+            "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+          }
+        ]
+      },
+      "period": "西元229年（暫定） → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -1576,6 +1700,45 @@
       ]
     },
     {
+      "number": 52,
+      "category": "",
+      "title": "郝經《續後漢書》卷五十二上　吳家人",
+      "paragraph_id": "c-xuhouhanshu-haojing-052-sun-furen:family",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xuhouhanshu-haojing-052-sun-furen:family"
+      ],
+      "mention_ids": [
+        "c-xuhouhanshu-haojing-052-sun-furen:family:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-xuhouhanshu-haojing-052-sun-furen:family:m0000": "c-xuhouhanshu-haojing-052-sun-furen:family"
+      },
+      "mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0000",
+          "mention_ids": [
+            "c-xuhouhanshu-haojing-052-sun-furen:family:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xuhouhanshu-haojing",
+      "book_id": "b-xuhouhanshu-haojing-052",
+      "chapter_id": "c-xuhouhanshu-haojing-052-sun-furen",
+      "source_id": "s-xuhouhanshu-haojing-052-sun-furen-ws838280",
+      "work_title": "續後漢書",
+      "chapter_ref": "data/corpus/xuhouhanshu-haojing/052-sun-furen.json",
+      "quote_span": [
+        0,
+        82
+      ]
+    },
+    {
       "number": 53,
       "category": "",
       "title": "張紘傳",
@@ -2159,6 +2322,13 @@
       "book_id": "b-sanguozhi-064",
       "source_id": "s-sanguozhi-064-sunjun-complete-ws2263487",
       "chapter_ref": "data/corpus/sanguozhi/064-sunjun-complete.json"
+    },
+    {
+      "chapter_id": "c-xuhouhanshu-haojing-052-sun-furen",
+      "work_id": "w-xuhouhanshu-haojing",
+      "book_id": "b-xuhouhanshu-haojing-052",
+      "source_id": "s-xuhouhanshu-haojing-052-sun-furen-ws838280",
+      "chapter_ref": "data/corpus/xuhouhanshu-haojing/052-sun-furen.json"
     }
   ],
   "relations": [
@@ -2378,8 +2548,8 @@
     },
     {
       "id": "a-wu050-xu-4",
-      "subject_person_id": "ki7_rgz_3l4",
-      "object_person_id": "igh_i1d_c5p",
+      "subject_person_id": "igh_i1d_c5p",
+      "object_person_id": "ki7_rgz_3l4",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "堅以妹妻真"
@@ -2391,8 +2561,8 @@
           "chapter_id": "c-sanguozhi-050-xu",
           "source_id": "s-sanguozhi-050-xu",
           "paragraph_id": "c-sanguozhi-050-xu:line026",
-          "subject_person_mention_id": "c-sanguozhi-050-xu:line026:m0021",
-          "object_person_mention_id": "c-sanguozhi-050-xu:line026:m0027",
+          "subject_person_mention_id": "c-sanguozhi-050-xu:line026:m0027",
+          "object_person_mention_id": "c-sanguozhi-050-xu:line026:m0021",
           "quote_passage_ref": "data/corpus/sanguozhi/050-xu.json"
         }
       ],
@@ -2559,11 +2729,45 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jiapu-wu-sun-consort-father",
+      "subject_person_id": "e7e_fr5_wvl",
+      "object_person_id": "ki7_rgz_3l4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "一女昭烈孫夫人也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xuhouhanshu-haojing",
+          "book_id": "b-xuhouhanshu-haojing-052",
+          "source_id": "s-xuhouhanshu-haojing-052-sun-furen-ws838280",
+          "chapter_id": "c-xuhouhanshu-haojing-052-sun-furen",
+          "paragraph_id": "c-xuhouhanshu-haojing-052-sun-furen:family",
+          "subject_person_mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0078",
+          "object_person_mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xuhouhanshu-haojing-052-sun-furen:family",
+            "start": 74,
+            "end": 82,
+            "surface": "一女昭烈孫夫人也"
+          },
+          "quote_passage_ref": "data/corpus/xuhouhanshu-haojing/052-sun-furen.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "郝經連書孫堅與吳氏許婚所生，明以一女為昭烈孫夫人。陳壽只記孫權以妹妻先主；父女線以本處後出見證為據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "07n_fwj_5jn": "孫河",
     "572_278_cba": "孫仲謀（引古）",
+    "e7e_fr5_wvl": "孫氏〔孫權妹、劉備夫人〕",
     "e9c_070_567": "孫策",
     "icr_lwq_9mp": "孫匡",
     "igh_i1d_c5p": "孫氏〔孫堅妹、徐琨母〕",
@@ -2576,7 +2780,62 @@
     "z00_8wa_sky": "孫朗",
     "z5z_p09_02j": "孫孺"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 229,
+      "year": 229,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "黃龍元年",
+      "status": "editorial_provisional",
+      "original_quote": "　　黃龍元年春，公卿百司皆勸權正尊號。夏四月，夏口、武昌並言黃龍、鳳凰見。丙申，南郊即皇帝位。是日大赦。改年，追尊父破虜將軍堅爲武烈皇帝，母吳氏爲武烈皇后，兄討逆將軍策爲長沙桓王。吳王太子登爲皇太子。將吏皆近爵加賞。",
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-047",
+          "source_id": "s-sanguozhi-047-sun-quan-ws2602668",
+          "chapter_id": "c-sanguozhi-047-sun-quan",
+          "paragraph_id": "c-sanguozhi-047-sun-quan:p070",
+          "person_mention_id": "c-sanguozhi-047-sun-quan:p070:m0062",
+          "quote_passage_ref": "data/corpus/sanguozhi/047-sun-quan.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（黃龍）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+          "quote": "黃龍",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "吳",
+            "era_name": "黃龍",
+            "first_year": "229",
+            "last_year": "231"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "黃龍",
+        "source_number": "元",
+        "start_ce_year": 229,
+        "end_ce_year": 231,
+        "regnal_year": 1
+      },
+      "rationale": "依本紀所在紀年對讀教育部年號表，採中國曆年，不換算西曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-jiapu-wu047-jian-posthumous",
+      "person_id": "ki7_rgz_3l4",
+      "endpoint": "start",
+      "title": "武烈皇帝"
+    }
+  ],
   "name_components": [
     {
       "id": "nc-imperial-ki7-rgz-3l4",
@@ -3295,8 +3554,8 @@
     },
     {
       "id": "a-wu050-xu-4",
-      "subject_person_id": "ki7_rgz_3l4",
-      "object_person_id": "igh_i1d_c5p",
+      "subject_person_id": "igh_i1d_c5p",
+      "object_person_id": "ki7_rgz_3l4",
       "predicate": "sister",
       "qualifiers": {
         "source_term": "堅以妹妻真"
@@ -3308,8 +3567,8 @@
           "chapter_id": "c-sanguozhi-050-xu",
           "source_id": "s-sanguozhi-050-xu",
           "paragraph_id": "c-sanguozhi-050-xu:line026",
-          "subject_person_mention_id": "c-sanguozhi-050-xu:line026:m0021",
-          "object_person_mention_id": "c-sanguozhi-050-xu:line026:m0027",
+          "subject_person_mention_id": "c-sanguozhi-050-xu:line026:m0027",
+          "object_person_mention_id": "c-sanguozhi-050-xu:line026:m0021",
           "quote_passage_ref": "data/corpus/sanguozhi/050-xu.json"
         }
       ],
@@ -3476,6 +3735,39 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "a-jiapu-wu-sun-consort-father",
+      "subject_person_id": "e7e_fr5_wvl",
+      "object_person_id": "ki7_rgz_3l4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "一女昭烈孫夫人也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xuhouhanshu-haojing",
+          "book_id": "b-xuhouhanshu-haojing-052",
+          "source_id": "s-xuhouhanshu-haojing-052-sun-furen-ws838280",
+          "chapter_id": "c-xuhouhanshu-haojing-052-sun-furen",
+          "paragraph_id": "c-xuhouhanshu-haojing-052-sun-furen:family",
+          "subject_person_mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0078",
+          "object_person_mention_id": "c-xuhouhanshu-haojing-052-sun-furen:family:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xuhouhanshu-haojing-052-sun-furen:family",
+            "start": 74,
+            "end": 82,
+            "surface": "一女昭烈孫夫人也"
+          },
+          "quote_passage_ref": "data/corpus/xuhouhanshu-haojing/052-sun-furen.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "郝經連書孫堅與吳氏許婚所生，明以一女為昭烈孫夫人。陳壽只記孫權以妹妻先主；父女線以本處後出見證為據。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "age_assertions": [],

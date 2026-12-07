@@ -46,6 +46,33 @@
           "kind": "person",
           "status": "contextual_provisional",
           "interpretation_note": "按該卷敘述主語、名諱與親屬語句定位。"
+        },
+        {
+          "id": "c-jiutangshu-051-imperial:l064-c000:m0021",
+          "start": 21,
+          "end": 22,
+          "surface": "毅",
+          "person_id": "qfy_ycg_1kq",
+          "kind": "person",
+          "status": "contextual_provisional"
+        },
+        {
+          "id": "c-jiutangshu-051-imperial:l064-c000:m0027",
+          "start": 27,
+          "end": 30,
+          "surface": "周武帝",
+          "person_id": "2wb_f0n_ctw",
+          "kind": "person",
+          "status": "contextual_provisional"
+        },
+        {
+          "id": "c-jiutangshu-051-imperial:l064-c000:m0031",
+          "start": 31,
+          "end": 36,
+          "surface": "襄陽長公主",
+          "person_id": "fzt_h31_z7k",
+          "kind": "person",
+          "status": "contextual_provisional"
         }
       ],
       "text_layer": "received_chapter",
@@ -186,6 +213,42 @@
           1287
         ],
         "projection_sha256": "1bec0b21b12ca238c2652030ca0d5f2ac0e95d4f1ed15a9c5f1431bb612ede1c"
+      }
+    },
+    {
+      "id": "c-jiutangshu-051-imperial:l073-c000",
+      "text": "高祖後至兩發各中一目毅大悅遂歸於我帝及周武帝崩后追思如喪所生",
+      "mentions": [
+        {
+          "id": "c-jiutangshu-051-imperial:l073-c000:m0000",
+          "start": 0,
+          "end": 2,
+          "surface": "高祖",
+          "person_id": "2b3_f0j_0m0",
+          "kind": "person",
+          "status": "contextual_provisional"
+        },
+        {
+          "id": "c-jiutangshu-051-imperial:l073-c000:m0023",
+          "start": 23,
+          "end": 24,
+          "surface": "后",
+          "person_id": "lxs_fvn_fnb",
+          "kind": "person",
+          "status": "contextual_provisional"
+        }
+      ],
+      "text_layer": "received_chapter",
+      "annotation_status": "named_mentions_first_pass",
+      "source_position": {
+        "source_layer": "received_biography",
+        "first_line": 73,
+        "last_line": 75,
+        "line_start": 0,
+        "line_end": 22,
+        "raw_start": 1337,
+        "raw_end": 1409,
+        "projection_sha256": "ede623cd4cedbee38e0ee915a2e5f16389ade355f204190b42706ce1093774c3"
       }
     },
     {
@@ -504,5 +567,5 @@
       }
     }
   ],
-  "text_sha256": "469e1036772bd7dd2d121d0cb46185b75f9039c84c4c251e9a64315b886fb927"
+  "text_sha256": "29902c827f377d3e74c9c0500e63cf24c0cd5f1dac309a1cd95b1cc31fabf31a"
 }
