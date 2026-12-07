@@ -61,9 +61,43 @@
       "chapter_ref": "data/corpus/mingshi/113-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-ming-xuande-hu",
+      "subject_person_id": "slb_6va_utf",
+      "object_person_id": "wim_ukr_vvi",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "宣宗即位立為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l260-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l260-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l260-c002:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l260-c002",
+            "start": 31,
+            "end": 39,
+            "surface": "宣宗即位立為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記胡氏為宣宗皇太孫妃、皇后，後辭位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "slb_6va_utf": "胡善祥（明恭讓章皇后）"
+    "slb_6va_utf": "胡善祥（明恭讓章皇后）",
+    "wim_ukr_vvi": "朱瞻基（明宣宗）"
   },
   "dates": [],
   "name_components": [
@@ -90,7 +124,40 @@
   "person_ids": [
     "slb_6va_utf"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-ming-xuande-hu",
+      "subject_person_id": "slb_6va_utf",
+      "object_person_id": "wim_ukr_vvi",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "宣宗即位立為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l260-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l260-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l260-c002:m0031",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l260-c002",
+            "start": 31,
+            "end": 39,
+            "surface": "宣宗即位立為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記胡氏為宣宗皇太孫妃、皇后，後辭位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

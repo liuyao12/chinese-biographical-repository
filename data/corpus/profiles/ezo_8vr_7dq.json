@@ -110,8 +110,76 @@
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-liang-sui-xiao-kui-daughter",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁明帝巋之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 5,
+            "end": 11,
+            "surface": "梁明帝巋之女"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《隋書》以梁明帝巋之女明記父女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-xiao-yangguang",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂䇿為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 100,
+            "end": 105,
+            "surface": "遂䇿為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文先記煬帝為晉王，復記蕭氏冊為王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
+    "0va_s3x_wb4_BA": "蕭巋（字仁遠，後梁明帝）",
+    "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
     "ezo_8vr_7dq": "蕭氏（隋皇后）"
   },
   "dates": [],
@@ -139,7 +207,73 @@
   "person_ids": [
     "ezo_8vr_7dq"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-liang-sui-xiao-kui-daughter",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁明帝巋之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 5,
+            "end": 11,
+            "surface": "梁明帝巋之女"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "《隋書》以梁明帝巋之女明記父女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-xiao-yangguang",
+      "subject_person_id": "ezo_8vr_7dq",
+      "object_person_id": "ce8_yhf_283_AAAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂䇿為王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l154-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l154-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l154-c000:m0061",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l154-c000",
+            "start": 100,
+            "end": 105,
+            "surface": "遂䇿為王妃"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文先記煬帝為晉王，復記蕭氏冊為王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

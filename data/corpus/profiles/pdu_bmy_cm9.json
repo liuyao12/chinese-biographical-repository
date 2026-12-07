@@ -12,6 +12,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 19,
+      "category": "",
+      "title": "《北史》卷19　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons"
+      ],
+      "mention_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051": "c-beishi-019-tuoba-yuan:xiaowen-sons"
+      },
+      "mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051",
+          "mention_ids": [
+            "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json",
+      "quote_span": [
+        16,
+        70
+      ]
+    },
+    {
       "number": 58,
       "category": "",
       "title": "卷五十八：楊播、楊侃完整傳與本卷共評（部分卷）",
@@ -54,6 +93,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-058-yangbo-yangkan",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
@@ -61,16 +107,105 @@
       "chapter_ref": "data/corpus/weishu-weishou/058-yangbo-yangkan.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-xiaowen-sons-yiSouth-father-hong2",
+      "subject_person_id": "pdu_bmy_cm9",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "孝文七男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳列汝南王悅為孝文子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
+    "8dc_745_f37": "北魏高祖孝文帝宏",
     "pdu_bmy_cm9": "汝南王悅〔楊侃傳〕"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-yiSouth",
+      "person_id": "pdu_bmy_cm9",
+      "surname": "元",
+      "ming": "悅",
+      "title": "汝南文宣王",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+      "person_mention_ids": [
+        "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    }
+  ],
   "person_ids": [
     "pdu_bmy_cm9"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-xiaowen-sons-yiSouth-father-hong2",
+      "subject_person_id": "pdu_bmy_cm9",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文七男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0051",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:xiaowen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:xiaowen-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "孝文七男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "列傳列汝南王悅為孝文子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

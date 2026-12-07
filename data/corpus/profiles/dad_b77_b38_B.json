@@ -6,11 +6,51 @@
   "identity_note": "依本篇具名、稱謂及其所在原句辨認；引書原字存於各自來源。",
   "review": "ai_provisional",
   "names": [
-    "彰"
+    "彰",
+    "任城威王彰"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016": "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        0,
+        121
+      ]
+    },
     {
       "number": 46,
       "category": "",
@@ -100,6 +140,13 @@
       "chapter_ref": "data/corpus/liangshu/029-xiaoxu-complete.json"
     },
     {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+    },
+    {
       "chapter_id": "c-sanguozhi-046-sun-ce",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-046",
@@ -115,6 +162,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-wei-cao-zhang-mother",
+      "subject_person_id": "dad_b77_b38_B",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝、任城威王彰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 21,
+            "surface": "卞皇后生文皇帝、任城威王彰"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-wu056-zhuzhi-1",
       "subject_person_id": "dad_b77_b38_B",
@@ -169,6 +248,7 @@
     }
   ],
   "related_people": {
+    "1i4_bdp_kyn": "卞氏〔武宣皇后、曹丕生母〕",
     "8jx_b5c_t2q_B": "孫氏〔孫賁女、曹彰妻〕",
     "dad_b77_b38": "魏武（引古）",
     "dad_b77_b38_B": "曹彰〔曹操子、孫賁女夫〕"
@@ -196,6 +276,38 @@
     "dad_b77_b38_B"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-wei-cao-zhang-mother",
+      "subject_person_id": "dad_b77_b38_B",
+      "object_person_id": "1i4_bdp_kyn",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "卞皇后生文皇帝、任城威王彰"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0016",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 8,
+            "end": 21,
+            "surface": "卞皇后生文皇帝、任城威王彰"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "母子為原文所列。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-wu056-zhuzhi-1",
       "subject_person_id": "dad_b77_b38_B",

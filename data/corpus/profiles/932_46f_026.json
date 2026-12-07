@@ -664,6 +664,45 @@
       ]
     },
     {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011": "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        0,
+        90
+      ]
+    },
+    {
       "number": 22,
       "category": "",
       "title": "《三國志》魏書卷二十二陳羣及泰完整單元（編輯選錄題）",
@@ -1208,6 +1247,13 @@
       "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json"
     },
     {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+    },
+    {
       "chapter_id": "c-sanguozhi-022-chenqun-chentai",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-022",
@@ -1320,6 +1366,38 @@
       "model": null
     },
     {
+      "id": "a-jiapu-wei-cao-rui-mother",
+      "subject_person_id": "932_46f_026",
+      "object_person_id": "9wr_xon_xj0",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甄氏皇后生明帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 6,
+            "end": 13,
+            "surface": "甄氏皇后生明帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-sanguozhi022-chen-007",
       "subject_person_id": "932_46f_026_A",
       "predicate": "father",
@@ -1359,6 +1437,7 @@
     "1b6_503_da8": "曹芳",
     "932_46f_026": "明帝（魏，荀勖引古）",
     "932_46f_026_A": "淑（平原懿公主）",
+    "9wr_xon_xj0": "甄氏〔文昭皇后、曹叡生母〕",
     "tix_jqk_w1o": "魏文帝"
   },
   "dates": [],
@@ -1460,6 +1539,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-rui-mother",
+      "subject_person_id": "932_46f_026",
+      "object_person_id": "9wr_xon_xj0",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甄氏皇后生明帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 6,
+            "end": 13,
+            "surface": "甄氏皇后生明帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載生母。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "id": "dh3_wki_x7x_AA",
+  "canonical_person_id": "dh3_wki_x7x_AA",
+  "label": "元欽（西魏廢帝）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "欽",
+    "廢帝"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《北史》卷5　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-005-tuoba-yuan:qin"
+      ],
+      "mention_ids": [
+        "c-beishi-005-tuoba-yuan:qin:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-005-tuoba-yuan:qin:m0003": "c-beishi-005-tuoba-yuan:qin"
+      },
+      "mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+          "mention_ids": [
+            "c-beishi-005-tuoba-yuan:qin:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    },
+    {
+      "number": 13,
+      "category": "",
+      "title": "《北史》卷13　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-013-tuoba-yuan:qin-yuwen"
+      ],
+      "mention_ids": [
+        "c-beishi-013-tuoba-yuan:qin-yuwen:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-013-tuoba-yuan:qin-yuwen:m0063": "c-beishi-013-tuoba-yuan:qin-yuwen"
+      },
+      "mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0063",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0063",
+          "mention_ids": [
+            "c-beishi-013-tuoba-yuan:qin-yuwen:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json",
+      "quote_span": [
+        28,
+        103
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-qin-qin-father-bao",
+      "subject_person_id": "dh3_wki_x7x_AA",
+      "object_person_id": "dh3_wki_x7x_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+            "start": 5,
+            "end": 11,
+            "surface": "文皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "西魏廢帝紀明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-qin-qin-mother-yifu",
+      "subject_person_id": "dh3_wki_x7x_AA",
+      "object_person_id": "w9y_788_isq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰乙皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+            "start": 13,
+            "end": 18,
+            "surface": "母曰乙皇后"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本紀明載生母乙弗氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-qin-yuwen-zhouF-spouse-qin",
+      "subject_person_id": "tni_m8t_28z_A",
+      "object_person_id": "dh3_wki_x7x_AA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "廢帝之為太子，納為妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0063",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+            "start": 63,
+            "end": 73,
+            "surface": "廢帝之為太子，納為妃"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記元欽為太子時納妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "dh3_wki_x7x_A": "元寶炬（西魏文帝）",
+    "dh3_wki_x7x_AA": "元欽（西魏廢帝）",
+    "tni_m8t_28z_A": "宇文氏（西魏廢帝皇后）",
+    "w9y_788_isq": "乙弗氏（西魏文皇后）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-qin",
+      "person_id": "dh3_wki_x7x_AA",
+      "surname": "元",
+      "ming": "欽",
+      "title": "廢帝",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+      "person_mention_ids": [
+        "c-beishi-005-tuoba-yuan:qin:m0003"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "dh3_wki_x7x_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-qin-qin-father-bao",
+      "subject_person_id": "dh3_wki_x7x_AA",
+      "object_person_id": "dh3_wki_x7x_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+            "start": 5,
+            "end": 11,
+            "surface": "文皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "西魏廢帝紀明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-qin-qin-mother-yifu",
+      "subject_person_id": "dh3_wki_x7x_AA",
+      "object_person_id": "w9y_788_isq",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰乙皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:qin:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:qin",
+            "start": 13,
+            "end": 18,
+            "surface": "母曰乙皇后"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本紀明載生母乙弗氏。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-qin-yuwen-zhouF-spouse-qin",
+      "subject_person_id": "tni_m8t_28z_A",
+      "object_person_id": "dh3_wki_x7x_AA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "廢帝之為太子，納為妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:qin-yuwen:m0063",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:qin-yuwen",
+            "start": 63,
+            "end": 73,
+            "surface": "廢帝之為太子，納為妃"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記元欽為太子時納妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

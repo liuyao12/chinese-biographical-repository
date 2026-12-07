@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "id": "8dc_745_f37_BA",
+  "canonical_person_id": "8dc_745_f37_BA",
+  "label": "元亶（清河文宣王）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "亶",
+    "清河文宣王亶"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《北史》卷5　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:shan",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-005-tuoba-yuan:shan"
+      ],
+      "mention_ids": [
+        "c-beishi-005-tuoba-yuan:shan:m0010"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-005-tuoba-yuan:shan:m0010": "c-beishi-005-tuoba-yuan:shan"
+      },
+      "mention_id": "c-beishi-005-tuoba-yuan:shan:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-005-tuoba-yuan:shan:m0010",
+          "mention_ids": [
+            "c-beishi-005-tuoba-yuan:shan:m0010"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        20
+      ]
+    },
+    {
+      "number": 19,
+      "category": "",
+      "title": "《北史》卷19　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-019-tuoba-yuan:dan"
+      ],
+      "mention_ids": [
+        "c-beishi-019-tuoba-yuan:dan:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-019-tuoba-yuan:dan:m0007": "c-beishi-019-tuoba-yuan:dan"
+      },
+      "mention_id": "c-beishi-019-tuoba-yuan:dan:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-019-tuoba-yuan:dan:m0007",
+          "mention_ids": [
+            "c-beishi-019-tuoba-yuan:dan:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        33
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-shan-shan-father-dan",
+      "subject_person_id": "8dc_745_f37_BAA",
+      "object_person_id": "8dc_745_f37_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "清河文宣王亶之世子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:shan",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:shan:m0007",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:shan:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:shan",
+            "start": 10,
+            "end": 19,
+            "surface": "清河文宣王亶之世子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東魏孝靜紀首明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-dan-dan-father-yi",
+      "subject_person_id": "8dc_745_f37_BA",
+      "object_person_id": "8dc_745_f37_B",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "懌子亶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:dan:m0007",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:dan:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+            "start": 5,
+            "end": 8,
+            "surface": "懌子亶"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汝南王傳明稱元亶為元懌之子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "8dc_745_f37_B": "元懌（清河文獻王）",
+    "8dc_745_f37_BA": "元亶（清河文宣王）",
+    "8dc_745_f37_BAA": "元善見（東魏孝靜帝）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-dan",
+      "person_id": "8dc_745_f37_BA",
+      "surname": "元",
+      "ming": "亶",
+      "title": "清河文宣王",
+      "chapter_id": "c-beishi-019-tuoba-yuan",
+      "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+      "person_mention_ids": [
+        "c-beishi-019-tuoba-yuan:dan:m0007"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "懌傳明書子亶；卷五孝靜紀稱清河文宣王。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-019",
+      "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+      "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "8dc_745_f37_BA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-shan-shan-father-dan",
+      "subject_person_id": "8dc_745_f37_BAA",
+      "object_person_id": "8dc_745_f37_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "清河文宣王亶之世子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:shan",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:shan:m0007",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:shan:m0010",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:shan",
+            "start": 10,
+            "end": 19,
+            "surface": "清河文宣王亶之世子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "東魏孝靜紀首明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-dan-dan-father-yi",
+      "subject_person_id": "8dc_745_f37_BA",
+      "object_person_id": "8dc_745_f37_B",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "懌子亶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-019",
+          "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
+          "chapter_id": "c-beishi-019-tuoba-yuan",
+          "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+          "subject_person_mention_id": "c-beishi-019-tuoba-yuan:dan:m0007",
+          "object_person_mention_id": "c-beishi-019-tuoba-yuan:dan:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-019-tuoba-yuan:dan",
+            "start": 5,
+            "end": 8,
+            "surface": "懌子亶"
+          },
+          "quote_passage_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汝南王傳明稱元亶為元懌之子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

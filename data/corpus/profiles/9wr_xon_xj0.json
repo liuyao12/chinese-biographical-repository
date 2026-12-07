@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "id": "9wr_xon_xj0",
+  "canonical_person_id": "9wr_xon_xj0",
+  "label": "甄氏〔文昭皇后、曹叡生母〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "甄氏皇后",
+    "文昭甄皇后",
+    "后"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《三國志》卷五　武宣卞皇后、文昭甄皇后選段",
+      "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-first",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-005-imperial-consorts:zhen-first",
+        "c-sanguozhi-005-imperial-consorts:zhen-spouse"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-005-imperial-consorts:zhen-first:m0000",
+        "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-005-imperial-consorts:zhen-first:m0000": "c-sanguozhi-005-imperial-consorts:zhen-first",
+        "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003": "c-sanguozhi-005-imperial-consorts:zhen-spouse"
+      },
+      "mention_id": "c-sanguozhi-005-imperial-consorts:zhen-first:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-first:m0000",
+          "mention_ids": [
+            "c-sanguozhi-005-imperial-consorts:zhen-first:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003",
+          "mention_ids": [
+            "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/005-imperial-consorts.json",
+      "quote_span": [
+        0,
+        43
+      ]
+    },
+    {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006": "c-sanguozhi-020-imperial-filiation:cao-pi-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        0,
+        90
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "chapter_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+    },
+    {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-wei-zhen-cao-pi",
+      "subject_person_id": "9wr_xon_xj0",
+      "object_person_id": "tix_jqk_w1o",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "文帝納后於鄴"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-005",
+          "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+          "chapter_id": "c-sanguozhi-005-imperial-consorts",
+          "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse",
+          "subject_person_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003",
+          "object_person_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse",
+            "start": 0,
+            "end": 6,
+            "surface": "文帝納后於鄴"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "甄后傳明記納于鄴；皇后諡稱不當作生前在位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-rui-mother",
+      "subject_person_id": "932_46f_026",
+      "object_person_id": "9wr_xon_xj0",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甄氏皇后生明帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 6,
+            "end": 13,
+            "surface": "甄氏皇后生明帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "932_46f_026": "明帝（魏，荀勖引古）",
+    "9wr_xon_xj0": "甄氏〔文昭皇后、曹叡生母〕",
+    "tix_jqk_w1o": "魏文帝"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiapu-9wr-xon-xj0",
+      "person_id": "9wr_xon_xj0",
+      "surname": "甄",
+      "ming": null,
+      "title": "文昭皇后",
+      "chapter_id": "c-sanguozhi-005-imperial-consorts",
+      "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-first",
+      "person_mention_ids": [
+        "c-sanguozhi-005-imperial-consorts:zhen-first:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "取原文明書姓氏及姓名。未載本名者留空。",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-005",
+      "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+      "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+    }
+  ],
+  "person_ids": [
+    "9wr_xon_xj0"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-wei-zhen-cao-pi",
+      "subject_person_id": "9wr_xon_xj0",
+      "object_person_id": "tix_jqk_w1o",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "文帝納后於鄴"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-005",
+          "source_id": "s-sanguozhi-005-imperial-consorts-ws2086290",
+          "chapter_id": "c-sanguozhi-005-imperial-consorts",
+          "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse",
+          "subject_person_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0003",
+          "object_person_mention_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-005-imperial-consorts:zhen-spouse",
+            "start": 0,
+            "end": 6,
+            "surface": "文帝納后於鄴"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/005-imperial-consorts.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "甄后傳明記納于鄴；皇后諡稱不當作生前在位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-rui-mother",
+      "subject_person_id": "932_46f_026",
+      "object_person_id": "9wr_xon_xj0",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甄氏皇后生明帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0011",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-pi-sons",
+            "start": 6,
+            "end": 13,
+            "surface": "甄氏皇后生明帝"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

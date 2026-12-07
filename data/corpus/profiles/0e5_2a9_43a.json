@@ -9,11 +9,51 @@
     "肅宗",
     "太子",
     "兒",
-    "帝"
+    "帝",
+    "詡"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 4,
+      "category": "",
+      "title": "《北史》卷4　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-004-tuoba-yuan:xu"
+      ],
+      "mention_ids": [
+        "c-beishi-004-tuoba-yuan:xu:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-004-tuoba-yuan:xu:m0007": "c-beishi-004-tuoba-yuan:xu"
+      },
+      "mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "mention_ids": [
+            "c-beishi-004-tuoba-yuan:xu:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        42
+      ]
+    },
     {
       "number": 38,
       "category": "",
@@ -143,6 +183,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-038-wanghuilong",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-038",
@@ -157,18 +204,307 @@
       "chapter_ref": "data/corpus/weishu-weishou/058-yangchun.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-xu-xu-father-ke",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "gm7_r2v_bmx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣武皇帝之第二子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 9,
+            "end": 17,
+            "surface": "宣武皇帝之第二子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xu-xu-mother-hu",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "e8c_ec1_579",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "0e5_2a9_43a": "北魏肅宗孝明帝詡"
+    "0e5_2a9_43a": "北魏肅宗孝明帝詡",
+    "e8c_ec1_579": "胡太后〔北魏〕",
+    "gm7_r2v_bmx": "元恪（北魏宣武皇帝）"
   },
-  "dates": [],
-  "name_components": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 510,
+      "year": 510,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "永平三年",
+      "status": "editorial_provisional",
+      "original_quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。永平三年三月丙戌，生於宣光殿之東北",
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（永平）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "永平",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "北魏",
+            "era_name": "永平",
+            "first_year": "508",
+            "last_year": "512"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "永平",
+        "source_number": "三",
+        "start_ce_year": 508,
+        "end_ce_year": 512,
+        "regnal_year": 3
+      },
+      "rationale": "只將原明示年號換算為中國曆年標籤；保留原月日，不當作公曆月日。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-tuoba-xu-birth",
+      "person_id": "0e5_2a9_43a",
+      "date_role": "life_event",
+      "event_type": "birth"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-tuoba-xu",
+      "person_id": "0e5_2a9_43a",
+      "surname": "元",
+      "ming": "詡",
+      "title": "孝明帝",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+      "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+      "person_mention_ids": [
+        "c-beishi-004-tuoba-yuan:xu:m0007"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084"
+    }
+  ],
   "person_ids": [
     "0e5_2a9_43a"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-xu-xu-father-ke",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "gm7_r2v_bmx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣武皇帝之第二子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 9,
+            "end": 17,
+            "surface": "宣武皇帝之第二子"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xu-xu-mother-hu",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "e8c_ec1_579",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-tuoba-xu-birth",
+      "person_id": "0e5_2a9_43a",
+      "event_type": "birth",
+      "source_term": "永平三年三月丙戌，生於宣光殿之東北",
+      "source_anchor": {
+        "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+        "start": 25,
+        "end": 42,
+        "surface": "永平三年三月丙戌，生於宣光殿之東北"
+      },
+      "date_expression": "永平三年",
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 510,
+        "year": 510,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "永平三年",
+        "status": "editorial_provisional",
+        "original_quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。永平三年三月丙戌，生於宣光殿之東北",
+        "evidence": [
+          {
+            "work_id": "w-beishi",
+            "book_id": "b-beishi-004",
+            "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+            "chapter_id": "c-beishi-004-tuoba-yuan",
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+            "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（永平）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "永平",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北魏",
+              "era_name": "永平",
+              "first_year": "508",
+              "last_year": "512"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "永平",
+          "source_number": "三",
+          "start_ce_year": 508,
+          "end_ce_year": 512,
+          "regnal_year": 3
+        },
+        "rationale": "只將原明示年號換算為中國曆年標籤；保留原月日，不當作公曆月日。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "該人本紀或本傳直記。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

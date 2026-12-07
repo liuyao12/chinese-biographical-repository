@@ -8,7 +8,8 @@
   "names": [
     "玄烨",
     "圣祖第四子",
-    "上"
+    "上",
+    "圣祖"
   ],
   "titles": [
     {
@@ -178,6 +179,45 @@
         0,
         38
       ]
+    },
+    {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l061-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l061-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l061-c000:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l061-c000:m0020": "c-qingshigao-214-qx-imperial:l061-c000"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0020",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l061-c000:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        0,
+        122
+      ]
     }
   ],
   "table_occurrences": [],
@@ -202,6 +242,13 @@
       "book_id": "b-qingshigao-009",
       "source_id": "s-qingshigao-009-imperial-3ee42af67382",
       "chapter_ref": "data/corpus/qingshigao/009-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
     }
   ],
   "relations": [
@@ -270,11 +317,44 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-qing-kangxi-uya",
+      "subject_person_id": "usq_xxw_dyz",
+      "object_person_id": "mqw_vad_w6v",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "后事圣祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l061-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l061-c000",
+            "start": 18,
+            "end": 22,
+            "surface": "后事圣祖"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記事聖祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "6l7_j23_sjv": "愛新覺羅胤禛（清世宗）",
     "mqw_vad_w6v": "愛新覺羅玄燁（清聖祖）",
+    "usq_xxw_dyz": "烏雅氏（清孝恭仁皇后）",
     "v2m_cj6_yim": "愛新覺羅福臨（清世祖）"
   },
   "dates": [],
@@ -374,6 +454,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-kangxi-uya",
+      "subject_person_id": "usq_xxw_dyz",
+      "object_person_id": "mqw_vad_w6v",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "后事圣祖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l061-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l061-c000:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l061-c000",
+            "start": 18,
+            "end": 22,
+            "surface": "后事圣祖"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記事聖祖。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

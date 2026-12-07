@@ -9,11 +9,51 @@
     "胡太后",
     "太后",
     "靈太后",
-    "朕"
+    "朕",
+    "胡充華"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 4,
+      "category": "",
+      "title": "《北史》卷4　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-004-tuoba-yuan:xu"
+      ],
+      "mention_ids": [
+        "c-beishi-004-tuoba-yuan:xu:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-004-tuoba-yuan:xu:m0021": "c-beishi-004-tuoba-yuan:xu"
+      },
+      "mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "mention_ids": [
+            "c-beishi-004-tuoba-yuan:xu:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        42
+      ]
+    },
     {
       "number": 38,
       "category": "",
@@ -199,6 +239,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-038-wanghuilong",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-038",
@@ -220,16 +267,168 @@
       "chapter_ref": "data/corpus/weishu-weishou/058-yangjin.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-xu-xu-mother-hu",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "e8c_ec1_579",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xu-hu-spouse-ke",
+      "subject_person_id": "e8c_ec1_579",
+      "object_person_id": "gm7_r2v_bmx",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宣武子詡之生母為宣武充華。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "e8c_ec1_579": "胡太后〔北魏〕"
+    "0e5_2a9_43a": "北魏肅宗孝明帝詡",
+    "e8c_ec1_579": "胡太后〔北魏〕",
+    "gm7_r2v_bmx": "元恪（北魏宣武皇帝）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-hu",
+      "person_id": "e8c_ec1_579",
+      "surname": "胡",
+      "ming": null,
+      "title": "靈皇后",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+      "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+      "person_mention_ids": [
+        "c-beishi-004-tuoba-yuan:xu:m0021"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀作胡充華；北史卷十三見宣武靈皇后，後執政時稱靈太后。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084"
+    }
+  ],
   "person_ids": [
     "e8c_ec1_579"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-xu-xu-mother-hu",
+      "subject_person_id": "0e5_2a9_43a",
+      "object_person_id": "e8c_ec1_579",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0007",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明紀明載生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-xu-hu-spouse-ke",
+      "subject_person_id": "e8c_ec1_579",
+      "object_person_id": "gm7_r2v_bmx",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "母曰胡充華"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+          "quote": "肅宗孝明皇帝諱詡，宣武皇帝之第二子也。母曰胡充華。",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0021",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:xu:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:xu",
+            "start": 19,
+            "end": 24,
+            "surface": "母曰胡充華"
+          }
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宣武子詡之生母為宣武充華。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

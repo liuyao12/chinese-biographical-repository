@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "id": "bz4_bmo_ao2",
+  "canonical_person_id": "bz4_bmo_ao2",
+  "label": "元融（章武莊武王）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "融",
+    "章武王融"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "",
+      "title": "《北史》卷5　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-005-tuoba-yuan:lang",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-005-tuoba-yuan:lang"
+      ],
+      "mention_ids": [
+        "c-beishi-005-tuoba-yuan:lang:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-005-tuoba-yuan:lang:m0008": "c-beishi-005-tuoba-yuan:lang"
+      },
+      "mention_id": "c-beishi-005-tuoba-yuan:lang:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-005-tuoba-yuan:lang:m0008",
+          "mention_ids": [
+            "c-beishi-005-tuoba-yuan:lang:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        17
+      ]
+    },
+    {
+      "number": 18,
+      "category": "",
+      "title": "《北史》卷18　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-018-tuoba-yuan:rong-continuation"
+      ],
+      "mention_ids": [
+        "c-beishi-018-tuoba-yuan:rong-continuation:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-018-tuoba-yuan:rong-continuation:m0001": "c-beishi-018-tuoba-yuan:rong-continuation"
+      },
+      "mention_id": "c-beishi-018-tuoba-yuan:rong-continuation:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-018-tuoba-yuan:rong-continuation:m0001",
+          "mention_ids": [
+            "c-beishi-018-tuoba-yuan:rong-continuation:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/018-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-005-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-005",
+      "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+      "chapter_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "chapter_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-lang-lang-father-rong",
+      "subject_person_id": "bz4_bmo_ao2_A",
+      "object_person_id": "bz4_bmo_ao2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "章武王融第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:lang",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:lang:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:lang:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:lang",
+            "start": 8,
+            "end": 15,
+            "surface": "章武王融第三子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北魏安定王紀明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-rong-parent",
+      "subject_person_id": "bz4_bmo_ao2",
+      "object_person_id": "kmn_4v0_emz_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子融",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:bin-continuation",
+          "object_person_mention_id": "c-beishi-018-tuoba-yuan:bin-continuation:m0000",
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+          "subject_person_mention_id": "c-beishi-018-tuoba-yuan:rong-continuation:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+            "start": 0,
+            "end": 2,
+            "surface": "子融"
+          },
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "彬傳下一段以子融承接，章武襲系的兩個親屬層分錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-beishi-018-tuoba-yuan:bin-continuation",
+          "c-beishi-018-tuoba-yuan:rong-continuation"
+        ]
+      }
+    }
+  ],
+  "related_people": {
+    "bz4_bmo_ao2": "元融（章武莊武王）",
+    "bz4_bmo_ao2_A": "元朗（北魏安定王）",
+    "kmn_4v0_emz_AA": "元彬（章武王）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-rong",
+      "person_id": "bz4_bmo_ao2",
+      "surname": "元",
+      "ming": "融",
+      "title": "章武莊武王",
+      "chapter_id": "c-beishi-018-tuoba-yuan",
+      "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+      "person_mention_ids": [
+        "c-beishi-018-tuoba-yuan:rong-continuation:m0001"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-018",
+      "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+      "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "bz4_bmo_ao2"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-lang-lang-father-rong",
+      "subject_person_id": "bz4_bmo_ao2_A",
+      "object_person_id": "bz4_bmo_ao2",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "章武王融第三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-005",
+          "source_id": "s-beishi-005-tuoba-yuan-ws1569321",
+          "chapter_id": "c-beishi-005-tuoba-yuan",
+          "paragraph_id": "c-beishi-005-tuoba-yuan:lang",
+          "subject_person_mention_id": "c-beishi-005-tuoba-yuan:lang:m0003",
+          "object_person_mention_id": "c-beishi-005-tuoba-yuan:lang:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-005-tuoba-yuan:lang",
+            "start": 8,
+            "end": 15,
+            "surface": "章武王融第三子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/005-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "北魏安定王紀明記生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-rong-parent",
+      "subject_person_id": "bz4_bmo_ao2",
+      "object_person_id": "kmn_4v0_emz_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子融",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:bin-continuation",
+          "object_person_mention_id": "c-beishi-018-tuoba-yuan:bin-continuation:m0000",
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-018",
+          "source_id": "s-beishi-018-tuoba-yuan-ws2626493",
+          "chapter_id": "c-beishi-018-tuoba-yuan",
+          "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+          "subject_person_mention_id": "c-beishi-018-tuoba-yuan:rong-continuation:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-018-tuoba-yuan:rong-continuation",
+            "start": 0,
+            "end": 2,
+            "surface": "子融"
+          },
+          "quote_passage_ref": "data/corpus/beishi/018-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "彬傳下一段以子融承接，章武襲系的兩個親屬層分錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "adjacent_paragraphs",
+        "paragraph_ids": [
+          "c-beishi-018-tuoba-yuan:bin-continuation",
+          "c-beishi-018-tuoba-yuan:rong-continuation"
+        ]
+      }
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

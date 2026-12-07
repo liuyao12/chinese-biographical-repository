@@ -88,6 +88,45 @@
         0,
         78
       ]
+    },
+    {
+      "number": 20,
+      "category": "",
+      "title": "《三國志》卷二十　武文世王公傳宗室選段",
+      "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060": "c-sanguozhi-020-imperial-filiation:cao-cao-sons"
+      },
+      "mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060",
+          "mention_ids": [
+            "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json",
+      "quote_span": [
+        25,
+        163
+      ]
     }
   ],
   "table_occurrences": [],
@@ -105,6 +144,13 @@
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caoxiu",
       "chapter_ref": "data/corpus/sanguozhi/009-caoxiu.json"
+    },
+    {
+      "chapter_id": "c-sanguozhi-020-imperial-filiation",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-020",
+      "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+      "chapter_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
     }
   ],
   "relations": [
@@ -133,9 +179,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-yu-father",
+      "subject_person_id": "gke_14h_1xk",
+      "object_person_id": "dad_b77_b38",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武皇帝二十五男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "武皇帝二十五男"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳分列武帝諸子，環夫人生燕王宇。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "dad_b77_b38": "魏武（引古）",
     "gke_14h_1xk": "宇（燕王）",
     "gke_14h_1xk_A": "曹奐〔字景明〕"
   },
@@ -144,7 +224,7 @@
     {
       "id": "nc-imperial-gke-14h-1xk",
       "person_id": "gke_14h_1xk",
-      "title": null,
+      "title": "燕王",
       "surname": "曹",
       "ming": "宇",
       "chapter_id": "c-sanguozhi-004-jin044-zhengmao",
@@ -196,6 +276,39 @@
       ],
       "interpretation_note": "此條按本句所明言。",
       "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-wei-cao-yu-father",
+      "subject_person_id": "gke_14h_1xk",
+      "object_person_id": "dad_b77_b38",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "武皇帝二十五男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-020",
+          "source_id": "s-sanguozhi-020-imperial-filiation-ws2393407",
+          "chapter_id": "c-sanguozhi-020-imperial-filiation",
+          "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+          "subject_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0060",
+          "object_person_mention_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-sanguozhi-020-imperial-filiation:cao-cao-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "武皇帝二十五男"
+          },
+          "quote_passage_ref": "data/corpus/sanguozhi/020-imperial-filiation.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳分列武帝諸子，環夫人生燕王宇。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

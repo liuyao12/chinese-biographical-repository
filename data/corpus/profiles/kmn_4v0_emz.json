@@ -6,11 +6,100 @@
   "identity_note": "拓跋晃（景穆皇帝），見本組原文及身份互校。",
   "review": "ai_provisional",
   "names": [
-    "晃"
+    "晃",
+    "景穆皇帝"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 2,
+      "category": "",
+      "title": "《北史》卷2　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-002-tuoba-yuan:huang",
+        "c-beishi-002-tuoba-yuan:jun"
+      ],
+      "mention_ids": [
+        "c-beishi-002-tuoba-yuan:huang:m0005",
+        "c-beishi-002-tuoba-yuan:jun:m0009"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-002-tuoba-yuan:huang:m0005": "c-beishi-002-tuoba-yuan:huang",
+        "c-beishi-002-tuoba-yuan:jun:m0009": "c-beishi-002-tuoba-yuan:jun"
+      },
+      "mention_id": "c-beishi-002-tuoba-yuan:huang:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-002-tuoba-yuan:huang:m0005",
+          "mention_ids": [
+            "c-beishi-002-tuoba-yuan:huang:m0005"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-beishi-002-tuoba-yuan:jun:m0009",
+          "mention_ids": [
+            "c-beishi-002-tuoba-yuan:jun:m0009"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-002",
+      "chapter_id": "c-beishi-002-tuoba-yuan",
+      "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/002-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        42
+      ]
+    },
+    {
+      "number": 17,
+      "category": "",
+      "title": "《北史》卷17　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-017-tuoba-yuan:huang-sons"
+      ],
+      "mention_ids": [
+        "c-beishi-017-tuoba-yuan:huang-sons:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-017-tuoba-yuan:huang-sons:m0000": "c-beishi-017-tuoba-yuan:huang-sons"
+      },
+      "mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+          "mention_ids": [
+            "c-beishi-017-tuoba-yuan:huang-sons:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-017",
+      "chapter_id": "c-beishi-017-tuoba-yuan",
+      "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/017-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        104
+      ]
+    },
     {
       "number": 57,
       "category": "",
@@ -90,6 +179,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-002-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-002",
+      "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+      "chapter_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-017-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-017",
+      "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+      "chapter_ref": "data/corpus/beishi/017-tuoba-yuan.json"
+    },
+    {
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-057",
@@ -98,6 +201,138 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-tuoba-huang-huang-father-tao",
+      "subject_person_id": "kmn_4v0_emz",
+      "object_person_id": "d10_1e6_850",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太武皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:huang:m0005",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:huang:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+            "start": 7,
+            "end": 14,
+            "surface": "太武皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-jun-jun-father-huang",
+      "subject_person_id": "d73_lwt_83a",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:jun",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:jun:m0007",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:jun:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:jun",
+            "start": 9,
+            "end": 16,
+            "surface": "景穆皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文成紀明載父為太子晃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-huang-sons-zhen-father-huang",
+      "subject_person_id": "kmn_4v0_emz_A",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝十四男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-017",
+          "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+          "chapter_id": "c-beishi-017-tuoba-yuan",
+          "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+          "subject_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0088",
+          "object_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "景穆皇帝十四男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/017-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆諸王傳列南安王楨為晃子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-huang-sons-tailuo-father-huang",
+      "subject_person_id": "kmn_4v0_emz_B",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝十四男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-017",
+          "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+          "chapter_id": "c-beishi-017-tuoba-yuan",
+          "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+          "subject_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0106",
+          "object_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "景穆皇帝十四男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/017-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆諸王傳列章武王太洛為晃子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-qi057-wencheng-father",
       "subject_person_id": "d73_lwt_83a",
@@ -126,15 +361,170 @@
     }
   ],
   "related_people": {
+    "d10_1e6_850": "北魏世祖太武帝燾",
     "d73_lwt_83a": "拓跋濬（文成皇帝）",
-    "kmn_4v0_emz": "拓跋晃（景穆皇帝）"
+    "kmn_4v0_emz": "拓跋晃（景穆皇帝）",
+    "kmn_4v0_emz_A": "拓跋楨（南安惠王）",
+    "kmn_4v0_emz_B": "拓跋太洛（章武敬王）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-huang",
+      "person_id": "kmn_4v0_emz",
+      "surname": "拓跋",
+      "ming": "晃",
+      "title": "景穆太子",
+      "chapter_id": "c-beishi-002-tuoba-yuan",
+      "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+      "person_mention_ids": [
+        "c-beishi-002-tuoba-yuan:huang:m0005"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀追稱景穆皇帝；預設用太子及其初諡，並不列在位皇帝。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-002",
+      "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+      "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+    }
+  ],
   "person_ids": [
     "kmn_4v0_emz"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-huang-huang-father-tao",
+      "subject_person_id": "kmn_4v0_emz",
+      "object_person_id": "d10_1e6_850",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太武皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:huang:m0005",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:huang:m0007",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:huang",
+            "start": 7,
+            "end": 14,
+            "surface": "太武皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆本紀明載生父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-jun-jun-father-huang",
+      "subject_person_id": "d73_lwt_83a",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝之長子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-002",
+          "source_id": "s-beishi-002-tuoba-yuan-ws1569850",
+          "chapter_id": "c-beishi-002-tuoba-yuan",
+          "paragraph_id": "c-beishi-002-tuoba-yuan:jun",
+          "subject_person_mention_id": "c-beishi-002-tuoba-yuan:jun:m0007",
+          "object_person_mention_id": "c-beishi-002-tuoba-yuan:jun:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-002-tuoba-yuan:jun",
+            "start": 9,
+            "end": 16,
+            "surface": "景穆皇帝之長子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/002-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文成紀明載父為太子晃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-huang-sons-zhen-father-huang",
+      "subject_person_id": "kmn_4v0_emz_A",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝十四男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-017",
+          "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+          "chapter_id": "c-beishi-017-tuoba-yuan",
+          "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+          "subject_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0088",
+          "object_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "景穆皇帝十四男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/017-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆諸王傳列南安王楨為晃子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-huang-sons-tailuo-father-huang",
+      "subject_person_id": "kmn_4v0_emz_B",
+      "object_person_id": "kmn_4v0_emz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "景穆皇帝十四男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-017",
+          "source_id": "s-beishi-017-tuoba-yuan-ws2602328",
+          "chapter_id": "c-beishi-017-tuoba-yuan",
+          "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+          "subject_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0106",
+          "object_person_mention_id": "c-beishi-017-tuoba-yuan:huang-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-017-tuoba-yuan:huang-sons",
+            "start": 0,
+            "end": 7,
+            "surface": "景穆皇帝十四男"
+          },
+          "quote_passage_ref": "data/corpus/beishi/017-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "景穆諸王傳列章武王太洛為晃子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-qi057-wencheng-father",
       "subject_person_id": "d73_lwt_83a",

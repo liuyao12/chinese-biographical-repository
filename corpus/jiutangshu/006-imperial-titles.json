@@ -106,6 +106,53 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "th-jiapu-jiutangshu006-wu-empress-attestation",
+      "person_id": "53v_rdd_jrj",
+      "title": "皇后",
+      "kind": "imperial_rank",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-006",
+          "source_id": "s-jiutangshu-006-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-006-imperial",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "quote": "則天皇后武氏諱曌并州文水人也父士彠隋大業末為鷹揚府隊正髙祖行軍於汾晉每休止其家義旗初起從平京城貞觀中累遷工部尚書荆州都督封應國公初則天年十四時太宗聞其羙容止召入宫立",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiapu-jiutangshu006-wu-empress-attestation:a01",
+          "paragraph_id": "c-jiutangshu-006-imperial:l017-c000",
+          "start": 2,
+          "end": 4,
+          "surface": "皇后",
+          "person_mention_id": "c-jiutangshu-006-imperial:l017-c000:m0007",
+          "usage": "retrospective",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "紀首以「則天皇后武氏」稱之。另立周稱帝記錄；不由此句推任期。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "chapter_id": "c-jiutangshu-006-imperial"

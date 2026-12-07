@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "id": "ije_ngm_cmj_A",
+  "canonical_person_id": "ije_ngm_cmj_A",
+  "label": "司馬茂英〔海鹽公主、宋少帝皇后〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "司馬皇后諱茂英"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 41,
+      "category": "",
+      "title": "《宋書》卷四十一　少帝司馬皇后",
+      "paragraph_id": "c-songshu-041-sima-maoying:biography",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshu-041-sima-maoying:biography"
+      ],
+      "mention_ids": [
+        "c-songshu-041-sima-maoying:biography:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-sima-maoying:biography:m0002": "c-songshu-041-sima-maoying:biography"
+      },
+      "mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "mention_ids": [
+            "c-songshu-041-sima-maoying:biography:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "source_id": "s-songshu-041-sima-maoying-ws2634831",
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-sima-maoying.json",
+      "quote_span": [
+        0,
+        86
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-sima-maoying-ws2634831",
+      "chapter_ref": "data/corpus/songshu/041-sima-maoying.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jin-song-maoying-father",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "ije_ngm_cmj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "晉恭帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 15,
+            "end": 19,
+            "surface": "晉恭帝女"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "海鹽公主為晉恭帝女，與劉宋同封號公主分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jin-song-maoying-yifu",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "0ab_f5d_337",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "少帝以公子尚焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 28,
+            "end": 35,
+            "surface": "少帝以公子尚焉"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "少帝以公子時尚公主，後立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "0ab_f5d_337": "宋少帝義符",
+    "ije_ngm_cmj": "晉恭帝德文",
+    "ije_ngm_cmj_A": "司馬茂英〔海鹽公主、宋少帝皇后〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiapu-ije-ngm-cmj-A",
+      "person_id": "ije_ngm_cmj_A",
+      "surname": "司馬",
+      "ming": "茂英",
+      "title": "海鹽公主",
+      "chapter_id": "c-songshu-041-sima-maoying",
+      "paragraph_id": "c-songshu-041-sima-maoying:biography",
+      "person_mention_ids": [
+        "c-songshu-041-sima-maoying:biography:m0002"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "取原文明書姓氏及姓名。未載本名者留空。",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-sima-maoying-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+    }
+  ],
+  "person_ids": [
+    "ije_ngm_cmj_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jin-song-maoying-father",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "ije_ngm_cmj",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "晉恭帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 15,
+            "end": 19,
+            "surface": "晉恭帝女"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "海鹽公主為晉恭帝女，與劉宋同封號公主分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jin-song-maoying-yifu",
+      "subject_person_id": "ije_ngm_cmj_A",
+      "object_person_id": "0ab_f5d_337",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "少帝以公子尚焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-sima-maoying-ws2634831",
+          "chapter_id": "c-songshu-041-sima-maoying",
+          "paragraph_id": "c-songshu-041-sima-maoying:biography",
+          "subject_person_mention_id": "c-songshu-041-sima-maoying:biography:m0002",
+          "object_person_mention_id": "c-songshu-041-sima-maoying:biography:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-sima-maoying:biography",
+            "start": 28,
+            "end": 35,
+            "surface": "少帝以公子尚焉"
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-sima-maoying.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "少帝以公子時尚公主，後立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

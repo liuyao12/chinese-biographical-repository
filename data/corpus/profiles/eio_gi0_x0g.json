@@ -6,11 +6,51 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "仁宗誠孝皇后張氏"
+    "仁宗誠孝皇后張氏",
+    "誠孝昭皇后"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 9,
+      "category": "",
+      "title": "《明史》卷9（宗室選段）",
+      "paragraph_id": "c-mingshi-009-imperial:l019-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-009-imperial:l019-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-009-imperial:l019-c002:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-009-imperial:l019-c002:m0030": "c-mingshi-009-imperial:l019-c002"
+      },
+      "mention_id": "c-mingshi-009-imperial:l019-c002:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-009-imperial:l019-c002:m0030",
+          "mention_ids": [
+            "c-mingshi-009-imperial:l019-c002:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-009",
+      "chapter_id": "c-mingshi-009-imperial",
+      "source_id": "s-mingshi-009-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/009-imperial.json",
+      "quote_span": [
+        0,
+        98
+      ]
+    },
     {
       "number": 113,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-mingshi-009-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-009",
+      "source_id": "s-mingshi-009-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/009-imperial.json"
+    },
+    {
       "chapter_id": "c-mingshi-113-imperial",
       "work_id": "w-mingshi",
       "book_id": "b-mingshi-113",
@@ -62,6 +109,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-ming-xuande-mother",
+      "subject_person_id": "wim_ukr_vvi",
+      "object_person_id": "eio_gi0_x0g",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母誠孝昭皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-009",
+          "source_id": "s-mingshi-009-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-009-imperial",
+          "paragraph_id": "c-mingshi-009-imperial:l019-c002",
+          "subject_person_mention_id": "c-mingshi-009-imperial:l019-c002:m0022",
+          "object_person_mention_id": "c-mingshi-009-imperial:l019-c002:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-009-imperial:l019-c002",
+            "start": 29,
+            "end": 35,
+            "surface": "母誠孝昭皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/009-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宣宗本紀明記生母誠孝昭皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-imperial-eio-gi0-x0g-father",
       "subject_person_id": "eio_gi0_x0g",
@@ -94,10 +173,44 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-ming-hongxi-zhang",
+      "subject_person_id": "eio_gi0_x0g",
+      "object_person_id": "gmx_tgl_tu0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "封皇太子妃仁宗立冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l224-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l224-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l224-c002:m0044",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l224-c002",
+            "start": 39,
+            "end": 51,
+            "surface": "封皇太子妃仁宗立冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記仁宗即位冊為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "eio_gi0_x0g": "張氏（明誠孝昭皇后）",
+    "gmx_tgl_tu0": "朱高熾（明仁宗）",
+    "wim_ukr_vvi": "朱瞻基（明宣宗）",
     "xcd_q7u_wyq": "張麒（彭城恭靖侯）"
   },
   "dates": [],
@@ -127,6 +240,38 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-jiapu-ming-xuande-mother",
+      "subject_person_id": "wim_ukr_vvi",
+      "object_person_id": "eio_gi0_x0g",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母誠孝昭皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-009",
+          "source_id": "s-mingshi-009-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-009-imperial",
+          "paragraph_id": "c-mingshi-009-imperial:l019-c002",
+          "subject_person_mention_id": "c-mingshi-009-imperial:l019-c002:m0022",
+          "object_person_mention_id": "c-mingshi-009-imperial:l019-c002:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-009-imperial:l019-c002",
+            "start": 29,
+            "end": 35,
+            "surface": "母誠孝昭皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/009-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宣宗本紀明記生母誠孝昭皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-eio-gi0-x0g-father",
       "subject_person_id": "eio_gi0_x0g",
       "object_person_id": "xcd_q7u_wyq",
@@ -155,6 +300,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "列傳明載為父或某人之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-hongxi-zhang",
+      "subject_person_id": "eio_gi0_x0g",
+      "object_person_id": "gmx_tgl_tu0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "封皇太子妃仁宗立冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l224-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l224-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l224-c002:m0044",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l224-c002",
+            "start": 39,
+            "end": 51,
+            "surface": "封皇太子妃仁宗立冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記仁宗即位冊為皇后。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

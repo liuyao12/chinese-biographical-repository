@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "id": "8dc_745_f37_C",
+  "canonical_person_id": "8dc_745_f37_C",
+  "label": "元氏（淮陽長公主）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "淮陽長公主"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 13,
+      "category": "",
+      "title": "《北史》卷13　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-013-tuoba-yuan:baoyi"
+      ],
+      "mention_ids": [
+        "c-beishi-013-tuoba-yuan:baoyi:m0099"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-013-tuoba-yuan:baoyi:m0099": "c-beishi-013-tuoba-yuan:baoyi"
+      },
+      "mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "mention_ids": [
+            "c-beishi-013-tuoba-yuan:baoyi:m0099"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json",
+      "quote_span": [
+        64,
+        178
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "chapter_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-baoyi-yifu-mother-huaiyang",
+      "subject_person_id": "w9y_788_isq",
+      "object_person_id": "8dc_745_f37_C",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 98,
+            "end": 104,
+            "surface": "母淮陽長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳明記生母淮陽長公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-baoyi-huaiyang-father-hong2",
+      "subject_person_id": "8dc_745_f37_C",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文之第四女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0105",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 105,
+            "end": 111,
+            "surface": "孝文之第四女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳明記其母是孝文帝第四女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-baoyi-huaiyang-spouse-yifuYuan",
+      "subject_person_id": "8dc_745_f37_C",
+      "object_person_id": "ok4_rea_3g7",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "父瑗，儀同三司、兗州刺史。母淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0086",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 85,
+            "end": 104,
+            "surface": "父瑗，儀同三司、兗州刺史。母淮陽長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳並書父母，與前文三世尚公主照讀。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "8dc_745_f37": "北魏高祖孝文帝宏",
+    "8dc_745_f37_C": "元氏（淮陽長公主）",
+    "ok4_rea_3g7": "乙弗瑗（兗州刺史）",
+    "w9y_788_isq": "乙弗氏（西魏文皇后）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-huaiyang",
+      "person_id": "8dc_745_f37_C",
+      "surname": "元",
+      "ming": null,
+      "title": "淮陽長公主",
+      "chapter_id": "c-beishi-013-tuoba-yuan",
+      "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+      "person_mention_ids": [
+        "c-beishi-013-tuoba-yuan:baoyi:m0099"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-013",
+      "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+      "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "8dc_745_f37_C"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-baoyi-yifu-mother-huaiyang",
+      "subject_person_id": "w9y_788_isq",
+      "object_person_id": "8dc_745_f37_C",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0002",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 98,
+            "end": 104,
+            "surface": "母淮陽長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳明記生母淮陽長公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-baoyi-huaiyang-father-hong2",
+      "subject_person_id": "8dc_745_f37_C",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "孝文之第四女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0105",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 105,
+            "end": 111,
+            "surface": "孝文之第四女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳明記其母是孝文帝第四女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-baoyi-huaiyang-spouse-yifuYuan",
+      "subject_person_id": "8dc_745_f37_C",
+      "object_person_id": "ok4_rea_3g7",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "父瑗，儀同三司、兗州刺史。母淮陽長公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-013",
+          "source_id": "s-beishi-013-tuoba-yuan-ws2607487",
+          "chapter_id": "c-beishi-013-tuoba-yuan",
+          "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+          "subject_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0099",
+          "object_person_mention_id": "c-beishi-013-tuoba-yuan:baoyi:m0086",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-013-tuoba-yuan:baoyi",
+            "start": 85,
+            "end": 104,
+            "surface": "父瑗，儀同三司、兗州刺史。母淮陽長公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/013-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "乙弗后傳並書父母，與前文三世尚公主照讀。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

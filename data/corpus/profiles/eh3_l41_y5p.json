@@ -12,6 +12,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 3,
+      "category": "",
+      "title": "《隋書》卷3（宗室選段）",
+      "paragraph_id": "c-suishu-003-imperial:l011-c008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-003-imperial:l011-c008"
+      ],
+      "mention_ids": [
+        "c-suishu-003-imperial:l011-c008:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-003-imperial:l011-c008:m0030": "c-suishu-003-imperial:l011-c008"
+      },
+      "mention_id": "c-suishu-003-imperial:l011-c008:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-003-imperial:l011-c008:m0030",
+          "mention_ids": [
+            "c-suishu-003-imperial:l011-c008:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-003",
+      "chapter_id": "c-suishu-003-imperial",
+      "source_id": "s-suishu-003-imperial-250b9592f59c",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/003-imperial.json",
+      "quote_span": [
+        0,
+        89
+      ]
+    },
+    {
       "number": 36,
       "category": "",
       "title": "《隋書》卷36（宗室選段）",
@@ -54,6 +93,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-suishu-003-imperial",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-003",
+      "source_id": "s-suishu-003-imperial-250b9592f59c",
+      "chapter_ref": "data/corpus/suishu/003-imperial.json"
+    },
+    {
       "chapter_id": "c-suishu-036-imperial",
       "work_id": "w-suishu",
       "book_id": "b-suishu-036",
@@ -61,9 +107,110 @@
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-sui-yangguang-mother",
+      "subject_person_id": "ce8_yhf_283_AAAAAAA",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰文獻獨孤皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-003",
+          "source_id": "s-suishu-003-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-003-imperial",
+          "paragraph_id": "c-suishu-003-imperial:l011-c008",
+          "subject_person_mention_id": "c-suishu-003-imperial:l011-c008:m0014",
+          "object_person_mention_id": "c-suishu-003-imperial:l011-c008:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-003-imperial:l011-c008",
+            "start": 28,
+            "end": 36,
+            "surface": "母曰文獻獨孤皇后"
+          },
+          "quote_passage_ref": "data/corpus/suishu/003-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "煬帝本紀明記母為文獻獨孤皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-father",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "河内公信之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 15,
+            "end": 21,
+            "surface": "河内公信之女"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文獻皇后傳明記父為周大司馬河內公獨孤信。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-yangjian",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "故以后妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 29,
+            "end": 34,
+            "surface": "故以后妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明記獨孤信以女妻高祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "eh3_l41_y5p": "獨孤氏（隋文獻皇后）"
+    "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
+    "ce8_yhf_283_AAAAAAA": "楊廣（隋煬帝）",
+    "eh3_l41_y5p": "獨孤氏（隋文獻皇后）",
+    "tp8_bk2_zv1": "獨孤信〔河內郡公〕"
   },
   "dates": [],
   "name_components": [
@@ -90,7 +237,105 @@
   "person_ids": [
     "eh3_l41_y5p"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-sui-yangguang-mother",
+      "subject_person_id": "ce8_yhf_283_AAAAAAA",
+      "object_person_id": "eh3_l41_y5p",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母曰文獻獨孤皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-003",
+          "source_id": "s-suishu-003-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-003-imperial",
+          "paragraph_id": "c-suishu-003-imperial:l011-c008",
+          "subject_person_mention_id": "c-suishu-003-imperial:l011-c008:m0014",
+          "object_person_mention_id": "c-suishu-003-imperial:l011-c008:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-003-imperial:l011-c008",
+            "start": 28,
+            "end": 36,
+            "surface": "母曰文獻獨孤皇后"
+          },
+          "quote_passage_ref": "data/corpus/suishu/003-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "煬帝本紀明記母為文獻獨孤皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-father",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "河内公信之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 15,
+            "end": 21,
+            "surface": "河内公信之女"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "文獻皇后傳明記父為周大司馬河內公獨孤信。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-sui-dugu-yangjian",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "ce8_yhf_283_AAAAAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "故以后妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-036",
+          "source_id": "s-suishu-036-imperial-250b9592f59c",
+          "chapter_id": "c-suishu-036-imperial",
+          "paragraph_id": "c-suishu-036-imperial:l082-c000",
+          "subject_person_mention_id": "c-suishu-036-imperial:l082-c000:m0000",
+          "object_person_mention_id": "c-suishu-036-imperial:l082-c000:m0024",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-036-imperial:l082-c000",
+            "start": 29,
+            "end": 34,
+            "surface": "故以后妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/036-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文明記獨孤信以女妻高祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

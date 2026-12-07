@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "id": "a73_yru_cav_A",
+  "canonical_person_id": "a73_yru_cav_A",
+  "label": "元釗（北魏幼主）",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "釗"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 4,
+      "category": "",
+      "title": "《北史》卷4　元魏宗室及婚系選讀",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-004-tuoba-yuan:zhao"
+      ],
+      "mention_ids": [
+        "c-beishi-004-tuoba-yuan:zhao:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-004-tuoba-yuan:zhao:m0011": "c-beishi-004-tuoba-yuan:zhao"
+      },
+      "mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+          "mention_ids": [
+            "c-beishi-004-tuoba-yuan:zhao:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json",
+      "quote_span": [
+        0,
+        23
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "chapter_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-tuoba-zhao-zhao-father-baohui",
+      "subject_person_id": "a73_yru_cav_A",
+      "object_person_id": "a73_yru_cav",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "故臨洮王寶暉世子釗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+            "start": 3,
+            "end": 12,
+            "surface": "故臨洮王寶暉世子釗"
+          },
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "皇太后詔所列父系，與假稱皇子的潘嬪女分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-zhao-great-grandfather",
+      "subject_person_id": "a73_yru_cav_A",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "皇曾孫",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+            "start": 0,
+            "end": 3,
+            "surface": "皇曾孫"
+          },
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明崩後詔書稱寶暉世子釗為皇曾孫，並言「體自高祖」；此處高祖為孝文帝。中間父祖不可僅由曾孫稱謂補造。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "8dc_745_f37": "北魏高祖孝文帝宏",
+    "a73_yru_cav": "元寶暉（臨洮王）",
+    "a73_yru_cav_A": "元釗（北魏幼主）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-tuoba-zhao",
+      "person_id": "a73_yru_cav_A",
+      "surname": "元",
+      "ming": "釗",
+      "title": "幼主",
+      "chapter_id": "c-beishi-004-tuoba-yuan",
+      "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+      "person_mention_ids": [
+        "c-beishi-004-tuoba-yuan:zhao:m0011"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "本紀、列傳所見原稱、名諱及家系用姓分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-004",
+      "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+      "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+    }
+  ],
+  "person_ids": [
+    "a73_yru_cav_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-tuoba-zhao-zhao-father-baohui",
+      "subject_person_id": "a73_yru_cav_A",
+      "object_person_id": "a73_yru_cav",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "故臨洮王寶暉世子釗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+            "start": 3,
+            "end": 12,
+            "surface": "故臨洮王寶暉世子釗"
+          },
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "皇太后詔所列父系，與假稱皇子的潘嬪女分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tuoba-zhao-great-grandfather",
+      "subject_person_id": "a73_yru_cav_A",
+      "object_person_id": "8dc_745_f37",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "皇曾孫",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-004",
+          "source_id": "s-beishi-004-tuoba-yuan-ws1569084",
+          "chapter_id": "c-beishi-004-tuoba-yuan",
+          "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+          "subject_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0011",
+          "object_person_mention_id": "c-beishi-004-tuoba-yuan:zhao:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-004-tuoba-yuan:zhao",
+            "start": 0,
+            "end": 3,
+            "surface": "皇曾孫"
+          },
+          "quote_passage_ref": "data/corpus/beishi/004-tuoba-yuan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝明崩後詔書稱寶暉世子釗為皇曾孫，並言「體自高祖」；此處高祖為孝文帝。中間父祖不可僅由曾孫稱謂補造。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

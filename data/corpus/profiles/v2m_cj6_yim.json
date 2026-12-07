@@ -8,7 +8,8 @@
   "names": [
     "福临",
     "世祖第三子",
-    "上"
+    "上",
+    "世祖"
   ],
   "titles": [
     {
@@ -178,6 +179,55 @@
         0,
         57
       ]
+    },
+    {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l033-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l033-c000",
+        "c-qingshigao-214-qx-imperial:l051-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l033-c000:m0058",
+        "c-qingshigao-214-qx-imperial:l051-c000:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l033-c000:m0058": "c-qingshigao-214-qx-imperial:l033-c000",
+        "c-qingshigao-214-qx-imperial:l051-c000:m0022": "c-qingshigao-214-qx-imperial:l051-c000"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0058",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0058",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l033-c000:m0058"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l051-c000:m0022",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l051-c000:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        23,
+        126
+      ]
     }
   ],
   "table_occurrences": [],
@@ -202,6 +252,13 @@
       "book_id": "b-qingshigao-006",
       "source_id": "s-qingshigao-006-imperial-a1c154a11091",
       "chapter_ref": "data/corpus/qingshigao/006-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
     }
   ],
   "relations": [
@@ -270,12 +327,78 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-qing-fulin-mother",
+      "subject_person_id": "v2m_cj6_yim",
+      "object_person_id": "fa6_syl_662",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甲午，世祖生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l033-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0058",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l033-c000",
+            "start": 55,
+            "end": 61,
+            "surface": "甲午，世祖生"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝莊本傳在其封為莊妃後，記其所生世祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-shunzhi-donge",
+      "subject_person_id": "znx_8ar_mw1",
+      "object_person_id": "v2m_cj6_yim",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "年十八入侍，上眷之特厚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l051-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l051-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l051-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l051-c000",
+            "start": 16,
+            "end": 27,
+            "surface": "年十八入侍，上眷之特厚"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "董鄂氏在順治朝入侍世祖，后號為追諡。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "91k_123_k0q": "愛新覺羅皇太極（清太宗）",
+    "fa6_syl_662": "博爾濟吉特氏（清孝莊文皇后）",
     "mqw_vad_w6v": "愛新覺羅玄燁（清聖祖）",
-    "v2m_cj6_yim": "愛新覺羅福臨（清世祖）"
+    "v2m_cj6_yim": "愛新覺羅福臨（清世祖）",
+    "znx_8ar_mw1": "董鄂氏（清孝獻皇后）"
   },
   "dates": [],
   "name_components": [
@@ -374,6 +497,70 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-fulin-mother",
+      "subject_person_id": "v2m_cj6_yim",
+      "object_person_id": "fa6_syl_662",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "甲午，世祖生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l033-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0058",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l033-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l033-c000",
+            "start": 55,
+            "end": 61,
+            "surface": "甲午，世祖生"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝莊本傳在其封為莊妃後，記其所生世祖。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-shunzhi-donge",
+      "subject_person_id": "znx_8ar_mw1",
+      "object_person_id": "v2m_cj6_yim",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "年十八入侍，上眷之特厚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l051-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l051-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l051-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l051-c000",
+            "start": 16,
+            "end": 27,
+            "surface": "年十八入侍，上眷之特厚"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "董鄂氏在順治朝入侍世祖，后號為追諡。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

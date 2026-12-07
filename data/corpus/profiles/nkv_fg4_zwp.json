@@ -6,58 +6,10 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "祁鈺"
+    "祁鈺",
+    "景帝"
   ],
-  "titles": [
-    {
-      "id": "th-imperial-nkv-fg4-zwp",
-      "person_id": "nkv_fg4_zwp",
-      "title": "明文卷十一大學士張廷玉等奉勅修本紀第十一景帝恭仁康定景皇帝",
-      "kind": "honorific",
-      "mode": "attestation",
-      "effective_period": {
-        "start": {
-          "status": "unknown",
-          "date_expression": null,
-          "evidence": []
-        },
-        "end": {
-          "status": "unknown",
-          "date_expression": null,
-          "evidence": []
-        }
-      },
-      "evidence": [
-        {
-          "work_id": "w-mingshi",
-          "book_id": "b-mingshi-011",
-          "source_id": "s-mingshi-011-imperial-eccd6fe93126",
-          "chapter_id": "c-mingshi-011-imperial",
-          "paragraph_id": "c-mingshi-011-imperial:l011-c002",
-          "person_mention_id": "c-mingshi-011-imperial:l011-c002:m0030",
-          "quote_passage_ref": "data/corpus/mingshi/011-imperial.json"
-        }
-      ],
-      "attestations": [
-        {
-          "id": "th-imperial-nkv-fg4-zwp:a01",
-          "paragraph_id": "c-mingshi-011-imperial:l011-c002",
-          "start": 0,
-          "end": 29,
-          "surface": "明文卷十一大學士張廷玉等奉勅修本紀第十一景帝恭仁康定景皇帝",
-          "person_mention_id": "c-mingshi-011-imperial:l011-c002:m0030",
-          "usage": "retrospective",
-          "date_expression": null
-        }
-      ],
-      "status": "source_attested",
-      "interpretation_note": "卷首用稱；不以此反推生前授號或在位時間。",
-      "reviewer": "Codex（AI 代理）",
-      "human_reviewed": false,
-      "model": null,
-      "period": "未定 → 未定"
-    }
-  ],
+  "titles": [],
   "addresses": [],
   "occurrences": [
     {
@@ -98,6 +50,45 @@
         0,
         106
       ]
+    },
+    {
+      "number": 113,
+      "category": "",
+      "title": "《明史》卷113（宗室選段）",
+      "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-113-imperial:l395-c000"
+      ],
+      "mention_ids": [
+        "c-mingshi-113-imperial:l395-c000:m0074"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-113-imperial:l395-c000:m0074": "c-mingshi-113-imperial:l395-c000"
+      },
+      "mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+          "mention_ids": [
+            "c-mingshi-113-imperial:l395-c000:m0074"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-113",
+      "chapter_id": "c-mingshi-113-imperial",
+      "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/113-imperial.json",
+      "quote_span": [
+        39,
+        121
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,6 +99,13 @@
       "book_id": "b-mingshi-011",
       "source_id": "s-mingshi-011-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/011-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-113-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-113",
+      "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/113-imperial.json"
     }
   ],
   "relations": [
@@ -143,10 +141,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-ming-jingtai-wang",
+      "subject_person_id": "w43_dn5_x2a",
+      "object_person_id": "nkv_fg4_zwp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+            "start": 13,
+            "end": 31,
+            "surface": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汪氏為郕王妃，景帝即位時立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "nkv_fg4_zwp": "朱祁鈺（明景帝）",
+    "w43_dn5_x2a": "汪氏（明貞惠安和景皇后）",
     "wim_ukr_vvi": "朱瞻基（明宣宗）"
   },
   "dates": [],
@@ -213,6 +244,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-jingtai-wang",
+      "subject_person_id": "w43_dn5_x2a",
+      "object_person_id": "nkv_fg4_zwp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+            "start": 13,
+            "end": 31,
+            "surface": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汪氏為郕王妃，景帝即位時立為皇后。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

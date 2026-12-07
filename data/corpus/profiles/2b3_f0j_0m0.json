@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "淵",
-    "髙祖第二子"
+    "髙祖第二子",
+    "高祖"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         88
       ]
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "《舊唐書》卷51（宗室選段）",
+      "paragraph_id": "c-jiutangshu-051-imperial:l073-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-051-imperial:l073-c000"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-051-imperial:l073-c000:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-051-imperial:l073-c000:m0000": "c-jiutangshu-051-imperial:l073-c000"
+      },
+      "mention_id": "c-jiutangshu-051-imperial:l073-c000:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-051-imperial:l073-c000:m0000",
+          "mention_ids": [
+            "c-jiutangshu-051-imperial:l073-c000:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json",
+      "quote_span": [
+        0,
+        30
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-jiutangshu-002",
       "source_id": "s-jiutangshu-002-imperial-d9dad87d92de",
       "chapter_ref": "data/corpus/jiutangshu/002-imperial.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json"
     }
   ],
   "relations": [
@@ -223,11 +270,44 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-tang-dou-liyuan-spouse",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂歸於我帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l073-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l073-c000:m0023",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l073-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l073-c000",
+            "start": 13,
+            "end": 18,
+            "surface": "遂歸於我帝"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳承上段皇后求婿，記高祖中雀目，遂以竇氏妻之。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "2b3_f0j_0m0": "李淵（唐高祖）",
     "6qq_rkp_x1d": "李世民（唐太宗）",
+    "lxs_fvn_fnb": "竇氏（唐太穆皇后）",
     "qwt_zhw_3ki": "李昞（唐世祖）"
   },
   "dates": [
@@ -373,6 +453,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tang-dou-liyuan-spouse",
+      "subject_person_id": "lxs_fvn_fnb",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂歸於我帝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l073-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l073-c000:m0023",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l073-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l073-c000",
+            "start": 13,
+            "end": 18,
+            "surface": "遂歸於我帝"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳承上段皇后求婿，記高祖中雀目，遂以竇氏妻之。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
