@@ -6,6 +6,7 @@
 
 | 人物 ID | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
+| `6cd_nzk_dws` | 王通〔太中大夫〕 | [《魏書・楊播》][2016] | [JSON](6cd_nzk_dws.json) |
 | `6cf_d80_a57` | 徐幹 | [《三國志・徐胡二王傳》][1350] | [JSON](6cf_d80_a57.json) |
 | `6cr_o5c_vx8` | 秦候（曹相國世家俘虜未名者） | [《史記・曹相國世家》][1543] | [JSON](6cr_o5c_vx8.json) |
 | `6cs_rzs_yln` | 楊道護 | [《晉書・叛臣二》][609] | [JSON](6cs_rzs_yln.json) |
@@ -64,7 +65,7 @@
 | `6kt_fpx_7re` | 褚垣 | [《晉書・桓彝》][543] | [JSON](6kt_fpx_7re.json) |
 | `6kt_lok_xhg` | 徐存〔吳督軍〕 | [《三國志・三嗣主傳》][1368] | [JSON](6kt_lok_xhg.json) |
 | `6l6_dtm_6tt` | 孟嘗 | [《史記・游俠列傳》][1613] | [JSON](6l6_dtm_6tt.json) |
-| `6l7_j23_sjv` | 愛新覺羅胤禛（清世宗） | [《清史稿・卷9》][1295] | [JSON](6l7_j23_sjv.json) |
+| `6l7_j23_sjv` | 愛新覺羅胤禛（清世宗） | [《清史稿・卷214》][1310] | [JSON](6l7_j23_sjv.json) |
 | `6ld_plw_7m4` | 劉挺 | [《晉書・周浚 成公簡 苟晞 華軼 劉喬》][417] | [JSON](6ld_plw_7m4.json) |
 | `6lf_vzz_61d` | 不降 | [《史記・夏本紀》][1508]、[《史記・三代世表》][2096] | [JSON](6lf_vzz_61d.json) |
 | `6lu_kih_t5b` | 齊襄王 | [《史記・孟子荀卿列傳》][1563] | [JSON](6lu_kih_t5b.json) |
@@ -251,7 +252,7 @@
 | `77h_kqa_ghe` | 于麋〔與張英拒孫策〕 | [《三國志・程黃韓蔣周陳董甘淩徐潘丁傳》][1432]、[《三國志・朱治朱然呂範朱桓傳》][1445] | [JSON](77h_kqa_ghe.json) |
 | `77k_fav_cfn` | 劉懷義 | [《宋書・殷孝祖 劉勔》][1933] | [JSON](77k_fav_cfn.json) |
 | `77k_lwd_yfy` | 襄彊 | [《史記・陳涉世家》][1537] | [JSON](77k_lwd_yfy.json) |
-| `77l_0hk_eyd` | 愛新覺羅載淳（清穆宗） | [《清史稿・卷21》][1302]、[《清史稿・卷22》][1304] | [JSON](77l_0hk_eyd.json) |
+| `77l_0hk_eyd` | 愛新覺羅載淳（清穆宗） | [《清史稿・卷21》][1302]、[《清史稿・卷22》][1304]、[《清史稿・卷214》][1310] | [JSON](77l_0hk_eyd.json) |
 | `77o_mvu_t8k` | 索永 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][403] | [JSON](77o_mvu_t8k.json) |
 | `781_695_350` | 郭熙 | [《晉書・王沈 荀顗 荀勖 馮紞》][266] | [JSON](781_695_350.json) |
 | `787_aa0_796` | 孫楚 | [《晉書・江統 孫楚》][336] | [JSON](787_aa0_796.json) |
@@ -499,7 +500,7 @@
 | `83d_b6e_058` | 懷帝（荀勖傳） | [《晉書・周浚 成公簡 苟晞 華軼 劉喬》][418] | [JSON](83d_b6e_058.json) |
 | `83f_ecc_ef1` | 臨海王子頊 | [《宋書・劉穆之 王弘》][1749]、[《宋書・趙倫之 王懿 張邵》][1766]、[《宋書・殷淳 張暢 何偃 江智淵》][1886] | [JSON](83f_ecc_ef1.json) |
 | `83h_9bz_3je` | 隗林 | [《史記・秦始皇本紀》][1512] | [JSON](83h_9bz_3je.json) |
-| `83x_lb5_sil` | 徐氏（明仁孝文皇后） | [《明史・后妃一》][794] | [JSON](83x_lb5_sil.json) |
+| `83x_lb5_sil` | 徐氏（明仁孝文皇后） | [《明史・本紀第八 仁宗》][781]、[《明史・后妃一》][794] | [JSON](83x_lb5_sil.json) |
 | `83y_r07_9ic` | 白主（宋孝武帝侍從） | [《宋書・朱脩之 宗愨 王玄謨》][1914] | [JSON](83y_r07_9ic.json) |
 | `840_l2v_yep` | 華元（宋右師） | [《史記・宋微子世家》][1527] | [JSON](840_l2v_yep.json) |
 | `841_xi4_je8` | 荀寅 | [《史記・趙世家》][1532] | [JSON](841_xi4_je8.json) |
@@ -571,7 +572,7 @@
 | `8ao_2is_pmk` | 單父令 | [《史記・絳侯周勃世家》][1546] | [JSON](8ao_2is_pmk.json) |
 | `8b2_83x_21q` | 鍼季 | [《史記・魯周公世家》][1522] | [JSON](8b2_83x_21q.json) |
 | `8b2_aac_6d7` | 習鑿齒 | [《晉書・江統 孫楚》][337]、[《三國志・王毌丘諸葛鄧鍾傳》][1352] | [JSON](8b2_aac_6d7.json) |
-| `8b6_rnz_g6l` | 朱常洛（明光宗） | [《明史・本紀第二十一 神宗二 光宗》][791]、[《明史・本紀第二十二 熹宗》][792] | [JSON](8b6_rnz_g6l.json) |
+| `8b6_rnz_g6l` | 朱常洛（明光宗） | [《明史・本紀第二十一 神宗二 光宗》][791]、[《明史・本紀第二十二 熹宗》][792]、[《明史・本紀第二十三 莊烈帝一》][793] | [JSON](8b6_rnz_g6l.json) |
 | `8b7_950_bec` | 髙覽 | [《三國志・二荀賈傳》][1330] | [JSON](8b7_950_bec.json) |
 | `8bo_1e6_bs3` | 呂臺 | [《史記・齊悼惠王世家》][1541] | [JSON](8bo_1e6_bs3.json) |
 | `8bp_7m7_8zj` | 成開方 | [《史記・扁鵲倉公列傳》][1594] | [JSON](8bp_7m7_8zj.json) |
@@ -848,7 +849,7 @@
 | `9bq_x6b_dth` | 屠氏女（諸暨東洿里，未具名） | [《南齊書・孝義》][1023] | [JSON](9bq_x6b_dth.json) |
 | `9c1_b3c_cb7` | 孫綽 | [《晉書・江統 孫楚》][337] | [JSON](9c1_b3c_cb7.json) |
 | `9c1_ff0_1b5` | 王浚（幽州承制，王沈子） | [《晉書・王沈 荀顗 荀勖 馮紞》][266] | [JSON](9c1_ff0_1b5.json) |
-| `9c2_dru_2cx` | 愛新覺羅載湉（清德宗） | [《清史稿・卷23》][1305]、[《清史稿・卷24》][1307] | [JSON](9c2_dru_2cx.json) |
+| `9c2_dru_2cx` | 愛新覺羅載湉（清德宗） | [《清史稿・卷23》][1305]、[《清史稿・卷24》][1307]、[《清史稿・卷214》][1310] | [JSON](9c2_dru_2cx.json) |
 | `9c3_35f_948` | 陳廞 | [《晉書・王沈 荀顗 荀勖 馮紞》][266] | [JSON](9c3_35f_948.json) |
 | `9c6_355_254` | 羊曇 | [《晉書・謝尚 謝安》][571] | [JSON](9c6_355_254.json) |
 | `9c8_5fa_bea` | 鄱陽公主（王嘏妻） | [《晉書・王導》][468]、[《南史・王誕　王華　王惠　王彧》][1162]、[《南史・王誕　王華　王惠　王彧》][1161] | [JSON](9c8_5fa_bea.json) |
@@ -1453,7 +1454,7 @@
 | `bgf_87v_3ll` | 嚴桓之（廣漢王侍讀） | [《南齊書・孝義》][1023] | [JSON](bgf_87v_3ll.json) |
 | `bgl_5av_icl` | 王矩〔廣州刺史〕 | [《晉書・王舒 王廙 虞潭 顧眾 張闓》][565] | [JSON](bgl_5av_icl.json) |
 | `bgn_wm2_amb` | 熊狂（楚先祖） | [《史記・楚世家》][1529] | [JSON](bgn_wm2_amb.json) |
-| `bgs_dv7_2eh` | 趙昀（宋理宗） | [《宋史・本紀第四十一 理宗一》][1711] | [JSON](bgs_dv7_2eh.json) |
+| `bgs_dv7_2eh` | 趙昀（宋理宗） | [《宋史・本紀第四十一 理宗一》][1711]、[《宋史・后妃下》][1715] | [JSON](bgs_dv7_2eh.json) |
 | `bgw_oxa_kg9` | 共太子（西周） | [《史記・周本紀》][1510] | [JSON](bgw_oxa_kg9.json) |
 | `bh9_uxh_vei` | 袁彖母（原傳未具名） | [《南齊書・袁彖 孔稚珪 劉繪》][983] | [JSON](bh9_uxh_vei.json) |
 | `bhc_ti8_lk7` | 頃王 | [《史記・周本紀》][1510] | [JSON](bhc_ti8_lk7.json) |
@@ -1815,7 +1816,7 @@
 | `cud_bq8_n8p` | 蔡璜 | [《晉書・汝南王亮 楚王瑋 趙王倫 齊王冏 長沙王乂 成都王潁 河間王顒 東海王越》][381] | [JSON](cud_bq8_n8p.json) |
 | `cui_d13_g21` | 阮孚〔明帝侍中〕 | [《晉書・應詹 甘卓 卞壼 劉超 鍾雅》][516]、[《晉書・叛臣一》][606] | [JSON](cui_d13_g21.json) |
 | `cut_ey4_n8y` | 丁彥遠〔苻堅歎稱潔己〕 | [《晉書・周處 周訪》][362] | [JSON](cut_ey4_n8y.json) |
-| `cuv_txa_3ai` | 朱祁鎮（明英宗） | [《明史・本紀第十 英宗前紀》][783]、[《明史・本紀第十三 憲宗一》][785] | [JSON](cuv_txa_3ai.json) |
+| `cuv_txa_3ai` | 朱祁鎮（明英宗） | [《明史・本紀第十 英宗前紀》][783]、[《明史・本紀第十三 憲宗一》][785]、[《明史・后妃一》][794] | [JSON](cuv_txa_3ai.json) |
 | `cv2_8ma_id9` | 孫郁〔和符劭使吳〕 | [《晉書・江統 孫楚》][336] | [JSON](cv2_8ma_id9.json) |
 | `cvc_zj4_1jp` | 路合 | [《三國志・賀全呂周鍾離傳》][1475] | [JSON](cvc_zj4_1jp.json) |
 | `cve_v72_q40` | 蕭敬文〔征西督護、據涪城〕 | [《晉書・周處 周訪》][357] | [JSON](cve_v72_q40.json) |
@@ -1855,9 +1856,6 @@
 | `d0b_4b8_d5a` | 孔岩 | [《晉書・庾亮》][540] | [JSON](d0b_4b8_d5a.json) |
 | `d0b_8uf_u5w` | 郤宛 | [《史記・伍子胥列傳》][1555] | [JSON](d0b_8uf_u5w.json) |
 | `d0c_mzc_xon` | 魏無忌 | [《史記・六國年表》][2098] | [JSON](d0c_mzc_xon.json) |
-| `d0r_r0x_qxb` | 楊文德（楊難當從兄子） | [《南齊書・芮芮虜 河南 氐 羌》][1033] | [JSON](d0r_r0x_qxb.json) |
-| `d0s_8m9_sci` | 太姜 | [《史記・周本紀》][1510] | [JSON](d0s_8m9_sci.json) |
-| `d0z_er0_gco` | 王離 | [《史記・曹相國世家》][1543] | [JSON](d0z_er0_gco.json) |
 
 [6]: https://raw.githubusercontent.com/kanripo/KR2a0025/1a20a4b4c6ed0200ac8c1638634ec610bdea2eea/KR2a0025_021.txt
 [9]: https://zh.wikisource.org/w/index.php?title=北史/卷044&oldid=2183262
@@ -2115,10 +2113,12 @@
 [772]: https://commons.wikimedia.org/w/index.php?oldid=703777627
 [773]: https://zh.wikisource.org/w/index.php?title=梁書/卷50&oldid=1514482
 [779]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_004.txt
+[781]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_008.txt
 [783]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_010.txt
 [785]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_013.txt
 [791]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_021.txt
 [792]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_022.txt
+[793]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_023.txt
 [794]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_113.txt
 [795]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_114.txt
 [796]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_115.txt
@@ -2224,7 +2224,6 @@
 [1263]: https://zh.wikisource.org/w/index.php?oldid=1518868
 [1284]: https://zh.wikisource.org/w/index.php?oldid=1748901
 [1290]: https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi03.html
-[1295]: https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi09.html
 [1302]: https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi21.html
 [1304]: https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi22.html
 [1305]: https://www.quanxue.cn/ls_zhengshi/qingshi/qingshi23.html

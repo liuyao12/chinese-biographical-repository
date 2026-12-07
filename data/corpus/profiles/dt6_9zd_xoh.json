@@ -138,6 +138,45 @@
         0,
         98
       ]
+    },
+    {
+      "number": 113,
+      "category": "",
+      "title": "《明史》卷113（宗室選段）",
+      "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-113-imperial:l181-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-113-imperial:l181-c002:m0060"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-113-imperial:l181-c002:m0060": "c-mingshi-113-imperial:l181-c002"
+      },
+      "mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+          "mention_ids": [
+            "c-mingshi-113-imperial:l181-c002:m0060"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-113",
+      "chapter_id": "c-mingshi-113-imperial",
+      "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/113-imperial.json",
+      "quote_span": [
+        25,
+        123
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +194,13 @@
       "book_id": "b-mingshi-008",
       "source_id": "s-mingshi-008-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/008-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-113-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-113",
+      "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/113-imperial.json"
     }
   ],
   "relations": [
@@ -223,9 +269,42 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-ming-yongle-xu",
+      "subject_person_id": "83x_lb5_sil",
+      "object_person_id": "dt6_9zd_xoh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "其以朕子棣配焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+            "start": 56,
+            "end": 63,
+            "surface": "其以朕子棣配焉"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太祖以徐氏配燕王，後冊燕王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "83x_lb5_sil": "徐氏（明仁孝文皇后）",
     "dt6_9zd_xoh": "朱棣（明成祖）",
     "gmx_tgl_tu0": "朱高熾（明仁宗）",
     "i57_eql_nh7": "朱元璋（明太祖）"
@@ -327,6 +406,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-yongle-xu",
+      "subject_person_id": "83x_lb5_sil",
+      "object_person_id": "dt6_9zd_xoh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "其以朕子棣配焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+            "start": 56,
+            "end": 63,
+            "surface": "其以朕子棣配焉"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太祖以徐氏配燕王，後冊燕王妃。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

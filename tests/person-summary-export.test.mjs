@@ -145,3 +145,21 @@ test('imperial family branches include the cited parents and reciprocal cross-ho
  assert.ok((await read('lxs_fvn_fnb')).family.mother.some(row => row.id === 'fzt_h31_z7k'));
  await married('lxs_fvn_fnb', '2b3_f0j_0m0');
 });
+
+test('later court families link consorts and keep birth mothers distinct', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const read = async id => g.project(await g.load(id));
+ const xianfeng = await read('wvc_lvq_zb2');
+ assert.deepEqual(xianfeng.family.spouses.map(row => row.id), ['l7q_f89_zu3', '8qp_zze_aqa']);
+ const tongzhi = await read('77l_0hk_eyd');
+ assert.deepEqual(tongzhi.family.mother.map(row => row.id), ['8qp_zze_aqa']);
+ const cixi = await read('8qp_zze_aqa');
+ assert.ok(cixi.family.children.some(row => row.id === tongzhi.id));
+ assert.ok(cixi.family.spouses.some(row => row.id === xianfeng.id));
+ const hongxi = await read('gmx_tgl_tu0');
+ assert.deepEqual(hongxi.family.mother.map(row => row.id), ['83x_lb5_sil']);
+ assert.ok(hongxi.family.spouses.some(row => row.id === 'eio_gi0_x0g'));
+ const shenzong = await read('jmd_07p_d0y');
+ assert.deepEqual(shenzong.family.mother.map(row => row.id), ['wjg_wke_d65']);
+ assert.ok(shenzong.family.spouses.some(row => row.id === 'ut9_9x3_znm'));
+});

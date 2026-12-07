@@ -6,6 +6,11 @@
 
 | 人物 ID | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
+| `yny_37a_8rg` | 王誕之母（未名） | [《南史・王誕　王華　王惠　王彧》][1162]、[《南史・王誕　王華　王惠　王彧》][1161]、[《宋書・庾悅 王誕 謝景仁 袁湛 褚叔度》][1874] | [JSON](yny_37a_8rg.json) |
+| `yol_j6d_kv9` | 徐質 | [《三國志・桓二陳徐衞盧傳》][1346] | [JSON](yol_j6d_kv9.json) |
+| `yon_cnb_0ze` | 孟次陽（字崇基，平昌安丘人） | [《南齊書・倖臣》][1026] | [JSON](yon_cnb_0ze.json) |
+| `yp3_zjm_vup` | 廧咎如少女（趙世家未名者） | [《史記・趙世家》][1532] | [JSON](yp3_zjm_vup.json) |
+| `yp4_wb9_rwg` | 解揚 | [《史記・鄭世家》][1531] | [JSON](yp4_wb9_rwg.json) |
 | `ypb_4dr_10u` | 唐安 | [《史記・扁鵲倉公列傳》][1594] | [JSON](ypb_4dr_10u.json) |
 | `ypd_fmr_ydt` | 養由基 | [《史記・周本紀》][1510] | [JSON](ypd_fmr_ydt.json) |
 | `ypi_0rd_w70` | 曹仲宗（梁兼領軍） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][722] | [JSON](ypi_0rd_w70.json) |
@@ -242,7 +247,7 @@
 | `zlf_f66_tjq` | 丘珍孫（寧朔將軍，與王僧達書） | [《南齊書・高逸》][1021] | [JSON](zlf_f66_tjq.json) |
 | `zlt_6ao_0z6` | 裴權〔太子詹事〕 | [《晉書・愍懷太子》][310] | [JSON](zlt_6ao_0z6.json) |
 | `zlv_jok_rba` | 杜少 | [《史記・酷吏列傳》][1611] | [JSON](zlv_jok_rba.json) |
-| `zly_kku_qro` | 朱祐樘（明孝宗） | [《明史・本紀第十五 孝宗》][786]、[《明史・本紀第十六 武宗》][787] | [JSON](zly_kku_qro.json) |
+| `zly_kku_qro` | 朱祐樘（明孝宗） | [《明史・本紀第十五 孝宗》][786]、[《明史・本紀第十六 武宗》][787]、[《明史・后妃二》][795] | [JSON](zly_kku_qro.json) |
 | `zmm_7qs_gt3` | 漆雕徒父 | [《史記・仲尼弟子列傳》][1556] | [JSON](zmm_7qs_gt3.json) |
 | `zmn_o2u_kwm` | 周宣王 | [《史記・趙世家》][1532] | [JSON](zmn_o2u_kwm.json) |
 | `zmx_zrr_vqn` | 馮南〔吳王部曲將〕 | [《晉書・陸機 陸雲》][318] | [JSON](zmx_zrr_vqn.json) |
@@ -420,6 +425,7 @@
 [758]: https://zh.wikisource.org/w/index.php?oldid=2087360
 [786]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_015.txt
 [787]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_016.txt
+[795]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_114.txt
 [797]: https://zh.wikisource.org/w/index.php?oldid=2594733
 [802]: https://zh.wikisource.org/w/index.php?oldid=1966967
 [867]: https://zh.wikisource.org/w/index.php?oldid=1513918
@@ -451,6 +457,8 @@
 [1115]: https://zh.wikisource.org/w/index.php?title=南史/卷19&oldid=1531762
 [1144]: https://zh.wikisource.org/w/index.php?oldid=1477957
 [1150]: https://zh.wikisource.org/w/index.php?oldid=1477957
+[1161]: https://commons.wikimedia.org/wiki/File:NLC892-411999017142-12361_二十四史_第247冊.pdf
+[1162]: https://zh.wikisource.org/w/index.php?oldid=2478204
 [1172]: https://zh.wikisource.org/w/index.php?oldid=2478204
 [1182]: https://zh.wikisource.org/w/index.php?oldid=2478204
 [1238]: https://zh.wikisource.org/w/index.php?oldid=2027785
@@ -578,6 +586,7 @@
 [1854]: https://zh.wikisource.org/w/index.php?oldid=2371899
 [1857]: https://zh.wikisource.org/w/index.php?oldid=2371899
 [1864]: https://zh.wikisource.org/w/index.php?oldid=2371899
+[1874]: https://zh.wikisource.org/w/index.php?oldid=2190655
 [1891]: https://zh.wikisource.org/w/index.php?title=宋書/卷61&oldid=2410188
 [1892]: https://github.com/kanripo/KR2a0016/blob/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_062.txt
 [1898]: https://zh.wikisource.org/w/index.php?title=%E5%AE%8B%E6%9B%B8%2F%E5%8D%B764&oldid=1748217

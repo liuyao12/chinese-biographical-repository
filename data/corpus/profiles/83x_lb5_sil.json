@@ -6,11 +6,51 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "成祖仁孝皇后徐氏"
+    "成祖仁孝皇后徐氏",
+    "仁孝文皇后"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 8,
+      "category": "",
+      "title": "《明史》卷8（宗室選段）",
+      "paragraph_id": "c-mingshi-008-imperial:l019-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-008-imperial:l019-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-008-imperial:l019-c002:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-008-imperial:l019-c002:m0030": "c-mingshi-008-imperial:l019-c002"
+      },
+      "mention_id": "c-mingshi-008-imperial:l019-c002:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-008-imperial:l019-c002:m0030",
+          "mention_ids": [
+            "c-mingshi-008-imperial:l019-c002:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-008",
+      "chapter_id": "c-mingshi-008-imperial",
+      "source_id": "s-mingshi-008-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/008-imperial.json",
+      "quote_span": [
+        0,
+        98
+      ]
+    },
     {
       "number": 113,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-mingshi-008-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-008",
+      "source_id": "s-mingshi-008-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/008-imperial.json"
+    },
+    {
       "chapter_id": "c-mingshi-113-imperial",
       "work_id": "w-mingshi",
       "book_id": "b-mingshi-113",
@@ -61,9 +108,76 @@
       "chapter_ref": "data/corpus/mingshi/113-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-ming-hongxi-mother",
+      "subject_person_id": "gmx_tgl_tu0",
+      "object_person_id": "83x_lb5_sil",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母仁孝文皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-008",
+          "source_id": "s-mingshi-008-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-008-imperial",
+          "paragraph_id": "c-mingshi-008-imperial:l019-c002",
+          "subject_person_mention_id": "c-mingshi-008-imperial:l019-c002:m0022",
+          "object_person_mention_id": "c-mingshi-008-imperial:l019-c002:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-008-imperial:l019-c002",
+            "start": 29,
+            "end": 35,
+            "surface": "母仁孝文皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/008-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "仁宗本紀明記生母仁孝文皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-yongle-xu",
+      "subject_person_id": "83x_lb5_sil",
+      "object_person_id": "dt6_9zd_xoh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "其以朕子棣配焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+            "start": 56,
+            "end": 63,
+            "surface": "其以朕子棣配焉"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太祖以徐氏配燕王，後冊燕王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "83x_lb5_sil": "徐氏（明仁孝文皇后）"
+    "83x_lb5_sil": "徐氏（明仁孝文皇后）",
+    "dt6_9zd_xoh": "朱棣（明成祖）",
+    "gmx_tgl_tu0": "朱高熾（明仁宗）"
   },
   "dates": [],
   "name_components": [
@@ -90,7 +204,72 @@
   "person_ids": [
     "83x_lb5_sil"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-ming-hongxi-mother",
+      "subject_person_id": "gmx_tgl_tu0",
+      "object_person_id": "83x_lb5_sil",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "母仁孝文皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-008",
+          "source_id": "s-mingshi-008-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-008-imperial",
+          "paragraph_id": "c-mingshi-008-imperial:l019-c002",
+          "subject_person_mention_id": "c-mingshi-008-imperial:l019-c002:m0022",
+          "object_person_mention_id": "c-mingshi-008-imperial:l019-c002:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-008-imperial:l019-c002",
+            "start": 29,
+            "end": 35,
+            "surface": "母仁孝文皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/008-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "仁宗本紀明記生母仁孝文皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-yongle-xu",
+      "subject_person_id": "83x_lb5_sil",
+      "object_person_id": "dt6_9zd_xoh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "其以朕子棣配焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l181-c002:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l181-c002",
+            "start": 56,
+            "end": 63,
+            "surface": "其以朕子棣配焉"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "太祖以徐氏配燕王，後冊燕王妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

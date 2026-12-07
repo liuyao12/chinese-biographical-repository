@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "载淳",
-    "上"
+    "上",
+    "穆宗"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         14
       ]
+    },
+    {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l102-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l102-c000:m0054"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l102-c000:m0054": "c-qingshigao-214-qx-imperial:l102-c000"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0054",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0054",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l102-c000:m0054"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        19,
+        105
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-qingshigao-022",
       "source_id": "s-qingshigao-022-qx-imperial-cf64ba5bcb4a",
       "chapter_ref": "data/corpus/qingshigao/022-qx-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
     }
   ],
   "relations": [
@@ -190,10 +237,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-qing-tongzhi-mother",
+      "subject_person_id": "77l_0hk_eyd",
+      "object_person_id": "8qp_zze_aqa",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "庚辰，穆宗生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0054",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+            "start": 51,
+            "end": 57,
+            "surface": "庚辰，穆宗生"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝欽本傳明記事文宗的懿貴人所生穆宗；與嫡母孝貞分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "77l_0hk_eyd": "愛新覺羅載淳（清穆宗）",
+    "8qp_zze_aqa": "葉赫那拉氏（清孝欽顯皇后）",
     "wvc_lvq_zb2": "愛新覺羅奕詝（清文宗）"
   },
   "dates": [],
@@ -260,6 +340,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-tongzhi-mother",
+      "subject_person_id": "77l_0hk_eyd",
+      "object_person_id": "8qp_zze_aqa",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "庚辰，穆宗生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0054",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+            "start": 51,
+            "end": 57,
+            "surface": "庚辰，穆宗生"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "孝欽本傳明記事文宗的懿貴人所生穆宗；與嫡母孝貞分開。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

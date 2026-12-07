@@ -6,6 +6,9 @@
 
 | 人物 ID | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
+| `d0r_r0x_qxb` | 楊文德（楊難當從兄子） | [《南齊書・芮芮虜 河南 氐 羌》][1033] | [JSON](d0r_r0x_qxb.json) |
+| `d0s_8m9_sci` | 太姜 | [《史記・周本紀》][1510] | [JSON](d0s_8m9_sci.json) |
+| `d0z_er0_gco` | 王離 | [《史記・曹相國世家》][1543] | [JSON](d0z_er0_gco.json) |
 | `d10_198_609` | 蒍賈 | [《宋書・王華 王曇首 殷景仁 沈演之》][1895]、[《宋書・王華 王曇首 殷景仁 沈演之》][1896] | [JSON](d10_198_609.json) |
 | `d10_1e6_850` | 北魏世祖太武帝燾 | [《魏書・崔浩》][2008] | [JSON](d10_1e6_850.json) |
 | `d11_4kx_51l` | 謝氏（褚蒜子母） | [《晉書・后妃下》][252] | [JSON](d11_4kx_51l.json) |
@@ -250,7 +253,7 @@
 | `dsl_mbe_xfq` | 刁彝 | [《晉書・劉隗 刁協 戴若思 周顗》][505]、[《晉書・劉隗 刁協 戴若思 周顗》][506] | [JSON](dsl_mbe_xfq.json) |
 | `dsp_hdz_2xc` | 白侯子安 | [《三國志・張顧諸葛步傳》][1411] | [JSON](dsp_hdz_2xc.json) |
 | `dsw_072_bp0` | 趙王未具名 | [《史記・扁鵲倉公列傳》][1594] | [JSON](dsw_072_bp0.json) |
-| `dt6_9zd_xoh` | 朱棣（明成祖） | [《明史・本紀第五 成祖一》][780]、[《明史・本紀第八 仁宗》][781] | [JSON](dt6_9zd_xoh.json) |
+| `dt6_9zd_xoh` | 朱棣（明成祖） | [《明史・本紀第五 成祖一》][780]、[《明史・本紀第八 仁宗》][781]、[《明史・后妃一》][794] | [JSON](dt6_9zd_xoh.json) |
 | `dt6_eci_z9s` | 孫阜〔建平太守、救羅尚〕 | [《晉書・羅憲 滕脩 馬隆 胡奮 陶璜 吾彥 張光 趙誘》][343] | [JSON](dt6_eci_z9s.json) |
 | `dta_guj_r3u` | 王士隆（梁州軍主） | [《南齊書・芮芮虜 河南 氐 羌》][1033] | [JSON](dta_guj_r3u.json) |
 | `dtx_aht_hnz` | 勝（皇太后弟） | [《史記・孝景本紀》][1517] | [JSON](dtx_aht_hnz.json) |
@@ -465,7 +468,7 @@
 | `egy_txn_xs1` | 申 | [《史記・魏世家》][1533] | [JSON](egy_txn_xs1.json) |
 | `egz_t7c_4jf` | 甘般（君奭引述） | [《史記・燕召公世家》][1523] | [JSON](egz_t7c_4jf.json) |
 | `eh3_286_jdo` | 王晙〔滄州景城〕 | [《舊唐書・列傳第四十三: 婁師德 王孝傑 唐休璟 張仁愿 薛訥 王晙》][645] | [JSON](eh3_286_jdo.json) |
-| `eh3_l41_y5p` | 獨孤氏（隋文獻皇后） | [《隋書・后妃》][1976] | [JSON](eh3_l41_y5p.json) |
+| `eh3_l41_y5p` | 獨孤氏（隋文獻皇后） | [《隋書・帝紀第3 煬帝上》][1971]、[《隋書・后妃》][1976] | [JSON](eh3_l41_y5p.json) |
 | `eh7_raa_ap6` | 伯夷 | [《史記・伯夷列傳》][1550] | [JSON](eh7_raa_ap6.json) |
 | `ehc_myv_lo4` | 馬普 | [《三國志・宗室傳》][1400] | [JSON](ehc_myv_lo4.json) |
 | `ehf_uuv_att` | 子西 | [《史記・伍子胥列傳》][1555] | [JSON](ehf_uuv_att.json) |
@@ -478,7 +481,7 @@
 | `eid_mj9_js7` | 沈仲（李安民傳所稱軍主） | [《南齊書・劉懷珍 李安民 王玄載》][857] | [JSON](eid_mj9_js7.json) |
 | `eij_whq_tte` | 孫世山〔石苞奏及的吳人〕 | [《晉書・江統 孫楚》][336] | [JSON](eij_whq_tte.json) |
 | `eim_new_gh3` | 項他 | [《史記・曹相國世家》][1543] | [JSON](eim_new_gh3.json) |
-| `eio_gi0_x0g` | 張氏（明誠孝昭皇后） | [《明史・后妃一》][794] | [JSON](eio_gi0_x0g.json) |
+| `eio_gi0_x0g` | 張氏（明誠孝昭皇后） | [《明史・本紀第九 宣宗》][782]、[《明史・后妃一》][794] | [JSON](eio_gi0_x0g.json) |
 | `eir_atd_v3n` | 中山王熙〔鄴起兵〕 | [《魏書・楊播》][2016] | [JSON](eir_atd_v3n.json) |
 | `eis_6fq_q7u` | 沈容姬 | [《南史・后妃上》][1055]、[《南史・后妃上》][1070]、[《宋書・后妃》][1747] | [JSON](eis_6fq_q7u.json) |
 | `ej1_px0_oja` | 沃甲 | [《史記・殷本紀》][1509] | [JSON](ej1_px0_oja.json) |
@@ -1027,7 +1030,7 @@
 | `gmc_nsr_p62` | 甯惠子（衛臣） | [《史記・衛康叔世家》][1526] | [JSON](gmc_nsr_p62.json) |
 | `gms_99b_hrg` | 邢安泰 | [《南史・謝晦　謝裕　謝方明　謝靈運》][1119]、[《宋書・庾悅 王誕 謝景仁 袁湛 褚叔度》][1876] | [JSON](gms_99b_hrg.json) |
 | `gmx_6ao_hg2` | 榮夫未名 | [《史記・刺客列傳》][1575] | [JSON](gmx_6ao_hg2.json) |
-| `gmx_tgl_tu0` | 朱高熾（明仁宗） | [《明史・本紀第八 仁宗》][781]、[《明史・本紀第九 宣宗》][782] | [JSON](gmx_tgl_tu0.json) |
+| `gmx_tgl_tu0` | 朱高熾（明仁宗） | [《明史・本紀第八 仁宗》][781]、[《明史・本紀第九 宣宗》][782]、[《明史・后妃一》][794] | [JSON](gmx_tgl_tu0.json) |
 | `gmy_6so_66g` | 郁成王 | [《史記・大宛列傳》][1612] | [JSON](gmy_6so_66g.json) |
 | `gn6_ept_2w6` | 張公（陳留高士） | [《晉書・王導》][468] | [JSON](gn6_ept_2w6.json) |
 | `gna_6qs_jtc` | 硃鳳〔晉陵人、華譚所薦〕 | [《晉書・郤詵 阮种 華譚》][302] | [JSON](gna_6qs_jtc.json) |
@@ -1787,7 +1790,7 @@
 | `jlu_k0f_ifn` | 羅洞〔江州別駕〕 | [《晉書・溫嶠 郗鑒》][484] | [JSON](jlu_k0f_ifn.json) |
 | `jlw_330_62b` | 郗隆〔揚州刺史，王邃所殺〕 | [《晉書・溫嶠 郗鑒》][487] | [JSON](jlw_330_62b.json) |
 | `jm9_oxb_y3l` | 宋景公（滅曹記事） | [《三國志・王樓賀韋華傳》][1503]、[《史記・管蔡世家》][1524] | [JSON](jm9_oxb_y3l.json) |
-| `jmd_07p_d0y` | 趙頊（宋神宗） | [《宋史・本紀第十四 神宗一》][1703]、[《宋史・本紀第十七 哲宗一》][1704]、[《宋史・本紀第十九 徽宗一》][1705] | [JSON](jmd_07p_d0y.json) |
+| `jmd_07p_d0y` | 趙頊（宋神宗） | [《宋史・本紀第十四 神宗一》][1703]、[《宋史・本紀第十七 哲宗一》][1704]、[《宋史・本紀第十九 徽宗一》][1705]、[《宋史・后妃上》][1714]、[《宋史・后妃下》][1715] | [JSON](jmd_07p_d0y.json) |
 | `jml_tkf_soc` | 左賢王（圍趙破奴；未名） | [《史記・衛將軍驃騎列傳》][1600] | [JSON](jml_tkf_soc.json) |
 | `jmm_0ez_y53` | 陳筮 | [《史記・韓世家》][1534] | [JSON](jmm_0ez_y53.json) |
 | `jmo_mhy_5mr` | 傅昭 | [《梁書・裴子野 顧協 徐摛 鮑泉》][739]、[《梁書・陸倕 到洽 明山賓 殷鈞 陸襄》][709]、[《南史・王曇首》][1143] | [JSON](jmo_mhy_5mr.json) |
@@ -1870,10 +1873,6 @@
 | `jyn_w3z_sqq` | 桀 | [《史記・龜策列傳》][1617] | [JSON](jyn_w3z_sqq.json) |
 | `jyy_l58_hvg` | 孔樸 | [《晉書・武十三王 元四王 簡文三子》][451] | [JSON](jyy_l58_hvg.json) |
 | `jza_54x_s6k` | 支虎（北魏將） | [《南齊書・魏虜》][1029] | [JSON](jza_54x_s6k.json) |
-| `k00_6q0_ths` | 徙木者 | [《史記・商君列傳》][1557] | [JSON](k00_6q0_ths.json) |
-| `k08_xhu_k3k` | 司馬晏〔晉吳王，陸雲所事〕 | [《晉書・陸機 陸雲》][318] | [JSON](k08_xhu_k3k.json) |
-| `k0h_8u3_zm7` | 介子推母（偕隱者） | [《史記・晉世家》][1528] | [JSON](k0h_8u3_zm7.json) |
-| `k0j_qxh_dti` | 韓姬 | [《史記・韓世家》][1534]、[《史記・六國年表》][2098] | [JSON](k0j_qxh_dti.json) |
 
 [6]: https://raw.githubusercontent.com/kanripo/KR2a0025/1a20a4b4c6ed0200ac8c1638634ec610bdea2eea/KR2a0025_021.txt
 [9]: https://zh.wikisource.org/w/index.php?title=北史/卷044&oldid=2183262
@@ -2420,6 +2419,7 @@
 [1704]: https://zh.wikisource.org/w/index.php?oldid=7908323
 [1705]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_019.txt
 [1713]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_047.txt
+[1714]: https://zh.wikisource.org/w/index.php?oldid=2258685
 [1715]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_243.txt
 [1722]: https://zh.wikisource.org/w/index.php?oldid=2370105
 [1736]: https://zh.wikisource.org/w/index.php?oldid=1748380
@@ -2484,6 +2484,7 @@
 [1958]: https://commons.wikimedia.org/wiki/File:NLC016-HWRB201817006-2849_%E5%AE%8B%E6%9B%B8_%E4%B8%80%E7%99%BE%E5%8D%B7_%E7%AC%AC23%E5%86%8A.pdf
 [1959]: https://zh.wikisource.org/w/index.php?oldid=1962755
 [1965]: https://zh.wikisource.org/w/index.php?title=%E5%AE%8B%E6%9B%B8%2F%E5%8D%B793&oldid=1962755
+[1971]: https://github.com/kanripo/KR2a0023/blob/250b9592f59c5f803e853616630294bd8d4e7b5b/KR2a0023_003.txt
 [1973]: https://github.com/kanripo/KR2a0023/blob/250b9592f59c5f803e853616630294bd8d4e7b5b/KR2a0023_005.txt
 [1976]: https://github.com/kanripo/KR2a0023/blob/250b9592f59c5f803e853616630294bd8d4e7b5b/KR2a0023_036.txt
 [1981]: https://zh.wikisource.org/w/index.php?oldid=2180376

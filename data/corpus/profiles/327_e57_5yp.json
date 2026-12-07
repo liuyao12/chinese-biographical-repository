@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "惇",
-    "光宗第二子"
+    "光宗第二子",
+    "恭王"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         96
       ]
+    },
+    {
+      "number": 243,
+      "category": "",
+      "title": "《宋史》卷243（宗室選段）",
+      "paragraph_id": "c-songshi-243-imperial:l553-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshi-243-imperial:l553-c002"
+      ],
+      "mention_ids": [
+        "c-songshi-243-imperial:l553-c002:m0085"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshi-243-imperial:l553-c002:m0085": "c-songshi-243-imperial:l553-c002"
+      },
+      "mention_id": "c-songshi-243-imperial:l553-c002:m0085",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshi-243-imperial:l553-c002:m0085",
+          "mention_ids": [
+            "c-songshi-243-imperial:l553-c002:m0085"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-243",
+      "chapter_id": "c-songshi-243-imperial",
+      "source_id": "s-songshi-243-imperial-144d5640186b",
+      "work_title": "宋史",
+      "chapter_ref": "data/corpus/songshi/243-imperial.json",
+      "quote_span": [
+        50,
+        120
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-songshi-037",
       "source_id": "s-songshi-037-imperial-144d5640186b",
       "chapter_ref": "data/corpus/songshi/037-imperial.json"
+    },
+    {
+      "chapter_id": "c-songshi-243-imperial",
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-243",
+      "source_id": "s-songshi-243-imperial-144d5640186b",
+      "chapter_ref": "data/corpus/songshi/243-imperial.json"
     }
   ],
   "relations": [
@@ -223,10 +270,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-song-guangzong-li",
+      "subject_person_id": "i4g_s6v_1ns",
+      "object_person_id": "327_e57_5yp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂聘為恭王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-243",
+          "source_id": "s-songshi-243-imperial-144d5640186b",
+          "chapter_id": "c-songshi-243-imperial",
+          "paragraph_id": "c-songshi-243-imperial:l553-c002",
+          "subject_person_mention_id": "c-songshi-243-imperial:l553-c002:m0000",
+          "object_person_mention_id": "c-songshi-243-imperial:l553-c002:m0085",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-243-imperial:l553-c002",
+            "start": 82,
+            "end": 88,
+            "surface": "遂聘為恭王妃"
+          },
+          "quote_passage_ref": "data/corpus/songshi/243-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記李氏聘為光宗恭王之妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "327_e57_5yp": "趙惇（宋光宗）",
+    "i4g_s6v_1ns": "李氏（宋慈懿皇后）",
     "zef_0cw_phg": "趙擴（宋寧宗）",
     "zuk_gqq_7g8": "趙昚（宋孝宗）"
   },
@@ -382,6 +462,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-song-guangzong-li",
+      "subject_person_id": "i4g_s6v_1ns",
+      "object_person_id": "327_e57_5yp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂聘為恭王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-243",
+          "source_id": "s-songshi-243-imperial-144d5640186b",
+          "chapter_id": "c-songshi-243-imperial",
+          "paragraph_id": "c-songshi-243-imperial:l553-c002",
+          "subject_person_mention_id": "c-songshi-243-imperial:l553-c002:m0000",
+          "object_person_mention_id": "c-songshi-243-imperial:l553-c002:m0085",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-243-imperial:l553-c002",
+            "start": 82,
+            "end": 88,
+            "surface": "遂聘為恭王妃"
+          },
+          "quote_passage_ref": "data/corpus/songshi/243-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記李氏聘為光宗恭王之妃。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

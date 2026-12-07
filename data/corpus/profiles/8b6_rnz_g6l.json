@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "常洛",
-    "光宗長子"
+    "光宗長子",
+    "光宗"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         128
       ]
+    },
+    {
+      "number": 23,
+      "category": "",
+      "title": "《明史》卷23（宗室選段）",
+      "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-023-imperial:l011-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-023-imperial:l011-c002:m0034"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-023-imperial:l011-c002:m0034": "c-mingshi-023-imperial:l011-c002"
+      },
+      "mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+          "mention_ids": [
+            "c-mingshi-023-imperial:l011-c002:m0034"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-023",
+      "chapter_id": "c-mingshi-023-imperial",
+      "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/023-imperial.json",
+      "quote_span": [
+        0,
+        108
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-mingshi-022",
       "source_id": "s-mingshi-022-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/022-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-023-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-023",
+      "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/023-imperial.json"
     }
   ],
   "relations": [
@@ -223,11 +270,45 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-ming-sizong-father",
+      "subject_person_id": "nvj_53i_zsh",
+      "object_person_id": "8b6_rnz_g6l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光宗第五子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-023",
+          "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-023-imperial",
+          "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+          "subject_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0032",
+          "object_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+            "start": 34,
+            "end": 39,
+            "surface": "光宗第五子"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "莊烈帝本紀明稱由檢為光宗第五子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "8b6_rnz_g6l": "朱常洛（明光宗）",
     "hov_7kk_ehj": "朱翊鈞（明神宗）",
+    "nvj_53i_zsh": "朱由檢（明思宗）",
     "pbx_vy0_7ty": "朱由校（明熹宗）"
   },
   "dates": [],
@@ -327,6 +408,39 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-sizong-father",
+      "subject_person_id": "nvj_53i_zsh",
+      "object_person_id": "8b6_rnz_g6l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光宗第五子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-023",
+          "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-023-imperial",
+          "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+          "subject_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0032",
+          "object_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+            "start": 34,
+            "end": 39,
+            "surface": "光宗第五子"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "莊烈帝本紀明稱由檢為光宗第五子。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

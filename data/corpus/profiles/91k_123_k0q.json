@@ -11,7 +11,8 @@
     "太宗第一子",
     "太宗第五子",
     "上",
-    "宽温仁圣皇帝"
+    "宽温仁圣皇帝",
+    "太宗"
   ],
   "titles": [
     {
@@ -302,6 +303,45 @@
       ]
     },
     {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l032-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l032-c002"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l032-c002:m0035"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l032-c002:m0035": "c-qingshigao-214-qx-imperial:l032-c002"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0035",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0035",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l032-c002:m0035"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        0,
+        127
+      ]
+    },
+    {
       "number": 219,
       "category": "",
       "title": "《清史稿》卷219（宗室選段）",
@@ -373,6 +413,13 @@
       "book_id": "b-qingshigao-004",
       "source_id": "s-qingshigao-004-imperial-e340cc43b049",
       "chapter_ref": "data/corpus/qingshigao/004-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
     },
     {
       "chapter_id": "c-qingshigao-219-qx-imperial",
@@ -450,6 +497,38 @@
       "model": null
     },
     {
+      "id": "a-jiapu-qing-huangtaiji-zhezhe",
+      "subject_person_id": "d97_u0i_jtt",
+      "object_person_id": "91k_123_k0q",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太宗亲迎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l032-c002",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l032-c002",
+            "start": 35,
+            "end": 39,
+            "surface": "太宗亲迎"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記太宗親迎、大宴成禮。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-pkg-12n-57d-father",
       "subject_person_id": "pkg_12n_57d",
       "object_person_id": "91k_123_k0q",
@@ -520,6 +599,7 @@
     "4yy_hhc_6f0": "愛新覺羅努爾哈齊（清太祖）",
     "6cv_920_p12": "愛新覺羅碩塞（清承澤裕親王）",
     "91k_123_k0q": "愛新覺羅皇太極（清太宗）",
+    "d97_u0i_jtt": "博爾濟吉特氏（清孝端文皇后）",
     "pkg_12n_57d": "愛新覺羅豪格（清肅武親王）",
     "v2m_cj6_yim": "愛新覺羅福臨（清世祖）"
   },
@@ -675,6 +755,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-huangtaiji-zhezhe",
+      "subject_person_id": "d97_u0i_jtt",
+      "object_person_id": "91k_123_k0q",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "太宗亲迎"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l032-c002",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l032-c002:m0035",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l032-c002",
+            "start": 35,
+            "end": 39,
+            "surface": "太宗亲迎"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記太宗親迎、大宴成禮。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

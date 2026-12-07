@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "曙",
-    "英宗長子"
+    "英宗長子",
+    "英宗"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         40
       ]
+    },
+    {
+      "number": 242,
+      "category": "",
+      "title": "《宋史》卷242（宗室選段）",
+      "paragraph_id": "c-songshi-242-imperial:l192-c004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshi-242-imperial:l192-c004"
+      ],
+      "mention_ids": [
+        "c-songshi-242-imperial:l192-c004:m0053"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshi-242-imperial:l192-c004:m0053": "c-songshi-242-imperial:l192-c004"
+      },
+      "mention_id": "c-songshi-242-imperial:l192-c004:m0053",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshi-242-imperial:l192-c004:m0053",
+          "mention_ids": [
+            "c-songshi-242-imperial:l192-c004:m0053"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-242",
+      "chapter_id": "c-songshi-242-imperial",
+      "source_id": "s-songshi-242-imperial-2258685",
+      "work_title": "宋史",
+      "chapter_ref": "data/corpus/songshi/242-imperial.json",
+      "quote_span": [
+        18,
+        115
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-songshi-014",
       "source_id": "s-songshi-014-imperial-2325088",
       "chapter_ref": "data/corpus/songshi/014-imperial.json"
+    },
+    {
+      "chapter_id": "c-songshi-242-imperial",
+      "work_id": "w-songshi",
+      "book_id": "b-songshi-242",
+      "source_id": "s-songshi-242-imperial-2258685",
+      "chapter_ref": "data/corpus/songshi/242-imperial.json"
     }
   ],
   "relations": [
@@ -223,12 +270,45 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-song-yingzong-gao",
+      "subject_person_id": "wjg_wke_d65",
+      "object_person_id": "o9q_h3r_y75",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "與后年同，仁宗謂慈聖，異日必以為配。既長，遂成昏濮邸"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-242",
+          "source_id": "s-songshi-242-imperial-2258685",
+          "chapter_id": "c-songshi-242-imperial",
+          "paragraph_id": "c-songshi-242-imperial:l192-c004",
+          "subject_person_mention_id": "c-songshi-242-imperial:l192-c004:m0000",
+          "object_person_mention_id": "c-songshi-242-imperial:l192-c004:m0053",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-242-imperial:l192-c004",
+            "start": 60,
+            "end": 86,
+            "surface": "與后年同，仁宗謂慈聖，異日必以為配。既長，遂成昏濮邸"
+          },
+          "quote_passage_ref": "data/corpus/songshi/242-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記高氏與英宗成昏濮邸。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "jmd_07p_d0y": "趙頊（宋神宗）",
     "o9q_h3r_y75": "趙曙（宋英宗）",
-    "w44_xqc_lhx": "趙允讓（宋濮安懿王）"
+    "w44_xqc_lhx": "趙允讓（宋濮安懿王）",
+    "wjg_wke_d65": "高氏（宋宣仁皇后）"
   },
   "dates": [],
   "name_components": [
@@ -327,6 +407,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-song-yingzong-gao",
+      "subject_person_id": "wjg_wke_d65",
+      "object_person_id": "o9q_h3r_y75",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "與后年同，仁宗謂慈聖，異日必以為配。既長，遂成昏濮邸"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshi",
+          "book_id": "b-songshi-242",
+          "source_id": "s-songshi-242-imperial-2258685",
+          "chapter_id": "c-songshi-242-imperial",
+          "paragraph_id": "c-songshi-242-imperial:l192-c004",
+          "subject_person_mention_id": "c-songshi-242-imperial:l192-c004:m0000",
+          "object_person_mention_id": "c-songshi-242-imperial:l192-c004:m0053",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshi-242-imperial:l192-c004",
+            "start": 60,
+            "end": 86,
+            "surface": "與后年同，仁宗謂慈聖，異日必以為配。既長，遂成昏濮邸"
+          },
+          "quote_passage_ref": "data/corpus/songshi/242-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記高氏與英宗成昏濮邸。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

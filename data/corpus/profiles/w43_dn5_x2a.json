@@ -61,8 +61,42 @@
       "chapter_ref": "data/corpus/mingshi/113-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-ming-jingtai-wang",
+      "subject_person_id": "w43_dn5_x2a",
+      "object_person_id": "nkv_fg4_zwp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+            "start": 13,
+            "end": 31,
+            "surface": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汪氏為郕王妃，景帝即位時立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
+    "nkv_fg4_zwp": "朱祁鈺（明景帝）",
     "w43_dn5_x2a": "汪氏（明貞惠安和景皇后）"
   },
   "dates": [],
@@ -90,7 +124,40 @@
   "person_ids": [
     "w43_dn5_x2a"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-ming-jingtai-wang",
+      "subject_person_id": "w43_dn5_x2a",
+      "object_person_id": "nkv_fg4_zwp",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-113",
+          "source_id": "s-mingshi-113-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-113-imperial",
+          "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+          "subject_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0000",
+          "object_person_mention_id": "c-mingshi-113-imperial:l395-c000:m0074",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-113-imperial:l395-c000",
+            "start": 13,
+            "end": 31,
+            "surface": "冊為郕王妃十四年冬王即皇帝位冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/113-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "汪氏為郕王妃，景帝即位時立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

@@ -6,7 +6,8 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "由校"
+    "由校",
+    "帝"
   ],
   "titles": [
     {
@@ -98,6 +99,45 @@
         0,
         124
       ]
+    },
+    {
+      "number": 114,
+      "category": "",
+      "title": "《明史》卷114（宗室選段）",
+      "paragraph_id": "c-mingshi-114-imperial:l396-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-114-imperial:l396-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-114-imperial:l396-c002:m0036"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-114-imperial:l396-c002:m0036": "c-mingshi-114-imperial:l396-c002"
+      },
+      "mention_id": "c-mingshi-114-imperial:l396-c002:m0036",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-114-imperial:l396-c002:m0036",
+          "mention_ids": [
+            "c-mingshi-114-imperial:l396-c002:m0036"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-114",
+      "chapter_id": "c-mingshi-114-imperial",
+      "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/114-imperial.json",
+      "quote_span": [
+        1,
+        123
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,6 +148,13 @@
       "book_id": "b-mingshi-022",
       "source_id": "s-mingshi-022-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/022-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-114-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-114",
+      "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/114-imperial.json"
     }
   ],
   "relations": [
@@ -143,11 +190,44 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-ming-tianqi-zhang",
+      "subject_person_id": "ycy_la9_84y",
+      "object_person_id": "pbx_vy0_7ty",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "天啟元年四月冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-114",
+          "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-114-imperial",
+          "paragraph_id": "c-mingshi-114-imperial:l396-c002",
+          "subject_person_mention_id": "c-mingshi-114-imperial:l396-c002:m0000",
+          "object_person_mention_id": "c-mingshi-114-imperial:l396-c002:m0036",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-114-imperial:l396-c002",
+            "start": 21,
+            "end": 31,
+            "surface": "天啟元年四月冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/114-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "熹宗懿安皇后傳在天啟元年記冊立。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "8b6_rnz_g6l": "朱常洛（明光宗）",
-    "pbx_vy0_7ty": "朱由校（明熹宗）"
+    "pbx_vy0_7ty": "朱由校（明熹宗）",
+    "ycy_la9_84y": "張氏（明懿安皇后）"
   },
   "dates": [],
   "name_components": [
@@ -213,6 +293,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-tianqi-zhang",
+      "subject_person_id": "ycy_la9_84y",
+      "object_person_id": "pbx_vy0_7ty",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "天啟元年四月冊為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-114",
+          "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-114-imperial",
+          "paragraph_id": "c-mingshi-114-imperial:l396-c002",
+          "subject_person_mention_id": "c-mingshi-114-imperial:l396-c002:m0000",
+          "object_person_mention_id": "c-mingshi-114-imperial:l396-c002:m0036",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-114-imperial:l396-c002",
+            "start": 21,
+            "end": 31,
+            "surface": "天啟元年四月冊為皇后"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/114-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "熹宗懿安皇后傳在天啟元年記冊立。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

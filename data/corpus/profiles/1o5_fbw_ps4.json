@@ -8,7 +8,8 @@
   "names": [
     "治",
     "髙宗第七子",
-    "髙宗第八子"
+    "髙宗第八子",
+    "高宗"
   ],
   "titles": [
     {
@@ -149,6 +150,45 @@
         0,
         89
       ]
+    },
+    {
+      "number": 51,
+      "category": "",
+      "title": "《舊唐書》卷51（宗室選段）",
+      "paragraph_id": "c-jiutangshu-051-imperial:l220-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-051-imperial:l220-c000"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-051-imperial:l220-c000:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-051-imperial:l220-c000:m0049": "c-jiutangshu-051-imperial:l220-c000"
+      },
+      "mention_id": "c-jiutangshu-051-imperial:l220-c000:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-051-imperial:l220-c000:m0049",
+          "mention_ids": [
+            "c-jiutangshu-051-imperial:l220-c000:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json",
+      "quote_span": [
+        14,
+        123
+      ]
     }
   ],
   "table_occurrences": [],
@@ -166,6 +206,13 @@
       "book_id": "b-jiutangshu-007",
       "source_id": "s-jiutangshu-007-imperial-d9dad87d92de",
       "chapter_ref": "data/corpus/jiutangshu/007-imperial.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-051-imperial",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+      "chapter_ref": "data/corpus/jiutangshu/051-imperial.json"
     }
   ],
   "relations": [
@@ -267,13 +314,46 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-tang-gaozong-wang",
+      "subject_person_id": "v9e_l6f_gcu",
+      "object_person_id": "1o5_fbw_ps4",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂納為晉王妃高宗登儲册為皇太子妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l220-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l220-c000:m0000",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l220-c000:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l220-c000",
+            "start": 43,
+            "end": 59,
+            "surface": "遂納為晉王妃高宗登儲册為皇太子妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記王氏為高宗晉王妃及皇太子妃。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "1o5_fbw_ps4": "李治（唐高宗）",
     "6qq_rkp_x1d": "李世民（唐太宗）",
     "pv8_wb5_myb": "李旦（唐睿宗）",
-    "qly_kw1_q5q": "李顯（唐中宗）"
+    "qly_kw1_q5q": "李顯（唐中宗）",
+    "v9e_l6f_gcu": "王氏（唐皇后）"
   },
   "dates": [
     {
@@ -460,6 +540,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-tang-gaozong-wang",
+      "subject_person_id": "v9e_l6f_gcu",
+      "object_person_id": "1o5_fbw_ps4",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "遂納為晉王妃高宗登儲册為皇太子妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-imperial-d9dad87d92de",
+          "chapter_id": "c-jiutangshu-051-imperial",
+          "paragraph_id": "c-jiutangshu-051-imperial:l220-c000",
+          "subject_person_mention_id": "c-jiutangshu-051-imperial:l220-c000:m0000",
+          "object_person_mention_id": "c-jiutangshu-051-imperial:l220-c000:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-imperial:l220-c000",
+            "start": 43,
+            "end": 59,
+            "surface": "遂納為晉王妃高宗登儲册為皇太子妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記王氏為高宗晉王妃及皇太子妃。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

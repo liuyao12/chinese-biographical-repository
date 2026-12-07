@@ -6,7 +6,8 @@
   "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。",
   "review": "ai_provisional",
   "names": [
-    "由檢"
+    "由檢",
+    "帝"
   ],
   "titles": [],
   "addresses": [],
@@ -49,6 +50,45 @@
         0,
         108
       ]
+    },
+    {
+      "number": 114,
+      "category": "",
+      "title": "《明史》卷114（宗室選段）",
+      "paragraph_id": "c-mingshi-114-imperial:l420-c002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-mingshi-114-imperial:l420-c002"
+      ],
+      "mention_ids": [
+        "c-mingshi-114-imperial:l420-c002:m0119"
+      ],
+      "mention_paragraph_ids": {
+        "c-mingshi-114-imperial:l420-c002:m0119": "c-mingshi-114-imperial:l420-c002"
+      },
+      "mention_id": "c-mingshi-114-imperial:l420-c002:m0119",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-mingshi-114-imperial:l420-c002:m0119",
+          "mention_ids": [
+            "c-mingshi-114-imperial:l420-c002:m0119"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-114",
+      "chapter_id": "c-mingshi-114-imperial",
+      "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+      "work_title": "明史",
+      "chapter_ref": "data/corpus/mingshi/114-imperial.json",
+      "quote_span": [
+        84,
+        123
+      ]
     }
   ],
   "table_occurrences": [],
@@ -59,10 +99,85 @@
       "book_id": "b-mingshi-023",
       "source_id": "s-mingshi-023-imperial-eccd6fe93126",
       "chapter_ref": "data/corpus/mingshi/023-imperial.json"
+    },
+    {
+      "chapter_id": "c-mingshi-114-imperial",
+      "work_id": "w-mingshi",
+      "book_id": "b-mingshi-114",
+      "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+      "chapter_ref": "data/corpus/mingshi/114-imperial.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jiapu-ming-sizong-father",
+      "subject_person_id": "nvj_53i_zsh",
+      "object_person_id": "8b6_rnz_g6l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光宗第五子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-023",
+          "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-023-imperial",
+          "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+          "subject_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0032",
+          "object_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+            "start": 34,
+            "end": 39,
+            "surface": "光宗第五子"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "莊烈帝本紀明稱由檢為光宗第五子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-chongzhen-zhou",
+      "subject_person_id": "ln0_36u_h4e",
+      "object_person_id": "nvj_53i_zsh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為信王妃帝即位立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-114",
+          "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-114-imperial",
+          "paragraph_id": "c-mingshi-114-imperial:l420-c002",
+          "subject_person_mention_id": "c-mingshi-114-imperial:l420-c002:m0000",
+          "object_person_mention_id": "c-mingshi-114-imperial:l420-c002:m0119",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-114-imperial:l420-c002",
+            "start": 114,
+            "end": 123,
+            "surface": "冊為信王妃帝即位立"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/114-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳記周氏為信王妃及帝即位立后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
+    "8b6_rnz_g6l": "朱常洛（明光宗）",
+    "ln0_36u_h4e": "周氏（明孝節烈皇后）",
     "nvj_53i_zsh": "朱由檢（明思宗）"
   },
   "dates": [],
@@ -99,7 +214,73 @@
   "person_ids": [
     "nvj_53i_zsh"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-ming-sizong-father",
+      "subject_person_id": "nvj_53i_zsh",
+      "object_person_id": "8b6_rnz_g6l",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "光宗第五子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-023",
+          "source_id": "s-mingshi-023-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-023-imperial",
+          "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+          "subject_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0032",
+          "object_person_mention_id": "c-mingshi-023-imperial:l011-c002:m0034",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-023-imperial:l011-c002",
+            "start": 34,
+            "end": 39,
+            "surface": "光宗第五子"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/023-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "莊烈帝本紀明稱由檢為光宗第五子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-ming-chongzhen-zhou",
+      "subject_person_id": "ln0_36u_h4e",
+      "object_person_id": "nvj_53i_zsh",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "冊為信王妃帝即位立"
+      },
+      "evidence": [
+        {
+          "work_id": "w-mingshi",
+          "book_id": "b-mingshi-114",
+          "source_id": "s-mingshi-114-imperial-eccd6fe93126",
+          "chapter_id": "c-mingshi-114-imperial",
+          "paragraph_id": "c-mingshi-114-imperial:l420-c002",
+          "subject_person_mention_id": "c-mingshi-114-imperial:l420-c002:m0000",
+          "object_person_mention_id": "c-mingshi-114-imperial:l420-c002:m0119",
+          "relationship_anchor": {
+            "paragraph_id": "c-mingshi-114-imperial:l420-c002",
+            "start": 114,
+            "end": 123,
+            "surface": "冊為信王妃帝即位立"
+          },
+          "quote_passage_ref": "data/corpus/mingshi/114-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳記周氏為信王妃及帝即位立后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

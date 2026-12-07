@@ -703,7 +703,7 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 朱元璋（明太祖） | [《明史・本紀第一 太祖一》][778]、[《明史・本紀第五 成祖一》][780]、[《明史・列傳第三 興宗孝康皇帝 睿宗興獻皇帝》][796]、[《明史・諸王一》][797]、[《明史・諸王三》][798] | [JSON](i57_eql_nh7.json) |
+| `根` | 朱元璋（明太祖） | [《明史・本紀第一 太祖一》][778]、[《明史・本紀第五 成祖一》][780]、[《明史・后妃一》][794]、[《明史・列傳第三 興宗孝康皇帝 睿宗興獻皇帝》][796]、[《明史・諸王一》][797]、[《明史・諸王三》][798] | [JSON](i57_eql_nh7.json) |
 | `A` | 朱桱（唐定王） | [《明史・諸王三》][798]、[《明史》卷102（宗支表格選錄）][2109] | [JSON](i57_eql_nh7_A.json) |
 | `AA` | 朱瓊烴（唐靖王） | [《明史・諸王三》][798] | [JSON](i57_eql_nh7_AA.json) |
 | `B` | 朱檀（魯荒王） | [《明史・諸王一》][797] | [JSON](i57_eql_nh7_B.json) |
@@ -4072,6 +4072,7 @@
 [776]: https://zh.wikisource.org/w/index.php?oldid=1530936
 [778]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_001.txt
 [780]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_005.txt
+[794]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_113.txt
 [796]: https://github.com/kanripo/KR2a0038/blob/eccd6fe93126bde61b837240e6142e1343c22639/KR2a0038_115.txt
 [797]: https://zh.wikisource.org/w/index.php?oldid=2594733
 [798]: https://zh.wikisource.org/w/index.php?oldid=2625890

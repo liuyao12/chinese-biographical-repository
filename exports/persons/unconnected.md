@@ -804,7 +804,7 @@
 | `2lr_p1t_rkm` | 陸耽 | [《晉書・陸機 陸雲》][315]、[《三國志・宗室傳》][1391]、[《三國志・陸遜傳》][1464] | [JSON](2lr_p1t_rkm.json) |
 | `2lu_xqb_9gv` | 范皋繹 | [《史記・趙世家》][1532] | [JSON](2lu_xqb_9gv.json) |
 | `2lw_0ht_eid` | 伊尹 | [《史記・游俠列傳》][1613] | [JSON](2lw_0ht_eid.json) |
-| `2lx_oio_xdu` | 趙匡胤（宋太祖） | [《宋史・本紀第一 太祖一》][1697]、[《宋史・本紀第三 太祖三》][1698] | [JSON](2lx_oio_xdu.json) |
+| `2lx_oio_xdu` | 趙匡胤（宋太祖） | [《宋史・本紀第一 太祖一》][1697]、[《宋史・本紀第三 太祖三》][1698]、[《宋史・后妃上》][1714] | [JSON](2lx_oio_xdu.json) |
 | `2m6_2n1_s07` | 湯引古 | [《史記・孟子荀卿列傳》][1563] | [JSON](2m6_2n1_s07.json) |
 | `2ma_wzz_53b` | 高帝詢曲逆戶口之未名御史 | [《史記・陳丞相世家》][1545] | [JSON](2ma_wzz_53b.json) |
 | `2mh_c4c_1fs` | 裴長穆（南齊中書舍人） | [《南齊書・裴叔業 崔慧景 張欣泰》][1005] | [JSON](2mh_c4c_1fs.json) |
@@ -905,7 +905,7 @@
 | `31y_gr6_mkf` | 薛公（楚將） | [《史記・項羽本紀》][1513]、[《史記・高祖本紀》][1514] | [JSON](31y_gr6_mkf.json) |
 | `322_395_bbe` | 李業 | [《南史・謝晦　謝裕　謝方明　謝靈運》][1109]、[《宋書・謝靈運》][1903] | [JSON](322_395_bbe.json) |
 | `325_xsc_kdn` | 予（夏王） | [《史記・夏本紀》][1508] | [JSON](325_xsc_kdn.json) |
-| `327_e57_5yp` | 趙惇（宋光宗） | [《宋史・本紀第三十六 光宗》][1709]、[《宋史・本紀第三十七 寧宗一》][1710] | [JSON](327_e57_5yp.json) |
+| `327_e57_5yp` | 趙惇（宋光宗） | [《宋史・本紀第三十六 光宗》][1709]、[《宋史・本紀第三十七 寧宗一》][1710]、[《宋史・后妃下》][1715] | [JSON](327_e57_5yp.json) |
 | `32e_gpp_bbs` | 傅常 | [《三國志・陸遜傳》][1465] | [JSON](32e_gpp_bbs.json) |
 | `32k_yr7_5kv` | 閼氏（白登解圍記載，未名） | [《史記・匈奴列傳》][1599] | [JSON](32k_yr7_5kv.json) |
 | `32l_gy6_4fi` | 趙奢 | [《史記・秦始皇本紀》][1512]、[《史記・六國年表》][2098] | [JSON](32l_gy6_4fi.json) |
@@ -1859,7 +1859,6 @@
 | `6c9_c43_555_A` | 劉荊（廣陵思王） | [《後漢書・光武十王列傳》][152] | [JSON](6c9_c43_555_A.json) |
 | `6cc_9bb_0ae` | 王緝〔慧龍自述父〕 | [《魏書・刁雍 王慧龍 韓延之 袁式》][2010] | [JSON](6cc_9bb_0ae.json) |
 | `6cd_4a6_a01` | 搏（北海太守，從子所屬未定） | [《晉書・王沈 荀顗 荀勖 馮紞》][266] | [JSON](6cd_4a6_a01.json) |
-| `6cd_nzk_dws` | 王通〔太中大夫〕 | [《魏書・楊播》][2016] | [JSON](6cd_nzk_dws.json) |
 
 [1]: https://zh.wikisource.org/w/index.php?oldid=2432497
 [6]: https://raw.githubusercontent.com/kanripo/KR2a0025/1a20a4b4c6ed0200ac8c1638634ec610bdea2eea/KR2a0025_021.txt
@@ -2412,6 +2411,8 @@
 [1710]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_037.txt
 [1712]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_046.txt
 [1713]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_047.txt
+[1714]: https://zh.wikisource.org/w/index.php?oldid=2258685
+[1715]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_243.txt
 [1738]: https://zh.wikisource.org/w/index.php?oldid=2634831
 [1740]: https://zh.wikisource.org/w/index.php?oldid=2634831
 [1741]: https://raw.githubusercontent.com/kanripo/KR2a0016/e80c057667e3c8684f11d5088251e10244d5a264/KR2a0016_041.txt

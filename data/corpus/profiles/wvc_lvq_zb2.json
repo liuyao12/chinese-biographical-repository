@@ -8,7 +8,8 @@
   "names": [
     "奕蟭",
     "文宗长子",
-    "上"
+    "上",
+    "文宗"
   ],
   "titles": [
     {
@@ -149,6 +150,55 @@
         0,
         62
       ]
+    },
+    {
+      "number": 214,
+      "category": "",
+      "title": "《清史稿》卷214（宗室選段）",
+      "paragraph_id": "c-qingshigao-214-qx-imperial:l101-c000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-214-qx-imperial:l101-c000",
+        "c-qingshigao-214-qx-imperial:l102-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-214-qx-imperial:l101-c000:m0022",
+        "c-qingshigao-214-qx-imperial:l102-c000:m0084"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-214-qx-imperial:l101-c000:m0022": "c-qingshigao-214-qx-imperial:l101-c000",
+        "c-qingshigao-214-qx-imperial:l102-c000:m0084": "c-qingshigao-214-qx-imperial:l102-c000"
+      },
+      "mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0022",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l101-c000:m0022"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0084",
+          "mention_ids": [
+            "c-qingshigao-214-qx-imperial:l102-c000:m0084"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json",
+      "quote_span": [
+        0,
+        124
+      ]
     }
   ],
   "table_occurrences": [],
@@ -166,6 +216,13 @@
       "book_id": "b-qingshigao-021",
       "source_id": "s-qingshigao-021-qx-imperial-22b6f64911c5",
       "chapter_ref": "data/corpus/qingshigao/021-qx-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-214-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-214",
+      "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+      "chapter_ref": "data/corpus/qingshigao/214-qx-imperial.json"
     }
   ],
   "relations": [
@@ -234,10 +291,76 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-qing-xianfeng-cian",
+      "subject_person_id": "l7q_f89_zu3",
+      "object_person_id": "wvc_lvq_zb2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "事文宗潜邸"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l101-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l101-c000",
+            "start": 21,
+            "end": 26,
+            "surface": "事文宗潜邸"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記事文宗於潛邸，後立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-xianfeng-cixi",
+      "subject_person_id": "8qp_zze_aqa",
+      "object_person_id": "wvc_lvq_zb2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "咸丰元年，后被选入宫，号懿贵人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0084",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+            "start": 24,
+            "end": 39,
+            "surface": "咸丰元年，后被选入宫，号懿贵人"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳在文宗朝記葉赫那拉氏入宮為懿貴人；與下一即位之穆宗分開。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "77l_0hk_eyd": "愛新覺羅載淳（清穆宗）",
+    "8qp_zze_aqa": "葉赫那拉氏（清孝欽顯皇后）",
+    "l7q_f89_zu3": "鈕祜祿氏（清孝貞顯皇后）",
     "pf4_58u_hl9": "愛新覺羅旻寧（清宣宗）",
     "wvc_lvq_zb2": "愛新覺羅奕詝（清文宗）"
   },
@@ -400,6 +523,70 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-xianfeng-cian",
+      "subject_person_id": "l7q_f89_zu3",
+      "object_person_id": "wvc_lvq_zb2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "事文宗潜邸"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l101-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l101-c000:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l101-c000",
+            "start": 21,
+            "end": 26,
+            "surface": "事文宗潜邸"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "后傳明記事文宗於潛邸，後立為皇后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-xianfeng-cixi",
+      "subject_person_id": "8qp_zze_aqa",
+      "object_person_id": "wvc_lvq_zb2",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "咸丰元年，后被选入宫，号懿贵人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-214",
+          "source_id": "s-qingshigao-214-qx-imperial-46e2bc4b4288",
+          "chapter_id": "c-qingshigao-214-qx-imperial",
+          "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+          "subject_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0000",
+          "object_person_mention_id": "c-qingshigao-214-qx-imperial:l102-c000:m0084",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-214-qx-imperial:l102-c000",
+            "start": 24,
+            "end": 39,
+            "surface": "咸丰元年，后被选入宫，号懿贵人"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/214-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳在文宗朝記葉赫那拉氏入宮為懿貴人；與下一即位之穆宗分開。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

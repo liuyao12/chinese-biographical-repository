@@ -9,7 +9,8 @@
     "旻宁",
     "宣宗第四子",
     "宣宗第六子",
-    "上"
+    "上",
+    "宣宗"
   ],
   "titles": [
     {
@@ -181,6 +182,45 @@
       ]
     },
     {
+      "number": 23,
+      "category": "",
+      "title": "《清史稿》卷23（宗室選段）",
+      "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-qingshigao-023-qx-imperial:l001-c000"
+      ],
+      "mention_ids": [
+        "c-qingshigao-023-qx-imperial:l001-c000:m0051"
+      ],
+      "mention_paragraph_ids": {
+        "c-qingshigao-023-qx-imperial:l001-c000:m0051": "c-qingshigao-023-qx-imperial:l001-c000"
+      },
+      "mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0051",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0051",
+          "mention_ids": [
+            "c-qingshigao-023-qx-imperial:l001-c000:m0051"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-023",
+      "chapter_id": "c-qingshigao-023-qx-imperial",
+      "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+      "work_title": "清史稿",
+      "chapter_ref": "data/corpus/qingshigao/023-qx-imperial.json",
+      "quote_span": [
+        16,
+        107
+      ]
+    },
+    {
       "number": 221,
       "category": "",
       "title": "《清史稿》卷221（宗室選段）",
@@ -242,6 +282,13 @@
       "book_id": "b-qingshigao-020",
       "source_id": "s-qingshigao-020-qx-imperial-429b0f576c07",
       "chapter_ref": "data/corpus/qingshigao/020-qx-imperial.json"
+    },
+    {
+      "chapter_id": "c-qingshigao-023-qx-imperial",
+      "work_id": "w-qingshigao",
+      "book_id": "b-qingshigao-023",
+      "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+      "chapter_ref": "data/corpus/qingshigao/023-qx-imperial.json"
     },
     {
       "chapter_id": "c-qingshigao-221-qx-imperial",
@@ -319,6 +366,39 @@
       "model": null
     },
     {
+      "id": "a-jiapu-qing-yixuan-father",
+      "subject_person_id": "zor_jlk_sa7",
+      "object_person_id": "pf4_58u_hl9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣宗第七子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-023",
+          "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+          "chapter_id": "c-qingshigao-023-qx-imperial",
+          "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+          "subject_person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0048",
+          "object_person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0051",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+            "start": 51,
+            "end": 56,
+            "surface": "宣宗第七子"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/023-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "德宗本紀明稱本生父醇賢親王奕譞為宣宗第七子；此線屬奕譞。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-rs4-rpb-y0c-father",
       "subject_person_id": "rs4_rpb_y0c",
       "object_person_id": "pf4_58u_hl9",
@@ -356,7 +436,8 @@
     "206_wg1_q72": "愛新覺羅顒琰（清仁宗）",
     "pf4_58u_hl9": "愛新覺羅旻寧（清宣宗）",
     "rs4_rpb_y0c": "愛新覺羅奕訢（清恭忠親王）",
-    "wvc_lvq_zb2": "愛新覺羅奕詝（清文宗）"
+    "wvc_lvq_zb2": "愛新覺羅奕詝（清文宗）",
+    "zor_jlk_sa7": "愛新覺羅奕譞（清醇賢親王）"
   },
   "dates": [
     {
@@ -510,6 +591,39 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-qing-yixuan-father",
+      "subject_person_id": "zor_jlk_sa7",
+      "object_person_id": "pf4_58u_hl9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宣宗第七子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-qingshigao",
+          "book_id": "b-qingshigao-023",
+          "source_id": "s-qingshigao-023-qx-imperial-73337d8051ab",
+          "chapter_id": "c-qingshigao-023-qx-imperial",
+          "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+          "subject_person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0048",
+          "object_person_mention_id": "c-qingshigao-023-qx-imperial:l001-c000:m0051",
+          "relationship_anchor": {
+            "paragraph_id": "c-qingshigao-023-qx-imperial:l001-c000",
+            "start": 51,
+            "end": 56,
+            "surface": "宣宗第七子"
+          },
+          "quote_passage_ref": "data/corpus/qingshigao/023-qx-imperial.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "德宗本紀明稱本生父醇賢親王奕譞為宣宗第七子；此線屬奕譞。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
