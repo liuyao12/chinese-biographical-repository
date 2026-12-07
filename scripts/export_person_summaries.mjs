@@ -48,6 +48,35 @@ async function loadTitleDynasties(root) {
   return map;
 }
 
+function titleYear(bound) {
+  const date = bound?.normalized_date;
+  if (bound?.status !== 'source_event' || bound.normalized_date_range
+      || !Array.isArray(bound.evidence) || !bound.evidence.length
+      || !Number.isInteger(date?.era_year) || date.era_year < 1 || date.era_year > 9999
+      || !['BCE', 'CE'].includes(date.era)) return null;
+  return date.era === 'BCE' ? -date.era_year : date.era_year;
+}
+
+function boundedTitleHoldings(profile, own, titleDynasties) {
+  const rows = [];
+  for (const holding of profile.titles || []) {
+    if (!own.has(holding.person_id) || holding.status !== 'source_attested'
+        || !['imperial_rank','royal_rank','noble_rank'].includes(holding.kind)
+        || ['attestation','posthumous_grant'].includes(holding.mode)
+        || !holding.id || !holding.title || !holding.evidence?.length) continue;
+    const start = titleYear(holding.effective_period?.start);
+    const end = titleYear(holding.effective_period?.end);
+    if (start === null || end === null || end < start) continue;
+    const dynasty = titleDynasties.get(titleClaimKey('holding', holding));
+    rows.push({
+      id: holding.id, title: holding.title, kind: holding.kind, start_year: start, end_year: end,
+      ...(dynasty ? {dynasty} : {})
+    });
+  }
+  return rows.sort((a, b) => a.start_year - b.start_year || a.end_year - b.end_year
+    || a.id.localeCompare(b.id));
+}
+
 export async function generator(root) {
  const active = new Set(await activeIds(root));
  const titleDynasties = await loadTitleDynasties(root);
@@ -157,6 +186,8 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   }
   if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
   if (Object.keys(nameFields).length) out.name = nameFields;
+  const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
+  if (titledPeriods.length) out.title_holdings = titledPeriods;
   out.aliases=out.additional_names;
 delete out.additional_names;
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];

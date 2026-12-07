@@ -55,6 +55,20 @@ test('Han genealogy headings export sourced titles separately from surname and g
  for (const [id, expected] of cases) assert.deepEqual((await g.project(await g.load(id))).name, expected);
 });
 
+test('Han title events retain explicit boundaries and the court of the individual holding', async () => {
+ const g = await generator(fileURLToPath(new URL('..', import.meta.url)));
+ const rong = await g.project(await g.load('yqp_nlb_p1p_ACAH'));
+ assert.deepEqual(rong.title_holdings, [{
+  id:'th-shiji107-043', title:'太子', kind:'royal_rank', start_year:-153, end_year:-150, dynasty:'漢'
+ }]);
+ const yu = await g.project(await g.load('yqp_nlb_p1p_ACAL'));
+ assert.deepEqual(yu.title_holdings, [{
+  id:'th-shiji059-016', title:'淮陽王', kind:'royal_rank', start_year:-155, end_year:-154, dynasty:'漢'
+ }]);
+ const bang = await g.project(await g.load('yqp_nlb_p1p_A'));
+ assert.equal(bang.title_holdings, undefined, 'a recorded start does not supply a missing end');
+});
+
 test('published summaries match every current profile and contain no retired endpoint', async () => {
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));
   assert.ok(result.summaries > 0);
