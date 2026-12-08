@@ -1,4 +1,4 @@
-import {loadPerson, loadFamily, personCard} from './cbr-person.js';
+import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
 import {ui, t} from './i18n.js';
@@ -6,11 +6,6 @@ import {escapeHTML} from './core.js';
 import {timelineURL} from './cbr-family-timeline.js';
 
 let request = 0;
-const sourceRef = fetch('deployment.json').then(async r => {
-  if (!r.ok) return 'main';
-  const d = await r.json();
-  return /^[a-f0-9]{40}$/.test(d.commit) ? d.commit : 'main';
-}).catch(() => 'main');
 
 function setReturnLink(person) {
   const back = document.getElementById('cbr-person-table-back');
@@ -86,7 +81,7 @@ async function render() {
 
     const [p, ref, familyResult] = await Promise.all([
       loadPerson(id, preview).catch(() => preview),
-      sourceRef,
+      loadProfileSourceRef(),
       loadFamily(preview).then(family => ({family}), error => ({error}))
     ]);
     if (ticket !== request) return;

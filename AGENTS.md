@@ -14,6 +14,10 @@
 - 修改保持可撤回。透過 pull request 提交；不自行授予其他代理主分支權限或更改存取控制。
 - 執行 `python3 scripts/validate.py` 與 `python3 -m unittest discover -s tests -v`，修正引用、指紋及格式錯誤後再提交。
 
+## 世系圖與小程式同步
+
+每次修改 Jiāpu 小程式的世系圖佈局，須在同一任務同步修正 Ren-Wen 的 `timeline.html`。用 `node scripts/sync_jiapu_layout.mjs <小程式原始碼目錄>` 同步佈局模組，並同步圖框、標籤與連線的繪製變更。以相同的人物資料與設定比對兩邊，再發布及核對線上版本。
+
 ## 逐書標註計畫
 
 以人物為主題時，先找本人及近親的原始記載，逐篇通讀相關本傳並標註所見資料。將完整通讀記入 `corpus/closed-readings.json`，附固定見證、段落界線及未決事項。查各史通讀覆蓋及待讀卷目，見 [人物通讀](docs/person-centered-closed-reading.md)。

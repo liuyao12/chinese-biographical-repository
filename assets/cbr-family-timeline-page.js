@@ -9,6 +9,10 @@ import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
 const details = byId('timeline-details');
+const detailHeader = byId('timeline-detail-header');
+const detailBody = byId('timeline-detail-body');
+const detailStatus = byId('timeline-detail-status');
+const detailRetry = byId('timeline-detail-retry');
 const status = byId('timeline-status');
 const workspace = byId('timeline-workspace');
 const subject = byId('timeline-subject');
@@ -17,7 +21,8 @@ const view = {showTimeline:true, showSpouses:true, showMaternal:false, timelineC
 const sessions = new Map();
 const profiles = new Map();
 const iconFile = {plus:'plus', minus:'minus', leaf:'leaf', marriage:'link', marriageCollapsed:'link-filled'};
-let session;
+let session, detailSelection;
+let headerMarkup = '';
 let unit = displayUnit();
 
 const px = value => value * unit + 'px';
@@ -163,24 +168,72 @@ function parentRows(profile) {
     }).join('');
 }
 
-function detailHTML(state, node) {
-  const id = state.db.people[node.id].cbrPersonId;
-  const profile = profiles.get(id);
-  const dates = dateRows('Birth', profile.life?.birth) + dateRows('Death', profile.life?.death);
-  const parents = parentRows(profile);
+function detailHeaderHTML(state, node, profile) {
   const action = branchAction(state, node);
+  return '<div class="timeline-detail-header"><h2>' + h(timelineName(profile)) + '</h2></div>' +
+    '<div class="timeline-detail-actions"><a href="' + h(profileURL(profile.id)) + '">' + ui('Open full profile page →') + '</a>' +
+    (profile.id === state.id ? '' : '<a href="' + h(timelineURL(profile.id)) + '">' + ui('Center tree on this person') + '</a>') +
+    (action ? '<button type="button" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
+      '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
+}
+
+function summaryHTML(profile) {
+  const dates = dateRows('Birth', profile.life?.birth) + dateRows('Death', profile.life?.death);
   const periods = titlePeriods(profile).map(holding => '<li><span>' +
     h([holding.dynasty, holding.title].filter(Boolean).join(' ')) + '</span><small>' +
     h(yearLabel(holding.start) + '–' + yearLabel(holding.end)) + '</small></li>');
-  return '<div class="timeline-detail-header"><h2>' + h(timelineName(profile)) + '</h2>' +
-    (profile.jiguan?.length ? '<p>' + h(profile.jiguan.join(' · ')) + '</p>' : '') + '</div>' +
-    (!dates ? '<p>' + ui('Dates unrecorded') + '</p>' : '') + (dates || parents ? '<dl>' + dates + parents + '</dl>' : '') +
+  return (profile.jiguan?.length ? '<p>' + h(profile.jiguan.join(' · ')) + '</p>' : '') +
+    (dates ? '<dl>' + dates + '</dl>' : '<p>' + ui('Dates unrecorded') + '</p>') +
     (periods.length ? '<h3>' + ui('Dated titles') + '</h3><ul class="timeline-holdings">' + periods.join('') + '</ul>' : '') +
-    (profile.qualifications?.length ? '<p class="note">' + h(profile.qualifications.join('、')) + '</p>' : '') +
-    '<div class="timeline-detail-actions"><a href="' + h(profileURL(id)) + '">' + ui('Profile and sources →') + '</a>' +
-    (id === state.id ? '' : '<a href="' + h(timelineURL(id)) + '">' + ui('Center tree on this person') + '</a>') +
-    (action ? '<button type="button" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
-      '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
+    (profile.qualifications?.length ? '<p class="note">' + h(profile.qualifications.join('、')) + '</p>' : '');
+}
+
+async function loadDetails(selection) {
+  if (selection.stage === 'loading' || selection.stage === 'ready') return;
+  selection.stage = 'loading';
+  detailRetry.hidden = true;
+  detailStatus.hidden = false;
+  detailBody.setAttribute('aria-busy', 'true');
+  bindText(detailStatus, 'Loading the cited CBR profile…');
+  try {
+    const {loadPerson, loadProfileSourceRef, personCard} = await import('./cbr-person.js');
+    const [profile, sourceRef] = await Promise.all([loadPerson(selection.id), loadProfileSourceRef()]);
+    if (detailSelection !== selection) return;
+    if (profile.id !== selection.id) throw Error('CBR profile ID differs from selection');
+    detailBody.innerHTML = personCard(profile, true, sourceRef, null, null, {showHeading:false});
+    selection.stage = 'ready';
+    detailStatus.hidden = true;
+  } catch {
+    if (detailSelection !== selection) return;
+    selection.stage = 'error';
+    bindText(detailStatus, 'The cited profile could not be loaded.');
+    detailRetry.hidden = false;
+  } finally {
+    if (detailSelection === selection) detailBody.removeAttribute('aria-busy');
+  }
+}
+
+function updateDetails(state, node, openProfile = false) {
+  const id = state.db.people[node.id].cbrPersonId;
+  const profile = profiles.get(id);
+  if (openProfile) state.openProfiles.add(id);
+  if (detailSelection?.id !== id || detailSelection.state !== state) {
+    detailSelection = {id, state, stage:'summary'};
+    const parents = parentRows(profile);
+    detailSelection.parents = parents ? '<dl class="timeline-parent-links">' + parents + '</dl>' : '';
+    detailBody.innerHTML = summaryHTML(profile);
+    detailBody.removeAttribute('aria-busy');
+    detailStatus.hidden = detailRetry.hidden = true;
+    details.scrollTop = 0;
+  }
+  const html = detailHeaderHTML(state, node, profile) + detailSelection.parents;
+  if (html !== headerMarkup) {
+    detailHeader.innerHTML = html;
+    headerMarkup = html;
+  }
+  if (state.openProfiles.has(id) && (openProfile || detailSelection.stage === 'summary')) {
+    void loadDetails(detailSelection);
+  }
 }
 
 function center(state = session) {
@@ -202,7 +255,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   const activeKey = active?.dataset.key;
   const container = details.contains(active) ? details : viewport;
   viewport.innerHTML = chartHTML(state);
-  details.innerHTML = detailHTML(state, selected);
+  updateDetails(state, selected);
   subject.textContent = timelineName(profiles.get(state.id));
   workspace.hidden = subject.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
@@ -222,6 +275,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
 }
 
 async function navigate() {
+  detailSelection = undefined;
   let id = '';
   try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
   if (!id) {
@@ -235,7 +289,7 @@ async function navigate() {
     refresh(session, undefined, true);
     return;
   }
-  const state = {id, tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), opening:true};
+  const state = {id, tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), openProfiles:new Set(), opening:true};
   session = state;
   sessions.set(id, state);
   statusText('Loading the family timeline…');
@@ -265,7 +319,11 @@ workspace.addEventListener('click', async event => {
     for (const control of viewport.querySelectorAll('.timeline-person')) {
       control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
     }
-    details.innerHTML = detailHTML(state, node);
+    updateDetails(state, node, true);
+    if (window.matchMedia('(max-width: 780px)').matches) {
+      details.scrollIntoView({block:'start'});
+      details.focus({preventScroll:true});
+    }
   } else if (action === 'toggle') {
     const keys = node.usesInstanceCollapse ? state.duplicates : state.collapsed;
     const key = node.usesInstanceCollapse ? (node.duplicateInstanceKey || node.renderKey) : node.id;
@@ -280,6 +338,7 @@ workspace.addEventListener('click', async event => {
     refresh(state, node.renderKey);
   }
 });
+detailRetry.addEventListener('click', () => { if (detailSelection) void loadDetails(detailSelection); });
 byId('timeline-center').addEventListener('click', () => center());
 window.addEventListener('hashchange', navigate);
 window.addEventListener('resize', () => {

@@ -7,6 +7,7 @@
   <script src="assets/locale-init.js"></script>
   <title>世系圖 · 人文</title>
   <link rel="stylesheet" href="assets/profile.css">
+  <link rel="stylesheet" href="assets/historical-tables.css">
   <link rel="stylesheet" href="assets/cbr-person-page.css">
   <link rel="stylesheet" href="assets/public-reading.css">
   <link rel="stylesheet" href="assets/cbr-family-timeline.css">
@@ -47,7 +48,12 @@
         <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region"
              aria-label="可捲動的世系圖" data-i18n-aria-label="Scrollable family timeline"></div>
       </section>
-      <aside id="timeline-details" class="timeline-details" aria-label="人物摘要" data-i18n-aria-label="Person summary"></aside>
+      <aside id="timeline-details" class="timeline-details" tabindex="0" aria-label="人物資料" data-i18n-aria-label="Person details">
+        <div id="timeline-detail-header"></div>
+        <p id="timeline-detail-status" class="timeline-detail-status" role="status" hidden></p>
+        <button type="button" id="timeline-detail-retry" data-i18n="Retry profile" hidden>重新載入人物資料</button>
+        <div id="timeline-detail-body"></div>
+      </aside>
     </div>
   </main>
   <script type="module" src="assets/cbr-family-timeline-page.js"></script>
