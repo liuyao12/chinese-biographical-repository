@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "長女",
-    "楊氏名麗華"
+    "楊氏名麗華",
+    "樂平公主"
   ],
   "titles": [],
   "addresses": [],
@@ -89,6 +90,45 @@
         33,
         121
       ]
+    },
+    {
+      "number": 37,
+      "category": "",
+      "title": "《隋書》關隴人物選段",
+      "paragraph_id": "c-suishu-037-guanlong:yuwen-eying",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-037-guanlong:yuwen-eying"
+      ],
+      "mention_ids": [
+        "c-suishu-037-guanlong:yuwen-eying:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-037-guanlong:yuwen-eying:m0063": "c-suishu-037-guanlong:yuwen-eying"
+      },
+      "mention_id": "c-suishu-037-guanlong:yuwen-eying:m0063",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-037-guanlong:yuwen-eying:m0063",
+          "mention_ids": [
+            "c-suishu-037-guanlong:yuwen-eying:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-037",
+      "chapter_id": "c-suishu-037-guanlong",
+      "source_id": "s-suishu-037-guanlong-ws2180375",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/037-guanlong.json",
+      "quote_span": [
+        28,
+        132
+      ]
     }
   ],
   "table_occurrences": [],
@@ -106,6 +146,13 @@
       "book_id": "b-suishu-036",
       "source_id": "s-suishu-036-imperial-250b9592f59c",
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
+    {
+      "chapter_id": "c-suishu-037-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-037",
+      "source_id": "s-suishu-037-guanlong-ws2180375",
+      "chapter_ref": "data/corpus/suishu/037-guanlong.json"
     }
   ],
   "relations": [
@@ -173,9 +220,42 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-037-guanlong-yuwen-eying-m0070-mother-m0063",
+      "subject_person_id": "7r8_9c3_5rs",
+      "object_person_id": "ce8_yhf_283_AAAAAAB",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "有女娥英"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-037",
+          "source_id": "s-suishu-037-guanlong-ws2180375",
+          "chapter_id": "c-suishu-037-guanlong",
+          "paragraph_id": "c-suishu-037-guanlong:yuwen-eying",
+          "subject_person_mention_id": "c-suishu-037-guanlong:yuwen-eying:m0070",
+          "object_person_mention_id": "c-suishu-037-guanlong:yuwen-eying:m0063",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-037-guanlong:yuwen-eying",
+            "start": 68,
+            "end": 72,
+            "surface": "有女娥英"
+          },
+          "quote_passage_ref": "data/corpus/suishu/037-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "樂平公主即楊麗華，李敏傳明載娥英為其女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "7r8_9c3_5rs": "宇文娥英",
     "ce8_yhf_283_AAAAAA": "楊堅（隋文帝）",
     "ce8_yhf_283_AAAAAAB": "楊麗華〔隋樂平公主、周宣帝皇后〕",
     "wm6_z4u_xkj": "宇文贇（周宣帝）"
@@ -267,6 +347,38 @@
       ],
       "status": "source_attested",
       "interpretation_note": "皇后本傳明記其長女為宣帝后；《周書》卷七明書名麗華。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-037-guanlong-yuwen-eying-m0070-mother-m0063",
+      "subject_person_id": "7r8_9c3_5rs",
+      "object_person_id": "ce8_yhf_283_AAAAAAB",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "有女娥英"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-037",
+          "source_id": "s-suishu-037-guanlong-ws2180375",
+          "chapter_id": "c-suishu-037-guanlong",
+          "paragraph_id": "c-suishu-037-guanlong:yuwen-eying",
+          "subject_person_mention_id": "c-suishu-037-guanlong:yuwen-eying:m0070",
+          "object_person_mention_id": "c-suishu-037-guanlong:yuwen-eying:m0063",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-037-guanlong:yuwen-eying",
+            "start": 68,
+            "end": 72,
+            "surface": "有女娥英"
+          },
+          "quote_passage_ref": "data/corpus/suishu/037-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "樂平公主即楊麗華，李敏傳明載娥英為其女。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

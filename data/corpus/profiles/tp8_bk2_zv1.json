@@ -52,6 +52,45 @@
       ]
     },
     {
+      "number": 16,
+      "category": "",
+      "title": "《周書》趙貴、獨孤信、侯莫陳崇傳選段",
+      "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-016-guanlong:dugu-daughters"
+      ],
+      "mention_ids": [
+        "c-zhoushu-016-guanlong:dugu-daughters:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-016-guanlong:dugu-daughters:m0000": "c-zhoushu-016-guanlong:dugu-daughters"
+      },
+      "mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "mention_ids": [
+            "c-zhoushu-016-guanlong:dugu-daughters:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-016",
+      "chapter_id": "c-zhoushu-016-guanlong",
+      "source_id": "s-zhoushu-016-guanlong-ws2432549",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/016-guanlong.json",
+      "quote_span": [
+        0,
+        50
+      ]
+    },
+    {
       "number": 36,
       "category": "",
       "title": "《隋書》卷36（宗室選段）",
@@ -106,6 +145,13 @@
       "book_id": "b-suishu-036",
       "source_id": "s-suishu-036-imperial-250b9592f59c",
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-016-guanlong",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-016",
+      "source_id": "s-zhoushu-016-guanlong-ws2432549",
+      "chapter_ref": "data/corpus/zhoushu/016-guanlong.json"
     }
   ],
   "relations": [
@@ -174,12 +220,112 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0004-father-m0000",
+      "subject_person_id": "tp8_bk2_zv1_A",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "信長女，周明敬后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0004",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 0,
+            "end": 8,
+            "surface": "信長女，周明敬后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0013-father-m0000",
+      "subject_person_id": "tp8_bk2_zv1_B",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第四女，元貞皇后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0013",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 9,
+            "end": 17,
+            "surface": "第四女，元貞皇后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第七女，隋文獻后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 18,
+            "end": 26,
+            "surface": "第七女，隋文獻后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "eh3_l41_y5p": "獨孤氏（隋文獻皇后）",
     "tp8_bk2_zv1": "獨孤信〔河內郡公〕",
-    "tp8_bk2_zv1_A": "獨孤氏〔周明敬皇后〕"
+    "tp8_bk2_zv1_A": "獨孤氏〔周明敬皇后〕",
+    "tp8_bk2_zv1_B": "獨孤氏〔唐元貞皇后〕"
   },
   "dates": [],
   "name_components": [
@@ -269,6 +415,105 @@
       ],
       "status": "source_attested",
       "interpretation_note": "文獻皇后傳明記父為周大司馬河內公獨孤信。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0004-father-m0000",
+      "subject_person_id": "tp8_bk2_zv1_A",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "信長女，周明敬后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0004",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 0,
+            "end": 8,
+            "surface": "信長女，周明敬后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0013-father-m0000",
+      "subject_person_id": "tp8_bk2_zv1_B",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第四女，元貞皇后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0013",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 9,
+            "end": 17,
+            "surface": "第四女，元貞皇后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
+      "subject_person_id": "eh3_l41_y5p",
+      "object_person_id": "tp8_bk2_zv1",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "第七女，隋文獻后",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+          "subject_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0022",
+          "object_person_mention_id": "c-zhoushu-016-guanlong:dugu-daughters:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-016-guanlong:dugu-daughters",
+            "start": 18,
+            "end": 26,
+            "surface": "第七女，隋文獻后"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "獨孤信傳以長女、第四女、第七女區分三后。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

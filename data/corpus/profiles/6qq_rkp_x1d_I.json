@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "id": "6qq_rkp_x1d_I",
+  "canonical_person_id": "6qq_rkp_x1d_I",
+  "label": "李福〔趙王〕",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "趙王福"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 76,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-076-guanlong:date-li-fu",
+        "c-jiutangshu-076-guanlong:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-076-guanlong:sons:m0065",
+        "c-jiutangshu-076-guanlong:date-li-fu:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-076-guanlong:sons:m0065": "c-jiutangshu-076-guanlong:sons",
+        "c-jiutangshu-076-guanlong:date-li-fu:m0000": "c-jiutangshu-076-guanlong:date-li-fu"
+      },
+      "mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+          "mention_ids": [
+            "c-jiutangshu-076-guanlong:sons:m0065"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-076-guanlong:date-li-fu:m0000",
+          "mention_ids": [
+            "c-jiutangshu-076-guanlong:date-li-fu:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-076",
+      "chapter_id": "c-jiutangshu-076-guanlong",
+      "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/076-guanlong.json",
+      "quote_span": [
+        30,
+        94
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-076-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-076",
+      "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+      "chapter_ref": "data/corpus/jiutangshu/076-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-076-guanlong-sons-m0065-father-m0000",
+      "subject_person_id": "6qq_rkp_x1d_I",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗十四子：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+            "start": 0,
+            "end": 6,
+            "surface": "太宗十四子："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-076-guanlong-sons-m0065-mother-m0062",
+      "subject_person_id": "6qq_rkp_x1d_I",
+      "object_person_id": "m1g_yd1_n4h",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "楊妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0062",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+            "start": 62,
+            "end": 65,
+            "surface": "楊妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "6qq_rkp_x1d": "李世民（唐太宗）",
+    "6qq_rkp_x1d_I": "李福〔趙王〕",
+    "m1g_yd1_n4h": "楊氏〔太宗楊妃，福母〕"
+  },
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 670,
+      "year": 670,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "咸亨元年",
+      "status": "editorial_provisional",
+      "original_quote": "趙王福，太宗第十三子也。貞觀十三年受封，出後隱太子建成。十八年，授秦州都督，賜實封八百戶。二十三年，加右衛大將軍，累授梁州都督。咸亨元年薨",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:date-li-fu",
+          "person_mention_id": "c-jiutangshu-076-guanlong:date-li-fu:m0000",
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（咸亨）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "咸亨",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "咸亨",
+            "first_year": "670",
+            "last_year": "674"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "era_name": "咸亨",
+        "source_number": "元",
+        "start_ce_year": 670,
+        "end_ce_year": 674,
+        "regnal_year": 1
+      },
+      "rationale": "本紀或本傳明記紀年。西年只標中國曆年，月日從原文。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "le-jiutangshu-076-guanlong-date-li-fu-m0000-death",
+      "person_id": "6qq_rkp_x1d_I",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-076-guanlong-sons-m0065",
+      "person_id": "6qq_rkp_x1d_I",
+      "surname": "李",
+      "ming": "福",
+      "title": "趙王",
+      "chapter_id": "c-jiutangshu-076-guanlong",
+      "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+      "person_mention_ids": [
+        "c-jiutangshu-076-guanlong:sons:m0065"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-076",
+      "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+      "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "6qq_rkp_x1d_I"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-076-guanlong-sons-m0065-father-m0000",
+      "subject_person_id": "6qq_rkp_x1d_I",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗十四子：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+            "start": 0,
+            "end": 6,
+            "surface": "太宗十四子："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-076-guanlong-sons-m0065-mother-m0062",
+      "subject_person_id": "6qq_rkp_x1d_I",
+      "object_person_id": "m1g_yd1_n4h",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "楊妃生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0065",
+          "object_person_mention_id": "c-jiutangshu-076-guanlong:sons:m0062",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-076-guanlong:sons",
+            "start": 62,
+            "end": 65,
+            "surface": "楊妃生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-jiutangshu-076-guanlong-date-li-fu-m0000-death",
+      "person_id": "6qq_rkp_x1d_I",
+      "event_type": "death",
+      "source_term": "咸亨元年薨",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-076-guanlong:date-li-fu",
+        "start": 64,
+        "end": 69,
+        "surface": "咸亨元年薨"
+      },
+      "date_expression": "咸亨元年",
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 670,
+        "year": 670,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "咸亨元年",
+        "status": "editorial_provisional",
+        "original_quote": "趙王福，太宗第十三子也。貞觀十三年受封，出後隱太子建成。十八年，授秦州都督，賜實封八百戶。二十三年，加右衛大將軍，累授梁州都督。咸亨元年薨",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-076",
+            "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+            "chapter_id": "c-jiutangshu-076-guanlong",
+            "paragraph_id": "c-jiutangshu-076-guanlong:date-li-fu",
+            "person_mention_id": "c-jiutangshu-076-guanlong:date-li-fu:m0000",
+            "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（咸亨）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "咸亨",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "咸亨",
+              "first_year": "670",
+              "last_year": "674"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "era_name": "咸亨",
+          "source_number": "元",
+          "start_ce_year": 670,
+          "end_ce_year": 674,
+          "regnal_year": 1
+        },
+        "rationale": "本紀或本傳明記紀年。西年只標中國曆年，月日從原文。",
+        "reviewer": "Codex（AI 代理）",
+        "human_reviewed": false,
+        "model": null
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-076",
+          "source_id": "s-jiutangshu-076-guanlong-ws2606315",
+          "chapter_id": "c-jiutangshu-076-guanlong",
+          "paragraph_id": "c-jiutangshu-076-guanlong:date-li-fu",
+          "person_mention_id": "c-jiutangshu-076-guanlong:date-li-fu:m0000",
+          "quote_passage_ref": "data/corpus/jiutangshu/076-guanlong.json"
+        }
+      ],
+      "interpretation_note": "只錄原文明示的年月。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

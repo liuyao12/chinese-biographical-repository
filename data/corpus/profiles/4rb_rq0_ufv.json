@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "4rb_rq0_ufv",
+  "canonical_person_id": "4rb_rq0_ufv",
+  "label": "蕭銳",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "蕭銳"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 83,
+      "category": "",
+      "title": "《新唐書》諸帝公主傳選段",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-A"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-A:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-guanlong:tan_imp_001-A:m0016": "c-xintangshu-083-guanlong:tan_imp_001-A"
+      },
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0016",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
+      "quote_span": [
+        0,
+        118
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-spouse-m0016",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "4rb_rq0_ufv",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "下嫁蕭銳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0009",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+            "start": 14,
+            "end": 18,
+            "surface": "下嫁蕭銳"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "4rb_rq0_ufv": "蕭銳",
+    "6qq_rkp_x1d_N": "李氏〔襄城公主，太宗女〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-083-guanlong-tan_imp_001-A-m0016",
+      "person_id": "4rb_rq0_ufv",
+      "surname": "蕭",
+      "ming": "銳",
+      "title": null,
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+      "person_mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-A:m0016"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "4rb_rq0_ufv"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-spouse-m0016",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "4rb_rq0_ufv",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "下嫁蕭銳"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0009",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+            "start": 14,
+            "end": 18,
+            "surface": "下嫁蕭銳"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

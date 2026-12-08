@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "毓",
-    "周明帝"
+    "周明帝",
+    "世宗",
+    "明帝"
   ],
   "titles": [
     {
@@ -101,6 +103,55 @@
       ]
     },
     {
+      "number": 13,
+      "category": "",
+      "title": "《周書》周宗室選段",
+      "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-013-guanlong:ming-sons",
+        "c-zhoushu-013-guanlong:wen-sons"
+      ],
+      "mention_ids": [
+        "c-zhoushu-013-guanlong:wen-sons:m0010",
+        "c-zhoushu-013-guanlong:ming-sons:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-013-guanlong:wen-sons:m0010": "c-zhoushu-013-guanlong:wen-sons",
+        "c-zhoushu-013-guanlong:ming-sons:m0000": "c-zhoushu-013-guanlong:ming-sons"
+      },
+      "mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+          "mention_ids": [
+            "c-zhoushu-013-guanlong:wen-sons:m0010"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "mention_ids": [
+            "c-zhoushu-013-guanlong:ming-sons:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json",
+      "quote_span": [
+        0,
+        104
+      ]
+    },
+    {
       "number": 36,
       "category": "",
       "title": "《隋書》卷36（宗室選段）",
@@ -155,6 +206,13 @@
       "book_id": "b-zhoushu-004",
       "source_id": "s-zhoushu-004-imperial-77b2c618f45b",
       "chapter_ref": "data/corpus/zhoushu/004-imperial.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-013-guanlong",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "source_id": "s-zhoushu-013-guanlong-ws2432582",
+      "chapter_ref": "data/corpus/zhoushu/013-guanlong.json"
     }
   ],
   "relations": [
@@ -222,10 +280,145 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0010-father-m0000",
+      "subject_person_id": "3j0_be5_o7v",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0008-father-m0000",
+      "subject_person_id": "ltm_pfq_201",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0008",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0016-father-m0000",
+      "subject_person_id": "kaw_zz2_umt",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0016",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0020-father-m0000",
+      "subject_person_id": "q0c_57m_96n",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0020",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "3j0_be5_o7v": "宇文毓（周明帝）",
+    "kaw_zz2_umt": "宇文貞〔酆王〕",
+    "ltm_pfq_201": "宇文賢〔畢王〕",
+    "q0c_57m_96n": "宇文寔〔宋王〕",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "tp8_bk2_zv1_A": "獨孤氏〔周明敬皇后〕"
   },
@@ -380,6 +573,138 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0010-father-m0000",
+      "subject_person_id": "3j0_be5_o7v",
+      "object_person_id": "tni_m8t_28z",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝十三子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0010",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:wen-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:wen-sons",
+            "start": 0,
+            "end": 5,
+            "surface": "文帝十三子"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以文帝名下分列諸子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0008-father-m0000",
+      "subject_person_id": "ltm_pfq_201",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0008",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0016-father-m0000",
+      "subject_person_id": "kaw_zz2_umt",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0016",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-zhoushu-013-guanlong-ming-sons-m0020-father-m0000",
+      "subject_person_id": "q0c_57m_96n",
+      "object_person_id": "3j0_be5_o7v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "明帝三男",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-guanlong-ws2432582",
+          "chapter_id": "c-zhoushu-013-guanlong",
+          "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+          "subject_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0020",
+          "object_person_mention_id": "c-zhoushu-013-guanlong:ming-sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-013-guanlong:ming-sons",
+            "start": 0,
+            "end": 4,
+            "surface": "明帝三男"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/013-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本卷以明帝總目列三子。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

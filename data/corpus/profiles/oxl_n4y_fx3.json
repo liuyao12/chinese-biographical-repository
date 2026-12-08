@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "id": "oxl_n4y_fx3",
+  "canonical_person_id": "oxl_n4y_fx3",
+  "label": "上官弘",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "弘"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 80,
+      "category": "",
+      "title": "《舊唐書》上官儀傳選段",
+      "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-080-guanlong:shangguan-yi"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-080-guanlong:shangguan-yi:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-080-guanlong:shangguan-yi:m0012": "c-jiutangshu-080-guanlong:shangguan-yi"
+      },
+      "mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0012",
+          "mention_ids": [
+            "c-jiutangshu-080-guanlong:shangguan-yi:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-080",
+      "chapter_id": "c-jiutangshu-080-guanlong",
+      "source_id": "s-jiutangshu-080-guanlong-ws2588763",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/080-guanlong.json",
+      "quote_span": [
+        0,
+        39
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "上官氏墓誌",
+      "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-inscription-dengcun-shangguan-full:p003"
+      ],
+      "mention_ids": [
+        "c-inscription-dengcun-shangguan-full:p003:m0055"
+      ],
+      "mention_paragraph_ids": {
+        "c-inscription-dengcun-shangguan-full:p003:m0055": "c-inscription-dengcun-shangguan-full:p003"
+      },
+      "mention_id": "c-inscription-dengcun-shangguan-full:p003:m0055",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-inscription-dengcun-shangguan-full:p003:m0055",
+          "mention_ids": [
+            "c-inscription-dengcun-shangguan-full:p003:m0055"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-inscription-dengcun-shangguan",
+      "book_id": "b-inscription-dengcun-shangguan-full",
+      "chapter_id": "c-inscription-dengcun-shangguan-full",
+      "source_id": "s-inscription-dengcun-shangguan",
+      "work_title": "上官氏墓誌",
+      "chapter_ref": "data/corpus/inscription-dengcun-shangguan/full.json",
+      "quote_span": [
+        20,
+        156
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-inscription-dengcun-shangguan-full",
+      "work_id": "w-inscription-dengcun-shangguan",
+      "book_id": "b-inscription-dengcun-shangguan-full",
+      "source_id": "s-inscription-dengcun-shangguan",
+      "chapter_ref": "data/corpus/inscription-dengcun-shangguan/full.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-080-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-080",
+      "source_id": "s-jiutangshu-080-guanlong-ws2588763",
+      "chapter_ref": "data/corpus/jiutangshu/080-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-great_grandfather-m0055",
+      "subject_person_id": "if1_4vu_cg0",
+      "object_person_id": "oxl_n4y_fx3",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖弘"
+      },
+      "evidence": [
+        {
+          "work_id": "w-inscription-dengcun-shangguan",
+          "book_id": "b-inscription-dengcun-shangguan-full",
+          "source_id": "s-inscription-dengcun-shangguan",
+          "chapter_id": "c-inscription-dengcun-shangguan-full",
+          "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
+          "subject_person_mention_id": "c-inscription-dengcun-shangguan-full:p003:m0000",
+          "object_person_mention_id": "c-inscription-dengcun-shangguan-full:p003:m0055",
+          "relationship_anchor": {
+            "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
+            "start": 53,
+            "end": 56,
+            "surface": "曾祖弘"
+          },
+          "quote_passage_ref": "data/corpus/inscription-dengcun-shangguan/full.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "誌文所稱曾祖弘為上官弘。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-080-guanlong-shangguan-yi-m0000-father-m0012",
+      "subject_person_id": "zot_pd3_4ja",
+      "object_person_id": "oxl_n4y_fx3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父弘",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-080",
+          "source_id": "s-jiutangshu-080-guanlong-ws2588763",
+          "chapter_id": "c-jiutangshu-080-guanlong",
+          "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+          "subject_person_mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0000",
+          "object_person_mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+            "start": 11,
+            "end": 13,
+            "surface": "父弘"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/080-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上官儀傳明書其父弘。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "if1_4vu_cg0": "上官婉兒〔昭容〕",
+    "oxl_n4y_fx3": "上官弘",
+    "zot_pd3_4ja": "上官儀"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-080-guanlong-shangguan-yi-m0012",
+      "person_id": "oxl_n4y_fx3",
+      "surname": "上官",
+      "ming": "弘",
+      "title": null,
+      "chapter_id": "c-jiutangshu-080-guanlong",
+      "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+      "person_mention_ids": [
+        "c-jiutangshu-080-guanlong:shangguan-yi:m0012"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "上官儀傳明書父名弘。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-080",
+      "source_id": "s-jiutangshu-080-guanlong-ws2588763",
+      "quote_passage_ref": "data/corpus/jiutangshu/080-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "oxl_n4y_fx3"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-great_grandfather-m0055",
+      "subject_person_id": "if1_4vu_cg0",
+      "object_person_id": "oxl_n4y_fx3",
+      "predicate": "great_grandfather",
+      "qualifiers": {
+        "source_term": "曾祖弘"
+      },
+      "evidence": [
+        {
+          "work_id": "w-inscription-dengcun-shangguan",
+          "book_id": "b-inscription-dengcun-shangguan-full",
+          "source_id": "s-inscription-dengcun-shangguan",
+          "chapter_id": "c-inscription-dengcun-shangguan-full",
+          "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
+          "subject_person_mention_id": "c-inscription-dengcun-shangguan-full:p003:m0000",
+          "object_person_mention_id": "c-inscription-dengcun-shangguan-full:p003:m0055",
+          "relationship_anchor": {
+            "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
+            "start": 53,
+            "end": 56,
+            "surface": "曾祖弘"
+          },
+          "quote_passage_ref": "data/corpus/inscription-dengcun-shangguan/full.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "誌文所稱曾祖弘為上官弘。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-080-guanlong-shangguan-yi-m0000-father-m0012",
+      "subject_person_id": "zot_pd3_4ja",
+      "object_person_id": "oxl_n4y_fx3",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父弘",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-080",
+          "source_id": "s-jiutangshu-080-guanlong-ws2588763",
+          "chapter_id": "c-jiutangshu-080-guanlong",
+          "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+          "subject_person_mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0000",
+          "object_person_mention_id": "c-jiutangshu-080-guanlong:shangguan-yi:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi",
+            "start": 11,
+            "end": 13,
+            "surface": "父弘"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/080-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "上官儀傳明書其父弘。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

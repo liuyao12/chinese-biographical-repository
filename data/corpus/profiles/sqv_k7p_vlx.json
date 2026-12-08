@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "id": "sqv_k7p_vlx",
+  "canonical_person_id": "sqv_k7p_vlx",
+  "label": "薛道衡",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "薛道衡",
+    "道衡"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "《隋書》關隴人物選段",
+      "paragraph_id": "c-suishu-057-guanlong:bio-guanlong-xue-daoheng",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-057-guanlong:bio-guanlong-xue-daoheng"
+      ],
+      "mention_ids": [
+        "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000": "c-suishu-057-guanlong:bio-guanlong-xue-daoheng"
+      },
+      "mention_id": "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000",
+          "mention_ids": [
+            "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-057",
+      "chapter_id": "c-suishu-057-guanlong",
+      "source_id": "s-suishu-057-guanlong-ws1517594",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/057-guanlong.json",
+      "quote_span": [
+        0,
+        15
+      ]
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "《舊唐書》關隴人物選段",
+      "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou"
+      },
+      "mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018",
+          "mention_ids": [
+            "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-073",
+      "chapter_id": "c-jiutangshu-073-guanlong",
+      "source_id": "s-jiutangshu-073-guanlong-ws2164590",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/073-guanlong.json",
+      "quote_span": [
+        0,
+        23
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-073-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-073",
+      "source_id": "s-jiutangshu-073-guanlong-ws2164590",
+      "chapter_ref": "data/corpus/jiutangshu/073-guanlong.json"
+    },
+    {
+      "chapter_id": "c-suishu-057-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-057",
+      "source_id": "s-suishu-057-guanlong-ws1517594",
+      "chapter_ref": "data/corpus/suishu/057-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-073-guanlong-bio-guanlong-xue-shou-m0000-father-m0018",
+      "subject_person_id": "b6p_hj7_9is",
+      "object_person_id": "sqv_k7p_vlx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道衡子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-073",
+          "source_id": "s-jiutangshu-073-guanlong-ws2164590",
+          "chapter_id": "c-jiutangshu-073-guanlong",
+          "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+          "subject_person_mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0000",
+          "object_person_mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+            "start": 18,
+            "end": 22,
+            "surface": "道衡子也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/073-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書其父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "b6p_hj7_9is": "薛收",
+    "sqv_k7p_vlx": "薛道衡"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-073-guanlong-bio-guanlong-xue-shou-m0018",
+      "person_id": "sqv_k7p_vlx",
+      "surname": "薛",
+      "ming": "道衡",
+      "title": null,
+      "chapter_id": "c-jiutangshu-073-guanlong",
+      "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+      "person_mention_ids": [
+        "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-073",
+      "source_id": "s-jiutangshu-073-guanlong-ws2164590",
+      "quote_passage_ref": "data/corpus/jiutangshu/073-guanlong.json"
+    },
+    {
+      "id": "nc-suishu-057-guanlong-bio-guanlong-xue-daoheng-m0000",
+      "person_id": "sqv_k7p_vlx",
+      "surname": "薛",
+      "ming": "道衡",
+      "title": null,
+      "chapter_id": "c-suishu-057-guanlong",
+      "paragraph_id": "c-suishu-057-guanlong:bio-guanlong-xue-daoheng",
+      "person_mention_ids": [
+        "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據具名本傳開篇分錄氏姓、名，官爵及生卒另依明文。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-057",
+      "source_id": "s-suishu-057-guanlong-ws1517594",
+      "quote_passage_ref": "data/corpus/suishu/057-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "sqv_k7p_vlx"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-073-guanlong-bio-guanlong-xue-shou-m0000-father-m0018",
+      "subject_person_id": "b6p_hj7_9is",
+      "object_person_id": "sqv_k7p_vlx",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "道衡子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-073",
+          "source_id": "s-jiutangshu-073-guanlong-ws2164590",
+          "chapter_id": "c-jiutangshu-073-guanlong",
+          "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+          "subject_person_mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0000",
+          "object_person_mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
+            "start": 18,
+            "end": 22,
+            "surface": "道衡子也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/073-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明書其父。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

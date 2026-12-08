@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "kk1_us9_js1",
+  "canonical_person_id": "kk1_us9_js1",
+  "label": "蘇威",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "蘇威"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 41,
+      "category": "",
+      "title": "《隋書》關隴人物選段",
+      "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-041-guanlong:bio-guanlong-su-wei"
+      ],
+      "mention_ids": [
+        "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000": "c-suishu-041-guanlong:bio-guanlong-su-wei"
+      },
+      "mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000",
+          "mention_ids": [
+            "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-041",
+      "chapter_id": "c-suishu-041-guanlong",
+      "source_id": "s-suishu-041-guanlong-ws11122985",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/041-guanlong.json",
+      "quote_span": [
+        0,
+        78
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-suishu-041-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-041",
+      "source_id": "s-suishu-041-guanlong-ws11122985",
+      "chapter_ref": "data/corpus/suishu/041-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-suishu-041-guanlong-bio-guanlong-su-wei-m0072-spouse-m0000",
+      "subject_person_id": "otx_twp_fjw",
+      "object_person_id": "kk1_us9_js1",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以其女新興主妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-041",
+          "source_id": "s-suishu-041-guanlong-ws11122985",
+          "chapter_id": "c-suishu-041-guanlong",
+          "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+          "subject_person_mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0072",
+          "object_person_mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+            "start": 69,
+            "end": 77,
+            "surface": "以其女新興主妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/041-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "蘇威本傳明書宇文護以女妻之。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "kk1_us9_js1": "蘇威",
+    "otx_twp_fjw": "宇文氏〔新興公主〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-suishu-041-guanlong-bio-guanlong-su-wei-m0000",
+      "person_id": "kk1_us9_js1",
+      "surname": "蘇",
+      "ming": "威",
+      "title": null,
+      "chapter_id": "c-suishu-041-guanlong",
+      "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+      "person_mention_ids": [
+        "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據具名本傳開篇分錄氏姓、名，官爵及生卒另依明文。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-041",
+      "source_id": "s-suishu-041-guanlong-ws11122985",
+      "quote_passage_ref": "data/corpus/suishu/041-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "kk1_us9_js1"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-suishu-041-guanlong-bio-guanlong-su-wei-m0072-spouse-m0000",
+      "subject_person_id": "otx_twp_fjw",
+      "object_person_id": "kk1_us9_js1",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "以其女新興主妻焉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-041",
+          "source_id": "s-suishu-041-guanlong-ws11122985",
+          "chapter_id": "c-suishu-041-guanlong",
+          "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+          "subject_person_mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0072",
+          "object_person_mention_id": "c-suishu-041-guanlong:bio-guanlong-su-wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-041-guanlong:bio-guanlong-su-wei",
+            "start": 69,
+            "end": 77,
+            "surface": "以其女新興主妻焉"
+          },
+          "quote_passage_ref": "data/corpus/suishu/041-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "蘇威本傳明書宇文護以女妻之。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

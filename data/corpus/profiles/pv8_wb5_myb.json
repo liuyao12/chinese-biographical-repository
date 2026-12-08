@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "旦",
-    "睿宗第三子"
+    "睿宗第三子",
+    "睿宗"
   ],
   "titles": [
     {
@@ -138,6 +139,84 @@
         0,
         26
       ]
+    },
+    {
+      "number": 83,
+      "category": "",
+      "title": "《新唐書》諸帝公主傳選段",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-AAB"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000": "c-xintangshu-083-guanlong:tan_imp_001-AAB"
+      },
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
+    {
+      "number": 86,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-086-guanlong:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-086-guanlong:sons:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-086-guanlong:sons:m0015": "c-jiutangshu-086-guanlong:sons"
+      },
+      "mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+          "mention_ids": [
+            "c-jiutangshu-086-guanlong:sons:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-086",
+      "chapter_id": "c-jiutangshu-086-guanlong",
+      "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/086-guanlong.json",
+      "quote_span": [
+        0,
+        63
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +234,20 @@
       "book_id": "b-jiutangshu-008",
       "source_id": "s-jiutangshu-008-imperial-2543063",
       "chapter_ref": "data/corpus/jiutangshu/008-imperial.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-086-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-086",
+      "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+      "chapter_ref": "data/corpus/jiutangshu/086-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
     }
   ],
   "relations": [
@@ -223,12 +316,452 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-086-guanlong-sons-m0015-father-m0000",
+      "subject_person_id": "pv8_wb5_myb",
+      "object_person_id": "1o5_fbw_ps4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高宗八男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-086",
+          "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+          "chapter_id": "c-jiutangshu-086-guanlong",
+          "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+          "object_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+            "start": 0,
+            "end": 5,
+            "surface": "高宗八男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/086-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-086-guanlong-sons-m0015-mother-m0005",
+      "subject_person_id": "pv8_wb5_myb",
+      "object_person_id": "53v_rdd_jrj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "則天順聖皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-086",
+          "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+          "chapter_id": "c-jiutangshu-086-guanlong",
+          "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+          "object_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+            "start": 5,
+            "end": 12,
+            "surface": "則天順聖皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/086-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0008-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_A",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0008",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0020-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_B",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0020",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0032-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_C",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0032",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0045-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_D",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0045",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0058-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_E",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0058",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0083-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_F",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0083",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0104-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_G",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0104",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0131-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_H",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0131",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0189-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_I",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0189",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0353-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_J",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0353",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0507-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_K",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0507",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "1o5_fbw_ps4": "李治（唐高宗）",
+    "53v_rdd_jrj": "武曌（周則天皇帝）",
     "e07_41u_10k": "李隆基（唐玄宗）",
-    "pv8_wb5_myb": "李旦（唐睿宗）"
+    "pv8_wb5_myb": "李旦（唐睿宗）",
+    "pv8_wb5_myb_A": "李氏〔壽昌公主，睿宗女〕",
+    "pv8_wb5_myb_B": "李氏〔安興昭懷公主，睿宗女〕",
+    "pv8_wb5_myb_C": "李氏〔荊山公主，睿宗女〕",
+    "pv8_wb5_myb_D": "李氏〔淮陽公主，睿宗女〕",
+    "pv8_wb5_myb_E": "李華〔代國公主，睿宗女〕",
+    "pv8_wb5_myb_F": "李氏〔涼國公主，睿宗女〕",
+    "pv8_wb5_myb_G": "李氏〔薛國公主，睿宗女〕",
+    "pv8_wb5_myb_H": "李氏〔鄎國公主，睿宗女〕",
+    "pv8_wb5_myb_I": "李氏〔金仙公主，睿宗女〕",
+    "pv8_wb5_myb_J": "李氏〔玉真公主，睿宗女〕",
+    "pv8_wb5_myb_K": "李氏〔霍國公主，睿宗女〕"
   },
   "dates": [
     {
@@ -382,6 +915,434 @@
       ],
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-086-guanlong-sons-m0015-father-m0000",
+      "subject_person_id": "pv8_wb5_myb",
+      "object_person_id": "1o5_fbw_ps4",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高宗八男：",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-086",
+          "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+          "chapter_id": "c-jiutangshu-086-guanlong",
+          "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+          "object_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+            "start": 0,
+            "end": 5,
+            "surface": "高宗八男："
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/086-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-086-guanlong-sons-m0015-mother-m0005",
+      "subject_person_id": "pv8_wb5_myb",
+      "object_person_id": "53v_rdd_jrj",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "則天順聖皇后生"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-086",
+          "source_id": "s-jiutangshu-086-guanlong-ws2294034",
+          "chapter_id": "c-jiutangshu-086-guanlong",
+          "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+          "subject_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0015",
+          "object_person_mention_id": "c-jiutangshu-086-guanlong:sons:m0005",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-086-guanlong:sons",
+            "start": 5,
+            "end": 12,
+            "surface": "則天順聖皇后生"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/086-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0008-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_A",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0008",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0020-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_B",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0020",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0032-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_C",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0032",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0045-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_D",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0045",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0058-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_E",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0058",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0083-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_F",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0083",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0104-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_G",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0104",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0131-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_H",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0131",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0189-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_I",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0189",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0353-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_J",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0353",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAB-m0507-father-m0000",
+      "subject_person_id": "pv8_wb5_myb_K",
+      "object_person_id": "pv8_wb5_myb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "睿宗十一女。",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0507",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAB",
+            "start": 0,
+            "end": 6,
+            "surface": "睿宗十一女。"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "諸帝公主傳在各帝女總目下分列，當條在本帝總目之內。",
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null

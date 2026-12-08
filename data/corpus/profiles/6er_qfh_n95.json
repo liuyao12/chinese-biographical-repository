@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "id": "6er_qfh_n95",
+  "canonical_person_id": "6er_qfh_n95",
+  "label": "王韶",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "王韶",
+    "子相"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 62,
+      "category": "",
+      "title": "《隋書》王韶傳選段",
+      "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-062-guanlong:wang-shao",
+        "c-suishu-062-guanlong:wang-shilong"
+      ],
+      "mention_ids": [
+        "c-suishu-062-guanlong:wang-shao:m0000",
+        "c-suishu-062-guanlong:wang-shilong:m0118"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-062-guanlong:wang-shao:m0000": "c-suishu-062-guanlong:wang-shao",
+        "c-suishu-062-guanlong:wang-shilong:m0118": "c-suishu-062-guanlong:wang-shilong"
+      },
+      "mention_id": "c-suishu-062-guanlong:wang-shao:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-062-guanlong:wang-shao:m0000",
+          "mention_ids": [
+            "c-suishu-062-guanlong:wang-shao:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-suishu-062-guanlong:wang-shilong:m0118",
+          "mention_ids": [
+            "c-suishu-062-guanlong:wang-shilong:m0118"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-062",
+      "chapter_id": "c-suishu-062-guanlong",
+      "source_id": "s-suishu-062-guanlong-ws11122965",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/062-guanlong.json",
+      "quote_span": [
+        0,
+        35
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-suishu-062-guanlong",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-062",
+      "source_id": "s-suishu-062-guanlong-ws11122965",
+      "chapter_ref": "data/corpus/suishu/062-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-suishu-062-guanlong-wang-shao-m0000-father-m0030",
+      "subject_person_id": "6er_qfh_n95",
+      "object_person_id": "c9q_ntl_t7s",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父諒",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-062",
+          "source_id": "s-suishu-062-guanlong-ws11122965",
+          "chapter_id": "c-suishu-062-guanlong",
+          "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+          "subject_person_mention_id": "c-suishu-062-guanlong:wang-shao:m0000",
+          "object_person_mention_id": "c-suishu-062-guanlong:wang-shao:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+            "start": 29,
+            "end": 31,
+            "surface": "父諒"
+          },
+          "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王韶本傳明記父諒。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-062-guanlong-wang-shilong-m0267-father-m0118",
+      "subject_person_id": "rpa_eil_ayi",
+      "object_person_id": "6er_qfh_n95",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子士隆嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-062",
+          "source_id": "s-suishu-062-guanlong-ws11122965",
+          "chapter_id": "c-suishu-062-guanlong",
+          "paragraph_id": "c-suishu-062-guanlong:wang-shilong",
+          "subject_person_mention_id": "c-suishu-062-guanlong:wang-shilong:m0267",
+          "object_person_mention_id": "c-suishu-062-guanlong:wang-shilong:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-062-guanlong:wang-shilong",
+            "start": 266,
+            "end": 270,
+            "surface": "子士隆嗣"
+          },
+          "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王韶本傳續記子士隆襲位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "6er_qfh_n95": "王韶",
+    "c9q_ntl_t7s": "王諒〔隋王韶父〕",
+    "rpa_eil_ayi": "王士隆"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-suishu-062-guanlong-wang-shao-m0000",
+      "person_id": "6er_qfh_n95",
+      "surname": "王",
+      "ming": "韶",
+      "title": null,
+      "chapter_id": "c-suishu-062-guanlong",
+      "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+      "person_mention_ids": [
+        "c-suishu-062-guanlong:wang-shao:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "隋臣王韶，字子相，自稱太原晉陽人。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-062",
+      "source_id": "s-suishu-062-guanlong-ws11122965",
+      "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+    },
+    {
+      "id": "nc-suishu-062-guanlong-wang-shilong-m0118",
+      "person_id": "6er_qfh_n95",
+      "surname": "王",
+      "ming": "韶",
+      "title": "魏國公",
+      "chapter_id": "c-suishu-062-guanlong",
+      "paragraph_id": "c-suishu-062-guanlong:wang-shilong",
+      "person_mention_ids": [
+        "c-suishu-062-guanlong:wang-shilong:m0118"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "魏國公為煬帝即位後追贈，與王韶生前項城郡公分別。",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-062",
+      "source_id": "s-suishu-062-guanlong-ws11122965",
+      "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "6er_qfh_n95"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-suishu-062-guanlong-wang-shao-m0000-father-m0030",
+      "subject_person_id": "6er_qfh_n95",
+      "object_person_id": "c9q_ntl_t7s",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父諒",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-062",
+          "source_id": "s-suishu-062-guanlong-ws11122965",
+          "chapter_id": "c-suishu-062-guanlong",
+          "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+          "subject_person_mention_id": "c-suishu-062-guanlong:wang-shao:m0000",
+          "object_person_mention_id": "c-suishu-062-guanlong:wang-shao:m0030",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-062-guanlong:wang-shao",
+            "start": 29,
+            "end": 31,
+            "surface": "父諒"
+          },
+          "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王韶本傳明記父諒。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-suishu-062-guanlong-wang-shilong-m0267-father-m0118",
+      "subject_person_id": "rpa_eil_ayi",
+      "object_person_id": "6er_qfh_n95",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子士隆嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-062",
+          "source_id": "s-suishu-062-guanlong-ws11122965",
+          "chapter_id": "c-suishu-062-guanlong",
+          "paragraph_id": "c-suishu-062-guanlong:wang-shilong",
+          "subject_person_mention_id": "c-suishu-062-guanlong:wang-shilong:m0267",
+          "object_person_mention_id": "c-suishu-062-guanlong:wang-shilong:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-062-guanlong:wang-shilong",
+            "start": 266,
+            "end": 270,
+            "surface": "子士隆嗣"
+          },
+          "quote_passage_ref": "data/corpus/suishu/062-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "王韶本傳續記子士隆襲位。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

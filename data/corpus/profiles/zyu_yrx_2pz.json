@@ -3,14 +3,93 @@
   "id": "zyu_yrx_2pz",
   "canonical_person_id": "zyu_yrx_2pz",
   "label": "宇文述（宇文化及父）",
-  "identity_note": "隋書八十五稱化及為左翊衛大將軍述之子。",
+  "identity_note": "隋書八十五稱化及為左翊衛大將軍述之子。 《舊唐書》韓王元嘉傳稱其母之父為隋大將軍述；《新唐書》同傳明書宇文述。三處提及合入本條。",
   "review": "ai_provisional",
   "names": [
-    "述"
+    "述",
+    "宇文述"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 64,
+      "category": "",
+      "title": "《舊唐書》宗室本傳選段",
+      "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-064-guanlong:yuwen-zhaoyi"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026": "c-jiutangshu-064-guanlong:yuwen-zhaoyi"
+      },
+      "mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+          "mention_ids": [
+            "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json",
+      "quote_span": [
+        0,
+        31
+      ]
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "《新唐書》韓王元嘉傳宇文述選段",
+      "paragraph_id": "c-xintangshu-079-yuwen-shu:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-079-yuwen-shu:p001"
+      ],
+      "mention_ids": [
+        "c-xintangshu-079-yuwen-shu:p001:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-079-yuwen-shu:p001:m0027": "c-xintangshu-079-yuwen-shu:p001"
+      },
+      "mention_id": "c-xintangshu-079-yuwen-shu:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-079-yuwen-shu:p001:m0027",
+          "mention_ids": [
+            "c-xintangshu-079-yuwen-shu:p001:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-079",
+      "chapter_id": "c-xintangshu-079-yuwen-shu",
+      "source_id": "s-xintangshu-079-yuwen-shu-ws2611199",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/079-yuwen-shu.json",
+      "quote_span": [
+        0,
+        32
+      ]
+    },
     {
       "number": 85,
       "category": "",
@@ -54,14 +133,61 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    },
+    {
       "chapter_id": "c-suishu-085-shenwuhua-yuwen",
       "work_id": "w-suishu",
       "book_id": "b-suishu-085",
       "source_id": "s-suishu-085-shenwuhua-yuwen-ws2180348",
       "chapter_ref": "data/corpus/suishu/085-shenwuhua-yuwen.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-079-yuwen-shu",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-079",
+      "source_id": "s-xintangshu-079-yuwen-shu-ws2611199",
+      "chapter_ref": "data/corpus/xintangshu/079-yuwen-shu.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-yuwen-zhaoyi-m0014-father-m0026",
+      "subject_person_id": "6gq_ul8_fue",
+      "object_person_id": "zyu_yrx_2pz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "述之女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0014",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+            "start": 26,
+            "end": 30,
+            "surface": "述之女也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "韓王元嘉傳明書母宇文昭儀是宇文述之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nan012-shenwuhua-h-father",
       "subject_person_id": "zyu_yrx_2pz_A",
@@ -98,15 +224,69 @@
     }
   ],
   "related_people": {
+    "6gq_ul8_fue": "宇文氏〔高祖宇文昭儀，元嘉母〕",
     "zyu_yrx_2pz": "宇文述（宇文化及父）",
     "zyu_yrx_2pz_A": "宇文化及（宇文述子）"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-064-guanlong-yuwen-zhaoyi-m0026",
+      "person_id": "zyu_yrx_2pz",
+      "surname": "宇文",
+      "ming": "述",
+      "title": null,
+      "chapter_id": "c-jiutangshu-064-guanlong",
+      "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+      "person_mention_ids": [
+        "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-064",
+      "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+      "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    }
+  ],
   "person_ids": [
     "zyu_yrx_2pz"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiapu-jiutangshu-064-guanlong-yuwen-zhaoyi-m0014-father-m0026",
+      "subject_person_id": "6gq_ul8_fue",
+      "object_person_id": "zyu_yrx_2pz",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "述之女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0014",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+            "start": 26,
+            "end": 30,
+            "surface": "述之女也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "韓王元嘉傳明書母宇文昭儀是宇文述之女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nan012-shenwuhua-h-father",
       "subject_person_id": "zyu_yrx_2pz_A",

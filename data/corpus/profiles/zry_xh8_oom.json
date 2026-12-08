@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "id": "zry_xh8_oom",
+  "canonical_person_id": "zry_xh8_oom",
+  "label": "閻毗",
+  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "review": "ai_provisional",
+  "names": [
+    "毗"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 61,
+      "category": "",
+      "title": "《北史》關隴人物選段",
+      "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-061-guanlong:yan-marriage"
+      ],
+      "mention_ids": [
+        "c-beishi-061-guanlong:yan-marriage:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-061-guanlong:yan-marriage:m0017": "c-beishi-061-guanlong:yan-marriage"
+      },
+      "mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+          "mention_ids": [
+            "c-beishi-061-guanlong:yan-marriage:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "chapter_id": "c-beishi-061-guanlong",
+      "source_id": "s-beishi-061-guanlong-ws11123013",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/061-guanlong.json",
+      "quote_span": [
+        0,
+        26
+      ]
+    },
+    {
+      "number": 77,
+      "category": "",
+      "title": "《舊唐書》關隴人物選段",
+      "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA"
+      },
+      "mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
+          "mention_ids": [
+            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-077",
+      "chapter_id": "c-jiutangshu-077-guanlong",
+      "source_id": "s-jiutangshu-077-guanlong-ws2176917",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/077-guanlong.json",
+      "quote_span": [
+        0,
+        49
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-061-guanlong",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "source_id": "s-beishi-061-guanlong-ws11123013",
+      "chapter_ref": "data/corpus/beishi/061-guanlong.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-077-guanlong",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-077",
+      "source_id": "s-jiutangshu-077-guanlong-ws2176917",
+      "chapter_ref": "data/corpus/jiutangshu/077-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0017-father-m0012",
+      "subject_person_id": "zry_xh8_oom",
+      "object_person_id": "wos_zi6_5fi",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "慶第十二子毗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 12,
+            "end": 18,
+            "surface": "慶第十二子毗"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻慶本傳明書閻毗是第十二子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0021-spouse-m0017",
+      "subject_person_id": "5cf_glc_n98",
+      "object_person_id": "zry_xh8_oom",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "毗尚帝女清都公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0021",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 17,
+            "end": 25,
+            "surface": "毗尚帝女清都公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻慶本傳明書閻毗尚清都公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-077-guanlong-bio-tan-yan-001-AA-m0000-father-m0015",
+      "subject_person_id": "e4i_8as_0gk",
+      "object_person_id": "zry_xh8_oom",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "毗之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-guanlong-ws2176917",
+          "chapter_id": "c-jiutangshu-077-guanlong",
+          "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
+          "subject_person_mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0000",
+          "object_person_mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
+            "start": 15,
+            "end": 19,
+            "surface": "毗之子也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/077-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻立德本傳明書父毗。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "5cf_glc_n98": "宇文氏〔清都公主〕",
+    "e4i_8as_0gk": "閻立德",
+    "wos_zi6_5fi": "閻慶",
+    "zry_xh8_oom": "閻毗"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-061-guanlong-yan-marriage-m0017",
+      "person_id": "zry_xh8_oom",
+      "surname": "閻",
+      "ming": "毗",
+      "title": null,
+      "chapter_id": "c-beishi-061-guanlong",
+      "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+      "person_mention_ids": [
+        "c-beishi-061-guanlong:yan-marriage:m0017"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "source_id": "s-beishi-061-guanlong-ws11123013",
+      "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "zry_xh8_oom"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0017-father-m0012",
+      "subject_person_id": "zry_xh8_oom",
+      "object_person_id": "wos_zi6_5fi",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "慶第十二子毗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 12,
+            "end": 18,
+            "surface": "慶第十二子毗"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻慶本傳明書閻毗是第十二子。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0021-spouse-m0017",
+      "subject_person_id": "5cf_glc_n98",
+      "object_person_id": "zry_xh8_oom",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "毗尚帝女清都公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-guanlong-ws11123013",
+          "chapter_id": "c-beishi-061-guanlong",
+          "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+          "subject_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0021",
+          "object_person_mention_id": "c-beishi-061-guanlong:yan-marriage:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-guanlong:yan-marriage",
+            "start": 17,
+            "end": 25,
+            "surface": "毗尚帝女清都公主"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻慶本傳明書閻毗尚清都公主。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiapu-jiutangshu-077-guanlong-bio-tan-yan-001-AA-m0000-father-m0015",
+      "subject_person_id": "e4i_8as_0gk",
+      "object_person_id": "zry_xh8_oom",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "毗之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-guanlong-ws2176917",
+          "chapter_id": "c-jiutangshu-077-guanlong",
+          "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
+          "subject_person_mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0000",
+          "object_person_mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
+            "start": 15,
+            "end": 19,
+            "surface": "毗之子也"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/077-guanlong.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "閻立德本傳明書父毗。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}
