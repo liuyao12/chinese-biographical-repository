@@ -1,6 +1,6 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
-import {axisMarks, lifespan, nextRelatives, timelineName, visibleTimeline} from '../assets/cbr-family-timeline.js';
+import {axisMarks, lifespan, nextRelatives, timelineName, titlePeriods, visibleTimeline} from '../assets/cbr-family-timeline.js';
 
 test('uses exact source years, keeps missing endpoints open and labels BCE across the era boundary', () => {
   const date = year_label => ({year_label});
@@ -55,4 +55,13 @@ test('uses the structured title and surname without duplicating a dynasty or tru
   assert.equal(timelineName({name:{surname:'劉',ming:'邦',dynasty:'漢',title:'高祖'}}), '[漢]高祖 劉邦');
   assert.equal(timelineName({name:{surname:'李',ming:'淵',dynasty:'唐',title:'唐高祖'}}), '唐高祖 李淵');
   assert.equal(timelineName({label:'竇氏（唐太穆皇后）',name:{surname:'竇',dynasty:'唐',title:'太穆皇后'}}), '[唐]太穆皇后 竇氏');
+});
+
+test('plots dated titles independently of birth and death and converts BCE once', () => {
+  const person = {title_holdings:[
+    {title:'王',start_year:-4,end_year:1,kind:'royal_rank',dynasty:'漢'},
+    {title:'爵',start_year:0,end_year:9},
+  ]};
+  assert.deepEqual(lifespan(person), {birth:null,death:null});
+  assert.deepEqual(titlePeriods(person), [{title:'王',start:-3,end:1,kind:'royal_rank',dynasty:'漢'}]);
 });

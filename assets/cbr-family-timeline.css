@@ -49,6 +49,7 @@
 .timeline-legend .timeline-spouse { border-top: 2px dotted #8f6869; }
 .timeline-legend .timeline-adoptive { border-top: 2px dashed #857e94; }
 .timeline-legend .timeline-tentative { border-top: 2px dotted #92682d; }
+.timeline-legend .timeline-title-key { border-top: 4px solid #bc9349; }
 .timeline-scroll { position: relative; height: clamp(23rem, 62vh, 52rem); overflow: auto; }
 .timeline-scroll:focus-visible { outline: 2px solid #8a533d; outline-offset: -2px; }
 .timeline-canvas { position: relative; min-width: 100%; min-height: 100%; }
@@ -107,7 +108,7 @@
   overflow: hidden;
 }
 .timeline-date-point { width: 6px; }
-.timeline-period { position: absolute; bottom: 0; height: 6px; background: #779ea1; }
+.timeline-period { position: absolute; bottom: -6px; height: 5px; border-radius: 1px; background: #779ea1; }
 .timeline-imperial { background: #bc9349; }
 .timeline-person, .timeline-toggle { position: relative; cursor: pointer; font: inherit; color: inherit; }
 .timeline-person {

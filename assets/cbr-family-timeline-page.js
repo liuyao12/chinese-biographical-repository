@@ -1,7 +1,7 @@
 import {escapeHTML as h} from './core.js';
 import {applyTranslations, bindText, t, ui} from './i18n.js';
 import {loadPersonSummary} from './person-summary.js';
-import {adjacentFamily, axisMarks, lifespan, nextRelatives, timelineName, timelineURL, visibleTimeline} from './cbr-family-timeline.js';
+import {adjacentFamily, axisMarks, lifespan, nextRelatives, timelineName, timelineURL, titlePeriods, visibleTimeline} from './cbr-family-timeline.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -26,7 +26,6 @@ let failure = '';
 const relativesOf = person => [...new Set(adjacentFamily(person).map(entry => entry.id))];
 const profileURL = id => 'person.html#' + encodeURIComponent(id);
 const yearLabel = year => year <= 0 ? t('{year} BCE', {year: 1 - year}) : String(year);
-const titleYear = year => year < 0 ? year + 1 : year;
 const activeAction = () => document.activeElement?.dataset.action;
 const activePerson = () => document.activeElement?.dataset.person;
 
@@ -67,7 +66,11 @@ function branchAction(person) {
 
 function placeNodes(rows) {
   const dates = new Map(rows.map(person => [person.id, lifespan(person)]));
+  const holdings = new Map(rows.map(person => [person.id, titlePeriods(person)]));
   const years = [...dates.values()].flatMap(date => [date.birth, date.death]).filter(year => year !== null);
+  for (const periods of holdings.values()) {
+    for (const {start, end} of periods) years.push(start, end);
+  }
   const first = (years.length ? Math.min(...years) : 1) - 6;
   const last = (years.length ? Math.max(...years) : first) + 32;
   const lane = years.length ? undatedWidth : 0;
@@ -75,26 +78,28 @@ function placeNodes(rows) {
   const x = year => lane + 20 + (year - first) * scale;
   positions = new Map(rows.map((person, i) => {
     const {birth, death} = dates.get(person.id);
-    const dated = birth !== null || death !== null;
+    const periods = holdings.get(person.id);
+    const anchor = birth ?? death ?? periods[0]?.start;
+    const dated = anchor !== undefined;
     const complete = birth !== null && death !== null;
-    const start = dated ? x(birth ?? death) : 42;
+    const start = dated ? x(anchor) : 42;
     const length = complete ? Math.max(5, x(death) - start) : 0;
-    return [person.id, {start, length, y:axisHeight + 29 + i * rowHeight, dated, complete, birth, death}];
+    return [person.id, {start, length, y:axisHeight + 29 + i * rowHeight, dated, complete, birth, death, periods}];
   }));
   const lastNode = Math.max(...Array.from(positions.values(), p => p.start));
   return {x, first, last, lane, width:Math.max(x(last), lastNode + 265), height:axisHeight + rows.length * rowHeight + 8};
 }
 
-function barHTML(person, point, x) {
-  if (!point.complete) return point.dated ? '<i class="timeline-date-point"></i>' : '';
-  const periods = (person.title_holdings || []).flatMap(holding => {
-    const start = Math.max(point.birth, titleYear(holding.start_year));
-    const end = Math.min(point.death, titleYear(holding.end_year));
-    if (!Number.isFinite(start) || !Number.isFinite(end) || end < start) return [];
-    return ['<i class="timeline-period ' + (holding.kind === 'imperial_rank' ? 'timeline-imperial' : '') +
-      '" style="left:' + (x(start) - point.start) + 'px;width:' + Math.min(point.length, Math.max(2, x(end) - x(start))) + 'px"></i>'];
+function barHTML(point, x) {
+  const life = point.complete ? '<i class="timeline-lifespan" style="width:' + point.length + 'px"></i>'
+    : point.birth !== null || point.death !== null ? '<i class="timeline-date-point"></i>' : '';
+  const periods = point.periods.map(period => {
+    const name = [period.dynasty, period.title].filter(Boolean).join(' ');
+    return '<i class="timeline-period ' + (period.kind === 'imperial_rank' ? 'timeline-imperial' : '') +
+      '" style="left:' + (x(period.start) - point.start) + 'px;width:' + Math.max(3, x(period.end) - x(period.start)) +
+      'px" title="' + h(name + ' · ' + yearLabel(period.start) + '–' + yearLabel(period.end)) + '"></i>';
   });
-  return '<i class="timeline-lifespan" style="width:' + point.length + 'px">' + periods.join('') + '</i>';
+  return life + periods.join('');
 }
 
 function nodeHTML(person, layout) {
@@ -108,7 +113,7 @@ function nodeHTML(person, layout) {
   return '<div class="timeline-node timeline-' + gender + (point.dated ? '' : ' timeline-undated') +
     (point.complete ? '' : ' timeline-incomplete') + (person.id === root ? ' timeline-focus' : '') +
     '" data-node="' + h(person.id) + '" style="left:' + point.start + 'px;top:' + point.y + 'px">' +
-    barHTML(person, point, layout.x) +
+    barHTML(point, layout.x) +
     '<button type="button" class="timeline-person" data-action="select" data-person="' + h(person.id) +
     '" aria-pressed="' + (person.id === selected) + '" title="' + h(name + ' · ' + years) +
     '"><span class="timeline-name">' + h(name) + '</span><span class="timeline-years">' + h(years) + '</span></button>' +
@@ -159,9 +164,9 @@ function dateRows(label, entries) {
 function detailHTML(person) {
   const dates = dateRows('Birth', person.life?.birth) + dateRows('Death', person.life?.death);
   const action = branchAction(person);
-  const periods = (person.title_holdings || []).map(holding => '<li><span>' +
+  const periods = titlePeriods(person).map(holding => '<li><span>' +
     h([holding.dynasty, holding.title].filter(Boolean).join(' ')) + '</span><small>' +
-    h(yearLabel(titleYear(holding.start_year)) + '–' + yearLabel(titleYear(holding.end_year))) + '</small></li>');
+    h(yearLabel(holding.start) + '–' + yearLabel(holding.end)) + '</small></li>');
   return '<div class="timeline-detail-header"><h2>' + h(timelineName(person)) + '</h2>' +
     (person.jiguan?.length ? '<p>' + h(person.jiguan.join(' · ')) + '</p>' : '') + '</div>' +
     (dates ? '<dl>' + dates + '</dl>' : '<p>' + ui('Dates unrecorded') + '</p>') +

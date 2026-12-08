@@ -53,6 +53,18 @@ export function lifespan(person) {
   return birth !== null && death !== null && death < birth ? {birth: null, death: null} : {birth, death};
 }
 
+export function titlePeriods(person) {
+  const validYear = year => Number.isSafeInteger(year) && year !== 0;
+  const axisYear = year => year < 0 ? year + 1 : year;
+  return (person.title_holdings || [])
+    .filter(holding => validYear(holding.start_year) && validYear(holding.end_year)
+      && holding.start_year <= holding.end_year)
+    .map(holding => ({
+      start: axisYear(holding.start_year), end: axisYear(holding.end_year),
+      title: holding.title, dynasty: holding.dynasty, kind: holding.kind,
+    }));
+}
+
 export function timelineName(person) {
   const names = person.name || {};
   const clanLabel = names.surname && !names.ming && person.label?.startsWith(names.surname + '氏')
