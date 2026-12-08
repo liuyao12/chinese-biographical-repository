@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="沿時間軸瀏覽 CBR 歷史人物、親屬與史料。">
+  <script src="assets/locale-init.js"></script>
+  <title>世系圖 · 人文</title>
+  <link rel="stylesheet" href="assets/profile.css">
+  <link rel="stylesheet" href="assets/cbr-person-page.css">
+  <link rel="stylesheet" href="assets/public-reading.css">
+  <link rel="stylesheet" href="assets/cbr-family-timeline.css">
+</head>
+<body class="timeline-document">
+  <header class="person-site-header">
+    <a class="brand" href="./"><span lang="zh-Hant">人文</span><span>REN-WEN</span></a>
+    <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
+      <a href="./?section=sources" data-i18n="Book catalogue">史書目錄</a>
+      <a href="cbr.html" data-i18n="Person index">人物索引</a>
+      <a href="timeline.html" aria-current="page" data-i18n="Family timeline">世系圖</a>
+    </nav>
+  </header>
+  <main class="timeline-shell">
+    <header class="timeline-heading">
+      <div>
+        <h1 data-i18n="Family timeline">世系圖</h1>
+        <p id="timeline-subject" hidden></p>
+      </div>
+      <nav class="timeline-roots" aria-label="起始人物" data-i18n-aria-label="Starting profiles">
+        <a href="#yqp_nlb_p1p_A">漢高祖 劉邦</a>
+        <a href="#2b3_f0j_0m0">唐高祖 李淵</a>
+        <a href="cbr.html" data-i18n="Find another person">尋找其他人物</a>
+      </nav>
+    </header>
+    <p id="timeline-status" class="timeline-status" role="status"></p>
+    <div id="timeline-workspace" class="timeline-workspace" hidden>
+      <section class="timeline-frame" aria-label="時間軸" data-i18n-aria-label="Timeline chart">
+        <div class="timeline-tools">
+          <ul class="timeline-legend">
+            <li><i></i><span data-i18n="Parents and children">父母與子女</span></li>
+            <li><i class="timeline-spouse"></i><span data-i18n="Spouses">配偶</span></li>
+            <li><i class="timeline-adoptive"></i><span data-i18n="Adoptive or dynastic">收養或宗統</span></li>
+            <li><i class="timeline-tentative"></i><span data-i18n="Provisional connection">暫定連接</span></li>
+          </ul>
+          <button type="button" id="timeline-center" data-i18n="Locate focus">定位中心人物</button>
+        </div>
+        <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region"
+             aria-label="可捲動的世系圖" data-i18n-aria-label="Scrollable family timeline"></div>
+      </section>
+      <aside id="timeline-details" class="timeline-details" aria-label="人物摘要" data-i18n-aria-label="Person summary"></aside>
+    </div>
+  </main>
+  <script type="module" src="assets/cbr-family-timeline-page.js"></script>
+</body>
+</html>
