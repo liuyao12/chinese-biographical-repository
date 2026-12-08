@@ -618,6 +618,18 @@
       "url": "https://www.beilin-museum.com/index.php?a=index&aid=2529&c=View&m=home",
       "access_scope": "據西安碑林博物館藏品說明所錄四字，開字轉繁體；此為棺上刻字。",
       "human_reviewed": false
+    },
+    "r-epitaph-duguxin-image": {
+      "title": "中國國家博物館藏獨孤信墓誌",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252119.shtml",
+      "access_scope": "已核對公開誌石圖版正文。",
+      "human_reviewed": false
+    },
+    "r-epitaph-lijiancheng-image": {
+      "title": "王連龍釋李建成墓誌及圖版二",
+      "url": "https://www.fx361.com/page/2014/0424/21656974.shtml",
+      "access_scope": "已核對公開誌石圖版正文。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -204912,6 +204924,103 @@
         "status": "not_researched",
         "assertions": []
       }
+    },
+    "w-epitaph-duguxin": {
+      "work_id": "w-epitaph-duguxin",
+      "title": "獨孤信墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 557,
+              "end_year": 557,
+              "month": 4,
+              "precision": "month"
+            },
+            "place_as_reported": "石安之北原",
+            "source_expression": "四月壬申葬于石安之北原",
+            "reference_ids": [
+              "r-epitaph-duguxin-image"
+            ],
+            "qualification": "據誌石原紀年換算年號年度，未換算西曆月日。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "date": {
+              "calendar": "common_era_year",
+              "year_numbering": "astronomical",
+              "start_year": 1953,
+              "end_year": 1953,
+              "precision": "year"
+            },
+            "place_as_reported": "陝西省咸陽市底張灣",
+            "reference_ids": [
+              "r-epitaph-duguxin-image"
+            ],
+            "qualification": "據中國國家博物館館藏著錄。"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-epitaph-lijiancheng": {
+      "work_id": "w-epitaph-lijiancheng",
+      "title": "李建成墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 628,
+              "end_year": 628,
+              "month": 1,
+              "precision": "day",
+              "day": 13
+            },
+            "place_as_reported": "雍州長安縣之高陽原",
+            "source_expression": "貞觀二年歲次戊子正月己酉朔十三日辛酉",
+            "reference_ids": [
+              "r-epitaph-lijiancheng-image"
+            ],
+            "qualification": "據誌石原紀年換算年號年度，未換算西曆月日。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
     }
   },
   "text_bases": {
@@ -224638,6 +224747,28 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "維基文庫固定數位見證。所據刻本及影像未核。"
+    },
+    "s-epitaph-duguxin-image": {
+      "source_id": "s-epitaph-duguxin-image",
+      "work_id": "w-epitaph-duguxin",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-duguxin-image"
+      ],
+      "note": "據已核讀的公開圖版，原石不在本庫。"
+    },
+    "s-epitaph-lijiancheng-image": {
+      "source_id": "s-epitaph-lijiancheng-image",
+      "work_id": "w-epitaph-lijiancheng",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-lijiancheng-image"
+      ],
+      "note": "據已核讀的公開圖版，原石不在本庫。"
     }
   }
 }

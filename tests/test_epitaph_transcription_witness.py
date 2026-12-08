@@ -2,6 +2,26 @@ import unittest,json,copy,tempfile,shutil
 from pathlib import Path
 from scripts.epitaph_transcription_witness import errors
 ROOT=Path(__file__).resolve().parents[1]
+
+
+class FullInscriptionImageWitness(unittest.TestCase):
+    def test_records_distinguish_photograph_and_rubbing_from_direct_access(self):
+        catalogue = json.loads((ROOT / 'registry/works.json').read_text())
+        works = {work['id']: work for work in catalogue['works']}
+        books = {book['id']: book for work in works.values() for book in work['books']}
+        for slug, expected_image in [('duguxin', 'stone_photograph'), ('lijiancheng', 'published_rubbing')]:
+            with self.subTest(epitaph=slug):
+                chapter = json.loads((ROOT / f'corpus/epitaph-{slug}/full.json').read_text())
+                metadata = chapter['source']['transcription_witness']
+                self.assertEqual(metadata['image_kind'], expected_image)
+                self.assertEqual(errors(chapter, ROOT, works, books), [])
+                unlocated = copy.deepcopy(chapter)
+                unlocated['paragraphs'][0].pop('witness_locator')
+                self.assertTrue(errors(unlocated, ROOT, works, books))
+                metadata['original_object_accessed'] = True
+                self.assertTrue(errors(chapter, ROOT, works, books))
+
+
 class ModernEpitaphWitness(unittest.TestCase):
  def setUp(self):
   self.c=json.loads((ROOT/'corpus/epitaph-wangminzhi/full.json').read_text());cat=json.loads((ROOT/'registry/works.json').read_text());self.works={w['id']:w for w in cat['works']};self.books={b['id']:b for w in cat['works']for b in w['books']}

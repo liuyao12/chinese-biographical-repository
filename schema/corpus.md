@@ -270,6 +270,8 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 單方墓誌可保存外部拓片的核讀節錄。圖版的連結與指紋存於 `source.image_witnesses`，每段以 `witness_locator` 記圖版與版面位置。葬句省略年號時，換算證據保留同人同篇的前文年號及葬句原語，各筆事件仍引用自己所在的段落。誌文「春秋」報齡與同一來源的死亡事件相連，數值照錄。
 
+核讀完整誌面可用 `transcription_witness.kind: inscription_image_full_text` 與 `scope: complete_inscribed_face`，並以 `image_kind` 區分原石照片及刊布拓片。誌蓋是否已讀仍依收錄範圍分記。核讀圖版不等同接觸原件。
+
 逐人 JSON 的 `person_source_preferences` 保存按人、按欄位的首選。每項含 `field`、`preferred_record_id`、`alternative_record_ids` 與判讀理由。欄位可為 `zi`、`age_at_death`、`death` 或 `father`。各 ID 對應逐人檔中已收錄的同人同欄位原始陳述，選讀不刪原證。
 
 配偶陳述的 `corroborating_evidence` 可收錄對讀的題署、名段、婚嫁語境及合葬線索。每筆保留作品、卷篇、來源、段落與原句，`role` 指出該句的作用。原 `evidence` 仍保存直接證明配偶關係的見證；對讀文句不另生成配偶或親子斷言。

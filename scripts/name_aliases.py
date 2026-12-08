@@ -3,7 +3,7 @@
 TYPED_FIELDS = ('zi', 'hao', 'xiaozhi', 'xiaoming', 'former_ming')
 FORM_TYPES = {
     '一字': 'zi', '本字': 'former_zi', '字': 'zi', '號': 'hao',
-    '小字': 'xiaozhi', '小名': 'xiaoming', '初名': 'former_ming',
+    '小字': 'xiaozhi', '小名': 'xiaoming', '初名': 'former_ming', '本名': 'former_ming',
 }
 
 

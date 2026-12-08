@@ -184,18 +184,21 @@
       "category": "",
       "title": "《舊唐書》宗室本傳選段",
       "paragraph_id": "c-jiutangshu-064-guanlong:sons",
-      "count": 1,
-      "raw_count": 1,
+      "count": 2,
+      "raw_count": 2,
       "duplicate_count": 0,
       "counting_policy": "independent_fixed_witness_occurrences",
       "paragraph_ids": [
+        "c-jiutangshu-064-guanlong:jiancheng-initial-titles",
         "c-jiutangshu-064-guanlong:sons"
       ],
       "mention_ids": [
-        "c-jiutangshu-064-guanlong:sons:m0000"
+        "c-jiutangshu-064-guanlong:sons:m0000",
+        "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006"
       ],
       "mention_paragraph_ids": {
-        "c-jiutangshu-064-guanlong:sons:m0000": "c-jiutangshu-064-guanlong:sons"
+        "c-jiutangshu-064-guanlong:sons:m0000": "c-jiutangshu-064-guanlong:sons",
+        "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006": "c-jiutangshu-064-guanlong:jiancheng-initial-titles"
       },
       "mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
       "occurrence_groups": [
@@ -203,6 +206,13 @@
           "canonical_mention_id": "c-jiutangshu-064-guanlong:sons:m0000",
           "mention_ids": [
             "c-jiutangshu-064-guanlong:sons:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006",
+          "mention_ids": [
+            "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006"
           ],
           "kind": "paragraph"
         }
@@ -1694,6 +1704,46 @@
       "status": "source_attested",
       "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-jiancheng-gaozu",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "2b3_f0j_0m0",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0000",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles",
+            "start": 6,
+            "end": 10,
+            "surface": "高祖長子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "interpretation_note": "本傳明載李建成為高祖之長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },
@@ -3866,6 +3916,46 @@
       "status": "source_attested",
       "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-jiancheng-gaozu",
+      "subject_person_id": "2b3_f0j_0m0_A",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "2b3_f0j_0m0",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles",
+          "subject_person_mention_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0000",
+          "object_person_mention_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-064-guanlong:jiancheng-initial-titles",
+            "start": 6,
+            "end": 10,
+            "surface": "高祖長子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/064-guanlong.json"
+        }
+      ],
+      "interpretation_note": "本傳明載李建成為高祖之長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },

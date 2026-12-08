@@ -24,6 +24,12 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'guanlong_photo_life_and_family':
+  try:
+   from .guanlong_epitaph_photos import validate
+  except ImportError:
+   from guanlong_epitaph_photos import validate
+  return validate(c, rs, b)
  if b.get('kind') in ('epitaph_named_three_ancestor_clauses','epitaph_princess_named_ancestry'):
   try:
    from .epitaph_guanlong import validate
