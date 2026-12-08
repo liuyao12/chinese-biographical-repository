@@ -95,7 +95,7 @@ export async function generator(root) {
  const mod=async name=>import(pathToFileURL(path.join(CODE_ROOT,'assets',name)).href);
  const [
    {traceFamily},
-   {summarizeNameComponents, nameAliases},
+   {summarizeNameComponents, nameAliases, displayPersonalName},
    {summarizeLife, ageLabel, lifeYearLabel, sourceDateLabel}
  ] = await Promise.all(
    ['person-family.js', 'name-components.js', 'person-life.js'].map(mod)
@@ -174,11 +174,11 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if(p.unresolved_identity_cases?.length)out.identity_unresolved=true;
   if(p.identity_distinctions?.length)out.identity_distinctions_present=true;
   if(p.addresses?.length)out.addresses=p.addresses.map(x=>pick(x,['kind','place','place_name','source_term','label','status','interpretation_note']));
-  const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=names?.clan_style?.value||names?.full_name||(names?`${names.surname||''}${names.ming||''}`:'');
+  const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&!names.hala&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=displayPersonalName(names);
   out.heading=title&&names&&name.canHead&&!partial&&personal?`${title.title} ${personal}`:partial?p.label:names&&name.canHead?`${names.title||''} ${personal}`.trim()||p.label:p.label;
   // Keep the resolved components available even when a partial surname or
   // an unresolved reading requires the reader to show the original heading.
-  const nameFields = pick(names, ['surname', 'ming', 'full_name']);
+  const nameFields = pick(names, ['surname', 'ming', 'full_name', 'hala', 'mukun']);
   if (names?.clan_style?.value) nameFields.clan_style = names.clan_style.value;
   let displayTitle = title?.title || names?.title
     || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);

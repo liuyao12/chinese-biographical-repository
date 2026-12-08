@@ -112,7 +112,12 @@ test('post-Han courts retain each title source and use the verified family relat
  assert.equal(wu.gender, 'female');
  assert.deepEqual(wu.name, {surname:'武',ming:'曌',title:'則天皇帝',dynasty:'周'});
  const puyi = await g.project(await g.load('38v_rqt_2j8'));
- assert.deepEqual(puyi.name, {surname:'愛新覺羅',ming:'溥儀',title:'皇帝',dynasty:'清'});
+ assert.deepEqual(puyi.name, {hala:'愛新覺羅',ming:'溥儀',title:'皇帝',dynasty:'清'});
+ assert.deepEqual(puyi.jiguan, []);
+ const temujin = await g.project(await g.load('gal_56b_ihz'));
+ assert.equal(temujin.name.hala, '奇渥溫');
+ assert.equal(temujin.name.ming, '鐵木真');
+ assert.equal(temujin.name.mukun, undefined);
 });
 
 test('imperial family branches include the cited parents and reciprocal cross-house marriages', async () => {

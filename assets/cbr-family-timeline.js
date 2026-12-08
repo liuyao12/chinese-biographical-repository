@@ -19,5 +19,6 @@ export function timelineName(person) {
   const fullName = names.full_name || names.clan_style || clanLabel || [names.surname, names.ming].filter(Boolean).join('');
   const title = names.title && (names.dynasty && !names.title.startsWith(names.dynasty)
     ? '[' + names.dynasty + ']' + names.title : names.title);
-  return title && fullName ? title + ' ' + fullName : person.heading || person.label;
+  const clan = names.hala ? '〔' + names.hala + '〕' : '';
+  return title && (fullName || clan) ? title + ' ' + clan + (fullName || '氏') : person.heading || person.label;
 }

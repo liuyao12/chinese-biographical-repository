@@ -11,6 +11,24 @@ except ImportError:
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def validate_clan_names(name):
+    """Keep clan and lineage labels tied to the name record's cited wording."""
+    for field, scope in (('hala', 'primary_clan_attestation'), ('mukun', 'primary_lineage_attestation')):
+        source_field = field + '_source_form'
+        if field not in name and source_field not in name:
+            continue
+        value = name.get(field)
+        form = name.get(source_field, value)
+        if not all(isinstance(text, str) and text.strip() and text == text.strip()
+                   for text in (value, form)):
+            raise ValueError(f'{field} 氏族或支系構件須有確切字串與來源寫法')
+        quotes = [name.get('quote', '')]
+        quotes.extend(reference.get('quote', '') for reference in name.get('references', [])
+                      if reference.get('scope') == scope)
+        if not any(isinstance(quote, str) and form in quote for quote in quotes):
+            raise ValueError(f'{field} 氏族或支系構件缺可核對的來源字詞')
+
+
 def validate_clan_style(name, paragraph=None, relations=()):
     """A clan appellation preserves an unknown ming; it is not an unsplit name."""
     if 'clan_style' not in name:
@@ -439,6 +457,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
             distinctions.append(dict(decision, evidence=evidence))
     enriched_names = []
     for name in name_components:
+        validate_clan_names(name)
         name_paragraph = paragraphs.get(name.get('paragraph_id'))
         if 'component_source_binding' in name:
             try:from .received_family_names import source_component_valid

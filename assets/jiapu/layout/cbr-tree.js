@@ -100,7 +100,9 @@ function toTreePerson(profile) {
   const title = name ? name.title || '' : legacyTitle;
   const surname = name?.surname || '';
   const fullName = name?.full_name || '';
-  const firstname = name
+  const hala = name?.hala || '';
+  const firstname = hala && !name.ming && !fullName && !surname
+    ? '氏' : name
     ? name.ming || (surname
       ? (fullName.startsWith(surname) ? fullName.slice(surname.length) : '')
       : name.clan_style || fullName || (heading === title ? '' : legacyName))
@@ -119,7 +121,7 @@ function toTreePerson(profile) {
   const mother = publishedLinks(family.mother);
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
-    title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hometown: profile.jiguan || [],
+    title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
     addendum: sourceContext ? '' : note?.[0] || '', bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',

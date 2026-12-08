@@ -2,7 +2,7 @@
 import argparse,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-NAME_FIELDS=('id','person_id','surname','ming','full_name','zi','hao','xiaozhi','xiaoming','former_ming','additional_names','title','chapter_id','paragraph_id','person_mention_id','source_id','work_id','book_id')
+NAME_FIELDS=('id','person_id','surname','ming','full_name','hala','mukun','zi','hao','xiaozhi','xiaoming','former_ming','additional_names','title','chapter_id','paragraph_id','person_mention_id','source_id','work_id','book_id')
 POSTHUMOUS={'posthumous_grant','posthumous_enfeoffment','posthumous_name','posthumous_only','posthumous_attestation'}
 
 def text(v):return v.strip()if isinstance(v,str)and v.strip()else None

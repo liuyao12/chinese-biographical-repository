@@ -14,7 +14,7 @@ export function summarizeNameComponents(value, preferredReadings = []) {
     return choices.length === 1 ? {...n, ming:choices[0].preferred_value} : n;
   });
   const names = {}, conflicts = [];
-  const fields = ['surname','ming','zi','xiaozhi','xiaoming','hao','former_ming','full_name'];
+  const fields = ['surname','ming','zi','xiaozhi','xiaoming','hao','former_ming','full_name','hala','mukun'];
   for (const field of fields) {
     const values = [...new Set(displayRecords.map(x => text(x[field])).filter(Boolean))];
     if (values.length === 1) names[field] = values[0];
@@ -57,4 +57,10 @@ export function nameAliases(names) {
     if (!seen.has(key)) {seen.add(key);result.push(item);}
   }
   return result;
+}
+
+export function displayPersonalName(names) {
+  if (!names) return '';
+  const given = names.clan_style?.value || names.full_name || (names.surname || '') + (names.ming || '');
+  return names.hala ? '〔' + names.hala + '〕' + (given || '氏') : given;
 }

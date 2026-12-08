@@ -1,6 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-timeline.js';
+import {getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 
 test('keeps the CBR profile link and structured title', () => {
@@ -35,4 +36,19 @@ test('the native CBR adapter fetches a collapsed branch only on expansion', asyn
   await tree.expand('a',{},1);
   assert.deepEqual(requested,['a','b','c']);
   assert.deepEqual(tree.project().people['cbr:a'].childOrder,['cbr:b','cbr:c']);
+});
+
+test('uses hala alone in the bracket slot and preserves real native place and mukun', async () => {
+  const profile = {id:'a',label:'甲',family:{},name:{
+    title:'王',ming:'甲',hala:'奇渥溫',mukun:'乙支',
+  },jiguan:['故地']};
+  const tree = createCbrTree({load:async () => profile});
+  await tree.open('a',{view:{},fits:()=>true,update() {}});
+  const person = tree.project().people['cbr:a'];
+  assert.equal(person.hala, '奇渥溫');
+  assert.equal(person.mukun, '乙支');
+  assert.deepEqual(person.hometown, ['故地']);
+  assert.equal(getTreeDisplayParts(person,true,'').hometownPrefix, '〔奇渥溫〕');
+  assert.equal(getTreeDisplayParts(person,true,'奇渥溫',{visibleFatherHometownDisplay:'奇渥溫'}).hometownPrefix,'');
+  assert.equal(timelineName(profile), '王 〔奇渥溫〕甲');
 });
