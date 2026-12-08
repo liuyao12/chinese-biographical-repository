@@ -32,7 +32,7 @@
 | `cqk_f8b_cjq` | 王懋（王懿自述遠祖） | [《南史・王懿　到彥之　垣護之　張興世》][1251]、[《宋書・趙倫之 王懿 張邵》][1796]、[《宋書・趙倫之 王懿 張邵》][1795] | [JSON](cqk_f8b_cjq.json) |
 | `cqw_m1b_mk5` | 勝（陳哀公子） | [《史記・陳杞世家》][1565] | [JSON](cqw_m1b_mk5.json) |
 | `cr0_fch_0al` | 高璉（高麗國王） | [《南齊書・蠻 東南夷》][1071] | [JSON](cr0_fch_0al.json) |
-| `cr3_n7l_ek6` | 庶長改 | [《史記・秦本紀》][1551]、[《史記・六國年表》][2165] | [JSON](cr3_n7l_ek6.json) |
+| `cr3_n7l_ek6` | 庶長改 | [《史記・秦本紀》][1551]、[《史記・六國年表》][2166] | [JSON](cr3_n7l_ek6.json) |
 | `cr8_680_e64` | 阿卜珍（楊靈珍弟） | [《南齊書・芮芮虜 河南 氐 羌》][1073] | [JSON](cr8_680_e64.json) |
 | `crm_jt7_xth` | 孔子 | [《史記・滑稽列傳》][1655] | [JSON](crm_jt7_xth.json) |
 | `cro_tts_m6w` | 楊條 | [《三國志・諸夏侯曹傳》][1368] | [JSON](cro_tts_m6w.json) |
@@ -93,7 +93,7 @@
 | `d0a_3db_9aa` | 王納 | [《晉書・王湛 荀崧 范汪 劉惔 張憑 韓伯》][571] | [JSON](d0a_3db_9aa.json) |
 | `d0b_4b8_d5a` | 孔岩 | [《晉書・庾亮》][560] | [JSON](d0b_4b8_d5a.json) |
 | `d0b_8uf_u5w` | 郤宛 | [《史記・伍子胥列傳》][1595] | [JSON](d0b_8uf_u5w.json) |
-| `d0c_mzc_xon` | 魏無忌 | [《史記・六國年表》][2165] | [JSON](d0c_mzc_xon.json) |
+| `d0c_mzc_xon` | 魏無忌 | [《史記・六國年表》][2166] | [JSON](d0c_mzc_xon.json) |
 | `d0r_r0x_qxb` | 楊文德（楊難當從兄子） | [《南齊書・芮芮虜 河南 氐 羌》][1073] | [JSON](d0r_r0x_qxb.json) |
 | `d0s_8m9_sci` | 太姜 | [《史記・周本紀》][1550] | [JSON](d0s_8m9_sci.json) |
 | `d0z_er0_gco` | 王離 | [《史記・曹相國世家》][1583] | [JSON](d0z_er0_gco.json) |
@@ -121,7 +121,7 @@
 | `d35_kbb_uub` | 張協〔字景陽、河間內史〕 | [《晉書・夏侯湛 潘岳 張載》][348] | [JSON](d35_kbb_uub.json) |
 | `d39_856_53f` | 石苞 | [《晉書・江統 孫楚》][356] | [JSON](d39_856_53f.json) |
 | `d3d_n8m_ivh` | 黃亂〔三郡山民帥〕 | [《三國志・賀全呂周鍾離傳》][1518] | [JSON](d3d_n8m_ivh.json) |
-| `d3o_c06_5hf` | 劉玄意 | [《新唐書・諸帝公主》][2093] | [JSON](d3o_c06_5hf.json) |
+| `d3o_c06_5hf` | 劉玄意 | [《新唐書・諸帝公主》][2094] | [JSON](d3o_c06_5hf.json) |
 | `d3p_px2_tmf` | 衞靈公 | [《史記・孔子世家》][1576] | [JSON](d3p_px2_tmf.json) |
 | `d40_rky_hzm` | 王曼（王莽父） | [《漢書・元后傳》][147]、[《漢書・王莽傳》][149] | [JSON](d40_rky_hzm.json) |
 | `d46_141_sro` | 甘醴 | [《三國志・賀全呂周鍾離傳》][1515] | [JSON](d46_141_sro.json) |
@@ -132,7 +132,7 @@
 | `d52_81d_e8e` | 尒朱榮 | [《魏書・楊播》][2073] | [JSON](d52_81d_e8e.json) |
 | `d54_3hk_joc` | 李醯 | [《史記・扁鵲倉公列傳》][1634] | [JSON](d54_3hk_joc.json) |
 | `d57_6fb_32b` | 劉謨 | [《晉書・王沈 荀顗 荀勖 馮紞》][286]、[《晉書・山濤 王戎 郭舒 樂廣》][292] | [JSON](d57_6fb_32b.json) |
-| `d5a_qyv_5a6` | 子服景伯 | [《史記・魯周公世家》][1562]、[《史記・十二諸侯年表》][2164] | [JSON](d5a_qyv_5a6.json) |
+| `d5a_qyv_5a6` | 子服景伯 | [《史記・魯周公世家》][1562]、[《史記・十二諸侯年表》][2165] | [JSON](d5a_qyv_5a6.json) |
 | `d5b_990_e57` | 司馬保 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][422] | [JSON](d5b_990_e57.json) |
 | `d5c_9b1_08a` | 曇濟 | [《宋書・謝靈運》][1943] | [JSON](d5c_9b1_08a.json) |
 | `d5h_6xt_m2s` | 士匡（士壹子，呂岱之師友從事） | [《三國志・劉繇太史慈士燮傳》][1415] | [JSON](d5h_6xt_m2s.json) |
@@ -155,7 +155,7 @@
 | `d78_179_0ca` | 靁公 | [《宋書・謝靈運》][1943] | [JSON](d78_179_0ca.json) |
 | `d7a_zcs_5bb` | 劉悛（劉繪兄，太常） | [《南齊書・袁彖 孔稚珪 劉繪》][1021] | [JSON](d7a_zcs_5bb.json) |
 | `d7e_wsc_ujq` | 呂祿 | [《史記・楚元王世家》][1579] | [JSON](d7e_wsc_ujq.json) |
-| `d7k_yfy_48i` | 高圉 | [《史記・周本紀》][1550]、[《史記・三代世表》][2163] | [JSON](d7k_yfy_48i.json) |
+| `d7k_yfy_48i` | 高圉 | [《史記・周本紀》][1550]、[《史記・三代世表》][2164] | [JSON](d7k_yfy_48i.json) |
 | `d7l_uch_op6` | 布（故將軍） | [《史記・孝景本紀》][1557] | [JSON](d7l_uch_op6.json) |
 | `d7u_f1n_let` | 郭淮 | [《三國志・滿田牽郭傳》][1389] | [JSON](d7u_f1n_let.json) |
 | `d81_e53_85b` | 常山公主 | [《晉書・王渾 王濬 唐彬》][288] | [JSON](d81_e53_85b.json) |
@@ -261,7 +261,7 @@
 | `djc_n3a_hms` | 建的美人子（未名） | [《史記・呂后本紀》][1555] | [JSON](djc_n3a_hms.json) |
 | `djd_pvu_i6v` | 夷逸 | [《史記・孔子世家》][1576] | [JSON](djd_pvu_i6v.json) |
 | `djm_aky_j4f` | 唐舉 | [《史記・范睢蔡澤列傳》][1608] | [JSON](djm_aky_j4f.json) |
-| `djp_k1v_gxx` | 小甲 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2163] | [JSON](djp_k1v_gxx.json) |
+| `djp_k1v_gxx` | 小甲 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2164] | [JSON](djp_k1v_gxx.json) |
 | `djv_oak_6lj` | 諸呂女（友后） | [《史記・呂后本紀》][1555] | [JSON](djv_oak_6lj.json) |
 | `djy_vxq_8s0` | 樊子昭 | [《晉書・顧榮 紀瞻 賀循 薛兼》][520] | [JSON](djy_vxq_8s0.json) |
 | `dkc_j4z_klk` | 卓子 | [《史記・晉世家》][1568] | [JSON](dkc_j4z_klk.json) |
@@ -327,7 +327,7 @@
 | `drd_2tl_s7k` | 句踐引古 | [《史記・屈原賈生列傳》][1613] | [JSON](drd_2tl_s7k.json) |
 | `drk_9j9_izn` | 樓昌 | [《史記・趙世家》][1572] | [JSON](drk_9j9_izn.json) |
 | `drl_351_czw` | 忽（鄭太子） | [《史記・齊太公世家》][1561] | [JSON](drl_351_czw.json) |
-| `drl_v87_rou` | 玄囂 | [《史記・三代世表》][2163] | [JSON](drl_v87_rou.json) |
+| `drl_v87_rou` | 玄囂 | [《史記・三代世表》][2164] | [JSON](drl_v87_rou.json) |
 | `drn_dto_t0f` | 蔡系 | [《晉書・謝尚 謝安》][591] | [JSON](drn_dto_t0f.json) |
 | `dro_mnb_mbk` | 苟元賓（平昌戍主） | [《南齊書・蠻 東南夷》][1071] | [JSON](dro_mnb_mbk.json) |
 | `drr_d46_t8n` | 樊仲山父 | [《三國志・諸夏侯曹傳》][1368]、[《史記・魯周公世家》][1562] | [JSON](drr_d46_t8n.json) |
@@ -335,7 +335,7 @@
 | `dru_jrj_5uh` | 劉靖〔魏鎮北將軍、劉馥子〕 | [《晉書・劉弘 陶侃》][491] | [JSON](dru_jrj_5uh.json) |
 | `drx_32r_pdh` | 羲叔 | [《史記・五帝本紀》][1547] | [JSON](drx_32r_pdh.json) |
 | `ds6_4ib_0ni` | 房法乘（清河人，齊交州刺史） | [《南齊書・蠻 東南夷》][1071] | [JSON](ds6_4ib_0ni.json) |
-| `dsc_tie_q5s` | 昌意 | [《史記・三代世表》][2163] | [JSON](dsc_tie_q5s.json) |
+| `dsc_tie_q5s` | 昌意 | [《史記・三代世表》][2164] | [JSON](dsc_tie_q5s.json) |
 | `dsi_8ln_4mk` | 李弘〔晉妖賊〕 | [《晉書・周處 周訪》][373]、[《晉書・叛臣一》][625] | [JSON](dsi_8ln_4mk.json) |
 | `dsl_mbe_xfq` | 刁彝 | [《晉書・劉隗 刁協 戴若思 周顗》][525]、[《晉書・劉隗 刁協 戴若思 周顗》][526] | [JSON](dsl_mbe_xfq.json) |
 | `dsp_hdz_2xc` | 白侯子安 | [《三國志・張顧諸葛步傳》][1451] | [JSON](dsp_hdz_2xc.json) |
@@ -378,7 +378,7 @@
 | `dy8_rby_5q2` | 伍舉 | [《史記・楚世家》][1569] | [JSON](dy8_rby_5q2.json) |
 | `dy8_x1h_860` | 張氏〔高祖張美人，元軌母〕 | [《舊唐書・列傳第十四: 高祖二十二子 隱太子建成 衛王玄霸 巢王元吉 楚王智雲 荊王元景 漢王元昌 酆王元亨 周王元方 徐王元禮 韓王元嘉 彭王元則 鄭王元懿 霍王元軌 虢王鳳道王元慶 鄧王元裕 舒王元名 魯王靈夔 江王元祥 密王元曉 滕王元嬰》][663] | [JSON](dy8_x1h_860.json) |
 | `dy9_5il_1gc` | 王氏（魚復侯子響妃） | [《南史・齊武帝諸子　文惠諸子　明帝諸子》][1287] | [JSON](dy9_5il_1gc.json) |
-| `dy9_czc_11p` | 鷹庇 | [《史記・建元以來侯者年表》][2170] | [JSON](dy9_czc_11p.json) |
+| `dy9_czc_11p` | 鷹庇 | [《史記・建元以來侯者年表》][2171] | [JSON](dy9_czc_11p.json) |
 | `dyh_neb_15u` | 田忌 | [《史記・孫子吳起列傳》][1594] | [JSON](dyh_neb_15u.json) |
 | `dym_ay3_38w` | 虢公（伐曲沃者未名） | [《史記・晉世家》][1568] | [JSON](dym_ay3_38w.json) |
 | `dym_leq_63t` | 方善（梁建安山酋） | [《梁書・王瞻 王志 王峻 王暕 子訓 王泰 王份 孫鍚 僉 張充 柳惲 蔡撙 江蒨》][729] | [JSON](dym_leq_63t.json) |
@@ -470,7 +470,7 @@
 | `e8g_59i_f6c` | 中行說（匈奴列傳第18至20段） | [《史記・匈奴列傳》][1639] | [JSON](e8g_59i_f6c.json) |
 | `e8l_cnj_2cj` | 許昭〔餘杭、盛憲故吏〕 | [《三國志・孫破虜討逆傳》][1398] | [JSON](e8l_cnj_2cj.json) |
 | `e8q_4ar_5bh` | 任囂 | [《史記・南越列傳》][1642] | [JSON](e8q_4ar_5bh.json) |
-| `e8s_gf1_o9r` | 公子繇 | [《史記・張儀列傳》][1599]、[《史記・六國年表》][2165] | [JSON](e8s_gf1_o9r.json) |
+| `e8s_gf1_o9r` | 公子繇 | [《史記・張儀列傳》][1599]、[《史記・六國年表》][2166] | [JSON](e8s_gf1_o9r.json) |
 | `e8t_3gt_0gz` | 梁綜 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][427] | [JSON](e8t_3gt_0gz.json) |
 | `e8y_ush_o9u` | 劉揭 | [《史記・呂后本紀》][1555]、[《史記・孝文本紀》][1556] | [JSON](e8y_ush_o9u.json) |
 | `e91_7bj_rnp` | 楊邈 | [《晉書・汝南王亮 楚王瑋 趙王倫 齊王冏 長沙王乂 成都王潁 河間王顒 東海王越》][406] | [JSON](e91_7bj_rnp.json) |
@@ -488,7 +488,7 @@
 | `e9x_60x_9m9` | 司馬銓 | [《晉書・武十三王 元四王 簡文三子》][463]、[《晉書・武十三王 元四王 簡文三子》][473]、[《晉書・武十三王 元四王 簡文三子》][475] | [JSON](e9x_60x_9m9.json) |
 | `e9y_ap5_t2z` | 封尚 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][429] | [JSON](e9y_ap5_t2z.json) |
 | `ea2_c2d_6fc` | 王釗母（未名） | — | [JSON](ea2_c2d_6fc.json) |
-| `ea7_lok_3qv` | 慶節 | [《史記・周本紀》][1550]、[《史記・三代世表》][2163] | [JSON](ea7_lok_3qv.json) |
+| `ea7_lok_3qv` | 慶節 | [《史記・周本紀》][1550]、[《史記・三代世表》][2164] | [JSON](ea7_lok_3qv.json) |
 | `ea8_yum_lvj` | 契 | [《史記・殷本紀》][1549] | [JSON](ea8_yum_lvj.json) |
 | `eaa_jij_k8j` | 秦文 | [《史記・貨殖列傳》][1658] | [JSON](eaa_jij_k8j.json) |
 | `ead_11d_9c3` | 王味之 | [《晉書・謝尚 謝安》][591] | [JSON](ead_11d_9c3.json) |
@@ -526,7 +526,7 @@
 | `ed1_i53_e38` | 劉徵〔浮海抄東南〕 | [《晉書・溫嶠 郗鑒》][506] | [JSON](ed1_i53_e38.json) |
 | `edi_tx6_0zm` | 召引功 | [《史記・白起王翦列傳》][1602] | [JSON](edi_tx6_0zm.json) |
 | `edk_khu_78l` | 朱綽〔蘇峻亂時〕 | [《晉書・桓彝》][563] | [JSON](edk_khu_78l.json) |
-| `edm_4zm_yh1` | 叔向 | [《史記・晉世家》][1568]、[《史記・十二諸侯年表》][2164] | [JSON](edm_4zm_yh1.json) |
+| `edm_4zm_yh1` | 叔向 | [《史記・晉世家》][1568]、[《史記・十二諸侯年表》][2165] | [JSON](edm_4zm_yh1.json) |
 | `edq_wkv_8v7` | 滕密 | [《三國志・虞陸張駱陸吾朱傳》][1500] | [JSON](edq_wkv_8v7.json) |
 | `edv_7cp_cl8` | 孟宗〔字恭武、後名仁〕 | [《三國志・三嗣主傳》][1407]、[《三國志・三嗣主傳》][1408] | [JSON](edv_7cp_cl8.json) |
 | `ee0_b2a_68e` | 冏（齊王） | [《晉書・汝南王亮 楚王瑋 趙王倫 齊王冏 長沙王乂 成都王潁 河間王顒 東海王越》][392] | [JSON](ee0_b2a_68e.json) |
@@ -559,14 +559,14 @@
 | `egy_txn_xs1` | 申 | [《史記・魏世家》][1573] | [JSON](egy_txn_xs1.json) |
 | `egz_t7c_4jf` | 甘般（君奭引述） | [《史記・燕召公世家》][1563] | [JSON](egz_t7c_4jf.json) |
 | `eh3_286_jdo` | 王晙〔滄州景城〕 | [《舊唐書・列傳第四十三: 婁師德 王孝傑 唐休璟 張仁愿 薛訥 王晙》][685] | [JSON](eh3_286_jdo.json) |
-| `eh3_l41_y5p` | 獨孤氏（隋文獻皇后） | [《隋書・帝紀第3 煬帝上》][2011]、[《隋書・后妃》][2017]、[《隋書・列傳第10 文四子》][2024]、[《周書・列傳第8 趙貴 獨孤信 侯莫陳崇 十二大將軍》][2119] | [JSON](eh3_l41_y5p.json) |
+| `eh3_l41_y5p` | 獨孤氏（隋文獻皇后） | [《隋書・帝紀第3 煬帝上》][2011]、[《隋書・后妃》][2017]、[《隋書・列傳第10 文四子》][2024]、[《周書・列傳第8 趙貴 獨孤信 侯莫陳崇 十二大將軍》][2120] | [JSON](eh3_l41_y5p.json) |
 | `eh7_raa_ap6` | 伯夷 | [《史記・伯夷列傳》][1590] | [JSON](eh7_raa_ap6.json) |
 | `ehc_myv_lo4` | 馬普 | [《三國志・宗室傳》][1440] | [JSON](ehc_myv_lo4.json) |
 | `ehf_uuv_att` | 子西 | [《史記・伍子胥列傳》][1595] | [JSON](ehf_uuv_att.json) |
 | `ehi_e39_173` | 荊軻所待客未名 | [《史記・刺客列傳》][1615] | [JSON](ehi_e39_173.json) |
 | `eht_523_crr` | 華成 | [《史記・酷吏列傳》][1651] | [JSON](eht_523_crr.json) |
 | `ehx_cqg_nfx` | 雄〔王戎祖，幽州刺史〕 | [《晉書・山濤 王戎 郭舒 樂廣》][297] | [JSON](ehx_cqg_nfx.json) |
-| `ei2_ock_rn4` | 柴紹 | [《新唐書・諸帝公主》][2093] | [JSON](ei2_ock_rn4.json) |
+| `ei2_ock_rn4` | 柴紹 | [《新唐書・諸帝公主》][2094] | [JSON](ei2_ock_rn4.json) |
 | `ei3_w5i_7ai` | 韓公子長 | [《史記・秦本紀》][1551] | [JSON](ei3_w5i_7ai.json) |
 | `ei8_u9a_hcx` | 虞初 | [《史記・孝武本紀》][1558] | [JSON](ei8_u9a_hcx.json) |
 | `eid_g2a_uis` | 屈固（楚惠王從者） | [《史記・楚世家》][1569] | [JSON](eid_g2a_uis.json) |
@@ -742,7 +742,7 @@
 | `f3g_x6y_1iy` | 平王 | [《史記・周本紀》][1550] | [JSON](f3g_x6y_1iy.json) |
 | `f3o_29p_48n` | 丁旿（劉裕白直隊主） | [《宋書・朱齡石 毛脩之 傅弘之》][1851] | [JSON](f3o_29p_48n.json) |
 | `f3s_h05_04d` | 惠公適夫人（未名） | [《史記・魯周公世家》][1562] | [JSON](f3s_h05_04d.json) |
-| `f41_iwq_mkl` | 祖庚 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2163] | [JSON](f41_iwq_mkl.json) |
+| `f41_iwq_mkl` | 祖庚 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2164] | [JSON](f41_iwq_mkl.json) |
 | `f42_zl0_lkq` | 晉厲公 | [《史記・晉世家》][1568] | [JSON](f42_zl0_lkq.json) |
 | `f4b_rfz_gs1` | 程鄭 | [《史記・貨殖列傳》][1658] | [JSON](f4b_rfz_gs1.json) |
 | `f4n_mh8_0qk` | 且居雕渠難（匈奴列傳第25段） | [《史記・匈奴列傳》][1639] | [JSON](f4n_mh8_0qk.json) |
@@ -824,7 +824,7 @@
 | `fce_b9c_ee7` | 髙讜 | [《魏書・崔浩》][2066] | [JSON](fce_b9c_ee7.json) |
 | `fce_j25_q3i` | 龔護 | [《晉書・叛臣一》][625] | [JSON](fce_j25_q3i.json) |
 | `fcn_avk_8w3` | 劉毅〔武帝問孝對答者〕 | [《晉書・山濤 王戎 郭舒 樂廣》][297]、[《晉書・汝南王亮 楚王瑋 趙王倫 齊王冏 長沙王乂 成都王潁 河間王顒 東海王越》][401] | [JSON](fcn_avk_8w3.json) |
-| `fcr_e5d_vbh` | 薛儆 | [《新唐書・諸帝公主》][2093] | [JSON](fcr_e5d_vbh.json) |
+| `fcr_e5d_vbh` | 薛儆 | [《新唐書・諸帝公主》][2094] | [JSON](fcr_e5d_vbh.json) |
 | `fd5_uxa_0c9` | 幽王 | [《史記・周本紀》][1550] | [JSON](fd5_uxa_0c9.json) |
 | `fd6_eb0_e04` | 曹偉 | [《三國志・徐胡二王傳》][1390] | [JSON](fd6_eb0_e04.json) |
 | `fd7_tys_pyn` | 嚴光 | [《三國志・虞陸張駱陸吾朱傳》][1500] | [JSON](fd7_tys_pyn.json) |
@@ -854,7 +854,7 @@
 | `fgh_29v_mtm` | 榮旂 | [《史記・仲尼弟子列傳》][1596] | [JSON](fgh_29v_mtm.json) |
 | `fgj_ptz_gtq` | 張尋（元嘉十二年蜀郡起事者） | [《宋書・良吏》][1986] | [JSON](fgj_ptz_gtq.json) |
 | `fgl_xc6_spu` | 趙㬎（宋恭帝） | [《宋史・本紀第四十七 瀛國公 益王 衞王》][1753] | [JSON](fgl_xc6_spu.json) |
-| `fgm_y8o_tv2` | 蟜極 | [《史記・三代世表》][2163] | [JSON](fgm_y8o_tv2.json) |
+| `fgm_y8o_tv2` | 蟜極 | [《史記・三代世表》][2164] | [JSON](fgm_y8o_tv2.json) |
 | `fgp_tx1_p1y` | 龔登〔本紀來源局部〕 | [《晉書・溫嶠 郗鑒》][504] | [JSON](fgp_tx1_p1y.json) |
 | `fgr_573_f18` | 祝午 | [《史記・齊悼惠王世家》][1581] | [JSON](fgr_573_f18.json) |
 | `fgw_1jr_4gk` | 蕭季敞（齊南中郎司馬） | [《南齊書・江斆 何昌㝢 謝𤅢 王思遠》][991] | [JSON](fgw_1jr_4gk.json) |
@@ -997,8 +997,8 @@
 | `fzk_mr8_bej` | 秦獻公（楚篇周賀者） | [《史記・楚世家》][1569] | [JSON](fzk_mr8_bej.json) |
 | `fzm_dbe_k1z` | 曹詢（秦王） | [《三國志・諸夏侯曹傳》][1368] | [JSON](fzm_dbe_k1z.json) |
 | `fzo_jum_4s1` | 翟公 | [《史記・汲鄭列傳》][1649] | [JSON](fzo_jum_4s1.json) |
-| `fzt_h31_z7k` | 宇文氏〔周襄陽長公主〕 | [《舊唐書・后妃上》][661]、[《周書・列傳第22 竇熾 兄子毅 于翼 李穆》][2123] | [JSON](fzt_h31_z7k.json) |
-| `fzx_a7k_725` | 伊即靬 | [《史記・衛將軍驃騎列傳》][1640]、[《史記・建元以來侯者年表》][2170] | [JSON](fzx_a7k_725.json) |
+| `fzt_h31_z7k` | 宇文氏〔周襄陽長公主〕 | [《舊唐書・后妃上》][661]、[《周書・列傳第22 竇熾 兄子毅 于翼 李穆》][2124] | [JSON](fzt_h31_z7k.json) |
+| `fzx_a7k_725` | 伊即靬 | [《史記・衛將軍驃騎列傳》][1640]、[《史記・建元以來侯者年表》][2171] | [JSON](fzx_a7k_725.json) |
 | `fzy_q9r_vft` | 觀寧侯（蕭綸書所稱，未具名） | — | [JSON](fzy_q9r_vft.json) |
 | `g09_gpp_9tv` | 硃永 | [《晉書・汝南王亮 楚王瑋 趙王倫 齊王冏 長沙王乂 成都王潁 河間王顒 東海王越》][405] | [JSON](g09_gpp_9tv.json) |
 | `g0f_lnq_gkm` | 褒后 | [《史記・鄭世家》][1571] | [JSON](g0f_lnq_gkm.json) |
@@ -1026,7 +1026,7 @@
 | `g2n_d4n_mzr` | 楊難當 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1818]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1821] | [JSON](g2n_d4n_mzr.json) |
 | `g2p_biu_r3z` | 湯 | [《史記・貨殖列傳》][1658] | [JSON](g2p_biu_r3z.json) |
 | `g2v_d8d_els` | 李兌 | [《史記・趙世家》][1572] | [JSON](g2v_d8d_els.json) |
-| `g2y_n6k_2rr` | 王勖 | [《新唐書・諸帝公主》][2093] | [JSON](g2y_n6k_2rr.json) |
+| `g2y_n6k_2rr` | 王勖 | [《新唐書・諸帝公主》][2094] | [JSON](g2y_n6k_2rr.json) |
 | `g3n_ce4_ubd` | 庾仄 | [《晉書・叛臣二》][629] | [JSON](g3n_ce4_ubd.json) |
 | `g3o_1tg_9lu` | 朱皓（豫章太守，笮融所殺） | [《三國志・劉繇太史慈士燮傳》][1414] | [JSON](g3o_1tg_9lu.json) |
 | `g3q_4ah_msk` | 任台 | [《晉書・應詹 甘卓 卞壼 劉超 鍾雅》][536] | [JSON](g3q_4ah_msk.json) |
@@ -1068,7 +1068,7 @@
 | `gaa_oee_gi8` | 楊秋（桓歆所率氐帥） | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1819] | [JSON](gaa_oee_gi8.json) |
 | `gae_846_vtx` | 張奕（孫吳交阯將） | [《三國志・王樓賀韋華傳》][1544] | [JSON](gae_846_vtx.json) |
 | `gaj_q2w_f4h` | 顏之僕 | [《史記・仲尼弟子列傳》][1596] | [JSON](gaj_q2w_f4h.json) |
-| `gal_56b_ihz` | 奇渥溫鐵木真（元太祖） | [《元史・本紀第一: 太祖》][2098]、[《元史・本紀第二: 太宗 定宗》][2099] | [JSON](gal_56b_ihz.json) |
+| `gal_56b_ihz` | 奇渥溫鐵木真（元太祖） | [《元史・本紀第一: 太祖》][2099]、[《元史・本紀第二: 太宗 定宗》][2100] | [JSON](gal_56b_ihz.json) |
 | `gas_wud_t4m` | 鄭忠 | [《史記・項羽本紀》][1553]、[《史記・高祖本紀》][1554] | [JSON](gas_wud_t4m.json) |
 | `gb5_61l_46e` | 孫弘〔吳中書令〕 | [《三國志・諸葛滕二孫濮陽傳》][1539] | [JSON](gb5_61l_46e.json) |
 | `gb8_a3p_5lp` | 呂猗 | [《晉書・劉隗 刁協 戴若思 周顗》][523] | [JSON](gb8_a3p_5lp.json) |
@@ -1085,7 +1085,7 @@
 | `gdr_uqp_pps` | 丘國賓 | [《南史・江淹　任昉　王僧孺》][1316] | [JSON](gdr_uqp_pps.json) |
 | `gdy_039_7n5` | 子穨 | [《史記・周本紀》][1550] | [JSON](gdy_039_7n5.json) |
 | `ge6_59v_z4y` | 張玄妹〔顧家婦〕 | [《晉書・列女》][618]、[《晉書・列女》][619] | [JSON](ge6_59v_z4y.json) |
-| `ge8_xm2_6ui` | 楊思敬 | [《新唐書・諸帝公主》][2093] | [JSON](ge8_xm2_6ui.json) |
+| `ge8_xm2_6ui` | 楊思敬 | [《新唐書・諸帝公主》][2094] | [JSON](ge8_xm2_6ui.json) |
 | `gec_tof_7li` | 益 | [《史記・夏本紀》][1548] | [JSON](gec_tof_7li.json) |
 | `gem_sji_xo8` | 栗姬 | [《史記・五宗世家》][1588] | [JSON](gem_sji_xo8.json) |
 | `gen_f4b_6o7` | 紀鑒〔紀瞻子、景弟〕 | [《晉書・顧榮 紀瞻 賀循 薛兼》][518] | [JSON](gen_f4b_6o7.json) |
@@ -1117,7 +1117,7 @@
 | `gjf_egt_qju` | 周被 | [《史記・淮南衡山列傳》][1647] | [JSON](gjf_egt_qju.json) |
 | `gjw_coz_woh` | 荷知（加羅王） | [《南齊書・蠻 東南夷》][1071] | [JSON](gjw_coz_woh.json) |
 | `gk2_t8l_zhj` | 緣斯（長翟） | [《史記・魯周公世家》][1562]、[《史記・宋微子世家》][1567] | [JSON](gk2_t8l_zhj.json) |
-| `gk8_z3c_w61` | 鄭孝義 | [《新唐書・諸帝公主》][2093] | [JSON](gk8_z3c_w61.json) |
+| `gk8_z3c_w61` | 鄭孝義 | [《新唐書・諸帝公主》][2094] | [JSON](gk8_z3c_w61.json) |
 | `gkk_c0y_s45` | 楚王（越世家朱公救子未名者） | [《史記・越王勾踐世家》][1570] | [JSON](gkk_c0y_s45.json) |
 | `gkm_dry_iqe` | 張勃 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][423] | [JSON](gkm_dry_iqe.json) |
 | `gkp_6th_pl9` | 禹 | [《史記・趙世家》][1572] | [JSON](gkp_6th_pl9.json) |
@@ -1156,7 +1156,7 @@
 | `goj_kf0_ild` | 文信侯（趙世家未名者） | [《史記・趙世家》][1572] | [JSON](goj_kf0_ild.json) |
 | `gom_t9h_dzr` | 勳 | [《史記・絳侯周勃世家》][1586] | [JSON](gom_t9h_dzr.json) |
 | `gon_p5c_j5v` | 商鞅 | [《晉書・應詹 甘卓 卞壼 劉超 鍾雅》][541] | [JSON](gon_p5c_j5v.json) |
-| `got_9v9_k31` | 薛紹 | [《新唐書・諸帝公主》][2093] | [JSON](got_9v9_k31.json) |
+| `got_9v9_k31` | 薛紹 | [《新唐書・諸帝公主》][2094] | [JSON](got_9v9_k31.json) |
 | `gp0_e9b_qin` | 皇后 | [《史記・絳侯周勃世家》][1586] | [JSON](gp0_e9b_qin.json) |
 | `gp4_61p_jwc` | 潘氏（齊東昏侯貴妃） | [《南史・廢帝鬱林王　廢帝海陵恭王　高宗明皇帝　廢帝東昏侯　和帝》][1075] | [JSON](gp4_61p_jwc.json) |
 | `gp4_92s_txh` | 公子華 | [《史記・張儀列傳》][1599] | [JSON](gp4_92s_txh.json) |
@@ -1195,7 +1195,7 @@
 | `gu3_xj1_9ny` | 井丹 | [《晉書・王羲之》][592]、[《世說新語・品藻》][1705] | [JSON](gu3_xj1_9ny.json) |
 | `gu5_ugq_r65` | 黃帝引古傳說 | [《史記・李斯列傳》][1616] | [JSON](gu5_ugq_r65.json) |
 | `gub_mns_uyh` | 燕將未名 | [《史記・張耳陳餘列傳》][1618] | [JSON](gub_mns_uyh.json) |
-| `gue_3kx_a0z` | 奇渥溫碩德八剌（元英宗） | [《元史・本紀第二十七: 英宗一》][2105] | [JSON](gue_3kx_a0z.json) |
+| `gue_3kx_a0z` | 奇渥溫碩德八剌（元英宗） | [《元史・本紀第二十七: 英宗一》][2106] | [JSON](gue_3kx_a0z.json) |
 | `gug_2ys_qyz` | 王遐之 | [《晉書・桓彝》][563] | [JSON](gug_2ys_qyz.json) |
 | `guh_2ns_rmq` | 髙漸離 | [《史記・刺客列傳》][1615] | [JSON](guh_2ns_rmq.json) |
 | `gul_dv0_595` | 盾〔康子〕 | [《晉書・陳騫 裴秀》][279] | [JSON](gul_dv0_595.json) |
@@ -1225,7 +1225,7 @@
 | `gyc_zkg_t21` | 丘明士 | [《南史・王裕之　王鎮之　王韶之　王悅之　王准之》][1237] | [JSON](gyc_zkg_t21.json) |
 | `gyj_vvj_38e` | 劉和〔琅邪國上軍將軍〕 | [《晉書・應詹 甘卓 卞壼 劉超 鍾雅》][539] | [JSON](gyj_vvj_38e.json) |
 | `gyn_ff7_fsv` | 孟但 | [《史記・儒林列傳》][1650] | [JSON](gyn_ff7_fsv.json) |
-| `gyv_nli_ghz` | 楊仁輅 | [《新唐書・諸帝公主》][2093] | [JSON](gyv_nli_ghz.json) |
+| `gyv_nli_ghz` | 楊仁輅 | [《新唐書・諸帝公主》][2094] | [JSON](gyv_nli_ghz.json) |
 | `gyx_ozq_vzj` | 殷濔（齊丹陽尹五官） | [《南齊書・武十七王》][952] | [JSON](gyx_ozq_vzj.json) |
 | `gyz_mj7_l1f` | 鯫生 | [《史記・留侯世家》][1584] | [JSON](gyz_mj7_l1f.json) |
 | `gz0_xuu_ont` | 樂毅 | [《史記・樂毅列傳》][1609] | [JSON](gz0_xuu_ont.json) |
@@ -1248,7 +1248,7 @@
 | `h1i_f19_pf4` | 齊丞相舍人奴未名 | [《史記・扁鵲倉公列傳》][1634] | [JSON](h1i_f19_pf4.json) |
 | `h1i_obs_0v6` | 牽招 | [《三國志・滿田牽郭傳》][1389] | [JSON](h1i_obs_0v6.json) |
 | `h1l_zwj_gdd` | 道存 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1814]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1818] | [JSON](h1l_zwj_gdd.json) |
-| `h1o_o6t_3ru` | 居翁 | [《史記・南越列傳》][1642]、[《史記・建元以來侯者年表》][2170] | [JSON](h1o_o6t_3ru.json) |
+| `h1o_o6t_3ru` | 居翁 | [《史記・南越列傳》][1642]、[《史記・建元以來侯者年表》][2171] | [JSON](h1o_o6t_3ru.json) |
 | `h1s_x8q_27p` | 內史廖 | [《史記・秦本紀》][1551] | [JSON](h1s_x8q_27p.json) |
 | `h1v_8ap_b9y` | 管仲 | [《史記・齊太公世家》][1561] | [JSON](h1v_8ap_b9y.json) |
 | `h1w_1k2_zgz` | 越王句踐 | [《史記・貨殖列傳》][1658] | [JSON](h1w_1k2_zgz.json) |
@@ -1271,7 +1271,7 @@
 | `h4f_jdj_gwf` | 王烏（匈奴列傳第46至48段） | [《史記・匈奴列傳》][1639] | [JSON](h4f_jdj_gwf.json) |
 | `h4r_ffb_ma9` | 仲尼 | [《史記・游俠列傳》][1653] | [JSON](h4r_ffb_ma9.json) |
 | `h4s_bj9_3tm` | 旁皋 | [《史記・秦本紀》][1551] | [JSON](h4s_bj9_3tm.json) |
-| `h55_n0n_dfm` | 張澤 | [《史記・呂后本紀》][1555]、[《史記・惠景間侯者年表》][2169] | [JSON](h55_n0n_dfm.json) |
+| `h55_n0n_dfm` | 張澤 | [《史記・呂后本紀》][1555]、[《史記・惠景間侯者年表》][2170] | [JSON](h55_n0n_dfm.json) |
 | `h55_rzc_q0s` | 欒甯（孔氏老） | [《史記・衛康叔世家》][1566] | [JSON](h55_rzc_q0s.json) |
 | `h56_iok_efr` | 方叔 | [《三國志・諸夏侯曹傳》][1368]、[《三國志・周瑜魯肅呂蒙傳》][1469] | [JSON](h56_iok_efr.json) |
 | `h5k_kev_ngj` | 陳慶之〔楊侃傳蕭衍將〕 | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][763]、[《南史・王曇首》][1183]、[《魏書・楊播》][2073]、[《魏書・楊播》][2074] | [JSON](h5k_kev_ngj.json) |
@@ -1340,8 +1340,8 @@
 | `he9_aj6_lun` | 周贊〔周筵弟、武康縣侯〕 | [《晉書・周處 周訪》][386] | [JSON](he9_aj6_lun.json) |
 | `heb_xtx_t91` | 朱喬 | [《三國志・陸遜傳》][1504] | [JSON](heb_xtx_t91.json) |
 | `hej_y7f_i6w` | 清〔新唐陳氏序〕 | [《新唐書・宰相世系一下》][2091] | [JSON](hej_y7f_i6w.json) |
-| `hem_2v5_vo9` | 報乙 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2163] | [JSON](hem_2v5_vo9.json) |
-| `her_yz1_pgf` | 蒙武 | [《史記・六國年表》][2165] | [JSON](her_yz1_pgf.json) |
+| `hem_2v5_vo9` | 報乙 | [《史記・殷本紀》][1549]、[《史記・三代世表》][2164] | [JSON](hem_2v5_vo9.json) |
+| `her_yz1_pgf` | 蒙武 | [《史記・六國年表》][2166] | [JSON](her_yz1_pgf.json) |
 | `hev_imm_k3r` | 張秉 | [《三國志・張顧諸葛步傳》][1444] | [JSON](hev_imm_k3r.json) |
 | `hew_gyb_b6u` | 啖元 | [《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1818]、[《宋書・劉懷肅 孟懷玉 劉敬宣 檀祗》][1821] | [JSON](hew_gyb_b6u.json) |
 | `hey_u37_srq` | 竇嬰昆弟子未名 | [《史記・魏其武安列傳》][1636] | [JSON](hey_u37_srq.json) |
@@ -1427,7 +1427,7 @@
 | `hqe_r6c_hmf` | 芒 | [《史記・夏本紀》][1548] | [JSON](hqe_r6c_hmf.json) |
 | `hqm_y3n_8bq` | 魏惠王（楚篇強國記事） | [《史記・楚世家》][1569] | [JSON](hqm_y3n_8bq.json) |
 | `hqp_o1w_ihy` | 孫亮 | [《三國志・三嗣主傳》][1409] | [JSON](hqp_o1w_ihy.json) |
-| `hqs_i1n_n5h` | 陽虎 | [《史記・魯周公世家》][1562]、[《史記・十二諸侯年表》][2164] | [JSON](hqs_i1n_n5h.json) |
+| `hqs_i1n_n5h` | 陽虎 | [《史記・魯周公世家》][1562]、[《史記・十二諸侯年表》][2165] | [JSON](hqs_i1n_n5h.json) |
 | `hri_c2p_nht` | 周殷 | [《史記・陳丞相世家》][1585] | [JSON](hri_c2p_nht.json) |
 | `hrl_307_u5r` | 蘇公〔桓玄疏引古者，名未定〕 | [《晉書・叛臣二》][629] | [JSON](hrl_307_u5r.json) |
 | `hrm_lw1_f9d` | 楚懷王 | [《史記・曹相國世家》][1583] | [JSON](hrm_lw1_f9d.json) |
@@ -1450,7 +1450,7 @@
 | `hua_ybo_1c4` | 范稚（日南夷帥） | [《南齊書・蠻 東南夷》][1071] | [JSON](hua_ybo_1c4.json) |
 | `hue_jgf_fqb` | 張統〔封雲司馬〕 | [《晉書・周處 周訪》][380] | [JSON](hue_jgf_fqb.json) |
 | `huf_d39_8pf` | 周太史儋 | [《史記・老子韓非列傳》][1592] | [JSON](huf_d39_8pf.json) |
-| `hum_sns_xl1` | 奇渥溫和世㻋（元明宗） | [《元史・本紀第三十一: 明宗》][2107]、[《元史・本紀第三十七: 寧宗》][2109]、[《元史・本紀第三十八: 順帝一》][2110] | [JSON](hum_sns_xl1.json) |
+| `hum_sns_xl1` | 奇渥溫和世㻋（元明宗） | [《元史・本紀第三十一: 明宗》][2108]、[《元史・本紀第三十七: 寧宗》][2110]、[《元史・本紀第三十八: 順帝一》][2111] | [JSON](hum_sns_xl1.json) |
 | `hun_6gr_sa7` | 趙固〔永嘉間將領〕 | [《晉書・邵續 李矩 段匹磾 魏浚 郭默》][451] | [JSON](hun_6gr_sa7.json) |
 | `huq_dao_urx` | 東陽甯君 | [《史記・高祖本紀》][1554] | [JSON](huq_dao_urx.json) |
 | `hus_42d_uq4` | 李美人（陳書魏徵補註所列） | [《陳書・皇后》][51]、[《陳書・皇后》][52] | [JSON](hus_42d_uq4.json) |
@@ -1502,7 +1502,7 @@
 | `i0s_qll_p1n` | 閼伯 | [《史記・鄭世家》][1571] | [JSON](i0s_qll_p1n.json) |
 | `i0y_g49_jd6` | 王贊〔屯倉垣、陽夏，苟晞所遣〕 | [《晉書・周浚 成公簡 苟晞 華軼 劉喬》][432] | [JSON](i0y_g49_jd6.json) |
 | `i14_jtj_w8u` | 時延祖（晉龍驤將軍） | [《宋書・朱齡石 毛脩之 傅弘之》][1846] | [JSON](i14_jtj_w8u.json) |
-| `i18_h60_5sk` | 馮少師 | [《新唐書・諸帝公主》][2093] | [JSON](i18_h60_5sk.json) |
+| `i18_h60_5sk` | 馮少師 | [《新唐書・諸帝公主》][2094] | [JSON](i18_h60_5sk.json) |
 | `i18_zjl_0e8` | 周顯王 | [《史記・蘇秦列傳》][1598] | [JSON](i18_zjl_0e8.json) |
 | `i19_m86_7lj` | 黃定〔胡綜擬吳質降文之使者〕 | [《三國志・是儀胡綜傳》][1526] | [JSON](i19_m86_7lj.json) |
 | `i1a_t74_swi` | 宋華子 | [《史記・齊太公世家》][1561] | [JSON](i1a_t74_swi.json) |
@@ -1521,7 +1521,7 @@
 | `i2i_d4b_hx9` | 桓天生（南北邊人） | [《南齊書・魏虜》][1069] | [JSON](i2i_d4b_hx9.json) |
 | `i2k_2p5_wtv` | 白圭引古 | [《史記・魯仲連鄒陽列傳》][1612] | [JSON](i2k_2p5_wtv.json) |
 | `i2m_01r_1kf` | 恭友（匈奴列傳第33至34段） | [《史記・匈奴列傳》][1639] | [JSON](i2m_01r_1kf.json) |
-| `i2r_4ce_jj3` | 史仁表 | [《新唐書・諸帝公主》][2093] | [JSON](i2r_4ce_jj3.json) |
+| `i2r_4ce_jj3` | 史仁表 | [《新唐書・諸帝公主》][2094] | [JSON](i2r_4ce_jj3.json) |
 | `i2x_tf7_ts6` | 董凱之（宋龍驤將軍） | [《宋書・胡藩 劉康祖 垣護之 張興世》][1907] | [JSON](i2x_tf7_ts6.json) |
 | `i35_als_hdv` | 蕢聵 | [《史記・仲尼弟子列傳》][1596] | [JSON](i35_als_hdv.json) |
 | `i3g_0wt_qmx` | 索靖 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][423] | [JSON](i3g_0wt_qmx.json) |
@@ -1534,7 +1534,7 @@
 | `i4e_4wq_2qc` | 王邃〔字處重、王舒弟〕 | [《世說新語・賞譽》][1701] | [JSON](i4e_4wq_2qc.json) |
 | `i4g_s6v_1ns` | 李氏（宋慈懿皇后） | [《宋史・后妃下》][1755] | [JSON](i4g_s6v_1ns.json) |
 | `i4h_2if_lwt` | 徐氏〔孫翊妻〕 | [《三國志・宗室傳》][1438] | [JSON](i4h_2if_lwt.json) |
-| `i4l_f1t_g0j` | 子朝 | [《史記・趙世家》][1572]、[《史記・六國年表》][2165] | [JSON](i4l_f1t_g0j.json) |
+| `i4l_f1t_g0j` | 子朝 | [《史記・趙世家》][1572]、[《史記・六國年表》][2166] | [JSON](i4l_f1t_g0j.json) |
 | `i4l_q6t_81o` | 齊宣王 | [《史記・貨殖列傳》][1658] | [JSON](i4l_q6t_81o.json) |
 | `i4m_8cq_inb` | 師己（童謠引者） | [《史記・魯周公世家》][1562] | [JSON](i4m_8cq_inb.json) |
 | `i4s_uzo_t31` | 淳維 | [《史記・匈奴列傳》][1639] | [JSON](i4s_uzo_t31.json) |
@@ -1588,7 +1588,7 @@
 | `iai_g38_90g` | 李暅〔密縣塢主劉疇所集者〕 | [《晉書・解系 孫旂 孟觀 牽秀 繆播 皇甫重 張輔 李含 張方 閻鼎 索靖 賈疋》][427] | [JSON](iai_g38_90g.json) |
 | `iaq_zsz_960` | 趙略〔魏書058津鈞單元〕 | [《魏書・楊播》][2075] | [JSON](iaq_zsz_960.json) |
 | `iat_7nc_mhk` | 劉砥 | [《晉書・劉隗 刁協 戴若思 周顗》][532] | [JSON](iat_7nc_mhk.json) |
-| `ib9_41m_5gi` | 王鑒〔前秦將〕 | [《晉書・孝宗穆帝 哀帝 廢帝海西公》][242]、[《晉書・桓彝》][563]、[《晉書・叛臣一》][625]、[《資治通鑑・晉紀二十五》][2140] | [JSON](ib9_41m_5gi.json) |
+| `ib9_41m_5gi` | 王鑒〔前秦將〕 | [《晉書・孝宗穆帝 哀帝 廢帝海西公》][242]、[《晉書・桓彝》][563]、[《晉書・叛臣一》][625]、[《資治通鑑・晉紀二十五》][2141] | [JSON](ib9_41m_5gi.json) |
 | `ibb_kni_gts` | 宇文護 | [《隋書・列傳第6 高熲 蘇威》][2022] | [JSON](ibb_kni_gts.json) |
 | `ibi_qk6_07w` | 趙利 | [《史記・高祖本紀》][1554]、[《史記・匈奴列傳》][1639] | [JSON](ibi_qk6_07w.json) |
 | `ibj_vvp_2hk` | 朱桓左右〔勸胡綜歸，被桓殺〕 | [《三國志・朱治朱然呂範朱桓傳》][1488] | [JSON](ibj_vvp_2hk.json) |
@@ -1611,7 +1611,7 @@
 | `idu_gor_8a1` | 周章 | [《史記・陳涉世家》][1577] | [JSON](idu_gor_8a1.json) |
 | `ie6_nw9_g32` | 中衍 | [《史記・秦本紀》][1551] | [JSON](ie6_nw9_g32.json) |
 | `ien_uic_1bo` | 吳免 | [《三國志・賀全呂周鍾離傳》][1514] | [JSON](ien_uic_1bo.json) |
-| `if1_4vk_fku` | 呂平 | [《史記・呂后本紀》][1555]、[《史記・惠景間侯者年表》][2169] | [JSON](if1_4vk_fku.json) |
+| `if1_4vk_fku` | 呂平 | [《史記・呂后本紀》][1555]、[《史記・惠景間侯者年表》][2170] | [JSON](if1_4vk_fku.json) |
 | `if1_4vu_cg0` | 上官婉兒〔昭容〕 | [《上官氏墓誌・全文》][185] | [JSON](if1_4vu_cg0.json) |
 | `if3_naf_6yw` | 湯 | [《史記・越王勾踐世家》][1570] | [JSON](if3_naf_6yw.json) |
 | `if4_wp6_d3d` | 蕭文終 | [《史記・三王世家》][1589] | [JSON](if4_wp6_d3d.json) |
@@ -1726,7 +1726,7 @@
 | `itv_sak_1j3` | 莒子（莊公六年朝齊） | [《史記・齊太公世家》][1561] | [JSON](itv_sak_1j3.json) |
 | `iu8_yal_rpj` | 焦矯〔征羌令〕 | [《三國志・張顧諸葛步傳》][1441] | [JSON](iu8_yal_rpj.json) |
 | `iu9_t9o_1az` | 吐豆發〔魏書058津鈞單元〕 | [《魏書・楊播》][2075] | [JSON](iu9_t9o_1az.json) |
-| `iuj_hq5_cqn` | 韓女（趙世家武靈王夫人未名者） | [《史記・趙世家》][1572]、[《史記・六國年表》][2165] | [JSON](iuj_hq5_cqn.json) |
+| `iuj_hq5_cqn` | 韓女（趙世家武靈王夫人未名者） | [《史記・趙世家》][1572]、[《史記・六國年表》][2166] | [JSON](iuj_hq5_cqn.json) |
 | `iul_zgg_sze` | 步夫人母〔攜女徙廬江〕 | [《三國志・妃嬪傳》][1419] | [JSON](iul_zgg_sze.json) |
 | `iup_2pk_zgh` | 受降燕將未名 | [《史記・田單列傳》][1611] | [JSON](iup_2pk_zgh.json) |
 | `ius_q75_ooi` | 郭公〔郭璞師〕 | [《晉書・郭璞 葛洪》][554] | [JSON](ius_q75_ooi.json) |
@@ -1803,7 +1803,7 @@
 | `j66_0ti_bky` | 欒逞 | [《史記・田敬仲完世家》][1575] | [JSON](j66_0ti_bky.json) |
 | `j66_etq_yrm` | 伏羲 | [《三國志・虞陸張駱陸吾朱傳》][1500] | [JSON](j66_etq_yrm.json) |
 | `j6b_h03_igz` | 潘崇（商臣傅） | [《史記・楚世家》][1569] | [JSON](j6b_h03_igz.json) |
-| `j6g_mp4_jyy` | 薛萬徹 | [《新唐書・諸帝公主》][2093] | [JSON](j6g_mp4_jyy.json) |
+| `j6g_mp4_jyy` | 薛萬徹 | [《新唐書・諸帝公主》][2094] | [JSON](j6g_mp4_jyy.json) |
 | `j6o_yei_mtu` | 賈貴人（漢章帝生母） | [《後漢書・肅宗孝章帝紀》][155]、[《後漢書・皇后紀》][164]、[《後漢書・皇后紀》][165] | [JSON](j6o_yei_mtu.json) |
 | `j6p_6jf_gjp` | 大夫種 | [《史記・伍子胥列傳》][1595] | [JSON](j6p_6jf_gjp.json) |
 | `j6q_sq9_i6l` | 武康公主 | — | [JSON](j6q_sq9_i6l.json) |
@@ -1846,8 +1846,8 @@
 | `jcz_daw_nab` | 杜原款（申生傅） | [《史記・晉世家》][1568] | [JSON](jcz_daw_nab.json) |
 | `jd9_v77_tbx` | 江霸 | [《晉書・邵續 李矩 段匹磾 魏浚 郭默》][451] | [JSON](jd9_v77_tbx.json) |
 | `jdk_9jk_otv` | 崔恭祖（南齊廣陵司馬） | [《南齊書・裴叔業 崔慧景 張欣泰》][1045] | [JSON](jdk_9jk_otv.json) |
-| `jdl_pe7_do8` | 唐儉 | [《新唐書・屈突通　尉遲恭　張公謹　秦瓊　唐儉　段志玄》][2094] | [JSON](jdl_pe7_do8.json) |
-| `jdo_lgz_c2b` | 愛新覺羅載功（莊親王） | [《清史稿・卷24》][1346]、[《清史稿・卷219》][1356]、[《清史稿》卷164（宗支表格選錄）][2179] | [JSON](jdo_lgz_c2b.json) |
+| `jdl_pe7_do8` | 唐儉 | [《新唐書・屈突通　尉遲恭　張公謹　秦瓊　唐儉　段志玄》][2095] | [JSON](jdl_pe7_do8.json) |
+| `jdo_lgz_c2b` | 愛新覺羅載功（莊親王） | [《清史稿・卷24》][1346]、[《清史稿・卷219》][1356]、[《清史稿》卷164（宗支表格選錄）][2180] | [JSON](jdo_lgz_c2b.json) |
 | `jdp_e3u_rug` | 鄭文公 | [《史記・周本紀》][1550] | [JSON](jdp_e3u_rug.json) |
 | `jdu_syy_7s5` | 鬼臾區 | [《史記・孝武本紀》][1558] | [JSON](jdu_syy_7s5.json) |
 | `jdu_x9n_5is` | 孔子兄之女 | [《史記・仲尼弟子列傳》][1596] | [JSON](jdu_x9n_5is.json) |
@@ -2501,19 +2501,19 @@
 [2088]: https://zh.wikisource.org/w/index.php?oldid=2004220
 [2089]: https://commons.wikimedia.org/w/index.php?oldid=1130546999
 [2091]: https://zh.wikisource.org/w/index.php?title=%E6%96%B0%E5%94%90%E6%9B%B8%2F%E5%8D%B7071%E4%B8%8B&oldid=2405769
-[2093]: https://zh.wikisource.org/w/index.php?oldid=2432856
-[2094]: https://zh.wikisource.org/w/index.php?oldid=1757056
-[2098]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi01.html
-[2099]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi02.html
-[2105]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi27.html
-[2107]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi31.html
-[2109]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi37.html
-[2110]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi38.html
-[2119]: https://zh.wikisource.org/w/index.php?oldid=2432549
-[2123]: https://zh.wikisource.org/w/index.php?oldid=2174762
-[2140]: https://zh.wikisource.org/w/index.php?oldid=2402076
-[2163]: https://zh.wikisource.org/w/index.php?title=史記/卷013&oldid=2606991
-[2164]: https://zh.wikisource.org/w/index.php?title=史記/卷014&oldid=2607001
-[2165]: https://zh.wikisource.org/w/index.php?title=史記/卷015&oldid=2607002
-[2169]: https://zh.wikisource.org/w/index.php?title=史記/卷019&oldid=6359260
-[2170]: https://zh.wikisource.org/w/index.php?title=史記/卷020&oldid=2607036
+[2094]: https://zh.wikisource.org/w/index.php?oldid=2432856
+[2095]: https://zh.wikisource.org/w/index.php?oldid=1757056
+[2099]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi01.html
+[2100]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi02.html
+[2106]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi27.html
+[2108]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi31.html
+[2110]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi37.html
+[2111]: https://www.quanxue.cn/ls_zhengshi/yuanshi/yuanshi38.html
+[2120]: https://zh.wikisource.org/w/index.php?oldid=2432549
+[2124]: https://zh.wikisource.org/w/index.php?oldid=2174762
+[2141]: https://zh.wikisource.org/w/index.php?oldid=2402076
+[2164]: https://zh.wikisource.org/w/index.php?title=史記/卷013&oldid=2606991
+[2165]: https://zh.wikisource.org/w/index.php?title=史記/卷014&oldid=2607001
+[2166]: https://zh.wikisource.org/w/index.php?title=史記/卷015&oldid=2607002
+[2170]: https://zh.wikisource.org/w/index.php?title=史記/卷019&oldid=6359260
+[2171]: https://zh.wikisource.org/w/index.php?title=史記/卷020&oldid=2607036

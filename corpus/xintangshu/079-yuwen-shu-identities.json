@@ -1,0 +1,64 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_identity_decision_set",
+  "chapter_id": "c-xintangshu-079-yuwen-shu",
+  "decisions": [
+    {
+      "id": "d-guanlong-yuwen-shu-cross-source",
+      "person_id": "zyu_yrx_2pz",
+      "scope": "cross_chapter",
+      "chapter_ids": [
+        "c-xintangshu-079-yuwen-shu",
+        "c-jiutangshu-064-guanlong",
+        "c-suishu-085-shenwuhua-yuwen"
+      ],
+      "surfaces": [
+        "述",
+        "宇文述"
+      ],
+      "status": "contextual_provisional",
+      "confidence_level": "high",
+      "identification_basis": {
+        "kind": "source_context",
+        "target_mention_ids": [
+          "c-xintangshu-079-yuwen-shu:p001:m0027",
+          "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+          "c-suishu-085-shenwuhua-yuwen:p001:m0011"
+        ]
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-079",
+          "source_id": "s-xintangshu-079-yuwen-shu-ws2611199",
+          "chapter_id": "c-xintangshu-079-yuwen-shu",
+          "paragraph_id": "c-xintangshu-079-yuwen-shu:p001",
+          "person_mention_id": "c-xintangshu-079-yuwen-shu:p001:m0027",
+          "quote": "韓王元嘉字元嘉。始王宋，後改王徐，為潞州刺史。母昭儀，宇文述女也"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-064",
+          "source_id": "s-jiutangshu-064-guanlong-ws2573897",
+          "chapter_id": "c-jiutangshu-064-guanlong",
+          "paragraph_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi",
+          "person_mention_id": "c-jiutangshu-064-guanlong:yuwen-zhaoyi:m0026",
+          "quote": "韓王元嘉，高祖第十一子也。母宇文昭儀，隋左武衛大將軍述之女也。"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-085",
+          "source_id": "s-suishu-085-shenwuhua-yuwen-ws2180348",
+          "chapter_id": "c-suishu-085-shenwuhua-yuwen",
+          "paragraph_id": "c-suishu-085-shenwuhua-yuwen:p001",
+          "person_mention_id": "c-suishu-085-shenwuhua-yuwen:p001:m0011",
+          "quote": "宇文化及，左翊衞大將軍述之子也。"
+        }
+      ],
+      "rationale": "《新唐書》卷七十九與《舊唐書》卷六十四同記韓王元嘉之母為昭儀，其父明書宇文述或省稱述。《隋書》卷六十一傳記宇文述在煬帝朝任左衛大將軍，卷八十五稱其為化及之父。兩部唐書的元嘉母系接到已登記的隋臣宇文述；保留左武衛、左翊衞的原文用字，分開官稱異同與同人判斷。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}
