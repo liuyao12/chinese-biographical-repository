@@ -81,10 +81,14 @@ export function visibleTimeline(root, people, opened) {
   if (!people.has(root)) return {rows: [], edges: []};
   const generations = new Map([[root, 0]]);
   const queue = [root];
+  const reachedBy = new Map();
   for (const id of queue) {
     for (const entry of adjacentFamily(people.get(id))) {
       if (!opened.get(id)?.has(entry.id) || !people.has(entry.id) || generations.has(entry.id)) continue;
       generations.set(entry.id, generations.get(id) + entry.generation);
+      reachedBy.set(entry.id, {
+        treeParent:entry.generation >= 0 ? id : null, spouse:entry.type === 'spouse',
+      });
       queue.push(entry.id);
     }
   }
@@ -98,7 +102,7 @@ export function visibleTimeline(root, people, opened) {
       if (!edges.has(key) || !entry.tentative) edges.set(key, {from, to, type: entry.type, tentative: entry.tentative});
     }
   }
-  const rows = queue.map(id => ({...people.get(id), generation: generations.get(id)}))
+  const rows = queue.map(id => ({...people.get(id), ...reachedBy.get(id), generation: generations.get(id)}))
     .sort((a, b) => a.generation - b.generation);
   return {rows, edges: [...edges.values()]};
 }
