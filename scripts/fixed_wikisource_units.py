@@ -1,5 +1,10 @@
 # coding: utf-8
 """Complete fixed Wikisource units, modern refs, and explicitly numeric uncle designations."""
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 from pathlib import Path
 import hashlib,json,re
 try:
@@ -147,6 +152,7 @@ def unit_numbered_son_valid(claim,paragraphs,chapters,root):
  except(KeyError,ValueError,TypeError,OSError,AssertionError,StopIteration):return False
 
 def biography_former_ming_valid(name,p):
+ name = names_for_evidence(name)
  try:
   b=name['former_ming_basis'];t=p['text'];ms={m['id']:m for m in p['mentions']};current=ms[b['current_name_mention_id']];former=ms[b['former_name_mention_id']];ruler=ms[b['ruler_mention_id']];marker=b['source_marker_anchor'];grant=b['grant_anchor']
   assert b['kind']=='biography_original_name_then_ruler_renaming'and b['human_reviewed']is False and b['rationale'].strip()and b['source_revision']==p['source_position']['revision_id']and b['paragraph_sha256']==hashlib.sha256(t.encode()).hexdigest()and name['quote']==t and name['paragraph_id']==p['id']and name['person_mention_id']==current['id']and p['text_layer']=='received_chapter'and not any(k in p for k in('annotator','attached_note_to_paragraph_id'))

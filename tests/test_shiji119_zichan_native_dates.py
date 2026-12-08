@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy,json,unittest
 from pathlib import Path
 from scripts.life_event_dates import date_decision_errors,selected_dates
@@ -91,8 +92,8 @@ class ZichanNativeTableAndDatesTests(unittest.TestCase):
  def test_addressed_zi_is_not_promoted_to_a_courtesy_name(self):
   name=next(n for n in read('data/corpus/profile-names.json')['records'] if n['person_id']==CHILD)
   self.assertIsNone(name['surname']);self.assertIsNone(name['ming'])
-  self.assertNotIn('子',name['additional_names'])
-  self.assertEqual(name['additional_names'],['子産'])
+  self.assertNotIn('子',names_for_evidence(name).get('additional_names', []))
+  self.assertEqual(names_for_evidence(name).get('additional_names', []),['子産'])
   chapter=read('corpus/shiji/119.json')
   para=next(p for p in chapter['paragraphs'] if p['id']==name['paragraph_id'])
   self.assertIn(name['quote'],para['text'])

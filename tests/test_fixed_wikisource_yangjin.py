@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import unittest,json,copy,hashlib,tempfile
 from pathlib import Path
 from scripts.fixed_wikisource_units import source_errors,unit_son_count_valid,unit_group_age_bound_valid,unit_numbered_son_valid,biography_former_ming_valid
@@ -53,9 +54,9 @@ class YangjinCompleteUnit(unittest.TestCase):
   name=json.loads((R/(BASE+'-name-components.json')).read_text())['records'][0];p=self.c['paragraphs'][0];self.assertTrue(biography_former_ming_valid(name,p))
   for mode in ('ruler','person','marker','quote'):
    n=copy.deepcopy(name)
-   if mode=='ruler':n['former_ming_basis']['ruler_mention_id']=n['person_mention_id']
+   if mode=='ruler':names_for_evidence(n)['former_ming_basis']['ruler_mention_id']=n['person_mention_id']
    elif mode=='person':n['person_id']='wrong'
-   elif mode=='marker':n['former_ming_basis']['source_marker_anchor']['surface']='本字'
+   elif mode=='marker':names_for_evidence(n)['former_ming_basis']['source_marker_anchor']['surface']='本字'
    else:n['quote']='omitted'
    self.assertFalse(biography_former_ming_valid(n,p),mode)
  def test_contextual_rong_empresses_and_collateral_ancestor(self):

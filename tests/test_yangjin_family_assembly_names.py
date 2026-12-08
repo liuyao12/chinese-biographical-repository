@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import unittest,json,copy
 from pathlib import Path
 from scripts.person_bundle import load_catalog
@@ -66,4 +67,4 @@ class YangjinFamilyNames(unittest.TestCase):
   for ming in ('津','暐','謐','遵彥','恩','穆','儉','寬'):
    pid=self.by_ming[ming];self.assertIsNone(rows[pid]['source_assertion_id']);self.assertIsNotNone(rows[pid].get('parent_connection'));self.assertFalse(any(a['predicate']=='father'and a['subject_person_id']==pid for a in source))
  def test_longest_names_preserve_zi_and_former_name_not_labels(self):
-  jin=next(n for n in self.selected if n['ming']=='津');self.assertEqual(jin['zi'],'羅漢');self.assertEqual(jin['former_ming'],'延祚');self.assertIn('本名延祚',jin['quote']);self.assertEqual({n['ming']for n in self.selected},{'津','遁','逸','謐','遵彥','暐','元讓','暉','恩','暄','穆','儉','寬'})
+  jin=next(n for n in self.selected if n['ming']=='津');self.assertEqual(names_for_evidence(jin)['zi'],'羅漢');self.assertEqual(names_for_evidence(jin)['former_ming'],'延祚');self.assertIn('本名延祚',jin['quote']);self.assertEqual({n['ming']for n in self.selected},{'津','遁','逸','謐','遵彥','暐','元讓','暉','恩','暄','穆','儉','寬'})

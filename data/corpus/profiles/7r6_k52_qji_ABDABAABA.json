@@ -3407,7 +3407,6 @@
       "title": null,
       "surname": "王",
       "ming": "秀之",
-      "additional_names": [],
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-024",
       "chapter_id": "c-nanshi-024-wang-family",
@@ -3417,18 +3416,19 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "zi": "伯奮",
-      "quote_passage_ref": "data/corpus/nanshi/024.json"
+      "quote_passage_ref": "data/corpus/nanshi/024.json",
+      "aliases": [
+        {
+          "value": "伯奮",
+          "type": "zi"
+        }
+      ]
     },
     {
       "person_id": "7r6_k52_qji_ABDABAABA",
       "title": null,
       "surname": "王",
       "ming": "秀之",
-      "zi": "伯奮",
-      "additional_names": [
-        "字伯奮"
-      ],
       "work_id": "w-nanqishu",
       "book_id": "b-nanqishu-046",
       "chapter_id": "c-nanqishu-046-wangxiuzhi",
@@ -3438,7 +3438,18 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "quote_passage_ref": "data/corpus/nanqishu/046.json"
+      "quote_passage_ref": "data/corpus/nanqishu/046.json",
+      "aliases": [
+        {
+          "value": "伯奮",
+          "type": "zi"
+        },
+        {
+          "value": "伯奮",
+          "type": "zi",
+          "source_form": "字伯奮"
+        }
+      ]
     }
   ],
   "source_reading_cases": [

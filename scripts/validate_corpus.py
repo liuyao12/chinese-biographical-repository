@@ -5840,14 +5840,14 @@ def _validate_uncached(root=ROOT):
                 date_candidate_scopes.update(candidates)
         try:
             from .family_assemblies import load_assemblies
-            from .person_bundle import load_catalog, validate_clan_names
+            from .person_bundle import load_catalog, validate_clan_names, validate_alias_entries
         except ImportError:
             try:
                 from scripts.family_assemblies import load_assemblies
-                from scripts.person_bundle import load_catalog, validate_clan_names
+                from scripts.person_bundle import load_catalog, validate_clan_names, validate_alias_entries
             except ModuleNotFoundError:
                 from family_assemblies import load_assemblies
-                from person_bundle import load_catalog, validate_clan_names
+                from person_bundle import load_catalog, validate_clan_names, validate_alias_entries
         catalog = load_catalog(root)
         try:
             from scripts.biographical_appointment_sequence import errors as appointment_sequence_errors
@@ -5860,6 +5860,7 @@ def _validate_uncached(root=ROOT):
             from surname_from_father import validate as validate_inferred_surname
         all_name_records = [n for r in catalog[1] if r.get('record_type') == 'person_name_component_set' for n in r['records']]
         for n in all_name_records:
+            validate_alias_entries(n)
             validate_clan_names(n)
             if 'component_source_binding' in n:
                 try:from scripts.received_family_names import source_component_valid

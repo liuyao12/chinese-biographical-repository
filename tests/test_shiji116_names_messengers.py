@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy,json,unittest
 from pathlib import Path
 from scripts.person_bundle import bundle
@@ -14,7 +15,7 @@ class XinanyiNamesMessengers(unittest.TestCase):
   names={n['person_id']:n for n in read('data/corpus/profile-names.json')['records']}
   for pid,title,ming in [('98i_dd4_aof','夜郎侯','多同'),('h0h_wsl_1nf','滇王','嘗羌')]:
    n=names[pid];self.assertEqual((n['title'],n['surname'],n['ming']),(title,None,ming));self.assertTrue(any('683113d4baf6febecaf2ccb7913df87c4d68d454'in r['url']for r in n['references']))
-  self.assertIn('當羌',names['h0h_wsl_1nf']['additional_names'])
+  self.assertIn('當羌',names_for_evidence(names['h0h_wsl_1nf']).get('additional_names', []))
  def test_two_duplicate_envoy_ids_are_retired_from_all_editable_references(self):
   pids={p['id']for p in read('registry/persons.json')['persons']};self.assertFalse(set(OLD)&pids)
   for p in reference_files(R):

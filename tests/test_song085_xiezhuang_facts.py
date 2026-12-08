@@ -1,5 +1,6 @@
 # coding: utf-8
 """Source-local facts and guarded 元年 continuation; no private paths/exports."""
+from scripts.name_aliases import names_for_evidence
 from pathlib import Path
 import copy,json,sys,unittest,importlib.util
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
@@ -16,9 +17,9 @@ class XiezhuangFacts(unittest.TestCase):
  def test_source_and_ner_not_changed(self):
   units=J(ROOT/'tests/fixtures/song085-xiezhuang/units.json');self.assertEqual([u['text']for u in units],[p['text']for p in CH['paragraphs']]);self.assertEqual(sum(len(p['mentions'])for p in CH['paragraphs']),193)
  def test_names_not_silent_glyph_conversion(self):
-  x=next(n for n in N if n['person_id']=='aa6_83c_juy_DBABA');self.assertEqual((x['surname'],x['ming'],x['zi']),('謝','莊','希逸'));self.assertTrue(any(n['surname']=='栁'and n['ming']=='元景'for n in N));self.assertTrue(any(n['ming']=='㪍'for n in N));self.assertFalse(any(n.get('ming')=='君章'for n in N))
+  x=next(n for n in N if n['person_id']=='aa6_83c_juy_DBABA');self.assertEqual((x['surname'],x['ming'],names_for_evidence(x)['zi']),('謝','莊','希逸'));self.assertTrue(any(n['surname']=='栁'and n['ming']=='元景'for n in N));self.assertTrue(any(n['ming']=='㪍'for n in N));self.assertFalse(any(n.get('ming')=='君章'for n in N))
  def test_unknown_surnames_and_source_appellations(self):
-  self.assertTrue(all(n['surname']is None for n in N if n.get('title')in ('始興王','隨王','廬陵王','新安王')));self.assertTrue(any(n['additional_names']==['宏微']and n['ming']is None for n in N));self.assertTrue(any(n['additional_names']==['管仲']and n['ming']is None for n in N))
+  self.assertTrue(all(n['surname']is None for n in N if n.get('title')in ('始興王','隨王','廬陵王','新安王')));self.assertTrue(any(names_for_evidence(n).get('additional_names', [])==['宏微']and n['ming']is None for n in N));self.assertTrue(any(names_for_evidence(n).get('additional_names', [])==['管仲']and n['ming']is None for n in N))
  def test_no_inferred_birth_or_death_closure(self):
   self.assertTrue(all(a['birth_year']is None for a in A['age_assertions']));self.assertEqual(sorted(a['value']for a in A['age_assertions']),[7,46]);self.assertFalse(any(e['event_type']=='birth'for e in EV));self.assertTrue(all(h['effective_period']['end']['status']=='unknown'for h in H if h['title']!='吏部尚書'));self.assertEqual(next(e for e in EV if e['person_id']=='aa6_83c_juy_DBABA')['normalized_date']['year'],466)
  def test_retrospective_death_not_current_accession_year(self):

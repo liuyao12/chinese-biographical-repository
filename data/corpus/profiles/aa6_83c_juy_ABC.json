@@ -2860,8 +2860,6 @@
       "id": "nc-song052-xieshu-述",
       "person_id": "aa6_83c_juy_ABC",
       "ming": "述",
-      "zi": "景先",
-      "additional_names": [],
       "chapter_id": "c-songshu-052-xieshu",
       "paragraph_id": "c-songshu-052-xieshu:p001",
       "status": "editorial_provisional",
@@ -2869,50 +2867,60 @@
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
       "source_id": "s-songshu-052-xieshu-ws2190655",
-      "quote_passage_ref": "data/corpus/songshu/052-xieshu.json"
+      "quote_passage_ref": "data/corpus/songshu/052-xieshu.json",
+      "aliases": [
+        {
+          "value": "景先",
+          "type": "zi"
+        }
+      ]
     },
     {
       "id": "nc-song052-xieshu-daoer",
       "person_id": "aa6_83c_juy_ABC",
       "ming": "述",
-      "additional_names": [],
       "chapter_id": "c-songshu-052-xieshu",
       "paragraph_id": "c-songshu-052-xieshu:p003",
       "status": "editorial_provisional",
       "human_reviewed": false,
-      "xiaozhi": "道兒",
       "person_mention_id": "c-songshu-052-xieshu:p003:m0213",
-      "xiaozhi_basis": {
-        "kind": "explicit_xiaozhi_statement",
-        "source_term": "道兒，述小字也",
-        "value_anchor": {
-          "paragraph_id": "c-songshu-052-xieshu:p003",
-          "surface": "道兒",
-          "start": 213,
-          "end": 215,
-          "person_mention_id": "c-songshu-052-xieshu:p003:m0213"
-        },
-        "subject_anchor": {
-          "paragraph_id": "c-songshu-052-xieshu:p003",
-          "surface": "述",
-          "start": 216,
-          "end": 217,
-          "person_mention_id": "c-songshu-052-xieshu:p003:m0216"
-        },
-        "marker_anchor": {
-          "paragraph_id": "c-songshu-052-xieshu:p003",
-          "surface": "小字",
-          "start": 217,
-          "end": 219
-        },
-        "status": "source_attested",
-        "human_reviewed": false,
-        "rationale": "述小字道兒，原句中二名相隔一頓讀，後接小字也。"
-      },
       "work_id": "w-songshu",
       "book_id": "b-songshu-052",
       "source_id": "s-songshu-052-xieshu-ws2190655",
-      "quote_passage_ref": "data/corpus/songshu/052-xieshu.json"
+      "quote_passage_ref": "data/corpus/songshu/052-xieshu.json",
+      "aliases": [
+        {
+          "value": "道兒",
+          "type": "xiaozhi",
+          "basis": {
+            "kind": "explicit_xiaozhi_statement",
+            "source_term": "道兒，述小字也",
+            "value_anchor": {
+              "paragraph_id": "c-songshu-052-xieshu:p003",
+              "surface": "道兒",
+              "start": 213,
+              "end": 215,
+              "person_mention_id": "c-songshu-052-xieshu:p003:m0213"
+            },
+            "subject_anchor": {
+              "paragraph_id": "c-songshu-052-xieshu:p003",
+              "surface": "述",
+              "start": 216,
+              "end": 217,
+              "person_mention_id": "c-songshu-052-xieshu:p003:m0216"
+            },
+            "marker_anchor": {
+              "paragraph_id": "c-songshu-052-xieshu:p003",
+              "surface": "小字",
+              "start": 217,
+              "end": 219
+            },
+            "status": "source_attested",
+            "human_reviewed": false,
+            "rationale": "述小字道兒，原句中二名相隔一頓讀，後接小字也。"
+          }
+        }
+      ]
     }
   ],
   "person_references": [

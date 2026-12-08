@@ -1,4 +1,5 @@
 # coding:utf-8
+from scripts.name_aliases import names_for_evidence
 import copy,json,re,unittest
 from pathlib import Path
 from scripts.person_bundle import bundle,validate_name_component_alternatives
@@ -25,7 +26,7 @@ class DongyueTableVariants(unittest.TestCase):
  def test_received_words_and_fixed_revisions_are_not_silently_corrected(self):
   self.assertEqual(self.t['source']['revision'],'2607036');self.assertEqual(self.t['source']['response_sha256'],'f3fb3f9b7ead59e58f522014810ad9faf46b4723ba0b65f6175d72422aa6e0f8');self.assertEqual(self.cell('r060-c00')['text'],'蘌兒。');self.assertIn('侯建成元年',self.cell('r061-c06')['text']);self.assertIn('侯居服元年',self.cell('r063-c06')['text']);c=load('corpus/shiji/114.json');self.assertEqual(c['text_sha256'],'b38ea0d040864a0368385740200d92755990ada0d0d3676e768cff945a22fc6f');self.assertTrue(any('繇王居股'in p['text']for p in c['paragraphs']))
  def test_chengcheng_reading_does_not_replace_aos_preferred_name(self):
-  n=self.names['43i_62q_gf6'];self.assertEqual((n['surname'],n['ming']),(None,'敖'));self.assertIn('建成侯',n['additional_names']);d=self.ds['d-shiji114-table-r061'];self.assertIn('不將它當敖的確證本名',d['rationale']);self.assertTrue(any('疑表誤'in ref['quote']for ref in d['references']))
+  n=self.names['43i_62q_gf6'];self.assertEqual((n['surname'],n['ming']),(None,'敖'));self.assertIn('建成侯',names_for_evidence(n).get('additional_names', []));d=self.ds['d-shiji114-table-r061'];self.assertIn('不將它當敖的確證本名',d['rationale']);self.assertTrue(any('疑表誤'in ref['quote']for ref in d['references']))
  def test_jufu_jugu_identity_keeps_source_difference_and_chou_distinct(self):
   d=self.ds['d-shiji114-table-r063'];self.assertIn('居服',d['rationale']);self.assertIn('居股',d['rationale']);b=bundle('1bh_uew_js1',R,include_provisional=True);self.assertEqual(b['person_ids'],['1bh_uew_js1']);self.assertNotIn('e00_pe1_zri_*A',b['person_ids'])
  def test_next_beishi_holder_shou_is_not_wuyang_or_automatically_his_son(self):

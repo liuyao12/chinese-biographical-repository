@@ -4234,7 +4234,6 @@
       "title": null,
       "surname": "曹",
       "ming": "爽",
-      "additional_names": [],
       "chapter_id": "c-sanguozhi-027-wangchang",
       "paragraph_id": "c-sanguozhi-027-wangchang:unit017",
       "note": "本源姓名構件追加出處，不覆寫既有主名、姓或字；異體各存。",
@@ -4251,7 +4250,6 @@
       "title": null,
       "surname": "曹",
       "ming": "爽",
-      "additional_names": [],
       "chapter_id": "c-sanguozhi-028-wangling",
       "paragraph_id": "c-sanguozhi-028-wangling:unit003",
       "note": "保本源原字姓名構件，不改既有主名或其他來源證。",
@@ -4268,8 +4266,6 @@
       "title": null,
       "surname": "曹",
       "ming": "爽",
-      "zi": "昭伯",
-      "additional_names": [],
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caozhen",
@@ -4334,15 +4330,19 @@
           "image_verified": false
         }
       ],
-      "quote_passage_ref": "data/corpus/sanguozhi/009-caozhen.json"
+      "quote_passage_ref": "data/corpus/sanguozhi/009-caozhen.json",
+      "aliases": [
+        {
+          "value": "昭伯",
+          "type": "zi"
+        }
+      ]
     },
     {
       "person_id": "30k_jzz_tpd_AA",
       "title": null,
       "surname": "曹",
       "ming": "爽",
-      "xiaozhi": "黙",
-      "additional_names": [],
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-009",
       "source_id": "s-sanguozhi-009-caozhen",
@@ -4376,34 +4376,40 @@
           "person_mention_id": "c-sanguozhi-009-caozhen:p030:m0427"
         }
       },
-      "xiaozhi_basis": {
-        "kind": "explicit_xiaozhi_statement",
-        "source_term": "黙者爽小字也",
-        "value_anchor": {
-          "paragraph_id": "c-sanguozhi-009-caozhen:p030",
-          "start": 427,
-          "end": 428,
-          "surface": "黙",
-          "person_mention_id": "c-sanguozhi-009-caozhen:p030:m0427"
-        },
-        "subject_anchor": {
-          "paragraph_id": "c-sanguozhi-009-caozhen:p030",
-          "start": 429,
-          "end": 430,
-          "surface": "爽",
-          "person_mention_id": "c-sanguozhi-009-caozhen:p030:m0429"
-        },
-        "marker_anchor": {
-          "paragraph_id": "c-sanguozhi-009-caozhen:p030",
-          "start": 430,
-          "end": 432,
-          "surface": "小字"
-        },
-        "status": "source_attested",
-        "human_reviewed": false,
-        "rationale": "同段小字原詞中黙與爽均已明確標記同一人物；只消費此明示小字，不把謗書中的其他詞或一般官稱升為個人別名。"
-      },
-      "quote_passage_ref": "data/corpus/sanguozhi/009-caozhen.json"
+      "quote_passage_ref": "data/corpus/sanguozhi/009-caozhen.json",
+      "aliases": [
+        {
+          "value": "黙",
+          "type": "xiaozhi",
+          "basis": {
+            "kind": "explicit_xiaozhi_statement",
+            "source_term": "黙者爽小字也",
+            "value_anchor": {
+              "paragraph_id": "c-sanguozhi-009-caozhen:p030",
+              "start": 427,
+              "end": 428,
+              "surface": "黙",
+              "person_mention_id": "c-sanguozhi-009-caozhen:p030:m0427"
+            },
+            "subject_anchor": {
+              "paragraph_id": "c-sanguozhi-009-caozhen:p030",
+              "start": 429,
+              "end": 430,
+              "surface": "爽",
+              "person_mention_id": "c-sanguozhi-009-caozhen:p030:m0429"
+            },
+            "marker_anchor": {
+              "paragraph_id": "c-sanguozhi-009-caozhen:p030",
+              "start": 430,
+              "end": 432,
+              "surface": "小字"
+            },
+            "status": "source_attested",
+            "human_reviewed": false,
+            "rationale": "同段小字原詞中黙與爽均已明確標記同一人物；只消費此明示小字，不把謗書中的其他詞或一般官稱升為個人別名。"
+          }
+        }
+      ]
     }
   ],
   "person_ids": [

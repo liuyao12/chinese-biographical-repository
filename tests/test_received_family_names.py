@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json,copy,unittest,sys,tempfile,shutil,hashlib
 from pathlib import Path
 R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
@@ -16,10 +17,10 @@ class ReceivedFamilyNames(unittest.TestCase):
    if'surname_basis'in n:self.assertTrue(valid(n),n['id'])
   self.assertIsNone(G['ming']);self.assertEqual(G['surname'],'郭')
  def test_courtesy_names_bind_their_own_adjacent_subject(self):
-  self.assertEqual({n['ming']:n.get('zi')for n in N if n['ming']in('淮','配','展','豫','鎮','奕')},{'淮':'伯濟','配':'仲南','展':'泰舒','豫':'泰寧','鎮':'季南','奕':'泰業'})
+  self.assertEqual({n['ming']:names_for_evidence(n).get('zi')for n in N if n['ming']in('淮','配','展','豫','鎮','奕')},{'淮':'伯濟','配':'仲南','展':'泰舒','豫':'泰寧','鎮':'季南','奕':'泰業'})
   x=name('配');x['zi']='泰舒';p=next(p for p in C['paragraphs']if p['id']==x['paragraph_id']);start=p['text'].index('字泰舒')+1;x['component_source_binding']['courtesy_anchor']=dict(paragraph_id=p['id'],start=start,end=start+2,surface='泰舒');self.assertFalse(source_component_valid(x,C,R))
  def test_zi_is_source_scoped_not_global_preferred(self):
-  x=name('奕');self.assertEqual(x['zi'],'泰業');self.assertNotIn('preferred',x);self.assertIn('未設global preferred',x['note'])
+  x=name('奕');self.assertEqual(names_for_evidence(x)['zi'],'泰業');self.assertNotIn('preferred',x);self.assertIn('未設global preferred',x['note'])
  def test_grandfather_remains_grandfather(self):
   x=name('全');self.assertEqual(x['surname_basis']['steps'][0]['traversal'],'child_to_grandfather');self.assertEqual(x['surname_basis']['steps'][0]['generation_after'],-2);x['surname_basis']['steps'][0]['traversal']='child_to_father';self.assertFalse(valid(x))
  def test_younger_brother_path_does_not_invent_father(self):

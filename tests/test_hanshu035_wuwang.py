@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import hashlib,json,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -16,7 +17,7 @@ class HanshuWu(unittest.TestCase):
   rows=read('corpus/shiji/106-assertions.json')['assertions'];a=[a for a in rows if a['id']in ['a-shiji106-005','a-shiji106-007']];self.assertEqual(len(a),2);self.assertEqual({x['subject_person_id']for x in a},{'yqp_nlb_p1p_CAE'});self.assertEqual({x['object_person_id']for x in a},{'yqp_nlb_p1p_CA'});self.assertEqual(len({x['evidence'][0]['paragraph_id']for x in a}),2)
   people={p['id']for p in read('registry/persons.json')['persons']};self.assertTrue({'yqp_nlb_p1p_CAA','yqp_nlb_p1p_CAB','yqp_nlb_p1p_CAD','yqp_nlb_p1p_CAE'}.issubset(people));self.assertNotIn('yqp_nlb_p1p_CAC',people);self.assertFalse((ROOT/'exports/persons/yqp_nlb_p1p_CAC.json').exists())
  def test_name_is_attested_without_supplying_surname(self):
-  n=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']=='yqp_nlb_p1p_CAE');self.assertEqual((n['title'],n['surname'],n['ming']),('吳王太子',None,'駒'));self.assertEqual(n['quote'],'吳王太子駒亡走閩越。');self.assertEqual(n['chapter_id'],'c-hanshu-035-jingyanwu');self.assertIn('子駒',n['additional_names'])
+  n=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']=='yqp_nlb_p1p_CAE');self.assertEqual((n['title'],n['surname'],n['ming']),('吳王太子',None,'駒'));self.assertEqual(n['quote'],'吳王太子駒亡走閩越。');self.assertEqual(n['chapter_id'],'c-hanshu-035-jingyanwu');self.assertIn('子駒',names_for_evidence(n).get('additional_names', []))
  def test_work_catalog_tracks_all_imported_hanshu_books(self):
   from scripts.table_evidence import load_tables
   c=read('data/corpus/hanshu/index.json');books={x['number']:x for x in c['chapters']}

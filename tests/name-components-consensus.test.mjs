@@ -22,7 +22,7 @@ test('conflicting surname likewise retains canonical label and explicit alternat
  const html=personCard(person([record(),record({surname:'夏侯'})]),true);assert.match(html,/<h1>曹爽<\/h1>/);assert.match(html,/曹／夏侯/);
 });
 test('courtesy-name disagreement is not selected or deduplicated away',()=>{
- const records=[record({zi:'昭伯',additional_names:['字昭伯']}),record({zi:'少季',additional_names:['字少季']})];const d=summarizeNameComponents(records);assert.equal(d.names.zi,undefined);assert.deepEqual(d.names.additional_names,['字昭伯','字少季']);const html=personCard(person(records),true);assert.match(html,/昭伯／少季/);assert.match(aliases(html),/字昭伯/);assert.match(aliases(html),/字少季/);
+ const records=[record({zi:'昭伯',additional_names:['字昭伯']}),record({zi:'少季',additional_names:['字少季']})];const d=summarizeNameComponents(records);assert.equal(d.names.zi,undefined);assert.deepEqual(d.names.aliases,[{value:'字昭伯'},{value:'字少季'}]);const html=personCard(person(records),true);assert.match(html,/昭伯／少季/);assert.match(aliases(html),/字昭伯/);assert.match(aliases(html),/字少季/);
 });
 test('only exact prefixed duplicate of an explicitly typed zi is removed for display',()=>{
  const records=[record({zi:'少季',additional_names:['字少季','字開頭的其他稱呼','少季']}),record({zi:'少季'})];const before=JSON.stringify(records);const html=personCard(person(records),true);assert.equal(aliases(html),'字開頭的其他稱呼 字 少季');assert.equal(JSON.stringify(records),before);assert.deepEqual(records[0].additional_names,['字少季','字開頭的其他稱呼','少季']);

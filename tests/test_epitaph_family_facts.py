@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import unittest,json,copy,hashlib
 from pathlib import Path
 try:
@@ -38,7 +39,7 @@ class EpitaphFacts(unittest.TestCase):
  def test_burial_inherits_death_date(self):self.ads[1]['date_expression']=self.e['date_expression'];self.assertFalse(self.valid())
  def test_burial_normalized(self):self.ads[1]['normalized_date']=self.e['normalized_date'];self.assertFalse(self.valid())
  def test_wife_zi_not_ming(self):
-  n=next(n for n in self.ns if n.get('zi')=='女式');n['ming']='女式';self.assertFalse(self.valid())
+  n=next(n for n in self.ns if names_for_evidence(n).get('zi')=='女式');n['ming']='女式';self.assertFalse(self.valid())
  def test_unstated_surname(self):next(n for n in self.ns if n['ming']=='興之')['surname']='王';self.assertFalse(self.valid())
  def test_sibling_names_swap_ids(self):
   x,y=self.ns[-2:];x['person_id'],y['person_id']=y['person_id'],x['person_id'];self.assertFalse(self.valid())

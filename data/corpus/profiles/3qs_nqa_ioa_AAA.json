@@ -5792,10 +5792,7 @@
       "person_id": "3qs_nqa_ioa_AAA",
       "surname": null,
       "ming": "裕",
-      "zi": "徳輿",
-      "xiaoming": "寄奴",
       "title": null,
-      "additional_names": [],
       "chapter_id": "c-songshu-001-parents-reference",
       "paragraph_id": "c-songshu-001-parents-reference:p001",
       "person_mention_id": "c-songshu-001-parents-reference:p001:m0006",
@@ -5809,68 +5806,78 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "xiaoming_basis": {
-        "kind": "explicit_biographical_name_sequence",
-        "status": "source_attested",
-        "human_reviewed": false,
-        "rationale": "本紀開篇以同一人物連列諱、字、小名，四處人物標記同ID；不同於父子小名對舉。",
-        "subject_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 0,
-          "end": 5,
-          "surface": "髙祖武皇帝",
-          "person_mention_id": "c-songshu-001-parents-reference:p001:m0000"
-        },
-        "ming_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 6,
-          "end": 7,
-          "surface": "裕",
-          "person_mention_id": "c-songshu-001-parents-reference:p001:m0006"
-        },
-        "zi_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 8,
-          "end": 10,
-          "surface": "徳輿",
-          "person_mention_id": "c-songshu-001-parents-reference:p001:m0008"
-        },
-        "xiaoming_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 12,
-          "end": 14,
-          "surface": "寄奴",
-          "person_mention_id": "c-songshu-001-parents-reference:p001:m0012"
-        },
-        "ming_marker_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 5,
-          "end": 6,
-          "surface": "諱"
-        },
-        "zi_marker_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 7,
-          "end": 8,
-          "surface": "字"
-        },
-        "xiaoming_marker_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 10,
-          "end": 12,
-          "surface": "小名"
-        },
-        "clause_anchor": {
-          "paragraph_id": "c-songshu-001-parents-reference:p001",
-          "start": 0,
-          "end": 14,
-          "surface": "髙祖武皇帝諱裕字徳輿小名寄奴"
-        }
-      },
       "work_id": "w-songshu",
       "book_id": "b-songshu-001",
       "source_id": "s-songshu-001-parents-reference",
-      "quote_passage_ref": "data/corpus/songshu/001-parents-reference.json"
+      "quote_passage_ref": "data/corpus/songshu/001-parents-reference.json",
+      "aliases": [
+        {
+          "value": "徳輿",
+          "type": "zi"
+        },
+        {
+          "value": "寄奴",
+          "type": "xiaoming",
+          "basis": {
+            "kind": "explicit_biographical_name_sequence",
+            "status": "source_attested",
+            "human_reviewed": false,
+            "rationale": "本紀開篇以同一人物連列諱、字、小名，四處人物標記同ID；不同於父子小名對舉。",
+            "subject_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 0,
+              "end": 5,
+              "surface": "髙祖武皇帝",
+              "person_mention_id": "c-songshu-001-parents-reference:p001:m0000"
+            },
+            "ming_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 6,
+              "end": 7,
+              "surface": "裕",
+              "person_mention_id": "c-songshu-001-parents-reference:p001:m0006"
+            },
+            "zi_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 8,
+              "end": 10,
+              "surface": "徳輿",
+              "person_mention_id": "c-songshu-001-parents-reference:p001:m0008"
+            },
+            "xiaoming_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 12,
+              "end": 14,
+              "surface": "寄奴",
+              "person_mention_id": "c-songshu-001-parents-reference:p001:m0012"
+            },
+            "ming_marker_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 5,
+              "end": 6,
+              "surface": "諱"
+            },
+            "zi_marker_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 7,
+              "end": 8,
+              "surface": "字"
+            },
+            "xiaoming_marker_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 10,
+              "end": 12,
+              "surface": "小名"
+            },
+            "clause_anchor": {
+              "paragraph_id": "c-songshu-001-parents-reference:p001",
+              "start": 0,
+              "end": 14,
+              "surface": "髙祖武皇帝諱裕字徳輿小名寄奴"
+            }
+          }
+        }
+      ]
     },
     {
       "id": "name-wei035-liuyu-explicit",
@@ -5878,7 +5885,6 @@
       "surname": "劉",
       "ming": "裕",
       "title": null,
-      "additional_names": [],
       "chapter_id": "c-weishu-weishou-035-cuihao",
       "paragraph_id": "c-weishu-weishou-035-cuihao:p004",
       "person_mention_id": "c-weishu-weishou-035-cuihao:p004:m0009",
@@ -5903,7 +5909,6 @@
       "title": "髙祖",
       "surname": null,
       "ming": null,
-      "additional_names": [],
       "chapter_id": "c-songshu-056-xiezhan",
       "paragraph_id": "c-songshu-056-xiezhan:p001",
       "person_mention_id": "c-songshu-056-xiezhan:p001:m0104",

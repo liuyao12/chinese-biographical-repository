@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json
 from copy import deepcopy
 from pathlib import Path
@@ -18,4 +19,4 @@ class NanshiHongzhi(unittest.TestCase):
     def test_declined_office_and_direct_name_components(self):
         ch=read('corpus/nanshi/024.json');q=next(p for p in ch['annotation']['title_proposals'] if p['id']=='tp-nanshi024-wanghongzhi-tongzhi');self.assertTrue(proposal_valid(q,ch));q['outcome']='accepted';self.assertFalse(proposal_valid(q,ch))
         rec=read('corpus/nanshi/024-name-components.json')['records'];n=[r for r in rec if r['id'].startswith('nc-nanshi024-wanghongzhi-')];self.assertEqual(len(n),2)
-        self.assertNotIn('surname',n[0]);self.assertEqual(n[0]['zi'],'方平');self.assertEqual(n[1]['surname'],'王');self.assertNotIn('zi',n[1]);self.assertIn('王弘之',n[1]['quote'])
+        self.assertNotIn('surname',n[0]);self.assertEqual(names_for_evidence(n[0])['zi'],'方平');self.assertEqual(n[1]['surname'],'王');self.assertNotIn('zi',names_for_evidence(n[1]));self.assertIn('王弘之',n[1]['quote'])

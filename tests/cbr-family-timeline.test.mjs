@@ -52,3 +52,15 @@ test('uses hala alone in the bracket slot and preserves real native place and mu
   assert.equal(getTreeDisplayParts(person,true,'奇渥溫',{visibleFatherHometownDisplay:'奇渥溫'}).hometownPrefix,'');
   assert.equal(timelineName(profile), '王 〔奇渥溫〕甲');
 });
+
+test('builds a Jiāpu addendum from typed and untyped CBR aliases', async () => {
+  const profile = {id:'a',label:'王筠',name:{surname:'王',ming:'筠'},family:{},aliases:[
+    {type:'zi',value:'元禮'},
+    {type:'zi',value:'德柔',source_form:'一字德柔'},
+    {type:'hao',value:'某號'},
+    {value:'源錄異稱'},
+  ]};
+  const tree = createCbrTree({load:async () => profile});
+  await tree.open('a',{view:{},fits:()=>true,update() {}});
+  assert.equal(tree.project().people['cbr:a'].addendum, '字元禮、一字德柔、號某號、源錄異稱');
+});

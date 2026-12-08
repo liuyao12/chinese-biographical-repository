@@ -2,6 +2,11 @@
 Only these recorded readings are compiled. No surname is guessed from an ID,
 registry label, spouse, or a global first-character rule.
 """
+
+try:
+    from .name_aliases import migrate_name_aliases
+except ImportError:
+    from name_aliases import migrate_name_aliases
 from pathlib import Path
 import hashlib,json
 CID='c-songshu-044-wyd1739-xiehui'
@@ -66,7 +71,7 @@ def records(root):
   if form=='wife_clan':
    n['clan_style']={'kind':'bound_wyd_wife_clan_appellation','value':'曹氏','source_term':'妻曹','assertion_ids':['a-song044-wyd-wife-cao'],'status':'editorial_provisional','rationale':'原文妻曹按此時代婦女氏稱記曹氏；本名未載，不由丈夫姓或子女生母推得。','human_reviewed':False}
   if form=='ming_unknown_clan':n['note']='獻是名；宗叔所屬及氏姓未明，不補王姓、謝姓或虛構宗姓。'
-  result.append(n)
+  result.append(migrate_name_aliases(n))
  return result
 
 def component_valid(n,ch,root):
@@ -75,7 +80,7 @@ def component_valid(n,ch,root):
   if n['component_source_binding'].get('kind')!=BINDING:return False
   expected=records(root);row,=[r for r in expected if r['id']==n.get('id')]
   current=json.loads((Path(root)/'corpus/songshu/044-wyd1739.json').read_text())
-  return ch==current and n==row
+  return ch==current and migrate_name_aliases(n)==row
  except(KeyError,TypeError,ValueError,OSError,StopIteration,AttributeError):return False
 
 def validate_surname(n,names,chapters,assertions,root):
@@ -83,7 +88,7 @@ def validate_surname(n,names,chapters,assertions,root):
   assert component_valid(n,chapters[n['chapter_id']],root)
   b=n['surname_basis'];assert b['kind']==KIND
   expected={r['id']:r for r in records(root)};seed,=[r for r in names if r.get('id')==b['source_name_record_id']]
-  assert seed==expected[seed['id']] and seed['component_source_binding']['name_form']=='full_name' and seed['surname']==n['surname']
+  assert migrate_name_aliases(seed)==expected[seed['id']] and seed['component_source_binding']['name_form']=='full_name' and seed['surname']==n['surname']
   _,_,facts=_context(root);aa={a['id']:a for a in assertions if 'id' in a}
   for aid in b['relationship_assertion_ids']:
    assert aa.get(aid)==facts[aid]

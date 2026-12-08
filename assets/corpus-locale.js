@@ -127,6 +127,7 @@ export default {
   'Not selected as default':'未採為預設',
   'Surname':'姓',
   'Given name':'名',
+  'Former courtesy name':'本字',
   'Clan (hala)':'氏族（hala）',
   'Lineage branch (mukun)':'支系（mukun）',
   'Courtesy name':'字',

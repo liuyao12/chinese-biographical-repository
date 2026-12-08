@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -22,4 +23,4 @@ class CommentaryBoundaries(unittest.TestCase):
   self.assertIn('三年，侯慶元年',cc['shiji-020-t1-r008-c04']['text']);self.assertIn('元狩二年，弘病',para(9)['text']);self.assertNotIn('9s1_kcw_h0h',{p['id']for p in load('data/historical-tables/person-candidates.json')['persons']})
   for folder in ['exports/persons','data/corpus/profiles']:self.assertFalse((R/folder/'9s1_kcw_h0h.json').exists())
  def test_degree_heading_has_sourced_title_and_ming_without_invented_surname(self):
-  n=next(n for n in load('data/corpus/profile-names.json')['records']if n['person_id']=='q69_35n_f3h_A');self.assertEqual((n['title'],n['surname'],n['ming']),('平津侯',None,'度'));self.assertEqual(n['additional_names'],['慶']);self.assertIn(n['quote'],para(9)['text']);self.assertEqual({r['table_cell_id']for r in n['references']},{'shiji-020-t1-r008-c04','shiji-020-t1-r008-c06'})
+  n=next(n for n in load('data/corpus/profile-names.json')['records']if n['person_id']=='q69_35n_f3h_A');self.assertEqual((n['title'],n['surname'],n['ming']),('平津侯',None,'度'));self.assertEqual(names_for_evidence(n).get('additional_names', []),['慶']);self.assertIn(n['quote'],para(9)['text']);self.assertEqual({r['table_cell_id']for r in n['references']},{'shiji-020-t1-r008-c04','shiji-020-t1-r008-c06'})

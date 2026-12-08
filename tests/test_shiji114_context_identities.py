@@ -1,4 +1,5 @@
 # coding:utf-8
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 from scripts.consolidate_person_ids import reference_files
@@ -58,7 +59,7 @@ class DongyueContextTests(unittest.TestCase):
  def test_name_components_have_actual_sources_and_received_variants(self):
   ns={x['person_id']:x for x in load('data/corpus/profile-names.json')['records']}
   for pid,ming in [('yqp_nlb_p1p_ABFAB','福'),('yqp_nlb_p1p_ABFAC','齒')]:self.assertEqual(ns[pid]['kind'],'table_cell');self.assertEqual(ns[pid]['surname'],'劉');self.assertEqual(ns[pid]['ming'],ming);self.assertIn('劉'+ming,ns[pid]['quote'])
-  self.assertIsNone(ns['yqp_nlb_p1p_ABFA']['surname']);self.assertEqual(ns['yqp_nlb_p1p_ABFA']['ming'],'喜');self.assertIn('王温舒',ns['6ym_eva_k4a']['additional_names']);self.assertIn('王溫舒',self.c['paragraphs'][7]['text'])
+  self.assertIsNone(ns['yqp_nlb_p1p_ABFA']['surname']);self.assertEqual(ns['yqp_nlb_p1p_ABFA']['ming'],'喜');self.assertIn('王温舒',names_for_evidence(ns['6ym_eva_k4a']).get('additional_names', []));self.assertIn('王溫舒',self.c['paragraphs'][7]['text'])
  def test_old_haichang_loss_does_not_end_liaoying_title(self):
   hs=[h for h in load('corpus/shiji/114-titles.json')['holdings']if h['person_id']=='yqp_nlb_p1p_ABFAB'];old=next(h for h in hs if h['title']=='海常侯');new=next(h for h in hs if h['title']=='繚嫈侯');self.assertEqual(old['effective_period']['end']['event_type'],'deposition');self.assertEqual(new['effective_period']['end']['status'],'unknown')
  def test_digital_witness_odd_phrases_and_incomplete_status_remain(self):

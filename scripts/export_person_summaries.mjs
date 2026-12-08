@@ -166,7 +166,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
  id:p.id,
  label:p.label,
  full_profile_path:'data/corpus/profiles/'+encodeURIComponent(p.id)+'.json',
- additional_names:name.names?nameAliases(name.names):[],...(title?{title_preference:pick(title,['title','mode','status'])}:{}),
+ ...(title?{title_preference:pick(title,['title','mode','status'])}:{}),
  life_summary:{birth:life.birth.map(event),death:life.death.map(event),ages:life.ages.map(x=>({...event(x),label:ageLabel(x),approximate:['adjacent_age_numbers','quoted_kin_age_designation'].includes(x.approximation?.kind),...pick(x,['counting','reporting_status']),...(x.age_context?{context:x.age_context.kind}:{})}))},
  family
  };
@@ -209,8 +209,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
   Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings));
-  out.aliases=out.additional_names;
-delete out.additional_names;
+  out.aliases=nameAliases(name.names);
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
 delete out.addresses;
   out.life=out.life_summary;

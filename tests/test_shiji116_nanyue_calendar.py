@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -8,7 +9,7 @@ class NanyueCalendar(unittest.TestCase):
   for ch,mid in [('116','c-shiji-116-xinanyi:m003-0156'),('113','c-shiji-113-nanyue:m004-0004'),('113','c-shiji-113-nanyue:m005-0008')]:
    c=read(f'corpus/shiji/{ch}.json');p,m=next((p,m)for p in c['paragraphs']for m in p['mentions']if m['id']==mid);self.assertEqual(m['person_id'],PID);self.assertEqual(p['text'][m['start']:m['end']],'南越王')
  def test_profile_name_components_preserve_received_hu_and_posthumous_title(self):
-  n=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']==PID);self.assertEqual((n['title'],n['surname'],n['ming']),('南越王',None,'胡'));self.assertEqual(n['additional_names'],['文王']);self.assertIn('佗孫胡為南越王',n['quote']);self.assertEqual(n['references'][0]['quote'],'胡薨，謚為文王。')
+  n=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']==PID);self.assertEqual((n['title'],n['surname'],n['ming']),('南越王',None,'胡'));self.assertEqual(names_for_evidence(n).get('additional_names', []),['文王']);self.assertIn('佗孫胡為南越王',n['quote']);self.assertEqual(n['references'][0]['quote'],'胡薨，謚為文王。')
  def test_decision_identifies_parallel_campaign_and_excludes_other_kings(self):
   d=next(d for d in read('corpus/shiji/116-identities.json')['decisions']if d['id']=='d-shiji116-nanyue-king-hu');self.assertEqual(d['scope'],'cross_chapter');self.assertEqual(set(d['chapter_ids']),{'c-shiji-113-nanyue','c-shiji-116-xinanyi'});self.assertIn('餘善殺郢',d['identification_basis']['same_event']);self.assertEqual(d['references'][0]['quote'],'至建元四年卒。');self.assertEqual(set(d['identification_basis']['excluded_person_ids']),{'bvb_d1z_fd0','bvb_d1z_fd0_*AA'});self.assertFalse(d['human_reviewed'])
  def test_ying_death_keeps_unspecified_month_as_two_ce_years(self):

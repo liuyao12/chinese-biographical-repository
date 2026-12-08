@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy
 import json
 import unittest
@@ -114,7 +115,7 @@ class WangBridges065(unittest.TestCase):
         p = next(n for n in read('data/corpus/profile-names.json')['records']
                  if n['person_id'] == self.people['王珣'])
         self.assertEqual(p['ming'], '珣')
-        self.assertIn('法護', p['additional_names'])
+        self.assertIn('法護', names_for_evidence(p).get('additional_names', []))
         self.assertTrue(any('法護，珣小字也' in ref['quote'] for ref in p['references']))
         d = next(d for d in read('corpus/jinshu/065-identities.json')['decisions'] if d['id'] == 'd-jinshu065-xun-fahu')
         self.assertEqual(d['person_id'], self.people['王珣'])

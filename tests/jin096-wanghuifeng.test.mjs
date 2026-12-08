@@ -30,7 +30,7 @@ test('同一惠風的字、父、配偶及太子書信，擬再娶與死事分�
   for(const suffix of ['','-wyd']){
     const base='corpus/jinshu/096-wanghuifeng'+suffix;
     const n=read(base+'-name-components.json').records[0],a=read(base+'-assertions.json').assertions,l=read(base+'-life-events.json').events[0],chapter=read(base+'.json');
-    assert.equal(n.person_id,id);assert.equal(n.surname,'王');assert.equal(n.zi,'惠風');assert.equal(n.ming,null);
+    assert.equal(n.person_id,id);assert.equal(n.surname,'王');assert.ok(n.aliases.some(alias=>alias.type==='zi'&&alias.value==='惠風'));assert.equal(n.ming,null);
     assert.deepEqual(a.map(x=>x.predicate).sort(),['father','spouse']);assert.ok(a.some(x=>x.object_person_id===prince));
     assert.equal(l.person_id,id);assert.equal(l.reported_perpetrator.person_id,q.three_sources.proposed_second_spouse_identifier);
     assert.ok(chapter.annotation.person_reference_occurrences.some(r=>r.surface==='皇太子妃'&&r.person_id===id&&r.referent_role==='speaker_self'));

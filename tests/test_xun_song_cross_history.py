@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json
 import unittest
 from pathlib import Path
@@ -36,7 +37,7 @@ class XunSongSources(unittest.TestCase):
 
     def test_unnamed_women_do_not_acquire_a_given_name_or_assumed_birth_children(self):
         records=json.loads((ROOT/'data/corpus/profile-names.json').read_text())['records']
-        zhong=next(n for n in records if n.get('clan_style',{}).get('value')=='鍾氏' and n.get('zi')=='琰')
+        zhong=next(n for n in records if n.get('clan_style',{}).get('value')=='鍾氏' and names_for_evidence(n).get('zi')=='琰')
         self.assertIsNone(zhong['ming'])
         wife=next(n for n in records if n.get('clan_style',{}).get('value')=='司馬氏')
         self.assertIsNone(wife['ming'])

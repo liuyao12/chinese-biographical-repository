@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -34,6 +35,6 @@ class ProfileBundleNameComponents(unittest.TestCase):
    stored = json.loads(captured[str(ROOT / 'data/corpus/profiles' / f'{pid}.json')])
    p = profile_catalog(ROOT).convert(stored, expand=True)
    self.assertEqual(p['name_components'], b.get('name_components', []))
-   self.assertTrue(any(r.get('ming') == ming and r.get('zi') == zi for r in p['name_components']))
-   if xiaozhi:self.assertTrue(any(r.get('xiaozhi')==xiaozhi for r in p['name_components']))
+   self.assertTrue(any(r.get('ming') == ming and names_for_evidence(r).get('zi') == zi for r in p['name_components']))
+   if xiaozhi:self.assertTrue(any(names_for_evidence(r).get('xiaozhi')==xiaozhi for r in p['name_components']))
 if __name__=='__main__':unittest.main()

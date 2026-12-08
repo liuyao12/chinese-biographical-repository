@@ -91,6 +91,17 @@ function cbrTitleEvents(profile) {
   });
 }
 
+const aliasPrefixes = {
+  zi:'字', former_zi:'本字', hao:'號', xiaozhi:'小字', xiaoming:'小名',
+  former_ming:'初名', reign_era:'', posthumous:'諡',
+};
+
+function aliasAddendum(aliases) {
+  if (!Array.isArray(aliases)) return '';
+  return [...new Set(aliases.filter(alias => typeof alias?.value === 'string' && alias.value.trim()).map(alias =>
+    alias.source_form || (aliasPrefixes[alias.type || alias.kind] || '') + alias.value.trim()))].join('、');
+}
+
 function toTreePerson(profile) {
   const label = profile.heading || profile.label || '';
   const note = /（([^（）]+)）$/.exec(profile.label || label);
@@ -122,7 +133,7 @@ function toTreePerson(profile) {
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
     title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
-    addendum: sourceContext ? '' : note?.[0] || '', bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
+    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''), bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',
     adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),

@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import hashlib
 import copy
 import json
@@ -236,8 +237,8 @@ class WangXiuzhiReceived(unittest.TestCase):
                                        ('vhw_07a_wzm_AA', '孔', '淳之', '彦深')]:
             names = bundle(pid, ROOT, catalog=self.catalog)['name_components']
             name = next(n for n in names if surname + ming + '字' + zi in n['quote'])
-            self.assertEqual((name['surname'], name['ming'], name['zi']), (surname, ming, zi))
-            self.assertIn('字' + zi, name['additional_names'])
+            self.assertEqual((name['surname'], name['ming'], names_for_evidence(name)['zi']), (surname, ming, zi))
+            self.assertIn('字' + zi, names_for_evidence(name).get('additional_names', []))
             self.assertFalse(name['human_reviewed'])
 
     def test_ruan_four_generation_claim_is_available_at_both_endpoints(self):

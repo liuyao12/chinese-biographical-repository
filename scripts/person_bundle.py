@@ -11,6 +11,12 @@ except ImportError:
 ROOT = Path(__file__).resolve().parents[1]
 
 
+try:
+    from .name_aliases import migrate_name_aliases, names_for_evidence, validate_alias_entries
+except ImportError:
+    from name_aliases import migrate_name_aliases, names_for_evidence, validate_alias_entries
+
+
 def validate_clan_names(name):
     """Keep clan and lineage labels tied to the name record's cited wording."""
     for field, scope in (('hala', 'primary_clan_attestation'), ('mukun', 'primary_lineage_attestation')):
@@ -161,6 +167,7 @@ def validate_full_name(name, paragraph=None):
 
 
 def validate_courtesy_name(name, paragraph=None):
+    name = names_for_evidence(name)
     """字須有明示來源，不從顯示名稱推拆或冒作本名。"""
     if 'zi' not in name:
         if 'zi_basis' in name:
@@ -235,6 +242,7 @@ def validate_parallel_given_name(name):
 
 
 def validate_former_given_name(name, paragraph=None):
+    name = names_for_evidence(name)
     if name.get('id') == 'nc-liang007-wanglingbin-騫':
         record = ('c-liangshu-007-wanglingbin:p003', '7r6_k52_qji_ABAAAAEAAA', '王', '騫', '思寂', '玄成')
         keys = ('paragraph_id', 'person_id', 'surname', 'ming', 'zi', 'former_ming')
@@ -324,7 +332,7 @@ def validate_name_component_alternatives(name):
 def select_person_source_preferences(decisions, names, ages, life_events, relations):
     """Check field-specific preferences against the original same-person records."""
     eligible = {
-        'zi': {n.get('id'): n['person_id'] for n in names if n.get('id') and n.get('zi')},
+        'zi': {n.get('id'): n['person_id'] for n in names if n.get('id') and names_for_evidence(n).get('zi')},
         'age_at_death': {a['id']: a['person_id'] for a in ages if a.get('age_context', {}).get('kind') == 'at_death'},
         'death': {e['id']: e['person_id'] for e in life_events if e['event_type'] == 'death'},
         'father': {a['id']: a['subject_person_id'] for a in relations if a['predicate'] == 'father'},
@@ -456,7 +464,9 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                                      book_id=chapter['book_id'], source_id=chapter['source_id']))
             distinctions.append(dict(decision, evidence=evidence))
     enriched_names = []
-    for name in name_components:
+    for source_name in name_components:
+        validate_alias_entries(source_name)
+        name = names_for_evidence(source_name)
         validate_clan_names(name)
         name_paragraph = paragraphs.get(name.get('paragraph_id'))
         if 'component_source_binding' in name:
@@ -498,7 +508,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
             errors = table_name_component_errors(name, tables)
             if errors:
                 raise ValueError('；'.join(errors))
-            enriched_names.append(dict(name))
+            enriched_names.append(migrate_name_aliases(source_name))
             continue
         hit = paragraphs.get(name.get('paragraph_id'))
         if (not hit or hit[0]['id'] != name.get('chapter_id')
@@ -507,7 +517,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                 or not any(m.get('person_id') == name['person_id'] for m in hit[1]['mentions'])):
             raise ValueError('姓名組件缺有效人物與來源引句')
         chapter = hit[0]
-        enriched_names.append(dict(name, work_id=chapter['work_id'],
+        enriched_names.append(dict(migrate_name_aliases(source_name), work_id=chapter['work_id'],
                                    book_id=chapter['book_id'], source_id=chapter['source_id']))
     name_components = enriched_names
     try:

@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 from copy import deepcopy
 import json
 from pathlib import Path
@@ -16,7 +17,7 @@ class WangsengruCourtesyTests(unittest.TestCase):
                 p = json.loads((ROOT / (stem + '.json')).read_bytes())['paragraphs'][0]
                 records = json.loads((ROOT / (stem + '-name-components.json')).read_bytes())['records']
                 n, = [row for row in records if row['person_id'] == '59d_72d_924_AAA']
-                self.assertEqual((n['ming'], n['zi']), ('僧孺', '僧孺'))
+                self.assertEqual((n['ming'], names_for_evidence(n)['zi']), ('僧孺', '僧孺'))
                 validate_courtesy_name(n, p)
                 with self.assertRaises(ValueError):
                     validate_courtesy_name(n)

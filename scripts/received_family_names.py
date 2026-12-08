@@ -1,6 +1,11 @@
 """Names read from a fixed received witness and its already validated near kin.
 No labels, structural ID ancestry, spouses, invented fathers or global aliases.
 """
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 from pathlib import Path
 import hashlib,json
 KIND='contextual_surname_from_fixed_received_kinship'
@@ -12,6 +17,7 @@ def witness(c,root,ref):
   fs=p['source_position']['source_fragments'];assert ''.join(f['text']for f in fs)==p['text']
   for f in fs:assert ls[f['line']-1][f['raw_start']:f['raw_end']]==f['text']
 def source_component_valid(n,c,root):
+ n = names_for_evidence(n)
  if isinstance(n,dict) and isinstance(n.get('component_source_binding'),dict) and n['component_source_binding'].get('kind')=='fixed_wyd_song044_name_component':
   try:from .wyd_song044_names import component_valid
   except ImportError:from wyd_song044_names import component_valid

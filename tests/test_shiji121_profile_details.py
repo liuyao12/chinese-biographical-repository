@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -30,7 +31,7 @@ class ProfileDetailSourceTests(unittest.TestCase):
         for pid,surname,ming in [('482_ly0_otk','顓孫','師'),('oxa_rta_lvd','澹臺','滅明'),('7c4_6v2_yvm','端木','賜')]:
             self.assertEqual((names[pid]['surname'],names[pid]['ming']),(surname,ming));self.assertFalse(names[pid]['human_reviewed'])
         for pid,zi in [('t7x_2x7_1fc','子路'),('482_ly0_otk','子張'),('oxa_rta_lvd','子羽'),('z8l_wje_08d','子夏'),('7c4_6v2_yvm','子貢'),('66i_9gx_pc4','子木'),('fp6_ia6_7yw','仲尼')]:
-            self.assertEqual(names[pid]['zi'],zi);self.assertIn('字'+zi,names[pid]['quote'])
+            self.assertEqual(names_for_evidence(names[pid])['zi'],zi);self.assertIn('字'+zi,names[pid]['quote'])
         king=names['yqp_nlb_p1p_ACAN'];self.assertEqual((king['title'],king['surname'],king['ming']),('膠西于王','劉','端'))
         ev=next(e for e in king['component_evidence'] if 'surname' in e['field_names']);self.assertEqual(ev['basis'],'documented_paternal_lineage_context');self.assertEqual(ev['source_assertion_id'],'a-shiji059-011')
         self.assertNotIn('劉端',king['quote'])

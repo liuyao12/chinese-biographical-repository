@@ -342,7 +342,7 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 ## 每人 JSON 的姓名組件
 
-`person_source_bundle.name_components` 匯出已記錄的 `surname`、`ming`、`additional_names` 及身份辨認用 `title`，直接供家譜程式解析。每項保留原句、篇、段、判讀狀態與未經人工審閱標記，並附 `work_id`、`book_id`、`chapter_id`、`source_id`。其引文及人物須確實出現在所指段落，該段也收進 `passages`；沒有姓名組件時省略此欄，不從名字字數自行拆姓。
+`person_source_bundle.name_components` 匯出已記錄的 `surname`、`ming`、`aliases` 及身份辨認用 `title`，直接供家譜程式解析。每項保留原句、篇、段、判讀狀態與未經人工審閱標記，並附 `work_id`、`book_id`、`chapter_id`、`source_id`。其引文及人物須確實出現在所指段落，該段也收進 `passages`；沒有姓名組件時省略此欄，不從名字字數自行拆姓。
 
 `derived_person_summary` 第一版的選用 `name` 物件分列 `surname`（姓）、`ming`（名）、`title`（展示稱號）、`clan_style`（完整氏稱）及 `full_name`（未能拆分的全名）。各值是非空字串；無確定值省略。`heading` 和 `label` 仍供原有讀者顯示。展示稱號沿用編者選定稱號或姓名組件；有據的唯一封爵或明選原篇稱號可作預設。不同候選爵號無選定依據時保留空白。這個投影不提供任職時段，原始引文與認定範圍仍在完整人物檔。
 
@@ -358,7 +358,9 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 摘要的選用 `gender` 依有引據的親屬方向、爵號或已核讀的明示原詞，值為 `male`、`female` 或文據衝突時的 `unknown`。`birth_order` 記錄有據的絕對序號 `ordinal`、`scope`、`parent_person_id` 與原斷言 `assertion_id`。同時有父系與母系序號時採父系；同組讀法互異時省略。父母的性別不能由其子女的性別推得。選用的 `data/corpus/demographic-readings.json` 將另行核讀的性別與排行連回現有親屬斷言的端點與原段，供匯出時核對；不新增親屬關係或複製原段。只有相對次序或「少子」的記載維持無序號。
 
-姓名組件可另存 `zi`（字），須由本筆原句或明列來源引文中的「字某」支持；不可從顯示名稱推拆，未知本名仍為 `ming: null`，不能把同一個字值冒作名。`additional_names` 可列「字某」供既有閱讀器呈現，結構化 `zi` 供家譜程式直接讀取。例如安國少季據《漢書》師古注「姓安國字少季」，存複姓安國、字少季、名未知；古注與傳世正文分源。
+別名統一使用 `aliases` 陣列，每列有 `value`，可選 `type`（如 `zi` 字、`former_zi` 本字、`hao` 號、`xiaozhi` 小字、`xiaoming` 小名、`former_ming` 初名、`reign_era` 年號或 `posthumous` 諡）。原有「一字德柔」等已記別名寫法可保存為 `source_form`，呈現時沿用；原引文、位置與其他見證仍保留在原陳述。原有依據欄隨別名移入該列的 `basis`。一般原文提及及同指索引繼續以 `surface` 與提及錨保存。摘要沿用別名的 `value` 與選用 `type`、`source_form`，世系圖將它們合成附記。
+
+安國少季據《漢書》師古注「姓安國字少季」，存複姓安國與 `{"value":"少季","type":"zi"}`，本名未知。古注與傳世正文分源。
 
 
 頂部 `title` 只供身份辨認，不代表全部敘事時點都持該稱號。各次授爵、持職與用稱時段仍以 `title_holdings` 為準；多項姓名判讀並存，不能把編者拆分當原文明示或已經人工核定。
@@ -504,7 +506,7 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 所報異文可附 `reported_relationship` 保存未採納的古注親屬主張；目前弟說限定 `predicate: brother`、同輩數值0、主體為弟而客體為兄，並須保存 `commentary_claim_not_adopted`、原數位注語詞頭及弟字所指對象。它不加入實際親屬陳述或家族邊；原文與古注的不同說法不靠改寫源字解決。異文的 `study_references` 僅列後出考證書目，未知出版年不補，閱讀範圍及未獨立驗證狀態分記。
 
 
-姓名組件可附明示的 `zi` 與 `former_ming`。`zi` 須有字某的引文；初版 `former_ming` 僅接受同一引句同時有名之曰某、以及更名為目前 `ming` 的明示敘述，不由一般別名猜初名、不補改名年。`additional_names` 仍保存原名字串，閱讀器只按這些有據欄位加字或初名標籤。古注的名／字異說使用既有 `component_alternatives`，不覆寫預設，附固定提交、原引文、範圍指紋及未採納狀態。
+姓名組件的 `aliases` 可附明示的 `zi` 與 `former_ming`。`zi` 須有字某的引文；初版 `former_ming` 僅接受同一引句同時有名之曰某、以及更名為目前 `ming` 的明示敘述，不由一般別名猜初名、不補改名年。既錄別名使用 `aliases`，閱讀器依可核實的類型加字或初名標籤。古注的名／字異說使用既有 `component_alternatives`，不覆寫預設，附固定提交、原引文、範圍指紋及未採納狀態。
 
 ## 人物、泛稱與神話角色的指稱異說
 
@@ -991,12 +993,12 @@ API `scripts.body_note_ancestry.body_note_ancestor_parent_valid(member, rows, as
 
 ## 明示小字的姓名欄位
 
-`name_components.xiaozhi` 為小字，與 `zi` 字、`ming` 名、`former_ming` 初名分開。第一個限定模型只消費同一實存段「小字值者人物小字也」：`xiaozhi_basis` 保存原詞、完整段引文、值與人物各自同人的既有mention、code point字位及小字標記位置。不得從一般來源稱呼、官號或父姓推小字。人物包匯出時驗證雙人物錨點與原字；其他語序尚未支援，須另行校讀，不冒稱模型已通解小字。
+別名類型 `xiaozhi` 為小字，與 `zi` 字、`ming` 名、`former_ming` 初名分開。第一個限定模型只消費同一實存段「小字值者人物小字也」：`xiaozhi_basis` 保存原詞、完整段引文、值與人物各自同人的既有mention、code point字位及小字標記位置。不得從一般來源稱呼、官號或父姓推小字。人物包匯出時驗證雙人物錨點與原字；其他語序尚未支援，須另行校讀，不冒稱模型已通解小字。
 
 
 ## 明示小名的姓名欄位
 
-`name_components.xiaoming`（小名）與 `xiaozhi`（小字）、`zi`（字）獨立。本限定模型只消費同一完整原段的「具名子小名某父具名父小名某」。`xiaoming_basis.kind=explicit_child_father_xiaoming`，`subject_role=child|father` 決定本筆屬誰；保存 `child_name_anchor`、`child_value_anchor`、`father_name_anchor`、`father_value_anchor` 四個同ID成對的人物錨點，兩個 `child_marker_anchor` / `father_marker_anchor`、一個 `father_role_anchor` 及完整 `clause_anchor` 原詞字位。錨點含 paragraph_id/start/end/surface，四人物錨再含 person_mention_id。狀態 source_attested、human_reviewed=false、rationale 必備。姓名組件 quote 必須為完整實存段。不能從查何如梨等果名譬喻、額外稱呼、字／小字標記升格小名，不能把父子四錨反綁或以相同字形代替同一人物ID。bundle原樣保留來源，卡片／人物頁顯「小名」，異說不任選；沒有值時不顯示。既有小字模型及黙的小字欄不變。
+別名類型 `xiaoming`（小名）與 `xiaozhi`（小字）、`zi`（字）獨立。本限定模型只消費同一完整原段的「具名子小名某父具名父小名某」。`xiaoming_basis.kind=explicit_child_father_xiaoming`，`subject_role=child|father` 決定本筆屬誰；保存 `child_name_anchor`、`child_value_anchor`、`father_name_anchor`、`father_value_anchor` 四個同ID成對的人物錨點，兩個 `child_marker_anchor` / `father_marker_anchor`、一個 `father_role_anchor` 及完整 `clause_anchor` 原詞字位。錨點含 paragraph_id/start/end/surface，四人物錨再含 person_mention_id。狀態 source_attested、human_reviewed=false、rationale 必備。姓名組件 quote 必須為完整實存段。不能從查何如梨等果名譬喻、額外稱呼、字／小字標記升格小名，不能把父子四錨反綁或以相同字形代替同一人物ID。bundle原樣保留來源，卡片／人物頁顯「小名」，異說不任選；沒有值時不顯示。既有小字模型及黙的小字欄不變。
 
 
 ### 相反正文長幼記載

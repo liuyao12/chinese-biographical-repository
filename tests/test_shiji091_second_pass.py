@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import json
 import unittest
 from pathlib import Path
@@ -93,7 +94,7 @@ class QingbuIdentityTests(unittest.TestCase):
         bu = next(r for r in rows if r['person_id'] == 'zxd_afr_2xg')
         self.assertEqual((bu['surname'], bu['ming']), ('英', '布'))
         self.assertIn('姓英氏', bu['quote'])
-        self.assertIn('黥布', bu['additional_names'])
+        self.assertIn('黥布', names_for_evidence(bu).get('additional_names', []))
         self.assertIn('英布', self.paragraph('091', 'p002')['text'])
 
     def test_tenggong_uses_explicit_alias_and_keeps_compound_surname(self):

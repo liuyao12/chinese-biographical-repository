@@ -554,7 +554,7 @@ test('an aunt cousin uses a symmetric display label while the original younger-c
 
 test('the received courtesy-name label does not replace the separately sourced full given name',()=>{
  const records=JSON.parse(readFileSync(new URL('../data/corpus/profile-names.json',import.meta.url),'utf8')).records;
- const name=records.find(n=>n.surname==='王'&&n.ming==='裕之'&&n.zi==='敬弘');
+ const name=records.find(n=>n.surname==='王'&&n.ming==='裕之'&&n.aliases?.some(a=>a.type==='zi'&&a.value==='敬弘'));
  assert(name);
  const html=personCard({id:name.person_id,label:'王敬弘',name_components:[name]},true);
  assert.match(html,/<h1>文貞公 王裕之<\/h1>/);

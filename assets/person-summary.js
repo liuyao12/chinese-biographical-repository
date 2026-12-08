@@ -1,5 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
+import {aliasTypeLabel} from './name-components.js';
 
 // Cards have their own small projection. A failed request must never silently
 // download the full evidence bundle or the relatives' full profiles.
@@ -41,8 +42,12 @@ export function personSummaryCard(p, mention = null) {
     [family.family_namespace?.namespace_kind === 'explicit_received_brothers_parent_unidentified' ? 'Source-attested brothers (parent unidentified)' : 'Collateral family branches', family.family_namespace?.roots],
     ['Adopted children (source-attested chuji)', family.adopted_children],
   ].filter(([, entries]) => entries?.length).map(([label, entries]) => `<dt>${ui(label)}</dt><dd>${entries.map(entryHTML).join('、')}${entries.length > 1 && ['Father','Grandfather','Great-grandfather','Birth mother'].includes(label) ? ` <small>${ui('Multiple accounts; unresolved')}</small>` : ''}</dd>`).join('');
-  const aliasLabels = {zi:'Courtesy name',hao:'Art name',xiaozhi:'Childhood name',xiaoming:'Childhood name (xiaoming)',former_ming:'Former given name'};
+  const aliases = (p.aliases || []).map(alias => {
+    const type = alias.type || alias.kind;
+    const label = aliasTypeLabel[type] ? ui(aliasTypeLabel[type]) + ' ' : '';
+    return '<span><small>' + (alias.source_form ? h(alias.source_form) : label + h(alias.value)) + '</small></span>';
+  });
   const reading = typeof mention?.interpretation_note === 'string' && mention.interpretation_note.trim()
     ? `<p class="person-mention-reading"><small>${ui('Identification of “{name}” here', {name:mention.surface || ''})}：${h(mention.interpretation_note)}</small></p>` : '';
-  return `<article class="cbr-profile person-summary"><h3>${h(p.heading)}</h3>${reading}${clans}${p.jiguan?.length ? `<p class="person-summary-jiguan">${ui('Native place')}：${p.jiguan.map(h).join('、')}</p>` : ''}${p.aliases?.length ? `<p class="person-aliases">${p.aliases.map(alias => `<span><small>${aliasLabels[alias.kind] ? ui(aliasLabels[alias.kind]) + ' ' : ''}${h(alias.value)}</small></span>`).join(' ')}</p>` : ''}${p.historicity === 'legendary_tradition' ? `<p>${ui('Legendary narrative figure')}</p>` : ''}${rows.length ? `<section class="person-life-summary"><dl>${rows.join('')}</dl></section>` : ''}${familyRows ? `<section class="person-family"><dl>${familyRows}</dl></section>` : ''}${family.unresolved_spouse_groups?.length ? `<p class="note">${ui('Spouse identity unresolved')}</p>` : ''}${family.child_order_conflicts?.length ? `<p class="note">${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>` : ''}${(p.qualifications || []).map(note => `<p class="note">${h(note)}</p>`).join('')}<a class="person-profile-button" href="${h(personURL(p.id))}">${ui('Read full profile')}</a></article>`;
+  return `<article class="cbr-profile person-summary"><h3>${h(p.heading)}</h3>${reading}${clans}${p.jiguan?.length ? `<p class="person-summary-jiguan">${ui('Native place')}：${p.jiguan.map(h).join('、')}</p>` : ''}${aliases.length ? '<p class="person-aliases">' + aliases.join(' ') + '</p>' : ''}${p.historicity === 'legendary_tradition' ? `<p>${ui('Legendary narrative figure')}</p>` : ''}${rows.length ? `<section class="person-life-summary"><dl>${rows.join('')}</dl></section>` : ''}${familyRows ? `<section class="person-family"><dl>${familyRows}</dl></section>` : ''}${family.unresolved_spouse_groups?.length ? `<p class="note">${ui('Spouse identity unresolved')}</p>` : ''}${family.child_order_conflicts?.length ? `<p class="note">${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>` : ''}${(p.qualifications || []).map(note => `<p class="note">${h(note)}</p>`).join('')}<a class="person-profile-button" href="${h(personURL(p.id))}">${ui('Read full profile')}</a></article>`;
 }
