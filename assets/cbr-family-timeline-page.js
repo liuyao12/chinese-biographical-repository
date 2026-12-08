@@ -1,8 +1,10 @@
 import {escapeHTML as h} from './core.js';
 import {applyTranslations, bindText, t, ui} from './i18n.js';
 import {loadPersonSummary} from './person-summary.js';
-import {adjacentFamily, axisMarks, nextRelatives, timelineName, timelineURL, titlePeriods, visibleTimeline} from './cbr-family-timeline.js';
-import {jiapuNode, nodeIcon, nodeLabel, nodeSpans, nodeTitleMarks} from './jiapu-node-box.js';
+import {timelineName, timelineURL, titlePeriods} from './cbr-family-timeline.js';
+import {calculateLayout} from './jiapu/layout/family-logic.js';
+import {createCbrTree} from './jiapu/layout/cbr-tree.js';
+import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -10,283 +12,272 @@ const details = byId('timeline-details');
 const status = byId('timeline-status');
 const workspace = byId('timeline-workspace');
 const subject = byId('timeline-subject');
-const people = new Map();
-const opened = new Map();
-const loading = new Set();
-const initialCount = 10;
-const batchSize = 8;
 const displayUnit = () => Math.min(window.innerWidth, 390) / 750;
+const view = {showTimeline:true, showSpouses:true, showMaternal:false, timelineCycleYears:12};
+const sessions = new Map();
+const profiles = new Map();
+const iconFile = {plus:'plus', minus:'minus', leaf:'leaf', marriage:'link', marriageCollapsed:'link-filled'};
+let session;
 let unit = displayUnit();
 
-let root = '', selected = '', route = 0;
-let positions = new Map();
-let displayed = new Set();
-let failure = '';
-
-const relativesOf = person => [...new Set(adjacentFamily(person).map(entry => entry.id))];
+const px = value => value * unit + 'px';
 const profileURL = id => 'person.html#' + encodeURIComponent(id);
-const yearLabel = year => year <= 0 ? t('{year} BCE', {year: 1 - year}) : String(year);
-const activeAction = () => document.activeElement?.dataset.action;
-const activePerson = () => document.activeElement?.dataset.person;
+const yearLabel = year => year <= 0 ? t('{year} BCE', {year:1 - year}) : String(year);
+const statusText = (text, params) => bindText(status, text, params);
 
 async function load(id) {
-  const person = people.get(id) || await loadPersonSummary(id);
-  people.set(id, person);
-  return person;
+  const profile = await loadPersonSummary(id);
+  profiles.set(id, profile);
+  return profile;
 }
 
-async function openNext(person, count, initial = false) {
-  const id = person.id;
-  if (loading.has(id)) return;
-  const links = opened.get(id) || new Set();
-  opened.set(id, links);
-  const excluded = new Set([...links, ...displayed]);
-  const next = nextRelatives(person, excluded, count);
-  if (!next.length) return;
-  loading.add(id);
-  render();
-  const results = await Promise.allSettled(next.map(load));
-  loading.delete(id);
-  results.forEach((result, index) => {
-    if (result.status === 'fulfilled') links.add(next[index]);
+function layoutFor(db, state) {
+  return calculateLayout(db, {
+    ...view, rootId:db.activeRootId, collapsedNodes:[...state.collapsed],
+    duplicateExpandedKeys:[...state.duplicates],
   });
-  const showTop = initial && root === id && viewport.scrollTop === 0;
-  failure = results.some(result => result.status === 'rejected') ? 'Some relatives could not be loaded. Try expanding again.' : '';
-  render();
-  if (showTop) viewport.scrollTop = 0;
 }
 
-function branchAction(person) {
-  const hasMore = relativesOf(person).some(id => !displayed.has(id));
-  if (loading.has(person.id)) return {action:'expand', title:'Loading relatives…', busy:true};
-  if (hasMore) return {action:'expand', title:'Expand relatives'};
-  if (opened.get(person.id)?.size) return {action:'collapse', title:'Collapse relatives'};
+function fits(state, db, candidate) {
+  if (session !== state) return false;
+  const {nodes} = layoutFor(db, state);
+  const bottom = viewport.clientHeight / unit - jiapuNode.topGap - jiapuNode.rulerHeight;
+  const root = nodes.find(node => node.id === db.activeRootId);
+  const relative = nodes.find(node => node.id === candidate);
+  const left = Math.max(0, (root?.x || 0) - 96);
+  const right = left + viewport.clientWidth / unit;
+  return Boolean(relative && relative.x + relative.w >= left && relative.x < right
+    && nodes.every(node => node.y + node.h <= bottom));
+}
+
+function branchAction(state, node) {
+  const source = state.db.people[node.id].cbrPersonId;
+  const closed = state.collapsed.has(node.id);
+  const pending = !closed && !node.isSpouse && state.tree.pending(source, view).length;
+  if (state.tree.loading.has(source)) return {key:'load', label:'Loading relatives…', busy:true};
+  if (pending) return {key:'load', label:'Expand relatives'};
+  if (node.iconType === 'plus') return {key:'toggle', label:'Expand relatives'};
+  if (node.iconType === 'minus') return {key:'toggle', label:'Collapse relatives'};
   return null;
 }
 
-function placeNodes(rows, edges) {
-  const spans = nodeSpans(rows, edges);
-  const dated = [...spans.values()].filter(span => span.anchored);
-  const first = dated.length ? Math.min(...dated.map(span => span.leftYear)) - 12 : 0;
-  const last = dated.length ? Math.max(...dated.map(span => span.endYear)) + 24 : 0;
-  const lane = dated.length && dated.length < rows.length ? 556 * unit : 0;
-  const x = year => lane + (40 + (year - first) * jiapuNode.yearWidth) * unit;
-  const axisHeight = jiapuNode.rulerHeight * unit;
-  let width = x(last);
-  positions = new Map(rows.map((person, index) => {
-    const span = spans.get(person.id);
-    const start = span.anchored ? x(span.leftYear) - jiapuNode.edge * unit / 2 : 40 * unit;
-    const parents = (person.family?.ancestors?.[0] || []).filter(entry => displayed.has(entry.id));
-    const label = nodeLabel(person, people.get(person.treeParent), parents.length === 1 ? people.get(parents[0].id) : null);
-    const labelWidth = (jiapuNode.labelLeft + label.title.length * 28 + label.hometown.length * 28 +
-      label.personal.length * 28 + label.life.length * 12 + (label.rank.length + label.addendum.length) * 18 + 80) * unit;
-    width = Math.max(width, start + Math.max(span.width * unit, labelWidth));
-    return [person.id, {...span, label, start, y:axisHeight + (44 + jiapuNode.height / 2 + index * jiapuNode.rowStep) * unit}];
-  }));
-  return {x, first, last, lane, width, axisHeight, height:axisHeight + (80 + rows.length * jiapuNode.rowStep) * unit};
+function labelHTML(node) {
+  const name = node.hideNameText ? '' : (node.nameText || node.rawNameText || '');
+  const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
+    h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
+    h(node.relationshipCaptionSuffix || '') + '</span>' : '';
+  return (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
+    (node.hometownPrefix ? '<span class="jiapu-hometown">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
+    '<span class="jiapu-name">' + h(name) + '</span>' +
+    (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '') +
+    (node.adoptionSuffix ? '<span class="jiapu-adoption">' + h(node.adoptionSuffix) + '</span>' : '') +
+    caption +
+    (node.addendum ? '<span class="jiapu-addendum' + (node.rawAddendum !== node.addendum ? ' muted' : '') + '">' + h(node.addendum) + '</span>' : '') +
+    (node.life ? '<span class="jiapu-life">' + h(node.life) + '</span>' : '');
 }
 
-const px = value => value * unit + 'px';
-function backgroundHTML(point) {
-  const periodHTML = mark => {
-    const name = [mark.dynasty, mark.title].filter(Boolean).join(' ');
-    const style = 'left:' + px(mark.left) + ';width:' + px(mark.width) + ';';
-    const title = h(name + ' · ' + yearLabel(mark.start) + '–' + yearLabel(mark.end));
-    const caps = mark.point ? '' : '<i class="jiapu-title-cap start"></i>' +
-      (mark.rightCap ? '<i class="jiapu-title-cap end"></i>' : '');
-    return '<i class="jiapu-title-backing" style="' + style + '"></i>' +
-      '<i class="jiapu-title-band' + (mark.point ? ' point' : '') + (mark.overlaysEnd ? ' on-end' : '') +
-      '" style="' + style + '--title-fill:' + mark.colors[0] + ';--title-edge:' + mark.colors[1] + '" title="' +
-      title + '">' + caps + '</i>';
-  };
-  const fade = point.fadeFrom === null ? '' : ' style="mask-image:linear-gradient(to right,#000 ' + point.fadeFrom + '%, transparent 100%)"';
+function eventMarkHTML(mark) {
+  const style = 'left:' + px(mark.x) + ';width:' + px(mark.w) + ';top:' + px(mark.top) + ';height:' + px(mark.h) + ';';
+  if (mark.isUnderlay) return '<i class="jiapu-title-backing" style="' + style + '"></i>';
+  const caps = !mark.isRange ? '' :
+    (mark.hideLeftCap ? '' : '<i class="jiapu-title-cap start' + (mark.splitLeftCap ? ' split' : '') + '"></i>') +
+    (mark.hideRightCap ? '' : '<i class="jiapu-title-cap end' + (mark.splitRightCap ? ' split' : '') + '"></i>');
+  return '<i class="jiapu-title-band' + (!mark.isRange ? ' point' : '') + (mark.overlaysEndEdge ? ' on-end' : '') +
+    '" style="' + style + '--title-fill:' + h(mark.fillColor) + ';--title-edge:' + h(mark.edgeColor) + '">' + caps + '</i>';
+}
+
+function backgroundHTML(node, box) {
+  const fade = box.fadeFrom === null ? '' :
+    ' style="mask-image:linear-gradient(to right,#000 ' + box.fadeFrom + '%, transparent 100%)"';
   return '<span aria-hidden="true" class="jiapu-node-background"' + fade + '>' +
-    nodeTitleMarks(point).map(periodHTML).join('') +
+    (node.personalEventMarks || []).map(eventMarkHTML).join('') +
     '<i class="jiapu-edge top"></i><i class="jiapu-edge bottom"></i><i class="jiapu-edge start"></i>' +
-    (point.fadeFrom === null ? '<i class="jiapu-edge end"></i>' : '') + '</span>';
+    (box.endEdge ? '<i class="jiapu-edge end"></i>' : '') + '</span>';
 }
 
-function labelHTML({title, hometown, personal, rank, addendum, life, mutedAddendum}) {
-  return (title ? '<span class="jiapu-title' + (personal && !hometown ? ' has-gap' : '') + '">' + h(title) + '</span>' : '') +
-    (hometown ? '<span class="jiapu-hometown">' + h(hometown) + '</span>' : '') +
-    '<span class="jiapu-name">' + h(personal) + '</span>' +
-    (rank ? '<span class="jiapu-rank"> (' + h(rank) + ')</span>' : '') +
-    (addendum ? '<span class="jiapu-addendum' + (mutedAddendum ? ' muted' : '') + '">' + h(addendum) + '</span>' : '') +
-    (life ? '<span class="jiapu-life">' + h(life) + '</span>' : '');
+function nodeHTML(state, node) {
+  const {cbrPersonId:source} = state.db.people[node.id];
+  const name = timelineName(profiles.get(source));
+  const action = branchAction(state, node);
+  const box = nodeBox(node, action?.key === 'load');
+  const iconSrc = iconFile[box.type];
+  const icon = action?.busy ? '<i class="jiapu-spinner"></i>' : box.dot ?
+    '<i class="jiapu-icon-dot" style="width:' + px(box.dot) + ';height:' + px(box.dot) + '"></i>' :
+    iconSrc ? '<img alt="" src="assets/jiapu/tree-icon-' + iconSrc + '.png" style="width:' + px(box.iconSize) +
+      ';height:' + px(box.iconSize) + '">' : '';
+  const iconStyle = ' style="left:' + px(box.boxLeft) + '"';
+  const control = action
+    ? '<button type="button" class="jiapu-icon" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
+      '" aria-label="' + h(t(action.label) + ' · ' + name) + '"' + iconStyle +
+      (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
+    : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
+  const label = labelHTML(node);
+  return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
+    '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
+    ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
+    ';--node-width:' + px(box.width) + ';--label-left:' + px(box.labelLeft) + ';height:' + px(node.h) + '">' +
+    '<button type="button" class="timeline-person" data-action="select" data-key="' + h(node.renderKey) +
+    '" aria-pressed="' + (node.renderKey === state.selectedKey) + '" aria-label="' + h(name) + '">' +
+    backgroundHTML(node, box) + '<span class="jiapu-label jiapu-label-halo" aria-hidden="true">' + label + '</span>' +
+    '<span class="jiapu-label">' + label + '</span></button>' + control + '</div>';
 }
 
-function nodeHTML(person) {
-  const point = positions.get(person.id);
-  const name = timelineName(person);
-  const action = branchAction(person);
-  const {type, boxLeft, size, dot} = nodeIcon(point.width, person.spouse, action?.action);
-  const iconLeft = ' style="left:' + px(boxLeft) + ';"';
-  const icon = dot ? '<i class="jiapu-icon-dot" style="width:' + px(dot) + ';height:' + px(dot) + '"></i>'
-    : '<img alt="" src="assets/jiapu/tree-icon-' + type + '.png" width="' + size + '" height="' + size + '" style="width:' + px(size) +
-      ';height:' + px(size) + '">';
-  const iconControl = action
-    ? '<button type="button" class="jiapu-icon" data-action="' + action.action + '" data-person="' + h(person.id) +
-      '" aria-label="' + h(t(action.title) + ' · ' + name) + '"' + iconLeft + (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
-    : '<span class="jiapu-icon" aria-hidden="true"' + iconLeft + '>' + icon + '</span>';
-  const nudge = !point.label.title && point.label.hometown ? jiapuNode.hometownNudge : 0;
-  const labelLeft = boxLeft + jiapuNode.labelLeft + nudge;
-  const gender = ['female','male'].includes(person.gender) ? person.gender : 'unknown';
-  const label = labelHTML(point.label);
-  return '<div class="timeline-node timeline-' + gender + (person.spouse ? ' timeline-spouse-node' : '') +
-    '" data-node="' + h(person.id) + '" style="left:' + point.start + 'px;top:' + point.y +
-    'px;--node-width:' + px(point.width) + ';--label-left:' + px(labelLeft) + '">' +
-    '<button type="button" class="timeline-person" data-action="select" data-person="' + h(person.id) +
-    '" aria-pressed="' + (person.id === selected) + '" aria-label="' + h(name) + '">' +
-    backgroundHTML(point) + '<span class="jiapu-label jiapu-label-halo" aria-hidden="true">' + label + '</span>' +
-    '<span class="jiapu-label">' + label + '</span></button>' + iconControl + '</div>';
-}
-
-function edgesHTML(edges, layout) {
-  const paths = edges.map(edge => {
-    const a = positions.get(edge.from);
-    const b = positions.get(edge.to);
-    const offset = edge.type === 'spouse' ? -7 * unit : edge.type === 'parent' ? 0 : 7 * unit;
-    const gutter = edge.type === 'spouse' ? 31 : edge.tentative ? 24 : offset ? 18 : 11;
-    const elbow = Math.min(a.start, b.start) - gutter * unit;
-    return '<path class="timeline-edge-' + edge.type + (edge.tentative ? ' timeline-edge-tentative' : '') +
-      '" d="M ' + a.start + ' ' + (a.y + offset) + ' H ' + elbow + ' V ' + (b.y + offset) + ' H ' + b.start + '"/>';
-  });
-  return '<svg aria-hidden="true" class="timeline-edges" width="' + layout.width + '" height="' + layout.height + '" style="--connector-width:' + px(2) + '">' +
-    paths.join('') + '</svg>';
-}
-
-function chartHTML(rows, edges) {
-  const layout = placeNodes(rows, edges);
-  const marks = layout.first !== layout.last ? axisMarks(layout.first, layout.last, 10) : [];
-  const grid = marks.map(({year, eraYear}) => {
-    return '<i class="timeline-grid-line' + (eraYear % 50 === 0 ? ' major' : '') +
-      '" style="left:' + layout.x(year) + 'px"></i>';
+function edgesHTML(lines) {
+  return connectorPaint(lines, unit).map(line => {
+    const horizontal = line.type === 'branch';
+    const left = px(line.drawX + jiapuNode.leftPad);
+    const top = px(line.drawY + jiapuNode.topGap + jiapuNode.rulerHeight);
+    const paint = line.isDashed ? (horizontal ? 'horizontal-dot' : 'vertical-dot') : '';
+    return '<i class="jiapu-line ' + paint + '" style="left:' + left + ';top:' + top +
+      ';width:' + px(line.drawW) + ';height:' + px(line.drawH) + ';--line-color:' + line.lineColor + '"></i>';
   }).join('');
-  const ticks = marks.map(({year, eraYear}) => '<span class="timeline-tick' + (eraYear % 50 === 0 ? ' major' : '') +
-    '" style="left:' + layout.x(year) + 'px" title="' + h(yearLabel(year)) + '">' + eraYear + '</span>').join('');
-  return '<div class="timeline-canvas" style="width:' + layout.width + 'px;height:' + layout.height +
-    'px;--jiapu-unit:' + unit + 'px">' +
-    (layout.lane ? '<div class="timeline-undated-rail" style="width:' + layout.lane + 'px"></div>' : '') +
-    grid + edgesHTML(edges, layout) + rows.map(nodeHTML).join('') +
-    '<div class="timeline-axis" style="height:' + layout.axisHeight + 'px">' +
-    (layout.lane || !marks.length ? '<span class="timeline-axis-label">' + ui('Dates unrecorded') + '</span>' : '') +
-    ticks + '</div></div>';
+}
+
+function chartHTML(state) {
+  const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
+  const ticks = rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
+    '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
+    h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + Math.abs(tick.label) + '</span>').join('');
+  return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
+    ';--jiapu-unit:' + unit + 'px">' + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
+    '<div class="timeline-axis" style="height:' + px(jiapuNode.rulerHeight) + '">' + ticks + '</div></div>';
 }
 
 function dateRows(label, entries) {
   if (!entries?.length) return '';
   const labels = {preferred:'Provisional preferred date', alternative:'Source alternative date', unresolved:'Date choice unresolved'};
-  return '<dt>' + ui(label) + '</dt><dd>' + entries.map(entry => {
-    const text = [entry.year_label, entry.source_date].filter(Boolean).map(h).join(' · ');
-    return '<div>' + text + (labels[entry.choice] ? ' <small>' + ui(labels[entry.choice]) + '</small>' : '') + '</div>';
-  }).join('') + '</dd>';
+  return '<dt>' + ui(label) + '</dt><dd>' + entries.map(entry =>
+    '<div>' + [entry.year_label, entry.source_date].filter(Boolean).map(h).join(' · ') +
+    (labels[entry.choice] ? ' <small>' + ui(labels[entry.choice]) + '</small>' : '') + '</div>'
+  ).join('') + '</dd>';
 }
 
-function detailHTML(person) {
-  const dates = dateRows('Birth', person.life?.birth) + dateRows('Death', person.life?.death);
-  const action = branchAction(person);
-  const periods = titlePeriods(person).map(holding => '<li><span>' +
+function parentRows(profile) {
+  const family = profile.family || {};
+  return [['Father',family.ancestors?.[0]], ['Birth mother',family.mother],
+    ['Adoptive father (source-attested chuji)',family.adoptive_father]]
+    .map(([label, entries]) => {
+      const links = (entries || []).filter(entry => !entry.cycle && !entry.unavailable)
+        .map(entry => '<a href="' + h(timelineURL(entry.id)) + '">' + h(entry.label) + '</a>');
+      return links.length ? '<dt>' + ui(label) + '</dt><dd>' + links.join('、') + '</dd>' : '';
+    }).join('');
+}
+
+function detailHTML(state, node) {
+  const id = state.db.people[node.id].cbrPersonId;
+  const profile = profiles.get(id);
+  const dates = dateRows('Birth', profile.life?.birth) + dateRows('Death', profile.life?.death);
+  const parents = parentRows(profile);
+  const action = branchAction(state, node);
+  const periods = titlePeriods(profile).map(holding => '<li><span>' +
     h([holding.dynasty, holding.title].filter(Boolean).join(' ')) + '</span><small>' +
     h(yearLabel(holding.start) + '–' + yearLabel(holding.end)) + '</small></li>');
-  return '<div class="timeline-detail-header"><h2>' + h(timelineName(person)) + '</h2>' +
-    (person.jiguan?.length ? '<p>' + h(person.jiguan.join(' · ')) + '</p>' : '') + '</div>' +
-    (dates ? '<dl>' + dates + '</dl>' : '<p>' + ui('Dates unrecorded') + '</p>') +
+  return '<div class="timeline-detail-header"><h2>' + h(timelineName(profile)) + '</h2>' +
+    (profile.jiguan?.length ? '<p>' + h(profile.jiguan.join(' · ')) + '</p>' : '') + '</div>' +
+    (!dates ? '<p>' + ui('Dates unrecorded') + '</p>' : '') + (dates || parents ? '<dl>' + dates + parents + '</dl>' : '') +
     (periods.length ? '<h3>' + ui('Dated titles') + '</h3><ul class="timeline-holdings">' + periods.join('') + '</ul>' : '') +
-    (person.qualifications?.length ? '<p class="note">' + h(person.qualifications.join('、')) + '</p>' : '') +
-    '<div class="timeline-detail-actions">' +
-    '<a href="' + h(profileURL(person.id)) + '">' + ui('Profile and sources →') + '</a>' +
-    (person.id === root ? '' : '<a href="' + h(timelineURL(person.id)) + '">' + ui('Center tree on this person') + '</a>') +
-    (action ? '<button type="button" data-action="' + action.action + '" data-person="' + h(person.id) + '"' +
-      (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.title) + '</button>' : '') +
-    '</div>';
+    (profile.qualifications?.length ? '<p class="note">' + h(profile.qualifications.join('、')) + '</p>' : '') +
+    '<div class="timeline-detail-actions"><a href="' + h(profileURL(id)) + '">' + ui('Profile and sources →') + '</a>' +
+    (id === state.id ? '' : '<a href="' + h(timelineURL(id)) + '">' + ui('Center tree on this person') + '</a>') +
+    (action ? '<button type="button" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
+      '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
 }
 
-function setStatus(key, params) {
-  bindText(status, key, params);
+function center(state = session) {
+  const root = state?.layout?.nodes.find(node => node.id === state.db.activeRootId);
+  if (root) viewport.scrollTo({left:Math.max(0, root.x - 96) * unit, top:0});
 }
 
-function render() {
-  if (!people.has(root)) return;
-  const {rows, edges} = visibleTimeline(root, people, opened);
-  displayed = new Set(rows.map(person => person.id));
-  const active = document.activeElement;
-  const container = details.contains(active) ? details : viewport;
-  const action = activeAction();
-  const personId = activePerson();
-  if (!displayed.has(selected)) selected = root;
-  const previous = positions.get(selected);
+function refresh(state, anchorKey = state.selectedKey, recenter = false) {
+  if (session !== state) return;
+  const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
   const {scrollLeft, scrollTop} = viewport;
-  viewport.innerHTML = chartHTML(rows, edges);
-  const current = positions.get(selected);
-  if (previous) {
-    viewport.scrollLeft = scrollLeft + current.start - previous.start;
-    viewport.scrollTop = scrollTop + current.y - previous.y;
+  state.db = state.tree.project();
+  state.layout = layoutFor(state.db, state);
+  const {nodes} = state.layout;
+  if (!nodes.length) return;
+  const selected = nodes.find(node => node.renderKey === state.selectedKey) || nodes[0];
+  state.selectedKey = selected.renderKey;
+  const active = document.activeElement;
+  const activeKey = active?.dataset.key;
+  const container = details.contains(active) ? details : viewport;
+  viewport.innerHTML = chartHTML(state);
+  details.innerHTML = detailHTML(state, selected);
+  subject.textContent = timelineName(profiles.get(state.id));
+  workspace.hidden = subject.hidden = false;
+  const current = nodes.find(node => node.renderKey === anchorKey);
+  if (previous && current && !recenter) {
+    viewport.scrollLeft = scrollLeft + (current.x - previous.x) * unit;
+    viewport.scrollTop = scrollTop + (current.y - previous.y) * unit;
+  } else if (recenter || !previous) {
+    center(state);
   }
-  details.innerHTML = detailHTML(people.get(selected));
-  if (personId) {
-    const buttons = [...container.querySelectorAll('button')].filter(button => button.dataset.person === personId);
-    (buttons.find(button => button.dataset.action === action) || buttons[0])?.focus({preventScroll:true});
+  if (activeKey) {
+    [...container.querySelectorAll('button[data-key]')].find(button =>
+      button.dataset.key === activeKey && button.dataset.action === active.dataset.action)?.focus({preventScroll:true});
   }
-  subject.textContent = timelineName(people.get(root));
-  subject.hidden = false;
-  workspace.hidden = false;
-  if (failure) setStatus(failure);
-  else setStatus('{count} people shown', {count:rows.length});
+  if (state.tree.failed.size) statusText('Some relatives could not be loaded. Try expanding again.');
+  else statusText('{count} people shown', {count:new Set(nodes.map(node => node.id)).size});
   document.title = subject.textContent + ' · ' + t('Family timeline');
 }
 
-function center(person = root) {
-  const point = positions.get(person);
-  if (!point) return;
-  viewport.scrollTo({left:point.start - viewport.clientWidth * .27, top:point.y - Math.min(180, viewport.clientHeight * .44)});
-}
-
 async function navigate() {
-  const ticket = ++route;
   let id = '';
   try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
-  failure = '';
   if (!id) {
-    root = selected = '';
+    session = undefined;
     workspace.hidden = subject.hidden = true;
-    setStatus('This CBR profile could not be loaded.');
-    document.title = t('Family timeline') + ' · 人文';
+    statusText('This CBR profile could not be loaded.');
     return;
   }
+  if (sessions.has(id)) {
+    session = sessions.get(id);
+    refresh(session, undefined, true);
+    return;
+  }
+  const state = {id, tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), opening:true};
+  session = state;
+  sessions.set(id, state);
+  statusText('Loading the family timeline…');
   try {
-    if (!people.has(id)) setStatus('Loading the family timeline…');
-    const person = await load(id);
-    if (ticket !== route) return;
-    root = selected = id;
-    render();
-    if (!opened.has(id)) void openNext(person, initialCount, true);
-    center();
+    await state.tree.open(id, {view, fits:(db, candidate) => fits(state, db, candidate), update:() => refresh(state)});
+    refresh(state);
   } catch {
-    if (ticket !== route) return;
-    root = selected = '';
-    workspace.hidden = subject.hidden = true;
-    setStatus('This CBR profile could not be loaded.');
+    sessions.delete(id);
+    if (session === state) {
+      workspace.hidden = subject.hidden = true;
+      statusText('This CBR profile could not be loaded.');
+    }
+  } finally {
+    state.opening = false;
   }
 }
 
-function updateSelection(id) {
-  selected = id;
-  for (const button of viewport.querySelectorAll('.timeline-person')) {
-    button.setAttribute('aria-pressed', String(button.dataset.person === id));
-  }
-  details.innerHTML = detailHTML(people.get(id));
-}
-
-workspace.addEventListener('click', event => {
+workspace.addEventListener('click', async event => {
   const button = event.target.closest('button[data-action]');
-  if (!button || button.getAttribute('aria-disabled') === 'true') return;
-  const {action, person:id} = button.dataset;
-  if (action === 'select') updateSelection(id);
-  else if (action === 'expand') void openNext(people.get(id), batchSize);
-  else if (action === 'collapse') {
-    opened.set(id, new Set());
-    failure = '';
-    render();
+  const state = session;
+  if (!button || !state?.layout || button.getAttribute('aria-disabled') === 'true') return;
+  const node = state.layout.nodes.find(candidate => candidate.renderKey === button.dataset.key);
+  if (!node) return;
+  const action = button.dataset.action;
+  if (action === 'select') {
+    state.selectedKey = node.renderKey;
+    for (const control of viewport.querySelectorAll('.timeline-person')) {
+      control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
+    }
+    details.innerHTML = detailHTML(state, node);
+  } else if (action === 'toggle') {
+    const keys = node.usesInstanceCollapse ? state.duplicates : state.collapsed;
+    const key = node.usesInstanceCollapse ? (node.duplicateInstanceKey || node.renderKey) : node.id;
+    if (keys.has(key)) keys.delete(key); else keys.add(key);
+    refresh(state, node.renderKey);
+  } else if (action === 'load' && !state.opening) {
+    const source = state.db.people[node.id].cbrPersonId;
+    const limit = Math.max(1, Math.floor(viewport.clientHeight / (unit * jiapuNode.rowStep)) - 1);
+    const expansion = state.tree.expand(source, view, limit);
+    refresh(state, node.renderKey);
+    await expansion;
+    refresh(state, node.renderKey);
   }
 });
 byId('timeline-center').addEventListener('click', () => center());
@@ -295,9 +286,9 @@ window.addEventListener('resize', () => {
   const next = displayUnit();
   if (unit === next) return;
   unit = next;
-  render();
+  if (session) refresh(session, undefined, true);
 });
-window.addEventListener('renwen:languagechange', () => { if (root) render(); else void navigate(); });
+window.addEventListener('renwen:languagechange', () => { if (session) refresh(session); });
 document.body.classList.toggle('jiapu-android', /Android/i.test(navigator.userAgent));
 applyTranslations();
 void navigate();

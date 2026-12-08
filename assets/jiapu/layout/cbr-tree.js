@@ -1,0 +1,288 @@
+// Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
+import { HAN_ROOT_ID, isCbrPersonId } from './cbr-client.js';
+import { isValidDescendantSuffix } from './id-suffix.js';
+import { normalizeDynastyTitle } from './contextual-dynasty-title.js';
+import { toChineseRank } from './chinese-rank.js';
+
+const REQUEST_BATCH = 4;
+const WORKSPACE_ID = 'cbr-public';
+
+function treeId(sourceId) {
+  const match = /^([a-z0-9]{3}_[a-z0-9]{3}_[a-z0-9]{3})(?:_(.+))?$/.exec(sourceId);
+  if (match && (!match[2] || isValidDescendantSuffix(match[2]))) {
+    return match[1] + '-' + (match[2] || '');
+  }
+  return 'cbr:' + sourceId;
+}
+
+function publishedLinks(rows) {
+  return (Array.isArray(rows) ? rows : []).filter(row =>
+    isCbrPersonId(row?.id) && !row.unavailable && !row.cycle);
+}
+
+function directBranches(profile) {
+  const family = profile.family || {};
+  const seen = new Set([profile.id]);
+  return [
+    [family.spouses, 'spouse'],
+    [family.children, 'child'],
+    [family.adopted_children, 'adopted']
+  ].flatMap(([rows, type]) => publishedLinks(rows).map(row => ({ ...row, type })))
+    .filter(row => {
+      if (seen.has(row.id)) return false;
+      seen.add(row.id);
+      return true;
+    });
+}
+
+function publishedYear(rows) {
+  const choices = (Array.isArray(rows) ? rows : []).filter(row => row.choice !== 'alternative');
+  const preferred = choices.filter(row => row.choice === 'preferred');
+  const labels = new Set((preferred.length ? preferred : choices).map(row => row.year_label).filter(Boolean));
+  if (labels.size !== 1 || choices.some(row => row.choice === 'unresolved')) return '';
+  const match = /^(?:西元|公元)?(前|-)?\s*([1-9]\d{0,3})(?:年(?:（中國曆年）)?)?$/.exec([...labels][0]);
+  return match ? (match[1] ? '-' : '') + match[2] : '';
+}
+
+function publishedDeathYear(profile) {
+  const dates = profile.life?.death;
+  const year = publishedYear(dates);
+  if (year || profile.id !== HAN_ROOT_ID + '_A' || dates?.length !== 1) return year;
+  const [date] = dates;
+  // 史記卷八 records the death in the fourth month of 高祖十二年.
+  // 卷十七 aligns that spring with 195 BCE. Only use this for the exact
+  // source date while the published summary has no normalized year.
+  return !date.year_label && !date.choice && date.status === 'source_attested'
+    && /(?:^|／)高祖十二年四月甲辰$/.test(date.source_date) ? '-195' : '';
+}
+
+function qualifyTitle(title, dynasty) {
+  if (!title || typeof dynasty !== 'string' || !/^[\u3400-\u9fff]{1,8}$/.test(dynasty)) return title;
+  const prefix = `[${dynasty}]`;
+  const tagged = prefix + title;
+  if (normalizeDynastyTitle(tagged) === tagged) return tagged;
+  return title.startsWith(dynasty) ? prefix + title.slice(dynasty.length).trimStart() : title;
+}
+
+function cbrTitleEventName(holding) {
+  const title = holding.title.trim();
+  const rank = /(?:太皇太后|皇太后|太后|太上皇|皇帝|帝|皇后|太子|公主|國公|郡公|郡王|親王|王|公|侯|伯|子|男)$/.exec(title)?.[0];
+  if (rank === '太后') return '皇太后';
+  if (rank === '帝') return '皇帝';
+  return rank || (holding.kind === 'noble_rank' ? '侯'
+    : holding.kind === 'royal_rank' ? '王' : '皇帝');
+}
+
+function cbrTitleEvents(profile) {
+  const seen = new Set();
+  const validYear = value => Number.isInteger(value) && value !== 0 && Math.abs(value) <= 9999;
+  return (Array.isArray(profile.title_holdings) ? profile.title_holdings : []).flatMap(holding => {
+    if (typeof holding?.title !== 'string' || !holding.title.trim()
+      || typeof holding.id !== 'string' || !holding.id
+      || !['imperial_rank', 'royal_rank', 'noble_rank'].includes(holding.kind)
+      || !validYear(holding.start_year) || !validYear(holding.end_year) || holding.start_year > holding.end_year) return [];
+    const title = qualifyTitle(holding.title.trim(), holding.dynasty);
+    const year = holding.start_year === holding.end_year
+      ? String(holding.start_year) : `${holding.start_year}~${holding.end_year}`;
+    const key = JSON.stringify([title, year]);
+    if (seen.has(key)) return [];
+    seen.add(key);
+    return [{ id: 'cbr-' + holding.id, cbrHoldingId: holding.id, name: cbrTitleEventName(holding), title, year }];
+  });
+}
+
+function toTreePerson(profile) {
+  const label = profile.heading || profile.label || '';
+  const note = /（([^（）]+)）$/.exec(profile.label || label);
+  const heading = note && label.endsWith(note[0]) ? label.slice(0, -note[0].length) : label;
+  const [legacyTitle, legacyName] = /^(.+?)\s+(.+)$/.exec(heading)?.slice(1) || ['', heading];
+  const name = profile.name;
+  const title = name ? name.title || '' : legacyTitle;
+  const surname = name?.surname || '';
+  const fullName = name?.full_name || '';
+  const firstname = name
+    ? name.ming || (surname
+      ? (fullName.startsWith(surname) ? fullName.slice(surname.length) : '')
+      : name.clan_style || fullName || (heading === title ? '' : legacyName))
+    : legacyName;
+  const sourceContext = name && /^(本卷未名|本卷稱呼)$/.test(note?.[1] || '');
+  const family = profile.family || {};
+  // Older summaries used headings until CBR exported the sourced value.
+  const hasSourceGender = ['female', 'male', 'unknown'].includes(profile.gender);
+  const gender = hasSourceGender ? profile.gender
+    : /(?:公主|女|皇后|呂后|夫人|太后|王后|妃|媼|姬)$/.test(title || heading) ? 'female'
+      : /(?:王|帝|太子|侯|公|太公|高祖|孝惠)$/.test(title || heading) ? 'male' : 'unknown';
+  const order = profile.birth_order;
+  const rank = ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
+    ? toChineseRank(order.ordinal) : '';
+  const father = publishedLinks(family.ancestors?.[0]);
+  const mother = publishedLinks(family.mother);
+  return {
+    id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
+    title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hometown: profile.jiguan || [],
+    addendum: sourceContext ? '' : note?.[0] || '', bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
+    bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
+    motherId: mother.length === 1 ? treeId(mother[0].id) : '',
+    adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),
+    children: [], spouses: [], events: cbrTitleEvents(profile)
+  };
+}
+
+function createCbrTree(client) {
+  const profiles = new Map();
+  const opened = new Map();
+  const loading = new Set();
+  const failed = new Set();
+  let root;
+
+  function linksOf(id) {
+    return directBranches(profiles.get(id) || {});
+  }
+
+  function containsDescendant(from, to, seen = new Set()) {
+    if (from === to) return true;
+    if (seen.has(from)) return false;
+    seen.add(from);
+    return linksOf(from).some(link => link.type !== 'spouse' && opened.get(from)?.has(link.id)
+      && containsDescendant(link.id, to, seen));
+  }
+
+  function pending(id, { showSpouses = true, showMaternal = false } = {}) {
+    if (!profiles.has(id)) return [];
+    const owner = toTreePerson(profiles.get(id));
+    return linksOf(id).filter(link => {
+      if (opened.get(id)?.has(link.id)) return false;
+      if (link.type === 'spouse') return showSpouses && !opened.get(link.id)?.has(id);
+      return (owner.gender !== 'female' || showMaternal) && !containsDescendant(link.id, id);
+    });
+  }
+
+  function project(preview = []) {
+    const people = Object.fromEntries([...profiles.values()].map(profile => {
+      const person = toTreePerson(profile);
+      return [person.id, person];
+    }));
+    const hasUnresolvedSourceGender = id => profiles.get(people[id]?.cbrPersonId)?.gender === 'unknown';
+    const planned = new Map();
+    for (const { owner, link } of preview) {
+      if (!planned.has(owner)) planned.set(owner, new Set());
+      planned.get(owner).add(link.id);
+      const id = treeId(link.id);
+      if (!people[id]) people[id] = toTreePerson({ id: link.id, label: link.label || '' });
+    }
+
+    function addUnique(values, id) {
+      if (!values.includes(id)) values.push(id);
+    }
+
+    // Father, mother and paternal assembly edges also identify a person's role
+    // when their heading is just a name.
+    for (const [sourceId, profile] of profiles) {
+      const owner = people[treeId(sourceId)];
+      for (const parentId of [owner.bioFatherId, ...owner.adoptiveFatherIds]) {
+        if (people[parentId]?.gender === 'unknown' && !hasUnresolvedSourceGender(parentId)) people[parentId].gender = 'male';
+      }
+      if (people[owner.motherId]?.gender === 'unknown' && !hasUnresolvedSourceGender(owner.motherId)) people[owner.motherId].gender = 'female';
+      if (owner.gender === 'unknown' && !hasUnresolvedSourceGender(owner.id) && directBranches(profile).some(link =>
+        link.type === 'adopted' || link.type === 'child' && link.role === 'assembly_inferred')) {
+        owner.gender = 'male';
+      }
+    }
+
+    for (const sourceId of profiles.keys()) {
+      const owner = people[treeId(sourceId)];
+      for (const link of linksOf(sourceId)) {
+        if (!opened.get(sourceId)?.has(link.id) && !planned.get(sourceId)?.has(link.id)) continue;
+        const relative = people[treeId(link.id)];
+        if (!relative) continue;
+        if (link.type === 'spouse') {
+          addUnique(owner.spouses, relative.id);
+          addUnique(relative.spouses, owner.id);
+          if (relative.gender === 'unknown' && owner.gender !== 'unknown' && !hasUnresolvedSourceGender(relative.id)) {
+            relative.gender = owner.gender === 'male' ? 'female' : 'male';
+          }
+        } else {
+          addUnique(owner.children, relative.id);
+          if (link.type === 'adopted') addUnique(relative.adoptiveFatherIds, owner.id);
+          else if (link.role === 'assembly_inferred' && !relative.bioFatherId && owner.gender !== 'female') {
+            // Use CBR's selected assembly edge for layout when the summary
+            // has no direct father assertion.
+            relative.bioFatherId = owner.id;
+          }
+        }
+      }
+      owner.childOrder = owner.children.slice();
+    }
+    return { activeRootId: root ? treeId(root) : '', people };
+  }
+
+  async function loadBranches(id, links, onProgress = () => {}) {
+    if (!links.length || loading.has(id)) return [];
+    loading.add(id);
+    failed.delete(id);
+    if (!opened.has(id)) opened.set(id, new Set());
+    const added = [];
+    try {
+      for (let index = 0; index < links.length; index += REQUEST_BATCH) {
+        const batch = links.slice(index, index + REQUEST_BATCH);
+        const results = await Promise.all(batch.map(link =>
+          client.load(link.id).catch(() => null)));
+        results.forEach((profile, position) => {
+          if (!profile) {
+            failed.add(id);
+            return;
+          }
+          const link = batch[position];
+          if (link.type !== 'spouse' && containsDescendant(link.id, id)) return;
+          profiles.set(link.id, profile);
+          opened.get(id).add(link.id);
+          added.push(profile.id);
+        });
+        onProgress();
+        if (failed.has(id)) break;
+      }
+    } finally {
+      loading.delete(id);
+    }
+    return added;
+  }
+
+  return {
+    async open(rootId, { fits, update, view }) {
+      const profile = await client.load(rootId);
+      root = rootId;
+      profiles.set(rootId, profile);
+      update();
+      let level = [rootId];
+      const visited = new Set(level);
+      while (level.length) {
+        const next = [];
+        for (const owner of level) {
+          const selection = [];
+          for (const link of pending(owner, view)) {
+            const preview = [...selection, { owner, link }];
+            if (!fits(project(preview), treeId(link.id))) break;
+            selection.push({ owner, link });
+          }
+          const added = await loadBranches(owner, selection.map(row => row.link), update);
+          for (const id of added) {
+            if (!visited.has(id)) {
+              visited.add(id);
+              next.push(id);
+            }
+          }
+        }
+        level = next;
+      }
+    },
+    project,
+    pending,
+    loading,
+    failed,
+    expand(id, view, limit) {
+      return loadBranches(id, pending(id, view).slice(0, limit));
+    }
+  };
+}
+
+export { createCbrTree, treeId, publishedYear };
