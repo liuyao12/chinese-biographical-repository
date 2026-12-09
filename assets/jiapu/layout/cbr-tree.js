@@ -224,7 +224,6 @@ function createCbrTree(client) {
           }
         }
       }
-      owner.childOrder = owner.children.slice();
     }
     return { activeRootId: root ? treeId(root) : '', people };
   }

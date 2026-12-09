@@ -1,6 +1,6 @@
 // Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
 // utils/family-logic.js
-import { sortSiblingEntries, groupForBirthEstimation } from './sibling-order.js';
+import { sortSiblingEntries, groupSiblingEntries } from './sibling-order.js';
 import { firstHometown } from './hometown.js';
 import { getRecordedHometownDisplay } from './cbdb-geography.js';
 import { formatLifeRange, parseAge, offsetHistoricalYear } from './life-format.js';
@@ -930,9 +930,8 @@ function runEstimation(db) {
     const related = relatedChildren.get(id) || [];
     const kids = Array.from(new Set([...listed, ...related]))
       .filter(cid => parentOf[cid] && parentOf[cid].id === id);
-    const orderedKids = sortSiblingEntries(kids.map(cid => ({ id: cid, viaAdoption: [people[cid].adoptiveFatherId, ...(people[cid].adoptiveFatherIds || [])].includes(id) })), people, person.childOrder || []);
-    const groups = groupForBirthEstimation(orderedKids.map(entry => entry.id), people,
-      person.childOrder || [], cid => recordedYears.has(cid));
+    const groups = groupSiblingEntries(kids.map(id => ({ id })), people, person.childOrder)
+      .map(group => group.map(entry => entry.id));
     groups.forEach((siblings, groupIndex) => {
       if (!siblings.length) return;
       siblingGroups.push(siblings);
@@ -1634,9 +1633,8 @@ function calculateLayout(db, config) {
     groups.forEach((kids, pid) => {
       const p = db.people[pid];
       const ordered = [...new Set([...(p.children || []).filter(cid => kids.includes(cid)), ...kids])];
-      const sorted = sortSiblingEntries(ordered.map(id => ({ id })), db.people, p.childOrder || []);
-      const siblingGroups = groupForBirthEstimation(sorted.map(entry => entry.id), db.people,
-        p.childOrder || [], id => recordedTimelineBirthIds.has(id));
+      const siblingGroups = groupSiblingEntries(ordered.map(id => ({ id })), db.people, p.childOrder)
+        .map(group => group.map(entry => entry.id));
       if (siblingGroups.length > 1) parallelFamilies.push({ pid, siblingGroups });
       siblingGroups.forEach(siblings => siblings.forEach((id, index) => {
         edges.push({ pid, cid: id, gap: FIRST_CHILD_GENERATION_GAP + index * SIBLING_GAP });

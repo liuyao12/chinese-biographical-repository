@@ -1,5 +1,5 @@
 // Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
-import { sortSiblingEntries, groupForBirthEstimation } from './sibling-order.js';
+import { groupSiblingEntries } from './sibling-order.js';
 
 // Difference bounds on drawing coordinates only. Recorded births are fixed;
 // estimates, event lead-ins and relationship preferences never become data.
@@ -55,9 +55,8 @@ function constrainTimelineBirthYears(people, years, recorded, fatherIdFor, lates
   natalGroups.forEach((children, pid) => {
     const parent = people[pid];
     const ordered = [...new Set([...(parent.children || []).filter(id => children.includes(id)), ...children])];
-    const sorted = sortSiblingEntries(ordered.map(id => ({ id })), people, parent.childOrder || []);
-    const siblingGroups = groupForBirthEstimation(sorted.map(entry => entry.id), people,
-      parent.childOrder || [], id => recorded.has(id));
+    const siblingGroups = groupSiblingEntries(ordered.map(id => ({ id })), people, parent.childOrder)
+      .map(group => group.map(entry => entry.id));
     siblingGroups.forEach(siblings => {
       siblings.slice(1).forEach((childId, i) => addEdge(siblings[i], childId, 0, true));
     });

@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-timeline.js';
-import {getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
+import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 
 test('keeps the CBR profile link and structured title', () => {
@@ -35,7 +35,44 @@ test('the native CBR adapter fetches a collapsed branch only on expansion', asyn
   assert.deepEqual(tree.pending('a').map(person => person.id),['c']);
   await tree.expand('a',{},1);
   assert.deepEqual(requested,['a','b','c']);
-  assert.deepEqual(tree.project().people['cbr:a'].childOrder,['cbr:b','cbr:c']);
+  assert.deepEqual(tree.project().people['cbr:a'].children,['cbr:b','cbr:c']);
+  assert.equal(tree.project().people['cbr:a'].childOrder, undefined);
+});
+
+test('loaded sons and daughters use their dates and paihang in both layouts', async () => {
+  const roster = ['a', 'b', 'c', 'd', 'e', 'f', 'g'];
+  const birth = year => year ? {birth:[{year_label:`西元${year}年（中國曆年）`}]} : {};
+  const child = (id, gender, rank, year) => ({
+    id, gender, label:id, life:birth(year), family:{ancestors:[[{id:'root'}]]},
+    birth_order:{ordinal:rank, scope:gender === 'female' ? 'daughters_of_parent' : 'sons_of_parent'},
+  });
+  const profiles = new Map([
+    ['root', {id:'root', gender:'male', label:'root', life:birth(580), family:{children:roster.map(id => ({id}))}}],
+    ['a', child('a', 'female')],
+    ['b', child('b', 'male', 12, 622)],
+    ['c', child('c', 'female', 11)],
+    ['d', child('d', 'male', 1, 610)],
+    ['e', child('e', 'female', 6, 615)],
+    ['f', child('f', 'female', 2)],
+    ['g', child('g', 'male', 3, 618)],
+  ]);
+  const tree = createCbrTree({load:async id => profiles.get(id)});
+  await tree.open('root', {view:{}, fits:()=>true, update() {}});
+  const db = tree.project();
+  const state = {rootId:db.activeRootId, collapsedNodes:[]};
+  const childNodes = config => calculateLayout(db, {...state, ...config}).nodes
+    .filter(node => node.id !== state.rootId).sort((a, b) => a.y - b.y);
+  const ids = nodes => nodes.map(node => node.id.replace(/^cbr:/, ''));
+  const expected = ['d', 'e', 'g', 'b', 'f', 'c', 'a'];
+  assert.deepEqual(ids(childNodes({showTimeline:false})), expected);
+  const timeline = childNodes({showTimeline:true});
+  assert.deepEqual(ids(timeline), expected);
+  assert.deepEqual(timeline.map(node => node.timelineStartYear), [610, 615, 618, 622, 610, 612, 614]);
+  assert.deepEqual(db.people[state.rootId].children, roster.map(id => 'cbr:' + id));
+
+  const manual = ['a', 'f', 'e', 'b', 'c', 'd', 'g'];
+  db.people[state.rootId].childOrder = manual.map(id => 'cbr:' + id);
+  assert.deepEqual(ids(childNodes({showTimeline:true})), manual);
 });
 
 test('uses hala alone in the bracket slot and preserves real native place and mukun', async () => {
