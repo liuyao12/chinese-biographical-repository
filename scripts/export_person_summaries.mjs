@@ -214,6 +214,26 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
 delete out.addresses;
   out.life=out.life_summary;
 delete out.life_summary;
+  const birthDerivations = life.ages.filter(age => age.birth_year_derivation);
+  if (birthDerivations.length) {
+    out.life.birth_derivations = birthDerivations.map(age => ({
+      ...pick(age.birth_year_derivation, ['kind','status','calendar','year_numbering','year','death_event_id']),
+      age_assertion_id: age.id,
+    }));
+    const years = new Set(out.life.birth_derivations.map(row => row.year));
+    if (!out.life.birth.length && years.size === 1) {
+      const [year] = years;
+      const civilYear = {
+        year, year_numbering:'astronomical', calendar:'chinese_civil', precision:'year',
+        era:year < 1 ? 'BCE' : 'CE', era_year:year < 1 ? 1 - year : year,
+      };
+      out.life.birth.push({
+        year_label:lifeYearLabel({chinese_civil_year:civilYear}),
+        date_expression:'按卒年及虛歲報齡推算',
+        status:'editorial_derivation',
+      });
+    }
+  }
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
 }
