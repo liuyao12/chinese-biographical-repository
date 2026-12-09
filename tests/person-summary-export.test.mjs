@@ -89,6 +89,15 @@ test('Han compact demographics preserve cited gender and the scope of attested r
 test('published summaries match every current profile and contain no retired endpoint', async () => {
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));
   assert.ok(result.summaries > 0);
+ const index = JSON.parse(await fs.readFile(new URL('../data/corpus/person-search.json', import.meta.url)));
+ assert.equal(index.record_type, 'person_search_index');
+ assert.equal(index.people.length, result.summaries);
+ assert.equal(new Set(index.people.map(person => person.id)).size, result.summaries);
+ const bang = index.people.find(person => person.id === 'yqp_nlb_p1p_A');
+ assert.ok(bang.names.includes('劉邦') && bang.names.includes('沛公'));
+ assert.match(bang.detail, /195/);
+ assert.match(index.people.find(person => person.id === '6qq_rkp_x1d_R').label, /長樂公主 李麗質/);
+ assert.match(index.people.find(person => person.id === 'b0v_oaq_85v_A').label, /段簡璧/);
 });
 
 test('post-Han courts retain each title source and use the verified family relationship', async () => {

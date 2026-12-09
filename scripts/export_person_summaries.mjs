@@ -315,10 +315,42 @@ export async function plan(root, ids = undefined) {
  if (complete) g.assertSourceReadings();
   return out;
 }
+
+const SEARCH_PATH = 'data/corpus/person-search.json';
+
+async function personSearchIndex(root, summaries) {
+  const {profiles} = JSON.parse(await fs.readFile(path.join(root, 'data/corpus/profiles/index.json'), 'utf8'));
+  const dateLabel = rows => {
+    const choices = rows.filter(row => row.choice !== 'alternative');
+    const preferred = choices.filter(row => row.choice === 'preferred');
+    const years = new Set((preferred.length ? preferred : choices).map(row => row.year_label).filter(Boolean));
+    return years.size === 1 && !choices.some(row => row.choice === 'unresolved') ? [...years][0] : '';
+  };
+  const people = profiles.map(profile => {
+    const summary = JSON.parse(summaries.get('data/corpus/summaries/' + profile.id + '.json'));
+    const name = summary.name || {};
+    const personalName = name.full_name || (name.ming && (name.surname || name.hala || '') + name.ming);
+    const heading = summary.heading;
+    const label = !heading || heading === name.surname || heading === name.hala ? summary.label
+      : heading === personalName && name.title ? name.title + ' ' + heading : heading;
+    const title = name.title && name.dynasty && !name.title.startsWith(name.dynasty)
+      ? name.dynasty + name.title : name.title;
+    const names = [...new Set([summary.label, personalName,
+      name.title, title, ...(profile.names || []), ...summary.aliases.map(alias => alias.value)]
+      .filter(value => typeof value === 'string' && value.trim().length > 1 && value !== label))];
+    const birth = dateLabel(summary.life.birth), death = dateLabel(summary.life.death);
+    const detail = [summary.jiguan[0], birth && death ? `${birth}～${death}` : birth ? `${birth}生` : death ? `${death}卒` : '']
+      .filter(Boolean).join(' · ');
+    return {id:profile.id, label, ...(names.length ? {names} : {}), ...(detail ? {detail} : {})};
+  });
+  return JSON.stringify({schema_version:1, record_type:'person_search_index', people}) + '\n';
+}
+
 export async function write(root) {
   const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');
   await fs.mkdir(directory,{recursive:true});
-  for (const [relative, text] of outputs) {
+  const search = [SEARCH_PATH, await personSearchIndex(root, outputs)];
+  for (const [relative, text] of [...outputs, search]) {
     const target = path.join(root, relative);
     let previous;
     try { previous = await fs.readFile(target, 'utf8'); }
@@ -340,6 +372,8 @@ export async function check(root) {
     if (await fs.readFile(path.join(root, relative), 'utf8') !== text)
       throw Error('stale person summary: ' + relative);
   }
+  if (await fs.readFile(path.join(root, SEARCH_PATH), 'utf8') !== await personSearchIndex(root, expected))
+    throw Error('stale person search index: ' + SEARCH_PATH);
   return {summaries: expected.size};
 }
 
