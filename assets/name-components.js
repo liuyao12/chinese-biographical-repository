@@ -1,5 +1,20 @@
 // Display-only consensus. Original records and every source stay intact.
 const text = value => typeof value === 'string' && value.trim() ? value.trim() : null;
+const aliasTypes = ['zi','former_zi','hao','xiaozhi','xiaoming','former_ming','reign_era','posthumous'];
+
+export const aliasTypeLabel = {
+  zi:'Courtesy name', former_zi:'Former courtesy name', hao:'Art name', xiaozhi:'Childhood name',
+  xiaoming:'Childhood name (xiaoming)', former_ming:'Former given name',
+  reign_era:'Reign era', posthumous:'Posthumous name',
+};
+
+export function recordAliases(record) {
+  if (Array.isArray(record.aliases)) return record.aliases.filter(alias => text(alias?.value));
+  const named = aliasTypes.filter(type => text(record[type])).map(type => ({type,value:text(record[type])}));
+  const untyped = (record.additional_names || []).map(value => ({value:text(value)})).filter(alias => alias.value);
+  return untyped.concat(named);
+}
+
 const recordMatches = (name, expected) => expected && Object.keys(expected).every(k => (name[k] ?? null) === expected[k]);
 export function summarizeNameComponents(value, preferredReadings = []) {
   const records = Array.isArray(value) ? value.filter(x => x && typeof x === 'object' && !Array.isArray(x)) : [];
@@ -14,11 +29,17 @@ export function summarizeNameComponents(value, preferredReadings = []) {
     return choices.length === 1 ? {...n, ming:choices[0].preferred_value} : n;
   });
   const names = {}, conflicts = [];
-  const fields = ['surname','ming','zi','xiaozhi','xiaoming','hao','former_ming','full_name'];
+  const fields = ['surname','ming','full_name','hala','mukun'];
   for (const field of fields) {
     const values = [...new Set(displayRecords.map(x => text(x[field])).filter(Boolean))];
     if (values.length === 1) names[field] = values[0];
     else if (values.length > 1) conflicts.push({field, values});
+  }
+  const allAliases = displayRecords.flatMap(recordAliases);
+  for (const type of aliasTypes) {
+    const values = [...new Set(allAliases.filter(alias => alias.type === type && !alias.source_form).map(alias => alias.value))];
+    if (values.length === 1) names[type] = values[0];
+    else if (values.length > 1) conflicts.push({field:type, values});
   }
   const clans = [...new Set(records.map(x => text(x.clan_style?.value)).filter(Boolean))];
   if (clans.length === 1) names.clan_style = {value:clans[0]};
@@ -34,9 +55,20 @@ export function summarizeNameComponents(value, preferredReadings = []) {
     delete names.clan_style;
   }
   const coreConflict = conflicts.some(x => ['surname','ming','full_name','clan_style'].includes(x.field));
-  const additional = records.flatMap(x => Array.isArray(x.additional_names) ? x.additional_names : []).map(text).filter(Boolean);
-  // Only an explicitly typed courtesy name justifies this exact display deduplication.
-  names.additional_names = [...new Set(additional.filter(x => (!names.zi || x !== '字' + names.zi) && (!names.xiaozhi || x !== '小字' + names.xiaozhi) && (!names.xiaoming || x !== '小名' + names.xiaoming)))];
+  const unresolved = new Set(conflicts.map(conflict => conflict.field));
+  const prefixes = {zi:'字', hao:'號', xiaozhi:'小字', xiaoming:'小名', former_ming:'初名'};
+  const duplicateForms = new Set(allAliases.filter(alias => alias.type && !unresolved.has(alias.type))
+    .flatMap(alias => [alias.value, (prefixes[alias.type] || '') + alias.value]));
+  const seen = new Set();
+  names.aliases = allAliases.filter(alias => alias.type
+    ? alias.source_form || !unresolved.has(alias.type)
+    : !duplicateForms.has(alias.value))
+    .filter(alias => {
+      const key = JSON.stringify([alias.type, alias.value]);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    }).map(({value,type,source_form}) => ({value, ...(type ? {type} : {}), ...(source_form ? {source_form} : {})}));
   // Display a title only when every name record gives the same wording.
   const title = text(records[0].title);
   if (title && records.every(record => text(record.title) === title)) names.title = title;
@@ -44,17 +76,12 @@ export function summarizeNameComponents(value, preferredReadings = []) {
   return {names, records, conflicts, coreConflict, canHead};
 }
 
-// Generic source forms are not promoted to personal aliases. Only the explicit
-// additional_names and typed personal-name fields enter the main alias row.
 export function nameAliases(names) {
-  if (!names) return [];
-  const typed = ['zi','xiaozhi','xiaoming','hao','former_ming'].filter(kind => text(names[kind])).map(kind => ({kind, value:text(names[kind])}));
-  const typedValues = new Set(typed.map(x => x.value));
-  const raw = (names.additional_names || []).filter(value => !typedValues.has(value)).map(value => ({kind:null,value}));
-  const result = [], seen = new Set();
-  for (const item of [...raw,...typed]) {
-    const key = JSON.stringify([item.kind,item.value]);
-    if (!seen.has(key)) {seen.add(key);result.push(item);}
-  }
-  return result;
+  return names?.aliases || [];
+}
+
+export function displayPersonalName(names) {
+  if (!names) return '';
+  const given = names.clan_style?.value || names.full_name || (names.surname || '') + (names.ming || '');
+  return names.hala ? '〔' + names.hala + '〕' + (given || '氏') : given;
 }

@@ -2837,8 +2837,6 @@
       "title": null,
       "surname": "王",
       "ming": "沈",
-      "zi": "處道",
-      "additional_names": [],
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-039",
       "source_id": "s-jinshu-039-wangxun-feng",
@@ -2847,28 +2845,43 @@
       "note": "本句明字，名字/姓氏若未於本句重明不猜補；依既發人物ID連同一身份。",
       "status": "editorial_provisional",
       "human_reviewed": false,
-      "quote_passage_ref": "data/corpus/jinshu/039.json"
+      "quote_passage_ref": "data/corpus/jinshu/039.json",
+      "aliases": [
+        {
+          "value": "處道",
+          "type": "zi"
+        }
+      ]
     },
     {
       "person_id": "175_99c_b41_AA",
       "title": null,
       "surname": null,
       "ming": null,
-      "additional_names": [
-        "字處道",
-        "沉"
-      ],
       "chapter_id": "c-sanguozhi-027-wangchang",
       "paragraph_id": "c-sanguozhi-027-wangchang:unit005",
       "note": "本源姓名構件追加出處，不覆寫既有主名、姓或字；異體各存。 沈為既有主名；沉只保原來源稱及原生mention／source alias，不以此覆寫主名。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "source_proposal_id": "proposal-wang34-005",
-      "zi": "處道",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-027",
       "source_id": "s-sanguozhi-027-wangchang",
-      "quote_passage_ref": "data/corpus/sanguozhi/027-wangchang.json"
+      "quote_passage_ref": "data/corpus/sanguozhi/027-wangchang.json",
+      "aliases": [
+        {
+          "value": "處道",
+          "type": "zi"
+        },
+        {
+          "value": "處道",
+          "type": "zi",
+          "source_form": "字處道"
+        },
+        {
+          "value": "沉"
+        }
+      ]
     }
   ],
   "person_ids": [

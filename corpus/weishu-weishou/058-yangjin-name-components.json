@@ -8,7 +8,6 @@
       "person_id": "fum_370_iq6_AAAE",
       "surname": "楊",
       "ming": "津",
-      "zi": "羅漢",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p001",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p001:m0002",
@@ -17,29 +16,6 @@
       "human_reviewed": false,
       "model": null,
       "note": "姓楊為完整同固定見證兩單元及逐步原生近系的編輯讀法；不依ID/label/族望，原名、字、本名與引文不改。",
-      "former_ming": "延祚",
-      "former_ming_basis": {
-        "kind": "biography_original_name_then_ruler_renaming",
-        "current_name_mention_id": "c-weishu-weishou-058-yangjin:p001:m0002",
-        "former_name_mention_id": "c-weishu-weishou-058-yangjin:p001:m0010",
-        "ruler_mention_id": "c-weishu-weishou-058-yangjin:p001:m0013",
-        "source_marker_anchor": {
-          "paragraph_id": "c-weishu-weishou-058-yangjin:p001",
-          "start": 8,
-          "end": 10,
-          "surface": "本名"
-        },
-        "grant_anchor": {
-          "paragraph_id": "c-weishu-weishou-058-yangjin:p001",
-          "start": 13,
-          "end": 18,
-          "surface": "高祖賜名焉"
-        },
-        "paragraph_sha256": "777a0ed6d2b068051a3132fa28e2c71744d85ff34f6db3eaef197b8ff4c09162",
-        "source_revision": 2087998,
-        "rationale": "本名延祚與高祖賜名焉在同一傳首，現名津為該傳首本人；不是本字，也不推賜名年月。",
-        "human_reviewed": false
-      },
       "surname_basis": {
         "kind": "contextual_surname_from_bound_received_family_units",
         "status": "contextual_provisional",
@@ -116,14 +92,45 @@
             }
           }
         ]
-      }
+      },
+      "aliases": [
+        {
+          "value": "羅漢",
+          "type": "zi"
+        },
+        {
+          "value": "延祚",
+          "type": "former_ming",
+          "basis": {
+            "kind": "biography_original_name_then_ruler_renaming",
+            "current_name_mention_id": "c-weishu-weishou-058-yangjin:p001:m0002",
+            "former_name_mention_id": "c-weishu-weishou-058-yangjin:p001:m0010",
+            "ruler_mention_id": "c-weishu-weishou-058-yangjin:p001:m0013",
+            "source_marker_anchor": {
+              "paragraph_id": "c-weishu-weishou-058-yangjin:p001",
+              "start": 8,
+              "end": 10,
+              "surface": "本名"
+            },
+            "grant_anchor": {
+              "paragraph_id": "c-weishu-weishou-058-yangjin:p001",
+              "start": 13,
+              "end": 18,
+              "surface": "高祖賜名焉"
+            },
+            "paragraph_sha256": "777a0ed6d2b068051a3132fa28e2c71744d85ff34f6db3eaef197b8ff4c09162",
+            "source_revision": 2087998,
+            "rationale": "本名延祚與高祖賜名焉在同一傳首，現名津為該傳首本人；不是本字，也不推賜名年月。",
+            "human_reviewed": false
+          }
+        }
+      ]
     },
     {
       "id": "name-ws058-jin-11",
       "person_id": "fum_370_iq6_AAAEA",
       "surname": "楊",
       "ming": "遁",
-      "zi": "山才",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p011",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p011:m0002",
@@ -240,14 +247,19 @@
             }
           }
         ]
-      }
+      },
+      "aliases": [
+        {
+          "value": "山才",
+          "type": "zi"
+        }
+      ]
     },
     {
       "id": "name-ws058-jin-12",
       "person_id": "fum_370_iq6_AAAEB",
       "surname": "楊",
       "ming": "逸",
-      "zi": "遵道",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p012",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p012:m0002",
@@ -364,14 +376,19 @@
             }
           }
         ]
-      }
+      },
+      "aliases": [
+        {
+          "value": "遵道",
+          "type": "zi"
+        }
+      ]
     },
     {
       "id": "name-ws058-jin-16",
       "person_id": "fum_370_iq6_AAAEC",
       "surname": "楊",
       "ming": "謐",
-      "zi": "遵智",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p016",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p016:m0002",
@@ -520,14 +537,19 @@
             }
           }
         ]
-      }
+      },
+      "aliases": [
+        {
+          "value": "遵智",
+          "type": "zi"
+        }
+      ]
     },
     {
       "id": "name-ws058-jin-18",
       "person_id": "fum_370_iq6_AAAF",
       "surname": "楊",
       "ming": "暐",
-      "zi": "延季",
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "paragraph_id": "c-weishu-weishou-058-yangjin:p018",
       "person_mention_id": "c-weishu-weishou-058-yangjin:p018:m0002",
@@ -644,7 +666,13 @@
             }
           }
         ]
-      }
+      },
+      "aliases": [
+        {
+          "value": "延季",
+          "type": "zi"
+        }
+      ]
     },
     {
       "id": "name-ws058-jin-jun-explicit",

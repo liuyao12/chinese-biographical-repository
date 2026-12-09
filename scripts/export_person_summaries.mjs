@@ -95,7 +95,7 @@ export async function generator(root) {
  const mod=async name=>import(pathToFileURL(path.join(CODE_ROOT,'assets',name)).href);
  const [
    {traceFamily},
-   {summarizeNameComponents, nameAliases},
+   {summarizeNameComponents, nameAliases, displayPersonalName},
    {summarizeLife, ageLabel, lifeYearLabel, sourceDateLabel}
  ] = await Promise.all(
    ['person-family.js', 'name-components.js', 'person-life.js'].map(mod)
@@ -166,7 +166,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
  id:p.id,
  label:p.label,
  full_profile_path:'data/corpus/profiles/'+encodeURIComponent(p.id)+'.json',
- additional_names:name.names?nameAliases(name.names):[],...(title?{title_preference:pick(title,['title','mode','status'])}:{}),
+ ...(title?{title_preference:pick(title,['title','mode','status'])}:{}),
  life_summary:{birth:life.birth.map(event),death:life.death.map(event),ages:life.ages.map(x=>({...event(x),label:ageLabel(x),approximate:['adjacent_age_numbers','quoted_kin_age_designation'].includes(x.approximation?.kind),...pick(x,['counting','reporting_status']),...(x.age_context?{context:x.age_context.kind}:{})}))},
  family
  };
@@ -174,11 +174,11 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if(p.unresolved_identity_cases?.length)out.identity_unresolved=true;
   if(p.identity_distinctions?.length)out.identity_distinctions_present=true;
   if(p.addresses?.length)out.addresses=p.addresses.map(x=>pick(x,['kind','place','place_name','source_term','label','status','interpretation_note']));
-  const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=names?.clan_style?.value||names?.full_name||(names?`${names.surname||''}${names.ming||''}`:'');
+  const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&!names.hala&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=displayPersonalName(names);
   out.heading=title&&names&&name.canHead&&!partial&&personal?`${title.title} ${personal}`:partial?p.label:names&&name.canHead?`${names.title||''} ${personal}`.trim()||p.label:p.label;
   // Keep the resolved components available even when a partial surname or
   // an unresolved reading requires the reader to show the original heading.
-  const nameFields = pick(names, ['surname', 'ming', 'full_name']);
+  const nameFields = pick(names, ['surname', 'ming', 'full_name', 'hala', 'mukun']);
   if (names?.clan_style?.value) nameFields.clan_style = names.clan_style.value;
   let displayTitle = title?.title || names?.title
     || (Object.keys(nameFields).length ? hereditaryHeadingTitle(p) : undefined);
@@ -209,12 +209,31 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
   Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings));
-  out.aliases=out.additional_names;
-delete out.additional_names;
+  out.aliases=nameAliases(name.names);
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
 delete out.addresses;
   out.life=out.life_summary;
 delete out.life_summary;
+  const birthDerivations = life.ages.filter(age => age.birth_year_derivation);
+  if (birthDerivations.length) {
+    out.life.birth_derivations = birthDerivations.map(age => ({
+      ...pick(age.birth_year_derivation, ['kind','status','calendar','year_numbering','year','death_event_id']),
+      age_assertion_id: age.id,
+    }));
+    const years = new Set(out.life.birth_derivations.map(row => row.year));
+    if (!out.life.birth.length && years.size === 1) {
+      const [year] = years;
+      const civilYear = {
+        year, year_numbering:'astronomical', calendar:'chinese_civil', precision:'year',
+        era:year < 1 ? 'BCE' : 'CE', era_year:year < 1 ? 1 - year : year,
+      };
+      out.life.birth.push({
+        year_label:lifeYearLabel({chinese_civil_year:civilYear}),
+        date_expression:'按卒年及虛歲報齡推算',
+        status:'editorial_derivation',
+      });
+    }
+  }
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
 }
@@ -296,10 +315,42 @@ export async function plan(root, ids = undefined) {
  if (complete) g.assertSourceReadings();
   return out;
 }
+
+const SEARCH_PATH = 'data/corpus/person-search.json';
+
+async function personSearchIndex(root, summaries) {
+  const {profiles} = JSON.parse(await fs.readFile(path.join(root, 'data/corpus/profiles/index.json'), 'utf8'));
+  const dateLabel = rows => {
+    const choices = rows.filter(row => row.choice !== 'alternative');
+    const preferred = choices.filter(row => row.choice === 'preferred');
+    const years = new Set((preferred.length ? preferred : choices).map(row => row.year_label).filter(Boolean));
+    return years.size === 1 && !choices.some(row => row.choice === 'unresolved') ? [...years][0] : '';
+  };
+  const people = profiles.map(profile => {
+    const summary = JSON.parse(summaries.get('data/corpus/summaries/' + profile.id + '.json'));
+    const name = summary.name || {};
+    const personalName = name.full_name || (name.ming && (name.surname || name.hala || '') + name.ming);
+    const heading = summary.heading;
+    const label = !heading || heading === name.surname || heading === name.hala ? summary.label
+      : heading === personalName && name.title ? name.title + ' ' + heading : heading;
+    const title = name.title && name.dynasty && !name.title.startsWith(name.dynasty)
+      ? name.dynasty + name.title : name.title;
+    const names = [...new Set([summary.label, personalName,
+      name.title, title, ...(profile.names || []), ...summary.aliases.map(alias => alias.value)]
+      .filter(value => typeof value === 'string' && value.trim().length > 1 && value !== label))];
+    const birth = dateLabel(summary.life.birth), death = dateLabel(summary.life.death);
+    const detail = [summary.jiguan[0], birth && death ? `${birth}～${death}` : birth ? `${birth}生` : death ? `${death}卒` : '']
+      .filter(Boolean).join(' · ');
+    return {id:profile.id, label, ...(names.length ? {names} : {}), ...(detail ? {detail} : {})};
+  });
+  return JSON.stringify({schema_version:1, record_type:'person_search_index', people}) + '\n';
+}
+
 export async function write(root) {
   const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');
   await fs.mkdir(directory,{recursive:true});
-  for (const [relative, text] of outputs) {
+  const search = [SEARCH_PATH, await personSearchIndex(root, outputs)];
+  for (const [relative, text] of [...outputs, search]) {
     const target = path.join(root, relative);
     let previous;
     try { previous = await fs.readFile(target, 'utf8'); }
@@ -321,6 +372,8 @@ export async function check(root) {
     if (await fs.readFile(path.join(root, relative), 'utf8') !== text)
       throw Error('stale person summary: ' + relative);
   }
+  if (await fs.readFile(path.join(root, SEARCH_PATH), 'utf8') !== await personSearchIndex(root, expected))
+    throw Error('stale person search index: ' + SEARCH_PATH);
   return {summaries: expected.size};
 }
 

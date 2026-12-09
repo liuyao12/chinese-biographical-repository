@@ -6,7 +6,9 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "段綸"
+    "段綸",
+    "纶",
+    "紀公"
   ],
   "titles": [],
   "addresses": [],
@@ -49,10 +51,102 @@
         354,
         491
       ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "邳國夫人段氏墓誌",
+      "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father"
+      ],
+      "mention_ids": [
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170": "c-epitaph-duanjianbi-excerpts:lineage-and-father"
+      },
+      "mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "mention_ids": [
+            "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "work_title": "邳國夫人段氏墓誌",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json",
+      "quote_span": [
+        135,
+        250
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "文安縣主墓誌",
+      "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-wenan-excerpts:marriage-death"
+      ],
+      "mention_ids": [
+        "c-epitaph-wenan-excerpts:marriage-death:m0045"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-wenan-excerpts:marriage-death:m0045": "c-epitaph-wenan-excerpts:marriage-death"
+      },
+      "mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0045",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0045",
+          "mention_ids": [
+            "c-epitaph-wenan-excerpts:marriage-death:m0045"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-wenan",
+      "book_id": "b-epitaph-wenan-excerpts",
+      "chapter_id": "c-epitaph-wenan-excerpts",
+      "source_id": "s-epitaph-wenan-excerpts",
+      "work_title": "文安縣主墓誌",
+      "chapter_ref": "data/corpus/epitaph-wenan/excerpts.json",
+      "quote_span": [
+        10,
+        53
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    },
+    {
+      "chapter_id": "c-epitaph-wenan-excerpts",
+      "work_id": "w-epitaph-wenan",
+      "book_id": "b-epitaph-wenan-excerpts",
+      "source_id": "s-epitaph-wenan-excerpts",
+      "chapter_ref": "data/corpus/epitaph-wenan/excerpts.json"
+    },
     {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
@@ -62,6 +156,104 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-duan-lun-gaomi",
+      "subject_person_id": "b0v_oaq_85v",
+      "object_person_id": "2b3_f0j_0m0_Y",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚高密大长公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0235",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 234,
+            "end": 241,
+            "surface": "尚高密大长公主"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌與《新唐書》皆載此姻；誌稱紀國公，《新唐書》作杞國公。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-father",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父纶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 169,
+            "end": 171,
+            "surface": "父纶"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌以父綸承接誌主。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-yan-father",
+      "subject_person_id": "b0v_oaq_85v_B",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "紀公之世子段儼",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+          "subject_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0050",
+          "object_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0045",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+            "start": 45,
+            "end": 52,
+            "surface": "紀公之世子段儼"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-wenan/excerpts.json"
+        }
+      ],
+      "interpretation_note": "同官工部尚書、駙馬都尉及紀公，與邳國夫人墓誌所列父綸相合。世子是身分，未推其為長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0375-spouse-m0389",
       "subject_person_id": "2b3_f0j_0m0_Y",
@@ -93,11 +285,47 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-early-tang-duan-lun-wenzhen",
+      "subject_person_id": "b0v_oaq_85v",
+      "object_person_id": "jj8_zl3_983",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "綸，隋兵部尚書文振子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0389",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0399",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 392,
+            "end": 402,
+            "surface": "綸，隋兵部尚書文振子"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "《新唐書》明載綸父文振；邳國夫人之父祖所記相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "2b3_f0j_0m0_Y": "李氏〔高密公主，高祖女〕",
-    "b0v_oaq_85v": "段綸"
+    "b0v_oaq_85v": "段綸",
+    "b0v_oaq_85v_A": "段簡璧〔邳國夫人〕",
+    "b0v_oaq_85v_B": "段儼",
+    "jj8_zl3_983": "段文振"
   },
   "dates": [],
   "name_components": [
@@ -125,6 +353,104 @@
     "b0v_oaq_85v"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-duan-lun-gaomi",
+      "subject_person_id": "b0v_oaq_85v",
+      "object_person_id": "2b3_f0j_0m0_Y",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚高密大长公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0235",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 234,
+            "end": 241,
+            "surface": "尚高密大长公主"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌與《新唐書》皆載此姻；誌稱紀國公，《新唐書》作杞國公。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-father",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父纶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 169,
+            "end": 171,
+            "surface": "父纶"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌以父綸承接誌主。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-yan-father",
+      "subject_person_id": "b0v_oaq_85v_B",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "紀公之世子段儼",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+          "subject_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0050",
+          "object_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0045",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+            "start": 45,
+            "end": 52,
+            "surface": "紀公之世子段儼"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-wenan/excerpts.json"
+        }
+      ],
+      "interpretation_note": "同官工部尚書、駙馬都尉及紀公，與邳國夫人墓誌所列父綸相合。世子是身分，未推其為長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0375-spouse-m0389",
       "subject_person_id": "2b3_f0j_0m0_Y",
@@ -154,6 +480,39 @@
       "status": "source_attested",
       "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-lun-wenzhen",
+      "subject_person_id": "b0v_oaq_85v",
+      "object_person_id": "jj8_zl3_983",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "綸，隋兵部尚書文振子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0389",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0399",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "start": 392,
+            "end": 402,
+            "surface": "綸，隋兵部尚書文振子"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "《新唐書》明載綸父文振；邳國夫人之父祖所記相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

@@ -2766,7 +2766,6 @@
       "title": null,
       "surname": "王",
       "ming": "昶",
-      "additional_names": [],
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-075",
       "chapter_id": "c-jinshu-075-taiyuan-wang",
@@ -2791,20 +2790,27 @@
       "title": null,
       "surname": "王",
       "ming": "昶",
-      "additional_names": [
-        "字文舒"
-      ],
       "chapter_id": "c-sanguozhi-027-wangchang",
       "paragraph_id": "c-sanguozhi-027-wangchang:unit001",
       "note": "本源姓名構件追加出處，不覆寫既有主名、姓或字；異體各存。",
       "status": "editorial_provisional",
       "human_reviewed": false,
       "source_proposal_id": "proposal-wang34-001",
-      "zi": "文舒",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-027",
       "source_id": "s-sanguozhi-027-wangchang",
-      "quote_passage_ref": "data/corpus/sanguozhi/027-wangchang.json"
+      "quote_passage_ref": "data/corpus/sanguozhi/027-wangchang.json",
+      "aliases": [
+        {
+          "value": "文舒",
+          "type": "zi"
+        },
+        {
+          "value": "文舒",
+          "type": "zi",
+          "source_form": "字文舒"
+        }
+      ]
     }
   ],
   "source_reading_cases": [

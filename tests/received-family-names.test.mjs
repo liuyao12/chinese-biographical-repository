@@ -27,7 +27,7 @@ test('two women show clan only and do not invent given names',()=>{
 test('real Taiye/Daye source values stay a nonpreferred conflict, invariant under order',()=>{
  const r=n.find(r=>r.ming==='奕');
  const c=read('../corpus/jinshu/045-guoyi.json');const q=c.paragraphs.find(p=>p.text.includes('字大業'));
- assert.ok(q);const other={...r,id:'display-test-045-source-record',chapter_id:c.id,paragraph_id:q.id,quote:q.text,zi:'大業'};
+ assert.ok(q);const other={...r,id:'display-test-045-source-record',chapter_id:c.id,paragraph_id:q.id,quote:q.text,aliases:[{type:'zi',value:'大業'}]};
  for(const rows of [[r,other],[other,r]]){
   const summary=summarizeNameComponents(rows);assert.equal(summary.names.zi,undefined);assert.deepEqual(new Set(summary.conflicts.find(x=>x.field==='zi').values),new Set(['泰業','大業']));
   const html=personCard({...p(r),name_components:rows},true);assert.ok(html.includes('<h1>郭奕</h1>'));assert.ok(html.includes('泰業'));assert.ok(html.includes('大業'));

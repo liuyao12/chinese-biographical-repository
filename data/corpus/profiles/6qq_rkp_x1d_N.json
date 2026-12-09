@@ -12,6 +12,84 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 6,
+      "category": "",
+      "title": "《唐會要》卷六〈公主〉排行選段",
+      "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      ],
+      "mention_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004"
+      ],
+      "mention_paragraph_ids": {
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004": "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      },
+      "mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+          "mention_ids": [
+            "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "work_title": "唐會要",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    },
+    {
+      "number": 63,
+      "category": "",
+      "title": "《舊唐書》蕭瑀、蕭銳傳選段",
+      "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-063-xiao-marriage:son"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-063-xiao-marriage:son:m0147"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-063-xiao-marriage:son:m0147": "c-jiutangshu-063-xiao-marriage:son"
+      },
+      "mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+          "mention_ids": [
+            "c-jiutangshu-063-xiao-marriage:son:m0147"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json",
+      "quote_span": [
+        112,
+        162
+      ]
+    },
+    {
       "number": 83,
       "category": "",
       "title": "《新唐書》諸帝公主傳選段",
@@ -54,6 +132,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+    },
+    {
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +154,78 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-xiaorui-xiangcheng",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "6qq_rkp_x1d_N",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太宗女襄城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 143,
+            "end": 151,
+            "surface": "尚太宗女襄城公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》女傳互證。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiangcheng-first",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗長女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 0,
+            "end": 4,
+            "surface": "太宗長女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱長女，與《新唐書》所載下嫁蕭銳相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-father-m0000",
       "subject_person_id": "6qq_rkp_x1d_N",
@@ -166,7 +330,61 @@
     "6qq_rkp_x1d_N": "李氏〔襄城公主，太宗女〕",
     "jg4_ay3_b4z": "姜簡"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 651,
+      "year": 651,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "永徽二年",
+      "status": "editorial_provisional",
+      "original_quote": "太宗二十一女。\n\n襄城公主，下嫁蕭銳。性孝睦，動循矩法，帝敕諸公主視為師式。有司告營別第，辭曰：『婦事舅姑如父母，異宮則定省闕。』止葺故第，門列雙戟而已。銳卒，更嫁姜簡。永徽二年薨，高宗舉哀於命婦朝堂，遣工部侍郎丘行淹馳驛吊祭，陪葬昭陵。喪次故城，帝登樓望哭以送柩。\n\n汝南公主，蚤薨。\n\n南平公主，下嫁王敬直，以累斥嶺南，更嫁劉玄意。\n\n遂安公主，下嫁竇逵。逵死，又嫁王大禮。\n\n長樂公主，下嫁長孫沖。帝以長孫皇后所生，故敕有司裝賫視長公主而倍之。魏徵曰：『昔漢明帝封諸王曰：「朕子安得同先帝子乎？」然則長公主者，尊公主矣。制有等差，渠可越也？』帝以語後，後曰：『嘗聞陛下厚禮徵而未知也，今聞其言，乃納主於義，社稷臣也。妾於陛下，夫婦之重，有所言，猶候顏色，況臣下情隔禮殊，而敢犯嚴顏陳忠言哉！願許之，與天下為公。』帝大悅，因請賫帛四十匹、錢四十萬即徵家賜之。\n\n豫章公主，下嫁唐義識。\n\n比景公主，始封巴陵。下嫁柴令武，坐與房遺愛謀反，同主賜死。顯慶中追贈，立廟於墓，四時祭以少牢。\n\n普安公主，下嫁史仁表。\n\n東陽公主，下嫁高履行。高宗即位，進為大長公主。韋正矩之誅，主坐婚家，斥徙集州。又坐章懷太子累，奪邑封。以長孫無忌舅族也，故武后惡之，垂拱中，並二子徙置巫州。\n\n臨川公主，韋貴妃所生。下嫁周道務。主工籀隸，能屬文。高宗立，上《孝德頌》，帝下詔褒答。永徽初，進長公主，恩賞卓異。永淳初薨。道務，殿中大監、譙郡公範之子。初，道務孺褓時，以功臣子養宮中。範卒，還第，毀瘠如成人。復內之，年十四乃得出。歷營州都督，檢校右驍衛將軍。謚曰襄。\n\n清河公主名敬，字德賢，下嫁程懷亮，薨麟德時，陪葬昭陵。懷亮，知節子也，終寧遠將軍。\n\n蘭陵公主名淑，字麗貞，下嫁竇懷悊，薨顯慶時。懷悊官兗州都督，太穆皇后之族子。\n\n晉安公主，下嫁韋思安，又嫁楊仁輅。\n\n安康公主，下嫁獨孤謀。\n\n新興公主，下嫁長孫曦。\n\n城陽公主，下嫁杜荷，坐太子承乾事誅，又嫁薛瓘。初，主之婚，帝使卜之，繇曰：『二火皆食，始同榮，末同戚，請晝昏則吉。』馬周諫曰：『朝謁以朝，思相戒也；講習以晝，思相成也；燕飲以昃，思相歡也；婚合以夜，思相親也。故上下有成，內外有親，動息有時，吉凶有儀。今先亂其始，不可為也。夫卜所以決疑，若黷禮慢先，聖人所不用。』帝乃止。麟德初，瓘歷左奉宸衛將軍。主坐巫蠱，斥瓘房州刺史，主從之官。咸亨中，主薨而瓘卒，雙柩還京師。子顗，封河東縣侯、濟州刺史。瑯邪王沖起兵，顗與弟紹以所部庸、調作兵募士，且應之。沖敗，殺都吏以滅口。事泄，下獄俱死。\n\n合浦公主，始封高陽。下嫁房玄齡子遺愛。主，帝所愛，故禮異它婿。主負所愛而驕。房遺直以嫡當拜銀青光祿大夫，讓弟遺愛，帝不許。玄齡卒，主導遺愛異貲，既而反譖之，遺直自言，帝痛讓主，乃免。自是稍疏外，主怏怏。會御史劾盜，得浮屠辯機金寶神枕，自言主所賜。初，浮屠廬主之封地，會主與遺愛獵，見而悅之，具帳其廬，與之亂，更以二女子從遺愛，私餉億計。至是，浮屠殊死，殺奴婢十餘。主益望，帝崩無哀容。又浮屠智勖迎占禍福，惠弘能視鬼，道士李晃高醫，皆私侍主。主使掖廷令陳玄運伺宮省禨祥，步星次。永徽中，與遺愛謀反，賜死。顯慶時追贈。\n\n金山公主，蚤薨。\n\n晉陽公主，字明達，幼字兕子，文德皇后所生。未嘗見喜慍色。帝有所怒責，必伺顏徐徐辯解，故省中多蒙其惠，莫不譽愛。後崩，時主始孩，不之識；及五歲，經後所遊地，哀不自勝。帝諸子，唯晉王及主最少，故親畜之。王每出閤，主送至虔化門；泣而別。王勝衣，班於朝，主泣曰：『兄今與群臣同列，不得在內乎？』帝亦為流涕。主臨帝飛白書，下不能辨。薨年十二。帝閱三旬不常膳，日數十哀，因以臒羸。群臣進勉，帝曰：『朕渠不知悲愛無益？而不能已，我亦不知其所以然。』因詔有司簿主湯沐余貲，營佛祠墓側。\n\n常山公主，未及下嫁，薨顯慶時。\n\n新城公主，晉陽母弟也。下嫁長孫詮，詮以罪徙巂州。更嫁韋正矩，為奉冕大夫，遇主不以禮。俄而主暴薨，高宗詔三司雜治，正矩不能辯，伏誅。以皇后禮葬昭陵旁。",
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+          "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0009",
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "永徽",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "永徽",
+            "first_year": "650",
+            "last_year": "656"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 650,
+        "end_ce_year": 656,
+        "regnal_year": 2,
+        "source_number": "二",
+        "era_name": "永徽"
+      },
+      "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-xiangcheng-xintangshu-death",
+      "person_id": "6qq_rkp_x1d_N",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
   "name_components": [
     {
       "id": "nc-xintangshu-083-guanlong-tan_imp_001-A-m0009",
@@ -192,6 +410,78 @@
     "6qq_rkp_x1d_N"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-xiaorui-xiangcheng",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "6qq_rkp_x1d_N",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太宗女襄城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 143,
+            "end": 151,
+            "surface": "尚太宗女襄城公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》女傳互證。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiangcheng-first",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗長女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 0,
+            "end": 4,
+            "surface": "太宗長女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱長女，與《新唐書》所載下嫁蕭銳相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-father-m0000",
       "subject_person_id": "6qq_rkp_x1d_N",
@@ -291,7 +581,86 @@
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-xiangcheng-xintangshu-death",
+      "person_id": "6qq_rkp_x1d_N",
+      "event_type": "death",
+      "source_term": "永徽二年薨",
+      "source_anchor": {
+        "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+        "start": 85,
+        "end": 90,
+        "surface": "永徽二年薨"
+      },
+      "date_expression": "永徽二年",
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+          "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0009",
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "公主本條明記卒年，未由卒年補出生紀年。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 651,
+        "year": 651,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "永徽二年",
+        "status": "editorial_provisional",
+        "original_quote": "太宗二十一女。\n\n襄城公主，下嫁蕭銳。性孝睦，動循矩法，帝敕諸公主視為師式。有司告營別第，辭曰：『婦事舅姑如父母，異宮則定省闕。』止葺故第，門列雙戟而已。銳卒，更嫁姜簡。永徽二年薨，高宗舉哀於命婦朝堂，遣工部侍郎丘行淹馳驛吊祭，陪葬昭陵。喪次故城，帝登樓望哭以送柩。\n\n汝南公主，蚤薨。\n\n南平公主，下嫁王敬直，以累斥嶺南，更嫁劉玄意。\n\n遂安公主，下嫁竇逵。逵死，又嫁王大禮。\n\n長樂公主，下嫁長孫沖。帝以長孫皇后所生，故敕有司裝賫視長公主而倍之。魏徵曰：『昔漢明帝封諸王曰：「朕子安得同先帝子乎？」然則長公主者，尊公主矣。制有等差，渠可越也？』帝以語後，後曰：『嘗聞陛下厚禮徵而未知也，今聞其言，乃納主於義，社稷臣也。妾於陛下，夫婦之重，有所言，猶候顏色，況臣下情隔禮殊，而敢犯嚴顏陳忠言哉！願許之，與天下為公。』帝大悅，因請賫帛四十匹、錢四十萬即徵家賜之。\n\n豫章公主，下嫁唐義識。\n\n比景公主，始封巴陵。下嫁柴令武，坐與房遺愛謀反，同主賜死。顯慶中追贈，立廟於墓，四時祭以少牢。\n\n普安公主，下嫁史仁表。\n\n東陽公主，下嫁高履行。高宗即位，進為大長公主。韋正矩之誅，主坐婚家，斥徙集州。又坐章懷太子累，奪邑封。以長孫無忌舅族也，故武后惡之，垂拱中，並二子徙置巫州。\n\n臨川公主，韋貴妃所生。下嫁周道務。主工籀隸，能屬文。高宗立，上《孝德頌》，帝下詔褒答。永徽初，進長公主，恩賞卓異。永淳初薨。道務，殿中大監、譙郡公範之子。初，道務孺褓時，以功臣子養宮中。範卒，還第，毀瘠如成人。復內之，年十四乃得出。歷營州都督，檢校右驍衛將軍。謚曰襄。\n\n清河公主名敬，字德賢，下嫁程懷亮，薨麟德時，陪葬昭陵。懷亮，知節子也，終寧遠將軍。\n\n蘭陵公主名淑，字麗貞，下嫁竇懷悊，薨顯慶時。懷悊官兗州都督，太穆皇后之族子。\n\n晉安公主，下嫁韋思安，又嫁楊仁輅。\n\n安康公主，下嫁獨孤謀。\n\n新興公主，下嫁長孫曦。\n\n城陽公主，下嫁杜荷，坐太子承乾事誅，又嫁薛瓘。初，主之婚，帝使卜之，繇曰：『二火皆食，始同榮，末同戚，請晝昏則吉。』馬周諫曰：『朝謁以朝，思相戒也；講習以晝，思相成也；燕飲以昃，思相歡也；婚合以夜，思相親也。故上下有成，內外有親，動息有時，吉凶有儀。今先亂其始，不可為也。夫卜所以決疑，若黷禮慢先，聖人所不用。』帝乃止。麟德初，瓘歷左奉宸衛將軍。主坐巫蠱，斥瓘房州刺史，主從之官。咸亨中，主薨而瓘卒，雙柩還京師。子顗，封河東縣侯、濟州刺史。瑯邪王沖起兵，顗與弟紹以所部庸、調作兵募士，且應之。沖敗，殺都吏以滅口。事泄，下獄俱死。\n\n合浦公主，始封高陽。下嫁房玄齡子遺愛。主，帝所愛，故禮異它婿。主負所愛而驕。房遺直以嫡當拜銀青光祿大夫，讓弟遺愛，帝不許。玄齡卒，主導遺愛異貲，既而反譖之，遺直自言，帝痛讓主，乃免。自是稍疏外，主怏怏。會御史劾盜，得浮屠辯機金寶神枕，自言主所賜。初，浮屠廬主之封地，會主與遺愛獵，見而悅之，具帳其廬，與之亂，更以二女子從遺愛，私餉億計。至是，浮屠殊死，殺奴婢十餘。主益望，帝崩無哀容。又浮屠智勖迎占禍福，惠弘能視鬼，道士李晃高醫，皆私侍主。主使掖廷令陳玄運伺宮省禨祥，步星次。永徽中，與遺愛謀反，賜死。顯慶時追贈。\n\n金山公主，蚤薨。\n\n晉陽公主，字明達，幼字兕子，文德皇后所生。未嘗見喜慍色。帝有所怒責，必伺顏徐徐辯解，故省中多蒙其惠，莫不譽愛。後崩，時主始孩，不之識；及五歲，經後所遊地，哀不自勝。帝諸子，唯晉王及主最少，故親畜之。王每出閤，主送至虔化門；泣而別。王勝衣，班於朝，主泣曰：『兄今與群臣同列，不得在內乎？』帝亦為流涕。主臨帝飛白書，下不能辨。薨年十二。帝閱三旬不常膳，日數十哀，因以臒羸。群臣進勉，帝曰：『朕渠不知悲愛無益？而不能已，我亦不知其所以然。』因詔有司簿主湯沐余貲，營佛祠墓側。\n\n常山公主，未及下嫁，薨顯慶時。\n\n新城公主，晉陽母弟也。下嫁長孫詮，詮以罪徙巂州。更嫁韋正矩，為奉冕大夫，遇主不以禮。俄而主暴薨，高宗詔三司雜治，正矩不能辯，伏誅。以皇后禮葬昭陵旁。",
+        "evidence": [
+          {
+            "work_id": "w-xintangshu",
+            "book_id": "b-xintangshu-083",
+            "source_id": "s-xintangshu-083-guanlong-ws2432856",
+            "chapter_id": "c-xintangshu-083-guanlong",
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
+            "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0009",
+            "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "永徽",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "永徽",
+              "first_year": "650",
+              "last_year": "656"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 650,
+          "end_ce_year": 656,
+          "regnal_year": 2,
+          "source_number": "二",
+          "era_name": "永徽"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

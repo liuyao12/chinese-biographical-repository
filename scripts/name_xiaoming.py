@@ -1,6 +1,12 @@
 # coding: utf-8
 """Typed 小名 at separately bound family or biographical name declarations."""
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 def biographical_xiaoming_valid(name, paragraph):
+ name = names_for_evidence(name)
  """A complete opening name sequence; no inference from an untyped alias."""
  b=name.get('xiaoming_basis');t=paragraph.get('text','');ms={m['id']:m for m in paragraph.get('mentions',[])}
  names=['subject_anchor','ming_anchor','zi_anchor','xiaoming_anchor']
@@ -29,6 +35,7 @@ def biographical_xiaoming_valid(name, paragraph):
   and name.get('quote')==t)
 
 def validate_xiaoming(name,paragraph=None):
+ name = names_for_evidence(name)
  value=name.get('xiaoming');basis=name.get('xiaoming_basis')
  if value is None and basis is None:return
  def fail():raise ValueError('小名須有完整原段及小名原詞，依父子對舉或傳記諱字小名句保存同人四錨，不得冒作字／小字或取普通果名')
@@ -70,8 +77,7 @@ def validate_records(root):
   for r in records:
    if r.get('record_type')!='person_name_component_set':continue
    for n in r['records']:
-    if 'xiaoming'in n or 'xiaoming_basis'in n:
-     try:validate_xiaoming(n,paragraphs.get(n.get('paragraph_id')))
-     except(ValueError,TypeError,KeyError)as e:errors.append('小名姓名組件無效：'+str(e))
+    try:validate_xiaoming(n,paragraphs.get(n.get('paragraph_id')))
+    except(ValueError,TypeError,KeyError)as e:errors.append('小名姓名組件無效：'+str(e))
  except(ValueError,TypeError,KeyError,OSError)as e:errors.append('小名來源載入失敗：'+str(e))
  return errors

@@ -104,6 +104,10 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 篇章 `annotation.age_assertions` 保存來源所報年齡，逐人 JSON 同名欄位匯出。數值 `value`、原數詞 `source_number` 與 `source_term` 分開保存；`unit: source_age_years`、`counting: unspecified_source_age`、`birth_year: null` 不推定計歲方式或反推出生年。證據連到人物錨點與原句；`normalized_date` 是報齡所屬事件年，日期索引標 `date_role: age_attestation`，不作出生事件。支援「年」後或「歲／歳」前的一至九十九數詞，保留來源實際字形；其他報齡形式需擴充驗證後保存。
 
+同一人的史料明載卒年與卒時歲數，且可按中國曆年虛歲回推時，於報齡的 `birth_year_derivation` 保存所推生年、所用計歲方式及卒記 ID。公元數字只是中國曆年的對照標籤；出生年為一歲，按史料所用的歲首增歲。開放年齡界限、約數或排版估年不得據此寫入。原報齡欄 `birth_year` 保持空值；`life.birth_derivations` 列出推算結果及其報齡和卒記 ID。無明載出生紀年且推算結果唯一時，簡表的 `life.birth` 提供標明 `editorial_derivation` 的生年供時間軸使用。
+
+歲首、生肖歲序及「明年」「翌年」等相對年詞，依見證採用的年月制度判定。通常中國曆年從正月初一至次年正月初一前一日。武后依周正建子時，改舊十一月為正月，舊正月為一月；久視元年恢復舊正朔。跨改曆時須核實所用歲首與連續年序；若來源寫法或計歲是否隨改曆不能確定，保留原詞，暫不推算。見[《舊唐書》卷六・則天皇后紀](https://www.shidianguji.com/zh/book/LS0016/chapter/LS0016_12)及[中央研究院中西曆轉換說明](https://sinocal.sinica.edu.tw/luso_v2.html)。
+
 ## 同指判斷與已套用的身份整併
 
 `person_equivalence_set` 保存有證據的同指判讀。尚未套用時，`person_ids` 包含兩個或以上候選，`canonical_person_id` 必須屬於其中。按使用者最新要求，全部引用更新且驗證通過後撤除重複人物登記與 JSON，不永久保留舊 ID 別名。
@@ -270,6 +274,8 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 單方墓誌可保存外部拓片的核讀節錄。圖版的連結與指紋存於 `source.image_witnesses`，每段以 `witness_locator` 記圖版與版面位置。葬句省略年號時，換算證據保留同人同篇的前文年號及葬句原語，各筆事件仍引用自己所在的段落。誌文「春秋」報齡與同一來源的死亡事件相連，數值照錄。
 
+核讀完整誌面可用 `transcription_witness.kind: inscription_image_full_text` 與 `scope: complete_inscribed_face`，並以 `image_kind` 區分原石照片及刊布拓片。誌蓋是否已讀仍依收錄範圍分記。核讀圖版不等同接觸原件。
+
 逐人 JSON 的 `person_source_preferences` 保存按人、按欄位的首選。每項含 `field`、`preferred_record_id`、`alternative_record_ids` 與判讀理由。欄位可為 `zi`、`age_at_death`、`death` 或 `father`。各 ID 對應逐人檔中已收錄的同人同欄位原始陳述，選讀不刪原證。
 
 配偶陳述的 `corroborating_evidence` 可收錄對讀的題署、名段、婚嫁語境及合葬線索。每筆保留作品、卷篇、來源、段落與原句，`role` 指出該句的作用。原 `evidence` 仍保存直接證明配偶關係的見證；對讀文句不另生成配偶或親子斷言。
@@ -342,9 +348,13 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 ## 每人 JSON 的姓名組件
 
-`person_source_bundle.name_components` 匯出已記錄的 `surname`、`ming`、`additional_names` 及身份辨認用 `title`，直接供家譜程式解析。每項保留原句、篇、段、判讀狀態與未經人工審閱標記，並附 `work_id`、`book_id`、`chapter_id`、`source_id`。其引文及人物須確實出現在所指段落，該段也收進 `passages`；沒有姓名組件時省略此欄，不從名字字數自行拆姓。
+`person_source_bundle.name_components` 匯出已記錄的 `surname`、`ming`、`aliases` 及身份辨認用 `title`，直接供家譜程式解析。每項保留原句、篇、段、判讀狀態與未經人工審閱標記，並附 `work_id`、`book_id`、`chapter_id`、`source_id`。其引文及人物須確實出現在所指段落，該段也收進 `passages`；沒有姓名組件時省略此欄，不從名字字數自行拆姓。
 
 `derived_person_summary` 第一版的選用 `name` 物件分列 `surname`（姓）、`ming`（名）、`title`（展示稱號）、`clan_style`（完整氏稱）及 `full_name`（未能拆分的全名）。各值是非空字串；無確定值省略。`heading` 和 `label` 仍供原有讀者顯示。展示稱號沿用編者選定稱號或姓名組件；有據的唯一封爵或明選原篇稱號可作預設。不同候選爵號無選定依據時保留空白。這個投影不提供任職時段，原始引文與認定範圍仍在完整人物檔。
+
+姓名陳述與摘要的 `name` 物件可另列 `hala` 與 `mukun`。`hala` 記滿洲氏族名，也作蒙古氏族名的共用欄；見證的原稱、語言與寫法仍依來源。`mukun` 對應滿語 *mukūn*（穆昆），記有據的支系或宗族分支，依具體見證判讀。同一氏族名無法確定支系，旗籍、地名、家族 ID 均不能代填。未有明據省略。兩欄與 `surname`、`clan_style` 及各種地望陳述獨立。
+
+原始姓名陳述的氏族、支系沿用既有姓名引句與人物錨；如依另引原文，使用相應的 `primary_clan_attestation` 或 `primary_lineage_attestation`。顯示字形與底本字形不同時，以 `hala_source_form` 或 `mukun_source_form` 記錄引文內原形。摘要只投影有一致讀法的字串。Jiāpu 可將 `hala` 放入原有的〔籍貫〕標籤位置，真實籍貫仍存於 `jiguan`，有據支系在附來源的人物卡另列。
 
 展示稱號的頒授政權另記於 `name.dynasty`。編者歸屬存於 `data/corpus/title-dynasties.json`，以原稱號陳述 ID 或有定位的姓名組件為依據，且僅在該引據與展示稱號一致時匯出。不同政權有同稱而未能選定時留空；依個別爵號判定，不能由人物家族或居地推定。消費端可用方括號展示朝代，題名及原引句保持原貌。
 
@@ -354,7 +364,9 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 摘要的選用 `gender` 依有引據的親屬方向、爵號或已核讀的明示原詞，值為 `male`、`female` 或文據衝突時的 `unknown`。`birth_order` 記錄有據的絕對序號 `ordinal`、`scope`、`parent_person_id` 與原斷言 `assertion_id`。同時有父系與母系序號時採父系；同組讀法互異時省略。父母的性別不能由其子女的性別推得。選用的 `data/corpus/demographic-readings.json` 將另行核讀的性別與排行連回現有親屬斷言的端點與原段，供匯出時核對；不新增親屬關係或複製原段。只有相對次序或「少子」的記載維持無序號。
 
-姓名組件可另存 `zi`（字），須由本筆原句或明列來源引文中的「字某」支持；不可從顯示名稱推拆，未知本名仍為 `ming: null`，不能把同一個字值冒作名。`additional_names` 可列「字某」供既有閱讀器呈現，結構化 `zi` 供家譜程式直接讀取。例如安國少季據《漢書》師古注「姓安國字少季」，存複姓安國、字少季、名未知；古注與傳世正文分源。
+別名統一使用 `aliases` 陣列，每列有 `value`，可選 `type`（如 `zi` 字、`former_zi` 本字、`hao` 號、`xiaozhi` 小字、`xiaoming` 小名、`former_ming` 初名、`reign_era` 年號或 `posthumous` 諡）。原有「一字德柔」等已記別名寫法可保存為 `source_form`，呈現時沿用；原引文、位置與其他見證仍保留在原陳述。原有依據欄隨別名移入該列的 `basis`。一般原文提及及同指索引繼續以 `surface` 與提及錨保存。摘要沿用別名的 `value` 與選用 `type`、`source_form`，世系圖將它們合成附記。
+
+安國少季據《漢書》師古注「姓安國字少季」，存複姓安國與 `{"value":"少季","type":"zi"}`，本名未知。古注與傳世正文分源。
 
 
 頂部 `title` 只供身份辨認，不代表全部敘事時點都持該稱號。各次授爵、持職與用稱時段仍以 `title_holdings` 為準；多項姓名判讀並存，不能把編者拆分當原文明示或已經人工核定。
@@ -500,7 +512,7 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 所報異文可附 `reported_relationship` 保存未採納的古注親屬主張；目前弟說限定 `predicate: brother`、同輩數值0、主體為弟而客體為兄，並須保存 `commentary_claim_not_adopted`、原數位注語詞頭及弟字所指對象。它不加入實際親屬陳述或家族邊；原文與古注的不同說法不靠改寫源字解決。異文的 `study_references` 僅列後出考證書目，未知出版年不補，閱讀範圍及未獨立驗證狀態分記。
 
 
-姓名組件可附明示的 `zi` 與 `former_ming`。`zi` 須有字某的引文；初版 `former_ming` 僅接受同一引句同時有名之曰某、以及更名為目前 `ming` 的明示敘述，不由一般別名猜初名、不補改名年。`additional_names` 仍保存原名字串，閱讀器只按這些有據欄位加字或初名標籤。古注的名／字異說使用既有 `component_alternatives`，不覆寫預設，附固定提交、原引文、範圍指紋及未採納狀態。
+姓名組件的 `aliases` 可附明示的 `zi` 與 `former_ming`。`zi` 須有字某的引文；初版 `former_ming` 僅接受同一引句同時有名之曰某、以及更名為目前 `ming` 的明示敘述，不由一般別名猜初名、不補改名年。既錄別名使用 `aliases`，閱讀器依可核實的類型加字或初名標籤。古注的名／字異說使用既有 `component_alternatives`，不覆寫預設，附固定提交、原引文、範圍指紋及未採納狀態。
 
 ## 人物、泛稱與神話角色的指稱異說
 
@@ -987,12 +999,12 @@ API `scripts.body_note_ancestry.body_note_ancestor_parent_valid(member, rows, as
 
 ## 明示小字的姓名欄位
 
-`name_components.xiaozhi` 為小字，與 `zi` 字、`ming` 名、`former_ming` 初名分開。第一個限定模型只消費同一實存段「小字值者人物小字也」：`xiaozhi_basis` 保存原詞、完整段引文、值與人物各自同人的既有mention、code point字位及小字標記位置。不得從一般來源稱呼、官號或父姓推小字。人物包匯出時驗證雙人物錨點與原字；其他語序尚未支援，須另行校讀，不冒稱模型已通解小字。
+別名類型 `xiaozhi` 為小字，與 `zi` 字、`ming` 名、`former_ming` 初名分開。第一個限定模型只消費同一實存段「小字值者人物小字也」：`xiaozhi_basis` 保存原詞、完整段引文、值與人物各自同人的既有mention、code point字位及小字標記位置。不得從一般來源稱呼、官號或父姓推小字。人物包匯出時驗證雙人物錨點與原字；其他語序尚未支援，須另行校讀，不冒稱模型已通解小字。
 
 
 ## 明示小名的姓名欄位
 
-`name_components.xiaoming`（小名）與 `xiaozhi`（小字）、`zi`（字）獨立。本限定模型只消費同一完整原段的「具名子小名某父具名父小名某」。`xiaoming_basis.kind=explicit_child_father_xiaoming`，`subject_role=child|father` 決定本筆屬誰；保存 `child_name_anchor`、`child_value_anchor`、`father_name_anchor`、`father_value_anchor` 四個同ID成對的人物錨點，兩個 `child_marker_anchor` / `father_marker_anchor`、一個 `father_role_anchor` 及完整 `clause_anchor` 原詞字位。錨點含 paragraph_id/start/end/surface，四人物錨再含 person_mention_id。狀態 source_attested、human_reviewed=false、rationale 必備。姓名組件 quote 必須為完整實存段。不能從查何如梨等果名譬喻、額外稱呼、字／小字標記升格小名，不能把父子四錨反綁或以相同字形代替同一人物ID。bundle原樣保留來源，卡片／人物頁顯「小名」，異說不任選；沒有值時不顯示。既有小字模型及黙的小字欄不變。
+別名類型 `xiaoming`（小名）與 `xiaozhi`（小字）、`zi`（字）獨立。本限定模型只消費同一完整原段的「具名子小名某父具名父小名某」。`xiaoming_basis.kind=explicit_child_father_xiaoming`，`subject_role=child|father` 決定本筆屬誰；保存 `child_name_anchor`、`child_value_anchor`、`father_name_anchor`、`father_value_anchor` 四個同ID成對的人物錨點，兩個 `child_marker_anchor` / `father_marker_anchor`、一個 `father_role_anchor` 及完整 `clause_anchor` 原詞字位。錨點含 paragraph_id/start/end/surface，四人物錨再含 person_mention_id。狀態 source_attested、human_reviewed=false、rationale 必備。姓名組件 quote 必須為完整實存段。不能從查何如梨等果名譬喻、額外稱呼、字／小字標記升格小名，不能把父子四錨反綁或以相同字形代替同一人物ID。bundle原樣保留來源，卡片／人物頁顯「小名」，異說不任選；沒有值時不顯示。既有小字模型及黙的小字欄不變。
 
 
 ### 相反正文長幼記載

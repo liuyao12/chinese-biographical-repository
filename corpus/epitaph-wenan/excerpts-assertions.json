@@ -1,0 +1,105 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-epitaph-wenan-excerpts",
+  "assertions": [
+    {
+      "id": "a-early-tang-wenan-yuanji-father",
+      "subject_person_id": "2b3_f0j_0m0_CA",
+      "object_person_id": "2b3_f0j_0m0_C",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父巢刺王",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:head",
+          "quote": "大唐故文安縣主墓誌銘并序。主諱〔空一字〕，字〔空一字〕。隴西成紀人也。夫天靈啟聖，跡被昆崙之墟；皇雄命氏，道光〔缺一字〕夷之士。至于補元立極之功，鷹揚乘雲之業，握璧圖于景宿，懸實祥于虞〔缺一字〕，其唯大唐者歟。曾祖元皇帝，被風化于墳枚，始艱難于邪籓。祖武皇帝，升陟誓牧之旅，汾水襄城之駕，卷懷列辟，財成羣有。父巢刺王。",
+          "subject_person_mention_id": "c-epitaph-wenan-excerpts:head:m0003",
+          "object_person_mention_id": "c-epitaph-wenan-excerpts:head:m0155",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-wenan-excerpts:head",
+            "start": 154,
+            "end": 158,
+            "surface": "父巢刺王"
+          }
+        }
+      ],
+      "interpretation_note": "本誌明稱父巢刺王，即《新唐書》《舊唐書》所載高祖子李元吉。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-wenan-duan-marriage",
+      "subject_person_id": "2b3_f0j_0m0_CA",
+      "object_person_id": "b0v_oaq_85v_B",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "降姻于工部尚書駙馬都尉紀公之世子段儼"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+          "quote": "貞觀十五年正月五日，封文安縣主。脂賦開榮，公宮從訓。乃以其月十四日，降姻于工部尚書駙馬都尉紀公之世子段儼。",
+          "subject_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0011",
+          "object_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0050",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+            "start": 34,
+            "end": 52,
+            "surface": "降姻于工部尚書駙馬都尉紀公之世子段儼"
+          }
+        }
+      ],
+      "interpretation_note": "誌明書婚姻和段儼之名。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-yan-father",
+      "subject_person_id": "b0v_oaq_85v_B",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "紀公之世子段儼",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+          "quote": "貞觀十五年正月五日，封文安縣主。脂賦開榮，公宮從訓。乃以其月十四日，降姻于工部尚書駙馬都尉紀公之世子段儼。",
+          "subject_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0050",
+          "object_person_mention_id": "c-epitaph-wenan-excerpts:marriage-death:m0045",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-wenan-excerpts:marriage-death",
+            "start": 45,
+            "end": 52,
+            "surface": "紀公之世子段儼"
+          }
+        }
+      ],
+      "interpretation_note": "同官工部尚書、駙馬都尉及紀公，與邳國夫人墓誌所列父綸相合。世子是身分，未推其為長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}

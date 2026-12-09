@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import json, unittest, hashlib
 from scripts.date_ranges import parallel_event_date
 from pathlib import Path
@@ -15,7 +16,7 @@ class Han006NanyueGenerals(unittest.TestCase):
  def test_cross_work_decisions_keep_both_sources_and_variant(self):
   ds=[d for d in load('corpus/shiji/113-identities.json')['decisions']if d['id'].startswith('d-shiji113-han006-')];self.assertEqual(len(ds),3)
   for d in ds:self.assertEqual({e['work_id']for e in d['evidence']},{'w-shiji','w-hanshu'});self.assertFalse(d['references'][0]['image_verified']);self.assertIn('683113d4baf6febecaf2ccb7913df87c4d68d454',d['references'][0]['url'])
-  n=next(x for x in load('data/corpus/profile-names.json')['records']if x['person_id']=='iw9_udd_jr2');self.assertIn('下厲將軍',n['additional_names']);self.assertEqual(n['title'],'下瀨將軍')
+  n=next(x for x in load('data/corpus/profile-names.json')['records']if x['person_id']=='iw9_udd_jr2');self.assertIn('下厲將軍',names_for_evidence(n).get('additional_names', []));self.assertEqual(n['title'],'下瀨將軍')
  def test_grants_are_distinct_from_attestations_and_not_falsely_dated(self):
   hs=load('corpus/hanshu/006-titles.json')['holdings'];self.assertEqual(len(hs),6);self.assertEqual([h['title']for h in hs if h['mode']=='grant'],['戈船將軍','下瀨將軍'])
   for h in hs:

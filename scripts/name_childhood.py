@@ -1,5 +1,11 @@
 """Explicit 'X者Y小字也' only; never infer a personal alias from generic source forms."""
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 def validate_childhood_name(name,paragraph=None):
+    name = names_for_evidence(name)
     value=name.get('xiaozhi');basis=name.get('xiaozhi_basis')
     if value is None and basis is None:return
     def fail():raise ValueError('小字須有原文小字也、同人雙錨點及精確字位，不得冒作字或從泛稱推定')

@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -12,9 +13,9 @@ class ChaoxianNamesAndTable(unittest.TestCase):
  def test_luren_is_full_given_name_and_no_invented_surname(self):
   n=self.names['z9d_qn5_wg8'];self.assertIsNone(n['surname']);self.assertEqual(n['ming'],'路人');self.assertTrue(any('路人名也'in r['quote']for r in n['references']))
  def test_chang_preserves_reported_variant_and_received_editorial_form(self):
-  n=self.names['f41_ulg_3u1_*AA'];self.assertEqual(n['ming'],'長');self.assertIsNone(n['surname']);self.assertIn('長路',n['additional_names']);self.assertTrue(any('之子名長'in r['quote']for r in n['references']));self.assertIn('長［降］',n['quote'])
+  n=self.names['f41_ulg_3u1_*AA'];self.assertEqual(n['ming'],'長');self.assertIsNone(n['surname']);self.assertIn('長路',names_for_evidence(n).get('additional_names', []));self.assertTrue(any('之子名長'in r['quote']for r in n['references']));self.assertIn('長［降］',n['quote'])
  def test_zui_is_not_named_zizui_and_title_variants_remain_sourced(self):
-  n=self.names['z9d_qn5_wg8_A'];self.assertEqual(n['ming'],'最');self.assertIsNone(n['surname']);self.assertEqual(n['title'],'溫陽侯');self.assertIn('涅陽侯',n['additional_names']);self.assertTrue(any('也名最'in r['quote']for r in n['references']));self.assertIn('子最',self.cells['shiji-020-t1-r073-c06']['text'])
+  n=self.names['z9d_qn5_wg8_A'];self.assertEqual(n['ming'],'最');self.assertIsNone(n['surname']);self.assertEqual(n['title'],'溫陽侯');self.assertIn('涅陽侯',names_for_evidence(n).get('additional_names', []));self.assertTrue(any('也名最'in r['quote']for r in n['references']));self.assertIn('子最',self.cells['shiji-020-t1-r073-c06']['text'])
  def test_four_table_candidates_retired_and_no_old_person_files(self):
   ids={p['id']for p in read('data/historical-tables/person-candidates.json')['persons']}
   for old in MAPPING:self.assertNotIn(old,ids);self.assertFalse((R/'data/corpus/profiles'/f'{old}.json').exists());self.assertFalse((R/'exports/persons'/f'{old}.json').exists())

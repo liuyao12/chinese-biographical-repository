@@ -6,7 +6,9 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "長樂公主"
+    "長樂公主",
+    "麗質",
+    "長樂郡公主"
   ],
   "titles": [],
   "addresses": [],
@@ -49,10 +51,66 @@
         156,
         295
       ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "長樂公主墓誌",
+      "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-changle-excerpts:grant-marry-death",
+        "c-epitaph-changle-excerpts:name-rank"
+      ],
+      "mention_ids": [
+        "c-epitaph-changle-excerpts:name-rank:m0003",
+        "c-epitaph-changle-excerpts:grant-marry-death:m0007"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-changle-excerpts:name-rank:m0003": "c-epitaph-changle-excerpts:name-rank",
+        "c-epitaph-changle-excerpts:grant-marry-death:m0007": "c-epitaph-changle-excerpts:grant-marry-death"
+      },
+      "mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+          "mention_ids": [
+            "c-epitaph-changle-excerpts:name-rank:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "mention_ids": [
+            "c-epitaph-changle-excerpts:grant-marry-death:m0007"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "work_title": "長樂公主墓誌",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json",
+      "quote_span": [
+        0,
+        34
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json"
+    },
     {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
@@ -62,6 +120,78 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-changle-fifth",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第五女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 5,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+            "start": 21,
+            "end": 27,
+            "surface": "皇帝之第五女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-changle-zhangsun",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "lk0_qva_7ja",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "降殯於宗正少卿、河南長孫衝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+            "start": 108,
+            "end": 121,
+            "surface": "降殯於宗正少卿、河南長孫衝"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "錄文「降殯」照錄。婚姻由原段下嫁語境及《新唐書》明書下嫁長孫沖共同支持。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0191-father-m0000",
       "subject_person_id": "6qq_rkp_x1d_R",
@@ -166,8 +296,88 @@
     "lk0_qva_7ja": "長孫沖",
     "xja_vv8_8y1": "長孫氏〔太宗文德皇后，治母〕"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 643,
+      "year": 643,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "十七年",
+      "status": "editorial_provisional",
+      "original_quote": "貞觀二年，詔封長樂郡公主，食邑三千戶。禮珪優組，賦極膏腴。地兼城陽，帝劉愧其茂冊，邑啟長樂，皇音恧其徽章。然則堯曰允龔，垂敕降之典；武稱盡美，著下嫁之風。是以歸宣平之國，既屬於媯呂；選子敬之流，亦俟於梁竇。\n\n七年，降殯於宗正少卿、河南長孫衝，即司徒、太子太師、趙國公無忌之長子也。翟衣振採，鏘玉佩而出仙□；鳳駕徐輪，羅銀燭而下長漢。在貴符瑟琴之好，居滿修蘋繁之潔。佩金燧於蘭室，婦德□稱；弄王梭於春機，家道以正。訪史佇戒，問禮貽則。保傅相儀，儼銅駝之路；輜駢警策，□濯龍之苑。播肅雍於閨闈，流婉嫕於邦國。然而孝友天發，仁愛冥感，歸寧丹掖，總笄□□。紫庭就養，金墀授巾，而奉玉饌。比夫益部孝女，非有帝子之尊；齊國娶□，□□□ 閣之簡。雖復昭昭婺女，映魯館而奪暉；皎皎常娥，臨秦台而掩色。悲夫，年催四節，□□二豎。\n\n掩心之鏡，訪秦宮而莫逢；長生之藥，祈王母而不至。閱水翻於夜壑，風燭翳於□□。晉女辭□之言，惟幾彌固；穆姜薄葬之志，將絕逾明。以十七年八月十日奄然薨謝，春秋廿三。",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "貞觀",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "貞觀",
+            "first_year": "627",
+            "last_year": "649"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "relative_ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 627,
+        "end_ce_year": 649,
+        "regnal_year": 17,
+        "source_number": "十七",
+        "era_name": "貞觀",
+        "year_offset": 0,
+        "target_regnal_year": 17
+      },
+      "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "relative_year_reference": {
+        "kind": "omitted_era_regnal_year",
+        "source_term": "十七年",
+        "era_expression": "貞觀二年",
+        "antecedent_expression": "十七年",
+        "era_evidence_index": 0,
+        "antecedent_evidence_index": 0,
+        "event_evidence_index": 0
+      },
+      "record_id": "le-changle-epitaph-death",
+      "person_id": "6qq_rkp_x1d_R",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
   "name_components": [
+    {
+      "id": "name-early-tang-changle-lizhi",
+      "person_id": "6qq_rkp_x1d_R",
+      "surname": "李",
+      "ming": "麗質",
+      "aliases": [],
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+    },
     {
       "id": "nc-xintangshu-083-guanlong-tan_imp_001-A-m0191",
       "person_id": "6qq_rkp_x1d_R",
@@ -192,6 +402,78 @@
     "6qq_rkp_x1d_R"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-changle-fifth",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第五女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 5,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+            "start": 21,
+            "end": 27,
+            "surface": "皇帝之第五女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-changle-zhangsun",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "lk0_qva_7ja",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "降殯於宗正少卿、河南長孫衝"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+            "start": 108,
+            "end": 121,
+            "surface": "降殯於宗正少卿、河南長孫衝"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "錄文「降殯」照錄。婚姻由原段下嫁語境及《新唐書》明書下嫁長孫沖共同支持。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0191-father-m0000",
       "subject_person_id": "6qq_rkp_x1d_R",
@@ -290,8 +572,139 @@
       "model": null
     }
   ],
-  "age_assertions": [],
-  "life_events": [],
+  "age_assertions": [
+    {
+      "id": "age-changle-epitaph-death",
+      "person_id": "6qq_rkp_x1d_R",
+      "source_term": "春秋廿三",
+      "source_number": "廿三",
+      "value": 23,
+      "unit": "source_age_years",
+      "counting": "unspecified_source_age",
+      "birth_year": null,
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "保留誌文報齡；只在採出生當年為一歲、每過年增一歲時反推出生曆年。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "age_context": {
+        "kind": "at_death",
+        "life_event_id": "le-changle-epitaph-death"
+      },
+      "birth_year_derivation": {
+        "kind": "inclusive_chinese_year_count",
+        "status": "editorial_derivation",
+        "calendar": "chinese_civil",
+        "year": 621,
+        "death_event_id": "le-changle-epitaph-death",
+        "rationale": "假定按中國曆年計虛歲，643 − 23 + 1 = 621。誌文未另載出生紀年。",
+        "year_numbering": "astronomical"
+      }
+    }
+  ],
+  "life_events": [
+    {
+      "id": "le-changle-epitaph-death",
+      "person_id": "6qq_rkp_x1d_R",
+      "event_type": "death",
+      "source_term": "奄然薨謝",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+        "start": 428,
+        "end": 432,
+        "surface": "奄然薨謝"
+      },
+      "date_expression": "十七年八月十日",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "承本誌貞觀紀年，為貞觀十七年八月十日。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 643,
+        "year": 643,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "十七年",
+        "status": "editorial_provisional",
+        "original_quote": "貞觀二年，詔封長樂郡公主，食邑三千戶。禮珪優組，賦極膏腴。地兼城陽，帝劉愧其茂冊，邑啟長樂，皇音恧其徽章。然則堯曰允龔，垂敕降之典；武稱盡美，著下嫁之風。是以歸宣平之國，既屬於媯呂；選子敬之流，亦俟於梁竇。\n\n七年，降殯於宗正少卿、河南長孫衝，即司徒、太子太師、趙國公無忌之長子也。翟衣振採，鏘玉佩而出仙□；鳳駕徐輪，羅銀燭而下長漢。在貴符瑟琴之好，居滿修蘋繁之潔。佩金燧於蘭室，婦德□稱；弄王梭於春機，家道以正。訪史佇戒，問禮貽則。保傅相儀，儼銅駝之路；輜駢警策，□濯龍之苑。播肅雍於閨闈，流婉嫕於邦國。然而孝友天發，仁愛冥感，歸寧丹掖，總笄□□。紫庭就養，金墀授巾，而奉玉饌。比夫益部孝女，非有帝子之尊；齊國娶□，□□□ 閣之簡。雖復昭昭婺女，映魯館而奪暉；皎皎常娥，臨秦台而掩色。悲夫，年催四節，□□二豎。\n\n掩心之鏡，訪秦宮而莫逢；長生之藥，祈王母而不至。閱水翻於夜壑，風燭翳於□□。晉女辭□之言，惟幾彌固；穆姜薄葬之志，將絕逾明。以十七年八月十日奄然薨謝，春秋廿三。",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-changle",
+            "book_id": "b-epitaph-changle-excerpts",
+            "source_id": "s-epitaph-changle-excerpts",
+            "chapter_id": "c-epitaph-changle-excerpts",
+            "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+            "person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0007",
+            "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "貞觀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞觀",
+              "first_year": "627",
+              "last_year": "649"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "relative_ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 627,
+          "end_ce_year": 649,
+          "regnal_year": 17,
+          "source_number": "十七",
+          "era_name": "貞觀",
+          "year_offset": 0,
+          "target_regnal_year": 17
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false,
+        "relative_year_reference": {
+          "kind": "omitted_era_regnal_year",
+          "source_term": "十七年",
+          "era_expression": "貞觀二年",
+          "antecedent_expression": "十七年",
+          "era_evidence_index": 0,
+          "antecedent_evidence_index": 0,
+          "event_evidence_index": 0
+        }
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

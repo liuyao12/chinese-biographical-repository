@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import unittest,json,copy,hashlib
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -43,7 +44,7 @@ class ZuFamilyTests(unittest.TestCase):
   ret=retired_person_ids(R)
   for x in ['ild_419_r6p','b7o_jjx_4h3']:self.assertIn(x,ret);self.assertTrue(allocation_conflicts(x+'_A',ret))
  def test_death_age_address_and_names_preserved(self):
-  c=self.c;age=c['annotation']['age_assertions'][0];self.assertEqual(age['value'],72);self.assertIsNone(age['birth_year']);events=json.loads((R/'corpus/nanqishu/052-zuchongzhi-life-events.json').read_text())['events'];self.assertEqual(events[0]['normalized_date']['year'],500);names=json.loads((R/'corpus/nanqishu/052-zuchongzhi-name-components.json').read_text())['records'];self.assertEqual((names[0]['surname'],names[0]['ming'],names[0]['zi']),('祖','沖之','文逺'))
+  c=self.c;age=c['annotation']['age_assertions'][0];self.assertEqual(age['value'],72);self.assertIsNone(age['birth_year']);events=json.loads((R/'corpus/nanqishu/052-zuchongzhi-life-events.json').read_text())['events'];self.assertEqual(events[0]['normalized_date']['year'],500);names=json.loads((R/'corpus/nanqishu/052-zuchongzhi-name-components.json').read_text())['records'];self.assertEqual((names[0]['surname'],names[0]['ming'],names_for_evidence(names[0])['zi']),('祖','沖之','文逺'))
 
  def test_consistent_empty_raw_metadata_rejected(self):
   from scripts.unpunctuated_zu_fu_assembly import valid

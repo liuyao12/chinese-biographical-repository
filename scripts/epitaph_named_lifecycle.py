@@ -1,4 +1,9 @@
 """Full-source epitaph personal introduction and distinct dated death/burial frames."""
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 import re,hashlib
 KIND='epitaph_named_head_dated_death_and_burial'
 def valid(c,records):
@@ -19,7 +24,7 @@ def valid(c,records):
  except ImportError:from validate_corpus import source_age_number,normalized_date_errors
  other=[r for r in records if r['record_type']!='person_assertion_set'];assert len(other)==4
  for r in other:assert r['chapter_id']==c['id']
- names,=[r for r in other if r['record_type']=='person_name_component_set'];n,=names['records']
+ names,=[r for r in other if r['record_type']=='person_name_component_set'];n,=map(names_for_evidence,names['records'])
  assert n['person_id']==person and n['surname']==intro['surname']and n['ming']==intro['ming']and n['zi']==intro['zi']and n['additional_names']==[]and 'surname_basis'not in n and n['human_reviewed'] is False and n['quote']==t and n['paragraph_id']==p['id']
  addresses,=[r for r in other if r['record_type']=='person_address_assertion_set'];assert len(addresses['assertions'])==3
  expected={'biographical_origin':intro['origin'],'death_place':death['place'],'burial_place':burial['place']}

@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 from pathlib import Path
 import sys,json,hashlib,copy,unittest
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
@@ -21,9 +22,9 @@ class XiezhanFacts(unittest.TestCase):
  def test_original_source_annotation_evidence_bound(self):
   b=REVIEW['source_only_annotation'];self.assertEqual(H(E(b)),REVIEW['source_only_annotation_sha256']);self.assertNotIn('age_assertions',b);self.assertNotIn('title_proposals',b);self.assertFalse(b['human_reviewed']);self.assertEqual(len(REVIEW['source_chapter_sha256']),64)
  def test_zhan_two_names_and_courtesy_pairings(self):
-  ns=[n for n in N if n['person_id']=='aa6_83c_juy_AAAD'];self.assertEqual({(n['surname'],n['ming'],n['zi'])for n in ns},{('謝','瞻','宣逺'),('謝','檐','通逺')});self.assertEqual(len(ns),2)
+  ns=[n for n in N if n['person_id']=='aa6_83c_juy_AAAD'];self.assertEqual({(n['surname'],n['ming'],names_for_evidence(n)['zi'])for n in ns},{('謝','瞻','宣逺'),('謝','檐','通逺')});self.assertEqual(len(ns),2)
  def test_jue_preserves_glyph_and_zi(self):
-  n=next(n for n in N if n.get('zi')=='宣鏡');self.assertEqual(n['ming'],'㬭');self.assertIsNone(n['surname']);self.assertNotEqual(n['ming'],'爵')
+  n=next(n for n in N if names_for_evidence(n).get('zi')=='宣鏡');self.assertEqual(n['ming'],'㬭');self.assertIsNone(n['surname']);self.assertNotEqual(n['ming'],'爵')
  def test_huan_name_is_same_identity_not_silent_text_fix(self):
   n=next(n for n in N if n.get('ming')=='奐');self.assertEqual(n['person_id'],'aa6_83c_juy_CDA');self.assertIn('靈運父奐',P[1]['text']);self.assertNotIn('父瑍',P[1]['text'])
  def test_unsupplied_surnames_not_backfilled(self):
@@ -32,7 +33,7 @@ class XiezhanFacts(unittest.TestCase):
   for pid,sur in [(who(1,'劉'),'劉'),(who(3,'郭氏'),'郭')]:
    n=next(n for n in N if n['person_id']==pid);self.assertEqual(n['surname'],sur);self.assertIsNone(n['ming'])
  def test_hongwei_not_fabricated_ming(self):
-  n=next(n for n in N if n['person_id']=='aa6_83c_juy_DBAB');self.assertIsNone(n['ming']);self.assertEqual(n['additional_names'],['𢎞微'])
+  n=next(n for n in N if n['person_id']=='aa6_83c_juy_DBAB');self.assertIsNone(n['ming']);self.assertEqual(names_for_evidence(n).get('additional_names', []),['𢎞微'])
  def test_patron_titles_belong_to_patrons(self):
   self.assertTrue(any(h['title']=='安西'and h['person_id']=='u9s_w6j_8mc_AAE'for h in HS));self.assertTrue(any(h['title']=='鎮軍'and h['person_id']=='3qs_nqa_ioa_AAA'for h in HS));self.assertTrue(any(h['title']=='大司馬'and h['person_id']=='ije_ngm_cmj'for h in HS));self.assertFalse(any(h['person_id']=='aa6_83c_juy_AAAD'and h['title']in ['安西','鎮軍','大司馬']for h in HS))
  def test_princess_title_does_not_add_imperial_father(self):

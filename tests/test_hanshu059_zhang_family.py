@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import json,unittest
 from pathlib import Path
 from scripts.person_bundle import bundle
@@ -15,7 +16,7 @@ class ZhangFamilyTests(unittest.TestCase):
   self.assertIn('yqp_nlb_p1p_ACAGCA',self.people);self.assertNotEqual(self.people['yqp_nlb_p1p_ACAGCA']['family_path']['parent_person_id'],'1ex_se1_yef_A')
   chapter_ids={p['chapter_id'] for p in z['passages']};self.assertIn('c-shiji-112-pingjin',chapter_ids);self.assertIn('c-hanshu-059-zhangtang',chapter_ids)
  def test_courtesy_name_and_title_have_explicit_source_and_separate_components(self):
-  b=bundle('1ex_se1_yef_AA');n=next(n for n in b['name_components'] if n['person_id']=='1ex_se1_yef_AA');self.assertEqual((n['title'],n['surname'],n['ming'],n['zi']),('富平侯','張','安世','子孺'));self.assertIn('安世字子孺',n['quote']);self.assertIn('其封安世為富平侯',n['quote'])
+  b=bundle('1ex_se1_yef_AA');n=next(n for n in b['name_components'] if n['person_id']=='1ex_se1_yef_AA');self.assertEqual((n['title'],n['surname'],n['ming'],names_for_evidence(n)['zi']),('富平侯','張','安世','子孺'));self.assertIn('安世字子孺',n['quote']);self.assertIn('其封安世為富平侯',n['quote'])
  def test_mother_is_preserved_without_inventing_a_marriage(self):
   b=bundle('1ex_se1_yef_A');relations=b['preferred_relations'];self.assertTrue(any(x['subject_person_id']=='1ex_se1_yef_A' and x['predicate']=='mother' and x['object_person_id']=='5ha_kdu_ux1' for x in relations));self.assertFalse(any(x['predicate']=='spouse' and {x['subject_person_id'],x['object_person_id']}=={'1ex_se1_yef','5ha_kdu_ux1'} for x in relations))
  def test_retired_ids_are_absent_from_every_live_reference_and_public_json(self):

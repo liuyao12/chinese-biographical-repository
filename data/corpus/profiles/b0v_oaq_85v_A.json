@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "id": "b0v_oaq_85v_A",
+  "canonical_person_id": "b0v_oaq_85v_A",
+  "label": "段簡璧〔邳國夫人〕",
+  "identity_note": "昭陵博物館所藏邳國夫人誌主。館方發掘簡報題作段簡璧，現用網錄誌文作兰璧，字形暫待核拓。",
+  "review": "ai_provisional",
+  "names": [
+    "夫人",
+    "兰璧",
+    "昙娘"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": null,
+      "category": "",
+      "title": "邳國夫人段氏墓誌",
+      "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+        "c-epitaph-duanjianbi-excerpts:rank-marriage"
+      ],
+      "mention_ids": [
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0007",
+        "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+        "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0007": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+        "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157": "c-epitaph-duanjianbi-excerpts:rank-marriage"
+      },
+      "mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "mention_ids": [
+            "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0007",
+          "mention_ids": [
+            "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157",
+          "mention_ids": [
+            "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "work_title": "邳國夫人段氏墓誌",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json",
+      "quote_span": [
+        0,
+        105
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-early-tang-duan-jianbi-mother",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "2b3_f0j_0m0_Y",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "锺爱夫人，有兼诸子",
+        "lineage": "maternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:rank-marriage",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0107",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:rank-marriage",
+            "start": 155,
+            "end": 164,
+            "surface": "锺爱夫人，有兼诸子"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "承前父綸尚高密大長公主；此段誌主列於公主諸子中。依上下文暫定生母，未推同母兄弟。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-father",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父纶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 169,
+            "end": 171,
+            "surface": "父纶"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌以父綸承接誌主。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-grandfather",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "jj8_zl3_983",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖文振",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 117,
+            "end": 120,
+            "surface": "祖文振"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "誌列祖文振，與《新唐書》綸父文振相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "2b3_f0j_0m0_Y": "李氏〔高密公主，高祖女〕",
+    "b0v_oaq_85v": "段綸",
+    "b0v_oaq_85v_A": "段簡璧〔邳國夫人〕",
+    "jj8_zl3_983": "段文振"
+  },
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 651,
+      "year": 651,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "永徽二年",
+      "status": "editorial_provisional",
+      "original_quote": "徒滋琼草，委韶龄而莫驻；空积神香，送芳魂而遂远。永徽二年四月四日遘疾卒於长安县之颁政里第，春秋卅有五。",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:death",
+          "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "context": {
+            "kind": "prior_paragraph_subject",
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+            "intervening_paragraph_ids": [
+              "c-epitaph-duanjianbi-excerpts:rank-marriage"
+            ],
+            "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "永徽",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "永徽",
+            "first_year": "650",
+            "last_year": "656"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 650,
+        "end_ce_year": 656,
+        "regnal_year": 2,
+        "source_number": "二",
+        "era_name": "永徽"
+      },
+      "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-duanjianbi-epitaph-death",
+      "person_id": "b0v_oaq_85v_A",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
+  "name_components": [
+    {
+      "id": "name-early-tang-duan-jianbi-epitaph",
+      "person_id": "b0v_oaq_85v_A",
+      "surname": "段",
+      "ming": null,
+      "aliases": [
+        {
+          "value": "曇娘",
+          "type": "zi"
+        }
+      ],
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "references": [
+        {
+          "label": "《唐代墓志匯編續集》永徽008，段氏墓誌，平行電子錄文第374行",
+          "url": "https://ctext.org/wiki.pl?chapter=763047&if=gb",
+          "quote": "字曇娘"
+        }
+      ],
+      "interpretation_note": "字據網錄「昙娘」以繁體著錄；本名簡／蘭暫待拓片校字。",
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    }
+  ],
+  "person_ids": [
+    "b0v_oaq_85v_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-early-tang-duan-jianbi-mother",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "2b3_f0j_0m0_Y",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "锺爱夫人，有兼诸子",
+        "lineage": "maternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:rank-marriage",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0157",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0107",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:rank-marriage",
+            "start": 155,
+            "end": 164,
+            "surface": "锺爱夫人，有兼诸子"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "承前父綸尚高密大長公主；此段誌主列於公主諸子中。依上下文暫定生母，未推同母兄弟。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-father",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "b0v_oaq_85v",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父纶",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0170",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 169,
+            "end": 171,
+            "surface": "父纶"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌以父綸承接誌主。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-duan-jianbi-grandfather",
+      "subject_person_id": "b0v_oaq_85v_A",
+      "object_person_id": "jj8_zl3_983",
+      "predicate": "grandfather",
+      "qualifiers": {
+        "source_term": "祖文振",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+          "subject_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "object_person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "start": 117,
+            "end": 120,
+            "surface": "祖文振"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "誌列祖文振，與《新唐書》綸父文振相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [
+    {
+      "id": "age-duanjianbi-epitaph-death",
+      "person_id": "b0v_oaq_85v_A",
+      "source_term": "春秋卅有五",
+      "source_number": "卅有五",
+      "value": 35,
+      "unit": "source_age_years",
+      "counting": "unspecified_source_age",
+      "birth_year": null,
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:death",
+          "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "context": {
+            "kind": "prior_paragraph_subject",
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+            "intervening_paragraph_ids": [
+              "c-epitaph-duanjianbi-excerpts:rank-marriage"
+            ],
+            "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "保留誌文報齡；只在採出生當年為一歲、每過年增一歲時反推出生曆年。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "age_context": {
+        "kind": "at_death",
+        "life_event_id": "le-duanjianbi-epitaph-death"
+      },
+      "birth_year_derivation": {
+        "kind": "inclusive_chinese_year_count",
+        "status": "editorial_derivation",
+        "calendar": "chinese_civil",
+        "year": 617,
+        "death_event_id": "le-duanjianbi-epitaph-death",
+        "rationale": "假定按中國曆年計虛歲，651 − 35 + 1 = 617。誌文未另載出生紀年。",
+        "year_numbering": "astronomical"
+      }
+    }
+  ],
+  "life_events": [
+    {
+      "id": "le-duanjianbi-epitaph-death",
+      "person_id": "b0v_oaq_85v_A",
+      "event_type": "death",
+      "source_term": "遘疾卒",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-duanjianbi-excerpts:death",
+        "start": 32,
+        "end": 35,
+        "surface": "遘疾卒"
+      },
+      "date_expression": "永徽二年四月四日",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duanjianbi",
+          "book_id": "b-epitaph-duanjianbi-excerpts",
+          "source_id": "s-epitaph-duanjianbi-excerpts",
+          "chapter_id": "c-epitaph-duanjianbi-excerpts",
+          "paragraph_id": "c-epitaph-duanjianbi-excerpts:death",
+          "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+          "context": {
+            "kind": "prior_paragraph_subject",
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+            "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+            "intervening_paragraph_ids": [
+              "c-epitaph-duanjianbi-excerpts:rank-marriage"
+            ],
+            "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+        }
+      ],
+      "interpretation_note": "本誌明記卒年、月日及地點。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 651,
+        "year": 651,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "永徽二年",
+        "status": "editorial_provisional",
+        "original_quote": "徒滋琼草，委韶龄而莫驻；空积神香，送芳魂而遂远。永徽二年四月四日遘疾卒於长安县之颁政里第，春秋卅有五。",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-duanjianbi",
+            "book_id": "b-epitaph-duanjianbi-excerpts",
+            "source_id": "s-epitaph-duanjianbi-excerpts",
+            "chapter_id": "c-epitaph-duanjianbi-excerpts",
+            "paragraph_id": "c-epitaph-duanjianbi-excerpts:death",
+            "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+            "context": {
+              "kind": "prior_paragraph_subject",
+              "paragraph_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father",
+              "person_mention_id": "c-epitaph-duanjianbi-excerpts:lineage-and-father:m0003",
+              "intervening_paragraph_ids": [
+                "c-epitaph-duanjianbi-excerpts:rank-marriage"
+              ],
+              "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+            },
+            "quote_passage_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "永徽",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "永徽",
+              "first_year": "650",
+              "last_year": "656"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 650,
+          "end_ce_year": 656,
+          "regnal_year": 2,
+          "source_number": "二",
+          "era_name": "永徽"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

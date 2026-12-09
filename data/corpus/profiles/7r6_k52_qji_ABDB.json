@@ -3163,7 +3163,6 @@
       "person_id": "7r6_k52_qji_ABDB",
       "surname": null,
       "ming": "彬",
-      "additional_names": [],
       "chapter_id": "c-epitaph-wangminzhi-full",
       "paragraph_id": "c-epitaph-wangminzhi-full:p001",
       "note": "原文姓名與字分存；未明寫之姓/名不補。原拓未見。",
@@ -3179,9 +3178,6 @@
       "title": null,
       "surname": "王",
       "ming": "彬",
-      "additional_names": [
-        "字世儒"
-      ],
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-wangbin",
@@ -3191,8 +3187,18 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "zi": "世儒",
-      "quote_passage_ref": "data/corpus/jinshu/076-wangbin.json"
+      "quote_passage_ref": "data/corpus/jinshu/076-wangbin.json",
+      "aliases": [
+        {
+          "value": "世儒",
+          "type": "zi"
+        },
+        {
+          "value": "世儒",
+          "type": "zi",
+          "source_form": "字世儒"
+        }
+      ]
     }
   ],
   "source_reading_cases": [

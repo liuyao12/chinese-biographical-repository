@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.person_bundle import validate_clan_style
+from scripts.person_bundle import validate_clan_names, validate_clan_style
 
 
 class ClanNames(unittest.TestCase):
@@ -36,3 +36,17 @@ class ClanNames(unittest.TestCase):
     def test_clan_display_cannot_be_overridden_by_an_unrelated_string(self):
         name,paragraph,relations=self.fixture();name['clan_style']['value']='Different person'
         with self.assertRaises(ValueError):validate_clan_style(name,paragraph,relations)
+
+    def test_hala_can_preserve_the_sources_script_spelling(self):
+        record = {'hala':'愛新覺羅', 'hala_source_form':'爱新觉罗', 'quote':'姓爱新觉罗氏'}
+        self.assertIsNone(validate_clan_names(record))
+        with self.assertRaises(ValueError):
+            validate_clan_names({**record, 'hala_source_form':'他氏'})
+
+    def test_mukun_requires_its_own_lineage_evidence(self):
+        record = {'hala':'甲', 'mukun':'乙支', 'quote':'甲氏',
+                  'references':[{'quote':'其支族稱乙支', 'scope':'primary_clan_attestation'}]}
+        with self.assertRaises(ValueError):
+            validate_clan_names(record)
+        record['references'][0]['scope'] = 'primary_lineage_attestation'
+        self.assertIsNone(validate_clan_names(record))

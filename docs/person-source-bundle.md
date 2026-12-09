@@ -13,7 +13,13 @@ python3 scripts/person_bundle.py jx9_cov_qe0 --include-provisional --output /tmp
 
 `title_holdings` 保留每次官爵或尊稱主張的 `effective_period`、用稱錨點及事件類型。檢視器應分別呈現「當時任職確定」「任期未定、此處有用稱」「諡號或回顧用稱」，不能把未知起訖當無限期有效，也不能把初見當授予、把死亡當罷免。來源年月原文保留在 `date_expression`；已開始逐條年尺度換算，尚未完成全庫曆法換算與按公曆時間篩選，檢視器不得自行把年號字串當可比較日期。
 
-此匯出是可重建的讀取層，權威資料仍是各篇來源與標註。無 AI 或網路處理需求。閱讀器人物頁使用另行生成的顯示資料；本來源包供程式解析與下載，尚未改接家譜小程式。
+此匯出是可重建的讀取層，權威資料仍是各篇來源與標註。無 AI 或網路處理需求。閱讀器人物頁使用另行生成的顯示資料，家譜小程式則讀公開人物摘要。
+
+## 公開人物查詢
+
+靜態端點 [person-search.json](https://liuyao12.github.io/ren-wen/data/corpus/person-search.json) 回傳 `schema_version: 1`、`record_type: person_search_index` 和 `people`。各列有 `id`、`label`，有資料時另附 `names`（姓名、別名及稱號）與 `detail`（籍貫或生卒年）。同名人物各有一列。搜尋端下載索引後在本機比對，端點無須查詢參數。
+
+選取人物後讀取 `data/corpus/summaries/<編碼後的人物 ID>.json`；需要來源時循摘要的 `full_profile_path`。索引與摘要由 `node scripts/export_person_summaries.mjs` 一起生成，`--check` 核對兩者與目前公開人物資料同步。
 
 關係 `agnatic_cousin` 保存正文「從兄」「從弟」等同宗從兄弟稱呼，親等未定時 `qualifiers.degree` 為 `unknown`；不能由此補第一代表親、共同祖父或父子線。與 `brother` 相異的來源主張並列，`discrepancy_group_id` 可供檢視器連結分歧；該群組只提示差異，不自動選定其中一說。
 

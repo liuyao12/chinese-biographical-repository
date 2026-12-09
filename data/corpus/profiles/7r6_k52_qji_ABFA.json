@@ -665,9 +665,6 @@
       "title": "豫章太守",
       "surname": "王",
       "ming": "棱",
-      "additional_names": [
-        "字文子"
-      ],
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-076",
       "chapter_id": "c-jinshu-076-wangleng",
@@ -677,8 +674,18 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "zi": "文子",
-      "quote_passage_ref": "data/corpus/jinshu/076-wangleng.json"
+      "quote_passage_ref": "data/corpus/jinshu/076-wangleng.json",
+      "aliases": [
+        {
+          "value": "文子",
+          "type": "zi"
+        },
+        {
+          "value": "文子",
+          "type": "zi",
+          "source_form": "字文子"
+        }
+      ]
     }
   ],
   "person_references": [

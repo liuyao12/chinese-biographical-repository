@@ -1,4 +1,9 @@
 """Fail-closed complete named epitaph clauses; no canonical identity allowlists."""
+
+try:
+    from .name_aliases import names_for_evidence
+except ImportError:
+    from name_aliases import names_for_evidence
 import hashlib,re
 KIND='epitaph_named_family_full'
 def errors(chapters,records):
@@ -19,6 +24,18 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'guanlong_marriage_excerpts':
+  try:
+   from .guanlong_marriage_excerpts import validate
+  except ImportError:
+   from guanlong_marriage_excerpts import validate
+  return validate(c, rs, b)
+ if b.get('kind') == 'guanlong_photo_life_and_family':
+  try:
+   from .guanlong_epitaph_photos import validate
+  except ImportError:
+   from guanlong_epitaph_photos import validate
+  return validate(c, rs, b)
  if b.get('kind') in ('epitaph_named_three_ancestor_clauses','epitaph_princess_named_ancestry'):
   try:
    from .epitaph_guanlong import validate
@@ -80,10 +97,10 @@ def _valid(c,rs,b):
   if a['predicate']=='grandfather':extras={'lineage':'paternal'}
   if a['predicate']=='brother':extras={'relative_birth_order':{'older_person_id':I('head'),'younger_person_id':I(sk),'operator':'lt','scope':'siblings','older_ordinal':None,'younger_ordinal':None}}
   assert q=={'source_term':term,'source_clause_binding':b,**extras}
- names=[n for r in rs if r['record_type']=='person_name_component_set'for n in r['records']];assert len(names)==7
+ names=[n for r in rs if r['record_type']=='person_name_component_set'for n in map(names_for_evidence,r['records'])];assert len(names)==7
  for k in ['head','grandfather','father','wife','younger1','younger2','younger3']:
   n,=[n for n in names if n['person_id']==I(k)];assert n['quote']==t and n['paragraph_id']==p['id']and n['chapter_id']==c['id']and n['human_reviewed']is False
-  assert n['surname']==(S(k)[0]if k in ['head','wife']else None)and n['ming']==(S(k)[1:]if k=='head'else None if k=='wife'else S(k))and n.get('zi')==(S('zi')if k=='head'else S('wife_zi')if k=='wife'else None)and n['additional_names']==[]
+  assert n['surname']==(S(k)[0]if k in ['head','wife']else None)and n['ming']==(S(k)[1:]if k=='head'else None if k=='wife'else S(k))and n.get('zi')==(S('zi')if k=='head'else S('wife_zi')if k=='wife'else None)and n.get('additional_names',[])==[]
  ages=c['annotation']['age_assertions'];age,=ages
  assert age['person_id']==I('head')and age['source_number']==hit['age']and age['source_term']=='年'+hit['age']and age['birth_year']is None and age['date_expression']is None and age['human_reviewed']is False;evidence(age['evidence'][0],'head')
  events=[e for r in rs if r['record_type']=='person_life_event_assertion_set'for e in r['events']];event,=events

@@ -1,15 +1,11 @@
-import {loadPerson, loadFamily, personCard} from './cbr-person.js';
+import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
 import {ui, t} from './i18n.js';
 import {escapeHTML} from './core.js';
+import {timelineURL} from './cbr-family-timeline.js';
 
 let request = 0;
-const sourceRef = fetch('deployment.json').then(async r => {
-  if (!r.ok) return 'main';
-  const d = await r.json();
-  return /^[a-f0-9]{40}$/.test(d.commit) ? d.commit : 'main';
-}).catch(() => 'main');
 
 function setReturnLink(person) {
   const back = document.getElementById('cbr-person-table-back');
@@ -35,9 +31,9 @@ function disclosures(root) {
   });
 }
 
-function addSectionNavigation(root) {
+function addSectionNavigation(root, person) {
   const sections = [['person-family','Family members'], ['profile-passage-citations','Passage citations'], ['profile-table-citations','Table citations'], ['person-references','Contextual mentions']];
-  const links = [];
+  const links = [`<a class="profile-timeline-link" href="${escapeHTML(timelineURL(person.id))}">${ui('Family timeline')}</a>`];
   for (const [name, label] of sections) {
     const section = root.querySelector('.' + name);
     if (!section) continue;
@@ -45,7 +41,6 @@ function addSectionNavigation(root) {
     section.tabIndex = -1;
     links.push(`<button type="button" id="jump-${name}" aria-controls="${name}">${ui(label)}</button>`);
   }
-  if (!links.length) return;
   const nav = document.createElement('nav');
   nav.className = 'profile-shortcuts';
   nav.setAttribute('aria-label', t('On this profile'));
@@ -81,12 +76,12 @@ async function render() {
     setReturnLink(preview);
     root.innerHTML = personCard(preview, true, 'main', null)
       + '<p class="person-family-loading" role="status">正在載入家族關係…</p>';
-    addSectionNavigation(root);
+    addSectionNavigation(root, preview);
     document.title = preview.label + ' · 人文';
 
     const [p, ref, familyResult] = await Promise.all([
       loadPerson(id, preview).catch(() => preview),
-      sourceRef,
+      loadProfileSourceRef(),
       loadFamily(preview).then(family => ({family}), error => ({error}))
     ]);
     if (ticket !== request) return;
@@ -97,7 +92,7 @@ async function render() {
     const openDisclosures = new Set(disclosures(root).filter(([, detail]) => detail.open).map(([key]) => key));
     root.innerHTML = personCard(p, true, ref, family)
       + (familyResult.error ? '<p class="person-family-loading" role="status">家族資料暫時無法載入；人物及來源資料仍可閱讀。</p>' : '');
-    addSectionNavigation(root);
+    addSectionNavigation(root, p);
     for (const [key, detail] of disclosures(root)) {
       if (openDisclosures.has(key)) detail.open = true;
     }

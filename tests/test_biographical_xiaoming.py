@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy
 import json
 import unittest
@@ -17,7 +18,7 @@ class BiographicalXiaomingTests(unittest.TestCase):
 
     def test_explicit_biographical_sequence_does_not_require_a_father_clause(self):
         validate_xiaoming(self.name, self.paragraph)
-        self.assertNotIn('father_name_anchor', self.name['xiaoming_basis'])
+        self.assertNotIn('father_name_anchor', names_for_evidence(self.name)['xiaoming_basis'])
 
     def test_different_person_or_untyped_value_cannot_supply_xiaoming(self):
         for field, value in [('person_id', 'different-person'), ('ming', '寄奴'),
@@ -32,7 +33,7 @@ class BiographicalXiaomingTests(unittest.TestCase):
         for key in ['subject_anchor', 'ming_anchor', 'zi_anchor', 'xiaoming_anchor']:
             with self.subTest(anchor=key):
                 name = copy.deepcopy(self.name)
-                name['xiaoming_basis'][key]['person_mention_id'] = 'unavailable'
+                names_for_evidence(name)['xiaoming_basis'][key]['person_mention_id'] = 'unavailable'
                 with self.assertRaises(ValueError):
                     validate_xiaoming(name, self.paragraph)
         paragraph = copy.deepcopy(self.paragraph)
@@ -44,11 +45,11 @@ class BiographicalXiaomingTests(unittest.TestCase):
         for key in ['ming_marker_anchor', 'zi_marker_anchor', 'xiaoming_marker_anchor', 'clause_anchor']:
             with self.subTest(anchor=key):
                 name = copy.deepcopy(self.name)
-                name['xiaoming_basis'][key]['start'] += 1
+                names_for_evidence(name)['xiaoming_basis'][key]['start'] += 1
                 with self.assertRaises(ValueError):
                     validate_xiaoming(name, self.paragraph)
         name = copy.deepcopy(self.name)
-        name['xiaoming_basis']['human_reviewed'] = True
+        names_for_evidence(name)['xiaoming_basis']['human_reviewed'] = True
         with self.assertRaises(ValueError):
             validate_xiaoming(name, self.paragraph)
 

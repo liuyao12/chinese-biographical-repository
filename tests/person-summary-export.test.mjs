@@ -13,7 +13,7 @@ people.p.historicity='legendary_tradition';people.p.name_components=[{person_id:
 async function save(){for(const p of Object.values(people))await fs.writeFile(path.join(dir,p.id+'.json'),JSON.stringify(p));await fs.writeFile(path.join(dir,'index.json'),JSON.stringify({profiles:Object.keys(people).map(id=>({id}))}));}await save();
 const g=await generator(root),s=await g.project(await g.load('p'));assert.equal(s.heading,'裴秀');assert.equal(s.aliases[0].value,'季彥');assert.equal(s.family.ancestors[2][0].id,'gg');assert.equal(s.family.mother[0].id,'m');assert.equal(s.family.adoptive_father[0].id,'ad');assert.equal(s.family.spouses.length,1);assert.equal(s.family.spouses[0].marriage_status,'source_attested_divorce');assert.equal(s.family.unresolved_spouse_groups[0].id,'ug');assert.equal(s.life.ages.find(x=>x.context==='during_life').label.includes('60'),false);assert.ok(s.life.ages.some(x=>x.context==='at_death'));assert.equal(s.historicity,'legendary_tradition');assert.ok(!('identity_note'in s)&&!('name_summary'in s));
 const scan=x=>{if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){assert.ok(!['evidence','sources','quote','quotes','references','steps','person'].includes(k),k);scan(v);}};scan(s);
-people.p.name_components=[{person_id:'p',surname:'裴',ming:'秀',zi:'季彥',hao:'某號',title:'鉅鹿公'}];const titled=await g.project(people.p);assert.equal(titled.heading,'鉅鹿公 裴秀');assert.deepEqual(titled.name,{surname:'裴',ming:'秀',title:'鉅鹿公'});assert.ok(titled.aliases.some(x=>x.kind==='hao'&&x.value==='某號'));
+people.p.name_components=[{person_id:'p',surname:'裴',ming:'秀',zi:'季彥',hao:'某號',title:'鉅鹿公'}];const titled=await g.project(people.p);assert.equal(titled.heading,'鉅鹿公 裴秀');assert.deepEqual(titled.name,{surname:'裴',ming:'秀',title:'鉅鹿公'});assert.ok(titled.aliases.some(x=>x.type==='hao'&&x.value==='某號'));
 people.p.name_components=[{person_id:'p',surname:'裴',title:'夫人',clan_style:{value:'裴氏'}}];assert.deepEqual((await g.project(people.p)).name,{surname:'裴',title:'夫人',clan_style:'裴氏'});
 people.p.name_components=[{surname:'裴',ming:'秀'},{surname:'裴',ming:'脩'}]; assert.deepEqual((await g.project(people.p)).name,{surname:'裴'});
 people.p.name_components=[{person_id:'p',ming:'秀',zi:'季彥'}];people.p.label='裴秀';assert.equal((await g.project(people.p)).heading,'裴秀');
@@ -89,6 +89,15 @@ test('Han compact demographics preserve cited gender and the scope of attested r
 test('published summaries match every current profile and contain no retired endpoint', async () => {
   const result = await check(fileURLToPath(new URL('..', import.meta.url)));
   assert.ok(result.summaries > 0);
+ const index = JSON.parse(await fs.readFile(new URL('../data/corpus/person-search.json', import.meta.url)));
+ assert.equal(index.record_type, 'person_search_index');
+ assert.equal(index.people.length, result.summaries);
+ assert.equal(new Set(index.people.map(person => person.id)).size, result.summaries);
+ const bang = index.people.find(person => person.id === 'yqp_nlb_p1p_A');
+ assert.ok(bang.names.includes('劉邦') && bang.names.includes('沛公'));
+ assert.match(bang.detail, /195/);
+ assert.match(index.people.find(person => person.id === '6qq_rkp_x1d_R').label, /長樂公主 李麗質/);
+ assert.match(index.people.find(person => person.id === 'b0v_oaq_85v_A').label, /段簡璧/);
 });
 
 test('post-Han courts retain each title source and use the verified family relationship', async () => {
@@ -112,7 +121,12 @@ test('post-Han courts retain each title source and use the verified family relat
  assert.equal(wu.gender, 'female');
  assert.deepEqual(wu.name, {surname:'武',ming:'曌',title:'則天皇帝',dynasty:'周'});
  const puyi = await g.project(await g.load('38v_rqt_2j8'));
- assert.deepEqual(puyi.name, {surname:'愛新覺羅',ming:'溥儀',title:'皇帝',dynasty:'清'});
+ assert.deepEqual(puyi.name, {hala:'愛新覺羅',ming:'溥儀',title:'皇帝',dynasty:'清'});
+ assert.deepEqual(puyi.jiguan, []);
+ const temujin = await g.project(await g.load('gal_56b_ihz'));
+ assert.equal(temujin.name.hala, '奇渥溫');
+ assert.equal(temujin.name.ming, '鐵木真');
+ assert.equal(temujin.name.mukun, undefined);
 });
 
 test('imperial family branches include the cited parents and reciprocal cross-house marriages', async () => {

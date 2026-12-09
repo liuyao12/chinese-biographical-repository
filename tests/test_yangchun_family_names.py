@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import unittest,json,copy,hashlib
 from pathlib import Path
 from scripts.surname_from_father import validate
@@ -12,7 +13,7 @@ class YangchunNames(unittest.TestCase):
   self.assertEqual(len(self.ns),11);self.assertEqual(len(self.inferred),9);self.assertTrue(all(n['surname']=='楊'for n in self.ns));self.assertEqual(max(len(n['surname_basis']['steps'])for n in self.inferred),5)
   for n in self.inferred:validate(n,self.ns,self.ch,self.a)
  def test_courtesy_and_original_former_zi(self):
-  by={n['ming']:n for n in self.ns};self.assertEqual({x:by[x]['zi']for x in ['椿','昱','穎','順','辯']},{'椿':'延壽','昱':'元晷','穎':'惠哲','順':'延和','辯':'僧達'});self.assertEqual(by['椿']['additional_names'],['本字仲考']);self.assertNotIn('former_ming',by['椿'])
+  by={n['ming']:n for n in self.ns};self.assertEqual({x:names_for_evidence(by[x])['zi']for x in ['椿','昱','穎','順','辯']},{'椿':'延壽','昱':'元晷','穎':'惠哲','順':'延和','辯':'僧達'});self.assertEqual(names_for_evidence(by['椿']).get('additional_names', []),['本字仲考']);self.assertNotIn('former_ming',names_for_evidence(by['椿']))
  def test_mother_spouse_uncle_and_unknown_parent_never_used(self):
   aid=self.ying['surname_basis']['steps'][0]['assertion_id']
   for pred in ['mother','spouse','paternal_uncle','kinship_unspecified']:

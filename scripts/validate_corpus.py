@@ -5807,9 +5807,9 @@ def _validate_uncached(root=ROOT):
         dated_events = {e['id']: e for path in (root / 'corpus').glob('*/*-life-events.json')
                         for e in json.loads(path.read_text())['events']}
         try:
-            from scripts.age_context import age_context_valid
+            from scripts.age_context import age_context_valid, birth_year_derivation_valid
         except ImportError:
-            from age_context import age_context_valid
+            from age_context import age_context_valid, birth_year_derivation_valid
         family_count_ids = set()
         for chapter in chapters.values():
             for report in chapter['annotation'].get('family_count_reports', []):
@@ -5823,6 +5823,8 @@ def _validate_uncached(root=ROOT):
             for age in chapter['annotation'].get('age_assertions', []):
                 if 'age_context' in age:
                     check(age_context_valid(age, dated_events), '報齡時點須區分生前與同人同段死亡事件，不得把生前年齡充享年')
+                if 'birth_year_derivation' in age:
+                    check(birth_year_derivation_valid(age, dated_events), '推算生年須綁同人同段的卒年與報齡，明示計歲假定')
         date_equivalences = [e for path in (root / 'corpus').glob('*/*-equivalences.json')
                              for e in json.loads(path.read_text())['decisions']]
         date_decision_ids = set(); date_candidate_scopes = set()
@@ -5840,14 +5842,14 @@ def _validate_uncached(root=ROOT):
                 date_candidate_scopes.update(candidates)
         try:
             from .family_assemblies import load_assemblies
-            from .person_bundle import load_catalog
+            from .person_bundle import load_catalog, validate_clan_names, validate_alias_entries
         except ImportError:
             try:
                 from scripts.family_assemblies import load_assemblies
-                from scripts.person_bundle import load_catalog
+                from scripts.person_bundle import load_catalog, validate_clan_names, validate_alias_entries
             except ModuleNotFoundError:
                 from family_assemblies import load_assemblies
-                from person_bundle import load_catalog
+                from person_bundle import load_catalog, validate_clan_names, validate_alias_entries
         catalog = load_catalog(root)
         try:
             from scripts.biographical_appointment_sequence import errors as appointment_sequence_errors
@@ -5860,6 +5862,8 @@ def _validate_uncached(root=ROOT):
             from surname_from_father import validate as validate_inferred_surname
         all_name_records = [n for r in catalog[1] if r.get('record_type') == 'person_name_component_set' for n in r['records']]
         for n in all_name_records:
+            validate_alias_entries(n)
+            validate_clan_names(n)
             if 'component_source_binding' in n:
                 try:from scripts.received_family_names import source_component_valid
                 except ImportError:from received_family_names import source_component_valid

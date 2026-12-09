@@ -6,17 +6,30 @@ LAYER='epitaph_as_modernly_transcribed'
 def rubbing_excerpt_errors(chapter, work, book):
     source = chapter['source']
     witness = source['transcription_witness']
+    full_image = witness['kind'] == 'inscription_image_full_text'
     custody_known = witness.get('original_rubbing_custody_known')
     holding = all(isinstance(witness.get(key), str) and witness[key].strip()
                   for key in ('holding_institution', 'catalogue_id'))
-    if (source.get('image_verified') is not True or source.get('text_scope') != 'partial_chapter'
+    if full_image:
+        valid_witness = (
+            source.get('text_scope') == 'full_chapter'
+            and witness.get('scope') == 'complete_inscribed_face'
+            and witness.get('image_kind') in ('stone_photograph', 'published_rubbing')
+            and bool(witness.get('holding_institution'))
+        )
+    else:
+        valid_witness = (
+            source.get('text_scope') == 'partial_chapter'
+            and witness.get('scope') == 'selected_classical_inscription_passages'
+            and (custody_known is False or custody_known is True and holding)
+        )
+    if (source.get('image_verified') is not True or not valid_witness
             or source.get('license_scope') != 'classical_inscription_text_only'
-            or source.get('revision_id') is not None or witness.get('scope') != 'selected_classical_inscription_passages'
+            or source.get('revision_id') is not None
             or witness.get('original_object_accessed') is not False
-            or not (custody_known is False or custody_known is True and holding)
             or work.get('work_type') != 'single_epitaph'
             or book.get('unit_kind') != 'editorial_single_text_container' or book.get('number') is not None):
-        return ['拓片節錄須記圖版核讀範圍與原件限制']
+        return ['碑誌圖版須記核讀範圍與原件限制']
     plates = source.get('image_witnesses', [])
     if not plates or any(
         type(item.get('part')) is not int or item['part'] < 1
@@ -49,7 +62,7 @@ def errors(chapter,root,works,books):
   try:from .web_inscription_excerpts import source_errors
   except ImportError:from web_inscription_excerpts import source_errors
   return source_errors(chapter,root,works,books)
- if isinstance(w,dict) and w.get('kind')=='rubbing_reproduction_excerpts':
+ if isinstance(w,dict) and w.get('kind') in ('rubbing_reproduction_excerpts', 'inscription_image_full_text'):
   return rubbing_excerpt_errors(chapter, works.get(chapter['work_id'], {}), books.get(chapter['book_id'], {}))
  if isinstance(w,dict) and w.get('kind')=='institutional_database_epitaph_transcription':
   try:

@@ -1,0 +1,85 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-epitaph-lijiancheng-full",
+  "events": [
+    {
+      "id": "le-early-tang-lijiancheng-death",
+      "person_id": "2b3_f0j_0m0_A",
+      "event_type": "death",
+      "source_term": "薨於京師",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+        "start": 22,
+        "end": 26,
+        "surface": "薨於京師"
+      },
+      "date_expression": "武德九年六月四日",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-lijiancheng",
+          "book_id": "b-epitaph-lijiancheng-full",
+          "source_id": "s-epitaph-lijiancheng-image",
+          "chapter_id": "c-epitaph-lijiancheng-full",
+          "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+          "quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+          "person_mention_id": "c-epitaph-lijiancheng-full:p001:m0011"
+        }
+      ],
+      "interpretation_note": "原誌記卒於京師。玄武門事變經過另據《舊唐書》本傳。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 626,
+        "year": 626,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "武德九年",
+        "status": "editorial_provisional",
+        "original_quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-lijiancheng",
+            "book_id": "b-epitaph-lijiancheng-full",
+            "source_id": "s-epitaph-lijiancheng-image",
+            "chapter_id": "c-epitaph-lijiancheng-full",
+            "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+            "quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+            "person_mention_id": "c-epitaph-lijiancheng-full:p001:m0011"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "武德",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "武德",
+              "first_year": "618",
+              "last_year": "626"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 618,
+          "end_ce_year": 626,
+          "regnal_year": 9,
+          "source_number": "九",
+          "era_name": "武德"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

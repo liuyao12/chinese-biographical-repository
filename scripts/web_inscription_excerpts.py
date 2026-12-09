@@ -21,6 +21,18 @@ def source_errors(chapter, root, works, books):
         assert works[chapter['work_id']]['work_type'] == 'single_epitaph'
         book = books[chapter['book_id']]
         assert book['unit_kind'] == 'editorial_single_text_container' and book['number'] is None
+        if 'passage_fingerprints' in witness:
+            assert 'capture_path' not in witness
+            paragraphs = chapter['paragraphs']
+            assert paragraphs and len(paragraphs) == len(witness['passage_fingerprints'])
+            for paragraph, fingerprint in zip(paragraphs, witness['passage_fingerprints'], strict=True):
+                location = paragraph['witness_locator']
+                assert paragraph['text_layer'] == 'epitaph_as_modernly_transcribed'
+                assert fingerprint['paragraph_id'] == paragraph['id']
+                assert location['locus'] and fingerprint['locus'] == location['locus']
+                assert fingerprint['sha256'] == location['selected_text_sha256']
+                assert fingerprint['sha256'] == hashlib.sha256(paragraph['text'].encode()).hexdigest()
+            return []
         directory = (Path(root) / 'source-evidence').resolve()
         path = (Path(root) / witness['capture_path']).resolve()
         assert path.is_relative_to(directory) and path.suffix == '.json'

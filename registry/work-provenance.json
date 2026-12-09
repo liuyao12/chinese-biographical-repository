@@ -618,6 +618,36 @@
       "url": "https://www.beilin-museum.com/index.php?a=index&aid=2529&c=View&m=home",
       "access_scope": "據西安碑林博物館藏品說明所錄四字，開字轉繁體；此為棺上刻字。",
       "human_reviewed": false
+    },
+    "r-epitaph-duguxin-image": {
+      "title": "中國國家博物館藏獨孤信墓誌",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252119.shtml",
+      "access_scope": "已核對公開誌石圖版正文。",
+      "human_reviewed": false
+    },
+    "r-epitaph-lijiancheng-image": {
+      "title": "王連龍釋李建成墓誌及圖版二",
+      "url": "https://www.fx361.com/page/2014/0424/21656974.shtml",
+      "access_scope": "已核對公開誌石圖版正文。",
+      "human_reviewed": false
+    },
+    "r-epitaph-changle-transcription": {
+      "title": "維基文庫錄文；另參史文會、馬星馳〈長樂公主墓誌考辨〉圖1；石刻破損，未以圖版全面校釋。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=287616",
+      "access_scope": "誌首、冊封及婚姻、卒齡。",
+      "human_reviewed": false
+    },
+    "r-epitaph-duanjianbi-transcription": {
+      "title": "永徽008，頁末注明據昭陵博物館藏石與《昭陵碑石》。轉錄有疑字，未核誌石。",
+      "url": "https://higrid.net/show/ancient/87-57.html",
+      "access_scope": "誌主、上代父系及婚嫁、外祖關係、卒齡的網頁節錄。",
+      "human_reviewed": false
+    },
+    "r-epitaph-wenan-transcription": {
+      "title": "《聚學軒叢書》第四集所收掃描，第38–40頁；核讀傳錄本版面。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/SSID-11568887_%E8%81%9A%E5%AD%B8%E8%BB%92%E5%8F%A2%E6%9B%B8_%E7%AC%AC4%E9%9B%86_%E9%9A%8B%E5%94%90%E7%9F%B3%E5%88%BB%E6%8B%BE%E9%81%BA_%E4%B8%8A.pdf#page=38",
+      "access_scope": "誌題、父稱、婚句、卒齡，掃描第38–40頁。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -204912,6 +204942,191 @@
         "status": "not_researched",
         "assertions": []
       }
+    },
+    "w-epitaph-duguxin": {
+      "work_id": "w-epitaph-duguxin",
+      "title": "獨孤信墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 557,
+              "end_year": 557,
+              "month": 4,
+              "precision": "month"
+            },
+            "place_as_reported": "石安之北原",
+            "source_expression": "四月壬申葬于石安之北原",
+            "reference_ids": [
+              "r-epitaph-duguxin-image"
+            ],
+            "qualification": "據誌石原紀年換算年號年度，未換算西曆月日。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "date": {
+              "calendar": "common_era_year",
+              "year_numbering": "astronomical",
+              "start_year": 1953,
+              "end_year": 1953,
+              "precision": "year"
+            },
+            "place_as_reported": "陝西省咸陽市底張灣",
+            "reference_ids": [
+              "r-epitaph-duguxin-image"
+            ],
+            "qualification": "據中國國家博物館館藏著錄。"
+          }
+        ]
+      },
+      "human_reviewed": false
+    },
+    "w-epitaph-lijiancheng": {
+      "work_id": "w-epitaph-lijiancheng",
+      "title": "李建成墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 628,
+              "end_year": 628,
+              "month": 1,
+              "precision": "day",
+              "day": 13
+            },
+            "place_as_reported": "雍州長安縣之高陽原",
+            "source_expression": "貞觀二年歲次戊子正月己酉朔十三日辛酉",
+            "reference_ids": [
+              "r-epitaph-lijiancheng-image"
+            ],
+            "qualification": "據誌石原紀年換算年號年度，未換算西曆月日。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
+    },
+    "w-epitaph-changle": {
+      "work_id": "w-epitaph-changle",
+      "title": "長樂公主墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
+    },
+    "w-epitaph-duanjianbi": {
+      "work_id": "w-epitaph-duanjianbi",
+      "title": "邳國夫人段氏墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
+    },
+    "w-epitaph-wenan": {
+      "work_id": "w-epitaph-wenan",
+      "title": "文安縣主墓誌",
+      "transmission": "excavated",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
+    },
+    "w-tanghuiyao": {
+      "work_id": "w-tanghuiyao",
+      "title": "唐會要",
+      "transmission": "received",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
     }
   },
   "text_bases": {
@@ -224638,6 +224853,79 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "維基文庫固定數位見證。所據刻本及影像未核。"
+    },
+    "s-epitaph-duguxin-image": {
+      "source_id": "s-epitaph-duguxin-image",
+      "work_id": "w-epitaph-duguxin",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-duguxin-image"
+      ],
+      "note": "據已核讀的公開圖版，原石不在本庫。"
+    },
+    "s-epitaph-lijiancheng-image": {
+      "source_id": "s-epitaph-lijiancheng-image",
+      "work_id": "w-epitaph-lijiancheng",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-lijiancheng-image"
+      ],
+      "note": "據已核讀的公開圖版，原石不在本庫。"
+    },
+    "s-epitaph-changle-excerpts": {
+      "source_id": "s-epitaph-changle-excerpts",
+      "work_id": "w-epitaph-changle",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-changle-transcription"
+      ],
+      "note": "維基文庫錄文；另參史文會、馬星馳〈長樂公主墓誌考辨〉圖1；石刻破損，未以圖版全面校釋。"
+    },
+    "s-epitaph-duanjianbi-excerpts": {
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "work_id": "w-epitaph-duanjianbi",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-duanjianbi-transcription"
+      ],
+      "note": "永徽008，頁末注明據昭陵博物館藏石與《昭陵碑石》。轉錄有疑字，未核誌石。"
+    },
+    "s-epitaph-wenan-excerpts": {
+      "source_id": "s-epitaph-wenan-excerpts",
+      "work_id": "w-epitaph-wenan",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-epitaph-wenan-transcription"
+      ],
+      "note": "《聚學軒叢書》第四集所收掃描，第38–40頁；核讀傳錄本版面。"
+    },
+    "s-jiutangshu-063-xiao-marriage-ws1508179": {
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "數位來源的修訂號另存於正文 source；不能作成書或古本年代。"
+    },
+    "s-tanghuiyao-006-guanlong-ws1485233": {
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "work_id": "w-tanghuiyao",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "數位來源的修訂號另存於正文 source；不能作成書或古本年代。"
     }
   }
 }

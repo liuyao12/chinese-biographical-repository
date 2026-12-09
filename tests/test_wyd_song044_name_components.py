@@ -1,4 +1,5 @@
 """Source readings, parser output, and rejection of unsupported name changes."""
+from scripts.name_aliases import names_for_evidence
 import copy
 import json
 import unittest
@@ -23,7 +24,7 @@ class WydNameComponentTests(unittest.TestCase):
             m = next(m for m in p['mentions'] if m['id']==row['person_mention_id'])
             self.assertEqual(m['surface'],surname+ming)
         hui = self.byrole['hui']; a = hui['component_source_binding']['courtesy_anchor']
-        self.assertEqual(hui['zi'],'宣明')
+        self.assertEqual(names_for_evidence(hui)['zi'],'宣明')
         self.assertEqual(hui['quote'][a['start']:a['end']],'宣明')
         self.assertEqual(hui['quote'][a['start']-1],'字')
 
@@ -77,6 +78,6 @@ class WydNameComponentTests(unittest.TestCase):
             result=bundle(row['person_id'],root=ROOT,catalog=catalog)
             found=next(n for n in result.get('name_components',[]) if n['id']==row['id'])
             self.assertEqual((found['surname'],found['ming']),(row['surname'],row['ming']))
-            self.assertEqual(found.get('zi'),row.get('zi'))
+            self.assertEqual(names_for_evidence(found).get('zi'),names_for_evidence(row).get('zi'))
 
 if __name__=='__main__': unittest.main()

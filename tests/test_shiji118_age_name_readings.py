@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import copy,json,re,unittest
 from pathlib import Path
 from scripts.age_approximations import adjacent_age_errors
@@ -37,12 +38,12 @@ class HuainanAgeNameReadings(unittest.TestCase):
             date=age['normalized_date'];self.assertEqual((date['era'],date['era_year'],date['year']),('BCE',172,-171));self.assertEqual(date['original_quote'],self.p['text']);self.assertIn('五月丙午',date['basis']['reference_event_quote']);self.assertNotIn('month',date);self.assertNotIn('day',date)
     def test_unknown_surnames_and_both_received_name_spellings_are_retained(self):
         for pid,ming,title,alias in [('2nl_q1p_8z0','緩',None,'樓緩'),('rvm_asd_jj3','織','南海王','王織')]:
-            name=self.names[pid];self.assertIsNone(name['surname']);self.assertEqual(name['ming'],ming);self.assertEqual(name['title'],title);self.assertIn(alias,name['additional_names']);para=next(p for p in self.c['paragraphs']if p['id']==name['paragraph_id']);self.assertIn(alias,para['text']);self.assertFalse(name['human_reviewed'])
+            name=self.names[pid];self.assertIsNone(name['surname']);self.assertEqual(name['ming'],ming);self.assertEqual(name['title'],title);self.assertIn(alias,names_for_evidence(name).get('additional_names', []));para=next(p for p in self.c['paragraphs']if p['id']==name['paragraph_id']);self.assertIn(alias,para['text']);self.assertFalse(name['human_reviewed'])
             for ref in name['references']:
                 raw=re.sub(r'[\s/¶]','',re.sub(r'<pb:[^>]*>','',ref['raw_quote']));self.assertIn(ref['quote'],raw);self.assertIn(ref['source_commit'],ref['url']);self.assertFalse(ref['image_verified'])
         self.assertTrue(any('不言其姓'in x['quote']for x in self.names['2nl_q1p_8z0']['references']));self.assertTrue(any('南海王織'in x['quote']for x in self.names['rvm_asd_jj3']['references']))
     def test_meihe_is_a_whole_name_reading_not_an_invented_surname_split(self):
-        name=self.names['f6b_bwf_4dq'];validate_full_name(name);self.assertEqual(name['full_name'],'枚赫');self.assertIsNone(name['surname']);self.assertIsNone(name['ming']);self.assertIn('救赫',name['additional_names'])
+        name=self.names['f6b_bwf_4dq'];validate_full_name(name);self.assertEqual(name['full_name'],'枚赫');self.assertIsNone(name['surname']);self.assertIsNone(name['ming']);self.assertIn('救赫',names_for_evidence(name).get('additional_names', []))
         occurrences=[m for p in self.c['paragraphs']for m in p['mentions']if m.get('person_id')=='f6b_bwf_4dq'];self.assertEqual([m['surface']for m in occurrences],['救赫','救赫']);self.assertEqual([m['id'].split(':')[-1]for m in occurrences],['m027-0519','m029-0218'])
     def test_whole_name_requires_fixed_received_spelling_and_no_segmentation(self):
         base=self.names['f6b_bwf_4dq']

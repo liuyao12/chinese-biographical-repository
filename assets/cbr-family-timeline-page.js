@@ -1,0 +1,353 @@
+import {escapeHTML as h} from './core.js';
+import {applyTranslations, bindText, t, ui} from './i18n.js';
+import {loadPersonSummary} from './person-summary.js';
+import {timelineName, timelineURL, titlePeriods} from './cbr-family-timeline.js';
+import {calculateLayout} from './jiapu/layout/family-logic.js';
+import {createCbrTree} from './jiapu/layout/cbr-tree.js';
+import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
+
+const byId = id => document.getElementById(id);
+const viewport = byId('timeline-scroll');
+const details = byId('timeline-details');
+const detailHeader = byId('timeline-detail-header');
+const detailBody = byId('timeline-detail-body');
+const detailStatus = byId('timeline-detail-status');
+const detailRetry = byId('timeline-detail-retry');
+const status = byId('timeline-status');
+const workspace = byId('timeline-workspace');
+const subject = byId('timeline-subject');
+const displayUnit = () => Math.min(window.innerWidth, 390) / 750;
+const view = {showTimeline:true, showSpouses:true, showMaternal:false, timelineCycleYears:12};
+const sessions = new Map();
+const profiles = new Map();
+const iconFile = {plus:'plus', minus:'minus', leaf:'leaf', marriage:'link', marriageCollapsed:'link-filled'};
+let session, detailSelection;
+let headerMarkup = '';
+let unit = displayUnit();
+
+const px = value => value * unit + 'px';
+const profileURL = id => 'person.html#' + encodeURIComponent(id);
+const yearLabel = year => year <= 0 ? t('{year} BCE', {year:1 - year}) : String(year);
+const statusText = (text, params) => bindText(status, text, params);
+
+async function load(id) {
+  const profile = await loadPersonSummary(id);
+  profiles.set(id, profile);
+  return profile;
+}
+
+function layoutFor(db, state) {
+  return calculateLayout(db, {
+    ...view, rootId:db.activeRootId, collapsedNodes:[...state.collapsed],
+    duplicateExpandedKeys:[...state.duplicates],
+  });
+}
+
+function fits(state, db, candidate) {
+  if (session !== state) return false;
+  const {nodes} = layoutFor(db, state);
+  const bottom = viewport.clientHeight / unit - jiapuNode.topGap - jiapuNode.rulerHeight;
+  const root = nodes.find(node => node.id === db.activeRootId);
+  const relative = nodes.find(node => node.id === candidate);
+  const left = Math.max(0, (root?.x || 0) - 96);
+  const right = left + viewport.clientWidth / unit;
+  return Boolean(relative && relative.x + relative.w >= left && relative.x < right
+    && nodes.every(node => node.y + node.h <= bottom));
+}
+
+function branchAction(state, node) {
+  const source = state.db.people[node.id].cbrPersonId;
+  const closed = state.collapsed.has(node.id);
+  const pending = !closed && !node.isSpouse && state.tree.pending(source, view).length;
+  if (state.tree.loading.has(source)) return {key:'load', label:'Loading relatives…', busy:true};
+  if (pending) return {key:'load', label:'Expand relatives'};
+  if (node.iconType === 'plus') return {key:'toggle', label:'Expand relatives'};
+  if (node.iconType === 'minus') return {key:'toggle', label:'Collapse relatives'};
+  return null;
+}
+
+function labelHTML(node) {
+  const name = node.hideNameText ? '' : (node.nameText || node.rawNameText || '');
+  const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
+    h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
+    h(node.relationshipCaptionSuffix || '') + '</span>' : '';
+  return (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
+    (node.hometownPrefix ? '<span class="jiapu-hometown">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
+    '<span class="jiapu-name">' + h(name) + '</span>' +
+    (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '') +
+    (node.adoptionSuffix ? '<span class="jiapu-adoption">' + h(node.adoptionSuffix) + '</span>' : '') +
+    caption +
+    (node.addendum ? '<span class="jiapu-addendum' + (node.rawAddendum !== node.addendum ? ' muted' : '') + '">' + h(node.addendum) + '</span>' : '') +
+    (node.life ? '<span class="jiapu-life">' + h(node.life) + '</span>' : '');
+}
+
+function eventMarkHTML(mark) {
+  const style = 'left:' + px(mark.x) + ';width:' + px(mark.w) + ';top:' + px(mark.top) + ';height:' + px(mark.h) + ';';
+  if (mark.isUnderlay) return '<i class="jiapu-title-backing" style="' + style + '"></i>';
+  const caps = !mark.isRange ? '' :
+    (mark.hideLeftCap ? '' : '<i class="jiapu-title-cap start' + (mark.splitLeftCap ? ' split' : '') + '"></i>') +
+    (mark.hideRightCap ? '' : '<i class="jiapu-title-cap end' + (mark.splitRightCap ? ' split' : '') + '"></i>');
+  return '<i class="jiapu-title-band' + (!mark.isRange ? ' point' : '') + (mark.overlaysEndEdge ? ' on-end' : '') +
+    '" style="' + style + '--title-fill:' + h(mark.fillColor) + ';--title-edge:' + h(mark.edgeColor) + '">' + caps + '</i>';
+}
+
+function backgroundHTML(node, box) {
+  const fade = box.fadeFrom === null ? '' :
+    ' style="mask-image:linear-gradient(to right,#000 ' + box.fadeFrom + '%, transparent 100%)"';
+  return '<span aria-hidden="true" class="jiapu-node-background"' + fade + '>' +
+    (node.personalEventMarks || []).map(eventMarkHTML).join('') +
+    '<i class="jiapu-edge top"></i><i class="jiapu-edge bottom"></i><i class="jiapu-edge start"></i>' +
+    (box.endEdge ? '<i class="jiapu-edge end"></i>' : '') + '</span>';
+}
+
+function nodeHTML(state, node) {
+  const {cbrPersonId:source} = state.db.people[node.id];
+  const name = timelineName(profiles.get(source));
+  const action = branchAction(state, node);
+  const box = nodeBox(node, action?.key === 'load');
+  const iconSrc = iconFile[box.type];
+  const icon = action?.busy ? '<i class="jiapu-spinner"></i>' : box.dot ?
+    '<i class="jiapu-icon-dot" style="width:' + px(box.dot) + ';height:' + px(box.dot) + '"></i>' :
+    iconSrc ? '<img alt="" src="assets/jiapu/tree-icon-' + iconSrc + '.png" style="width:' + px(box.iconSize) +
+      ';height:' + px(box.iconSize) + '">' : '';
+  const iconStyle = ' style="left:' + px(box.boxLeft) + '"';
+  const control = action
+    ? '<button type="button" class="jiapu-icon" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
+      '" aria-label="' + h(t(action.label) + ' · ' + name) + '"' + iconStyle +
+      (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
+    : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
+  const label = labelHTML(node);
+  return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
+    '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
+    ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
+    ';--node-width:' + px(box.width) + ';--label-left:' + px(box.labelLeft) + ';height:' + px(node.h) + '">' +
+    '<button type="button" class="timeline-person" data-action="select" data-key="' + h(node.renderKey) +
+    '" aria-pressed="' + (node.renderKey === state.selectedKey) + '" aria-label="' + h(name) + '">' +
+    backgroundHTML(node, box) + '<span class="jiapu-label jiapu-label-halo" aria-hidden="true">' + label + '</span>' +
+    '<span class="jiapu-label">' + label + '</span></button>' + control + '</div>';
+}
+
+function edgesHTML(lines) {
+  return connectorPaint(lines, unit).map(line => {
+    const horizontal = line.type === 'branch';
+    const left = px(line.drawX + jiapuNode.leftPad);
+    const top = px(line.drawY + jiapuNode.topGap + jiapuNode.rulerHeight);
+    const paint = line.isDashed ? (horizontal ? 'horizontal-dot' : 'vertical-dot') : '';
+    return '<i class="jiapu-line ' + paint + '" style="left:' + left + ';top:' + top +
+      ';width:' + px(line.drawW) + ';height:' + px(line.drawH) + ';--line-color:' + line.lineColor + '"></i>';
+  }).join('');
+}
+
+function chartHTML(state) {
+  const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
+  const ticks = rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
+    '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
+    h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + Math.abs(tick.label) + '</span>').join('');
+  return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
+    ';--jiapu-unit:' + unit + 'px">' + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
+    '<div class="timeline-axis" style="height:' + px(jiapuNode.rulerHeight) + '">' + ticks + '</div></div>';
+}
+
+function dateRows(label, entries) {
+  if (!entries?.length) return '';
+  const labels = {preferred:'Provisional preferred date', alternative:'Source alternative date', unresolved:'Date choice unresolved'};
+  return '<dt>' + ui(label) + '</dt><dd>' + entries.map(entry =>
+    '<div>' + [entry.year_label, entry.source_date].filter(Boolean).map(h).join(' · ') +
+    (labels[entry.choice] ? ' <small>' + ui(labels[entry.choice]) + '</small>' : '') + '</div>'
+  ).join('') + '</dd>';
+}
+
+function parentRows(profile) {
+  const family = profile.family || {};
+  return [['Father',family.ancestors?.[0]], ['Birth mother',family.mother],
+    ['Adoptive father (source-attested chuji)',family.adoptive_father]]
+    .map(([label, entries]) => {
+      const links = (entries || []).filter(entry => !entry.cycle && !entry.unavailable)
+        .map(entry => '<a href="' + h(timelineURL(entry.id)) + '">' + h(entry.label) + '</a>');
+      return links.length ? '<dt>' + ui(label) + '</dt><dd>' + links.join('、') + '</dd>' : '';
+    }).join('');
+}
+
+function detailHeaderHTML(state, node, profile) {
+  const action = branchAction(state, node);
+  return '<div class="timeline-detail-header"><h2>' + h(timelineName(profile)) + '</h2></div>' +
+    '<div class="timeline-detail-actions"><a href="' + h(profileURL(profile.id)) + '">' + ui('Open full profile page →') + '</a>' +
+    (profile.id === state.id ? '' : '<a href="' + h(timelineURL(profile.id)) + '">' + ui('Center tree on this person') + '</a>') +
+    (action ? '<button type="button" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
+      '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
+}
+
+function summaryHTML(profile) {
+  const dates = dateRows('Birth', profile.life?.birth) + dateRows('Death', profile.life?.death);
+  const periods = titlePeriods(profile).map(holding => '<li><span>' +
+    h([holding.dynasty, holding.title].filter(Boolean).join(' ')) + '</span><small>' +
+    h(yearLabel(holding.start) + '–' + yearLabel(holding.end)) + '</small></li>');
+  return (profile.jiguan?.length ? '<p>' + h(profile.jiguan.join(' · ')) + '</p>' : '') +
+    (dates ? '<dl>' + dates + '</dl>' : '<p>' + ui('Dates unrecorded') + '</p>') +
+    (periods.length ? '<h3>' + ui('Dated titles') + '</h3><ul class="timeline-holdings">' + periods.join('') + '</ul>' : '') +
+    (profile.qualifications?.length ? '<p class="note">' + h(profile.qualifications.join('、')) + '</p>' : '');
+}
+
+async function loadDetails(selection) {
+  if (selection.stage === 'loading' || selection.stage === 'ready') return;
+  selection.stage = 'loading';
+  detailRetry.hidden = true;
+  detailStatus.hidden = false;
+  detailBody.setAttribute('aria-busy', 'true');
+  bindText(detailStatus, 'Loading the cited CBR profile…');
+  try {
+    const {loadPerson, loadProfileSourceRef, personCard} = await import('./cbr-person.js');
+    const [profile, sourceRef] = await Promise.all([loadPerson(selection.id), loadProfileSourceRef()]);
+    if (detailSelection !== selection) return;
+    if (profile.id !== selection.id) throw Error('CBR profile ID differs from selection');
+    detailBody.innerHTML = personCard(profile, true, sourceRef, null, null, {showHeading:false});
+    selection.stage = 'ready';
+    detailStatus.hidden = true;
+  } catch {
+    if (detailSelection !== selection) return;
+    selection.stage = 'error';
+    bindText(detailStatus, 'The cited profile could not be loaded.');
+    detailRetry.hidden = false;
+  } finally {
+    if (detailSelection === selection) detailBody.removeAttribute('aria-busy');
+  }
+}
+
+function updateDetails(state, node, openProfile = false) {
+  const id = state.db.people[node.id].cbrPersonId;
+  const profile = profiles.get(id);
+  if (openProfile) state.openProfiles.add(id);
+  if (detailSelection?.id !== id || detailSelection.state !== state) {
+    detailSelection = {id, state, stage:'summary'};
+    const parents = parentRows(profile);
+    detailSelection.parents = parents ? '<dl class="timeline-parent-links">' + parents + '</dl>' : '';
+    detailBody.innerHTML = summaryHTML(profile);
+    detailBody.removeAttribute('aria-busy');
+    detailStatus.hidden = detailRetry.hidden = true;
+    details.scrollTop = 0;
+  }
+  const html = detailHeaderHTML(state, node, profile) + detailSelection.parents;
+  if (html !== headerMarkup) {
+    detailHeader.innerHTML = html;
+    headerMarkup = html;
+  }
+  if (state.openProfiles.has(id) && (openProfile || detailSelection.stage === 'summary')) {
+    void loadDetails(detailSelection);
+  }
+}
+
+function center(state = session) {
+  const root = state?.layout?.nodes.find(node => node.id === state.db.activeRootId);
+  if (root) viewport.scrollTo({left:Math.max(0, root.x - 96) * unit, top:0});
+}
+
+function refresh(state, anchorKey = state.selectedKey, recenter = false) {
+  if (session !== state) return;
+  const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
+  const {scrollLeft, scrollTop} = viewport;
+  state.db = state.tree.project();
+  state.layout = layoutFor(state.db, state);
+  const {nodes} = state.layout;
+  if (!nodes.length) return;
+  const selected = nodes.find(node => node.renderKey === state.selectedKey) || nodes[0];
+  state.selectedKey = selected.renderKey;
+  const active = document.activeElement;
+  const activeKey = active?.dataset.key;
+  const container = details.contains(active) ? details : viewport;
+  viewport.innerHTML = chartHTML(state);
+  updateDetails(state, selected);
+  subject.textContent = timelineName(profiles.get(state.id));
+  workspace.hidden = subject.hidden = false;
+  const current = nodes.find(node => node.renderKey === anchorKey);
+  if (previous && current && !recenter) {
+    viewport.scrollLeft = scrollLeft + (current.x - previous.x) * unit;
+    viewport.scrollTop = scrollTop + (current.y - previous.y) * unit;
+  } else if (recenter || !previous) {
+    center(state);
+  }
+  if (activeKey) {
+    [...container.querySelectorAll('button[data-key]')].find(button =>
+      button.dataset.key === activeKey && button.dataset.action === active.dataset.action)?.focus({preventScroll:true});
+  }
+  if (state.tree.failed.size) statusText('Some relatives could not be loaded. Try expanding again.');
+  else statusText('{count} people shown', {count:new Set(nodes.map(node => node.id)).size});
+  document.title = subject.textContent + ' · ' + t('Family timeline');
+}
+
+async function navigate() {
+  detailSelection = undefined;
+  let id = '';
+  try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
+  if (!id) {
+    session = undefined;
+    workspace.hidden = subject.hidden = true;
+    statusText('This CBR profile could not be loaded.');
+    return;
+  }
+  if (sessions.has(id)) {
+    session = sessions.get(id);
+    refresh(session, undefined, true);
+    return;
+  }
+  const state = {id, tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), openProfiles:new Set(), opening:true};
+  session = state;
+  sessions.set(id, state);
+  statusText('Loading the family timeline…');
+  try {
+    await state.tree.open(id, {view, fits:(db, candidate) => fits(state, db, candidate), update:() => refresh(state)});
+    refresh(state);
+  } catch {
+    sessions.delete(id);
+    if (session === state) {
+      workspace.hidden = subject.hidden = true;
+      statusText('This CBR profile could not be loaded.');
+    }
+  } finally {
+    state.opening = false;
+  }
+}
+
+workspace.addEventListener('click', async event => {
+  const button = event.target.closest('button[data-action]');
+  const state = session;
+  if (!button || !state?.layout || button.getAttribute('aria-disabled') === 'true') return;
+  const node = state.layout.nodes.find(candidate => candidate.renderKey === button.dataset.key);
+  if (!node) return;
+  const action = button.dataset.action;
+  if (action === 'select') {
+    state.selectedKey = node.renderKey;
+    for (const control of viewport.querySelectorAll('.timeline-person')) {
+      control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
+    }
+    updateDetails(state, node, true);
+    if (window.matchMedia('(max-width: 780px)').matches) {
+      details.scrollIntoView({block:'start'});
+      details.focus({preventScroll:true});
+    }
+  } else if (action === 'toggle') {
+    const keys = node.usesInstanceCollapse ? state.duplicates : state.collapsed;
+    const key = node.usesInstanceCollapse ? (node.duplicateInstanceKey || node.renderKey) : node.id;
+    if (keys.has(key)) keys.delete(key); else keys.add(key);
+    refresh(state, node.renderKey);
+  } else if (action === 'load' && !state.opening) {
+    const source = state.db.people[node.id].cbrPersonId;
+    const limit = Math.max(1, Math.floor(viewport.clientHeight / (unit * jiapuNode.rowStep)) - 1);
+    const expansion = state.tree.expand(source, view, limit);
+    refresh(state, node.renderKey);
+    await expansion;
+    refresh(state, node.renderKey);
+  }
+});
+detailRetry.addEventListener('click', () => { if (detailSelection) void loadDetails(detailSelection); });
+byId('timeline-center').addEventListener('click', () => center());
+window.addEventListener('hashchange', navigate);
+window.addEventListener('resize', () => {
+  const next = displayUnit();
+  if (unit === next) return;
+  unit = next;
+  if (session) refresh(session, undefined, true);
+});
+window.addEventListener('renwen:languagechange', () => { if (session) refresh(session); });
+document.body.classList.toggle('jiapu-android', /Android/i.test(navigator.userAgent));
+applyTranslations();
+void navigate();

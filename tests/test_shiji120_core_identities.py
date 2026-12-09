@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy,json,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -57,11 +58,11 @@ class JiZhengCoreIdentitiesTests(unittest.TestCase):
  def test_queen_profile_uses_attested_title_house_and_zi_without_a_given_name(self):
   names=read('data/corpus/profile-names.json')['records']
   n=next(n for n in names if n['person_id']=='l5c_h8i_d5q')
-  self.assertEqual((n['title'],n['surname'],n['ming'],n['zi']),('皇后','衛',None,'子夫'))
+  self.assertEqual((n['title'],n['surname'],n['ming'],names_for_evidence(n)['zi']),('皇后','衛',None,'子夫'))
   self.assertIn('字子夫',n['quote']);self.assertIn('家號曰衛氏',n['quote'])
   from scripts.person_bundle import validate_courtesy_name
   validate_courtesy_name(n)
-  bad=copy.deepcopy(n);bad['ming']=bad['zi']
+  bad=copy.deepcopy(n);bad['ming']=names_for_evidence(bad)['zi']
   with self.assertRaises(ValueError):validate_courtesy_name(bad)
  def test_empress_spouse_claim_does_not_turn_installation_year_into_marriage_date(self):
   aid='a-shiji111-wei-empress-spouse'

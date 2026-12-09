@@ -1,4 +1,4 @@
-import {summarizeNameComponents} from './name-components.js';
+import {summarizeNameComponents,displayPersonalName} from './name-components.js';
 /** Discovery uses published indexes only; aliases never become extra people. */
 export const WORK_GROUPS = [
   {key:'early',title:'Early histories and chronological works',ids:['w-shiji','w-hanshu','w-houhanshu','w-zizhitongjian','w-zuozhuan-zhushu']},
@@ -44,8 +44,8 @@ const facetValues = values => {const found=unique(values);return found.length?fo
 export function directoryDisplay(metadata, label='') {
   const summary=summarizeNameComponents(metadata?.name_components,metadata?.preferred_name_component_readings);
   const n=summary.names;
-  const partial=Boolean(n&&!n.clan_style?.value&&!n.full_name&&n.ming&&!n.surname&&label?.endsWith(n.ming)&&label.length>n.ming.length);
-  const personal=n?.clan_style?.value||n?.full_name||(n?`${n.surname||''}${n.ming||''}`:'');
+  const partial=Boolean(n&&!n.clan_style?.value&&!n.full_name&&!n.hala&&n.ming&&!n.surname&&label?.endsWith(n.ming)&&label.length>n.ming.length);
+  const personal=displayPersonalName(n);
   const name=!partial&&summary.canHead&&personal?personal:label;
   let title=summary.canHead?present(n?.title):'';
   const usingFallback=partial||!summary.canHead||!personal;

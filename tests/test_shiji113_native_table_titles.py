@@ -1,4 +1,5 @@
 # coding: utf-8
+from scripts.name_aliases import names_for_evidence
 import copy,json,unittest
 from pathlib import Path
 from scripts.table_title_holdings import table_title_errors
@@ -52,7 +53,7 @@ class NativeTableTitles(unittest.TestCase):
   for hid in ['th-shiji113-026','th-shiji113-027']:
    h=next(h for h in hs if h['id']==hid);b=h['effective_period']['start'];self.assertIsNone(b['date_expression']);self.assertNotIn('normalized_date',b);self.assertIn('元鼎六年冬',h['evidence'][0]['quote'])
  def test_name_zi_alternative_keeps_both_sources_parseable(self):
-  n=next(n for n in load('data/corpus/profile-names.json')['records']if n['person_id']=='u20_r6q_88g');validate_name_component_alternatives(n);self.assertEqual((n['surname'],n['ming'],n['zi']),('安國',None,'少季'));a=n['component_alternatives'][0];self.assertEqual(a['components'],dict(surname='安國',ming='少季',zi=None));self.assertIn('少季名也',a['reference']['quote']);self.assertIn('字少季',n['references'][0]['quote'])
+  n=next(n for n in load('data/corpus/profile-names.json')['records']if n['person_id']=='u20_r6q_88g');validate_name_component_alternatives(n);self.assertEqual((n['surname'],n['ming'],names_for_evidence(n)['zi']),('安國',None,'少季'));a=n['component_alternatives'][0];self.assertEqual(a['components'],dict(surname='安國',ming='少季',zi=None));self.assertIn('少季名也',a['reference']['quote']);self.assertIn('字少季',n['references'][0]['quote'])
  def test_name_alternative_rejects_unbound_components_and_forged_source(self):
   n=next(n for n in load('data/corpus/profile-names.json')['records']if n['person_id']=='u20_r6q_88g')
   for kind in ['component','url','raw','image']:

@@ -6,11 +6,90 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "蕭銳"
+    "蕭銳",
+    "銳"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "《唐會要》卷六〈公主〉排行選段",
+      "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      ],
+      "mention_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017": "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      },
+      "mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017",
+          "mention_ids": [
+            "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "work_title": "唐會要",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    },
+    {
+      "number": 63,
+      "category": "",
+      "title": "《舊唐書》蕭瑀、蕭銳傳選段",
+      "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-063-xiao-marriage:son"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-063-xiao-marriage:son:m0140"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-063-xiao-marriage:son:m0140": "c-jiutangshu-063-xiao-marriage:son"
+      },
+      "mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "mention_ids": [
+            "c-jiutangshu-063-xiao-marriage:son:m0140"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json",
+      "quote_span": [
+        105,
+        162
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -54,6 +133,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+    },
+    {
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +155,104 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-xiaorui-yufather",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "0va_s3x_wb4_BAZ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子銳嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 139,
+            "end": 142,
+            "surface": "子銳嗣"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "蕭瑀傳末承其諸子斂葬，繼記子銳嗣。承爵不自動等於長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiaorui-xiangcheng",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "6qq_rkp_x1d_N",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太宗女襄城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 143,
+            "end": 151,
+            "surface": "尚太宗女襄城公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》女傳互證。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiaorui-yu-huiyao",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "0va_s3x_wb4_BAZ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "蕭瑀子銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 14,
+            "end": 18,
+            "surface": "蕭瑀子銳"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "同句明記蕭瑀子銳，與《舊唐書》傳末承嗣者合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-spouse-m0016",
       "subject_person_id": "6qq_rkp_x1d_N",
@@ -96,6 +287,7 @@
     }
   ],
   "related_people": {
+    "0va_s3x_wb4_BAZ": "蕭瑀〔宋國公〕",
     "4rb_rq0_ufv": "蕭銳",
     "6qq_rkp_x1d_N": "李氏〔襄城公主，太宗女〕"
   },
@@ -125,6 +317,104 @@
     "4rb_rq0_ufv"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-xiaorui-yufather",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "0va_s3x_wb4_BAZ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子銳嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 139,
+            "end": 142,
+            "surface": "子銳嗣"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "蕭瑀傳末承其諸子斂葬，繼記子銳嗣。承爵不自動等於長子。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiaorui-xiangcheng",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "6qq_rkp_x1d_N",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太宗女襄城公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0140",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:son:m0147",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:son",
+            "start": 143,
+            "end": 151,
+            "surface": "尚太宗女襄城公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》女傳互證。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiaorui-yu-huiyao",
+      "subject_person_id": "4rb_rq0_ufv",
+      "object_person_id": "0va_s3x_wb4_BAZ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "蕭瑀子銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0017",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 14,
+            "end": 18,
+            "surface": "蕭瑀子銳"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "同句明記蕭瑀子銳，與《舊唐書》傳末承嗣者合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-spouse-m0016",
       "subject_person_id": "6qq_rkp_x1d_N",

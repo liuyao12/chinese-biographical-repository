@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy,json,unittest
 from pathlib import Path
 from scripts.source_excerpts import excerpt_errors
@@ -40,7 +41,7 @@ class ZichanPreferredParentTests(unittest.TestCase):
   preferred=read('corpus/zuozhuan-zhushu/030-xiang008-assertions.json')['assertions'][0];self.assertEqual(preferred['id'],d['preferred_assertion_id']);self.assertEqual((preferred['subject_person_id'],preferred['object_person_id']),(self.child,self.father));self.assertEqual(preferred['evidence'][0]['quote'],'子産子國子');self.assertEqual(self.people[self.child]['family_path']['parent_person_id'],self.father)
  def test_new_family_id_and_source_names_do_not_invent_earlier_ancestry_or_surname(self):
   self.assertEqual(self.child,self.father+'_A');self.assertNotIn('family_path',self.people[self.father]);self.assertEqual({a['surface']for a in self.people[self.father]['aliases']},{'公子發','發','子國'})
-  names=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']==self.father);self.assertIsNone(names['surname']);self.assertEqual(names['ming'],'發');self.assertEqual(names['additional_names'],['子國'])
+  names=next(n for n in read('data/corpus/profile-names.json')['records']if n['person_id']==self.father);self.assertIsNone(names['surname']);self.assertEqual(names['ming'],'發');self.assertEqual(names_for_evidence(names).get('additional_names', []),['子國'])
  def test_retired_child_id_has_no_registry_export_or_profile(self):
   old='gts_42q_flu_B';self.assertNotIn(old,self.people)
   for folder in ['exports/persons','data/corpus/profiles']:self.assertFalse((ROOT/folder/(old+'.json')).exists())

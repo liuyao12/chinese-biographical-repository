@@ -1,0 +1,37 @@
+import {mkdir, readFile, writeFile} from 'node:fs/promises';
+import path from 'node:path';
+
+const source = process.argv[2];
+if (!source) throw Error('Usage: node scripts/sync_jiapu_layout.mjs <Jiāpu source directory>');
+const output = new URL('../assets/jiapu/layout/', import.meta.url);
+const files = [
+  'family-logic', 'cbr-tree', 'cbr-client', 'sibling-order', 'hometown',
+  'cbdb-geography', 'cbdb-geography-levels', 'life-format', 'event-colors',
+  'id-suffix', 'layout-compaction', 'year-cycle-bands', 'contextual-dynasty-title',
+  'timeline-birth-bounds', 'cbdb-relationships', 'connector-geometry',
+  'viewport-index', 'chinese-rank',
+];
+const vendor = [];
+for (const name of files) {
+  const file = name + '.js';
+  let text = await readFile(path.join(source, 'utils', file), 'utf8');
+  // Preserve Jiāpu's implementation. Translate only the module boundary for Pages.
+  text = text.replace(/^const (\{[^\n]+\}|\w+) = require\('\.\/([\w-]+)'\);$/gm,
+    (_, binding, dependency) => {
+      if (!files.includes(dependency)) throw Error(file + ' imports a missing module ' + dependency);
+      const clause = binding.startsWith('{') || dependency === 'cbdb-geography-levels'
+        ? binding : '* as ' + binding;
+      return 'import ' + clause + " from './" + dependency + ".js';";
+    });
+  if (name === 'family-logic') {
+    text = text.replace(/import \{ normalizeDynastyTitle \}/, 'import { normalizeDynastyTitle, createDynastyTitleResolver }')
+      .replace("require('./contextual-dynasty-title').createDynastyTitleResolver", 'createDynastyTitleResolver');
+  }
+  text = text.replace(/^module\.exports = /m, name === 'cbdb-geography-levels' ? 'export default ' : 'export ');
+  if (/\brequire\s*\(|\bmodule\.exports\b/.test(text) || !/^export /m.test(text)) {
+    throw Error('Unexpected module syntax in ' + file);
+  }
+  vendor.push([file, '// Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.\n' + text]);
+}
+await mkdir(output, {recursive:true});
+await Promise.all(vendor.map(([file, text]) => writeFile(new URL(file, output), text)));

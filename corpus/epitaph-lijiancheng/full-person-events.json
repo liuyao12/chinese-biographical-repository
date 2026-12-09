@@ -1,0 +1,85 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_event_assertion_set",
+  "chapter_id": "c-epitaph-lijiancheng-full",
+  "events": [
+    {
+      "id": "ev-early-tang-lijiancheng-burial",
+      "person_id": "2b3_f0j_0m0_A",
+      "event_type": "burial",
+      "source_term": "葬於雍州長安縣之高陽原",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+        "start": 48,
+        "end": 59,
+        "surface": "葬於雍州長安縣之高陽原"
+      },
+      "date_expression": "貞觀二年歲次戊子正月己酉朔十三日辛酉",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-lijiancheng",
+          "book_id": "b-epitaph-lijiancheng-full",
+          "source_id": "s-epitaph-lijiancheng-image",
+          "chapter_id": "c-epitaph-lijiancheng-full",
+          "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+          "quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+          "person_mention_id": "c-epitaph-lijiancheng-full:p001:m0011"
+        }
+      ],
+      "interpretation_note": "墓誌明載貞觀二年正月十三日與高陽原，與武德九年死亡分立。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 628,
+        "year": 628,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "貞觀二年",
+        "status": "editorial_provisional",
+        "original_quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-lijiancheng",
+            "book_id": "b-epitaph-lijiancheng-full",
+            "source_id": "s-epitaph-lijiancheng-image",
+            "chapter_id": "c-epitaph-lijiancheng-full",
+            "paragraph_id": "c-epitaph-lijiancheng-full:p001",
+            "quote": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+            "person_mention_id": "c-epitaph-lijiancheng-full:p001:m0011"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "貞觀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞觀",
+              "first_year": "627",
+              "last_year": "649"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 627,
+          "end_ce_year": 649,
+          "regnal_year": 2,
+          "source_number": "二",
+          "era_name": "貞觀"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

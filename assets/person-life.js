@@ -16,7 +16,10 @@ export function ageLabel(age) {
   if (age.approximation?.kind === 'adjacent_age_numbers' && typeof age.source_number === 'string') return `${age.source_number}歲`;
   if (!Number.isInteger(age.value) || age.reporting_status === 'qualified_report') return age.qualified_source_term || age.source_term || '來源報齡未定';
   if (age.age_context?.kind === 'during_life') return t('{age} years old (reported during life)', {age:age.value});
-  return `${age.value} 歲（來源報齡）`;
+  const birth = age.birth_year_derivation;
+  const derivedBirth = birth?.status === 'editorial_derivation' && Number.isInteger(birth.year)
+    ? `，按虛歲推算生於 ${birth.year < 1 ? '前 ' + (1 - birth.year) : birth.year} 年〔中國曆年〕` : '';
+  return `${age.value} 歲（來源報齡${derivedBirth}）`;
 }
 export function summarizeLife(p) {
   const own = new Set(p.person_ids || [p.id]);

@@ -6,11 +6,51 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "平陽昭公主"
+    "平陽昭公主",
+    "平陽公主"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 6,
+      "category": "",
+      "title": "《唐會要》卷六〈公主〉排行選段",
+      "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:pingyang"
+      ],
+      "mention_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005": "c-tanghuiyao-006-guanlong-ranks:pingyang"
+      },
+      "mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+          "mention_ids": [
+            "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "work_title": "唐會要",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json",
+      "quote_span": [
+        0,
+        58
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +109,46 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-pingyang-third",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖第三女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "2b3_f0j_0m0",
+          "scope": "daughters_of_parent",
+          "ordinal": 3,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
+            "start": 0,
+            "end": 5,
+            "surface": "高祖第三女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱高祖第三女，非按公主名單位置推定。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-father-m0000",
       "subject_person_id": "2b3_f0j_0m0_X",
@@ -166,7 +253,61 @@
     "ei2_ock_rn4": "柴紹",
     "lxs_fvn_fnb": "竇氏（唐太穆皇后）"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 623,
+      "year": 623,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "武德六年",
+      "status": "editorial_provisional",
+      "original_quote": "高祖十九女。\n\n長沙公主，下嫁馮少師。\n\n襄陽公主，下嫁竇誕。\n\n平陽昭公主，太穆皇后所生，下嫁柴紹。初，高祖兵興，主居長安，紹曰：『尊公將以兵清京師，我欲往，恐不能偕，奈何？』主曰：『公行矣，我自為計。』紹詭道走并州，主奔鄠，發家貲招南山亡命，得數百人以應帝。於是，名賊何潘仁壁司竹園，殺行人，稱總管，主遣家奴馬三寶喻降之，共攻鄠阝。別部賊李仲文、向善誌、丘師利等各持所領會戲下，因略地盩厔、武功、始平，下之。乃申法誓眾，禁剽奪，遠近咸附，勒兵七萬，威振關中。帝度河，紹以數百騎並南山來迎，主引精兵萬人與秦王會渭北。紹及主對置幕府，分定京師，號『娘子軍』。帝即位，以功給賚不涯。武德六年薨，葬加前後部羽葆、鼓吹、大路、麾幢、虎賁、甲卒、班劍。太常議：『婦人葬，古無鼓吹。』帝不從，曰：『鼓吹，軍樂也。往者主身執金鼓，參佐命，於古有邪？宜用之。』\n\n高密公主，下嫁長孫孝政，又嫁段綸。綸，隋兵部尚書文振子，為工部尚書、杞國公。永徽六年主薨，遺命：『吾葬必令墓東向，以望獻陵，冀不忘孝也。』\n\n長廣公主，始封桂陽。下嫁趙慈景。慈景，隴西人，帝美其姿制，故妻之。帝起兵，或勸亡去，對曰：『母以我為命，且安往？』吏捕系於獄。帝平京師，引拜開化郡公，為相國府文學。進兵部侍郎。為華州刺史。討堯君素戰死、贈秦州刺史，謚曰忠。公主更嫁楊師道。聰悟有思，工為詩，豪侈自肆，晚稍折節，以壽薨。\n\n長沙公主，始封萬春。下嫁豆盧寬子懷讓。\n\n房陵公主，始封永嘉。下嫁竇奉節，又嫁賀蘭僧伽。\n\n九江公主，下嫁執失思力。\n\n廬陵公主，下嫁喬師望，為同州刺史。\n\n南昌公主，下嫁蘇勖。\n\n安平公主，下嫁楊思敬。\n\n淮南公主，下嫁封道言。\n\n真定公主，下嫁崔恭禮。\n\n衡陽公主，下嫁阿史那社爾。\n\n丹陽公主，下嫁薛萬徹。萬徹蠢甚，公主羞，不與同席者數月。太宗聞，笑焉，為置酒，悉召它婿與萬徹從容語，握槊賭所佩刀，陽不勝，遂解賜之。主喜，命同載以歸。\n\n臨海公主，下嫁裴律師。\n\n館陶公主，下嫁崔宣慶。\n\n安定公主，始封千金。下嫁溫挺。挺死，又嫁鄭敬玄。\n\n常樂公主，下嫁趙瑰。生女，為周王妃，武后殺之。逐瑰括州刺史，徙壽州。越王貞將舉兵，遺瑰書假道，瑰將應之。主進使者曰：『為我謝王，與其進，不與其退，。若諸王皆丈夫，不應掩久至是。我聞楊氏篡周，尉遲迥乃周出，猶能連突厥，使天下響震，況諸王國懿親，宗社所托，不舍生取義，尚何須邪？人臣同國患為忠，不同為逆，王等勉之。』王敗，周興劾瑰與主連謀，皆被殺。",
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "武德",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "武德",
+            "first_year": "618",
+            "last_year": "626"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 618,
+        "end_ce_year": 626,
+        "regnal_year": 6,
+        "source_number": "六",
+        "era_name": "武德"
+      },
+      "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-pingyang-xintangshu-death",
+      "person_id": "2b3_f0j_0m0_X",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
   "name_components": [
     {
       "id": "nc-xintangshu-083-guanlong-tan_imp_001--m0033",
@@ -192,6 +333,46 @@
     "2b3_f0j_0m0_X"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-pingyang-third",
+      "subject_person_id": "2b3_f0j_0m0_X",
+      "object_person_id": "2b3_f0j_0m0",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "高祖第三女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "2b3_f0j_0m0",
+          "scope": "daughters_of_parent",
+          "ordinal": 3,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
+            "start": 0,
+            "end": 5,
+            "surface": "高祖第三女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱高祖第三女，非按公主名單位置推定。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0033-father-m0000",
       "subject_person_id": "2b3_f0j_0m0_X",
@@ -291,7 +472,86 @@
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-pingyang-xintangshu-death",
+      "person_id": "2b3_f0j_0m0_X",
+      "event_type": "death",
+      "source_term": "武德六年薨",
+      "source_anchor": {
+        "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+        "start": 290,
+        "end": 295,
+        "surface": "武德六年薨"
+      },
+      "date_expression": "武德六年",
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+          "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "公主本條明記卒年，未由卒年補出生紀年。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 623,
+        "year": 623,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "武德六年",
+        "status": "editorial_provisional",
+        "original_quote": "高祖十九女。\n\n長沙公主，下嫁馮少師。\n\n襄陽公主，下嫁竇誕。\n\n平陽昭公主，太穆皇后所生，下嫁柴紹。初，高祖兵興，主居長安，紹曰：『尊公將以兵清京師，我欲往，恐不能偕，奈何？』主曰：『公行矣，我自為計。』紹詭道走并州，主奔鄠，發家貲招南山亡命，得數百人以應帝。於是，名賊何潘仁壁司竹園，殺行人，稱總管，主遣家奴馬三寶喻降之，共攻鄠阝。別部賊李仲文、向善誌、丘師利等各持所領會戲下，因略地盩厔、武功、始平，下之。乃申法誓眾，禁剽奪，遠近咸附，勒兵七萬，威振關中。帝度河，紹以數百騎並南山來迎，主引精兵萬人與秦王會渭北。紹及主對置幕府，分定京師，號『娘子軍』。帝即位，以功給賚不涯。武德六年薨，葬加前後部羽葆、鼓吹、大路、麾幢、虎賁、甲卒、班劍。太常議：『婦人葬，古無鼓吹。』帝不從，曰：『鼓吹，軍樂也。往者主身執金鼓，參佐命，於古有邪？宜用之。』\n\n高密公主，下嫁長孫孝政，又嫁段綸。綸，隋兵部尚書文振子，為工部尚書、杞國公。永徽六年主薨，遺命：『吾葬必令墓東向，以望獻陵，冀不忘孝也。』\n\n長廣公主，始封桂陽。下嫁趙慈景。慈景，隴西人，帝美其姿制，故妻之。帝起兵，或勸亡去，對曰：『母以我為命，且安往？』吏捕系於獄。帝平京師，引拜開化郡公，為相國府文學。進兵部侍郎。為華州刺史。討堯君素戰死、贈秦州刺史，謚曰忠。公主更嫁楊師道。聰悟有思，工為詩，豪侈自肆，晚稍折節，以壽薨。\n\n長沙公主，始封萬春。下嫁豆盧寬子懷讓。\n\n房陵公主，始封永嘉。下嫁竇奉節，又嫁賀蘭僧伽。\n\n九江公主，下嫁執失思力。\n\n廬陵公主，下嫁喬師望，為同州刺史。\n\n南昌公主，下嫁蘇勖。\n\n安平公主，下嫁楊思敬。\n\n淮南公主，下嫁封道言。\n\n真定公主，下嫁崔恭禮。\n\n衡陽公主，下嫁阿史那社爾。\n\n丹陽公主，下嫁薛萬徹。萬徹蠢甚，公主羞，不與同席者數月。太宗聞，笑焉，為置酒，悉召它婿與萬徹從容語，握槊賭所佩刀，陽不勝，遂解賜之。主喜，命同載以歸。\n\n臨海公主，下嫁裴律師。\n\n館陶公主，下嫁崔宣慶。\n\n安定公主，始封千金。下嫁溫挺。挺死，又嫁鄭敬玄。\n\n常樂公主，下嫁趙瑰。生女，為周王妃，武后殺之。逐瑰括州刺史，徙壽州。越王貞將舉兵，遺瑰書假道，瑰將應之。主進使者曰：『為我謝王，與其進，不與其退，。若諸王皆丈夫，不應掩久至是。我聞楊氏篡周，尉遲迥乃周出，猶能連突厥，使天下響震，況諸王國懿親，宗社所托，不舍生取義，尚何須邪？人臣同國患為忠，不同為逆，王等勉之。』王敗，周興劾瑰與主連謀，皆被殺。",
+        "evidence": [
+          {
+            "work_id": "w-xintangshu",
+            "book_id": "b-xintangshu-083",
+            "source_id": "s-xintangshu-083-guanlong-ws2432856",
+            "chapter_id": "c-xintangshu-083-guanlong",
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
+            "person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0033",
+            "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "武德",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "武德",
+              "first_year": "618",
+              "last_year": "626"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 618,
+          "end_ce_year": 626,
+          "regnal_year": 6,
+          "source_number": "六",
+          "era_name": "武德"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

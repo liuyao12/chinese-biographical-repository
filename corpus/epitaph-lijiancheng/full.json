@@ -1,0 +1,93 @@
+{
+  "format_version": "0.2",
+  "record_type": "marked_chapter",
+  "id": "c-epitaph-lijiancheng-full",
+  "work_id": "w-epitaph-lijiancheng",
+  "book_id": "b-epitaph-lijiancheng-full",
+  "source_id": "s-epitaph-lijiancheng-image",
+  "title": "李建成墓誌",
+  "source": {
+    "title": "大唐故息隱王墓誌",
+    "provider": "王連龍〈跋唐隱太子李建成及妃鄭觀音墓誌〉圖版二",
+    "url": "https://www.fx361.com/page/2014/0424/21656974.shtml",
+    "permalink": "https://cimg.fx361.com/images/2023/0417/f820727f7a08f3d061509dbf315bd08daac6fbed.webp",
+    "accessed_on": "2026-12-08",
+    "revision_id": null,
+    "edition": "西安博物院藏誌石，據王連龍《吉林師範大學學報（人文社會科學版）》2014年第3期圖版二。",
+    "extent": "誌石原文全幅，未另錄誌蓋。",
+    "text_scope": "full_chapter",
+    "review_status": "text_checked",
+    "image_verified": true,
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "license_scope": "classical_inscription_text_only",
+    "rights": "只錄公版古代誌文。現代圖版僅提供連結。",
+    "normalization": {
+      "character_conversion": "保留可辨原字，分句與標點為編者所加。",
+      "extraction_note": "據連結圖版逐欄核讀，保留原句並記異讀。"
+    },
+    "image_witnesses": [
+      {
+        "part": 1,
+        "catalogue_image_id": "f820727f7a08f3d061509dbf315bd08daac6fbed.webp",
+        "url": "https://cimg.fx361.com/images/2023/0417/f820727f7a08f3d061509dbf315bd08daac6fbed.webp",
+        "sha256": "e40efe0ba5990590ce0889b717bbd91c6d32429bd02be8e04d186c4f6ba13648",
+        "scope": "誌石正文全幅"
+      }
+    ],
+    "transcription_witness": {
+      "kind": "inscription_image_full_text",
+      "scope": "complete_inscribed_face",
+      "image_kind": "published_rubbing",
+      "original_object_accessed": false,
+      "holding_institution": "西安博物院"
+    }
+  },
+  "annotation": {
+    "status": "in_progress",
+    "reviewer": "Codex（AI代理）",
+    "human_reviewed": false,
+    "model": null,
+    "completion_note": "據 圖版二核對「戊子」及「己酉」；誌首「隱」有改刻，未判定原刻字。",
+    "epitaph_fact_binding": {
+      "kind": "guanlong_photo_life_and_family",
+      "head_mention_id": "c-epitaph-lijiancheng-full:p001:m0011",
+      "paragraph_sha256": "5ee5dfcb5b1c62fa61f82ffbfb42331375387b12aa7ab6e413ca4ad762aabd60",
+      "image_sha256": "e40efe0ba5990590ce0889b717bbd91c6d32429bd02be8e04d186c4f6ba13648"
+    }
+  },
+  "paragraphs": [
+    {
+      "id": "c-epitaph-lijiancheng-full:p001",
+      "text": "大唐故息隱王墓誌。王諱建成，武德九年六月四日薨於京師。粵以貞觀二年歲次戊子正月己酉朔十三日辛酉，葬於雍州長安縣之高陽原。",
+      "text_layer": "epitaph_as_modernly_transcribed",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-epitaph-lijiancheng-full:p001:m0003",
+          "start": 3,
+          "end": 6,
+          "surface": "息隱王",
+          "kind": "person",
+          "person_id": "2b3_f0j_0m0_A",
+          "status": "contextual_provisional"
+        },
+        {
+          "id": "c-epitaph-lijiancheng-full:p001:m0011",
+          "start": 11,
+          "end": 13,
+          "surface": "建成",
+          "kind": "person",
+          "person_id": "2b3_f0j_0m0_A",
+          "status": "contextual_provisional"
+        }
+      ],
+      "witness_locator": {
+        "image_parts": [
+          1
+        ],
+        "locus": "圖版二右起第1至第7欄。"
+      }
+    }
+  ],
+  "text_sha256": "5ee5dfcb5b1c62fa61f82ffbfb42331375387b12aa7ab6e413ca4ad762aabd60"
+}

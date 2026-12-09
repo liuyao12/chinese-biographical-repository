@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 from pathlib import Path
 import unittest,json,re,hashlib,copy
 from scripts.houhan_text_layers import layer_errors
@@ -37,7 +38,7 @@ class LuzhiCompleteSource(unittest.TestCase):
  def test_names_when_adopted(self):
   path=R/'corpus/houhanshu/064-luzhi-name-components.json'
   if not path.exists():self.skipTest('separate optional name plan not adopted')
-  ns=json.loads(path.read_text())['records'];self.assertEqual([(n['surname'],n['ming'],n['zi'])for n in ns],[('盧','植','子幹'),(None,'毓','子家')]);self.assertTrue(all(n['human_reviewed']is False for n in ns))
+  ns=json.loads(path.read_text())['records'];self.assertEqual([(n['surname'],n['ming'],names_for_evidence(n)['zi'])for n in ns],[('盧','植','子幹'),(None,'毓','子家')]);self.assertTrue(all(n['human_reviewed']is False for n in ns))
  def author_case(self):
   ws={w['id']:w for w in json.loads((R/'registry/works.json').read_text())['works']};w=ws['w-wuxingzhuan-hhs064-luzhi-reference'];e=copy.deepcopy(w['source_author_attributions'][0]);return e
  def author_errors(self,e,c=None):

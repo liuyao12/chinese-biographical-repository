@@ -1,3 +1,4 @@
+from scripts.name_aliases import names_for_evidence
 import copy
 import hashlib
 import json
@@ -106,7 +107,7 @@ class WangYiJinghongBridges(unittest.TestCase):
 
     def test_given_name_yuzhi_and_courtesy_jinghong_have_separate_primary_evidence(self):
         n=next(n for n in read('data/corpus/profile-names.json')['records'] if n['person_id']==self.people['王敬弘'])
-        self.assertEqual((n['surname'],n['ming'],n['zi']),('王','裕之','敬弘'))
+        self.assertEqual((n['surname'],n['ming'],names_for_evidence(n)['zi']),('王','裕之','敬弘'))
         validate_courtesy_name(n);validate_parallel_given_name(n)
         for ming in ['裕','敬弘']:
             bad=copy.deepcopy(n);bad['ming']=ming
@@ -114,9 +115,9 @@ class WangYiJinghongBridges(unittest.TestCase):
         bad=copy.deepcopy(n);bad['references'][0]['raw_context_quote']='=王裕之='
         bad['references'][0]['raw_context_quote_sha256']=hashlib.sha256('=王裕之='.encode()).hexdigest()
         with self.assertRaises(ValueError):validate_parallel_given_name(bad)
-        bad=copy.deepcopy(n);bad['zi_basis']['marker_anchor']['start']+=1
+        bad=copy.deepcopy(n);names_for_evidence(bad)['zi_basis']['marker_anchor']['start']+=1
         with self.assertRaises(ValueError):validate_courtesy_name(bad)
-        bad=copy.deepcopy(n);bad['zi_basis']['human_reviewed']=True
+        bad=copy.deepcopy(n);names_for_evidence(bad)['zi_basis']['human_reviewed']=True
         with self.assertRaises(ValueError):validate_courtesy_name(bad)
 
     def test_digital_apparatus_is_not_received_text_or_an_image_collation(self):

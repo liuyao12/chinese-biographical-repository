@@ -6944,7 +6944,6 @@
       "title": "文貞公",
       "surname": "王",
       "ming": "裕之",
-      "additional_names": [],
       "work_id": "w-songshu",
       "book_id": "b-songshu-066",
       "chapter_id": "c-songshu-066-wangjinghong",
@@ -6954,25 +6953,6 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "zi": "敬弘",
-      "zi_basis": {
-        "kind": "biographical_subject_called_by_courtesy_name",
-        "status": "source_attested",
-        "human_reviewed": false,
-        "rationale": "宋書傳首故稱字明示敬弘為字；本名裕之另據南史四庫數位正文及一致父祖核定，不從同諱反推單字裕。",
-        "subject_anchor": {
-          "paragraph_id": "c-songshu-066-wangjinghong:p001",
-          "start": 0,
-          "end": 3,
-          "surface": "王敬弘"
-        },
-        "marker_anchor": {
-          "paragraph_id": "c-songshu-066-wangjinghong:p001",
-          "start": 17,
-          "end": 20,
-          "surface": "故稱字"
-        }
-      },
       "references": [
         {
           "title": "《南史》四庫全書本卷24正文",
@@ -7007,7 +6987,31 @@
           "quote_passage_ref": "data/corpus/songshu/066.json"
         }
       ],
-      "quote_passage_ref": "data/corpus/songshu/066.json"
+      "quote_passage_ref": "data/corpus/songshu/066.json",
+      "aliases": [
+        {
+          "value": "敬弘",
+          "type": "zi",
+          "basis": {
+            "kind": "biographical_subject_called_by_courtesy_name",
+            "status": "source_attested",
+            "human_reviewed": false,
+            "rationale": "宋書傳首故稱字明示敬弘為字；本名裕之另據南史四庫數位正文及一致父祖核定，不從同諱反推單字裕。",
+            "subject_anchor": {
+              "paragraph_id": "c-songshu-066-wangjinghong:p001",
+              "start": 0,
+              "end": 3,
+              "surface": "王敬弘"
+            },
+            "marker_anchor": {
+              "paragraph_id": "c-songshu-066-wangjinghong:p001",
+              "start": 17,
+              "end": 20,
+              "surface": "故稱字"
+            }
+          }
+        }
+      ]
     }
   ],
   "source_reading_cases": [
