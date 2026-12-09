@@ -3433,24 +3433,18 @@ function calculateLayout(db, config) {
         .sort((a, b) => (a.rank - b.rank) || (a.index - b.index));
       return candidates[0] || null;
     };
-    const findAdoptionMergePoint = (startX, startY, endX, endY) => {
-      const adoptionBranches = lines
-        .filter(line => line && line.isAdoptionLine && line.type === 'branch' && nearlySame(line.y, endY))
-        .map(line => ({
-          x1: Number(line.x || 0),
-          x2: Number(line.x || 0) + Number(line.w || 0)
-        }))
-        .filter(line => spansValue(endX, line.x1, line.x2))
-        .sort((a, b) => Math.abs(b.x2 - b.x1) - Math.abs(a.x2 - a.x1));
-      const branch = adoptionBranches[0];
+    const findAdoptionMergePoint = (childId, startX, startY, endX, endY) => {
+      const branch = lines.find(line => line.isAdoptionLine && line.type === 'branch'
+        && line.childId === childId && nearlySame(line.y, endY) && spansValue(endX, line.x, line.x + line.w));
       if (!branch) return { x: endX, y: endY };
 
-      const branchStartX = Math.min(branch.x1, branch.x2);
-      const branchEndX = Math.max(branch.x1, branch.x2);
+      const branchStartX = branch.x;
+      const branchEndX = branch.x + branch.w;
       const verticalRouteMinY = Math.min(startY, endY);
       const verticalRouteMaxY = Math.max(startY, endY);
       const stem = lines
-        .filter(line => line && line.isAdoptionLine && line.type === 'stem' && nearlySame(line.x, branchStartX))
+        .filter(line => line.isAdoptionLine && line.type === 'stem' && nearlySame(line.x, branchStartX)
+          && line.parentRenderKey === branch.parentRenderKey && line.householdSpouseId === branch.householdSpouseId)
         .map(line => ({
           y1: Number(line.y || 0),
           y2: Number(line.y || 0) + Number(line.h || 0)
@@ -3465,7 +3459,7 @@ function calculateLayout(db, config) {
         const mergeY = startY <= endY
           ? Math.max(verticalRouteMinY, stemStartY)
           : Math.min(verticalRouteMaxY, stemEndY);
-        return { x: startX, y: mergeY };
+        return { x: startX, y: mergeY, alignedStem: true };
       }
 
       if (spansValue(startX, branchStartX, branchEndX)) return { x: startX, y: endY };
@@ -3504,6 +3498,20 @@ function calculateLayout(db, config) {
         w: Math.abs(startX - endX)
       });
     };
+    const separateTransportX = (startX, startY, endY) => {
+      const clearance = 12;
+      const top = Math.min(startY, endY), bottom = Math.max(startY, endY);
+      const occupied = lines.filter(line => line.type === 'stem'
+        && line.y <= bottom && line.y + line.h >= top).map(line => line.x);
+      const blocked = x => occupied.some(otherX => Math.abs(x - otherX) < clearance);
+      // Child branches leave the trunk toward later years.
+      let x = startX - clearance;
+      while (x > 0 && blocked(x)) x -= clearance;
+      if (x > 0) return x;
+      x = startX + clearance;
+      while (blocked(x)) x += clearance;
+      return x;
+    };
     nodes.forEach(node => {
       if (!node || !node.isDuplicateBranch || !node.duplicateBranchTargetId) return;
       if (node.adoptionSuffix !== '入嗣') return;
@@ -3523,7 +3531,19 @@ function calculateLayout(db, config) {
       const endX = getChildBranchTargetX(Number(node.x || 0));
       const endY = Number(node.y || 0) + rowH / 2;
       if (!Number.isFinite(startX) || !Number.isFinite(startY) || !Number.isFinite(endX) || !Number.isFinite(endY)) return;
-      const mergePoint = findAdoptionMergePoint(startX, startY, endX, endY);
+      const mergePoint = findAdoptionMergePoint(childId, startX, startY, endX, endY);
+      const sharesTrunk = mergePoint.alignedStem && lines.some(line => line.type === 'stem' && !line.isDashed
+        && line.parentRenderKey === (biologicalFatherNode.renderKey || biologicalFatherId)
+        && nearlySame(line.x, startX) && spansValue(startY, line.y, line.y + line.h));
+      // A straight dotted link between two collinear household stems reads
+      // as one continuous family trunk. Give that link a separate column.
+      if (sharesTrunk && !nearlySame(startY, mergePoint.y)) {
+        const transportX = separateTransportX(startX, startY, mergePoint.y);
+        addTransportBranch(startX, transportX, startY);
+        addTransportStem(transportX, startY, mergePoint.y);
+        addTransportBranch(transportX, mergePoint.x, mergePoint.y);
+        return;
+      }
       addTransportStem(startX, startY, mergePoint.y);
       if (nearlySame(mergePoint.y, endY)) addTransportBranch(startX, mergePoint.x, endY);
     });
