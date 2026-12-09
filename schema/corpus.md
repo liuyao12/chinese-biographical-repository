@@ -104,7 +104,7 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 篇章 `annotation.age_assertions` 保存來源所報年齡，逐人 JSON 同名欄位匯出。數值 `value`、原數詞 `source_number` 與 `source_term` 分開保存；`unit: source_age_years`、`counting: unspecified_source_age`、`birth_year: null` 不推定計歲方式或反推出生年。證據連到人物錨點與原句；`normalized_date` 是報齡所屬事件年，日期索引標 `date_role: age_attestation`，不作出生事件。支援「年」後或「歲／歳」前的一至九十九數詞，保留來源實際字形；其他報齡形式需擴充驗證後保存。
 
-可另存 `birth_year_estimate`，綁定同人的卒年事件及誌文報齡。只在明示採出生年為一歲、按中國曆年遞增的假定時，保存推算年及判讀理由。報齡原欄 `birth_year` 保持空值；推算輸出在 `life.birth_estimates`，不列為出生事件或精確生日。
+誌文只載卒時年齡及卒日，則保存報齡及同人卒日的來源關聯。出生紀年須有獨立史料支持。套用到時間軸的排版估年於執行時生成，不寫入 CBR 來源資料或人物匯出檔。
 
 ## 同指判斷與已套用的身份整併
 
