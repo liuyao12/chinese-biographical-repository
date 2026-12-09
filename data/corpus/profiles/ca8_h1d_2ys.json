@@ -60,10 +60,56 @@
         107,
         147
       ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "長樂公主墓誌",
+      "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-changle-excerpts:grant-marry-death"
+      ],
+      "mention_ids": [
+        "c-epitaph-changle-excerpts:grant-marry-death:m0134"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-changle-excerpts:grant-marry-death:m0134": "c-epitaph-changle-excerpts:grant-marry-death"
+      },
+      "mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0134",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0134",
+          "mention_ids": [
+            "c-epitaph-changle-excerpts:grant-marry-death:m0134"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "work_title": "長樂公主墓誌",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json",
+      "quote_span": [
+        99,
+        236
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json"
+    },
     {
       "chapter_id": "c-jiutangshu-065-guanlong",
       "work_id": "w-jiutangshu",
@@ -73,6 +119,46 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-zhangsun-chong-eldest",
+      "subject_person_id": "lk0_qva_7ja",
+      "object_person_id": "ca8_h1d_2ys",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "無忌之長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "ca8_h1d_2ys",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0118",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0134",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+            "start": 134,
+            "end": 139,
+            "surface": "無忌之長子"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌明記長孫衝為無忌長子；與《新唐書》同為長樂公主之夫。沖／衝由同一婚姻及官稱核為同人。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-father-m0136",
       "subject_person_id": "ca8_h1d_2ys",
@@ -208,6 +294,7 @@
     "c55_rfr_6ri": "高氏",
     "ca8_h1d_2ys": "長孫無忌",
     "hsp_cfg_906": "長孫晟",
+    "lk0_qva_7ja": "長孫沖",
     "xja_vv8_8y1": "長孫氏〔太宗文德皇后，治母〕"
   },
   "dates": [],
@@ -236,6 +323,46 @@
     "ca8_h1d_2ys"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-zhangsun-chong-eldest",
+      "subject_person_id": "lk0_qva_7ja",
+      "object_person_id": "ca8_h1d_2ys",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "無忌之長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "ca8_h1d_2ys",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0118",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:grant-marry-death:m0134",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+            "start": 134,
+            "end": 139,
+            "surface": "無忌之長子"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "墓誌明記長孫衝為無忌長子；與《新唐書》同為長樂公主之夫。沖／衝由同一婚姻及官稱核為同人。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0142-father-m0136",
       "subject_person_id": "ca8_h1d_2ys",

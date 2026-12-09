@@ -5807,9 +5807,9 @@ def _validate_uncached(root=ROOT):
         dated_events = {e['id']: e for path in (root / 'corpus').glob('*/*-life-events.json')
                         for e in json.loads(path.read_text())['events']}
         try:
-            from scripts.age_context import age_context_valid
+            from scripts.age_context import age_context_valid, birth_year_estimate_valid
         except ImportError:
-            from age_context import age_context_valid
+            from age_context import age_context_valid, birth_year_estimate_valid
         family_count_ids = set()
         for chapter in chapters.values():
             for report in chapter['annotation'].get('family_count_reports', []):
@@ -5823,6 +5823,8 @@ def _validate_uncached(root=ROOT):
             for age in chapter['annotation'].get('age_assertions', []):
                 if 'age_context' in age:
                     check(age_context_valid(age, dated_events), '報齡時點須區分生前與同人同段死亡事件，不得把生前年齡充享年')
+                if 'birth_year_estimate' in age:
+                    check(birth_year_estimate_valid(age, dated_events), '推算生年須綁同人同段的卒年與報齡，明示計歲假定')
         date_equivalences = [e for path in (root / 'corpus').glob('*/*-equivalences.json')
                              for e in json.loads(path.read_text())['decisions']]
         date_decision_ids = set(); date_candidate_scopes = set()

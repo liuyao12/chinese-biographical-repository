@@ -151,6 +151,45 @@
       ]
     },
     {
+      "number": 63,
+      "category": "",
+      "title": "《舊唐書》蕭瑀、蕭銳傳選段",
+      "paragraph_id": "c-jiutangshu-063-xiao-marriage:head",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-063-xiao-marriage:head"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-063-xiao-marriage:head:m0029"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-063-xiao-marriage:head:m0029": "c-jiutangshu-063-xiao-marriage:head"
+      },
+      "mention_id": "c-jiutangshu-063-xiao-marriage:head:m0029",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-063-xiao-marriage:head:m0029",
+          "mention_ids": [
+            "c-jiutangshu-063-xiao-marriage:head:m0029"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json",
+      "quote_span": [
+        0,
+        34
+      ]
+    },
+    {
       "number": 79,
       "category": "",
       "title": "《隋書》關隴人物選段",
@@ -193,6 +232,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-063-xiao-marriage",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-063",
+      "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+      "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+    },
+    {
       "chapter_id": "c-suishu-036-guanlong",
       "work_id": "w-suishu",
       "book_id": "b-suishu-036",
@@ -222,6 +268,39 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-xiaoyu-kuifather",
+      "subject_person_id": "0va_s3x_wb4_BAZ",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父巋",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:head",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:head:m0000",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:head:m0029",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:head",
+            "start": 28,
+            "end": 30,
+            "surface": "父巋"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "蕭瑀本傳明稱父巋，即後梁明帝。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-father-m0006",
       "subject_person_id": "ezo_8vr_7dq",
@@ -379,6 +458,7 @@
     "0va_s3x_wb4_B": "蕭詧（字理孫，梁昭明太子統第三子）",
     "0va_s3x_wb4_BA": "蕭巋（字仁遠，後梁明帝）",
     "0va_s3x_wb4_BAA": "蕭瓛（字欽文，後梁義興王）",
+    "0va_s3x_wb4_BAZ": "蕭瑀〔宋國公〕",
     "ezo_8vr_7dq": "蕭氏（隋皇后）"
   },
   "dates": [],
@@ -392,22 +472,55 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "surname": "蕭",
-      "work_id": "w-zhoushu",
-      "book_id": "b-zhoushu-048",
-      "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
-      "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json",
       "aliases": [
         {
           "value": "仁遠",
           "type": "zi"
         }
-      ]
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-048",
+      "source_id": "s-zhoushu-048-shenwuhua-xiao-ws2432546",
+      "quote_passage_ref": "data/corpus/zhoushu/048-shenwuhua-xiao.json"
     }
   ],
   "person_ids": [
     "0va_s3x_wb4_BA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-early-tang-xiaoyu-kuifather",
+      "subject_person_id": "0va_s3x_wb4_BAZ",
+      "object_person_id": "0va_s3x_wb4_BA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "父巋",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-063",
+          "source_id": "s-jiutangshu-063-xiao-marriage-ws1508179",
+          "chapter_id": "c-jiutangshu-063-xiao-marriage",
+          "paragraph_id": "c-jiutangshu-063-xiao-marriage:head",
+          "subject_person_mention_id": "c-jiutangshu-063-xiao-marriage:head:m0000",
+          "object_person_mention_id": "c-jiutangshu-063-xiao-marriage:head:m0029",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-063-xiao-marriage:head",
+            "start": 28,
+            "end": 30,
+            "surface": "父巋"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
+        }
+      ],
+      "interpretation_note": "蕭瑀本傳明稱父巋，即後梁明帝。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-suishu-036-guanlong-xiao-wife-m0002-father-m0006",
       "subject_person_id": "ezo_8vr_7dq",

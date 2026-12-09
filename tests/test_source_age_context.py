@@ -3,7 +3,7 @@ import copy
 import json
 import unittest
 from pathlib import Path
-from scripts.age_context import age_context_valid
+from scripts.age_context import age_context_valid, birth_year_estimate_valid
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -47,6 +47,23 @@ class SourceAgeContext(unittest.TestCase):
         self.assertEqual(age['bounds'], {'lower': 10, 'lower_inclusive': False, 'upper': None, 'upper_inclusive': None})
         self.assertIsNone(age['birth_year'])
         self.assertNotIn('normalized_date', age)
+
+    def test_epitaph_estimate_uses_bound_death_year_and_keeps_birth_unknown(self):
+        for slug, year in [('changle', 621), ('duanjianbi', 617), ('wenan', 623)]:
+            with self.subTest(inscription=slug):
+                prefix = ROOT / f'corpus/epitaph-{slug}'
+                chapter = json.loads((prefix / 'excerpts.json').read_text())
+                age, = chapter['annotation']['age_assertions']
+                death, = json.loads((prefix / 'excerpts-life-events.json').read_text())['events']
+                events = {death['id']: death}
+                self.assertEqual(age['birth_year_estimate']['year'], year)
+                self.assertIsNone(age['birth_year'])
+                self.assertTrue(birth_year_estimate_valid(age, events))
+                malformed = copy.deepcopy(age)
+                malformed['birth_year_estimate']['year'] -= 1
+                self.assertFalse(birth_year_estimate_valid(malformed, events))
+                unrelated = dict(death, person_id='other')
+                self.assertFalse(birth_year_estimate_valid(age, {death['id']: unrelated}))
 
 if __name__ == '__main__':
     unittest.main()

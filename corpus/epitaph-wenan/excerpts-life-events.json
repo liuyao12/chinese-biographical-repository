@@ -1,0 +1,103 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-epitaph-wenan-excerpts",
+  "events": [
+    {
+      "id": "le-wenan-epitaph-death",
+      "person_id": "2b3_f0j_0m0_CA",
+      "event_type": "death",
+      "source_term": "卒于長安",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-wenan-excerpts:death",
+        "start": 10,
+        "end": 14,
+        "surface": "卒于長安"
+      },
+      "date_expression": "貞觀廿二年二月三日",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-wenan",
+          "book_id": "b-epitaph-wenan-excerpts",
+          "source_id": "s-epitaph-wenan-excerpts",
+          "chapter_id": "c-epitaph-wenan-excerpts",
+          "paragraph_id": "c-epitaph-wenan-excerpts:death",
+          "quote": "以貞觀廿二年二月三日卒于長安頒政里之第，春秋廿六。",
+          "person_mention_id": "c-epitaph-wenan-excerpts:head:m0003",
+          "context": {
+            "kind": "prior_paragraph_subject",
+            "paragraph_id": "c-epitaph-wenan-excerpts:head",
+            "person_mention_id": "c-epitaph-wenan-excerpts:head:m0003",
+            "quote": "大唐故文安縣主墓誌銘并序。主諱〔空一字〕，字〔空一字〕。隴西成紀人也。夫天靈啟聖，跡被昆崙之墟；皇雄命氏，道光〔缺一字〕夷之士。至于補元立極之功，鷹揚乘雲之業，握璧圖于景宿，懸實祥于虞〔缺一字〕，其唯大唐者歟。曾祖元皇帝，被風化于墳枚，始艱難于邪籓。祖武皇帝，升陟誓牧之旅，汾水襄城之駕，卷懷列辟，財成羣有。父巢刺王。",
+            "intervening_paragraph_ids": [
+              "c-epitaph-wenan-excerpts:marriage-death"
+            ]
+          }
+        }
+      ],
+      "interpretation_note": "據傳錄本紀年，未據 異本 改原文。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 648,
+        "year": 648,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "貞觀廿二年",
+        "status": "editorial_provisional",
+        "original_quote": "以貞觀廿二年二月三日卒于長安頒政里之第，春秋廿六。",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-wenan",
+            "book_id": "b-epitaph-wenan-excerpts",
+            "source_id": "s-epitaph-wenan-excerpts",
+            "chapter_id": "c-epitaph-wenan-excerpts",
+            "paragraph_id": "c-epitaph-wenan-excerpts:death",
+            "quote": "以貞觀廿二年二月三日卒于長安頒政里之第，春秋廿六。",
+            "person_mention_id": "c-epitaph-wenan-excerpts:head:m0003",
+            "context": {
+              "kind": "prior_paragraph_subject",
+              "paragraph_id": "c-epitaph-wenan-excerpts:head",
+              "person_mention_id": "c-epitaph-wenan-excerpts:head:m0003",
+              "quote": "大唐故文安縣主墓誌銘并序。主諱〔空一字〕，字〔空一字〕。隴西成紀人也。夫天靈啟聖，跡被昆崙之墟；皇雄命氏，道光〔缺一字〕夷之士。至于補元立極之功，鷹揚乘雲之業，握璧圖于景宿，懸實祥于虞〔缺一字〕，其唯大唐者歟。曾祖元皇帝，被風化于墳枚，始艱難于邪籓。祖武皇帝，升陟誓牧之旅，汾水襄城之駕，卷懷列辟，財成羣有。父巢刺王。",
+              "intervening_paragraph_ids": [
+                "c-epitaph-wenan-excerpts:marriage-death"
+              ]
+            }
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "貞觀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞觀",
+              "first_year": "627",
+              "last_year": "649"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 627,
+          "end_ce_year": 649,
+          "regnal_year": 22,
+          "source_number": "廿二",
+          "era_name": "貞觀"
+        },
+        "rationale": "對應原紀年所指中國曆年，保留原文月日，不換算西曆月日。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

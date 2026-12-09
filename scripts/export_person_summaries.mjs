@@ -214,6 +214,10 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
 delete out.addresses;
   out.life=out.life_summary;
 delete out.life_summary;
+  const birthEstimates = life.ages.map(age => age.birth_year_estimate).filter(Boolean);
+  if (birthEstimates.length) {
+    out.life.birth_estimates = birthEstimates.map(estimate => pick(estimate, ['kind','status','calendar','year']));
+  }
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
 }

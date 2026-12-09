@@ -10,7 +10,9 @@
     "太宗第九子",
     "上",
     "太宗",
-    "太宗文武聖皇帝"
+    "太宗文武聖皇帝",
+    "皇帝",
+    "太宗文皂帝"
   ],
   "titles": [
     {
@@ -182,6 +184,45 @@
       ]
     },
     {
+      "number": 6,
+      "category": "",
+      "title": "《唐會要》卷六〈公主〉排行選段",
+      "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      ],
+      "mention_ids": [
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000": "c-tanghuiyao-006-guanlong-ranks:xiangcheng"
+      },
+      "mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+          "mention_ids": [
+            "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "work_title": "唐會要",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json",
+      "quote_span": [
+        0,
+        19
+      ]
+    },
+    {
       "number": 51,
       "category": "",
       "title": "《舊唐書》后妃傳婚系選段",
@@ -340,6 +381,84 @@
     {
       "number": null,
       "category": "",
+      "title": "長樂公主墓誌",
+      "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-changle-excerpts:name-rank"
+      ],
+      "mention_ids": [
+        "c-epitaph-changle-excerpts:name-rank:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-changle-excerpts:name-rank:m0021": "c-epitaph-changle-excerpts:name-rank"
+      },
+      "mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+          "mention_ids": [
+            "c-epitaph-changle-excerpts:name-rank:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "work_title": "長樂公主墓誌",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json",
+      "quote_span": [
+        0,
+        34
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "邳國夫人段氏墓誌",
+      "paragraph_id": "c-epitaph-duanjianbi-excerpts:rank-marriage",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-duanjianbi-excerpts:rank-marriage"
+      ],
+      "mention_ids": [
+        "c-epitaph-duanjianbi-excerpts:rank-marriage:m0120"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-duanjianbi-excerpts:rank-marriage:m0120": "c-epitaph-duanjianbi-excerpts:rank-marriage"
+      },
+      "mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0120",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-duanjianbi-excerpts:rank-marriage:m0120",
+          "mention_ids": [
+            "c-epitaph-duanjianbi-excerpts:rank-marriage:m0120"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "work_title": "邳國夫人段氏墓誌",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json",
+      "quote_span": [
+        85,
+        165
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
       "title": "大唐永泰公主誌",
       "paragraph_id": "c-epitaph-yongtai-full:p003",
       "count": 1,
@@ -379,6 +498,20 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-epitaph-changle-excerpts",
+      "work_id": "w-epitaph-changle",
+      "book_id": "b-epitaph-changle-excerpts",
+      "source_id": "s-epitaph-changle-excerpts",
+      "chapter_ref": "data/corpus/epitaph-changle/excerpts.json"
+    },
+    {
+      "chapter_id": "c-epitaph-duanjianbi-excerpts",
+      "work_id": "w-epitaph-duanjianbi",
+      "book_id": "b-epitaph-duanjianbi-excerpts",
+      "source_id": "s-epitaph-duanjianbi-excerpts",
+      "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    },
     {
       "chapter_id": "c-epitaph-yongtai-full",
       "work_id": "w-epitaph-yongtai",
@@ -429,6 +562,13 @@
       "chapter_ref": "data/corpus/jiutangshu/076-guanlong.json"
     },
     {
+      "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+      "work_id": "w-tanghuiyao",
+      "book_id": "b-tanghuiyao-006",
+      "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+      "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -437,6 +577,46 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-early-tang-changle-fifth",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第五女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 5,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+            "start": 21,
+            "end": 27,
+            "surface": "皇帝之第五女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-epitaph-yongtai-full-p003-m0003-great_grandfather-m0020",
       "subject_person_id": "qly_kw1_q5q_D",
@@ -1347,6 +1527,46 @@
       "status": "source_attested",
       "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiangcheng-first",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗長女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 0,
+            "end": 4,
+            "surface": "太宗長女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱長女，與《新唐書》所載下嫁蕭銳相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },
@@ -2184,6 +2404,46 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-early-tang-changle-fifth",
+      "subject_person_id": "6qq_rkp_x1d_R",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第五女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 5,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-changle",
+          "book_id": "b-epitaph-changle-excerpts",
+          "source_id": "s-epitaph-changle-excerpts",
+          "chapter_id": "c-epitaph-changle-excerpts",
+          "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+          "subject_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0003",
+          "object_person_mention_id": "c-epitaph-changle-excerpts:name-rank:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-changle-excerpts:name-rank",
+            "start": 21,
+            "end": 27,
+            "surface": "皇帝之第五女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-changle/excerpts.json"
+        }
+      ],
+      "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-epitaph-yongtai-full-p003-m0003-great_grandfather-m0020",
       "subject_person_id": "qly_kw1_q5q_D",
       "object_person_id": "6qq_rkp_x1d",
@@ -3093,6 +3353,46 @@
       "status": "source_attested",
       "interpretation_note": "卷首以帝名總列諸子，該子屬本帝。具名生母、承繼另錄。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-xiangcheng-first",
+      "subject_person_id": "6qq_rkp_x1d_N",
+      "object_person_id": "6qq_rkp_x1d",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太宗長女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "6qq_rkp_x1d",
+          "scope": "daughters_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0004",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:xiangcheng",
+            "start": 0,
+            "end": 4,
+            "surface": "太宗長女"
+          },
+          "quote_passage_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+        }
+      ],
+      "interpretation_note": "《唐會要》明稱長女，與《新唐書》所載下嫁蕭銳相合。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },

@@ -24,6 +24,12 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'guanlong_marriage_excerpts':
+  try:
+   from .guanlong_marriage_excerpts import validate
+  except ImportError:
+   from guanlong_marriage_excerpts import validate
+  return validate(c, rs, b)
  if b.get('kind') == 'guanlong_photo_life_and_family':
   try:
    from .guanlong_epitaph_photos import validate
