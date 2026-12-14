@@ -203,6 +203,45 @@ function detailHeaderHTML(state, node, profile) {
       '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
 }
 
+function siblingRows(profile) {
+  const order = profile.birth_order;
+  let rows = '';
+  if (order) {
+    const scope = order.scope === 'sons_of_parent' ? 'Among sons' :
+      order.scope === 'daughters_of_parent' ? 'Among daughters' : 'Among all children';
+    const parent = [...(profile.family?.ancestors?.[0] || []), ...(profile.family?.mother || [])]
+      .find(row => row.id === order.parent_person_id);
+    const source = order.ordinal_source;
+    let citation = 'CBR';
+    if (source?.jiapu_sample) {
+      citation = '<span title="' + h(source.jiapu_sample) + '">' + ui('Jiāpu example · provisional') + '</span>';
+    } else if (source?.url?.startsWith('https://zh.wikisource.org/wiki/')) {
+      const label = source.url.split('/').pop();
+      const book = source.work_id === 'w-jiutangshu' ? '舊唐書' : '南史';
+      citation = '<a href="' + h(source.url) + '">《' + book + '》' + h(label) + ' · ' + h(source.section) + '</a>';
+    } else if (source?.paragraph_id) {
+      const chapter = source.paragraph_id.split(':')[0];
+      const [, work, volume] = chapter.split('-');
+      const book = {jiutangshu:'舊唐書', liangshu:'梁書'}[work] || work;
+      const query = new URLSearchParams({work:'w-' + work, book:'b-' + work + '-' + volume,
+        chapter, passage:source.paragraph_id});
+      citation = '<a href="reader.html#' + h(query.toString()) + '">《' + h(book) + '》卷' + Number(volume) + '</a>';
+    }
+    rows = '<dt>' + ui('Birth order') + '</dt><dd>' + (parent ? h(parent.label) + ' · ' : '') +
+      ui(scope) + ' ' + h(String(order.ordinal)) + ' · ' + citation + '</dd>';
+  } else if (profile.birth_order_variants?.length) {
+    const variants = profile.birth_order_variants.map(row => {
+      const label = row.paragraph_id?.startsWith('c-epitaph-duguxin-') ? '獨孤信墓誌' :
+        row.paragraph_id?.startsWith('c-zhoushu-016-') ? '《周書》卷十六' : row.paragraph_id || row.assertion_id;
+      return h(label) + ' ' + h(String(row.ordinal));
+    });
+    rows = '<dt>' + ui('Sources disagree') + '</dt><dd>' + variants.join(' · ') + '</dd>';
+  }
+  if (profile.sampleBirth) rows += '<dt>' + ui('Jiāpu layout year') + '</dt><dd title="' +
+    h(profile.sampleBirth[1]) + '">' + h(yearLabel(profile.sampleBirth[0])) + '</dd>';
+  return rows;
+}
+
 function eventsHTML(profile) {
   const events = profile.timelineEvents;
   if (profile.honourSource && profile.posthumousImperial) {
@@ -232,7 +271,7 @@ function eventsHTML(profile) {
 function summaryHTML(profile) {
   const dates = dateRows('Birth', profile.life?.birth) + dateRows('Death', profile.life?.death);
   return (profile.jiguan?.length ? '<p>' + h(profile.jiguan.join(' · ')) + '</p>' : '') +
-    (dates ? '<dl>' + dates + '</dl>' : '<p>' + ui('Dates unrecorded') + '</p>') +
+    (dates ? '<dl>' + dates + '</dl>' : profile.sampleBirth ? '' : '<p>' + ui('Dates unrecorded') + '</p>') +
     (profile.qualifications?.length ? '<p class="note">' + h(profile.qualifications.join('、')) + '</p>' : '');
 }
 
@@ -267,7 +306,7 @@ function updateDetails(state, node, openProfile = false) {
   if (openProfile) state.openProfiles.add(id);
   if (detailSelection?.id !== id || detailSelection.state !== state) {
     detailSelection = {id, state, stage:'summary'};
-    const parents = parentRows(profile);
+    const parents = parentRows(profile) + siblingRows(profile);
     detailSelection.parents = parents ? '<dl class="timeline-parent-links">' + parents + '</dl>' : '';
     detailBody.innerHTML = summaryHTML(profile);
     detailBody.removeAttribute('aria-busy');

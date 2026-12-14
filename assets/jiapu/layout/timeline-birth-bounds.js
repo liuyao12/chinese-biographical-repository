@@ -1,4 +1,4 @@
-// Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
+// Jiāpu bounds plus CBR's parallel daughter estimates.
 import { groupSiblingEntries } from './sibling-order.js';
 
 // Difference bounds on drawing coordinates only. Recorded births are fixed;
@@ -57,6 +57,21 @@ function constrainTimelineBirthYears(people, years, recorded, fatherIdFor, lates
     const ordered = [...new Set([...(parent.children || []).filter(id => children.includes(id)), ...children])];
     const siblingGroups = groupSiblingEntries(ordered.map(id => ({ id })), people, parent.childOrder)
       .map(group => group.map(entry => entry.id));
+    if (parent.cbrPersonId && siblingGroups.length === 2) {
+      const [main, daughters] = siblingGroups;
+      const start = astro(years.get(main[0]));
+      // Large households can have many children in the same year. Compress
+      // the drawing interval instead of continuing beyond a parent's life.
+      const end = Number(parent.dYear) || parent.parentDeathBound;
+      const last = end ? astro(end) + (parent.gender === 'male' ? 1 : 0) : Infinity;
+      const step = Math.max(0, Math.min(2, (last - start) / Math.max(1, daughters.length - 1)));
+      daughters.forEach((id, index) => {
+        if (recorded.has(id)) return;
+        const ceiling = Math.min(last, latestBirthYears.has(id) ? astro(latestBirthYears.get(id)) : Infinity);
+        const floor = earliestBirthYears.has(id) ? astro(earliestBirthYears.get(id)) : -Infinity;
+        years.set(id, historic(Math.max(floor, Math.min(ceiling, start + Math.round(index * step)))));
+      });
+    }
     siblingGroups.forEach(siblings => {
       siblings.slice(1).forEach((childId, i) => addEdge(siblings[i], childId, 0, true));
     });

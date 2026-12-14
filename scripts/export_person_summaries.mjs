@@ -2,6 +2,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
 import {indexDemographicReadings, summarizeDemographics} from '../assets/person-demographics.js';
+import {sortSiblingEntries} from '../assets/jiapu/layout/sibling-order.js';
+import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
+import {jiapuSiblingYears} from '../assets/jiapu-sibling-years.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
 // Display choices from the concluding list in 《史記·高祖本紀》 and
@@ -124,11 +127,36 @@ return cache.get(id);
    }
    return entry;
  }
+ function displayChildren(entries, parent) {
+   if (entries.length < 2) return entries;
+   const owners = new Set(parent.person_ids || [parent.id]);
+   const people = Object.create(null);
+   for (const {id, person} of entries) {
+     if (!person) continue;
+     const {gender, birth_order:order} = summarizeDemographics(person, demographicReadings, seenDemographicReadings);
+     const life = summarizeLife(person);
+     const dates = life.birth.map(event => {
+       const d = person.life_event_date_decisions?.find(x => x.candidate_event_ids.includes(event.id));
+       return {year_label:lifeYearLabel(event), choice:!d ? undefined : d.status === 'unresolved'
+         ? 'unresolved' : d.preferred_event_id === event.id ? 'preferred' : 'alternative'};
+     });
+     const years = new Set(life.ages.map(age => age.birth_year_derivation?.year).filter(Number.isInteger));
+     const [year] = years;
+     const bYear = dates.length ? publishedYear(dates) : years.size === 1 ? (year < 1 ? year-1 : year)
+       : !years.size ? jiapuSiblingYears[id]?.[0] : undefined;
+     people[id] = {gender, bYear, rank:owners.has(order?.parent_person_id) ? order.ordinal : undefined,
+       rankScope:order?.scope};
+   }
+   return sortSiblingEntries(entries, people);
+ }
  async function project(p) {
   const name = summarizeNameComponents(p.name_components, p.preferred_name_component_readings);
   const title = profileTitlePreference(p);
   const life = summarizeLife(p);
   const traced = await traceFamily(p, load);
+  // Use the source ordering as the starting roster. The parallel daughter
+  // group is a display convention only, never a new age assertion.
+  if (!traced.child_order_conflicts?.length) traced.children = displayChildren(traced.children, p);
   // traceFamily deliberately catches loader errors for missing data. An inactive
   // endpoint is different: never export a clickable retired identity.
   function assertActiveFamily(value, key = '') {

@@ -13,7 +13,16 @@ import {t,ui} from './i18n.js';
 import {loadWorkTitles} from './work-titles.js';
 import {challengedOffice, challengedOfficeBadge, challengedOfficeEvidence, sourceDetailsHTML} from './person-source-details.js';
 import {summarizeNameComponents, nameAliases, displayPersonalName, recordAliases, aliasTypeLabel} from './name-components.js';
-export const loadFamily = p => traceFamily(p, loadPerson);
+export async function loadFamily(p) {
+  const [family, summary] = await Promise.all([traceFamily(p, loadPerson), loadPersonSummary(p.id).catch(() => null)]);
+  // Keep the full evidence on each row, and use the same display order as
+  // the compact roster only when it describes the same set of children.
+  const positions = new Map(summary?.family?.children?.map((row, index) => [row.id, index]));
+  if (positions.size === family.children.length && family.children.every(row => positions.has(row.id))) {
+    family.children.sort((a,b) => positions.get(a.id) - positions.get(b.id));
+  }
+  return family;
+}
 export {nativeTableURL as tableOccurrenceURL} from './native-table-links.js';
 import {nativeTableURL as tableOccurrenceURL, nativeProfileURL} from './native-table-links.js';
 export function sourceReferenceQuote(reference) {

@@ -24,7 +24,8 @@ export function summarizeDemographics(profile, readings, seenReadings) {
     if (order.scope === 'daughters_of_parent') gender.add('female');
     if (Number.isInteger(order.ordinal) && order.ordinal > 0) orders.push({
       ordinal: order.ordinal, scope: order.scope, parent_person_id: relation.object_person_id,
-      assertion_id: relation.id
+      assertion_id: relation.id,
+      ...(order.ordinal_source && {ordinal_source: order.ordinal_source})
     });
   }
   for (const relation of profile.preferred_relations || profile.relations || []) {
@@ -41,7 +42,9 @@ export function summarizeDemographics(profile, readings, seenReadings) {
     const reading = readings.get(id);
     if (!reading) continue;
     if (reading.predicate !== predicate || reading.source_term !== qualifiers?.source_term ||
-        !relation.evidence.some(e => e.paragraph_id === reading.paragraph_id)) {
+        !relation.evidence.some(e => reading.table_cell_id
+          ? e.table_id === reading.table_id && e.table_cell_id === reading.table_cell_id
+          : e.paragraph_id === reading.paragraph_id)) {
       throw Error('source changed for demographic reading: ' + id);
     }
     if (reading.endpoint === 'subject' ? !subject : !object) continue;
@@ -73,11 +76,33 @@ export function summarizeDemographics(profile, readings, seenReadings) {
   const paternalAssertions = new Set((profile.preferred_relations || profile.relations || [])
     .filter(r => r.predicate === 'father').map(r => r.id));
   const paternal = orders.filter(row => paternalAssertions.has(row.assertion_id));
-  const candidates = paternal.length ? paternal : orders;
+  const scoped = paternal.length ? paternal : orders;
+  // The sample is a fallback for display. A later reading from a witness
+  // supersedes it, even if the sample happens to be encountered first.
+  const attested = scoped.filter(row => !row.ordinal_source?.jiapu_sample);
+  const candidates = attested.length ? attested : scoped;
   const [first] = candidates;
   if (first && gender.size < 2 && candidates.every(row => row.ordinal === first.ordinal &&
       row.scope === first.scope && row.parent_person_id === first.parent_person_id)) result.birth_order = first;
+  if (!result.birth_order && candidates.length > 1 && new Set(candidates.map(row => row.ordinal)).size > 1) {
+    result.birth_order_variants = candidates.map(row => ({
+      ...row, paragraph_id:readings.get(row.assertion_id)?.paragraph_id
+    }));
+  }
   return result;
+}
+
+function validOrdinalSource(source) {
+  if (!source || typeof source !== 'object') return false;
+  if (Object.keys(source).length === 1) {
+    return /^[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+$/.test(source.jiapu_sample || '') ||
+      /^c-[a-z0-9-]+:[a-z0-9-]+$/.test(source.paragraph_id || '');
+  }
+  const work = {'w-jiutangshu':'舊唐書', 'w-nanshi':'南史'}[source.work_id];
+  return typeof work === 'string' && /^b-[a-z]+-\d{3}$/.test(source.book_id) &&
+    source.book_id.slice(2, -4) === source.work_id.slice(2) &&
+    source.url === 'https://zh.wikisource.org/wiki/' + work + '/卷' + Number(source.book_id.slice(-3)) &&
+    /^[\u3400-\u9fff]+$/.test(source.section);
 }
 
 export function indexDemographicReadings(registry) {
@@ -85,10 +110,13 @@ export function indexDemographicReadings(registry) {
       !Array.isArray(registry.readings)) throw Error('invalid demographic readings');
   const map = new Map();
   for (const row of registry.readings) {
+    const passage = row.paragraph_id && !row.table_cell_id && !row.table_id;
+    const cell = !row.paragraph_id && row.table_id && row.table_cell_id?.startsWith(row.table_id + '-');
     if (typeof row.assertion_id !== 'string' || !row.assertion_id || map.has(row.assertion_id) ||
         !['subject', 'object'].includes(row.endpoint) || typeof row.predicate !== 'string' ||
-        !row.source_term || !row.paragraph_id || (!row.gender && !row.ordinal) ||
+        !row.source_term || !(passage || cell) || (!row.gender && !row.ordinal) ||
         (row.gender && !['male', 'female'].includes(row.gender)) ||
+        (row.ordinal_source !== undefined && (!row.ordinal || !validOrdinalSource(row.ordinal_source))) ||
         (row.ordinal !== undefined && (!Number.isInteger(row.ordinal) || row.ordinal < 1 ||
           !scopes.has(row.scope) || row.endpoint !== 'subject' || !parentalRoles.has(row.predicate)))) {
       throw Error('invalid demographic reading: ' + row.assertion_id);

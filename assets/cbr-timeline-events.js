@@ -1,5 +1,6 @@
 import {cbrTitleEvents} from './jiapu/layout/cbr-tree.js';
 import {jiapuEventIndex} from './jiapu-event-index.js';
+import {jiapuSiblingYears, jiapuParentDeathYears} from './jiapu-sibling-years.js';
 
 // The CBR titles in 史記卷六 have relative dates. Keep this year-scale
 // interpretation separate from normalized dates and from the Jiāpu sample.
@@ -48,5 +49,9 @@ export function timelineProfile(profile) {
   const honourSource = Object.hasOwn(undatedHonours, profile.id) ? undatedHonours[profile.id] : null;
   const posthumousImperial = (!!honourSource || timelineEvents.some(e => e.posthumous && /帝$/.test(e.title)))
     && !timelineEvents.some(e => e.name === '皇帝');
-  return {...profile, timelineEvents, timelineTitle, posthumousImperial, honourSource};
+  const sampleBirth = !profile.life?.birth?.length && Object.hasOwn(jiapuSiblingYears, profile.id)
+    ? jiapuSiblingYears[profile.id] : null;
+  const parentDeathBound = Object.hasOwn(jiapuParentDeathYears, profile.id)
+    ? jiapuParentDeathYears[profile.id] : undefined;
+  return {...profile, timelineEvents, timelineTitle, posthumousImperial, honourSource, sampleBirth, parentDeathBound};
 }

@@ -130,14 +130,21 @@ function toTreePerson(profile) {
     : /(?:公主|女|皇后|呂后|夫人|太后|王后|妃|媼|姬)$/.test(title || heading) ? 'female'
       : /(?:王|帝|太子|侯|公|太公|高祖|孝惠)$/.test(title || heading) ? 'male' : 'unknown';
   const order = profile.birth_order;
-  const rank = ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
-    ? toChineseRank(order.ordinal) : '';
   const father = publishedLinks(family.ancestors?.[0]);
   const mother = publishedLinks(family.mother);
+  // A maternal ordinal is not a rank among a father's children by all
+  // partners. The detail panel still reports it with its own parent.
+  const parents = father.length ? father : mother;
+  const inScope = !order?.parent_person_id ||
+    (parents.length === 1 && parents[0].id === order.parent_person_id);
+  const rank = inScope && ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
+    ? toChineseRank(order.ordinal) : '';
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
     title: qualifyTitle(title, name?.dynasty) || profile.timelineTitle || '', firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
-    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''), bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
+    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''),
+    bYear: publishedYear(profile.life?.birth) || (profile.sampleBirth ? String(profile.sampleBirth[0]) : ''),
+    dYear: publishedDeathYear(profile), rankScope: order?.scope, parentDeathBound: profile.parentDeathBound,
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',
     adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),
