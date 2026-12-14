@@ -4,10 +4,13 @@ import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-time
 import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear, treeId} from '../assets/jiapu/layout/cbr-tree.js';
 
-test('a focused grandchild retains the paternal path, collateral children and spouse on a narrow screen', async () => {
+test('the complete paternal path includes offscreen siblings without opening their households', async () => {
   const links = (...ids) => ids.map(id => ({id}));
   const child = father => ({ancestors:[links(father)]});
   const rows = {
+    first:{children:links('elder', 'great')},
+    elder:{...child('first'), children:links('distant')}, distant:child('elder'),
+    great:{...child('first'), children:links('grand')},
     grand:{...child('great'), children:links('aunt', 'uncle', 'father')},
     father:{...child('grand'), children:links('one', 'two', 'three', 'four', 'five', 'focus')},
     focus:{...child('father'), spouses:links('spouse')},
@@ -20,11 +23,12 @@ test('a focused grandchild retains the paternal path, collateral children and sp
     return {id, label:id, gender:['aunt', 'spouse'].includes(id) ? 'female' : 'male', family:rows[id]};
   }});
   const view = {showSpouses:true, showTimeline:true, showMaternal:false};
-  await tree.open('focus', {view, paternalDepth:2, fits:(_db, _id, nearby) => nearby, update() {}});
+  await tree.open('focus', {view, paternalLine:true, fits:(_db, _id, owner) => owner === treeId('focus'), update() {}});
   const db = tree.project();
-  assert.equal(db.activeRootId, treeId('grand'));
-  assert.deepEqual(requests.slice(0, 3), ['focus', 'father', 'grand']);
-  assert(!requests.includes('great'));
+  assert.equal(db.activeRootId, treeId('first'));
+  assert.deepEqual(requests.slice(0, 5), ['focus', 'father', 'grand', 'great', 'first']);
+  assert(!requests.includes('distant'));
+  assert(!requests.includes('cousin'));
   assert.equal(new Set(requests).size, requests.length);
   const visible = () => {
     const data = tree.project();
@@ -32,13 +36,14 @@ test('a focused grandchild retains the paternal path, collateral children and sp
       collapsedNodes:[]}).nodes.map(node => data.people[node.id].cbrPersonId);
   };
   const ids = visible();
-  for (const id of ['grand','father','focus','spouse','aunt','uncle','one']) assert(ids.includes(id), id);
-  assert.deepEqual(tree.pending('father').map(link => link.id), ['five']);
-  assert(!ids.includes('cousin'));
+  for (const id of ['first','elder','great','grand','father','focus','spouse','aunt','uncle','one','five']) {
+    assert(ids.includes(id), id);
+  }
+  assert.deepEqual(tree.pending('elder').map(link => link.id), ['distant']);
   await tree.expand('uncle', view, 1);
-  await tree.expand('father', view, 1);
+  await tree.expand('elder', view, 1);
   assert(visible().includes('cousin'));
-  assert(visible().includes('five'));
+  assert(visible().includes('distant'));
 });
 
 test('paternal context stops at missing, competing, cyclic and non-biological links', async () => {
@@ -49,9 +54,20 @@ test('paternal context stops at missing, competing, cyclic and non-biological li
       if (id === 'self') return {id, gender:'female', family:{ancestors:[fathers, [{id:'grand'}]]}};
       return {id, gender:'male', family:id === 'adopter' ? {adopted_children:[{id:'self'}]} : {children:[{id:'self'}]}};
     }});
-    await tree.open('self', {view:{}, paternalDepth:2, fits:()=>true, update() {}});
+    await tree.open('self', {view:{}, paternalLine:true, fits:()=>true, update() {}});
     assert.equal(tree.project().activeRootId, treeId('self'));
   }
+});
+
+test('a daughter can supply the direct father link without mutating a one-sided summary or looping', async () => {
+  const father = {id:'father', gender:'male', family:{ancestors:[[{id:'daughter'}]]}};
+  const daughter = {id:'daughter', gender:'female', family:{ancestors:[[{id:'father'}]]}};
+  const tree = createCbrTree({load:async id => id === 'father' ? father : daughter});
+  await tree.open('daughter', {view:{}, paternalLine:true, fits:()=>false, update() {}});
+  const db = tree.project();
+  assert.equal(db.activeRootId, treeId('father'));
+  assert.deepEqual(db.people[db.activeRootId].children, [treeId('daughter')]);
+  assert.equal(father.family.children, undefined);
 });
 
 test('keeps the CBR profile link and structured title', () => {

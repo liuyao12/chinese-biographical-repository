@@ -43,17 +43,38 @@ function layoutFor(db, state) {
   });
 }
 
-function fits(state, db, candidate, nearby) {
-  if (session !== state) return false;
-  if (nearby) return true;
+// Measure in Jiāpu layout units. The earliest ancestor can be many screens
+// away, so use the requested person's position for both loading and scrolling.
+function focusFrame(nodes, focusId, rootId) {
+  const focus = nodes.find(node => node.id === focusId && !node.isSpouse);
+  if (!focus) return null;
+  const root = nodes.find(node => node.id === rootId);
+  const width = viewport.clientWidth / unit;
+  const height = viewport.clientHeight / unit - jiapuNode.rulerHeight;
+  const margin = 24;
+  const x = focus.x + jiapuNode.leftPad;
+  const y = focus.y + jiapuNode.topGap;
+  const left = Math.max(0, root.x - 96, Math.min(root.x + jiapuNode.leftPad - margin,
+    x + 410 - width), x - width / 2);
+  const top = Math.max(0, y - height / 2);
+  return {left, top, right:left + width, bottom:top + height};
+}
+
+function inFrame(node, frame) {
+  if (!node || !frame) return false;
+  const x = node.x + jiapuNode.leftPad;
+  const y = node.y + jiapuNode.topGap;
+  return x >= frame.left && x + 50 < frame.right && y >= frame.top && y + node.h <= frame.bottom;
+}
+
+function fits(state, db, candidate, owner) {
+  if (session !== state || state.interacted) return false;
+  const current = state.layout.nodes.find(node => node.id === owner && !node.isSpouse);
+  if (!inFrame(current, focusFrame(state.layout.nodes, state.focusId, db.activeRootId))) return false;
   const {nodes} = layoutFor(db, state);
-  const bottom = viewport.clientHeight / unit - jiapuNode.topGap - jiapuNode.rulerHeight;
-  const root = nodes.find(node => node.id === db.activeRootId);
-  const relative = nodes.find(node => node.id === candidate);
-  const left = Math.max(0, (root?.x || 0) - 96);
-  const right = left + viewport.clientWidth / unit;
-  return Boolean(relative && relative.x + relative.w >= left && relative.x < right
-    && nodes.every(node => node.y + node.h <= bottom));
+  const frame = focusFrame(nodes, state.focusId, db.activeRootId);
+  return inFrame(nodes.find(node => node.id === owner && !node.isSpouse), frame)
+    && inFrame(nodes.find(node => node.id === candidate), frame);
 }
 
 function branchAction(state, node) {
@@ -242,15 +263,8 @@ function focusNode(state) {
 }
 
 function center(state) {
-  const focus = focusNode(state);
-  if (!focus) return;
-  const root = state.layout.nodes.find(node => node.id === state.db.activeRootId);
-  const left = Math.max(0, root.x - 96, Math.min(root.x + jiapuNode.leftPad - 24,
-    focus.x + jiapuNode.leftPad + 410 - viewport.clientWidth / unit),
-    focus.x + jiapuNode.leftPad + 200 - viewport.clientWidth / unit);
-  const bottom = (focus.y + focus.h + jiapuNode.topGap + jiapuNode.rulerHeight) * unit;
-  const top = Math.max(0, bottom + 2 * jiapuNode.rowStep * unit - viewport.clientHeight);
-  viewport.scrollTo({left:left * unit, top});
+  const frame = focusFrame(state.layout.nodes, state.focusId, state.db.activeRootId);
+  if (frame) viewport.scrollTo({left:frame.left * unit, top:frame.top * unit});
 }
 
 function refresh(state, anchorKey = state.selectedKey, recenter = false) {
@@ -289,6 +303,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
 }
 
 async function navigate() {
+  if (session?.opening) sessions.delete(session.id);
   detailSelection = undefined;
   let id = '';
   try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
@@ -308,11 +323,11 @@ async function navigate() {
   sessions.set(id, state);
   statusText('Loading the family timeline…');
   try {
-    await state.tree.open(id, {view, paternalDepth:2,
-      fits:(db, candidate, nearby) => fits(state, db, candidate, nearby), update:() => refresh(state)});
+    await state.tree.open(id, {view, paternalLine:true, active:() => session === state,
+      fits:(db, candidate, owner) => fits(state, db, candidate, owner), update:() => refresh(state)});
     refresh(state);
   } catch {
-    sessions.delete(id);
+    if (sessions.get(id) === state) sessions.delete(id);
     if (session === state) {
       workspace.hidden = subject.hidden = true;
       statusText('This CBR profile could not be loaded.');

@@ -228,14 +228,14 @@ function createCbrTree(client) {
     return { activeRootId: root ? treeId(root) : '', people };
   }
 
-  async function loadBranches(id, links, onProgress = () => {}) {
+  async function loadBranches(id, links, onProgress = () => {}, active = () => true) {
     if (!links.length || loading.has(id)) return [];
     loading.add(id);
     failed.delete(id);
     if (!opened.has(id)) opened.set(id, new Set());
     const added = [];
     try {
-      for (let index = 0; index < links.length; index += REQUEST_BATCH) {
+      for (let index = 0; active() && index < links.length; index += REQUEST_BATCH) {
         const batch = links.slice(index, index + REQUEST_BATCH);
         const results = await Promise.all(batch.map(link =>
           client.load(link.id).catch(() => null)));
@@ -251,7 +251,6 @@ function createCbrTree(client) {
           added.push(profile.id);
         });
         onProgress();
-        if (failed.has(id)) break;
       }
     } finally {
       loading.delete(id);
@@ -260,15 +259,15 @@ function createCbrTree(client) {
   }
 
   return {
-    async open(rootId, { fits, update, view, paternalDepth = 0 }) {
+    async open(rootId, { fits, update, view, paternalLine = false, active = () => true }) {
       const profile = await client.load(rootId);
       root = rootId;
       profiles.set(rootId, profile);
       update();
-      let level = [rootId];
+      const ancestors = [];
       // Seed the path before applying the viewport budget. A younger child
       // can be far beyond the first screen of a large sibling group.
-      while (level.length <= paternalDepth) {
+      while (paternalLine && active()) {
         const fathers = profiles.get(root).family?.ancestors?.[0];
         if (fathers?.length !== 1) break;
         const [link] = publishedLinks(fathers);
@@ -276,31 +275,45 @@ function createCbrTree(client) {
         const father = await client.load(link.id).catch(() => null);
         if (!father || father.id !== link.id || father.gender === 'female' || father.gender === 'unknown') break;
         const child = directBranches(father).find(row => row.id === root);
-        if (!child || child.type !== 'child' || child.role === 'legal_or_dynastic') break;
-        profiles.set(father.id, father);
+        if (child && (child.type !== 'child' || child.role === 'legal_or_dynastic')) break;
+        // A direct father assertion can be published on the child's side
+        // alone. Reflect it in this view without altering the cached summary.
+        const children = father.family?.children || [];
+        if (!child && children.some(row => row.id === root)) break;
+        profiles.set(father.id, child ? father : {...father, family:{
+          ...father.family, children:[...children, {id:root, label:profiles.get(root).label}],
+        }});
         opened.set(father.id, new Set([root]));
         root = father.id;
-        level.push(root);
+        ancestors.push(root);
+        update();
       }
-      if (level.length > 1) update();
-      const lineage = new Set(level);
-      const visited = new Set(lineage);
+      // Every generation gets its sibling rows, even beyond the screen.
+      // Their households stay pending until visible or explicitly expanded.
+      let level = [rootId, ...ancestors];
+      const visited = new Set(level);
+      for (const owner of ancestors) {
+        if (!active()) return;
+        const siblings = pending(owner, view).filter(link => link.type === 'child');
+        const added = await loadBranches(owner, siblings, update, active);
+        for (const id of added) {
+          if (!visited.has(id)) {
+            visited.add(id);
+            level.push(id);
+          }
+        }
+      }
       while (level.length) {
         const next = [];
         for (const owner of level) {
+          if (!active()) return;
           const selection = [];
-          const branches = pending(owner, view);
-          // Give ancestors' other children priority over long consort lists.
-          if (owner !== rootId && lineage.has(owner)) {
-            branches.sort((a, b) => Number(b.type === 'child') - Number(a.type === 'child'));
-          }
-          for (const link of branches) {
+          for (const link of pending(owner, view)) {
             const preview = [...selection, { owner, link }];
-            const nearby = lineage.size > 1 && lineage.has(owner) && selection.length < 4;
-            if (!fits(project(preview), treeId(link.id), nearby)) break;
+            if (!fits(project(preview), treeId(link.id), treeId(owner))) break;
             selection.push({ owner, link });
           }
-          const added = await loadBranches(owner, selection.map(row => row.link), update);
+          const added = await loadBranches(owner, selection.map(row => row.link), update, active);
           for (const id of added) {
             if (!visited.has(id)) {
               visited.add(id);
