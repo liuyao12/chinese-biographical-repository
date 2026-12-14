@@ -260,20 +260,44 @@ function createCbrTree(client) {
   }
 
   return {
-    async open(rootId, { fits, update, view }) {
+    async open(rootId, { fits, update, view, paternalDepth = 0 }) {
       const profile = await client.load(rootId);
       root = rootId;
       profiles.set(rootId, profile);
       update();
       let level = [rootId];
-      const visited = new Set(level);
+      // Seed the path before applying the viewport budget. A younger child
+      // can be far beyond the first screen of a large sibling group.
+      while (level.length <= paternalDepth) {
+        const fathers = profiles.get(root).family?.ancestors?.[0];
+        if (fathers?.length !== 1) break;
+        const [link] = publishedLinks(fathers);
+        if (!link || link.role === 'legal_or_dynastic' || profiles.has(link.id)) break;
+        const father = await client.load(link.id).catch(() => null);
+        if (!father || father.id !== link.id || father.gender === 'female' || father.gender === 'unknown') break;
+        const child = directBranches(father).find(row => row.id === root);
+        if (!child || child.type !== 'child' || child.role === 'legal_or_dynastic') break;
+        profiles.set(father.id, father);
+        opened.set(father.id, new Set([root]));
+        root = father.id;
+        level.push(root);
+      }
+      if (level.length > 1) update();
+      const lineage = new Set(level);
+      const visited = new Set(lineage);
       while (level.length) {
         const next = [];
         for (const owner of level) {
           const selection = [];
-          for (const link of pending(owner, view)) {
+          const branches = pending(owner, view);
+          // Give ancestors' other children priority over long consort lists.
+          if (owner !== rootId && lineage.has(owner)) {
+            branches.sort((a, b) => Number(b.type === 'child') - Number(a.type === 'child'));
+          }
+          for (const link of branches) {
             const preview = [...selection, { owner, link }];
-            if (!fits(project(preview), treeId(link.id))) break;
+            const nearby = lineage.size > 1 && lineage.has(owner) && selection.length < 4;
+            if (!fits(project(preview), treeId(link.id), nearby)) break;
             selection.push({ owner, link });
           }
           const added = await loadBranches(owner, selection.map(row => row.link), update);

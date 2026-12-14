@@ -118,6 +118,10 @@
 }
 button.timeline-person, button.jiapu-icon { cursor: pointer; }
 .timeline-person { inset: 0; text-align: start; }
+.timeline-person[aria-pressed="true"] {
+  --node-border: #315949;
+  --node-edge: calc(4 * var(--jiapu-unit));
+}
 .jiapu-node-background { position: absolute; inset: 0; background: var(--node-fill); pointer-events: none; }
 .jiapu-edge { position: absolute; background: var(--node-border); z-index: 2; }
 .jiapu-edge.top { inset: 0 0 auto; height: var(--node-edge); }

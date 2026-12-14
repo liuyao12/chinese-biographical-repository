@@ -2,7 +2,57 @@ import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-timeline.js';
 import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
-import {createCbrTree, publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
+import {createCbrTree, publishedYear, treeId} from '../assets/jiapu/layout/cbr-tree.js';
+
+test('a focused grandchild retains the paternal path, collateral children and spouse on a narrow screen', async () => {
+  const links = (...ids) => ids.map(id => ({id}));
+  const child = father => ({ancestors:[links(father)]});
+  const rows = {
+    grand:{...child('great'), children:links('aunt', 'uncle', 'father')},
+    father:{...child('grand'), children:links('one', 'two', 'three', 'four', 'five', 'focus')},
+    focus:{...child('father'), spouses:links('spouse')},
+    one:child('father'), two:child('father'), three:child('father'), four:child('father'), five:child('father'),
+    aunt:child('grand'), uncle:{...child('grand'), children:links('cousin')}, cousin:child('uncle'), spouse:{},
+  };
+  const requests = [];
+  const tree = createCbrTree({load:async id => {
+    requests.push(id);
+    return {id, label:id, gender:['aunt', 'spouse'].includes(id) ? 'female' : 'male', family:rows[id]};
+  }});
+  const view = {showSpouses:true, showTimeline:true, showMaternal:false};
+  await tree.open('focus', {view, paternalDepth:2, fits:(_db, _id, nearby) => nearby, update() {}});
+  const db = tree.project();
+  assert.equal(db.activeRootId, treeId('grand'));
+  assert.deepEqual(requests.slice(0, 3), ['focus', 'father', 'grand']);
+  assert(!requests.includes('great'));
+  assert.equal(new Set(requests).size, requests.length);
+  const visible = () => {
+    const data = tree.project();
+    return calculateLayout(data, {...view, rootId:data.activeRootId, focusPersonId:treeId('focus'),
+      collapsedNodes:[]}).nodes.map(node => data.people[node.id].cbrPersonId);
+  };
+  const ids = visible();
+  for (const id of ['grand','father','focus','spouse','aunt','uncle','one']) assert(ids.includes(id), id);
+  assert.deepEqual(tree.pending('father').map(link => link.id), ['five']);
+  assert(!ids.includes('cousin'));
+  await tree.expand('uncle', view, 1);
+  await tree.expand('father', view, 1);
+  assert(visible().includes('cousin'));
+  assert(visible().includes('five'));
+});
+
+test('paternal context stops at missing, competing, cyclic and non-biological links', async () => {
+  for (const fathers of [[], [{id:'a'}, {id:'b'}], [{id:'a', cycle:true}], [{id:'a', unavailable:true}],
+    [{id:'a', role:'legal_or_dynastic'}], [{id:'self'}], [{id:'missing'}], [{id:'adopter'}]]) {
+    const tree = createCbrTree({load:async id => {
+      if (id === 'missing') throw Error('offline');
+      if (id === 'self') return {id, gender:'female', family:{ancestors:[fathers, [{id:'grand'}]]}};
+      return {id, gender:'male', family:id === 'adopter' ? {adopted_children:[{id:'self'}]} : {children:[{id:'self'}]}};
+    }});
+    await tree.open('self', {view:{}, paternalDepth:2, fits:()=>true, update() {}});
+    assert.equal(tree.project().activeRootId, treeId('self'));
+  }
+});
 
 test('keeps the CBR profile link and structured title', () => {
   assert.equal(timelineURL('abc_def_ghi_α'), 'timeline.html#abc_def_ghi_%CE%B1');

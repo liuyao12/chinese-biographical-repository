@@ -3,7 +3,7 @@ import {applyTranslations, bindText, t, ui} from './i18n.js';
 import {loadPersonSummary} from './person-summary.js';
 import {timelineName, timelineURL, titlePeriods} from './cbr-family-timeline.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
-import {createCbrTree} from './jiapu/layout/cbr-tree.js';
+import {createCbrTree, treeId} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
 const byId = id => document.getElementById(id);
@@ -38,13 +38,14 @@ async function load(id) {
 
 function layoutFor(db, state) {
   return calculateLayout(db, {
-    ...view, rootId:db.activeRootId, collapsedNodes:[...state.collapsed],
+    ...view, rootId:db.activeRootId, focusPersonId:state.focusId, collapsedNodes:[...state.collapsed],
     duplicateExpandedKeys:[...state.duplicates],
   });
 }
 
-function fits(state, db, candidate) {
+function fits(state, db, candidate, nearby) {
   if (session !== state) return false;
+  if (nearby) return true;
   const {nodes} = layoutFor(db, state);
   const bottom = viewport.clientHeight / unit - jiapuNode.topGap - jiapuNode.rulerHeight;
   const root = nodes.find(node => node.id === db.activeRootId);
@@ -236,9 +237,20 @@ function updateDetails(state, node, openProfile = false) {
   }
 }
 
-function center(state = session) {
-  const root = state?.layout?.nodes.find(node => node.id === state.db.activeRootId);
-  if (root) viewport.scrollTo({left:Math.max(0, root.x - 96) * unit, top:0});
+function focusNode(state) {
+  return state.layout.nodes.find(node => node.id === state.focusId && !node.isSpouse);
+}
+
+function center(state) {
+  const focus = focusNode(state);
+  if (!focus) return;
+  const root = state.layout.nodes.find(node => node.id === state.db.activeRootId);
+  const left = Math.max(0, root.x - 96, Math.min(root.x + jiapuNode.leftPad - 24,
+    focus.x + jiapuNode.leftPad + 410 - viewport.clientWidth / unit),
+    focus.x + jiapuNode.leftPad + 200 - viewport.clientWidth / unit);
+  const bottom = (focus.y + focus.h + jiapuNode.topGap + jiapuNode.rulerHeight) * unit;
+  const top = Math.max(0, bottom + 2 * jiapuNode.rowStep * unit - viewport.clientHeight);
+  viewport.scrollTo({left:left * unit, top});
 }
 
 function refresh(state, anchorKey = state.selectedKey, recenter = false) {
@@ -249,7 +261,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   state.layout = layoutFor(state.db, state);
   const {nodes} = state.layout;
   if (!nodes.length) return;
-  const selected = nodes.find(node => node.renderKey === state.selectedKey) || nodes[0];
+  const selected = nodes.find(node => node.renderKey === state.selectedKey) || focusNode(state) || nodes[0];
   state.selectedKey = selected.renderKey;
   const active = document.activeElement;
   const activeKey = active?.dataset.key;
@@ -259,7 +271,9 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   subject.textContent = timelineName(profiles.get(state.id));
   workspace.hidden = subject.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
-  if (previous && current && !recenter) {
+  if (state.opening && !state.interacted) {
+    center(state);
+  } else if (previous && current && !recenter) {
     viewport.scrollLeft = scrollLeft + (current.x - previous.x) * unit;
     viewport.scrollTop = scrollTop + (current.y - previous.y) * unit;
   } else if (recenter || !previous) {
@@ -289,12 +303,13 @@ async function navigate() {
     refresh(session, undefined, true);
     return;
   }
-  const state = {id, tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), openProfiles:new Set(), opening:true};
+  const state = {id, focusId:treeId(id), tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), openProfiles:new Set(), opening:true};
   session = state;
   sessions.set(id, state);
   statusText('Loading the family timeline…');
   try {
-    await state.tree.open(id, {view, fits:(db, candidate) => fits(state, db, candidate), update:() => refresh(state)});
+    await state.tree.open(id, {view, paternalDepth:2,
+      fits:(db, candidate, nearby) => fits(state, db, candidate, nearby), update:() => refresh(state)});
     refresh(state);
   } catch {
     sessions.delete(id);
@@ -314,6 +329,7 @@ workspace.addEventListener('click', async event => {
   const node = state.layout.nodes.find(candidate => candidate.renderKey === button.dataset.key);
   if (!node) return;
   const action = button.dataset.action;
+  state.interacted = true;
   if (action === 'select') {
     state.selectedKey = node.renderKey;
     for (const control of viewport.querySelectorAll('.timeline-person')) {
@@ -339,7 +355,19 @@ workspace.addEventListener('click', async event => {
   }
 });
 detailRetry.addEventListener('click', () => { if (detailSelection) void loadDetails(detailSelection); });
-byId('timeline-center').addEventListener('click', () => center());
+byId('timeline-center').addEventListener('click', () => {
+  if (!session?.layout) return;
+  // A collapsed parent can hide the requested person. Reopen only that path.
+  let id = session.focusId;
+  const seen = new Set();
+  while (id && id !== session.db.activeRootId && !seen.has(id)) {
+    seen.add(id);
+    id = session.db.people[id]?.bioFatherId;
+    session.collapsed.delete(id);
+  }
+  session.selectedKey = undefined;
+  refresh(session, undefined, true);
+});
 window.addEventListener('hashchange', navigate);
 window.addEventListener('resize', () => {
   const next = displayUnit();
