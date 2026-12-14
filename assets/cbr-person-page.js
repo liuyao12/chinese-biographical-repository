@@ -7,6 +7,15 @@ import {timelineURL} from './cbr-family-timeline.js';
 
 let request = 0;
 
+// Study links describe the scope of the essays, not genealogical assertions.
+const tangStudies = new Map([
+  ...['2b3_f0j_0m0_W', 'b5k_p1i_l80', 'jfc_60h_qc4', 'kyi_irf_07b'].map(id => [id, 'dou']),
+  ...['6qq_rkp_x1d_Q', 'vm8_svj_ybr', '5zm_9fi_d2k'].map(id => [id, 'suian']),
+  ...['6qq_rkp_x1d_P', 'bcd_tek_7jh', 'd3o_c06_5hf'].map(id => [id, 'nanping']),
+  ...['6qq_rkp_x1d_T', 'moi_onc_35r', 'ei2_ock_rn4', '2b3_f0j_0m0_X'].map(id => [id, 'chai']),
+  ...['6qq_rkp_x1d_Φ', 'wt2_qfn_kqm', 'q5x_ixn_ueb', '6qq_rkp_x1d_Π', 'xja_vv8_8y1', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
+]);
+
 function setReturnLink(person) {
   const back = document.getElementById('cbr-person-table-back');
   if (!back) return;
@@ -34,6 +43,8 @@ function disclosures(root) {
 function addSectionNavigation(root, person) {
   const sections = [['person-family','Family members'], ['profile-passage-citations','Passage citations'], ['profile-table-citations','Table citations'], ['person-references','Contextual mentions']];
   const links = [`<a class="profile-timeline-link" href="${escapeHTML(timelineURL(person.id))}">${ui('Family timeline')}</a>`];
+  const study = tangStudies.get(person.id);
+  if (study) links.push(`<a class="profile-study-link" href="tang-families.html#${study}">${ui('Tang family studies')}</a>`);
   for (const [name, label] of sections) {
     const section = root.querySelector('.' + name);
     if (!section) continue;

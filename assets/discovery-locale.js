@@ -1,4 +1,9 @@
 export default {
+  'Five studies of early Tang princesses and their husbands →':'史料考讀 · 初唐公主與駙馬五篇 →',
+  'Tang family studies':'唐代家族考讀',
+  'Studies':'篇目',
+  'Profiles in this study':'相關人物',
+  'Back to contents ↑':'回到篇目 ↑',
   'Select an underlined name to see its profile and sources.':'點選有底線的人名，可查閱人物資料與出處。',
   'Tables in other histories':'他書史表',
   'Contextual mentions':'脈絡指稱',
