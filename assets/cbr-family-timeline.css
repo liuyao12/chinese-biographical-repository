@@ -54,7 +54,10 @@
 .timeline-legend i { width: 1rem; border-top: 2px solid #4f595f; }
 .timeline-legend .timeline-spouse { border-top: 2px solid #b5c2bf; }
 .timeline-legend .timeline-adoptive { border-top: 2px solid #b5c2bf; }
-.timeline-legend .timeline-title-key { border-top: 4px solid #ffd400; }
+.timeline-legend .timeline-title-key { border-top: 7px solid #ffd400; }
+.timeline-legend .timeline-heir-key { border-top: 7px solid #29c2b8; }
+.timeline-legend .timeline-office-key { border-top: 7px solid #cce05c; }
+.timeline-legend .timeline-empress-key { border-top: 7px solid #e9a85c; }
 .timeline-scroll { position: relative; height: var(--timeline-scroll-height); overflow: auto; }
 .timeline-scroll:focus-visible { outline: 2px solid #8a533d; outline-offset: -2px; }
 .timeline-canvas {
@@ -136,7 +139,10 @@ button.timeline-person, button.jiapu-icon { cursor: pointer; }
 }
 .jiapu-title-band { z-index: 1; background: var(--title-fill); border-radius: var(--node-edge); }
 .jiapu-title-band.point { background: var(--title-edge); border-radius: var(--jiapu-unit); }
+.timeline-posthumous { color: #68574b; font-size: .78em; margin-right: .32em; }
 .jiapu-title-band.on-end { z-index: 3; }
+/* Keep a one-year reign visible when another rank shares its year. */
+.jiapu-title-band.point[data-event="皇帝"] { z-index: 4; }
 .jiapu-title-cap { position: absolute; width: var(--node-edge); inset-block: 0; background: var(--title-edge); }
 .jiapu-title-cap.start { left: 0; }
 .jiapu-title-cap.end { right: 0; }
@@ -235,6 +241,18 @@ span.jiapu-icon { pointer-events: none; }
 .timeline-details dl { grid-template-columns: max-content minmax(0, 1fr); gap: .45rem .7rem; font-size: .84rem; }
 .timeline-details dd { overflow-wrap: anywhere; }
 .timeline-holdings { list-style: none; padding: 0; font-size: .82rem; }
+.timeline-events { margin: .9rem 0; }
+.timeline-events > small { display: block; font-size: .74rem; color: #58655e; }
+.timeline-events ul { margin: 0 0 .32rem; }
+.timeline-events li small { font-size: .8rem; font-variant-numeric: tabular-nums; }
+.timeline-events li i {
+  display: inline-block;
+  width: .68rem;
+  height: .68rem;
+  margin-right: .45rem;
+  background: var(--event-color);
+  box-shadow: inset 0 0 0 1px #0001;
+}
 .timeline-holdings li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .4rem; border-top: 1px solid #e4e0d5; padding: .3rem 0; }
 .timeline-detail-actions { display: flex; align-items: flex-start; flex-wrap: wrap; gap: .4rem; padding-top: .4rem; }
 .timeline-detail-actions a:first-child { background: #355849; color: #fffdf8; border-color: #355849; }

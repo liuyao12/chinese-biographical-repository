@@ -66,11 +66,11 @@ function qualifyTitle(title, dynasty) {
 
 function cbrTitleEventName(holding) {
   const title = holding.title.trim();
-  const rank = /(?:太皇太后|皇太后|太后|太上皇|皇帝|帝|皇后|太子|公主|國公|郡公|郡王|親王|王|公|侯|伯|子|男)$/.exec(title)?.[0];
+  const rank = /(?:太皇太后|皇太后|太后|太上皇|皇帝|帝|皇后|太子|皇太弟|皇太孫|公主|國公|郡公|郡王|親王|攝政王|王|公|侯|伯|子|男|宰相|貴妃|妃|嬪)$/.exec(title)?.[0];
   if (rank === '太后') return '皇太后';
-  if (rank === '帝') return '皇帝';
+  if (rank === '帝' || rank === '皇帝') return holding.kind === 'imperial_rank' ? '皇帝' : '';
   return rank || (holding.kind === 'noble_rank' ? '侯'
-    : holding.kind === 'royal_rank' ? '王' : '皇帝');
+    : holding.kind === 'royal_rank' ? '王' : '');
 }
 
 function cbrTitleEvents(profile) {
@@ -79,7 +79,9 @@ function cbrTitleEvents(profile) {
   return (Array.isArray(profile.title_holdings) ? profile.title_holdings : []).flatMap(holding => {
     if (typeof holding?.title !== 'string' || !holding.title.trim()
       || typeof holding.id !== 'string' || !holding.id
-      || !['imperial_rank', 'royal_rank', 'noble_rank'].includes(holding.kind)
+      || holding.posthumous || holding.isPosthumous || /^(追|贈|諡)/.test(holding.title.trim())
+      || ['attestation','posthumous_grant'].includes(holding.mode)
+      || !['imperial_rank', 'royal_rank', 'noble_rank', 'office'].includes(holding.kind)
       || !validYear(holding.start_year) || !validYear(holding.end_year) || holding.start_year > holding.end_year) return [];
     const title = qualifyTitle(holding.title.trim(), holding.dynasty);
     const year = holding.start_year === holding.end_year
@@ -87,7 +89,9 @@ function cbrTitleEvents(profile) {
     const key = JSON.stringify([title, year]);
     if (seen.has(key)) return [];
     seen.add(key);
-    return [{ id: 'cbr-' + holding.id, cbrHoldingId: holding.id, name: cbrTitleEventName(holding), title, year }];
+    const name = cbrTitleEventName(holding);
+    return name ? [{ id: 'cbr-' + holding.id, cbrHoldingId: holding.id, name, title, year,
+      startYear:holding.start_year, endYear:holding.end_year }] : [];
   });
 }
 
@@ -132,12 +136,12 @@ function toTreePerson(profile) {
   const mother = publishedLinks(family.mother);
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
-    title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
+    title: qualifyTitle(title, name?.dynasty) || profile.timelineTitle || '', firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
     addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''), bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',
     adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),
-    children: [], spouses: [], events: cbrTitleEvents(profile)
+    children: [], spouses: [], events: profile.timelineEvents || cbrTitleEvents(profile)
   };
 }
 
@@ -334,4 +338,4 @@ function createCbrTree(client) {
   };
 }
 
-export { createCbrTree, treeId, publishedYear };
+export { createCbrTree, treeId, publishedYear, cbrTitleEvents };

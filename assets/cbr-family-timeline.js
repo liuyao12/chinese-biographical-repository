@@ -13,6 +13,7 @@ export function titlePeriods(person) {
 }
 
 export function timelineName(person) {
+  if (person.timelineTitle) return person.timelineTitle + ' ' + (person.heading || person.label);
   const names = person.name || {};
   const clanLabel = names.surname && !names.ming && person.label?.startsWith(names.surname + '氏')
     ? names.surname + '氏' : '';
