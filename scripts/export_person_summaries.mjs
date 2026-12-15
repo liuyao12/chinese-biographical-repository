@@ -1,4 +1,6 @@
 import fs from 'node:fs/promises';
+import {directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
+import {readings} from '../assets/xiao-readings.js';
 import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
 import {indexDemographicReadings, summarizeDemographics} from '../assets/person-demographics.js';
@@ -89,6 +91,7 @@ export async function generator(root) {
  const active = new Set(await activeIds(root));
  const titleDynasties = await loadTitleDynasties(root);
  const seenTitleClaims = new Set();
+ const seenDirectoryReadings = new Set();
  let demographicReadings = new Map();
  try {
    demographicReadings = indexDemographicReadings(JSON.parse(await fs.readFile(
@@ -322,12 +325,28 @@ delete out.identity_distinctions_present;
   }
   out.life.birth = compactDates(out.life.birth);
   out.life.death = compactDates(out.life.death);
-
-
-out.life.ages=out.life.ages.filter(e=>e.label);
+  const reading = directoryReading(p);
+  if (reading) {
+    seenDirectoryReadings.add(reading.id);
+    if (reading.surname && !name.coreConflict) {
+      const resolved = directoryName(reading, out.name);
+      if (resolved !== out.name) {
+        out.name = resolved;
+        const personal = resolved.surname + (resolved.ming || '氏');
+        out.heading = [resolved.title, personal].filter(Boolean).join(' ');
+      }
+    }
+    // Preserve conflicting and undated source reports in the full profile.
+    const death = directoryDeath(reading, out.life.death);
+    if (death) out.life.death = [death];
+  }
+  out.life.ages=out.life.ages.filter(e=>e.label);
   return out;
  }
  return {load,project,assertSourceReadings() {
+   for (const id of Object.keys(readings)) {
+     if (active.has(id) && !seenDirectoryReadings.has(id)) throw Error('unresolved directory citation: ' + id);
+   }
    for (const key of titleDynasties.keys()) {
      if (!seenTitleClaims.has(key)) throw Error('unresolved title dynasty citation: ' + key);
    }

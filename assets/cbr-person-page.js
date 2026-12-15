@@ -1,6 +1,7 @@
 import {linkSources} from './ren-wen-crossrefs.js';
 import {portraitHTML, portraitSources} from './portrait.js';
 import {summarizeNameComponents} from './name-components.js';
+import {directoryReading} from './directory-reading.js';
 import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
@@ -72,7 +73,7 @@ function addSectionNavigation(root, person) {
   const id = person.canonical_person_id || person.id;
   const top = document.createElement('div');
   top.className = 'rw-person-top';
-  top.innerHTML = portraitHTML(id,names?.surname,person.label) + '<div></div>';
+  top.innerHTML = portraitHTML(id,names?.surname || directoryReading(person)?.surname,person.label) + '<div></div>';
   heading.before(top);
   top.lastElementChild.append(heading,nav);
   top.insertAdjacentHTML('afterend',portraitSources(id));

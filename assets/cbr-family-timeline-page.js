@@ -92,13 +92,12 @@ function branchAction(state, node) {
   return null;
 }
 
-function labelHTML(node, profile) {
+function labelHTML(node) {
   const name = node.hideNameText ? '' : (node.nameText || node.rawNameText || '');
   const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
     h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
     h(node.relationshipCaptionSuffix || '') + '</span>' : '';
-  return (profile.posthumousImperial ? '<span class="timeline-posthumous">' + ui('Posthumous') + '</span>' : '') +
-    (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
+  return (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
     (node.hometownPrefix ? '<span class="jiapu-hometown">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
     '<span class="jiapu-name">' + h(name) + '</span>' +
     (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '') +
@@ -144,7 +143,7 @@ function nodeHTML(state, node) {
       '" aria-label="' + h(t(action.label) + ' · ' + name) + '"' + iconStyle +
       (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
     : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
-  const label = labelHTML(node, profiles.get(source));
+  const label = labelHTML(node);
   return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
     '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
     ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
@@ -236,13 +235,13 @@ function eventsHTML(profile) {
   const events = profile.timelineEvents;
   if (profile.honourSource && profile.posthumousImperial) {
     const [book, url] = profile.honourSource;
-    return '<p class="timeline-events">' + ui('Posthumous') + ' · <a href="' + h(url) + '">《' + h(book) + '》</a></p>';
+    return '<p class="timeline-events">' + ui('Sources') + ' · <a href="' + h(url) + '">《' + h(book) + '》</a></p>';
   }
   if (!events.length) return '';
   const items = events.map(event => {
     const {name,title,startYear,endYear,posthumous,passages} = event;
     const color = getEventColors(event,true).edge;
-    const kind = posthumous ? ui(/帝$/.test(title) ? 'Posthumous' : 'Posthumous grant') :
+    const kind = posthumous ? ui('Posthumous grant') :
       name === '皇帝' ? ui('Reign') : h(name);
     const style = title !== name && title !== '皇帝' ? ' · ' + h(title) : '';
     const dates = [startYear, ...(endYear === startYear ? [] : [endYear])].map((year,i) => {

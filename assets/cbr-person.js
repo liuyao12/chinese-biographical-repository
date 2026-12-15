@@ -1,3 +1,4 @@
+import {directoryDeath, directoryName, directoryReading} from './directory-reading.js';
 import {loadPersonSummary, personSummaryCard} from './person-summary.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {declinedNobleOutcomeUnreported,nobleHouseholds} from './noble-declination.js';
@@ -100,6 +101,30 @@ export function titleUsageHTML(usages = [], full = false, sources = []) {
   }).join('');
 }
 
+function directoryEvidence(reading, life, heading) {
+  if (!reading) return '';
+  const {source, note, references} = reading;
+  const death = directoryDeath(reading, life.death.map(e => ({
+    year_label:lifeYearLabel(e), choice:e.choice
+  })));
+  const lines = references.map(({page,revision,line,heading:yearLine}) =>
+    '<a href="https://zh.wikisource.org/w/index.php?oldid=' + revision + '" target="_blank" rel="noopener">' +
+    h(page.replace(' (維基文庫點校本)/',' · ')) + '</a>（原始碼第' + line + '行' +
+    (yearLine ? '，年題第' + yearLine + '行' : '') + '）');
+  for (const [title,href] of reading.studies || []) {
+    lines.push('<a href="' + h(href) + '" target="_blank" rel="noopener">' + h(title) + '</a>');
+  }
+  const url = sourcePassageURL(source);
+  const link = url ? '<a href="' + h(url) + '">' + (reading.event ? '卒事原文' : '人物原文') + '</a>' : '';
+  const date = death ? '<strong>' + h(death.year_label) + '</strong>' + (death.source_date ? ' · ' + h(death.source_date) : '') : '';
+  return '<dt>' + (death ? '卒' : references.length ? '卒年待考' : '姓名') +
+    '</dt><dd class="directory-evidence">' + (date || h(heading)) +
+    '<details><summary>目錄考訂 · 暫定</summary>' +
+    (reading.surname ? '<p>姓名依人物條目與原文分列，原稱仍見下文。</p>' : '') +
+    (note ? '<p>' + h(note) + '</p>' : '') + link +
+    lines.map(line => '<p>' + line + '</p>').join('') + '</details></dd>';
+}
+
 export function personCard(p, full = false, sourceRef = 'main', family = null, mention = null, {showHeading = true} = {}) {
   const evidenceLinks = evidence => sourceEvidenceLinks(evidence, p.sources || []);
   const evidenceQuotes = e => `<blockquote>${h(e.quote)}</blockquote>` + (e.kind === 'table_cell' && e.subject_quote ? `<blockquote class="person-table-subject-quote">${h(e.subject_quote)}</blockquote>` : '');
@@ -143,10 +168,14 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   }).filter(Boolean);
   const successionHTML=successions.length?`<section class="person-title-successions"><h4>來源所記承襲</h4>${successions.join('')}</section>`:'';
   const nameDisplay = summarizeNameComponents(p.name_components, p.preferred_name_component_readings);
-  const {names, records:components, conflicts:nameConflicts} = nameDisplay;
+  const {records:components, conflicts:nameConflicts} = nameDisplay;
+  const reading = directoryReading(p);
+  const names = nameDisplay.coreConflict ? nameDisplay.names : directoryName(reading, nameDisplay.names);
   const preserveLabelForPartialName = Boolean(names && !names.clan_style?.value && !names.full_name && !names.hala && names.ming && !names.surname && p.label?.endsWith(names.ming) && p.label.length > names.ming.length);
   const personalName = displayPersonalName(names);
-  const heading = preserveLabelForPartialName ? p.label : names && nameDisplay.canHead ? `${names.title || ''} ${personalName}`.trim() || p.label : p.label;
+  const heading = names !== nameDisplay.names
+    ? [names.title, names.surname + (names.ming || '氏')].filter(Boolean).join(' ')
+    : preserveLabelForPartialName ? p.label : names && nameDisplay.canHead ? `${names.title || ''} ${personalName}`.trim() || p.label : p.label;
   const additional = names ? nameAliases(names) : [];
   const componentAlternatives = components.flatMap(x => x.component_alternatives || []).map(a => {
     const c=a.components || {}, labels=[['surname','Surname'],['ming','Given name'],['zi','Courtesy name']].filter(([k])=>c[k]).map(([k,label])=>`${ui(label)} ${h(c[k])}`);
@@ -341,7 +370,8 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     return label && x.place?.source_name ? label + '：' + x.place.source_name : x.term;
   };
   const ageApproximation = age => ['adjacent_age_numbers', 'quoted_kin_age_designation'].includes(age.approximation?.kind) ? `（${ui('Source age approximation')}）` : '';
-  const lifeRows = lifeRow('生', life.birth) + lifeRow('卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(ageLabel(e))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
+  const lifeRows = lifeRow('生', life.birth) + directoryEvidence(reading, life, heading)
+    + lifeRow(reading?.year ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(ageLabel(e))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
   const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${lifeRows}</dl></section>` : '';
   const orderDecisions = p.relative_birth_order_decisions || [];
   const orderWarning = orderDecisions.length ? `<section class="person-relative-order-decisions"><p>${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>${full ? orderDecisions.map(d => `<details><summary>${ui('Age-order accounts and sources')}</summary><p>${h(d.rationale)}</p>${d.claims.map(c => `<blockquote>${h(c.witness.quote)}</blockquote><p><a href="${h(c.witness.fixed_url)}" target="_blank" rel="noopener">${ui('Fixed source text')}</a></p>`).join('')}</details>`).join('') : ''}</section>` : '';

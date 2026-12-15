@@ -138,7 +138,6 @@ button.timeline-person, button.jiapu-icon { cursor: pointer; }
 }
 .jiapu-title-band { z-index: 1; background: var(--title-fill); border-radius: var(--node-edge); }
 .jiapu-title-band.point { background: var(--title-edge); border-radius: var(--jiapu-unit); }
-.timeline-posthumous { color: #68574b; font-size: .78em; margin-right: .32em; }
 .jiapu-title-band.on-end { z-index: 3; }
 /* Keep a one-year reign visible when another rank shares its year. */
 .jiapu-title-band.point[data-event="皇帝"] { z-index: 4; }
@@ -251,7 +250,6 @@ span.jiapu-icon { pointer-events: none; }
 .jp-chip { border: 1px solid var(--event); border-radius: 50px; display: inline-flex; overflow: hidden; font-size: 13px; }
 .jp-chip b { background: var(--event); font-weight: normal; padding: 0 7px; }
 .jp-chip time { padding: 0 7px 0 5px; font: 12px/1.6 Consolas,monospace; }
-.jp-honour { background: #ecebea; border-radius: 4px; padding: 1px 6px; }
 .timeline-details dl { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 5px 10px; font-size: 13px; }
 .timeline-details dd { margin: 0; overflow-wrap: anywhere; }
 .timeline-parent-links { margin: 0 0 14px; color: var(--muted); }

@@ -73,7 +73,9 @@ export function eventColor(event) {
 }
 
 function eventChip(event) {
-  const label = event.posthumous ? '追 ' + event.title : event.name;
+  const label = event.posthumous
+    ? (/帝$/.test(event.title) ? event.title : '追 ' + event.title)
+    : event.name;
   return '<span class="jp-chip" style="--event:' + eventColor(event) + '" title="' + h(event.title) +
     '"><b>' + h(label) + '</b><time>' + h(event.year.replace('~','–')) + '</time></span>';
 }
@@ -99,7 +101,6 @@ export function profilePanel(profile, stateId, orderRows) {
   const source = '<a href="person.html#' + encodeURIComponent(profile.id) + '" title="' +
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
   const events = p.events.map(eventChip).join('');
-  const posthumous = profile.honourSource && profile.posthumousImperial ? '<span class="jp-honour">' + ui('Posthumous') + '</span>' : '';
   return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
     '<div><div class="jp-place">' + h(p.hometown.join(' · ')) +
     (p.hometownDisplay && !p.hometown.includes(p.hometownDisplay) ? ' ' + h(p.hometownDisplay) : '') + '</div>' +
@@ -110,7 +111,7 @@ export function profilePanel(profile, stateId, orderRows) {
     '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div></div></div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
-    personDates(p,profile) + '<div class="jp-events">' + posthumous + events +
+    personDates(p,profile) + '<div class="jp-events">' + events +
     '<button type="button" data-panel="add">＋' + ui('Event') + '</button></div>' +
     (orderRows ? '<dl class="timeline-parent-links">' + orderRows + '</dl>' : '') +
     '<div id="jp-relatives"></div>';
