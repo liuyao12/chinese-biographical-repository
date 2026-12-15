@@ -1,4 +1,12 @@
 export default {
+  'Initial from display label':'據標籤取字，姓氏待核',
+  'Surname unrecorded':'姓氏未詳',
+  'Ming painting':'明人繪',
+  'Qing painting':'清人繪',
+  'Attributed to the Tang':'傳唐人繪',
+  'Portrait sources':'畫像出處',
+  'Change of given name':'改名',
+  'End year excluded':'（不含迄年）',
   'Texts':'文獻',
   'Excavated inscriptions':'出土銘刻',
   'Name, alias or CBR ID':'姓名、異名或 CBR ID',

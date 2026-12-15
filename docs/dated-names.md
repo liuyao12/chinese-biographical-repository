@@ -3,6 +3,16 @@
 `[縣名或氏族] 姓名` 是人物標頭；字、號、諡用獨立小字字段。完顏等氏族不是出生地。
 完整籍貫／旗籍保存原始有據陳述；不得由縣籍推造民籍或由旗籍推造佐領。
 
+## CBR 多值與顯示
+
+同一人物在不同見證、不同時期或不同親屬範圍可有多筆記錄。即使取值相同，仍保留各筆來源、原字、定位、審讀狀態和判斷。人物 ID 不隨改名變動。姓名、稱號、關係、生卒和地址各自的原始記錄是查詢依據。網頁人物卡與家譜摘要只取顯示所需欄位，選作標題不構成對其他記錄的否定，不可從摘要反寫全檔。
+
+`person_name_component_set.records` 的每條記錄可帶 `value_periods` 陣列。每項含條內唯一的 `id`、本條原有的 `field` 與 `value`、含起年 `from`、不含迄年 `to`、本條見證所載的紀年原詞 `source_term`、換算與判讀說明 `basis`、`status: editorial_provisional` 和布林 `human_reviewed`。年份用有號整數，西元前為負，無零年。未知一端用 null，兩端都不明時不填時段。時段沿用所在記錄的人物、章、段及見證，只適用於所指的欄位。需他處證據的年代應先另立有據判讀。程式核對欄位、日期界限與本條引文，紀年換算仍須核讀。
+
+`assets/person-values.js` 的 `fieldValues(records, field, atYear)` 用於同一人同一範圍的記錄。回傳完整 claims 及符合所查年份的 active，只有 active 值唯一才另給 value。未繫年、未採用的異說與區間外的記錄都可回查。不把分開的使用時段填成連續使用，不把同母次序當作父系排行。
+
+僅明言先後時，使用既有 `former_ming` 與 `ming`。例如 [《南史》卷五十三](../reader.html#work=w-nanshi&book=b-nanshi-053&chapter=c-nanshi-053-xiaozong-wangtai&passage=c-nanshi-053-xiaozong-wangtai%3Ap004) 的 p001 與 p004 分記綜字世謙、贊字德文。此處依本篇有據的改名記錄配對，沒有為名或字補起訖年。第三種讀法及相反次序仍須分列。
+
 ## 四種時間不可混同
 
 1. 事件發生時間與生卒時間。

@@ -3,6 +3,20 @@ import path from 'node:path';
 
 const source = process.argv[2];
 if (!source) throw Error('Usage: node scripts/sync_jiapu_layout.mjs <Jiāpu source directory>');
+// The profile header can be synced independently of the canvas renderer.
+const profileOnly = process.argv.includes('--profile-only');
+const emblemPath = path.join(source,'utils','profile-emblem.js');
+try {
+  const input = await readFile(emblemPath, 'utf8');
+  const module = input.replace('function profileEmblem(', 'export function profileEmblem(')
+    .replace(/\nmodule\.exports = \{ profileEmblem \};\s*$/, '');
+  if (!module.includes('export function profileEmblem(') || /module\.exports|require\(/.test(module))
+    throw Error('Unexpected profile emblem module');
+  await writeFile(new URL('../assets/profile-emblem.js',import.meta.url),module.trimEnd() + '\n');
+} catch (error) {
+  if (profileOnly || error.code !== 'ENOENT') throw error;
+}
+if (profileOnly) process.exit(0);
 const output = new URL('../assets/jiapu/layout/', import.meta.url);
 const files = [
   'family-logic', 'cbr-tree', 'cbr-client', 'sibling-order', 'hometown',

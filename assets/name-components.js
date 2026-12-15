@@ -1,4 +1,5 @@
 // Display-only consensus. Original records and every source stay intact.
+import {distinctPeriods} from './person-values.js';
 const text = value => typeof value === 'string' && value.trim() ? value.trim() : null;
 const aliasTypes = ['zi','former_zi','hao','xiaozhi','xiaoming','former_ming','reign_era','posthumous'];
 
@@ -13,6 +14,41 @@ export function recordAliases(record) {
   const named = aliasTypes.filter(type => text(record[type])).map(type => ({type,value:text(record[type])}));
   const untyped = (record.additional_names || []).map(value => ({value:text(value)})).filter(alias => alias.value);
   return untyped.concat(named);
+}
+
+// A typed former name establishes order, not a date. Never infer order from
+// paragraph order, a variant spelling or a later source's publication date.
+export function recordedNameChanges(records) {
+  const changes = [];
+  const only = values => values.size === 1 ? [...values][0] : null;
+  const courtesy = rows => only(new Set(rows.flatMap(recordAliases)
+    .filter(a => a.type === 'zi' && !a.source_form).map(a => a.value)));
+  for (const record of records) {
+    if (!record.person_id || !record.ming || !record.paragraph_id) continue;
+    const former = only(new Set(recordAliases(record)
+      .filter(a => a.type === 'former_ming' && !a.source_form).map(a => a.value)));
+    if (!former || former === record.ming) continue;
+    const earlier = records.filter(r => r.person_id === record.person_id && r.ming === former &&
+      r.chapter_id && r.chapter_id === record.chapter_id && r.paragraph_id);
+    changes.push({former, later:record.ming, record, earlier,
+      formerZi:courtesy(earlier), laterZi:courtesy([record])});
+  }
+  return changes;
+}
+
+function orderedFields(records, changes) {
+  const fields = new Set();
+  for (const change of changes) {
+    const {former,later,record,earlier,formerZi,laterZi} = change;
+    if (!earlier.length || records.some(r => r.person_id !== record.person_id) ||
+        changes.some(c => c.former !== former || c.later !== later) ||
+        records.some(r => r.ming && r.ming !== former && r.ming !== later)) continue;
+    fields.add('ming');
+    if (formerZi && laterZi && formerZi !== laterZi && records.every(r =>
+      recordAliases(r).filter(a => a.type === 'zi').every(a => r.ming === former
+        ? a.value === formerZi : r.ming === later && a.value === laterZi))) fields.add('zi');
+  }
+  return fields;
 }
 
 const recordMatches = (name, expected) => expected && Object.keys(expected).every(k => (name[k] ?? null) === expected[k]);
@@ -54,8 +90,11 @@ export function summarizeNameComponents(value, preferredReadings = []) {
     conflicts.push({field:'clan_style', values:[names.clan_style.value, names.surname + '氏']});
     delete names.clan_style;
   }
-  const coreConflict = conflicts.some(x => ['surname','ming','full_name','clan_style'].includes(x.field));
+  const changes = recordedNameChanges(records);
+  const ordered = orderedFields(records,changes);
   const unresolved = new Set(conflicts.map(conflict => conflict.field));
+  const disputes = conflicts.filter(c => !ordered.has(c.field) && !distinctPeriods(records,c.field));
+  const coreConflict = disputes.some(x => ['surname','ming','full_name','clan_style'].includes(x.field));
   const prefixes = {zi:'字', hao:'號', xiaozhi:'小字', xiaoming:'小名', former_ming:'初名'};
   const duplicateForms = new Set(allAliases.filter(alias => alias.type && !unresolved.has(alias.type))
     .flatMap(alias => [alias.value, (prefixes[alias.type] || '') + alias.value]));
@@ -73,7 +112,7 @@ export function summarizeNameComponents(value, preferredReadings = []) {
   const title = text(records[0].title);
   if (title && records.every(record => text(record.title) === title)) names.title = title;
   const canHead = !coreConflict && (records.length === 1 || Boolean(names.ming || names.full_name || names.clan_style?.value));
-  return {names, records, conflicts, coreConflict, canHead};
+  return {names, records, conflicts:disputes, changes, coreConflict, canHead};
 }
 
 export function nameAliases(names) {

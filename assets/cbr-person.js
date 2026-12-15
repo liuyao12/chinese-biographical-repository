@@ -279,12 +279,24 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   const clanHTML = ['hala', 'mukun'].filter(field => names?.[field]).map(field =>
     '<p class="person-clan-field">' + nameFieldLabels[field] + ' ' + h(names[field]) + '</p>').join('');
   const nameReadingHTML = (p.preferred_name_component_readings || []).map(r => `<p class="person-name-display-reading">${ui('Name spelling selected for display: {preferred}; source spellings: {source} (provisional).', {preferred:r.preferred_value,source:(r.source_values || []).join('／')})}${h(r.rationale || '')}</p>`).join('');
-  const nameEvidence = names ? `${nameConflictHTML}${nameReadingHTML}<details class="person-name-evidence"><summary>姓名依據</summary>${components.map(n => {
+  const nameChanges = (nameDisplay.changes || []).map(change => {
+    const {former,later,formerZi,laterZi,record,earlier} = change;
+    const form = (value,zi) => h(value) + (zi ? '（' + ui('Courtesy name') + h(zi) + '）' : '');
+    return '<p class="person-name-change">' + ui('Change of given name') + ' ' + form(former,formerZi) +
+      ' → ' + form(later,laterZi) + ' ' + evidenceLinks([...earlier,record]) + '</p>';
+  }).join('');
+  const nameEvidence = names ? `${nameChanges}${nameConflictHTML}${nameReadingHTML}<details class="person-name-evidence"><summary>姓名依據</summary>${components.map(n => {
     const fields = ['surname','ming','full_name','hala','mukun'].filter(k => typeof n[k] === 'string' && n[k].trim());
     const values = fields.map(k => nameFieldLabels[k] + ' ' + h(n[k])).concat(recordAliases(n).map(alias =>
       alias.source_form ? h(alias.source_form) : (aliasTypeLabel[alias.type] ? ui(aliasTypeLabel[alias.type]) + ' ' : '') + h(alias.value)));
     const source = {...(p.sources || []).find(x => x.chapter_id === n.chapter_id), ...n};
-    return `<div class="person-name-source">${values.length ? '<p>' + values.join(' · ') + '</p>' : ''}${typeof n.title === 'string' && n.title.trim() ? `<p class="person-name-source-title">本筆姓名來源所列稱號：${h(n.title)}</p>` : ''}<blockquote>${h(n.quote || '')}</blockquote>${evidenceLinks([source])}${n.note ? `<p>${h(n.note)}</p>` : ''}${dateReferences(n)}</div>`;
+    const periods = (n.value_periods || []).map(period => {
+      const boundary = year => year == null ? '…' : h(year < 0 ? t('{year} BCE',{year:-year}) : year);
+      return '<p>' + h(period.value) + ' · ' + boundary(period.from) + ' – ' + boundary(period.to) +
+        (period.to == null ? '' : ' ' + ui('End year excluded')) + ' · ' + h(period.source_term) +
+        ' · ' + h(period.basis) + '</p>';
+    }).join('');
+    return `<div class="person-name-source">${values.length ? '<p>' + values.join(' · ') + '</p>' : ''}${typeof n.title === 'string' && n.title.trim() ? `<p class="person-name-source-title">本筆姓名來源所列稱號：${h(n.title)}</p>` : ''}${periods}<blockquote>${h(n.quote || '')}</blockquote>${evidenceLinks([source])}${n.note ? `<p>${h(n.note)}</p>` : ''}${dateReferences(n)}</div>`;
   }).join('')}${componentAlternatives}</details>` : '';
   const civilYearEvidence = event => {
     const normalized=event.normalized_date;

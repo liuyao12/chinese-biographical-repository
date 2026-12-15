@@ -1,3 +1,4 @@
+import {portraitHTML} from './portrait.js';
 import {escapeHTML as h} from './core.js';
 import {t, ui} from './i18n.js';
 import {timelineURL} from './cbr-family-timeline.js';
@@ -99,13 +100,14 @@ export function profilePanel(profile, stateId, orderRows) {
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
   const events = p.events.map(eventChip).join('');
   const posthumous = profile.honourSource && profile.posthumousImperial ? '<span class="jp-honour">' + ui('Posthumous') + '</span>' : '';
-  return '<div class="jp-place">' + h(p.hometown.join(' · ')) +
+  return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
+    '<div><div class="jp-place">' + h(p.hometown.join(' · ')) +
     (p.hometownDisplay && !p.hometown.includes(p.hometownDisplay) ? ' ' + h(p.hometownDisplay) : '') + '</div>' +
     '<div class="jp-name"><h2><span>' + h(titleOf(p)) + '</span> ' + h(nameOf(p)) + rank(p) + note(p) + '</h2>' +
     '<span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
     '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div>' +
-    '<div class="jp-links">' + source + tree + '</div>' +
+    '<div class="jp-links">' + source + tree + '</div></div></div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
     personDates(p,profile) + '<div class="jp-events">' + posthumous + events +

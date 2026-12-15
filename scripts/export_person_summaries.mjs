@@ -288,6 +288,7 @@ function hereditaryHeadingTitle(profile) {
 }
   out.qualifications=[];
 if(name.coreConflict)out.qualifications.push('姓名異說');
+if(name.changes?.some(c=>c.earlier.length))out.qualifications.push('姓名有先後');
 if(out.identity_unresolved)out.qualifications.push('身份未決');
 if(p.relative_birth_order_decisions?.length)out.qualifications.push('排行有異說');
 if(p.review==='source_local_candidate')out.qualifications.push('來源局部候選');

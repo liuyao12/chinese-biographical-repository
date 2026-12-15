@@ -1,0 +1,33 @@
+import {escapeHTML as h} from './core.js';
+import {profileEmblem} from './profile-emblem.js';
+import {t} from './i18n.js';
+
+// The seal stays underneath during network failures or blocked external images.
+if (typeof document !== 'undefined') document.addEventListener('load', event => {
+  const img = event.target;
+  if (img.matches?.('.rw-portrait img') && img.naturalWidth) img.classList.add('loaded');
+},true);
+
+export function portraitHTML(id, surname, label) {
+  const item = profileEmblem(id,surname,label);
+  const hint = item.kind === 'surname' ? t('Surname') + ' · ' + surname :
+    item.kind === 'label' ? t('Initial from display label') + ' · ' + item.text : t('Surname unrecorded');
+  const badge = '<span class="rw-icon"><span class="rw-stamp" data-length="' + Math.min(item.count,5) +
+    '">' + Array.from(item.text,c => '<b>' + h(c) + '</b>').join('') + '</span>' +
+    (item.image ? '<img alt="" referrerpolicy="no-referrer" src="' + h(item.image) + '" style="' +
+      h(item.style) + '">' : '') + '</span>';
+  if (!item.image) return '<span class="rw-portrait" title="' + h(hint) +
+    '" role="img" aria-label="' + h(hint) + '">' + badge + '</span>';
+  const source = item.sources[0];
+  return '<a class="rw-portrait" href="' + h(source.url) + '" target="_blank" rel="noopener noreferrer" title="' +
+    h(source.caption) + '" aria-label="' + h(source.caption) + '">' + badge +
+    '<small>' + h(t({'明人繪':'Ming painting','清人繪':'Qing painting','傳唐人繪':'Attributed to the Tang'}[item.credit])) + ' ↗</small></a>';
+}
+
+export function portraitSources(id) {
+  const {sources} = profileEmblem(id);
+  if (!sources.length) return '';
+  return '<details class="rw-portrait-sources"><summary>' + h(t('Portrait sources')) + '</summary>' +
+    sources.map(source => '<p><a target="_blank" rel="noopener noreferrer" href="' + h(source.url) +
+      '">' + h(source.caption) + ' ↗</a></p>').join('') + '</details>';
+}

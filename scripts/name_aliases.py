@@ -33,7 +33,47 @@ def migrate_name_aliases(record):
     return result
 
 
+def validate_value_periods(record):
+    """Validate optional use periods against this precise name witness."""
+    if 'value_periods' not in record:
+        return
+    periods = record['value_periods']
+    if not isinstance(periods, list) or not periods:
+        raise ValueError('姓名有效時段須為非空陣列')
+    forms = migrate_name_aliases(record)
+    fields = {'surname', 'ming', 'full_name', 'hala', 'mukun', 'title'}
+    seen = set()
+    for period in periods:
+        if not isinstance(period, dict) or set(period) != {
+            'id', 'field', 'value', 'from', 'to', 'source_term', 'basis', 'status', 'human_reviewed'
+        }:
+            raise ValueError('姓名有效時段欄位不全或有未定義欄位')
+        if not all(isinstance(period[key], str) and period[key].strip() == period[key] and period[key]
+                   for key in ('id', 'field', 'value', 'source_term', 'basis')):
+            raise ValueError('姓名時段須有識別碼、原紀年詞與判讀依據')
+        field, value = period['field'], period['value']
+        if not ((field in fields and record.get(field) == value) or
+                (field in {'zi','hao','xiaoming','xiaozhi','former_ming','former_zi'} and
+                 any(isinstance(a,dict) and a.get('type') == field and a.get('value') == value
+                     for a in forms.get('aliases', [])))):
+            raise ValueError('時段不得移給另一欄或未見於本條的姓名')
+        start, end = period['from'], period['to']
+        if (not any(y is not None for y in (start, end)) or
+                any(y is not None and (type(y) is not int or not 0 < abs(y) <= 9999) for y in (start, end)) or
+                (start is not None and end is not None and start >= end)):
+            raise ValueError('姓名時段須有可用的起訖年，無零年，迄年不含')
+        quote = record.get('quote')
+        if (not record.get('id') or not record.get('person_id') or not record.get('chapter_id')
+                or not record.get('paragraph_id') or not isinstance(quote,str)
+                or period['source_term'] not in quote or value not in quote
+                or period['status'] != 'editorial_provisional' or type(period['human_reviewed']) is not bool
+                or period['id'] in seen):
+            raise ValueError('姓名時段須為本條引文可定位的獨立判讀')
+        seen.add(period['id'])
+
+
 def validate_alias_entries(name):
+    validate_value_periods(name)
     if 'aliases' not in name:
         return
     entries = name['aliases']

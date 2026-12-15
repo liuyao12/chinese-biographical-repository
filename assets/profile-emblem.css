@@ -1,0 +1,47 @@
+@font-face {
+  font-family: RenWenSeal;
+  src: url("fonts/ren-wen-seal.woff") format("woff");
+  font-display: swap;
+}
+.rw-person-top { display: flex; align-items: flex-start; gap: 1.35rem; }
+.rw-person-top > div { min-width: 0; flex: 1; }
+.rw-person-top h1 { margin: 0; }
+.rw-person-top .profile-shortcuts { margin: .7rem 0 0; }
+.rw-person-top { margin-bottom: 1.1rem; }
+.rw-portrait { display: block; flex: none; width: 96px; text-align: center; text-decoration: none; }
+.rw-portrait .rw-icon {
+  display: grid; place-items: center; position: relative; width: 100%; aspect-ratio: 1;
+  overflow: hidden; border-radius: 5px; background: #faf1e6;
+}
+.rw-portrait .rw-stamp {
+  position: absolute; inset: 6%; display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
+  place-items: center; direction: rtl; border: 2px solid #a23e2d; border-radius: 6px 4px 7px 5px;
+  outline: 1px solid #a23e2d; outline-offset: -5px; padding: 5%; color: #a23e2d;
+}
+.rw-stamp b { font: 35px/1 RenWenSeal,"Songti TC","Songti SC",serif; }
+.rw-stamp[data-length="1"] { grid-template-columns: 1fr; }
+.rw-stamp[data-length="1"] b { font-size: 68px; }
+.rw-stamp[data-length="2"] b { transform: scaleY(1.55); }
+.rw-stamp[data-length="3"] b:first-child { grid-row: 1 / span 2; transform: scaleY(1.55); }
+.rw-stamp[data-length="5"] { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.rw-stamp[data-length="5"] b { font-size: 22px; }
+.rw-portrait .rw-icon img {
+  position: absolute; height: auto; max-width: none; border: 0; margin: 0; opacity: 0;
+}
+.rw-portrait .rw-icon img.loaded { opacity: 1; }
+.rw-portrait:not(:has(.loaded)) small { display: none; }
+.rw-portrait small { display: block; font: 11px/1.7 system-ui,sans-serif; color: #655344; white-space: nowrap; }
+.rw-portrait-sources { margin: 8px 0; font-size: .88rem; }
+#timeline-detail-header .rw-person-top { gap: 12px; margin-bottom: 0; align-items: center; }
+#timeline-detail-header .rw-portrait { width: 64px; }
+#timeline-detail-header .rw-stamp { padding: 4%; }
+#timeline-detail-header .rw-stamp b { font-size: 22px; }
+#timeline-detail-header .rw-stamp[data-length="1"] b { font-size: 43px; }
+#timeline-detail-header .rw-stamp[data-length="5"] b { font-size: 14px; }
+@media (max-width:540px) {
+  .rw-person-top { gap: 13px; }
+  .rw-person-top .rw-portrait { width: 76px; }
+  .rw-stamp b { font-size: 27px; }
+  .rw-stamp[data-length="1"] b { font-size: 54px; }
+  .rw-stamp[data-length="5"] b { font-size: 17px; }
+}

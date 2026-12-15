@@ -1,4 +1,6 @@
 import {linkSources} from './ren-wen-crossrefs.js';
+import {portraitHTML, portraitSources} from './portrait.js';
+import {summarizeNameComponents} from './name-components.js';
 import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
@@ -65,8 +67,16 @@ function addSectionNavigation(root, person) {
     section.focus({preventScroll:true});
     section.scrollIntoView({block:'start'});
   });
-  root.querySelector('h1').after(nav);
-  linkSources(nav,person);
+  const heading = root.querySelector('h1');
+  const {names} = summarizeNameComponents(person.name_components,person.preferred_name_component_readings);
+  const id = person.canonical_person_id || person.id;
+  const top = document.createElement('div');
+  top.className = 'rw-person-top';
+  top.innerHTML = portraitHTML(id,names?.surname,person.label) + '<div></div>';
+  heading.before(top);
+  top.lastElementChild.append(heading,nav);
+  top.insertAdjacentHTML('afterend',portraitSources(id));
+  linkSources(top,person);
 }
 
 async function render() {
