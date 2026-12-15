@@ -344,4 +344,4 @@ function createCbrTree(client) {
   };
 }
 
-export { createCbrTree, treeId, publishedYear, cbrTitleEvents };
+export { createCbrTree, treeId, publishedYear, cbrTitleEvents, toTreePerson };

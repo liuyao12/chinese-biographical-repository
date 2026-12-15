@@ -13,49 +13,53 @@
   <link rel="stylesheet" href="assets/cbr-family-timeline.css">
 </head>
 <body class="timeline-document">
-  <header class="person-site-header">
-    <a class="brand" href="./"><span lang="zh-Hant">人文</span><span>REN-WEN</span></a>
-    <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
-      <a href="./?section=sources" data-i18n="Book catalogue">史書目錄</a>
-      <a href="cbr.html" data-i18n="Person index">人物索引</a>
-      <a href="timeline.html" aria-current="page" data-i18n="Family timeline">世系圖</a>
-    </nav>
-  </header>
   <main class="timeline-shell">
-    <header class="timeline-heading">
-      <div>
-        <h1 data-i18n="Family timeline">世系圖</h1>
-        <p id="timeline-subject" hidden></p>
-      </div>
-      <nav class="timeline-roots" aria-label="起始人物" data-i18n-aria-label="Starting profiles">
-        <a href="#yqp_nlb_p1p_A">漢高祖 劉邦</a>
-        <a href="#2b3_f0j_0m0">唐高祖 李淵</a>
-        <a href="cbr.html" data-i18n="Find another person">尋找其他人物</a>
-      </nav>
-    </header>
-    <p id="timeline-status" class="timeline-status" role="status"></p>
-    <div id="timeline-workspace" class="timeline-workspace" hidden>
-      <section class="timeline-frame" aria-label="時間軸" data-i18n-aria-label="Timeline chart">
+    <div id="timeline-workspace" class="timeline-workspace">
+      <section class="timeline-frame" aria-label="世系圖" data-i18n-aria-label="Family timeline">
+        <header class="tree-bar">
+          <a class="tree-brand" href="./">人文</a>
+          <details class="tree-menu">
+            <summary><span id="timeline-subject" data-i18n="Family timeline">世系圖</span></summary>
+            <nav aria-label="起始人物" data-i18n-aria-label="Starting profiles">
+              <a href="#yqp_nlb_p1p_A">漢高祖 劉邦</a>
+              <a href="#2b3_f0j_0m0">唐高祖 李淵</a>
+              <a href="#6qq_rkp_x1d">唐太宗 李世民</a>
+              <a href="#4rb_rq0_ufv">蕭銳</a>
+              <a href="cbr.html" data-i18n="Find another person">尋找其他人物</a>
+            </nav>
+          </details>
+          <a href="cbr.html" data-i18n="Person index">人物索引</a>
+        </header>
         <div class="timeline-tools">
-          <ul class="timeline-legend">
-            <li><i></i><span data-i18n="Parents and children">父母與子女</span></li>
-            <li><i class="timeline-spouse"></i><span data-i18n="Spouses">配偶</span></li>
-            <li><i class="timeline-adoptive"></i><span data-i18n="Adoptive or dynastic">收養或宗統</span></li>
-            <li><i class="timeline-title-key"></i><span data-i18n="Reign">在位</span></li>
-            <li><i class="timeline-heir-key"></i><span data-i18n="Crown prince">太子</span></li>
-            <li><i class="timeline-office-key"></i><span data-i18n="Chancellor">宰相</span></li>
-            <li><i class="timeline-empress-key"></i><span data-i18n="Empress">皇后</span></li>
-          </ul>
-          <button type="button" id="timeline-center" data-i18n="Locate focus">定位中心人物</button>
+          <label><input type="checkbox" role="switch" data-view="showSpouses" checked><span data-i18n="Spouses">配偶</span></label>
+          <label><input type="checkbox" role="switch" data-view="showMaternal"><span data-i18n="Sisters’ children">外甥</span></label>
+          <label><input type="checkbox" role="switch" data-view="showTimeline" checked><span data-i18n="Time axis">時間軸</span></label>
+          <details class="tree-menu">
+            <summary>☰ <span data-i18n="Events">事件</span></summary>
+            <div id="tree-events"></div>
+          </details>
         </div>
         <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region"
              aria-label="可捲動的世系圖" data-i18n-aria-label="Scrollable family timeline"></div>
+        <footer class="tree-footer">
+          <p id="timeline-status" role="status"></p>
+          <button id="panel-open" type="button" data-i18n="Person details">人物資料</button>
+          <button id="timeline-center" type="button" data-i18n="Locate focus">定位中心人物</button>
+          <button type="button" data-zoom="-1" aria-label="縮小" data-i18n-aria-label="Zoom out">−</button>
+          <output id="zoom">100%</output>
+          <button type="button" data-zoom="1" aria-label="放大" data-i18n-aria-label="Zoom in">＋</button>
+        </footer>
       </section>
-      <aside id="timeline-details" class="timeline-details" tabindex="0" aria-label="人物資料" data-i18n-aria-label="Person details">
+      <aside id="timeline-details" class="timeline-details" tabindex="-1" aria-label="人物資料" data-i18n-aria-label="Person details">
+        <button id="panel-close" type="button" data-i18n-aria-label="Close profile" aria-label="收起人物資料">×</button>
         <div id="timeline-detail-header"></div>
-        <p id="timeline-detail-status" class="timeline-detail-status" role="status" hidden></p>
-        <button type="button" id="timeline-detail-retry" data-i18n="Retry profile" hidden>重新載入人物資料</button>
-        <div id="timeline-detail-body"></div>
+        <details id="timeline-evidence" hidden>
+          <summary data-i18n="Cited CBR record">CBR 史料與考證</summary>
+          <div id="evidence-summary"></div>
+          <p id="timeline-detail-status" class="timeline-detail-status" role="status" hidden></p>
+          <button type="button" id="timeline-detail-retry" data-i18n="Retry profile" hidden>重新載入人物資料</button>
+          <div id="timeline-detail-body"></div>
+        </details>
       </aside>
     </div>
   </main>

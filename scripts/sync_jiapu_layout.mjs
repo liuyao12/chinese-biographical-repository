@@ -23,6 +23,9 @@ for (const name of files) {
         ? binding : '* as ' + binding;
       return 'import ' + clause + " from './" + dependency + ".js';";
     });
+  if (name === 'cbr-tree' && !/^module\.exports = .*\btoTreePerson\b/m.test(text)) {
+    text = text.replace(/^(module\.exports = \{[^\n]+?) \};/m, '$1, toTreePerson };');
+  }
   if (name === 'family-logic') {
     text = text.replace(/import \{ normalizeDynastyTitle \}/, 'import { normalizeDynastyTitle, createDynastyTitleResolver }')
       .replace("require('./contextual-dynasty-title').createDynastyTitleResolver", 'createDynastyTitleResolver');

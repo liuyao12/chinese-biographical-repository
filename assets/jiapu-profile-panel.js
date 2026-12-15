@@ -1,0 +1,153 @@
+import {escapeHTML as h} from './core.js';
+import {t, ui} from './i18n.js';
+import {timelineURL} from './cbr-family-timeline.js';
+import {getEventColors} from './jiapu/layout/event-colors.js';
+import {toTreePerson} from './jiapu/layout/cbr-tree.js';
+import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
+import {readLocal} from './jiapu-local-profile.js';
+
+const genders = {male:'Male', female:'Female', unknown:'Gender unknown'};
+const titleOf = p => p.title.replace(/^\[([^\]]+)\]/, '$1');
+const nameOf = p => (p.surname || (p.firstname === '氏' ? p.hala : '')) + (p.firstname || (p.surname ? '氏' : ''));
+export const personLabel = p => [titleOf(p), nameOf(p)].filter(Boolean).join(' ');
+const year = value => Number(value) < 0 ? t('{year} BCE', {year:-value}) : value;
+const rank = p => p.rank ? '<small>（' + h(p.rank) + '）</small>' : '';
+const note = p => p.addendum ? '<em>' + h(p.addendum) + '</em>' : '';
+export function displayPerson(person, local = readLocal(person.cbrPersonId)) {
+  const p = {...person};
+  if (p.addendum === '（' + titleOf(p) + '）') p.addendum = '';
+  return Object.assign(p, local);
+}
+const localPerson = profile => displayPerson(toTreePerson(profile));
+const link = (id, label) => '<a href="' + h(timelineURL(id)) + '">' + label + '</a>';
+
+function relatives(family, lookup) {
+  const list = [];
+  function group(label, rows, section = false) {
+    const entries = (rows || []).filter(row => row.id && !row.cycle && !row.unavailable);
+    if (!entries.length) return;
+    const people = Object.create(null);
+    for (const row of entries) {
+      const profile = lookup(row.id);
+      if (profile) people[row.id] = localPerson(profile);
+    }
+    const sorted = label === 'Children' && entries.every(row => people[row.id])
+      ? sortSiblingEntries(entries, people) : entries;
+    const cards = sorted.map(row => {
+      const p = people[row.id];
+      const dates = p && (p.bYear || p.dYear) ? h(year(p.bYear)) + '–' + h(year(p.dYear)) : '';
+      const text = p ? '<span><span class="kin-title">' + h(titleOf(p)) + '</span> ' +
+        h(nameOf(p)) + rank(p) + note(p) + '</span><time>' + dates + '</time>' : h(row.label || row.id);
+      return '<a class="kin-card ' + (p?.gender || 'unknown') + '" data-kin="' + h(row.id) +
+        '" href="' + h(timelineURL(row.id)) + '">' + text + '</a>';
+    });
+    list.push('<section class="kin-group' + (section ? ' kin-list' : '') + '"><h3>' +
+      ui(label) + '</h3><div>' + cards.join('') + '</div></section>');
+  }
+  const labels = ['Father','Paternal grandfather','Paternal great-grandfather','Paternal great-great-grandfather'];
+  (family.ancestors || []).forEach((rows,i) => group(labels[i] || 'Earlier ancestor', rows));
+  group('Birth mother',family.mother);
+  group('Adoptive father',family.adoptive_father);
+  group('Spouses',family.spouses,true);
+  group('Children',family.children,true);
+  group('Adopted children',family.adopted_children,true);
+  return list.join('');
+}
+
+export async function hydrateRelatives(target, profile, profiles, load) {
+  const family = profile.family || {};
+  const render = () => { target.innerHTML = relatives(family, id => profiles.get(id)); };
+  render();
+  const ids = [...new Set([...target.querySelectorAll('[data-kin]')].map(a => a.dataset.kin))].filter(id => !profiles.has(id));
+  // Load small summaries in batches. A missing summary keeps its original link.
+  while (target.isConnected && ids.length) {
+    await Promise.allSettled(ids.splice(0, 4).map(load));
+    if (target.isConnected) render();
+  }
+}
+
+export function eventColor(event) {
+  const color = getEventColors(event,true).edge;
+  return /^#[0-9a-f]{6}$/i.test(color) ? color : '#d6dde1';
+}
+
+function eventChip(event) {
+  const label = event.posthumous ? '追 ' + event.title : event.name;
+  return '<span class="jp-chip" style="--event:' + eventColor(event) + '" title="' + h(event.title) +
+    '"><b>' + h(label) + '</b><time>' + h(event.year.replace('~','–')) + '</time></span>';
+}
+
+function personDates(p, profile) {
+  function sourceDate(key) {
+    const dates = profile.life?.[key];
+    return dates?.length === 1 ? dates[0].source_date : '';
+  }
+  const birth = [year(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
+  const death = [year(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
+  const age = p.age || (p.dYear && p.bYear ? Number(p.dYear) - Number(p.bYear) + (p.dYear > 0 && p.bYear < 0 ? 0 : 1) : '');
+  const item = (label,value) => value ? '<span>' + ui(label) + ' <b>' + h(value) + '</b></span>' : '';
+  return '<div class="jp-dates">' + (item('Birth',birth) + item('Death',death) +
+    item(p.age ? 'Age' : 'Nominal age',age) || ui('Dates unrecorded')) + '</div>';
+}
+
+export function profilePanel(profile, stateId, orderRows) {
+  const p = localPerson(profile);
+  const local = readLocal(profile.id);
+  const edit = local ? 'Edit local copy' : 'Save on this device and edit';
+  const tree = profile.id === stateId ? '' : link(profile.id, ui('Center tree on this person'));
+  const source = '<a href="person.html#' + encodeURIComponent(profile.id) + '" title="' +
+    h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
+  const events = p.events.map(eventChip).join('');
+  const posthumous = profile.honourSource && profile.posthumousImperial ? '<span class="jp-honour">' + ui('Posthumous') + '</span>' : '';
+  return '<div class="jp-place">' + h(p.hometown.join(' · ')) +
+    (p.hometownDisplay && !p.hometown.includes(p.hometownDisplay) ? ' ' + h(p.hometownDisplay) : '') + '</div>' +
+    '<div class="jp-name"><h2><span>' + h(titleOf(p)) + '</span> ' + h(nameOf(p)) + rank(p) + note(p) + '</h2>' +
+    '<span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
+    '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
+    '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div>' +
+    '<div class="jp-links">' + source + tree + '</div>' +
+    (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
+      ui('Restore CBR version') + '</button></div>' : '') +
+    personDates(p,profile) + '<div class="jp-events">' + posthumous + events +
+    '<button type="button" data-panel="add">＋' + ui('Event') + '</button></div>' +
+    (orderRows ? '<dl class="timeline-parent-links">' + orderRows + '</dl>' : '') +
+    '<div id="jp-relatives"></div>';
+}
+
+const field = (name, label, value, placeholder = '') => '<label>' + ui(label) +
+  '<input autocomplete="off" name="' + name + '" value="' + h(value) + '" placeholder="' + h(placeholder) + '"></label>';
+
+export function eventEditor(event = {}) {
+  return '<fieldset class="jp-event">' + field('event','Event',event.name,'皇帝') +
+    field('year','Year or range',event.year,'626~649') + field('style','Event title',event.title) +
+    '<label><input type="checkbox" name="posthumous"' + (event.posthumous ? ' checked' : '') + '>' + ui('Posthumous grant') +
+    '</label><button type="button" data-panel="remove" aria-label="' + h(t('Delete event')) + '">×</button></fieldset>';
+}
+
+export function profileEditor(profile) {
+  const p = localPerson(profile);
+  const fields = [
+    ['surname','Family name'], ['firstname','Given name'], ['title','Style or title'], ['rank','Birth order'],
+    ['addendum','Additional note'], ['hometown','Native place'], ['hometownDisplay','Display as'],
+    ['bYear','Birth'], ['dYear','Death'], ['bDate','Birth date'], ['dDate','Death date'],
+    ['bPlace','Birthplace'], ['dPlace','Place of death'], ['age','Age']
+  ];
+  return '<form id="jp-editor" method="dialog"><h2>' + ui('Edit local copy') + '</h2><p>' +
+    ui('Stored only in this browser. No changes are uploaded to CBR.') + '</p>' +
+    '<div class="jp-radio">' + Object.entries(genders).map(([key,label]) =>
+      '<label><input type="radio" name="gender" value="' + key + '"' + (p.gender === key ? ' checked' : '') + '>' +
+      ui(label) + '</label>').join('') + '</div><div class="jp-fields">' +
+    fields.map(([name,label]) => field(name,label, name === 'hometown' ? p.hometown.join('、') : p[name])).join('') +
+    '</div><h3>' + ui('Personal events') + '</h3><div id="jp-event-list">' + p.events.map(eventEditor).join('') +
+    '</div><button type="button" data-panel="more">＋' + ui('Event') + '</button>' +
+    '<footer><p role="alert" hidden></p><button type="button" data-panel="cancel">' + ui('Cancel') +
+    '</button><button type="submit">' + ui('Save locally') + '</button></footer></form>';
+}
+
+export function editorValues(form) {
+  const values = Object.fromEntries(new FormData(form));
+  values.hometown = values.hometown.split(/[、,，]/);
+  values.events = [...form.querySelectorAll('fieldset')].map(({elements:e}) =>
+    ({name:e.event.value, title:e.style.value, year:e.year.value, posthumous:e.posthumous.checked}));
+  return values;
+}

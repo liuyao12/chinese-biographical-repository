@@ -5,7 +5,9 @@ import {timelineName, timelineURL} from './cbr-family-timeline.js';
 import {timelineProfile} from './cbr-timeline-events.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
-import {createCbrTree, treeId} from './jiapu/layout/cbr-tree.js';
+import {displayPerson, editorValues, eventColor, eventEditor, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
+import {discardLocal, saveLocal} from './jiapu-local-profile.js';
+import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
 const byId = id => document.getElementById(id);
@@ -18,17 +20,17 @@ const detailRetry = byId('timeline-detail-retry');
 const status = byId('timeline-status');
 const workspace = byId('timeline-workspace');
 const subject = byId('timeline-subject');
-const displayUnit = () => Math.min(window.innerWidth, 390) / 750;
+let zoom = 100;
+const displayUnit = () => Math.min(window.innerWidth, 390) / 750 * zoom / 100;
 const view = {showTimeline:true, showSpouses:true, showMaternal:false, timelineCycleYears:12};
 const sessions = new Map();
 const profiles = new Map();
 const iconFile = {plus:'plus', minus:'minus', leaf:'leaf', marriage:'link', marriageCollapsed:'link-filled'};
 let session, detailSelection;
-let headerMarkup = '';
 let unit = displayUnit();
+let viewportWidth = window.innerWidth;
 
 const px = value => value * unit + 'px';
-const profileURL = id => 'person.html#' + encodeURIComponent(id);
 const yearLabel = year => year < 0 ? t('{year} BCE', {year:-year}) : String(year);
 const statusText = (text, params) => bindText(status, text, params);
 
@@ -128,7 +130,7 @@ function backgroundHTML(node, box) {
 
 function nodeHTML(state, node) {
   const {cbrPersonId:source} = state.db.people[node.id];
-  const name = timelineName(profiles.get(source));
+  const name = personLabel(state.db.people[node.id]) || timelineName(profiles.get(source));
   const action = branchAction(state, node);
   const box = nodeBox(node, action?.key === 'load');
   const iconSrc = iconFile[box.type];
@@ -168,7 +170,7 @@ function chartHTML(state) {
   const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
   const ticks = rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
     '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
-    h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + Math.abs(tick.label) + '</span>').join('');
+    h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + (view.showTimeline ? Math.abs(tick.label) : h(tick.label)) + '</span>').join('');
   return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
     ';--jiapu-unit:' + unit + 'px">' + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
     '<div class="timeline-axis" style="height:' + px(jiapuNode.rulerHeight) + '">' + ticks + '</div></div>';
@@ -181,26 +183,6 @@ function dateRows(label, entries) {
     '<div>' + [entry.year_label, entry.source_date].filter(Boolean).map(h).join(' · ') +
     (labels[entry.choice] ? ' <small>' + ui(labels[entry.choice]) + '</small>' : '') + '</div>'
   ).join('') + '</dd>';
-}
-
-function parentRows(profile) {
-  const family = profile.family || {};
-  return [['Father',family.ancestors?.[0]], ['Birth mother',family.mother],
-    ['Adoptive father (source-attested chuji)',family.adoptive_father]]
-    .map(([label, entries]) => {
-      const links = (entries || []).filter(entry => !entry.cycle && !entry.unavailable)
-        .map(entry => '<a href="' + h(timelineURL(entry.id)) + '">' + h(entry.label) + '</a>');
-      return links.length ? '<dt>' + ui(label) + '</dt><dd>' + links.join('、') + '</dd>' : '';
-    }).join('');
-}
-
-function detailHeaderHTML(state, node, profile) {
-  const action = branchAction(state, node);
-  return '<div class="timeline-detail-header"><h2>' + h(timelineName(profile)) + '</h2></div>' +
-    '<div class="timeline-detail-actions"><a href="' + h(profileURL(profile.id)) + '">' + ui('Open full profile page →') + '</a>' +
-    (profile.id === state.id ? '' : '<a href="' + h(timelineURL(profile.id)) + '">' + ui('Center tree on this person') + '</a>') +
-    (action ? '<button type="button" data-action="' + action.key + '" data-key="' + h(node.renderKey) +
-      '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
 }
 
 function ordinalCitation(source) {
@@ -308,27 +290,94 @@ async function loadDetails(selection) {
   }
 }
 
-function updateDetails(state, node, openProfile = false) {
+const evidence = byId('timeline-evidence');
+const editing = () => byId('jp-editor');
+const canLeave = () => !editing()?.querySelector('.changed') || confirm(t('Discard unsaved edits?'));
+const hiddenEvents = new Set();
+
+function updateDetails(state, node) {
   const id = state.db.people[node.id].cbrPersonId;
+  if (editing() || (detailSelection?.id === id && detailSelection.state === state)) return;
   const profile = profiles.get(id);
-  if (openProfile) state.openProfiles.add(id);
-  if (detailSelection?.id !== id || detailSelection.state !== state) {
-    detailSelection = {id, state, stage:'summary'};
-    const parents = parentRows(profile) + siblingRows(profile);
-    detailSelection.parents = parents ? '<dl class="timeline-parent-links">' + parents + '</dl>' : '';
-    detailBody.innerHTML = summaryHTML(profile);
-    detailBody.removeAttribute('aria-busy');
-    detailStatus.hidden = detailRetry.hidden = true;
+  detailSelection = {id, state, stage:'summary'};
+  detailBody.replaceChildren();
+  detailBody.removeAttribute('aria-busy');
+  detailStatus.hidden = detailRetry.hidden = true;
+  evidence.open = evidence.hidden = false;
+  byId('evidence-summary').innerHTML = summaryHTML(profile) + eventsHTML(profile);
+  detailHeader.innerHTML = profilePanel(profile, state.id, siblingRows(profile));
+  details.scrollTop = 0;
+  void hydrateRelatives(byId('jp-relatives'), profile, profiles, load);
+}
+
+function finishEditing() {
+  detailHeader.replaceChildren();
+  detailSelection = undefined;
+  refresh(session);
+}
+
+function appendEvent() {
+  byId('jp-event-list').insertAdjacentHTML('beforeend',eventEditor());
+  byId('jp-event-list').lastElementChild.querySelector('input').focus();
+}
+
+evidence.addEventListener('toggle', () => {
+  if (evidence.open && detailSelection) void loadDetails(detailSelection);
+});
+detailHeader.addEventListener('input', event => event.target.classList.add('changed'));
+detailHeader.addEventListener('click', event => {
+  const action = event.target.closest('[data-panel]')?.dataset.panel;
+  if (!action || !detailSelection) return;
+  const {id} = detailSelection;
+  if (action === 'edit' || action === 'add') {
+    evidence.hidden = true;
+    detailHeader.innerHTML = profileEditor(profiles.get(id));
     details.scrollTop = 0;
+    if (action === 'add') appendEvent();
+    else editing().elements.surname.focus({preventScroll:true});
+  } else if (action === 'more') appendEvent();
+  else if (action === 'remove') {
+    event.target.closest('fieldset').remove();
+    editing().querySelector('footer').classList.add('changed');
+  } else if (action === 'cancel') finishEditing();
+  else if (action === 'reset' && confirm(t('Remove this local copy and show the CBR record?'))) {
+    try { discardLocal(id); } catch (error) { alert(t(error.message)); return; }
+    finishEditing();
   }
-  const html = detailHeaderHTML(state, node, profile) + detailSelection.parents + eventsHTML(profile);
-  if (html !== headerMarkup) {
-    detailHeader.innerHTML = html;
-    headerMarkup = html;
+});
+
+detailHeader.addEventListener('submit', event => {
+  event.preventDefault();
+  const {id} = detailSelection;
+  try {
+    saveLocal(id, editorValues(event.target), displayPerson(toTreePerson(profiles.get(id)), null));
+  } catch (error) {
+    const warning = event.target.querySelector('[role="alert"]');
+    warning.hidden = false;
+    warning.textContent = t(error.message);
+    return;
   }
-  if (state.openProfiles.has(id) && (openProfile || detailSelection.stage === 'summary')) {
-    void loadDetails(detailSelection);
+  finishEditing();
+});
+
+function eventMenu(people) {
+  const names = new Set(['皇帝','太子','宰相','皇后']);
+  for (const p of Object.values(people)) for (const event of p.events) names.add(event.name);
+  const menu = byId('tree-events');
+  const html = [...names].map(name =>
+    '<label><input type="checkbox" data-kind="' + h(name) + '"' + (hiddenEvents.has(name) ? '' : ' checked') +
+    '><i style="background:' + eventColor({name}) + '"></i>' + h(name) + '</label>').join('');
+  if (menu.innerHTML !== html) menu.innerHTML = html;
+}
+
+function project(state) {
+  const db = state.tree.project();
+  for (const person of Object.values(db.people)) {
+    Object.assign(person, displayPerson(person));
+    person.events = person.events.map(e => hiddenEvents.has(e.name) ? {...e,hidden:true} : e);
   }
+  eventMenu(db.people);
+  return db;
 }
 
 function focusNode(state) {
@@ -344,7 +393,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   if (session !== state) return;
   const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
   const {scrollLeft, scrollTop} = viewport;
-  state.db = state.tree.project();
+  state.db = project(state);
   state.layout = layoutFor(state.db, state);
   const {nodes} = state.layout;
   if (!nodes.length) return;
@@ -355,8 +404,9 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   const container = details.contains(active) ? details : viewport;
   viewport.innerHTML = chartHTML(state);
   updateDetails(state, selected);
-  subject.textContent = timelineName(profiles.get(state.id));
-  workspace.hidden = subject.hidden = false;
+  delete subject.dataset.i18n;
+  subject.textContent = personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
+  details.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
   if (state.opening && !state.interacted) {
     center(state);
@@ -376,13 +426,21 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
 }
 
 async function navigate() {
+  if (!canLeave()) {
+    history.replaceState(null,'',timelineURL(session.id));
+    return;
+  }
+  detailHeader.replaceChildren();
+  evidence.hidden = true;
+  details.classList.remove('shown');
+  viewport.replaceChildren();
   if (session?.opening) sessions.delete(session.id);
   detailSelection = undefined;
   let id = '';
   try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
   if (!id) {
     session = undefined;
-    workspace.hidden = subject.hidden = true;
+    bindText(subject, 'Family timeline');
     statusText('This CBR profile could not be loaded.');
     return;
   }
@@ -391,7 +449,7 @@ async function navigate() {
     refresh(session, undefined, true);
     return;
   }
-  const state = {id, focusId:treeId(id), tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), openProfiles:new Set(), opening:true};
+  const state = {id, focusId:treeId(id), tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), opening:true};
   session = state;
   sessions.set(id, state);
   statusText('Loading the family timeline…');
@@ -402,7 +460,7 @@ async function navigate() {
   } catch {
     if (sessions.get(id) === state) sessions.delete(id);
     if (session === state) {
-      workspace.hidden = subject.hidden = true;
+      bindText(subject, 'Family timeline');
       statusText('This CBR profile could not be loaded.');
     }
   } finally {
@@ -419,13 +477,15 @@ workspace.addEventListener('click', async event => {
   const action = button.dataset.action;
   state.interacted = true;
   if (action === 'select') {
+    if (!canLeave()) return;
+    if (editing()) { detailHeader.replaceChildren(); detailSelection = undefined; }
     state.selectedKey = node.renderKey;
     for (const control of viewport.querySelectorAll('.timeline-person')) {
       control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
     }
-    updateDetails(state, node, true);
+    updateDetails(state, node);
     if (window.matchMedia('(max-width: 780px)').matches) {
-      details.scrollIntoView({block:'start'});
+      details.classList.add('shown');
       details.focus({preventScroll:true});
     }
   } else if (action === 'toggle') {
@@ -445,6 +505,8 @@ workspace.addEventListener('click', async event => {
 detailRetry.addEventListener('click', () => { if (detailSelection) void loadDetails(detailSelection); });
 byId('timeline-center').addEventListener('click', () => {
   if (!session?.layout) return;
+  if (!canLeave()) return;
+  if (editing()) finishEditing();
   // A collapsed parent can hide the requested person. Reopen only that path.
   let id = session.focusId;
   const seen = new Set();
@@ -456,12 +518,81 @@ byId('timeline-center').addEventListener('click', () => {
   session.selectedKey = undefined;
   refresh(session, undefined, true);
 });
+function closePanel() {
+  if (!canLeave()) return;
+  if (editing()) finishEditing();
+  details.classList.remove('shown');
+  viewport.focus({preventScroll:true});
+}
+byId('panel-open').addEventListener('click', () => details.classList.add('shown'));
+byId('panel-close').addEventListener('click', closePanel);
+const menus = [...document.querySelectorAll('.tree-menu')];
+document.addEventListener('click', event => {
+  for (const menu of menus) if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const menu = menus.find(el => el.open);
+  if (menu) menu.open = false;
+  else if (editing() && canLeave()) finishEditing();
+  else if (details.classList.contains('shown') && !editing()) closePanel();
+});
+workspace.addEventListener('change', ({target}) => {
+  const {view:key,kind} = target.dataset;
+  if (key) view[key] = target.checked;
+  else if (kind) {
+    if (target.checked) hiddenEvents.delete(kind); else hiddenEvents.add(kind);
+  } else return;
+  if (session?.layout) refresh(session);
+});
+for (const button of workspace.querySelectorAll('[data-zoom]')) {
+  button.addEventListener('click', () => {
+    if (!session?.layout) return;
+    const next = Math.max(60, Math.min(180, zoom + Number(button.dataset.zoom) * 10));
+    const scale = next / zoom;
+    const left = (viewport.scrollLeft + viewport.clientWidth / 2) * scale - viewport.clientWidth / 2;
+    const top = (viewport.scrollTop + viewport.clientHeight / 2) * scale - viewport.clientHeight / 2;
+    zoom = next;
+    unit = displayUnit();
+    byId('zoom').textContent = zoom + '%';
+    session.interacted = true;
+    refresh(session);
+    viewport.scrollTo(left, top);
+  });
+}
+
+// Let touch and trackpad scrolling stay native. Capture only intentional mouse drags.
+let pan;
+viewport.addEventListener('pointerdown', event => {
+  if (event.pointerType !== 'mouse' || event.button !== 0) return;
+  pan = {x:event.clientX,y:event.clientY,left:viewport.scrollLeft,top:viewport.scrollTop,id:event.pointerId};
+});
+viewport.addEventListener('dragstart', event => event.preventDefault());
+viewport.addEventListener('pointermove', event => {
+  if (!pan || event.pointerId !== pan.id || !(event.buttons & 1)) return;
+  const dx = pan.x - event.clientX, dy = pan.y - event.clientY;
+  if (!viewport.hasPointerCapture(pan.id)) {
+    if (Math.hypot(dx,dy) < 5) return;
+    viewport.setPointerCapture(pan.id);
+    viewport.classList.add('panning');
+    if (session) session.interacted = true;
+  }
+  viewport.scrollTo(pan.left + dx,pan.top + dy);
+});
+for (const type of ['pointerup','pointercancel','lostpointercapture']) viewport.addEventListener(type, () => {
+  pan = null;
+  viewport.classList.remove('panning');
+});
+window.addEventListener('beforeunload', event => {
+  if (editing()?.querySelector('.changed')) { event.preventDefault(); event.returnValue = true; }
+});
 window.addEventListener('hashchange', navigate);
 window.addEventListener('resize', () => {
   const next = displayUnit();
-  if (unit === next) return;
+  if (unit === next && viewportWidth === window.innerWidth) return;
+  viewportWidth = window.innerWidth;
   unit = next;
-  if (session) refresh(session, undefined, true);
+  if (session?.layout) refresh(session, undefined, true);
 });
 window.addEventListener('renwen:languagechange', () => { if (session) refresh(session); });
 document.body.classList.toggle('jiapu-android', /Android/i.test(navigator.userAgent));
