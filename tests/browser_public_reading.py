@@ -80,7 +80,7 @@ def check_tasks(page, base, mobile, screenshots):
     page.go_back()
     page.locator('.table-directory').get_by_role('link', name='六國年表第三').click()
     expect(page.locator('.source-cell')).to_have_count(2306)
-    page.select_option('#year-select', label='西元前 207 年')
+    page.select_option('#year-select', label='前207')
     cell = page.locator('.active-cell').get_attribute('id')
     page.locator('#axis-horizontal').click()
     expect(page.locator('.active-cell')).to_have_attribute('id', cell)

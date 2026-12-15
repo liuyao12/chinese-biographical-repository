@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chronology, chronologyWitnesses} from '../assets/sample-chronology.js';
-import {chronologyReading, editorialYear} from '../assets/directory-reading.js';
+import {chronologyReading, editorialYear, chineseYearForDate} from '../assets/directory-reading.js';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
 import {timelineProfile} from '../assets/cbr-timeline-events.js';
@@ -74,9 +74,24 @@ test('accession ages and conflicting annals remain reviewable', () => {
   assert.equal(death.alternatives[0].year,237);
 });
 
-test('modern civil dates retain their calendar and source', () => {
+test('modern dates use the lunar year, retaining Gregorian evidence', () => {
   const {birth,death} = chronology['38v_rqt_2j8'];
   assert.match(editorialYear(birth,[]).year_label,/中國曆年/);
-  assert.equal(editorialYear(death,[]).year_label,'西元1967年');
+  assert.equal(editorialYear(death,[]).year_label,'西元1967年（中國曆年）');
   assert.match(death.study[1],/人民日報/);
+});
+
+test('Gregorian cases cite their boundaries and project the same year on the tree', async () => {
+  assert.equal(chineseYearForDate('1951-02-05','1951-02-06'),1950);
+  assert.equal(chineseYearForDate('1951-02-06','1951-02-06'),1951);
+  for (const d of ['1951','1951-02-29','1952-01-01']) assert.equal(chineseYearForDate(d,'1951-02-06'),null);
+  for (const [id,year,phrase] of [['qpj_a5j_hdv','1950 庚寅','年六十八歲'], ['38v_rqt_2j8','1967 丁未','年六十二歲']]) {
+    const {death} = chronology[id];
+    assert.equal(chineseYearForDate(death.gregorian,death.newYear),death.year);
+    assert.equal(editorialYear({...death,year:death.year+1},[]),null);
+    const html = profilePanel(timelineProfile(await data('summaries',id)),id,'');
+    assert(html.includes(year));
+    assert(html.includes(phrase));
+    assert.doesNotMatch(html,/虛歲|西元|19\d\d年/);
+  }
 });

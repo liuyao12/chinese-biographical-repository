@@ -80,7 +80,7 @@ with sync_playwright() as pw:
         assert heading.inner_text().strip()=='[湘鄉] 曾國藩'
         assert page.locator('#reader [data-profile-heading]').count()==0
         expect(page.locator('#reader-biography .person-ad')).to_have_text('[1811]–[1872]')
-        expect(page.locator('#reader-biography .person-sui')).to_have_text('享年 62 歲')
+        expect(page.locator('#reader-biography .person-sui')).to_have_text('年六十二歲')
         report['bracketedChineseLifeYears']=True
         for label in ['字伯涵','號滌生','諡文正']:
             assert label in page.locator('#reader-biography .person-name-details').inner_text()
@@ -124,7 +124,7 @@ with sync_playwright() as pw:
         name.hover();page.wait_for_selector('#entity-card:not([hidden])')
         assert page.locator('#entity-card a').count()>=2
         expect(page.locator('#entity-card')).to_contain_text('[1811]–[1872]')
-        expect(page.locator('#entity-card')).to_contain_text('享年 62 歲')
+        expect(page.locator('#entity-card')).to_contain_text('年六十二歲')
         page.keyboard.press('Escape')
         report['originalTextAndHoverPreserved']=True
         goto('#eccp-3633207')
@@ -187,7 +187,7 @@ with sync_playwright() as pw:
         assert '直隸總督' in page.locator('.dated-names').inner_text()
         report['sourceNameAttestations']=True
         expect(page.locator('#profile .person-ad')).to_have_text('[1811]–[1872]')
-        expect(page.locator('#profile .life-grid')).to_contain_text('享年')
+        expect(page.locator('#profile .life-grid')).to_contain_text('年六十二歲')
         assert '虛歲' not in page.locator('#profile .life-grid').inner_text()
         assert 'sui' not in page.locator('#profile .life-grid').inner_text()
         assert '中曆卒年' not in page.locator('#profile .life-grid').inner_text()

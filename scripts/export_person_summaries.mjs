@@ -1,3 +1,4 @@
+import {compactYears} from '../assets/year-display.js';
 import fs from 'node:fs/promises';
 import {chronology} from '../assets/sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
@@ -389,7 +390,7 @@ async function personSearchIndex(root, summaries) {
     const choices = rows.filter(row => row.choice !== 'alternative');
     const preferred = choices.filter(row => row.choice === 'preferred');
     const years = new Set((preferred.length ? preferred : choices).map(row => row.year_label).filter(Boolean));
-    return years.size === 1 && !choices.some(row => row.choice === 'unresolved') ? [...years][0] : '';
+    return years.size === 1 && !choices.some(row => row.choice === 'unresolved') ? compactYears([...years][0]) : '';
   };
   const people = profiles.map(profile => {
     const summary = JSON.parse(summaries.get('data/corpus/summaries/' + profile.id + '.json'));

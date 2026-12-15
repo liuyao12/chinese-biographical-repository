@@ -1,3 +1,4 @@
+import {agePhrase} from './year-display.js';
 import {fetchData} from './data-cache.js';
 import {portraitHTML,portraitSources} from './portrait.js';
 import {loadNameHistory, sourceNameGroups, nameHistoryHTML, typedAttestationsHTML} from './name-history.js';
@@ -36,7 +37,7 @@ function render(p) {
     <p class="coverage">${ui(p.coverage)}</p>
     <div class="life-grid">
       ${['birth', 'death'].map(endpoint => `<section class="life-cell"><h2>${ui(endpoint === 'birth' ? '生年 · Birth' : '卒年 · Death')}</h2><div class="ad-detail">${h(chineseYearLabel(p.life[endpoint]))}</div><strong lang="zh-Hant">${h(chineseYearText(p.life[endpoint]))}</strong><p>${p.life[endpoint]?.original ? h(p.life[endpoint].original) : ui('Chinese civil year not established.')}</p>${p.life[endpoint]?.source ? sourceLink(p.life[endpoint].source) : ''}</section>`).join('')}
-      <section class="life-cell"><h2>${ui("Age at death")}</h2><strong>${age === null ? ui('Unresolved') : `${age} 歲`}</strong></section>
+      <section class="life-cell"><h2>${ui("Age at death")}</h2><strong>${age === null ? ui('Unresolved') : h(getLocale() === 'en' ? age : agePhrase(age))}</strong></section>
     </div>
     <div class="profile-grid">
       <section><h2>${ui("Identity · 名籍")}</h2><dl>
@@ -56,7 +57,7 @@ function render(p) {
       </section>
       <section><h2>${ui("Date evidence · 生卒考")}</h2>
         ${['birth', 'death'].map(e => `<p><strong>${ui(e === 'birth' ? 'Birth:' : 'Death:')}</strong> ${p.life[e]?.note ? h(p.life[e].note) : ui('Chinese civil year unresolved.')}</p>`).join('')}
-        ${(p.life.reportedAges || []).map(a => `<p>${ui("Reported age:")} ${a.value} 歲 · ${sourceLink(a.source)}</p>`).join('')}
+        ${(p.life.reportedAges || []).map(a => `<p>${ui("Reported age:")} ${h(getLocale() === 'en' ? a.value : agePhrase(a.value))} · ${sourceLink(a.source)}</p>`).join('')}
         <details><summary>${ui("Western dates and years as reported")}</summary>${[...(p.life.westernDates || []), ...(p.life.westernYears || [])].map(d => `<p>${ui(d.event)}: <code>${h(d.value)}</code> (${ui(d.calendar)}; ${ui(d.status || 'source-reported')})<br>${sourceLink(d.source)}${d.note ? `<br><small><span data-original lang="en">${h(d.note)}</span></small>` : ''}</p>`).join('')}</details>
       </section>
     </div>

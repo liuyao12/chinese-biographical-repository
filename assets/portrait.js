@@ -1,3 +1,4 @@
+import {compactYears} from './year-display.js';
 import {escapeHTML as h} from './core.js';
 import {profileEmblem} from './profile-emblem.js';
 import {t} from './i18n.js';
@@ -20,7 +21,7 @@ export function portraitHTML(id, surname, label) {
     '" role="img" aria-label="' + h(hint) + '">' + badge + '</span>';
   const source = item.sources[0];
   return '<a class="rw-portrait" href="' + h(source.url) + '" target="_blank" rel="noopener noreferrer" title="' +
-    h(source.caption) + '" aria-label="' + h(source.caption) + '">' + badge +
+    h(compactYears(source.caption)) + '" aria-label="' + h(compactYears(source.caption)) + '">' + badge +
     '<small>' + h(t({'明人繪':'Ming painting','清人繪':'Qing painting','傳唐人繪':'Attributed to the Tang',
       '晚清攝影':'Late Qing photograph','宋人繪':'Song painting','元人繪':'Yuan painting',
       '十四世紀':'14th century','清同治':'Tongzhi era'}[item.credit] || item.credit)) + ' ↗</small></a>';
@@ -39,5 +40,5 @@ export function portraitSources(id) {
     h(t('Paintings and photographs')) + ' (' + sources.length + ')</a>' +
     '<details class="rw-portrait-sources"><summary>' + h(t('Portrait sources')) + '</summary>' +
     sources.map(source => '<p><a target="_blank" rel="noopener noreferrer" href="' + h(source.url) +
-      '">' + h(source.caption) + ' ↗</a></p>').join('') + '</details></div>';
+      '">' + h(compactYears(source.caption)) + ' ↗</a></p>').join('') + '</details></div>';
 }

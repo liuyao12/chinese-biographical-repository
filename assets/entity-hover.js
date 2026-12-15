@@ -1,3 +1,4 @@
+import {ageNumeral} from './year-display.js';
 import {placeURL,linkPlaceMentions} from './place-model.js';
 import {fetchData} from './data-cache.js';
 import {t, ui, bindText, getLocale} from './i18n.js';
@@ -66,7 +67,7 @@ export async function installHover() {
     const choices=[];let heading,detail;
     if(p){
       heading=canonicalName(p);
-      detail=`<p>${h(lifeYearsText(p))}</p>${westernYearFallbackHTML(p)}<p class="card-calendar">${ui("Birth 生：")}${h(chineseYearText(p.life?.birth))}<br>${ui("Death 卒：")}${h(chineseYearText(p.life?.death))}</p>${ageAtDeath(p) === null ? '' : `<p class="person-sui">${ui("Age at death: {age}",{age:ageAtDeath(p)})}</p>`}`;
+      detail=`<p>${h(lifeYearsText(p))}</p>${westernYearFallbackHTML(p)}<p class="card-calendar">${ui("Birth 生：")}${h(chineseYearText(p.life?.birth))}<br>${ui("Death 卒：")}${h(chineseYearText(p.life?.death))}</p>${ageAtDeath(p) === null ? '' : `<p class="person-sui">${ui("Age at death: {age}",{age:getLocale() === 'en' ? ageAtDeath(p) : ageNumeral(ageAtDeath(p))})}</p>`}`;
       choices.push(anchor(profileURL(p.id),'Person profile · 人'));
       const entry=eccpDestination(p,catalog);
       if(entry)choices.push(anchor(entry.url,entry.label,entry.external));

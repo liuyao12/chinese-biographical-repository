@@ -1,3 +1,4 @@
+import {compactAge, compactYears, yearWithCycle, calculatedAge, agePhrase} from './year-display.js';
 import {chronologyWitnesses} from './sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from './directory-reading.js';
 import {loadPersonSummary, personSummaryCard} from './person-summary.js';
@@ -10,7 +11,7 @@ import {escapeHTML as h} from './core.js';
 import {sourcePassageURL} from './corpus-reader.js';
 import {yearLabel} from './historical-tables.js';
 import {traceFamily} from './person-family.js';
-import {summarizeLife, ageLabel, lifeYearLabel, civilYearLabelData, sourceDateLabel, studyReferencesHTML} from './person-life.js';
+import {summarizeLife, ageLabel, lifeYearLabel as storedYear, civilYearLabelData, sourceDateLabel, studyReferencesHTML} from './person-life.js';
 import {t,ui} from './i18n.js';
 import {loadWorkTitles} from './work-titles.js';
 import {challengedOffice, challengedOfficeBadge, challengedOfficeEvidence, sourceDetailsHTML} from './person-source-details.js';
@@ -102,15 +103,16 @@ export function titleUsageHTML(usages = [], full = false, sources = []) {
   }).join('');
 }
 
+const lifeYearLabel = e => compactYears(storedYear(e));
+
 function witnessLink({page,revision,line,heading}) {
   return '<a href="https://zh.wikisource.org/w/index.php?oldid=' + revision + '" target="_blank" rel="noopener">' +
     h(page.replace(' (維基文庫點校本)/',' · ')) + '</a>（原始碼第' + line + '行' +
     (heading ? '，年題第' + heading + '行' : '') + '）';
 }
 
-function chronologyEvidence(reading, key, events) {
+function chronologyEvidence(reading, key, date) {
   const claim = reading?.[key];
-  const date = editorialYear(claim, events.map(e => ({year_label:lifeYearLabel(e),choice:e.choice})));
   if (!date) return '';
   const {age,at,era,note,references,study,transcription} = claim;
   const links = (references || []).map(ref => {
@@ -120,35 +122,39 @@ function chronologyEvidence(reading, key, events) {
   if (study) links.unshift(h(study[0]) + ' · <a href="' + h(study[2]) +
     '" target="_blank" rel="noopener">' + h(study[1]) + '</a>');
   if (transcription) links.push('<a href="' + h(transcription) + '" target="_blank" rel="noopener">墓誌錄文</a>');
+  if (claim.gregorian) {
+    const table = 'https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/' + claim.gregorian.slice(0,4) + '.pdf';
+    links.push('公曆 ' + h(claim.gregorian) + ' · <a href="' + h(table) +
+      '" target="_blank" rel="noopener">香港天文台曆表</a>（正月初一 ' + h(claim.newYear) + '）');
+    if (claim.dateSource) links.push('<a href="' + h(claim.dateSource[1]) +
+      '" target="_blank" rel="noopener">' + h(claim.dateSource[0]) + '</a>');
+  }
   const url = sourcePassageURL(reading.source);
   const native = url ? '<a href="' + h(url) + '">' + (reading.event ? '記事原文' : '人物原文') + '</a>' : '';
   const basis = age ? '據' + (era || '卒時') + '（' + (at < 0 ? '前' : '') + Math.abs(at) +
-    '年）所記年齡，按虛歲' + age + '推算。' : '';
+    '）所記年齡推算，當時' + agePhrase(age) + '。' : '';
   return '<dt>' + (key === 'birth' ? '生' : '卒') + '</dt><dd class="chronology-evidence"><strong>' +
-    (age ? '約' : '') + h(date.year_label) + '</strong>' + (age ? ' · 推算' : ' · ' + h(era)) +
+    (age ? '約' : '') + h(yearWithCycle(date.year_label)) + '</strong>' + (age ? ' · 推算' : ' · ' + h(era)) +
     '<details><summary>紀年依據 · 暫定</summary>' + (basis ? '<p>' + h(basis) + '</p>' : '') +
-    (note ? '<p>' + h(note) + '</p>' : '') + native +
+    (note ? '<p>' + h(compactYears(note)) + '</p>' : '') + native +
     links.map(link => '<p>' + link + '</p>').join('') + '</details></dd>';
 }
 
-function directoryEvidence(reading, life, heading) {
+function directoryEvidence(reading, death, heading) {
   if (!reading) return '';
   const {source, note, references} = reading;
-  const death = directoryDeath(reading, life.death.map(e => ({
-    year_label:lifeYearLabel(e), choice:e.choice
-  })));
   const lines = references.map(witnessLink);
   for (const [title,href] of reading.studies || []) {
     lines.push('<a href="' + h(href) + '" target="_blank" rel="noopener">' + h(title) + '</a>');
   }
   const url = sourcePassageURL(source);
   const link = url ? '<a href="' + h(url) + '">' + (reading.event ? '卒事原文' : '人物原文') + '</a>' : '';
-  const date = death ? '<strong>' + h(death.year_label) + '</strong>' + (death.source_date ? ' · ' + h(death.source_date) : '') : '';
+  const date = death ? '<strong>' + h(yearWithCycle(death.year_label)) + '</strong>' + (death.source_date ? ' · ' + h(death.source_date) : '') : '';
   return '<dt>' + (death ? '卒' : references.length ? '卒年待考' : '姓名') +
     '</dt><dd class="directory-evidence">' + (date || h(heading)) +
     '<details><summary>目錄考訂 · 暫定</summary>' +
     (reading.surname ? '<p>姓名依人物條目與原文分列，原稱仍見下文。</p>' : '') +
-    (note ? '<p>' + h(note) + '</p>' : '') + link +
+    (note ? '<p>' + h(compactYears(note)) + '</p>' : '') + link +
     lines.map(line => '<p>' + line + '</p>').join('') + '</details></dd>';
 }
 
@@ -211,7 +217,7 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     return `<p class="person-name-alternative">${ui('Name component alternative')}：${labels.join('、')}（${ui('Not selected as default')}）</p><blockquote>${h(ref.quote || '')}</blockquote>${url?`<a href="${h(url)}" target="_blank" rel="noopener">${ref.title?h(ref.title):ui('Source')}</a>`:''}`;
   }).join('');
   const contextEvidence = [...(p.source_temporal_attestations || []), ...(p.unresolved_kinship_references || [])];
-  const contextHTML = contextEvidence.length ? `<details class="person-source-context"><summary>來源中的時間與未決親屬</summary>${contextEvidence.map(x => `<p><q>${h(x.source_term)}</q>${x.normalized_date ? ` · 西元${h(x.normalized_date.era_year)}年（中國曆年）` : ''}${x.prospective ? ' · 身後令，非實際報齡' : ''}</p><p>${h(x.event_context || x.rationale || '')}</p>${(x.evidence || []).map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}`).join('')}</details>` : '';
+  const contextHTML = contextEvidence.length ? `<details class="person-source-context"><summary>來源中的時間與未決親屬</summary>${contextEvidence.map(x => `<p><q>${h(x.source_term)}</q>${x.normalized_date ? ` · ${h(lifeYearLabel(x))}` : ''}${x.prospective ? ' · 身後令，非實際報齡' : ''}</p><p>${h(x.event_context || x.rationale || '')}</p>${(x.evidence || []).map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}`).join('')}</details>` : '';
   const life = summarizeLife(p);
   const lifeChoice = event => {
     const d=(p.life_event_date_decisions || []).find(d=>d.candidate_event_ids.includes(event.id));
@@ -224,7 +230,7 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     const dated = events.filter(e => lifeYearLabel(e) || e.date_expression);
     return dated.length ? `<dt>${label}</dt><dd>${dated.map(e => {
       const civil=civilYearLabelData(e);
-      const values = [lifeYearLabel(e) ? `<strong>${civil?ui(civil.key,civil.params):h(lifeYearLabel(e))}</strong>` : '', sourceDateLabel(e) ? h(sourceDateLabel(e)) : ''].filter(Boolean);
+      const values = [lifeYearLabel(e) ? `<strong>${h(civil ? yearWithCycle(lifeYearLabel(e)) : lifeYearLabel(e))}</strong>` : '', sourceDateLabel(e) ? h(sourceDateLabel(e)) : ''].filter(Boolean);
       return `<div>${values.join(' · ')}${lifeChoice(e)}<details><summary>原文與紀年依據</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}${civil?civilYearEvidence(e):e.normalized_date_range && full ? dateReferences(e.normalized_date_range) : ''}</details></div>`;
     }).join('')}</dd>` : '';
   };
@@ -321,9 +327,9 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     return label ? ` <small class="person-title-kind">${h(label)}</small>` : '';
   };
   const titlePeriod = x => {
-    const bounds = (x.period || '').split(' → ');
+    const bounds = compactYears(x.period).split(' → ');
     if (bounds.length === 2) return bounds.every(v => !v || v === '未定') ? '' : bounds[0] === '未定' ? '止於 ' + bounds[1] : bounds[1] === '未定' ? '始於 ' + bounds[0] : bounds.join(' → ');
-    return ['未定', '起訖未定'].includes(x.period) ? '' : x.period || '';
+    return ['未定', '起訖未定'].includes(x.period) ? '' : compactYears(x.period);
   };
   const dateReferences = date => (Array.isArray(date?.references) ? date.references : []).filter(r => r?.quote).map(r => {
     let url = '';
@@ -398,12 +404,28 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   };
   const ageApproximation = age => ['adjacent_age_numbers', 'quoted_kin_age_designation'].includes(age.approximation?.kind) ? `（${ui('Source age approximation')}）` : '';
   const chronology = chronologyReading(p);
-  const birthEvidence = chronologyEvidence(chronology, 'birth', life.birth);
-  const deathEvidence = chronologyEvidence(chronology, 'death', life.death);
+  const eventDates = events => events.map(e => ({year_label:lifeYearLabel(e), choice:e.choice}));
+  const born = editorialYear(chronology?.birth, eventDates(life.birth));
+  const died = editorialYear(chronology?.death, eventDates(life.death));
+  const directoryDate = directoryDeath(reading, eventDates(life.death));
+  const birthEvidence = chronologyEvidence(chronology, 'birth', born);
+  const deathEvidence = chronologyEvidence(chronology, 'death', died);
   const lifeRows = birthEvidence + lifeRow(birthEvidence ? '原記' : '生', life.birth)
-    + directoryEvidence(reading, life, heading) + deathEvidence
-    + lifeRow(reading?.year || deathEvidence ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(ageLabel(e))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
-  const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${lifeRows}</dl></section>` : '';
+    + directoryEvidence(reading, directoryDate, heading) + deathEvidence
+    + lifeRow(directoryDate || deathEvidence ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(compactAge(ageLabel(e)))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
+  // Use only the displayed, unambiguous years. Keep every reported age independent.
+  const endpoint = (key, projected) => {
+    if (projected) return projected;
+    const events = life[key];
+    if (events.length !== 1 || events[0].choice) return null;
+    const civil = civilYearLabelData(events[0]);
+    if (!civil) return null;
+    return civil.key.includes('BCE') ? -civil.params.year : civil.params.year;
+  };
+  const computed = calculatedAge(endpoint('birth',born && chronology.birth.year),
+    endpoint('death',died ? chronology.death.year : directoryDate && reading.year));
+  const calculated = computed && !ages.length ? '<dt>推算</dt><dd>' + h(agePhrase(computed)) + '</dd>' : '';
+  const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${lifeRows}${calculated}</dl></section>` : '';
   const orderDecisions = p.relative_birth_order_decisions || [];
   const orderWarning = orderDecisions.length ? `<section class="person-relative-order-decisions"><p>${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>${full ? orderDecisions.map(d => `<details><summary>${ui('Age-order accounts and sources')}</summary><p>${h(d.rationale)}</p>${d.claims.map(c => `<blockquote>${h(c.witness.quote)}</blockquote><p><a href="${h(c.witness.fixed_url)}" target="_blank" rel="noopener">${ui('Fixed source text')}</a></p>`).join('')}</details>`).join('') : ''}</section>` : '';
   const unresolvedSourceTitles = full && p.unresolved_title_attestations?.length ? `<section class="person-unresolved-source-titles"><h4>${ui('Source titles with unresolved holders')}</h4><p>${ui('Not assigned as this person’s holdings.')}</p>${p.unresolved_title_attestations.map(a => `<details><summary>${h(a.title)} · ${h(a.holder_surface)}</summary><p>${h(a.interpretation_note)}</p>${a.evidence.map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}</details>`).join('')}</section>` : '';
@@ -442,7 +464,7 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   return `<article class="cbr-profile"><p class="eyebrow">人物資料 · ${p.review === 'source_local_candidate' ? '來源局部候選' : '來源辨認暫定'}</p>${showHeading ? `<h${full ? 1 : 3}>${h(heading)}</h${full ? 1 : 3}>` : ''}${p.historicity === 'legendary_tradition' ? '<p class="person-historicity">傳說敘事人物</p>' : ''}${additional.length ? `<p class="person-aliases">${additional.map(x => '<span>' + (x.source_form ? h(x.source_form) :
     (aliasTypeLabel[x.type] ? ui(aliasTypeLabel[x.type]) + ' ' : '') + h(x.value)) + '</span>').join(' ')}</p>` : ''}${clanHTML}${nameEvidence}${(p.names || []).length ? `<details class="person-source-names"><summary>來源中的其他稱呼</summary><p>${p.names.map(x => h(x)).join('、')}</p></details>` : ''}${lifeHTML}${chronologyWarning}${orderWarning}${collateralAgeWarning}${familyHTML}${mentionReadingHTML}${successionHTML}${unresolvedSourceTitles}${full && p.identity_note ? `<details class="person-identity-note"><summary>${ui('Identity interpretation')}</summary><p class="note">${h(p.identity_note)}</p></details>` : ''}${identityCasesHTML}${referentCases}${distinctionsHTML}${readingHTML}${proposalHTML}${unassumedHTML}${arrangementHTML}${declinedNobleHTML}${sourceDetailsHTML(p,full)}${principal ? `<blockquote class="person-overview">${h(principal.quote.slice(0, full ? 220 : 110))}</blockquote><p class="person-principal-source"><a href="${h(sourcePassageURL(principal))}">${h(sourceCitation(principal,p.source_chapter_directory,p.source_work_titles))} →</a>${principals.slice(1).map(x => ` · <a href="${h(sourcePassageURL(x))}">${h(sourceCitation(x,p.source_chapter_directory,p.source_work_titles))} →</a>`).join('')}<br><small>已標記正文中最多提及的來源（頻次不代表來源權威度）</small></p>` : ''}
   ${!principal && tableExample ? `<blockquote class="person-overview">${h(tableExample.quote.slice(0, full ? 220 : 150))}</blockquote><p class="person-principal-source"><a href="${h(tableOccurrenceURL(tableExample))}">${h(tableExample.title)} · 查看原格 →</a></p>${!full && p.identity_note ? `<p class="note">${h(p.identity_note)}</p>` : ''}` : ''}
-  ${dates.length ? `<section class="person-date-evidence"><h4>紀年對照</h4>${dates.slice(0, full ? undefined : 2).map(x => `<div class="person-date-item"><p><strong>西元${x.era === 'BCE' ? '前' : ''}${x.era_year}年</strong> <small>編輯對照 · 暫定${h(dateChoice(x))}</small><br><q>${h(x.original_quote)}</q>${full ? '<br>' + evidenceLinks(x.evidence) : ''}</p>${lifeDateSources(x)}</div>`).join('')}</section>` : ''}
+  ${dates.length ? `<section class="person-date-evidence"><h4>紀年對照</h4>${dates.slice(0, full ? undefined : 2).map(x => `<div class="person-date-item"><p><strong>${x.era === 'BCE' ? '前' : ''}${x.era_year}</strong> <small>編輯對照 · 暫定${h(dateChoice(x))}</small><br><q>${h(x.original_quote)}</q>${full ? '<br>' + evidenceLinks(x.evidence) : ''}</p>${lifeDateSources(x)}</div>`).join('')}</section>` : ''}
   ${full && dateDecisions.length ? `<section class="person-date-decisions"><h4>生卒紀年取捨 · 暫定</h4>${dateDecisions.map(d => `<p>${h(d.rationale)}</p>${evidenceLinks(d.evidence)}${dateReferences(d)}`).join('')}</section>` : ''}
   ${full && variants.length ? `<section class="person-textual-variants"><h4>校勘參考</h4><p>其他來源所載或注家所議，尚未核書影；未採改正文。</p><ul>${variants.map(v => `<li>正文「${h(v.received_reading)}」 · 所報或所議「${h(v.reported_reading)}」<details><summary>${h(v.commentator)}</summary><blockquote>${h(v.quote)}</blockquote><a href="${h(v.url)}" target="_blank" rel="noopener">異文來源</a>${v.interpretation_note ? `<p>${h(v.interpretation_note)}</p>` : ''}${studyReferencesHTML(v.study_references)}</details></li>`).join('')}</ul></section>` : ''}
   ${full && lifeEvents.length ? `<section class="person-life-events"><h4>來源所記生卒</h4>${lifeEvents.map(e => `<div><strong>${e.event_type === 'death' ? '死亡' : '出生'}</strong>${e.date_expression ? ' · ' + h(e.date_expression) : ''}<details><summary>${h(e.source_term || '查看原文')}</summary>${e.evidence.map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}${e.interpretation_note ? `<p>${h(e.interpretation_note)}</p>` : ''}</details>${studyReferencesHTML(e.study_references)}</div>`).join('')}</section>` : ''}

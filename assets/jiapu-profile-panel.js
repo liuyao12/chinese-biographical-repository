@@ -1,6 +1,7 @@
+import {agePhrase, yearWithCycle, calculatedAge} from './year-display.js';
 import {portraitHTML,galleryLink} from './portrait.js';
 import {escapeHTML as h} from './core.js';
-import {t, ui} from './i18n.js';
+import {t, ui, getLocale} from './i18n.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
@@ -87,12 +88,12 @@ function personDates(p, profile) {
   }
   const inferred = profile.life?.birth?.some(row => row.status === 'editorial_derivation')
     && p.bYear && String(p.bYear) === publishedYear(profile.life.birth);
-  const birth = [(inferred ? '約' : '') + year(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
-  const death = [year(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
-  const age = p.age || (p.dYear && p.bYear ? Number(p.dYear) - Number(p.bYear) + (p.dYear > 0 && p.bYear < 0 ? 0 : 1) : '');
+  const birth = [(inferred ? '約' : '') + yearWithCycle(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
+  const death = [yearWithCycle(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
+  const age = p.age || calculatedAge(p.bYear,p.dYear);
   const item = (label,value) => value ? '<span>' + ui(label) + ' <b>' + h(value) + '</b></span>' : '';
   return '<div class="jp-dates">' + (item('Birth',birth) + item('Death',death) +
-    item(p.age ? 'Age' : 'Nominal age',age) || ui('Dates unrecorded')) + '</div>';
+    (age ? '<span class="jp-age"><b>' + h(getLocale() === 'en' ? 'Age ' + age : agePhrase(age)) + '</b></span>' : '') || ui('Dates unrecorded')) + '</div>';
 }
 
 export function profilePanel(profile, stateId, orderRows) {

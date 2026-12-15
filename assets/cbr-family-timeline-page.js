@@ -1,3 +1,4 @@
+import {compactYears, compactAge} from './year-display.js';
 import {escapeHTML as h} from './core.js';
 import {applyTranslations, bindText, t, ui} from './i18n.js';
 import {loadPersonSummary} from './person-summary.js';
@@ -179,7 +180,7 @@ function dateRows(label, entries) {
   if (!entries?.length) return '';
   const labels = {preferred:'Provisional preferred date', alternative:'Source alternative date', unresolved:'Date choice unresolved'};
   return '<dt>' + ui(label) + '</dt><dd>' + entries.map(entry =>
-    '<div>' + [entry.year_label, entry.source_date].filter(Boolean).map(h).join(' · ') +
+    '<div>' + [compactYears(entry.year_label), compactAge(entry.source_date)].filter(Boolean).map(h).join(' · ') +
     (labels[entry.choice] ? ' <small>' + ui(labels[entry.choice]) + '</small>' : '') + '</div>'
   ).join('') + '</dd>';
 }

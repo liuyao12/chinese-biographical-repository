@@ -1,3 +1,4 @@
+import {compactYears} from './year-display.js';
 import {escapeHTML as h} from './core.js';
 import {t,ui} from './i18n.js';
 
@@ -28,7 +29,7 @@ function description(row,full=false) {
   if (row.museum) links.push(srcLink(row.museum,t('Museum')));
   if (row.file) links.push(srcLink('https://commons.wikimedia.org/?curid='+row.id,'Commons'));
   links.push(srcLink(row.url,t('Full image')));
-  return '<small>' + h(row.group) + (row.date ? ' · ' + h(row.date) : '') + '</small>' +
+  return '<small>' + h(row.group) + (row.date ? ' · ' + h(compactYears(row.date)) : '') + '</small>' +
     '<h2>' + h(row.title) + '</h2>' +
     '<p>' + h([row.artist,row.accession,row.license].filter(Boolean).join(' · ')) + '</p>' +
     (row.note ? '<p>' + h(row.note) + '</p>' : '') +
