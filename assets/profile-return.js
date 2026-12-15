@@ -1,5 +1,5 @@
 import {sourceCitation} from './source-caption.js';
-import {tableOccurrenceURL} from './cbr-person.js';
+import {nativeTableURL as tableOccurrenceURL} from './native-table-links.js';
 import {chapterURL, profileSourceContext} from './corpus-reader.js';
 
 export function profileReturnLink(person, context) {
@@ -14,13 +14,17 @@ export function profileReturnLink(person, context) {
   const workId = context.get('work');
   if (!workId || workId === 'w-shiji') {
     const chapter = Number(context.get('chapter'));
-    const shijiOccurrence = (person.occurrences || []).find(x => x.number === chapter);
+    const passage = context.get('passage');
+    const volume = (person.occurrences || []).filter(x => x.number === chapter &&
+      (x.work_id === 'w-shiji' || (!x.work_id && x.paragraph_id?.startsWith('c-shiji-'))));
+    const exact = volume.find(x => x.paragraph_id === passage || x.paragraph_ids?.includes(passage));
+    const shijiOccurrence = exact || volume[0];
     if (shijiOccurrence && chapter > 0) {
-      const passage = context.get('passage');
       const prefix = 'c-shiji-' + String(chapter).padStart(3, '0') + '-';
-      const validPassage = passage?.startsWith(prefix) && /^[a-z0-9-]+:p[0-9]{3}$/.test(passage.slice(prefix.length));
+      const validPassage = exact && passage?.startsWith(prefix);
       return {
-        href:chapterURL(chapter, shijiOccurrence.category, validPassage ? passage : shijiOccurrence.paragraph_id),
+        href:chapterURL(chapter, shijiOccurrence.category, validPassage ? passage : shijiOccurrence.paragraph_id,
+          shijiOccurrence.chapter_id?.startsWith(prefix) ? shijiOccurrence.chapter_id : ''),
         text:'回到' + sourceCitation({...shijiOccurrence, work_id:'w-shiji', work_title:'史記'},
           person.source_chapter_directory, person.source_work_titles) + ' →'
       };

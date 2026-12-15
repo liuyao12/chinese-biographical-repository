@@ -32,5 +32,7 @@ export function loadHomeCatalog() {
   query.addEventListener('input', filter);
   filter();
   const section = new URLSearchParams(location.search).get('section');
-  if (section) document.getElementById('home-sources-' + section)?.scrollIntoView();
+  if (section) (document.getElementById('published-' + section) ||
+    document.getElementById('home-sources-' + section))?.scrollIntoView();
+  import('./ren-wen-home.js').then(m => m.connectHome()).catch(console.error);
 }

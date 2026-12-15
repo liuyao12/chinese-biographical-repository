@@ -387,6 +387,7 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 
 </style>
 <!-- end initial styles -->
+<link rel="stylesheet" href="assets/ren-wen.css">
 </head>
 <body class="library-home">
 <script>if (location.hash) document.body.classList.remove('library-home');</script>
@@ -394,9 +395,11 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 <header class="masthead">
 <a aria-label="人文首頁" class="brand" data-i18n-aria-label="Ren-Wen home" href="./"><span lang="zh-Hant">人文</span><span>REN-WEN<small><span data-i18n="People through texts. Texts in context.">以文識人，因人讀文。</span></small></span></a>
 <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
-    <a href="./?section=sources" aria-current="page"><span data-i18n="Book catalogue">史書目錄</span></a>
+    <a href="./?section=people"><span data-i18n="People">人物</span></a>
+    <a href="./?section=sources"><span data-i18n="Texts">文獻</span></a>
+    <a href="timeline.html#4rb_rq0_ufv"><span data-i18n="Family timeline">世系圖</span></a>
     <a href="shiji.html#category=biao"><span data-i18n="Historical tables">年表</span></a>
-    <a href="cbr.html"><span data-i18n="Person index">人物索引</span></a>
+    <a href="inscriptions.html"><span data-i18n="Excavated inscriptions">出土銘刻</span></a>
     <details class="public-more">
       <summary><span data-i18n="More indexes">更多索引</span></summary>
       <div>
@@ -412,20 +415,50 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
   </nav>
 <small data-release-info class="release-info">r2026.09.09</small></header>
 <main id="home-library">
-<section id="published-sources" aria-labelledby="home-title">
-  <div class="catalogue-heading"><div>
-    <h1 id="home-title" data-i18n="Book catalogue">史書目錄</h1>
-    <p class="home-lead" data-i18n="Choose a work to browse its volumes and read the collected passages.">選一部書，循卷目讀原文。</p>
-  </div><label class="home-search" for="book-query"><span data-i18n="Find a title or author">搜尋書名或作者</span>
-    <input type="search" id="book-query" autocomplete="off" placeholder="例如：史記、陳壽" data-i18n-placeholder="e.g. 史記, 陳壽" aria-controls="home-source-catalog">
-  </label></div>
+<div class="rw-columns">
+  <section id="published-people" aria-labelledby="people-heading">
+    <div class="rw-heading">
+      <h1 id="people-heading"><a href="cbr.html"><span lang="zh-Hant">人</span><span data-i18n="People">人物</span></a></h1>
+      <a href="cbr.html" id="rw-population" data-i18n="Person index">人物索引</a>
+    </div>
+    <form class="rw-search" action="cbr.html" role="search">
+      <label for="rw-name" data-i18n="Search people, names or ID">搜尋人物、異名或 ID</label>
+      <input type="search" id="rw-name" name="q" autocomplete="off" placeholder="姓名、異名或 CBR ID" data-i18n-placeholder="Name, alias or CBR ID" aria-controls="rw-people">
+      <button type="submit" aria-label="搜尋人物" data-i18n-aria-label="Search people">↗</button>
+    </form>
+    <nav class="rw-quick">
+      <a href="timeline.html#4rb_rq0_ufv" data-i18n="Family timeline">世系圖</a>
+      <a href="tang-families.html" data-i18n="Tang family studies">唐代家族考讀</a>
+      <a href="library.html" data-i18n="Qing biographies">清代人物傳記</a>
+    </nav>
+    <div id="rw-people" aria-live="polite"></div>
+    <details id="rw-concordance">
+      <summary data-i18n="People in the sources">人物與出處</summary>
+      <div class="rw-examples">
+        <button type="button" data-person="4rb_rq0_ufv">蕭銳</button>
+        <button type="button" data-person="tp8_bk2_zv1_D">獨孤藏</button>
+        <button type="button" data-person="7r6_k52_qji_ABDBAAA">王玉龜</button>
+        <button type="button" data-person="yqp_nlb_p1p_A">劉邦</button>
+      </div>
+      <div id="rw-witnesses" aria-live="polite"></div>
+    </details>
+  </section>
+  <section id="published-sources" aria-labelledby="home-title">
+    <div class="rw-heading">
+      <h1 id="home-title"><a href="?section=sources"><span lang="zh-Hant">文</span><span data-i18n="Texts">文獻</span></a></h1>
+      <span id="home-source-total" role="status"></span>
+    </div>
+    <label class="rw-search" for="book-query"><span data-i18n="Find a title or author">搜尋書名或作者</span>
+      <input type="search" id="book-query" autocomplete="off" placeholder="書名、作者或篇名" data-i18n-placeholder="Work, author or chapter title" aria-controls="home-source-catalog rw-chapters">
+    </label>
+    <div id="rw-chapters"></div>
   <nav class="home-topic-links" aria-label="按文獻類別瀏覽" data-i18n-aria-label="Browse by collection">
     <a href="?section=early" data-i18n="Early histories">秦漢經史與通史</a>
     <a href="?section=medieval" data-i18n="Three Kingdoms through the Southern and Northern Dynasties">三國兩晉南北朝</a>
     <a href="?section=later" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</a>
     <a href="?section=other" data-i18n="Epitaphs, genealogies and reference works">墓誌、譜系與參考文獻</a>
   </nav>
-  <div class="catalogue-status"><span id="home-source-total" role="status"></span></div>
+
   <div id="home-source-catalog"><!-- published book catalogue -->
 <section class="home-source-group" id="home-sources-early">
     <h2><span lang="zh-Hant" data-i18n="Early histories and chronological works">秦漢經史與編年通史</span></h2>
@@ -718,7 +751,8 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
   </section>
 <!-- end published book catalogue --></div>
 <p><a href="inscriptions.html">出土銘刻與發掘報告目錄</a></p>
-</section>
+  </section>
+</div>
 <section class="home-qing"><div><h2 data-i18n="Qing biographies">清代人物傳記</h2><p data-i18n="Browse ECCP biographies and linked Qing materials. This collection has its own biography catalog.">瀏覽《清代名人傳略》（ECCP）及相關清代史料，另有獨立傳記目錄。</p></div><a href="library.html" data-i18n="Browse all biographies">傳記目錄</a><a href="./#eccp-zeng-guofan">曾國藩</a></section>
 
 <footer class="home-footer"><p data-i18n="A reading unit may be a complete biography or a cited excerpt. The catalog states its exact scope.">各項可能是完整本傳或引用選段；具體範圍以篇目說明為準。</p><p data-i18n="Text editions are being migrated to the Wuyingdian editions. Existing witnesses retain their actual edition labels; migration is not yet complete.">傳世史書正改採武英殿本。現存見證仍依實際版本標示，底本遷移尚未完成。</p><p data-i18n="Imported text and provisional identification do not mean completed scholarly review.">已匯入文本與暫定身份，不表示學術覆核已完成。</p></footer>

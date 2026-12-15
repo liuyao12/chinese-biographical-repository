@@ -1,3 +1,4 @@
+import {linkSources} from './ren-wen-crossrefs.js';
 import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
@@ -65,6 +66,7 @@ function addSectionNavigation(root, person) {
     section.scrollIntoView({block:'start'});
   });
   root.querySelector('h1').after(nav);
+  linkSources(nav,person);
 }
 
 async function render() {
