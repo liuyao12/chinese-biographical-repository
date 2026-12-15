@@ -133,7 +133,10 @@ return cache.get(id);
    const people = Object.create(null);
    for (const {id, person} of entries) {
      if (!person) continue;
-     const {gender, birth_order:order} = summarizeDemographics(person, demographicReadings, seenDemographicReadings);
+     const demographic = summarizeDemographics(person, demographicReadings, seenDemographicReadings, [parent]);
+     const {gender} = demographic;
+     const order = [demographic.birth_order, demographic.maternal_birth_order]
+       .find(row => row && owners.has(row.parent_person_id));
      const life = summarizeLife(person);
      const dates = life.birth.map(event => {
        const d = person.life_event_date_decisions?.find(x => x.candidate_event_ids.includes(event.id));
@@ -144,7 +147,7 @@ return cache.get(id);
      const [year] = years;
      const bYear = dates.length ? publishedYear(dates) : years.size === 1 ? (year < 1 ? year-1 : year)
        : !years.size ? jiapuSiblingYears[id]?.[0] : undefined;
-     people[id] = {gender, bYear, rank:owners.has(order?.parent_person_id) ? order.ordinal : undefined,
+     people[id] = {gender, bYear, rank:order?.ordinal,
        rankScope:order?.scope};
    }
    return sortSiblingEntries(entries, people);
@@ -236,7 +239,8 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if (Object.keys(nameFields).length) out.name = nameFields;
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
-  Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings));
+  const parents = [...(traced.ancestors[0] || []), ...traced.mother].map(row => row.person);
+  Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings, parents));
   out.aliases=nameAliases(name.names);
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
 delete out.addresses;

@@ -134,9 +134,8 @@ function toTreePerson(profile) {
   const mother = publishedLinks(family.mother);
   // A maternal ordinal is not a rank among a father's children by all
   // partners. The detail panel still reports it with its own parent.
-  const parents = father.length ? father : mother;
-  const inScope = !order?.parent_person_id ||
-    (parents.length === 1 && parents[0].id === order.parent_person_id);
+  const inScope = order?.parent_role !== 'mother' && (!order?.parent_person_id ||
+    (father.length === 1 && father[0].id === order.parent_person_id));
   const rank = inScope && ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
     ? toChineseRank(order.ordinal) : '';
   return {

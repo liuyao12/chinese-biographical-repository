@@ -72,10 +72,62 @@ test('late dated daughters precede the separate estimates even if an undated sis
   assert.deepEqual(groups.map(g=>g.map(e=>e.id)), [['d','b','c'],['a']]);
 });
 
-test('the epitaph and dynastic history remain distinguishable when they disagree', async () => {
-  const person = await read('tp8_bk2_zv1_D');
-  assert.equal(person.birth_order, undefined);
-  assert.deepEqual(person.birth_order_variants.map(x => [x.ordinal,x.paragraph_id]), [
+test('the Dugu epitaph governs the chart while the received ranks stay inspectable', async () => {
+  const id = 'tp8_bk2_zv1';
+  const [shan, zang, zhen, mu] = await Promise.all(['C','D','E','F'].map(suffix => read(id+'_'+suffix)));
+  assert.deepEqual([shan, zang, zhen].map(p => p.birth_order.ordinal), [1,2,3]);
+  assert.equal(zang.birth_order.ordinal_source.kind, 'epitaph');
+  assert.deepEqual(zang.birth_order_variants.map(x => [x.ordinal,x.paragraph_id]), [
     [2,'c-epitaph-duguxin-full:p001'],[4,'c-zhoushu-016-guanlong:dugu-sons-ranked']
   ]);
+  assert.equal(mu.birth_order, undefined);
+  assert.equal(mu.birth_order_variants[0].ordinal, 3);
+  assert.equal(mu.birth_order_claimed_by.person_id, zhen.id);
+  const tree = createCbrTree({load:read});
+  await tree.open(id,{view:{}, fits:()=>false, update() {}});
+  await tree.expand(id,{});
+  const db = tree.project();
+  assert.deepEqual([shan,zang,zhen,mu].map(p => db.people[treeId(p.id)].rank), ['一','二','三','']);
+});
+
+test('father and mother each have their own attestation for Wang Yugui', async () => {
+  const p = await read('7r6_k52_qji_ABDBAAA');
+  assert.equal(p.birth_order.ordinal_source.work_id, 'w-epitaph-wangjianzhi');
+  assert.equal(p.maternal_birth_order.ordinal_source.work_id, 'w-epitaph-liumeizi-stone');
+  assert.equal(p.maternal_birth_order.parent_person_id, p.family.mother[0].id);
+  assert.notEqual(p.birth_order.parent_person_id, p.maternal_birth_order.parent_person_id);
+});
+
+function rankAssertion(id, role, ordinal, inscription) {
+  const work_id = inscription ? 'w-epitaph-test' : 'w-zhoushu';
+  return {id, subject_person_id:'c', predicate:role, object_person_id:role,
+    evidence:[{work_id, paragraph_id:id + ':p001'}],
+    qualifiers:{birth_order:{parent_person_id:role, ordinal,
+      scope:'sons_of_parent', interpretation_status:'source_attested'}}};
+}
+const resolve = (...relations) => summarizeDemographics({id:'c',relations},new Map(),new Set());
+
+test('maternal rank never replaces a paternal rank, even if the only stone is the mother’s', async () => {
+  const paternal = rankAssertion('book','father',4,false);
+  const maternal = rankAssertion('stone','mother',1,true);
+  for (const pair of [[paternal,maternal],[maternal,paternal]]) {
+    const result = resolve(...pair);
+    assert.equal(result.birth_order.ordinal, 4);
+    assert.equal(result.maternal_birth_order.ordinal, 1);
+    assert.equal(result.birth_order_variants, undefined);
+  }
+  const tree = createCbrTree({load:async () => ({id:'c', label:'子', ...resolve(maternal),
+    family:{ancestors:[[{id:'father'}]], mother:[{id:'mother'}]}})});
+  await tree.open('c',{view:{},fits:()=>false,update() {}});
+  assert.equal(tree.project().people['cbr:c'].rank,'');
+});
+
+test('inscription priority is independent of input order and does not settle conflicting stones', () => {
+  const history = rankAssertion('text','father',4,false);
+  const stone = rankAssertion('stone','father',2,true);
+  assert.equal(resolve(history,stone).birth_order.ordinal, 2);
+  assert.equal(resolve(stone,history).birth_order.ordinal, 2);
+  const split = resolve(history,stone,rankAssertion('second','father',3,true));
+  assert.equal(split.birth_order, undefined);
+  assert.equal(split.birth_order_variants.length, 3);
 });

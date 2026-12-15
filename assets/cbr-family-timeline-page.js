@@ -203,39 +203,47 @@ function detailHeaderHTML(state, node, profile) {
       '"' + (action.busy ? ' aria-disabled="true"' : '') + '>' + ui(action.label) + '</button>' : '') + '</div>';
 }
 
+function ordinalCitation(source) {
+  if (source?.jiapu_sample) {
+    return '<span title="' + h(source.jiapu_sample) + '">' + ui('Jiāpu example · provisional') + '</span>';
+  }
+  if (source?.url?.startsWith('https://zh.wikisource.org/wiki/')) {
+    const book = source.work_id === 'w-jiutangshu' ? '舊唐書' : '南史';
+    return '<a href="' + h(source.url) + '">《' + book + '》' + h(source.url.split('/').pop()) +
+      ' · ' + h(source.section) + '</a>';
+  }
+  if (!source?.paragraph_id) return 'CBR';
+  const chapter = source.chapter_id || source.paragraph_id.split(':')[0];
+  const [, work, volume] = chapter.split('-');
+  const book = {jiutangshu:'舊唐書', liangshu:'梁書', zhoushu:'周書'}[work];
+  const query = new URLSearchParams({work:source.work_id || 'w-' + work,
+    book:source.book_id || 'b-' + work + '-' + volume, chapter, passage:source.paragraph_id});
+  const label = book ? '《' + book + '》卷' + Number(volume) :
+    source.title ? h(source.title) : source.kind === 'epitaph' ? ui('Epitaph') : h(source.paragraph_id);
+  return '<a href="reader.html#' + h(query.toString()) + '">' + label + '</a>';
+}
+
 function siblingRows(profile) {
-  const order = profile.birth_order;
   let rows = '';
-  if (order) {
-    const scope = order.scope === 'sons_of_parent' ? 'Among sons' :
-      order.scope === 'daughters_of_parent' ? 'Among daughters' : 'Among all children';
-    const parent = [...(profile.family?.ancestors?.[0] || []), ...(profile.family?.mother || [])]
-      .find(row => row.id === order.parent_person_id);
-    const source = order.ordinal_source;
-    let citation = 'CBR';
-    if (source?.jiapu_sample) {
-      citation = '<span title="' + h(source.jiapu_sample) + '">' + ui('Jiāpu example · provisional') + '</span>';
-    } else if (source?.url?.startsWith('https://zh.wikisource.org/wiki/')) {
-      const label = source.url.split('/').pop();
-      const book = source.work_id === 'w-jiutangshu' ? '舊唐書' : '南史';
-      citation = '<a href="' + h(source.url) + '">《' + book + '》' + h(label) + ' · ' + h(source.section) + '</a>';
-    } else if (source?.paragraph_id) {
-      const chapter = source.paragraph_id.split(':')[0];
-      const [, work, volume] = chapter.split('-');
-      const book = {jiutangshu:'舊唐書', liangshu:'梁書'}[work] || work;
-      const query = new URLSearchParams({work:'w-' + work, book:'b-' + work + '-' + volume,
-        chapter, passage:source.paragraph_id});
-      citation = '<a href="reader.html#' + h(query.toString()) + '">《' + h(book) + '》卷' + Number(volume) + '</a>';
-    }
-    rows = '<dt>' + ui('Birth order') + '</dt><dd>' + (parent ? h(parent.label) + ' · ' : '') +
-      ui(scope) + ' ' + h(String(order.ordinal)) + ' · ' + citation + '</dd>';
-  } else if (profile.birth_order_variants?.length) {
-    const variants = profile.birth_order_variants.map(row => {
-      const label = row.paragraph_id?.startsWith('c-epitaph-duguxin-') ? '獨孤信墓誌' :
-        row.paragraph_id?.startsWith('c-zhoushu-016-') ? '《周書》卷十六' : row.paragraph_id || row.assertion_id;
-      return h(label) + ' ' + h(String(row.ordinal));
-    });
-    rows = '<dt>' + ui('Sources disagree') + '</dt><dd>' + variants.join(' · ') + '</dd>';
+  for (const field of ['birth_order', 'maternal_birth_order']) {
+    const order = profile[field];
+    const claims = profile[field + '_variants'] || [];
+    const example = order || claims[0];
+    if (!example) continue;
+    const scope = example.scope === 'sons_of_parent' ? 'Among sons' :
+      example.scope === 'daughters_of_parent' ? 'Among daughters' : 'Among all children';
+    const maternal = example.parent_role === 'mother';
+    const parents = maternal ? profile.family?.mother : profile.family?.ancestors?.[0];
+    const parent = parents?.find(row => row.id === example.parent_person_id);
+    const reading = row => ui(scope) + ' ' + h(String(row.ordinal)) + ' · ' + ordinalCitation(row.ordinal_source);
+    if (order) rows += '<dt>' + ui(maternal ? 'Among this mother’s children' : 'Birth order') +
+      '</dt><dd>' + (parent ? h(parent.label) + ' · ' : '') + reading(order) + '</dd>';
+    const variants = claims.filter(row => row.ordinal !== order?.ordinal).map(reading);
+    const holder = profile[field + '_claimed_by'];
+    if (holder) variants.push(ordinalCitation(holder.ordinal_source) + ' ' +
+      ui('Rank {rank} assigned to', {rank:example.ordinal}) + ' <a href="' + h(timelineURL(holder.person_id)) +
+      '">' + h(holder.label || holder.person_id) + '</a>');
+    if (variants.length) rows += '<dt>' + ui('Sources disagree') + '</dt><dd>' + variants.join('<br>') + '</dd>';
   }
   if (profile.sampleBirth) rows += '<dt>' + ui('Jiāpu layout year') + '</dt><dd title="' +
     h(profile.sampleBirth[1]) + '">' + h(yearLabel(profile.sampleBirth[0])) + '</dd>';
