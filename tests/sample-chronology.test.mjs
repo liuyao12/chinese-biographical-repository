@@ -64,3 +64,19 @@ test('an inscription and later histories can disagree without losing the alterna
   assert.equal(birth.year,619);
   assert.equal(chronology['0va_s3x_wb4'].birth.year,501);
 });
+
+test('accession ages and conflicting annals remain reviewable', () => {
+  const {birth} = chronology.qxk_set_wow;
+  assert.deepEqual([birth.at,birth.age,birth.year],[710,16,695]);
+  assert.equal(birth.alternatives[0].year,698);
+  const {death} = chronology['1ys_jvi_6wp'];
+  assert.equal(death.year,260);
+  assert.equal(death.alternatives[0].year,237);
+});
+
+test('modern civil dates retain their calendar and source', () => {
+  const {birth,death} = chronology['38v_rqt_2j8'];
+  assert.match(editorialYear(birth,[]).year_label,/中國曆年/);
+  assert.equal(editorialYear(death,[]).year_label,'西元1967年');
+  assert.match(death.study[1],/人民日報/);
+});

@@ -46,7 +46,8 @@ export function directoryDeath(reading, dates) {
 export function editorialYear(reading, dates) {
   if (!reading?.year || dates.some(row => row.year_label || row.choice)) return null;
   const {year,era} = reading;
-  return {year_label:'西元' + (year < 0 ? '前' : '') + Math.abs(year) + '年（中國曆年）',
+  const suffix = reading.calendar === 'gregorian' ? '年' : '年（中國曆年）';
+  return {year_label:'西元' + (year < 0 ? '前' : '') + Math.abs(year) + suffix,
     source_date:reading.age ? '據' + (era || '卒時') + '虛歲' + reading.age + '推算' : era || '',
     status:reading.age ? 'editorial_derivation' : 'editorial_provisional'};
 }
