@@ -1,11 +1,13 @@
 import {readings, witnesses} from './xiao-readings.js';
 
+import {chronology} from './sample-chronology.js';
+
 // Do not infer a surname from a prefix, a husband, or a parent. The key
 // and the cited occurrence must both survive a refresh of the corpus.
-export function directoryReading(p) {
+function anchoredReading(p, registry) {
   const id = p.canonical_person_id || p.id;
-  if (!Object.hasOwn(readings, id)) return null;
-  const r = readings[id];
+  if (!Object.hasOwn(registry, id)) return null;
+  const r = registry[id];
   const event = r.event && p.life_events?.find(e => e.id === r.event
     && e.person_id === id && e.event_type === 'death'
     && e.source_anchor?.paragraph_id === r.paragraph);
@@ -13,7 +15,17 @@ export function directoryReading(p) {
   if (p.label?.split(/[（〔]/u)[0] !== r.label || !(r.event ? event : occurrence)) return null;
   const source = p.sources?.find(s => s.chapter_id === r.paragraph.split(':')[0]);
   if (!source) return null;
-  return {...r, id, source:{...source,paragraph_id:r.paragraph},
+  return {...r, id, source:{...source,paragraph_id:r.paragraph}};
+}
+
+export function chronologyReading(p) {
+  return anchoredReading(p, chronology);
+}
+
+export function directoryReading(p) {
+  const r = anchoredReading(p, readings);
+  if (!r) return null;
+  return {...r,
     references:(r.references || []).map(key => {
       const [page,revision,line,heading] = witnesses[key];
       return {page,revision,line,heading};
@@ -28,8 +40,13 @@ export function directoryName(reading, names) {
 }
 
 export function directoryDeath(reading, dates) {
+  return editorialYear(reading, dates);
+}
+
+export function editorialYear(reading, dates) {
   if (!reading?.year || dates.some(row => row.year_label || row.choice)) return null;
   const {year,era} = reading;
   return {year_label:'西元' + (year < 0 ? '前' : '') + Math.abs(year) + '年（中國曆年）',
-    source_date:era || '', status:'editorial_provisional'};
+    source_date:reading.age ? '據' + (era || '卒時') + '虛歲' + reading.age + '推算' : era || '',
+    status:reading.age ? 'editorial_derivation' : 'editorial_provisional'};
 }

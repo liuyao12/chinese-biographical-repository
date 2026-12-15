@@ -59,7 +59,7 @@ test('both routes to 蕭寶夤 keep the two reports and project the same death y
 
 test('the chart and panel show personal names and reserve reigns for rulers', async () => {
   for (const [id,name,year,ruled] of [
-    ['0va_s3x_wb4','統','531',false],['fo7_f8v_rmf','衍','549',true],['qvt_eq1_lcf_A','順之','491',false]
+    ['0va_s3x_wb4','統','531',false],['fo7_f8v_rmf','衍','549',true],['qvt_eq1_lcf_A','順之','492',false]
   ]) {
     const p = timelineProfile(await data('summaries',id));
     const t = toTreePerson(p);

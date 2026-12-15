@@ -3,6 +3,7 @@
 // chronological witnesses use fixed revisions and one-based wikitext lines.
 // [page, revision, event line, optional annal heading line]
 export const witnesses = {
+  "樓1:21": ["金樓子 (四庫全書本)/卷1",793919,21],
   "魏12:293": ["魏書 (維基文庫點校本)/卷12",14167416,293],
   "魏59:119": ["魏書 (維基文庫點校本)/卷59",14167529,119],
   "齊40:97": ["南齊書 (維基文庫點校本)/卷40",14165955,97],
@@ -236,7 +237,7 @@ export const readings = {
   "qo6_yvx_jid": {"label":"蕭恪","paragraph":"c-liangshu-029-xiaolun-complete:p003","surname":"蕭","ming":"恪","year":552,"references":["通164:233"]},
   "qq4_2ju_xhs": {"label":"蕭仙民","paragraph":"c-nanqishu-042-xiaochen-complete:p008","surname":"蕭","ming":"仙民"},
   "qvt_eq1_lcf": {"label":"蕭道賜","paragraph":"c-liangshu-001-wangzhi-royal-context:line014","surname":"蕭","ming":"道賜"},
-  "qvt_eq1_lcf_A": {"label":"蕭順之","paragraph":"c-liangshu-001-imperial:l012-c002","year":491,"references":["通137:46"],"era":"永明九年","studies":[["呂春盛〈梁武帝的功臣集團與梁初的權力結構〉，《臺灣師大歷史學報》46，2011年","https://www.his.ntnu.edu.tw/publish01/downloadfile.php?issue_id=23&paper_id=119&periodicalsPage=2#page=7"]],"note":"《通鑑》附敘於永明八年子響事後，文有「久之」。卒年暫從呂春盛考訂，未定月日。"},
+  "qvt_eq1_lcf_A": {"label":"蕭順之","paragraph":"c-liangshu-001-imperial:l012-c002","year":492,"references":["樓1:21","通137:46"],"era":"永明十年","alternatives":[{"year":491,"era":"永明九年","study":0}],"studies":[["呂春盛〈梁武帝的功臣集團與梁初的權力結構〉，《臺灣師大歷史學報》46，2011年","https://www.his.ntnu.edu.tw/publish01/downloadfile.php?issue_id=23&paper_id=119&periodicalsPage=2#page=7"]],"note":"蕭繹《金樓子》〈興王〉記祖父卒於永明十年，暫取此說。《通鑑》附敘於永明八年子響事後，僅言「久之」。呂春盛考作永明九年（491年），存異。"},
   "qvt_eq1_lcf_AA": {"label":"蕭恢","paragraph":"c-liangshu-021-wangzhi-wyd:p004","surname":"蕭","ming":"恢","year":526,"references":["通151:69"]},
   "qvt_eq1_lcf_AAA": {"label":"蕭循","paragraph":"c-chenshu-017-wangmai-complete:p005","surname":"蕭","ming":"循","year":556,"references":["通166:188"]},
   "qvt_eq1_lcf_AAB": {"label":"蕭範","paragraph":"c-liangshu-028-peizhiheng-complete:p001","surname":"蕭","ming":"範","year":550,"references":["通163:70"],"note":"《通鑑》作鄱陽王范，與世子嗣事連讀。","event":"le-liang028-fan-death-at-jinxi"},
@@ -280,7 +281,7 @@ export const readings = {
   "x3q_cqm_dup_B": {"label":"蕭昭穎","paragraph":"c-nanqishu-040-zhaozhou:p003","surname":"蕭","ming":"昭穎","year":501,"references":["通144:72"],"event":"le-nanqi040-zhaozhou-younger"},
   "xd8_uww_5ok": {"label":"蕭何","paragraph":"c-shiji-007-xiangyu:p026","surname":"蕭","ming":"何"},
   "xuk_668_7mk": {"label":"蕭氏","paragraph":"c-liangshu-007-zhangshangrou:p001","surname":"蕭"},
-  "yqs_lxt_73d": {"label":"蕭歡","paragraph":"c-liangshu-003-xiewei-princes:p003","surname":"蕭","ming":"歡","year":540,"references":["梁3:379"],"era":"大同六年","note":"大同六年十二月，按中國曆年標示。"},
+  "yqs_lxt_73d": {"label":"蕭歡","paragraph":"c-liangshu-003-xiewei-princes:p003","surname":"蕭","ming":"歡","year":540,"references":["梁3:379"],"era":"大同六年","note":"大同六年十二月，按中國曆年標為540年。歲末可跨入次年，樣本的541年不作另一條卒年記載。"},
   "ysq_zyr_qh9": {"label":"蕭望之","paragraph":"c-shiji-112-pingjin:p030","surname":"蕭","ming":"望之","year":-47,"references":["通028:67","漢78:49"],"era":"初元二年","note":"《漢書》卷七十八本傳與《通鑑》初元二年條互校。"},
   "z5d_bpj_ti9": {"label":"蕭毅","paragraph":"c-nanqishu-042-wangyan:p007","surname":"蕭","ming":"毅"},
   "z8c_kq5_fri_A": {"label":"蕭機","paragraph":"c-chenshu-017-wangchong-complete:p001","surname":"蕭","ming":"機","year":528,"references":["梁22:43"],"era":"大通二年"},

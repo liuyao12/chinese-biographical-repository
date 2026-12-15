@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
-import {directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
+import {chronology} from '../assets/sample-chronology.js';
+import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
 import {readings} from '../assets/xiao-readings.js';
 import path from 'node:path';
 import {pathToFileURL, fileURLToPath} from 'node:url';
@@ -91,6 +92,7 @@ export async function generator(root) {
  const active = new Set(await activeIds(root));
  const titleDynasties = await loadTitleDynasties(root);
  const seenTitleClaims = new Set();
+ const seenChronology = new Set();
  const seenDirectoryReadings = new Set();
  let demographicReadings = new Map();
  try {
@@ -340,10 +342,21 @@ delete out.identity_distinctions_present;
     const death = directoryDeath(reading, out.life.death);
     if (death) out.life.death = [death];
   }
+  const dates = chronologyReading(p);
+  if (dates) {
+    seenChronology.add(dates.id);
+    for (const key of ['death', 'birth']) {
+      const row = editorialYear(dates[key], out.life[key]);
+      if (row) out.life[key] = [row];
+    }
+  }
   out.life.ages=out.life.ages.filter(e=>e.label);
   return out;
  }
  return {load,project,assertSourceReadings() {
+   for (const id of Object.keys(chronology)) {
+     if (active.has(id) && !seenChronology.has(id)) throw Error('unresolved chronology citation: ' + id);
+   }
    for (const id of Object.keys(readings)) {
      if (active.has(id) && !seenDirectoryReadings.has(id)) throw Error('unresolved directory citation: ' + id);
    }
@@ -390,7 +403,9 @@ async function personSearchIndex(root, summaries) {
     const names = [...new Set([summary.label, personalName,
       name.title, title, ...(profile.names || []), ...summary.aliases.map(alias => alias.value)]
       .filter(value => typeof value === 'string' && value.trim().length > 1 && value !== label))];
-    const birth = dateLabel(summary.life.birth), death = dateLabel(summary.life.death);
+    const estimated = summary.life.birth.some(row => row.status === 'editorial_derivation');
+    const birth = (estimated ? '約' : '') + dateLabel(summary.life.birth);
+    const death = dateLabel(summary.life.death);
     const detail = [summary.jiguan[0], birth && death ? `${birth}～${death}` : birth ? `${birth}生` : death ? `${death}卒` : '']
       .filter(Boolean).join(' · ');
     return {id:profile.id, label, ...(names.length ? {names} : {}), ...(detail ? {detail} : {})};

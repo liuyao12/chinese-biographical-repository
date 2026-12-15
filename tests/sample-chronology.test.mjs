@@ -1,0 +1,66 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {chronology, chronologyWitnesses} from '../assets/sample-chronology.js';
+import {chronologyReading, editorialYear} from '../assets/directory-reading.js';
+import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
+import {profilePanel} from '../assets/jiapu-profile-panel.js';
+import {timelineProfile} from '../assets/cbr-timeline-events.js';
+
+async function data(group, id) {
+  return JSON.parse(await fs.readFile(new URL('../data/corpus/' + group + '/' + id + '.json',import.meta.url),'utf8'));
+}
+
+test('each chronological reading identifies a person and a traceable witness', async () => {
+  const used = new Set();
+  for (const [id, claim] of Object.entries(chronology)) {
+    const p = await data('profiles',id);
+    const summary = await data('summaries',id);
+    assert.equal(chronologyReading(p)?.source.paragraph_id,claim.paragraph,id);
+    for (const field of ['birth','death']) {
+      const d = claim[field];
+      if (!d) continue;
+      assert(Number.isSafeInteger(d.year) && d.year !== 0);
+      assert(claim.event || d.study || d.references?.length, id);
+      assert.equal(publishedYear(summary.life[field]),String(d.year),id);
+      if (d.age) {
+        assert.equal(field,'birth');
+        assert.equal(d.year,d.at - d.age + (d.at * d.year > 0 ? 1 : 0),id);
+        if (!d.era) assert.equal(String(d.at),publishedYear(summary.life.death),id);
+        assert.equal(summary.life.birth[0].status,'editorial_derivation');
+      } else assert(d.era);
+      for (const ref of [d,...(d.alternatives || [])].flatMap(x => x.references || [])) {
+        used.add(ref);
+        const [title,revision,line,heading] = chronologyWitnesses[ref];
+        assert.match(title,/卷\d+[上下中]?$/u);
+        assert(Number.isInteger(revision) && revision > 0);
+        assert(Number.isInteger(line) && line > 0);
+        if (heading) assert(heading > 0 && heading < line);
+      }
+      for (const link of [d.study?.[2],d.transcription].filter(Boolean)) {
+        assert.equal(new URL(link).protocol,'https:');
+      }
+    }
+  }
+  assert.deepEqual(used,new Set(Object.keys(chronologyWitnesses)));
+});
+
+test('a changed witness, a dated field or an unresolved choice prevents projection', async () => {
+  const p = await data('profiles','tp8_bk2_zv1');
+  assert.match(chronologyReading(p).paragraph,/epitaph/);
+  assert.equal(chronologyReading({...p,life_events:[]}),null);
+  assert.equal(chronologyReading({...p,label:'獨孤信母'}),null);
+  const {birth} = chronologyReading(p);
+  assert.equal(editorialYear(birth,[{year_label:'西元505年'}]),null);
+  assert.equal(editorialYear(birth,[{choice:'unresolved'}]),null);
+  assert.match(profilePanel(timelineProfile(await data('summaries',p.id)),p.id,''),/約504/);
+});
+
+test('an inscription and later histories can disagree without losing the alternatives', () => {
+  const {death,birth} = chronology['6qq_rkp_x1d_A'];
+  assert.match(death.study[0], /墓誌/);
+  assert.deepEqual([death,...death.alternatives].map(d=>d.year),[643,644,645]);
+  assert.equal(birth.at,626);
+  assert.equal(birth.year,619);
+  assert.equal(chronology['0va_s3x_wb4'].birth.year,501);
+});

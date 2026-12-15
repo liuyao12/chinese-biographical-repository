@@ -1,4 +1,5 @@
-import {directoryDeath, directoryName, directoryReading} from './directory-reading.js';
+import {chronologyWitnesses} from './sample-chronology.js';
+import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from './directory-reading.js';
 import {loadPersonSummary, personSummaryCard} from './person-summary.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {declinedNobleOutcomeUnreported,nobleHouseholds} from './noble-declination.js';
@@ -101,16 +102,42 @@ export function titleUsageHTML(usages = [], full = false, sources = []) {
   }).join('');
 }
 
+function witnessLink({page,revision,line,heading}) {
+  return '<a href="https://zh.wikisource.org/w/index.php?oldid=' + revision + '" target="_blank" rel="noopener">' +
+    h(page.replace(' (維基文庫點校本)/',' · ')) + '</a>（原始碼第' + line + '行' +
+    (heading ? '，年題第' + heading + '行' : '') + '）';
+}
+
+function chronologyEvidence(reading, key, events) {
+  const claim = reading?.[key];
+  const date = editorialYear(claim, events.map(e => ({year_label:lifeYearLabel(e),choice:e.choice})));
+  if (!date) return '';
+  const {age,at,era,note,references,study,transcription} = claim;
+  const links = (references || []).map(ref => {
+    const [page,revision,line,heading] = chronologyWitnesses[ref];
+    return witnessLink({page,revision,line,heading});
+  });
+  if (study) links.unshift(h(study[0]) + ' · <a href="' + h(study[2]) +
+    '" target="_blank" rel="noopener">' + h(study[1]) + '</a>');
+  if (transcription) links.push('<a href="' + h(transcription) + '" target="_blank" rel="noopener">墓誌錄文</a>');
+  const url = sourcePassageURL(reading.source);
+  const native = url ? '<a href="' + h(url) + '">' + (reading.event ? '記事原文' : '人物原文') + '</a>' : '';
+  const basis = age ? '據' + (era || '卒時') + '（' + (at < 0 ? '前' : '') + Math.abs(at) +
+    '年）所記年齡，按虛歲' + age + '推算。' : '';
+  return '<dt>' + (key === 'birth' ? '生' : '卒') + '</dt><dd class="chronology-evidence"><strong>' +
+    (age ? '約' : '') + h(date.year_label) + '</strong>' + (age ? ' · 推算' : ' · ' + h(era)) +
+    '<details><summary>紀年依據 · 暫定</summary>' + (basis ? '<p>' + h(basis) + '</p>' : '') +
+    (note ? '<p>' + h(note) + '</p>' : '') + native +
+    links.map(link => '<p>' + link + '</p>').join('') + '</details></dd>';
+}
+
 function directoryEvidence(reading, life, heading) {
   if (!reading) return '';
   const {source, note, references} = reading;
   const death = directoryDeath(reading, life.death.map(e => ({
     year_label:lifeYearLabel(e), choice:e.choice
   })));
-  const lines = references.map(({page,revision,line,heading:yearLine}) =>
-    '<a href="https://zh.wikisource.org/w/index.php?oldid=' + revision + '" target="_blank" rel="noopener">' +
-    h(page.replace(' (維基文庫點校本)/',' · ')) + '</a>（原始碼第' + line + '行' +
-    (yearLine ? '，年題第' + yearLine + '行' : '') + '）');
+  const lines = references.map(witnessLink);
   for (const [title,href] of reading.studies || []) {
     lines.push('<a href="' + h(href) + '" target="_blank" rel="noopener">' + h(title) + '</a>');
   }
@@ -370,8 +397,12 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     return label && x.place?.source_name ? label + '：' + x.place.source_name : x.term;
   };
   const ageApproximation = age => ['adjacent_age_numbers', 'quoted_kin_age_designation'].includes(age.approximation?.kind) ? `（${ui('Source age approximation')}）` : '';
-  const lifeRows = lifeRow('生', life.birth) + directoryEvidence(reading, life, heading)
-    + lifeRow(reading?.year ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(ageLabel(e))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
+  const chronology = chronologyReading(p);
+  const birthEvidence = chronologyEvidence(chronology, 'birth', life.birth);
+  const deathEvidence = chronologyEvidence(chronology, 'death', life.death);
+  const lifeRows = birthEvidence + lifeRow(birthEvidence ? '原記' : '生', life.birth)
+    + directoryEvidence(reading, life, heading) + deathEvidence
+    + lifeRow(reading?.year || deathEvidence ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(ageLabel(e))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
   const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${lifeRows}</dl></section>` : '';
   const orderDecisions = p.relative_birth_order_decisions || [];
   const orderWarning = orderDecisions.length ? `<section class="person-relative-order-decisions"><p>${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>${full ? orderDecisions.map(d => `<details><summary>${ui('Age-order accounts and sources')}</summary><p>${h(d.rationale)}</p>${d.claims.map(c => `<blockquote>${h(c.witness.quote)}</blockquote><p><a href="${h(c.witness.fixed_url)}" target="_blank" rel="noopener">${ui('Fixed source text')}</a></p>`).join('')}</details>`).join('') : ''}</section>` : '';

@@ -3,7 +3,7 @@ import {escapeHTML as h} from './core.js';
 import {t, ui} from './i18n.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
-import {toTreePerson} from './jiapu/layout/cbr-tree.js';
+import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 import {readLocal} from './jiapu-local-profile.js';
 
@@ -85,7 +85,9 @@ function personDates(p, profile) {
     const dates = profile.life?.[key];
     return dates?.length === 1 ? dates[0].source_date : '';
   }
-  const birth = [year(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
+  const inferred = profile.life?.birth?.some(row => row.status === 'editorial_derivation')
+    && p.bYear && String(p.bYear) === publishedYear(profile.life.birth);
+  const birth = [(inferred ? '約' : '') + year(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
   const death = [year(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
   const age = p.age || (p.dYear && p.bYear ? Number(p.dYear) - Number(p.bYear) + (p.dYear > 0 && p.bYear < 0 ? 0 : 1) : '');
   const item = (label,value) => value ? '<span>' + ui(label) + ' <b>' + h(value) + '</b></span>' : '';
