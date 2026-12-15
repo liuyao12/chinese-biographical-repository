@@ -21,13 +21,23 @@ export function portraitHTML(id, surname, label) {
   const source = item.sources[0];
   return '<a class="rw-portrait" href="' + h(source.url) + '" target="_blank" rel="noopener noreferrer" title="' +
     h(source.caption) + '" aria-label="' + h(source.caption) + '">' + badge +
-    '<small>' + h(t({'明人繪':'Ming painting','清人繪':'Qing painting','傳唐人繪':'Attributed to the Tang'}[item.credit])) + ' ↗</small></a>';
+    '<small>' + h(t({'明人繪':'Ming painting','清人繪':'Qing painting','傳唐人繪':'Attributed to the Tang',
+      '晚清攝影':'Late Qing photograph','宋人繪':'Song painting','元人繪':'Yuan painting',
+      '十四世紀':'14th century','清同治':'Tongzhi era'}[item.credit] || item.credit)) + ' ↗</small></a>';
+}
+
+export function galleryLink(id) {
+  const count = profileEmblem(id).sources.length;
+  return count ? '<a href="portraits.html?person=' + encodeURIComponent(id) + '">' +
+    h(t('Gallery')) + ' (' + count + ')</a>' : '';
 }
 
 export function portraitSources(id) {
   const {sources} = profileEmblem(id);
   if (!sources.length) return '';
-  return '<details class="rw-portrait-sources"><summary>' + h(t('Portrait sources')) + '</summary>' +
+  return '<div class="rw-portrait-links"><a href="portraits.html?person=' + encodeURIComponent(id) + '">' +
+    h(t('Paintings and photographs')) + ' (' + sources.length + ')</a>' +
+    '<details class="rw-portrait-sources"><summary>' + h(t('Portrait sources')) + '</summary>' +
     sources.map(source => '<p><a target="_blank" rel="noopener noreferrer" href="' + h(source.url) +
-      '">' + h(source.caption) + ' ↗</a></p>').join('') + '</details>';
+      '">' + h(source.caption) + ' ↗</a></p>').join('') + '</details></div>';
 }

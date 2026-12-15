@@ -16,7 +16,7 @@ test('render a complete surname without assigning the label initial to the recor
 test('portraits are keyed by CBR identity and distinguish the artwork from the subject', () => {
   const sample = profileEmblem('6qq_rkp_x1d','李','李世民');
   assert.match(sample.image,/TangTaizongP/);
-  assert.equal(sample.sources.length,2);
+  assert.equal(sample.sources.length,3);
   assert.match(portraitSources('6qq_rkp_x1d'),/明人繪/);
   assert.equal(profileEmblem('53v_rdd_jrj').credit,'清人繪');
   assert.match(profileEmblem('ce8_yhf_283_AAAAAA').credit,/傳唐/);

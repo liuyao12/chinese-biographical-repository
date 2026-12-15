@@ -1,4 +1,5 @@
 import {fetchData} from './data-cache.js';
+import {portraitHTML,portraitSources} from './portrait.js';
 import {loadNameHistory, sourceNameGroups, nameHistoryHTML, typedAttestationsHTML} from './name-history.js';
 import {t, ui, bindText, getLocale} from './i18n.js';
 import {escapeHTML as h, safeURL} from './core.js';
@@ -25,8 +26,11 @@ function render(p) {
     : sourceLink(a.source)}<br><small>${ui(a.relation)} · ${h(a.passage || '')}</small></p>`).join('');
   byId('profile').innerHTML = `
     <div class="eyebrow">${h(p.collection)} · ${ui("PERSON PROFILE")} · ${ui(p.reviewStatus)}</div>
-    ${personHeading(p)}
-    <p class="romanization">${(p.name.romanizations || []).map(r => h(r.value)).join(' · ')}</p>
+    <div class="rw-person-top">${portraitHTML(p.id,p.name.surname,'')}<div>
+      ${personHeading(p)}
+      <p class="romanization">${(p.name.romanizations || []).map(r => h(r.value)).join(' · ')}</p>
+    </div></div>
+    ${portraitSources(p.id)}
     <div class="profile-source-navigation"><a href="${h(profileReaderURL(p,libraryCatalog))}">${ui("Three-panel reader →")}</a>${(p.accounts || []).filter(a => a.readerWitness).map(a => `<a href="${h(readerURL(a.readerWitness, /^[a-z0-9-]+$/.test(a.passage||'') ? a.passage : '', p.id))}">${h(p.sources[a.source].title)} →</a>`).join('')}</div>
     ${destination?`<div class="reading-links"><a href="${h(destination.url)}"${destination.external?' target="_blank" rel="noopener"':''}>${ui(destination.label)}${destination.external?' ↗':' →'}</a></div>`:''}
     <p class="coverage">${ui(p.coverage)}</p>

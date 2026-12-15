@@ -31,7 +31,9 @@
 .rw-portrait .rw-icon img.loaded { opacity: 1; }
 .rw-portrait:not(:has(.loaded)) small { display: none; }
 .rw-portrait small { display: block; font: 11px/1.7 system-ui,sans-serif; color: #655344; white-space: nowrap; }
-.rw-portrait-sources { margin: 8px 0; font-size: .88rem; }
+.rw-portrait-links { display:flex; align-items:baseline; gap:8px 18px; margin:8px 0; font-size:.9rem; flex-wrap:wrap; }
+.rw-portrait-links summary { cursor:pointer; }
+.rw-portrait small { white-space:normal; line-height:1.35; }
 #timeline-detail-header .rw-person-top { gap: 12px; margin-bottom: 0; align-items: center; }
 #timeline-detail-header .rw-portrait { width: 64px; }
 #timeline-detail-header .rw-stamp { padding: 4%; }

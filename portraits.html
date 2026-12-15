@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <script src="assets/locale-init.js"></script>
+  <title data-i18n="Paintings and photographs">繪畫與照片</title>
+  <link rel="stylesheet" href="assets/i18n.css">
+  <link rel="stylesheet" href="assets/portraits.css">
+</head>
+<body>
+  <header><a class="brand" href="./">人文 <small>REN-WEN</small></a>
+    <div class="language-switch"><button data-set-locale="zh-Hant">中</button><button data-set-locale="en">EN</button></div>
+  </header>
+  <main>
+    <h1 data-i18n="Paintings and photographs">繪畫與照片</h1>
+    <p id="totals"></p>
+    <p id="focus" hidden></p>
+    <section class="filters">
+      <input type="search" id="search" aria-label="搜尋圖名、人物、作者或藏品號" data-i18n-aria-label="Search by work, person, artist or accession" placeholder="搜尋圖名、人物、作者或藏品號" data-i18n-placeholder="Search by work, person, artist or accession">
+      <select id="group" aria-label="圖集" data-i18n-aria-label="Collection"></select>
+      <select id="kind" aria-label="種類" data-i18n-aria-label="Type">
+        <option value="" data-i18n="All images">全部圖像</option>
+        <option value="linked" data-i18n="With a profile">已連人物</option>
+        <option value="painting" data-i18n="Paintings">繪畫</option>
+        <option value="photo" data-i18n="Late Qing photographs">晚清照片</option>
+      </select>
+      <button id="reset" data-i18n="Show all">全部</button>
+    </section>
+    <div class="bar"><span id="status" role="status" data-i18n="Loading sources…">載入中…</span>
+      <nav><button id="previous" data-i18n="Previous page">上一頁</button> <button id="next" data-i18n="Next page">下一頁</button></nav>
+    </div>
+    <section id="cards"></section>
+    <footer data-i18n="Dates and rights follow the image catalogues. Later likenesses and reproductions are included. Different copies may depict the same work.">年代及權利標記依圖像來源著錄。收錄後世追繪及翻攝，同一作品或有不同圖本。</footer>
+  </main>
+  <dialog><form method="dialog"><button autofocus aria-label="關閉" data-i18n-aria-label="Close">×</button></form><div id="view"></div></dialog>
+  <script type="module" src="assets/portraits.js"></script>
+</body>
+</html>

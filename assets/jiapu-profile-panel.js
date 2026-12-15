@@ -1,4 +1,4 @@
-import {portraitHTML} from './portrait.js';
+import {portraitHTML,galleryLink} from './portrait.js';
 import {escapeHTML as h} from './core.js';
 import {t, ui} from './i18n.js';
 import {timelineURL} from './cbr-family-timeline.js';
@@ -107,7 +107,7 @@ export function profilePanel(profile, stateId, orderRows) {
     '<span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
     '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div>' +
-    '<div class="jp-links">' + source + tree + '</div></div></div>' +
+    '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div></div></div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
     personDates(p,profile) + '<div class="jp-events">' + posthumous + events +
