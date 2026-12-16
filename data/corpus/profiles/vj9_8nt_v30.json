@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "vj9_8nt_v30",
+  "canonical_person_id": "vj9_8nt_v30",
+  "label": "武攸暨",
+  "identity_note": "太平傳記以配主，與安樂傳同舞條相合。",
+  "review": "ai_provisional",
+  "names": [
+    "武攸暨"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 83,
+      "category": "",
+      "title": "《新唐書》諸帝公主傳選段",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-AA",
+        "c-xintangshu-083-guanlong:tan_imp_001-AAA"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324",
+        "c-xintangshu-083-guanlong:tan_imp_001-AAA:m1013"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+        "c-xintangshu-083-guanlong:tan_imp_001-AAA:m1013": "c-xintangshu-083-guanlong:tan_imp_001-AAA"
+      },
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAA:m1013",
+          "mention_ids": [
+            "c-xintangshu-083-guanlong:tan_imp_001-AAA:m1013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
+      "quote_span": [
+        289,
+        427
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-xintangshu-083-guanlong-youji-spouse",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨH",
+      "object_person_id": "vj9_8nt_v30",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "以配主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+            "start": 329,
+            "end": 332,
+            "surface": "以配主"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "承嗣罷昏，後配公主者為攸暨。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "qwt_zhw_3ki_AИΨH": "李氏〔太平公主，高宗女〕",
+    "vj9_8nt_v30": "武攸暨"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-083-guanlong-tan_imp_001-AA-m0324",
+      "person_id": "vj9_8nt_v30",
+      "surname": "武",
+      "ming": "攸暨",
+      "title": null,
+      "chapter_id": "c-xintangshu-083-guanlong",
+      "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+      "person_mention_ids": [
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324"
+      ],
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "note": "本傳連書氏名，婚議與成婚分別考察。",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-guanlong-ws2432856",
+      "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+    }
+  ],
+  "person_ids": [
+    "vj9_8nt_v30"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-xintangshu-083-guanlong-youji-spouse",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨH",
+      "object_person_id": "vj9_8nt_v30",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "以配主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-guanlong-ws2432856",
+          "chapter_id": "c-xintangshu-083-guanlong",
+          "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0324",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
+            "start": 329,
+            "end": 332,
+            "surface": "以配主"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
+        }
+      ],
+      "interpretation_note": "承嗣罷昏，後配公主者為攸暨。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

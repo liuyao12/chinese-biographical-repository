@@ -17,12 +17,51 @@
 
 [第1頁](README.md) · [第2頁](families-002.md) · [第3頁](families-003.md) · [第4頁](families-004.md)
 
+<details><summary><code>zk0_g6b_nbq</code> 伍奢（楚篇候選）（3 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 伍奢 | [《史記・楚世家》][1577] | [JSON](zk0_g6b_nbq.json) |
+| `A` | 伍尚 | [《史記・楚世家》][1577] | [JSON](zk0_g6b_nbq_A.json) |
+| `B` | 伍胥 | [《史記・楚世家》][1577] | [JSON](zk0_g6b_nbq_B.json) |
+
+</details>
+
+<details><summary><code>zql_k3t_8ro</code> 先軫（重耳五士）（2 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 先軫（重耳五士） | [《史記・晉世家》][1576] | [JSON](zql_k3t_8ro.json) |
+| `A` | 先縠（右行將） | [《史記・晉世家》][1576] | [JSON](zql_k3t_8ro_A.json) |
+
+</details>
+
+<details><summary><code>zrx_2ip_d1p</code> 張負（陳丞相世家候選）（3 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 張負 | [《史記・陳丞相世家》][1593] | [JSON](zrx_2ip_d1p.json) |
+| `*A` | 張氏女 | [《史記・陳丞相世家》][1593] | [JSON](zrx_2ip_d1p_%2AA.json) |
+| `A` | 張仲 | [《史記・陳丞相世家》][1593] | [JSON](zrx_2ip_d1p_A.json) |
+
+</details>
+
+<details><summary><code>zuk_gqq_7g8</code> 趙昚（宋孝宗）（3 名）</summary>
+
+| ID 尾碼 | 人物 | 最多提及來源 | JSON |
+|---|---|---|---|
+| `根` | 趙昚（宋孝宗） | [《宋史・本紀第三十三 孝宗一》][1756]、[《宋史・本紀第三十六 光宗》][1757] | [JSON](zuk_gqq_7g8.json) |
+| `A` | 趙惇（宋光宗） | [《宋史・本紀第三十六 光宗》][1757]、[《宋史・本紀第三十七 寧宗一》][1758]、[《宋史・后妃下》][1763] | [JSON](zuk_gqq_7g8_A.json) |
+| `AA` | 趙擴（宋寧宗） | [《宋史・本紀第三十七 寧宗一》][1758] | [JSON](zuk_gqq_7g8_AA.json) |
+
+</details>
+
 <details><summary><code>zwr_jel_e3l</code> 齊宣公（田世家候選）（2 名）</summary>
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 齊宣公 | [《史記・田敬仲完世家》][1581] | [JSON](zwr_jel_e3l.json) |
-| `A` | 康公貸 | [《史記・田敬仲完世家》][1581] | [JSON](zwr_jel_e3l_A.json) |
+| `根` | 齊宣公 | [《史記・田敬仲完世家》][1583] | [JSON](zwr_jel_e3l.json) |
+| `A` | 康公貸 | [《史記・田敬仲完世家》][1583] | [JSON](zwr_jel_e3l_A.json) |
 
 </details>
 
@@ -30,9 +69,9 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 宇文述（宇文化及父） | [《舊唐書・列傳第十四: 高祖二十二子 隱太子建成 衛王玄霸 巢王元吉 楚王智雲 荊王元景 漢王元昌 酆王元亨 周王元方 徐王元禮 韓王元嘉 彭王元則 鄭王元懿 霍王元軌 虢王鳳道王元慶 鄧王元裕 舒王元名 魯王靈夔 江王元祥 密王元曉 滕王元嬰》][669]、[《隋書・列傳第50 序言 宇文化及 王充》][2049]、[《新唐書・高祖諸子》][2100] | [JSON](zyu_yrx_2pz.json) |
-| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][49]、[《隋書・列傳第50 序言 宇文化及 王充》][2049] | [JSON](zyu_yrx_2pz_A.json) |
-| `B` | 宇文氏〔高祖宇文昭儀，元嘉母〕 | [《舊唐書・列傳第十四: 高祖二十二子 隱太子建成 衛王玄霸 巢王元吉 楚王智雲 荊王元景 漢王元昌 酆王元亨 周王元方 徐王元禮 韓王元嘉 彭王元則 鄭王元懿 霍王元軌 虢王鳳道王元慶 鄧王元裕 舒王元名 魯王靈夔 江王元祥 密王元曉 滕王元嬰》][669] | [JSON](zyu_yrx_2pz_B.json) |
+| `根` | 宇文述（宇文化及父） | [《舊唐書・列傳第十四: 高祖二十二子 隱太子建成 衛王玄霸 巢王元吉 楚王智雲 荊王元景 漢王元昌 酆王元亨 周王元方 徐王元禮 韓王元嘉 彭王元則 鄭王元懿 霍王元軌 虢王鳳道王元慶 鄧王元裕 舒王元名 魯王靈夔 江王元祥 密王元曉 滕王元嬰》][671]、[《隋書・列傳第50 序言 宇文化及 王充》][2051]、[《新唐書・高祖諸子》][2102] | [JSON](zyu_yrx_2pz.json) |
+| `A` | 宇文化及（宇文述子） | [《陳書・皇后》][49]、[《隋書・列傳第50 序言 宇文化及 王充》][2051] | [JSON](zyu_yrx_2pz_A.json) |
+| `B` | 宇文氏〔高祖宇文昭儀，元嘉母〕 | [《舊唐書・列傳第十四: 高祖二十二子 隱太子建成 衛王玄霸 巢王元吉 楚王智雲 荊王元景 漢王元昌 酆王元亨 周王元方 徐王元禮 韓王元嘉 彭王元則 鄭王元懿 霍王元軌 虢王鳳道王元慶 鄧王元裕 舒王元名 魯王靈夔 江王元祥 密王元曉 滕王元嬰》][671] | [JSON](zyu_yrx_2pz_B.json) |
 
 </details>
 
@@ -40,20 +79,27 @@
 
 | ID 尾碼 | 人物 | 最多提及來源 | JSON |
 |---|---|---|---|
-| `根` | 夏侯詳（字叔業，夏侯亶父） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][769] | [JSON](zz1_0tr_xni.json) |
-| `A` | 夏侯亶（字世龍，夏侯詳長子） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][769] | [JSON](zz1_0tr_xni_A.json) |
-| `AA` | 夏侯誼（夏侯亶子，襲豐城公） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][769] | [JSON](zz1_0tr_xni_AA.json) |
-| `AB` | 夏侯損（夏侯誼弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][769] | [JSON](zz1_0tr_xni_AB.json) |
-| `B` | 夏侯夔（字季龍，夏侯亶弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][770] | [JSON](zz1_0tr_xni_B.json) |
-| `BA` | 夏侯撰（夏侯夔子，太僕卿） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][770] | [JSON](zz1_0tr_xni_BA.json) |
-| `BB` | 夏侯譒（夏侯撰弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][770] | [JSON](zz1_0tr_xni_BB.json) |
+| `根` | 夏侯詳（字叔業，夏侯亶父） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][771] | [JSON](zz1_0tr_xni.json) |
+| `A` | 夏侯亶（字世龍，夏侯詳長子） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][771] | [JSON](zz1_0tr_xni_A.json) |
+| `AA` | 夏侯誼（夏侯亶子，襲豐城公） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][771] | [JSON](zz1_0tr_xni_AA.json) |
+| `AB` | 夏侯損（夏侯誼弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][771] | [JSON](zz1_0tr_xni_AB.json) |
+| `B` | 夏侯夔（字季龍，夏侯亶弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][772] | [JSON](zz1_0tr_xni_B.json) |
+| `BA` | 夏侯撰（夏侯夔子，太僕卿） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][772] | [JSON](zz1_0tr_xni_BA.json) |
+| `BB` | 夏侯譒（夏侯撰弟） | [《梁書・裴邃 兄子之高 之平 之橫 夏侯亶 弟夔 魚弘附 韋放》][772] | [JSON](zz1_0tr_xni_BB.json) |
 
 </details>
 
 [49]: https://zh.wikisource.org/w/index.php?oldid=2015446
-[669]: https://zh.wikisource.org/w/index.php?oldid=2573897
-[769]: https://zh.wikisource.org/w/index.php?oldid=1511902
-[770]: https://zh.wikisource.org/w/index.php?oldid=1511902
-[1581]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
-[2049]: https://zh.wikisource.org/w/index.php?oldid=2180348
-[2100]: https://zh.wikisource.org/w/index.php?oldid=2611199
+[671]: https://zh.wikisource.org/w/index.php?oldid=2573897
+[771]: https://zh.wikisource.org/w/index.php?oldid=1511902
+[772]: https://zh.wikisource.org/w/index.php?oldid=1511902
+[1576]: https://zh.wikisource.org/w/index.php?title=史記/卷039&oldid=2588534
+[1577]: https://zh.wikisource.org/w/index.php?title=史記/卷040&oldid=8736796
+[1583]: https://zh.wikisource.org/w/index.php?title=史記/卷046&oldid=2560838
+[1593]: https://zh.wikisource.org/w/index.php?title=史記/卷056&oldid=1961615
+[1756]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_033.txt
+[1757]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_036.txt
+[1758]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_037.txt
+[1763]: https://github.com/kanripo/KR2a0032/blob/144d5640186b8e519673e5603a18667e55b1f449/KR2a0032_243.txt
+[2051]: https://zh.wikisource.org/w/index.php?oldid=2180348
+[2102]: https://zh.wikisource.org/w/index.php?oldid=2611199

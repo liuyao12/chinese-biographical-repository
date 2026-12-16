@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "id": "got_9v9_k31",
-  "canonical_person_id": "got_9v9_k31",
-  "label": "薛紹",
-  "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
+  "id": "5mq_sob_ts1",
+  "canonical_person_id": "5mq_sob_ts1",
+  "label": "崇行〔太平公主子〕",
+  "identity_note": "太平傳與崇簡、崇敏並列。此句無姓，不以同輩用字定父。",
   "review": "ai_provisional",
   "names": [
-    "薛紹"
+    "崇行"
   ],
   "titles": [],
   "addresses": [],
@@ -24,17 +24,17 @@
         "c-xintangshu-083-guanlong:tan_imp_001-AA"
       ],
       "mention_ids": [
-        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262"
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567"
       ],
       "mention_paragraph_ids": {
-        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262": "c-xintangshu-083-guanlong:tan_imp_001-AA"
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567": "c-xintangshu-083-guanlong:tan_imp_001-AA"
       },
-      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262",
+      "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567",
       "occurrence_groups": [
         {
-          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262",
+          "canonical_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262"
+            "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567"
           ],
           "kind": "paragraph"
         }
@@ -46,8 +46,8 @@
       "work_title": "新唐書",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json",
       "quote_span": [
-        227,
-        364
+        532,
+        669
       ]
     }
   ],
@@ -63,12 +63,14 @@
   ],
   "relations": [
     {
-      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AA-m0130-spouse-m0262",
-      "subject_person_id": "qwt_zhw_3ki_AИΨH",
-      "object_person_id": "got_9v9_k31",
-      "predicate": "spouse",
+      "id": "a-xintangshu-083-guanlong-chongxing-mother",
+      "predicate": "mother",
+      "subject_person_id": "5mq_sob_ts1",
+      "object_person_id": "qwt_zhw_3ki_AИΨH",
+      "status": "source_attested",
       "qualifiers": {
-        "source_term": "擇薛紹"
+        "source_term": "主三子",
+        "lineage": "maternal"
       },
       "evidence": [
         {
@@ -77,44 +79,43 @@
           "source_id": "s-xintangshu-083-guanlong-ws2432856",
           "chapter_id": "c-xintangshu-083-guanlong",
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
-          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
-          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
           "relationship_anchor": {
             "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
-            "start": 261,
-            "end": 264,
-            "surface": "擇薛紹"
+            "start": 557,
+            "end": 560,
+            "surface": "主三子"
           },
           "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
         }
       ],
-      "status": "source_attested",
-      "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
-      "reviewer": "Codex（AI 代理）",
+      "interpretation_note": "三子連列只取母子，不據此定父、排行或子女總數。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }
   ],
   "related_people": {
-    "got_9v9_k31": "薛紹",
+    "5mq_sob_ts1": "崇行〔太平公主子〕",
     "qwt_zhw_3ki_AИΨH": "李氏〔太平公主，高宗女〕"
   },
   "dates": [],
   "name_components": [
     {
-      "id": "nc-xintangshu-083-guanlong-tan_imp_001-AA-m0262",
-      "person_id": "got_9v9_k31",
-      "surname": "薛",
-      "ming": "紹",
+      "id": "nc-xintangshu-083-guanlong-tan_imp_001-AA-m0567",
+      "person_id": "5mq_sob_ts1",
+      "surname": null,
+      "ming": "崇行",
       "title": null,
       "chapter_id": "c-xintangshu-083-guanlong",
       "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
       "person_mention_ids": [
-        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262"
+        "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567"
       ],
-      "status": "source_attested",
+      "status": "editorial_provisional",
       "human_reviewed": false,
-      "note": "依原文稱謂、名諱及具名父系分錄。",
+      "note": "崇簡之薛姓據誌題及考紹，顗依父瓘。太平主三子之文不概推同父。",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
@@ -122,16 +123,18 @@
     }
   ],
   "person_ids": [
-    "got_9v9_k31"
+    "5mq_sob_ts1"
   ],
   "preferred_relations": [
     {
-      "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AA-m0130-spouse-m0262",
-      "subject_person_id": "qwt_zhw_3ki_AИΨH",
-      "object_person_id": "got_9v9_k31",
-      "predicate": "spouse",
+      "id": "a-xintangshu-083-guanlong-chongxing-mother",
+      "predicate": "mother",
+      "subject_person_id": "5mq_sob_ts1",
+      "object_person_id": "qwt_zhw_3ki_AИΨH",
+      "status": "source_attested",
       "qualifiers": {
-        "source_term": "擇薛紹"
+        "source_term": "主三子",
+        "lineage": "maternal"
       },
       "evidence": [
         {
@@ -140,20 +143,19 @@
           "source_id": "s-xintangshu-083-guanlong-ws2432856",
           "chapter_id": "c-xintangshu-083-guanlong",
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
-          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
-          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0262",
+          "subject_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0567",
+          "object_person_mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AA:m0130",
           "relationship_anchor": {
             "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AA",
-            "start": 261,
-            "end": 264,
-            "surface": "擇薛紹"
+            "start": 557,
+            "end": 560,
+            "surface": "主三子"
           },
           "quote_passage_ref": "data/corpus/xintangshu/083-guanlong.json"
         }
       ],
-      "status": "source_attested",
-      "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
-      "reviewer": "Codex（AI 代理）",
+      "interpretation_note": "三子連列只取母子，不據此定父、排行或子女總數。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

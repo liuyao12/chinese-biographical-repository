@@ -24,6 +24,14 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'xue_chongyun_household':
+  try:from .web_inscription_excerpts import validate_chongyun_household
+  except ImportError:from web_inscription_excerpts import validate_chongyun_household
+  return validate_chongyun_household(c,rs,b)
+ if b.get('kind') == 'xue_chongjian_household':
+  try:from .web_inscription_excerpts import validate_xue_household
+  except ImportError:from web_inscription_excerpts import validate_xue_household
+  return validate_xue_household(c,rs,b)
  if b.get('kind') == 'guanlong_marriage_excerpts':
   try:
    from .guanlong_marriage_excerpts import validate

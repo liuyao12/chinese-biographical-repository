@@ -198,6 +198,20 @@ def validate_courtesy_name(name, paragraph=None):
         if not called_by_zi:
             raise ValueError('稱字記載須連到傳首人物及故稱字原詞，不能據顯示名猜字')
     if name.get('ming') == zi:
+        # 誌首「公諱某，字某」不連書姓。諱、字仍須分別指向同一人。
+        if (paragraph and paragraph.get('text_layer') == 'epitaph_as_modernly_transcribed'
+                and paragraph.get('id') == name.get('paragraph_id')
+                and isinstance(zi, str) and zi and name.get('surname') is None):
+            t = paragraph['text']
+            lead = t[:2]
+            form = lead + zi + '，字' + zi
+            spans = {(m['start'], m['end'], m['surface']) for m in paragraph['mentions']
+                     if m.get('person_id') == name.get('person_id') and m.get('kind') == 'person'}
+            if (lead in ('公諱', '公讳', '君諱') and t.startswith((form + '，', form + '……'))
+                    and name.get('quote') == form
+                    and (2, 2 + len(zi), zi) in spans
+                    and (len(form) - len(zi), len(form), zi) in spans):
+                return
         # 梁、南兩傳均明書「王僧孺字僧孺」。兩見必須各有本人的原文錨點。
         surname = name.get('surname')
         if not (paragraph and paragraph['id'] == name.get('paragraph_id')

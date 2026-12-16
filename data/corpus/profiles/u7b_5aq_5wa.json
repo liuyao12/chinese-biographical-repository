@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "u7b_5aq_5wa",
+  "canonical_person_id": "u7b_5aq_5wa",
+  "label": "薛德充",
+  "identity_note": "崇允誌所稱高祖，曾祖懷昱上接一代。CBDB 150907 所列父名德元，異文待核，暫不另立同人。",
+  "review": "ai_provisional",
+  "names": [
+    "德充"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": null,
+      "category": "",
+      "title": "薛崇允墓誌",
+      "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-xuechongyun-excerpts:p000"
+      ],
+      "mention_ids": [
+        "c-epitaph-xuechongyun-excerpts:p000:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-xuechongyun-excerpts:p000:m0012": "c-epitaph-xuechongyun-excerpts:p000"
+      },
+      "mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0012",
+          "mention_ids": [
+            "c-epitaph-xuechongyun-excerpts:p000:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-xuechongyun",
+      "book_id": "b-epitaph-xuechongyun-excerpts",
+      "chapter_id": "c-epitaph-xuechongyun-excerpts",
+      "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+      "work_title": "薛崇允墓誌",
+      "chapter_ref": "data/corpus/epitaph-xuechongyun/excerpts.json",
+      "quote_span": [
+        0,
+        114
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-epitaph-xuechongyun-excerpts",
+      "work_id": "w-epitaph-xuechongyun",
+      "book_id": "b-epitaph-xuechongyun-excerpts",
+      "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+      "chapter_ref": "data/corpus/epitaph-xuechongyun/excerpts.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-epitaph-xuechongyun-excerpts-huaiyu-father",
+      "predicate": "father",
+      "subject_person_id": "u7b_5aq_5wa_A",
+      "object_person_id": "u7b_5aq_5wa",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖德充",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xuechongyun",
+          "book_id": "b-epitaph-xuechongyun-excerpts",
+          "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+          "chapter_id": "c-epitaph-xuechongyun-excerpts",
+          "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0037",
+          "object_person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+            "start": 10,
+            "end": 14,
+            "surface": "高祖德充"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xuechongyun/excerpts.json"
+        }
+      ],
+      "interpretation_note": "依同一誌文所敘相鄰世代繫父子。子嗣段兩見次子，不推絕對排行或母系。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "u7b_5aq_5wa": "薛德充",
+    "u7b_5aq_5wa_A": "薛懷昱"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "name-epitaph-xuechongyun-dechong",
+      "person_id": "u7b_5aq_5wa",
+      "surname": "薛",
+      "ming": "德充",
+      "chapter_id": "c-epitaph-xuechongyun-excerpts",
+      "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+      "quote": "高祖德充",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "note": "薛姓據誌題及父系，嗣子只錄本名。",
+      "work_id": "w-epitaph-xuechongyun",
+      "book_id": "b-epitaph-xuechongyun-excerpts",
+      "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218"
+    }
+  ],
+  "person_ids": [
+    "u7b_5aq_5wa"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-epitaph-xuechongyun-excerpts-huaiyu-father",
+      "predicate": "father",
+      "subject_person_id": "u7b_5aq_5wa_A",
+      "object_person_id": "u7b_5aq_5wa",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖德充",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xuechongyun",
+          "book_id": "b-epitaph-xuechongyun-excerpts",
+          "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+          "chapter_id": "c-epitaph-xuechongyun-excerpts",
+          "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0037",
+          "object_person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+            "start": 10,
+            "end": 14,
+            "surface": "高祖德充"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xuechongyun/excerpts.json"
+        }
+      ],
+      "interpretation_note": "依同一誌文所敘相鄰世代繫父子。子嗣段兩見次子，不推絕對排行或母系。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

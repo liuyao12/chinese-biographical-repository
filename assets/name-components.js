@@ -62,7 +62,19 @@ export function summarizeNameComponents(value, preferredReadings = []) {
     && Array.isArray(r.records)) : [];
   const displayRecords = records.map(n => {
     const choices = readings.filter(r => r.person_id === n.person_id && r.records.some(x => recordMatches(n, x.record)));
-    return choices.length === 1 ? {...n, ming:choices[0].preferred_value} : n;
+    if (choices.length === 1) return {...n, ming:choices[0].preferred_value};
+    // A transcription can retain simplified characters. Only an explicit
+    // field selection on this very record may supply its display spelling.
+    const d = n.display_reading;
+    if (choices.length || d?.scope !== 'this_record' || !d.basis ||
+        d.status !== 'editorial_provisional' || d.source_value !== (n.ming || n.title)) return n;
+    const row = {...n};
+    for (const field of ['ming', 'surname', 'title']) {
+      if (text(d.fields?.[field])) row[field] = d.fields[field];
+    }
+    if (text(d.fields?.zi)) row.aliases = recordAliases(n).map(a =>
+      a.type === 'zi' && a.value === d.source_value ? {...a, value:d.fields.zi} : a);
+    return row;
   });
   const names = {}, conflicts = [];
   const fields = ['surname','ming','full_name','hala','mukun'];
@@ -109,8 +121,8 @@ export function summarizeNameComponents(value, preferredReadings = []) {
       return true;
     }).map(({value,type,source_form}) => ({value, ...(type ? {type} : {}), ...(source_form ? {source_form} : {})}));
   // Display a title only when every name record gives the same wording.
-  const title = text(records[0].title);
-  if (title && records.every(record => text(record.title) === title)) names.title = title;
+  const title = text(displayRecords[0].title);
+  if (title && displayRecords.every(record => text(record.title) === title)) names.title = title;
   const canHead = !coreConflict && (records.length === 1 || Boolean(names.ming || names.full_name || names.clan_style?.value));
   return {names, records, conflicts:disputes, changes, coreConflict, canHead};
 }

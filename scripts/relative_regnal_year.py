@@ -42,8 +42,11 @@ def relative_regnal_year_valid(date, parse_number, chapters=None):
     prior = context.get('antecedent_expression')
     era_term = context.get('era_expression')
     stage_term = staged_era and era_term in (name + '初', name + '中', name + '末')
-    if (prior not in (str(number) + '年', name + str(number) + '年')
-            or not isinstance(era_term, str) or not era_term.startswith(name)
+    source_name = mapping.get('source_era_name', name)
+    if source_name != name and (source_name, name) != ('开元', '開元'):
+        return False
+    if (prior not in (str(number) + '年', source_name + str(number) + '年')
+            or not isinstance(era_term, str) or not era_term.startswith(source_name)
             or not (stage_term or era_term.endswith('年')
                     and (1 if era_term[len(name):-1] == '元' else parse_number(era_term[len(name):-1])) is not None)
             or era_term not in era_e.get('quote', '')

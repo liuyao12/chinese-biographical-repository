@@ -147,7 +147,7 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 parsed = 1 if number == '元' else source_age_number(number)
                 source_name = mapping.get('source_era_name', name)
                 spelling_ok = (source_name == name or (source_name, name) in
-                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧')))
+                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧'), ('开元', '開元')))
                 if 'era_name_bridge' in date:
                     try:
                         from scripts.primary_era_abbreviation import valid as era_abbreviation_valid
@@ -4554,7 +4554,7 @@ def _validate_uncached(root=ROOT):
                     epitaph_death_age = (
                         works[chapter['work_id']].get('work_type') == 'single_epitaph'
                         and age.get('age_context', {}).get('kind') == 'at_death'
-                        and age.get('source_term') == '春秋' + str(number)
+                        and age.get('source_term') in ('春秋' + str(number), '享年' + str(number))
                         and type(age.get('value')) is int and parsed == age['value'])
                     try: from scripts.nanshi022_wangxun_age import valid as xun_continued_age
                     except ImportError: from nanshi022_wangxun_age import valid as xun_continued_age

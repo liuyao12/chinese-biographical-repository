@@ -12,6 +12,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 81,
+      "category": "",
+      "title": "節湣太子重俊傳選段",
+      "paragraph_id": "c-xintangshu-081-wusansi:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-081-wusansi:p000"
+      ],
+      "mention_ids": [
+        "c-xintangshu-081-wusansi:p000:m0096"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-081-wusansi:p000:m0096": "c-xintangshu-081-wusansi:p000"
+      },
+      "mention_id": "c-xintangshu-081-wusansi:p000:m0096",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-081-wusansi:p000:m0096",
+          "mention_ids": [
+            "c-xintangshu-081-wusansi:p000:m0096"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-081",
+      "chapter_id": "c-xintangshu-081-wusansi",
+      "source_id": "s-xintangshu-081-wusansi-ws14169196",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/081-wusansi.json",
+      "quote_span": [
+        61,
+        127
+      ]
+    },
+    {
       "number": 83,
       "category": "",
       "title": "《新唐書》諸帝公主傳選段",
@@ -54,6 +93,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-xintangshu-081-wusansi",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-081",
+      "source_id": "s-xintangshu-081-wusansi-ws14169196",
+      "chapter_ref": "data/corpus/xintangshu/081-wusansi.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +108,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-xintangshu-081-wusansi-anle",
+      "predicate": "spouse",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "qwt_zhw_3ki_AИΨKG",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚安樂公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-081",
+          "source_id": "s-xintangshu-081-wusansi-ws14169196",
+          "chapter_id": "c-xintangshu-081-wusansi",
+          "paragraph_id": "c-xintangshu-081-wusansi:p000",
+          "subject_person_mention_id": "c-xintangshu-081-wusansi:p000:m0088",
+          "object_person_mention_id": "c-xintangshu-081-wusansi:p000:m0096",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-081-wusansi:p000",
+            "start": 95,
+            "end": 100,
+            "surface": "尚安樂公主"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/081-wusansi.json"
+        }
+      ],
+      "interpretation_note": "與公主傳下嫁武崇訓互證。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAA-m0603-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИΨKG",
@@ -98,7 +176,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAA-m0603-spouse-m0643",
       "subject_person_id": "qwt_zhw_3ki_AИΨKG",
-      "object_person_id": "6bf_oa8_r4y",
+      "object_person_id": "vfy_bek_4n1_B",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁武崇訓"
@@ -129,9 +207,9 @@
     }
   ],
   "related_people": {
-    "6bf_oa8_r4y": "武崇訓",
     "qwt_zhw_3ki_AИΨK": "李顯（唐中宗）",
-    "qwt_zhw_3ki_AИΨKG": "李裹兒〔安樂公主，中宗女〕"
+    "qwt_zhw_3ki_AИΨKG": "李裹兒〔安樂公主，中宗女〕",
+    "vfy_bek_4n1_B": "武崇訓"
   },
   "dates": [],
   "name_components": [
@@ -159,6 +237,38 @@
     "qwt_zhw_3ki_AИΨKG"
   ],
   "preferred_relations": [
+    {
+      "id": "a-xintangshu-081-wusansi-anle",
+      "predicate": "spouse",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "qwt_zhw_3ki_AИΨKG",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚安樂公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-081",
+          "source_id": "s-xintangshu-081-wusansi-ws14169196",
+          "chapter_id": "c-xintangshu-081-wusansi",
+          "paragraph_id": "c-xintangshu-081-wusansi:p000",
+          "subject_person_mention_id": "c-xintangshu-081-wusansi:p000:m0088",
+          "object_person_mention_id": "c-xintangshu-081-wusansi:p000:m0096",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-081-wusansi:p000",
+            "start": 95,
+            "end": 100,
+            "surface": "尚安樂公主"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/081-wusansi.json"
+        }
+      ],
+      "interpretation_note": "與公主傳下嫁武崇訓互證。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAA-m0603-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИΨKG",
@@ -195,7 +305,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-AAA-m0603-spouse-m0643",
       "subject_person_id": "qwt_zhw_3ki_AИΨKG",
-      "object_person_id": "6bf_oa8_r4y",
+      "object_person_id": "vfy_bek_4n1_B",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁武崇訓"

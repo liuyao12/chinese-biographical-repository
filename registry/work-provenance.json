@@ -648,6 +648,18 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/SSID-11568887_%E8%81%9A%E5%AD%B8%E8%BB%92%E5%8F%A2%E6%9B%B8_%E7%AC%AC4%E9%9B%86_%E9%9A%8B%E5%94%90%E7%9F%B3%E5%88%BB%E6%8B%BE%E9%81%BA_%E4%B8%8A.pdf#page=38",
       "access_scope": "誌題、父稱、婚句、卒齡，掃描第38–40頁。",
       "human_reviewed": false
+    },
+    "r-xuechongjian-wp93843978": {
+      "title": "《大唐故袁州別駕薛府君墓誌銘》網頁錄文",
+      "url": "https://zh.wikipedia.org/w/index.php?title=薛崇简&oldid=93843978#墓志铭",
+      "access_scope": "核第93843978版所引誌文，自「公讳」至「其返也如疑」。未核拓片、原石或發掘圖版，網頁錄者未詳。",
+      "human_reviewed": false
+    },
+    "r-xuechongyun-wp88835218": {
+      "title": "薛崇允墓誌網頁引文",
+      "url": "https://zh.wikipedia.org/w/index.php?title=薛瓘&oldid=88835218",
+      "access_scope": "核〈薛瓘〉注引崇允誌，保留引文的四處省略號。未見全誌或拓片，待核譜系、子嗣及報齡。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -205127,6 +205139,85 @@
         "assertions": []
       },
       "human_reviewed": false
+    },
+    "w-epitaph-xuechongjian": {
+      "work_id": "w-epitaph-xuechongjian",
+      "title": "薛崇簡墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 726,
+              "end_year": 726,
+              "month": 11,
+              "day": 28,
+              "precision": "day"
+            },
+            "place_as_reported": "黄山之原",
+            "source_expression": "即以十四年十一月廿八日，窆于黄山之原",
+            "reference_ids": [
+              "r-xuechongjian-wp93843978"
+            ],
+            "qualification": "十四年承開元。誌主卒在開元十二年。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "date": null,
+            "place_as_reported": "咸陽底張灣",
+            "reference_ids": [
+              "r-xuechongjian-wp93843978"
+            ],
+            "qualification": "據錄文前言稱一九五四年出土，發掘記錄待核。"
+          }
+        ]
+      }
+    },
+    "w-epitaph-xuechongyun": {
+      "work_id": "w-epitaph-xuechongyun",
+      "title": "薛崇允墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "所核引文未見，原刊與實物待查。"
+      },
+      "excavation": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "所核引文未見，原刊與實物待查。"
+      }
     }
   },
   "text_bases": {
@@ -224926,6 +225017,46 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "數位來源的修訂號另存於正文 source；不能作成書或古本年代。"
+    },
+    "s-epitaph-xuechongjian-excerpts-wp93843978": {
+      "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978",
+      "work_id": "w-epitaph-xuechongjian",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-xuechongjian-wp93843978"
+      ],
+      "note": "核第93843978版所引誌文，自「公讳」至「其返也如疑」。未核拓片、原石或發掘圖版，網頁錄者未詳。"
+    },
+    "s-epitaph-xuechongyun-excerpts-wp88835218": {
+      "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+      "work_id": "w-epitaph-xuechongyun",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-xuechongyun-wp88835218"
+      ],
+      "note": "核〈薛瓘〉注引崇允誌，保留引文的四處省略號。未見全誌或拓片，待核譜系、子嗣及報齡。"
+    },
+    "s-xintangshu-081-wusansi-ws14169196": {
+      "source_id": "s-xintangshu-081-wusansi-ws14169196",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定見證，原刊待核。"
+    },
+    "s-zizhitongjian-204-xue-ws14175192": {
+      "source_id": "s-zizhitongjian-204-xue-ws14175192",
+      "work_id": "w-zizhitongjian",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定見證，原刊待核。"
     }
   }
 }

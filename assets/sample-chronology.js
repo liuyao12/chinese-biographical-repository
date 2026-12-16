@@ -2,6 +2,11 @@
 // witnesses support a year. No sample profile, user storage or source text is embedded.
 // [Wikisource page, revision, one-based wikitext line, optional year heading line]
 export const chronologyWitnesses = {
+  "新4:120": ["新唐書 (維基文庫點校本)/卷004",14168986,120,101],
+  "通204:93": ["資治通鑑 (維基文庫點校本)/卷204",14175192,93,49],
+  "通204:95": ["資治通鑑 (維基文庫點校本)/卷204",14175192,95,49],
+  "通210:171": ["資治通鑑 (維基文庫點校本)/卷210",14175204,171,169],
+  "舊6:205": ["舊唐書 (維基文庫點校本)/卷6",14168863,205,196],
   "元17:63": ["元史 (維基文庫點校本)/卷017",14171579,63],
   "元18:9": ["元史 (維基文庫點校本)/卷018",14171581,9],
   "元1:265": ["元史 (維基文庫點校本)/卷001",14171532,265],
@@ -575,6 +580,12 @@ export const chronologyWitnesses = {
 // The CBR paragraph anchors the identity. An event key identifies a native
 // death record. Age is nominal at the recorded event (death unless specified).
 export const chronology = {
+  "u7b_5aq_5wa_AAB": {"label":"薛緒","paragraph":"c-zizhitongjian-204-xue:p000","death":{"year":688,"era":"垂拱四年十一月辛酉","references":["通204:93","通204:95"],"note":"《通鑑》同條記顗與緒伏誅。崇允誌只記考緒官爵及追贈。"}},
+  "u7b_5aq_5wa_AAA": {"label":"薛顗","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-A","death":{"year":688,"era":"垂拱四年十一月辛酉","references":["新4:120","通204:93","通204:95"],"note":"《通鑑》列顗、緒、紹為兄弟，顗與緒同日伏誅。紹之卒年別見其條。"}},
+  "u7b_5aq_5wa_AAC": {"label":"薛紹","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-A","birth":{"year":661,"era":"龍朔元年","study":["薛紹生年","田進〈陝西發現唐駙馬都尉薛紹墓〉，中國新聞網，2019-12-17","https://www.chinanews.com/cul/2019/12-17/9036199.shtml"],"note":"暫從發掘報道所列生年，待核誌石。"},"death":{"year":689,"era":"永昌元年","study":["薛紹卒年","田進〈陝西發現唐駙馬都尉薛紹墓〉，中國新聞網，2019-12-17","https://www.chinanews.com/cul/2019/12-17/9036199.shtml"],"references":["新4:120","通204:95"],"alternatives":[{"year":688,"references":["新4:120","通204:95"]}],"note":"暫從發掘報道分繫下獄與卒年。報道稱據文獻，未見原誌卒日。《新唐書》本紀將顗、紹並繫垂拱四年十一月辛酉。《通鑑》同條敘顗、緒伏誅，紹杖後餓死獄中，未另標卒日。"}},
+  "vj9_8nt_v30": {"label":"武攸暨","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AA","death":{"year":712,"era":"延和元年六月丁未","references":["通210:171"],"note":"《通鑑》此條前記改元延和，卒後追封定王。"}},
+  "s6a_2u6_j6l": {"label":"武承嗣","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AA","death":{"year":698,"era":"聖歷元年八月","references":["舊6:205"]}},
+  "vfy_bek_4n1": {"label":"武三思","paragraph":"c-epitaph-xuechongjian-excerpts:p000","death":{"year":707,"era":"神龍三年七月庚子","references":["舊7:75"],"note":"本紀列於景龍元年，七月尚未改元。"}},
   "qwt_zhw_3ki_A": {"label":"李淵","paragraph":"c-jiutangshu-001-imperial:l017-c000","death":{"year":635,"era":"貞觀九年","references":["舊1:210"]}},
   "qwt_zhw_3ki_AA": {"label":"李建成","paragraph":"c-jiutangshu-064-guanlong:sons","birth":{"year":589,"references":["舊64:21"],"age":38,"at":626}},
   "qwt_zhw_3ki_AC": {"label":"李元吉","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":626,"era":"武德九年","references":["舊64:31"]},"birth":{"year":603,"references":["舊64:31"],"age":24,"at":626}},
@@ -637,7 +648,7 @@ export const chronology = {
   "qvt_eq1_lcf_AIJBA": {"label":"蕭巋","paragraph":"c-suishu-036-guanlong:xiao-wife","birth":{"year":542,"references":["周48:72"],"age":44,"at":585}},
   "72h_1jf_w2b": {"label":"楊師道","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-","death":{"year":647,"era":"貞觀二十一年","references":["舊62:44"]}},
   "qf5_18d_6qc": {"label":"武延基","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AAA","death":{"year":701,"era":"大足元年","references":["通207:78"]}},
-  "6bf_oa8_r4y": {"label":"武崇訓","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AAA","death":{"year":707,"era":"景龍元年","references":["舊7:75"]}},
+  "vfy_bek_4n1_B": {"label":"武崇訓","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AAA","death":{"year":707,"era":"景龍元年","references":["舊7:75"]}},
   "oxl_n4y_fx3_A": {"label":"上官儀","paragraph":"c-jiutangshu-051-guanlong:shangguan-annal","death":{"year":664,"era":"麟德元年","references":["舊4:305"]}},
   "hio_ury_wj4": {"label":"上官庭芝","paragraph":"c-jiutangshu-051-guanlong:shangguan-annal","death":{"year":664,"era":"麟德元年","references":["通201:106"]}},
   "zyu_yrx_2pz": {"label":"宇文述","paragraph":"c-jiutangshu-064-guanlong:yuwen-zhaoyi","death":{"year":616,"era":"大業十二年","references":["通183:40"]}},
