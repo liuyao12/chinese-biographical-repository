@@ -24,7 +24,7 @@ export default {
   'Capital': '所都',
   'Place of death': '卒地',
   'Burial place': '葬地',
-  'Locality in source': '原書地稱',
+  'Biographical places': '地址',
   'Polity affiliation': '所屬邦國',
   'Go to adoptive family': '轉至入嗣處',
   'Go to birth family': '轉至出嗣處',

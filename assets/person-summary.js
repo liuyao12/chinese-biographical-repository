@@ -1,6 +1,7 @@
 import {compactAge, compactYears} from './year-display.js';
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
+import {bracketPlaces} from './jiapu-places.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {aliasTypeLabel} from './name-components.js';
 
@@ -51,5 +52,5 @@ export function personSummaryCard(p, mention = null) {
   });
   const reading = typeof mention?.interpretation_note === 'string' && mention.interpretation_note.trim()
     ? `<p class="person-mention-reading"><small>${ui('Identification of “{name}” here', {name:mention.surface || ''})}：${h(mention.interpretation_note)}</small></p>` : '';
-  return `<article class="cbr-profile person-summary"><h3>${h(titleFirstLabel(p.label, p.heading))}</h3>${reading}${clans}${p.jiguan?.length ? `<p class="person-summary-jiguan">${ui('Native place')}：${p.jiguan.map(h).join('、')}</p>` : ''}${aliases.length ? '<p class="person-aliases">' + aliases.join(' ') + '</p>' : ''}${p.historicity === 'legendary_tradition' ? `<p>${ui('Legendary narrative figure')}</p>` : ''}${rows.length ? `<section class="person-life-summary"><dl>${rows.join('')}</dl></section>` : ''}${familyRows ? `<section class="person-family"><dl>${familyRows}</dl></section>` : ''}${family.unresolved_spouse_groups?.length ? `<p class="note">${ui('Spouse identity unresolved')}</p>` : ''}${family.child_order_conflicts?.length ? `<p class="note">${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>` : ''}${(p.qualifications || []).map(note => `<p class="note">${h(note)}</p>`).join('')}<a class="person-profile-button" href="${h(personURL(p.id))}">${ui('Read full profile')}</a></article>`;
+  return `<article class="cbr-profile person-summary"><h3>${h(titleFirstLabel(p.label, p.heading))}</h3>${reading}${clans}${p.jiguan?.length ? `<p class="person-summary-jiguan">${h(bracketPlaces(p.jiguan))}</p>` : ''}${aliases.length ? '<p class="person-aliases">' + aliases.join(' ') + '</p>' : ''}${p.historicity === 'legendary_tradition' ? `<p>${ui('Legendary narrative figure')}</p>` : ''}${rows.length ? `<section class="person-life-summary"><dl>${rows.join('')}</dl></section>` : ''}${familyRows ? `<section class="person-family"><dl>${familyRows}</dl></section>` : ''}${family.unresolved_spouse_groups?.length ? `<p class="note">${ui('Spouse identity unresolved')}</p>` : ''}${family.child_order_conflicts?.length ? `<p class="note">${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>` : ''}${(p.qualifications || []).map(note => `<p class="note">${h(note)}</p>`).join('')}<a class="person-profile-button" href="${h(personURL(p.id))}">${ui('Read full profile')}</a></article>`;
 }

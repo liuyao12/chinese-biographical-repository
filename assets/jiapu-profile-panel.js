@@ -171,7 +171,7 @@ export function profileEditor(profile) {
   const p = localPerson(profile);
   const fields = [
     ['surname','Family name'], ['firstname','Given name'], ['title','Style or title'], ['rank','Birth order'],
-    ['addendum','Additional note'], ['hometown','Native place'], ['hometownDisplay','Display as'],
+    ['addendum','Additional note'], ['hometown','Biographical places'], ['hometownDisplay','Display as'],
     ['bYear','Birth'], ['dYear','Death'], ['bDate','Birth date'], ['dDate','Death date'],
     ['bPlace','Birthplace'], ['dPlace','Place of death'], ['age','Age']
   ];

@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {placeIndex, indexPlaces} from '../scripts/export_person_summaries.mjs';
-import {inferredOrigin, placeHTML} from '../assets/jiapu-places.js';
+import {bracketPlaces, inferredOrigin, placeHTML} from '../assets/jiapu-places.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
 
 test('the place index retains only the person’s sourced place names and direct, unambiguous fathers', () => {
@@ -29,7 +29,7 @@ test('inferred places follow paternal links, preserve the witness, and never ove
   Object.assign(index.fathers,{p:'father',sibling:'father',father:'grand'});
   const empty = {hometown:[]};
   const hint = placeHTML({id:'p'},empty,null,index);
-  assert.match(hint,/甲地.*timeline.html#grand.*據祖推/);
+  assert.match(hint,/timeline.html#grand.*據祖推.*>〔甲地〕<\/a>/);
   assert.equal(placeHTML({id:'p'},empty,{hometown:[]},index),'');
   assert.doesNotMatch(placeHTML({id:'p'},{hometown:['本人所記']},null,index),/甲地|jp-inferred/);
   assert.deepEqual(empty,{hometown:[]});
@@ -46,8 +46,24 @@ test('the profile presents places above the name and typed aliases below it', ()
   const profile = {id:'test',heading:'甲乙',name:{surname:'甲',ming:'乙'},jiguan:['南陽'],
     aliases:[{type:'zi',value:'丙'},{type:'hao',value:'丁'},{type:'hao',value:'丁'}]};
   const html = profilePanel(profile,profile.id,'');
-  assert.match(html,/jp-place.*南陽.*jp-name.*甲乙.*<\/h2>.*jp-addendum">字丙、號丁<\/div>/);
+  assert.match(html,/jp-place.*〔南陽〕.*jp-name.*甲乙.*<\/h2>.*jp-addendum">字丙、號丁<\/div>/);
+  assert.doesNotMatch(html,/籍貫|Native place/);
   const index = placeIndex();
   index.addresses.test = {residence:['甲','乙','丙'],burial_place:['<丁>']};
-  assert.match(placeHTML(profile,{hometown:profile.jiguan},null,index),/其他地址（4）.*居地.*甲、乙、丙.*葬地.*&lt;丁&gt;/);
+  assert.match(placeHTML(profile,{hometown:profile.jiguan},null,index),/其他地址（4）.*居地.*〔甲〕 〔乙〕 〔丙〕.*葬地.*&lt;丁&gt;/);
+});
+
+test('introductory place labels use Jiāpu brackets, ending at the county and retaining historical names', () => {
+  assert.equal(bracketPlaces(['沛豐邑中陽里','豐']),'〔沛豐邑〕');
+  assert.equal(bracketPlaces(['鴈門馬邑','馬邑']),'〔鴈門馬邑〕');
+  assert.equal(bracketPlaces(['河內溫縣孝敬里','河內溫縣']),'〔河內溫縣〕');
+  assert.equal(bracketPlaces(['琅耶臨沂都鄉南仁里','琅耶臨沂縣都鄉南仁里']),'〔琅耶臨沂縣〕');
+  assert.equal(bracketPlaces(['陽武戸牖鄕','頻陽東鄉']),'〔陽武〕 〔頻陽〕');
+  assert.equal(bracketPlaces(['槐裏','馬邑','東武城']),'〔槐裏〕 〔馬邑〕 〔東武城〕');
+  const index = placeIndex();
+  const profile = {id:'p',addresses:[{person_id:'p',relation:'source_locality_designation',
+    status:'source_attested',place:{source_name:'臨菑氾里'}}]};
+  indexPlaces(index,profile,{heading:'薄吾',jiguan:[]});
+  assert.equal(placeHTML(profile,{hometown:[]},null,index),'<div>〔臨菑〕</div>');
+  assert.equal(profile.addresses[0].place.source_name,'臨菑氾里');
 });

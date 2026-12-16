@@ -380,9 +380,13 @@ export function indexPlaces(index, p, summary) {
     const names = groups[a.relation] ||= [];
     if (!names.includes(value)) names.push(value);
   }
+  // A locality attached to the name at the start of a biography and a
+  // separately tagged native place share one display line, not one claim.
+  const places = [...new Set([...summary.jiguan,...(groups.source_locality_designation || [])])];
+  delete groups.source_locality_designation;
   if (Object.keys(groups).length) index.addresses[p.id] = groups;
   if (summary.identity_unresolved) return;
-  if (summary.jiguan.length) index.origins[p.id] = {name:summary.heading, places:summary.jiguan};
+  if (places.length) index.origins[p.id] = {name:summary.heading, places};
   const parents = summary.family?.ancestors?.[0];
   const row = parents?.[0];
   if (parents?.length === 1 && row?.id && row.id !== p.id && !row.role &&
