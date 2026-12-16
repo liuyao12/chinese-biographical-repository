@@ -234,19 +234,26 @@ span.jiapu-icon { pointer-events: none; }
 #timeline-detail-header { font-family: var(--song); }
 #timeline-detail-header h2 { font: 30px/1.32 var(--song); color: #000; }
 #timeline-detail-header h3 { font: 15px/1.5 var(--song); color: #424d57; }
-.jp-place { font-size: 13px; color: var(--muted); }
-.jp-name, .jp-links, .jp-local, .jp-dates, .jp-events, .jp-radio { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
-.jp-name { margin: 5px 0; }
+.jp-place { font-size: 15px; color: #354452; line-height: 1.5; }
+.jp-place-label, .jp-inferred, .jp-addresses summary { font: 12px/1.5 system-ui,sans-serif; }
+.jp-place-label { color: var(--muted); }
+.jp-inferred { border-bottom: 1px dotted currentColor; }
+#timeline-detail-header .jp-addresses { background: transparent; padding: 0; margin: 2px 0; border: none; }
+.jp-addresses summary { color: var(--blue); cursor: pointer; }
+.jp-actions, .jp-links, .jp-local, .jp-dates, .jp-events, .jp-radio { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
+.jp-name { margin: 2px 0; }
 .jp-name h2 > span { font-size: 21px; }
-.jp-name h2 { flex: 0 1 auto; }
-.jp-name small, .jp-name em { font-size: 15px; }
+.jp-name h2 b { font-weight: normal; display: inline-block; max-width: 100%; }
+.jp-name small { font-size: 15px; white-space: nowrap; }
+.jp-addendum { font: 17px/1.45 "Kaiti SC","STKaiti",KaiTi,serif; color: #394957; }
+.jp-actions { margin-top: 6px; }
 #timeline-detail-header em { font: 15px "Kaiti SC", "STKaiti", KaiTi, serif; margin-left: 4px; color: #465059; }
 .jp-gender, .kin-row { background: #dcedc8; --border: #a7c77e; }
 #timeline-detail-header .male { background: #bbdefb; color: #0d47a1; --border: #91c5ed; }
 #timeline-detail-header .female { background: #fce4ec; color: #880e4f; --border: #edbfd0; }
 .jp-gender { border-radius: 99px; padding: 1px 8px; font-size: 13px; }
-.jp-name .jp-edit { margin-left: auto; display: flex; align-items: center; font-size: 13px; gap: 3px; }
-.jp-name img { width: 23px; height: 23px; }
+.jp-actions .jp-edit { margin-left: auto; display: flex; align-items: center; font-size: 13px; gap: 3px; }
+.jp-actions img { width: 23px; height: 23px; }
 .jp-links, .jp-local { justify-content: space-between; font: 12px/1.7 system-ui,sans-serif; }
 .jp-links a { display: flex; align-items: center; gap: 4px; color: var(--blue); }
 .jp-links a:first-child { color: var(--muted); }

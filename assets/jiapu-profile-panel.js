@@ -9,6 +9,7 @@ import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 import {enableKinOrder, orderedKin, readKinOrder} from './jiapu-kin-order.js';
 import {paternalRows} from './jiapu-relationships.js';
+import {loadPlaces, placeHTML} from './jiapu-places.js';
 import {readLocal} from './jiapu-local-profile.js';
 
 const genders = {male:'Male', female:'Female', unknown:'Gender unknown'};
@@ -126,6 +127,11 @@ function personDates(p, profile) {
     (age ? '<span class="jp-age"><b>' + h(getLocale() === 'en' ? 'Age ' + age : agePhrase(age)) + '</b></span>' : '') || ui('Dates unrecorded')) + '</div>';
 }
 
+export async function hydratePlaces(target, profile) {
+  const index = await loadPlaces();
+  if (index && target.isConnected) target.innerHTML = placeHTML(profile,localPerson(profile),readLocal(profile.id),index);
+}
+
 export function profilePanel(profile, stateId, orderRows) {
   const p = localPerson(profile);
   const local = readLocal(profile.id);
@@ -135,13 +141,14 @@ export function profilePanel(profile, stateId, orderRows) {
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
   const events = p.events.map(eventChip).join('');
   return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
-    '<div><div class="jp-place">' + h(p.hometown.join(' · ')) +
-    (p.hometownDisplay && !p.hometown.includes(p.hometownDisplay) ? ' ' + h(p.hometownDisplay) : '') + '</div>' +
-    '<div class="jp-name"><h2><span>' + h(titleOf(p)) + '</span> ' + h(nameOf(p)) + rank(p) + note(p) + '</h2>' +
-    '<span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
+    '<div><div class="jp-place">' + placeHTML(profile,p,local,null) + '</div>' +
+    '<div class="jp-name"><h2>' + (p.title ? '<span>' + h(titleOf(p)) + '</span> ' : '') +
+    '<b>' + h(nameOf(p)) + rank(p) + '</b></h2></div>' +
+    (p.addendum ? '<div class="jp-addendum">' + h(p.addendum) + '</div>' : '') +
+    '<div class="jp-actions"><span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
-    '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div>' +
-    '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div></div></div>' +
+    '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div></div></div>' +
+    '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
     personDates(p,profile) + '<div class="jp-events">' + events +

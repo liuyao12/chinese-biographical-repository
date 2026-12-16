@@ -34,12 +34,12 @@
 .rw-portrait-links { display:flex; align-items:baseline; gap:8px 18px; margin:8px 0; font-size:.9rem; flex-wrap:wrap; }
 .rw-portrait-links summary { cursor:pointer; }
 .rw-portrait small { white-space:normal; line-height:1.35; }
-#timeline-detail-header .rw-person-top { gap: 12px; margin-bottom: 0; align-items: center; }
-#timeline-detail-header .rw-portrait { width: 64px; }
+#timeline-detail-header .rw-person-top { gap: 14px; margin-bottom: 8px; align-items: flex-start; }
+#timeline-detail-header .rw-portrait { width: min(30%,108px); container-type: inline-size; }
 #timeline-detail-header .rw-stamp { padding: 4%; }
-#timeline-detail-header .rw-stamp b { font-size: 22px; }
-#timeline-detail-header .rw-stamp[data-length="1"] b { font-size: 43px; }
-#timeline-detail-header .rw-stamp[data-length="5"] b { font-size: 14px; }
+#timeline-detail-header .rw-stamp b { font-size: 35cqw; }
+#timeline-detail-header .rw-stamp[data-length="1"] b { font-size: 68cqw; }
+#timeline-detail-header .rw-stamp[data-length="5"] b { font-size: 22cqw; }
 @media (max-width:540px) {
   .rw-person-top { gap: 13px; }
   .rw-person-top .rw-portrait { width: 76px; }

@@ -210,7 +210,6 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if(p.historicity)out.historicity=typeof p.historicity==='string'?p.historicity:pick(p.historicity,['status','kind','classification','label','note']);
   if(p.unresolved_identity_cases?.length)out.identity_unresolved=true;
   if(p.identity_distinctions?.length)out.identity_distinctions_present=true;
-  if(p.addresses?.length)out.addresses=p.addresses.map(x=>pick(x,['kind','place','place_name','source_term','label','status','interpretation_note']));
   const names=name.names,partial=Boolean(names&&!names.clan_style?.value&&!names.full_name&&!names.hala&&names.ming&&!names.surname&&p.label?.endsWith(names.ming)&&p.label.length>names.ming.length),personal=displayPersonalName(names);
   out.heading=title&&names&&name.canHead&&!partial&&personal?`${title.title} ${personal}`:partial?p.label:names&&name.canHead?`${names.title||''} ${personal}`.trim()||p.label:p.label;
   // Keep the resolved components available even when a partial surname or
@@ -249,7 +248,6 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings, parents));
   out.aliases=nameAliases(name.names);
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
-delete out.addresses;
   out.life=out.life_summary;
 delete out.life_summary;
   const birthDerivations = life.ages.filter(age => age.birth_year_derivation);
@@ -369,14 +367,43 @@ delete out.identity_distinctions_present;
    }
  }};
 }
-export async function plan(root, ids = undefined) {
+// The header only needs place names and direct father links. Keep quotations,
+// editorial notes and passage references in the existing evidence profiles.
+const PLACES_PATH = 'data/corpus/person-places.json';
+export function indexPlaces(index, p, summary) {
+  const own = new Set(p.person_ids || [p.id]);
+  const groups = Object.create(null);
+  for (const a of p.addresses || []) {
+    const value = a.place?.source_name;
+    if (!own.has(a.person_id) || a.status !== 'source_attested' || !value ||
+        ['biographical_origin','native_place'].includes(a.relation)) continue;
+    const names = groups[a.relation] ||= [];
+    if (!names.includes(value)) names.push(value);
+  }
+  if (Object.keys(groups).length) index.addresses[p.id] = groups;
+  if (summary.identity_unresolved) return;
+  if (summary.jiguan.length) index.origins[p.id] = {name:summary.heading, places:summary.jiguan};
+  const parents = summary.family?.ancestors?.[0];
+  const row = parents?.[0];
+  if (parents?.length === 1 && row?.id && row.id !== p.id && !row.role &&
+      !row.unavailable && !row.cycle && !row.ancestry_cycle && !row.ancestry_unavailable && !row.inference_note)
+    index.fathers[p.id] = row.id;
+}
+
+export function placeIndex() {
+  return {schema_version:1, origins:Object.create(null), fathers:Object.create(null), addresses:Object.create(null)};
+}
+
+export async function plan(root, ids = undefined, places = null) {
   const complete = ids === undefined;
   ids??=await activeIds(root);
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate ID');
   const g=await generator(root),out=new Map();
   for(const id of ids){const p=await g.load(id);
   if(p.id!==id)throw Error('profile ID differs from index');
-  out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(await g.project(p))+'\n');
+  const summary = await g.project(p);
+  if (places) indexPlaces(places,p,summary);
+  out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(summary)+'\n');
   }
  if (complete) g.assertSourceReadings();
   return out;
@@ -415,10 +442,11 @@ async function personSearchIndex(root, summaries) {
 }
 
 export async function write(root) {
-  const outputs=await plan(root),directory=path.join(root,'data/corpus/summaries');
+  const places=placeIndex();
+  const outputs=await plan(root,undefined,places),directory=path.join(root,'data/corpus/summaries');
   await fs.mkdir(directory,{recursive:true});
   const search = [SEARCH_PATH, await personSearchIndex(root, outputs)];
-  for (const [relative, text] of [...outputs, search]) {
+  for (const [relative, text] of [...outputs, search, [PLACES_PATH,JSON.stringify(places)+'\n']]) {
     const target = path.join(root, relative);
     let previous;
     try { previous = await fs.readFile(target, 'utf8'); }
@@ -430,7 +458,8 @@ export async function write(root) {
   return {summaries:outputs.size};
 }
 export async function check(root) {
-  const expected = await plan(root);
+  const places=placeIndex();
+  const expected = await plan(root,undefined,places);
   const directory = path.join(root, 'data/corpus/summaries');
   const actual = (await fs.readdir(directory)).filter(name => name.endsWith('.json'));
   const names = new Set([...expected.keys()].map(name => path.basename(name)));
@@ -442,6 +471,8 @@ export async function check(root) {
   }
   if (await fs.readFile(path.join(root, SEARCH_PATH), 'utf8') !== await personSearchIndex(root, expected))
     throw Error('stale person search index: ' + SEARCH_PATH);
+  if (await fs.readFile(path.join(root, PLACES_PATH),'utf8') !== JSON.stringify(places)+'\n')
+    throw Error('stale person place index: ' + PLACES_PATH);
   return {summaries: expected.size};
 }
 

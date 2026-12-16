@@ -8,7 +8,7 @@ import {timelineProfile} from './cbr-timeline-events.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
 import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
-import {displayPerson, editorValues, eventColor, eventEditor, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
+import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
 import {discardLocal, saveLocal} from './jiapu-local-profile.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
@@ -320,6 +320,7 @@ function updateDetails(state, node) {
   if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
     '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
   details.scrollTop = 0;
+  void hydratePlaces(detailHeader.querySelector('.jp-place'),profile);
   void hydrateRelatives(byId('jp-relatives'), profile, profiles, load);
 }
 
