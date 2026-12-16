@@ -240,7 +240,7 @@ span.jiapu-icon { pointer-events: none; }
 .jp-name h2 { flex: 0 1 auto; }
 .jp-name small, .jp-name em { font-size: 15px; }
 #timeline-detail-header em { font: 15px "Kaiti SC", "STKaiti", KaiTi, serif; margin-left: 4px; color: #465059; }
-.jp-gender, .kin-card { background: #dcedc8; --border: #a7c77e; }
+.jp-gender, .kin-row { background: #dcedc8; --border: #a7c77e; }
 #timeline-detail-header .male { background: #bbdefb; color: #0d47a1; --border: #91c5ed; }
 #timeline-detail-header .female { background: #fce4ec; color: #880e4f; --border: #edbfd0; }
 .jp-gender { border-radius: 99px; padding: 1px 8px; font-size: 13px; }
@@ -261,16 +261,47 @@ span.jiapu-icon { pointer-events: none; }
 .timeline-details dl { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 5px 10px; font-size: 13px; }
 .timeline-details dd { margin: 0; overflow-wrap: anywhere; }
 .timeline-parent-links { margin: 0 0 14px; color: var(--muted); }
-.kin-group { display: grid; grid-template-columns: 4.3em minmax(0,1fr); align-items: center; margin-top: 4px; }
-.kin-list { display: block; margin-top: 14px; }
-.kin-list h3 { margin-bottom: 5px; }
-.kin-card { display: flex; gap: 6px; justify-content: space-between; align-items: center; border: 1px solid var(--border);
-  line-height: 1.32; font-size: 18px; min-height: 31px; padding: 3px 9px; border-radius: 5px; }
-.kin-card > span { color: #000; }
-.kin-card + .kin-card { margin-top: 4px; }
-.kin-card:hover { border-color: var(--blue); }
-.kin-card time { font: 11px Consolas,monospace; color: #495665; white-space: nowrap; }
-.kin-title, .kin-card small, #timeline-detail-header .kin-card em { font-size: 14px; }
+.kin-lineage { display: grid; gap: 5px; }
+.kin-level { width: 76%; margin-inline-start: var(--indent); }
+.kin-level .kin-group { display: grid; grid-template-columns: 24% minmax(0,1fr); gap: 7px; align-items: center; }
+.kin-level h3 { text-align: end; }
+#timeline-detail-header .kin-level h3 { font-size: 13px; line-height: 1.2; }
+.kin-level .kin-card { justify-content: space-between; }
+.kin-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 12px; margin-top: 9px; }
+.kin-columns .kin-group + .kin-group { margin-top: 12px; }
+.kin-columns .kin-heading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; margin-bottom: 4px; }
+#timeline-detail-header .kin-columns h3 { color: #394652; font-size: 16px; }
+#timeline-detail-header p.kin-hint { margin-top: 12px; color: var(--muted); font: 12px/1.4 system-ui,sans-serif; }
+.kin-list { display: grid; gap: 5px; }
+.kin-row { display: grid; grid-template-columns: minmax(0,1fr) auto; position: relative; border: 1px solid var(--border); border-radius: 5px; }
+.kin-card { display: flex; flex-wrap: wrap; gap: 1px 6px; align-items: baseline; align-content: center;
+  line-height: 1.36; font-size: 16px; min-height: 34px; padding: 5px 6px; min-width: 0; }
+.kin-card, .kin-card > span { color: #05070a; }
+.kin-empty { border: 1px dashed #ccd5dd; border-radius: 5px; padding: 6px 8px; color: var(--muted); }
+.kin-row:hover, .kin-row:focus-within { border-color: var(--blue); }
+.kin-card time { font: 11px/1.25 Consolas,monospace; color: #495665; white-space: nowrap; }
+.kin-title, .kin-card small, #timeline-detail-header .kin-card em { font-size: 13px; }
+.kin-name { display: inline-block; max-width: 100%; }
+.kin-name small { white-space: nowrap; }
+.kin-columns .kin-card { font-size: 15px; padding-inline: 5px 2px; }
+.kin-columns .kin-title, .kin-columns .kin-name small { font-size: 12px; }
+.kin-columns .kin-name small { margin-inline: -.2em; }
+.kin-title:empty { display: none; }
+.kin-parent { color: #374555; }
+.timeline-shell .kin-reset, .timeline-shell .kin-steps button { font: 12px/1.5 system-ui,sans-serif; }
+.timeline-shell button.kin-grip { min-width: 26px; cursor: grab; touch-action: none; user-select: none; color: #435a6c; font: 13px system-ui,sans-serif; }
+.kin-grip span { pointer-events: none; }
+#timeline-detail-header button.kin-grip:hover, .kin-grip[aria-expanded="true"] { background: #ffffff50; text-decoration: none; }
+.kin-steps { display: none; grid-column: 1 / -1; background: #ffffffa6; }
+.kin-grip[aria-expanded="true"] + .kin-steps { display: flex; }
+.kin-steps button { flex: 1; min-height: 32px; }
+.kin-row:first-child [data-step="-1"], .kin-row:last-child [data-step="1"] { display: none; }
+.kin-grabbed { z-index: 1; pointer-events: none; box-shadow: 0 4px 12px #14212d36; opacity: .9; }
+.kin-grabbed .kin-grip { cursor: grabbing; }
+.kin-before { box-shadow: 0 -3px var(--blue); }
+.kin-after { box-shadow: 0 3px var(--blue); }
+.kin-status:not(.kin-error) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.kin-error { font: 13px/1.4 system-ui,sans-serif; color: #9b2831; }
 #timeline-evidence { margin-top: 20px; border-top: 1px solid var(--rule); font-size: 13px; }
 #timeline-evidence summary { cursor: pointer; padding: 13px 0; color: var(--blue); }
 #jp-editor p { font-size: 13px; margin: 8px 0; color: var(--muted); }

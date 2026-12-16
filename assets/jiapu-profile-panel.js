@@ -7,6 +7,7 @@ import {timelineURL} from './cbr-family-timeline.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
+import {enableKinOrder, orderedKin, readKinOrder} from './jiapu-kin-order.js';
 import {readLocal} from './jiapu-local-profile.js';
 
 const genders = {male:'Male', female:'Female', unknown:'Gender unknown'};
@@ -24,49 +25,73 @@ export function displayPerson(person, local = readLocal(person.cbrPersonId)) {
 const localPerson = profile => displayPerson(toTreePerson(profile));
 const link = (id, label) => '<a href="' + h(timelineURL(id)) + '">' + label + '</a>';
 
-function relatives(family, lookup) {
-  const list = [];
-  function group(label, rows, section = false) {
-    const entries = (rows || []).filter(row => row.id && !row.cycle && !row.unavailable);
-    if (!entries.length) return;
+export function relativesHTML(profile, lookup, ready = true) {
+  const family = profile.family || {};
+  const entries = rows => (rows || []).filter(row => row.id && !row.cycle && !row.unavailable);
+  function group(label, rows, key = '') {
+    if (!rows.length && !['Birth mother','Spouses','Children'].includes(label)) return '';
     const people = Object.create(null);
-    for (const row of entries) {
-      const profile = lookup(row.id);
-      if (profile) people[row.id] = localPerson(profile);
+    for (const row of rows) {
+      const summary = lookup(row.id);
+      if (summary) people[row.id] = localPerson(summary);
     }
-    const sorted = label === 'Children' && entries.every(row => people[row.id])
-      ? sortSiblingEntries(entries, people) : entries;
-    const cards = sorted.map(row => {
+    const sorted = key === 'children' && rows.every(row => people[row.id])
+      ? sortSiblingEntries(rows, people) : rows;
+    const indices = new Map(sorted.map((row, i) => [row.id,i]));
+    const movable = key && sorted.length > 1 && indices.size === sorted.length;
+    const order = movable ? readKinOrder(profile.id,key) : [];
+    const cards = orderedKin(sorted, order).map(row => {
       const p = people[row.id];
-      const dates = p && (p.bYear || p.dYear) ? h(year(p.bYear)) + '–' + h(year(p.dYear)) : '';
+      const dates = p && (p.bYear || p.dYear) ? h(year(p.bYear) || '?') + '–' + h(year(p.dYear) || '?') : '';
+      const fallback = titleFirstLabel(row.label) || row.id;
+      const parent = key === 'spouses' && p?.cbrFatherLabel && ['female','male'].includes(p.gender)
+        ? '<small class="kin-parent"><u>' + h(p.cbrFatherLabel) + '</u>' + (p.gender === 'female' ? '之女' : '之子') + '</small>' : '';
       const text = p ? '<span><span class="kin-title">' + h(titleOf(p)) + '</span> ' +
-        h(nameOf(p)) + rank(p) + note(p) + '</span><time>' + dates + '</time>' : h(titleFirstLabel(row.label) || row.id);
-      return '<a class="kin-card ' + (p?.gender || 'unknown') + '" data-kin="' + h(row.id) +
-        '" href="' + h(timelineURL(row.id)) + '">' + text + '</a>';
-    });
-    list.push('<section class="kin-group' + (section ? ' kin-list' : '') + '"><h3>' +
-      ui(label) + '</h3><div>' + cards.join('') + '</div></section>');
+        '<span class="kin-name">' + h(nameOf(p)) + rank(p) + '</span>' + note(p) + '</span>' +
+        parent + (dates ? '<time>' + dates + '</time>' : '') : h(fallback);
+      const link = '<a class="kin-card" data-kin="' + h(row.id) + '" href="' + h(timelineURL(row.id)) + '">' + text + '</a>';
+      const controls = ready && movable ? '<button type="button" class="kin-grip" aria-expanded="false" aria-label="' +
+        h(t('Reorder {name}',{name:p ? personLabel(p) : fallback})) + '" title="' +
+        h(t('Drag to reorder or tap for arrows. Only on this device.')) + '"><span aria-hidden="true">☰</span></button>' +
+        '<div class="kin-steps"><button type="button" data-step="-1">↑ ' + ui('Move up') + '</button>' +
+        '<button type="button" data-step="1">↓ ' + ui('Move down') + '</button></div>' : '';
+      return '<div class="kin-row ' + (p?.gender || 'unknown') + '" data-index="' + indices.get(row.id) + '">' +
+        link + controls + '</div>';
+    }).join('');
+    const reset = ready && movable ? '<button type="button" class="kin-reset"' + (order.length ? '' : ' hidden') +
+      '>' + ui('Reset order') + '</button>' : '';
+    return '<section class="kin-group"' + (ready && movable ? ' data-order="' + key + '"' : '') +
+      '><div class="kin-heading"><h3>' + ui(label) + '</h3>' + reset + '</div>' +
+      (movable ? '<div role="status" class="kin-status"></div>' : '') +
+      '<div class="kin-list">' + (cards || '<div class="kin-empty">' +
+      ui(label === 'Birth mother' ? 'Unknown' : 'Not recorded') + '</div>') + '</div></section>';
   }
   const labels = ['Father','Paternal grandfather','Paternal great-grandfather','Paternal great-great-grandfather'];
-  (family.ancestors || []).forEach((rows,i) => group(labels[i] || 'Earlier ancestor', rows));
-  group('Birth mother',family.mother);
-  group('Adoptive father',family.adoptive_father);
-  group('Spouses',family.spouses,true);
-  group('Children',family.children,true);
-  group('Adopted children',family.adopted_children,true);
-  return list.join('');
+  const lineage = (family.ancestors || []).map((rows,i) => group(labels[i] || 'Earlier ancestor', entries(rows)));
+  const depth = Math.max(0, lineage.filter(Boolean).length - 1);
+  const bar = (html,i) => html ? '<div class="kin-level" style="--indent:' + (i * 24 / Math.max(depth,1)) + '%">' + html + '</div>' : '';
+  const ancestors = lineage.filter(Boolean).reverse().map(bar).join('') + bar(group('Adoptive father',entries(family.adoptive_father)),depth);
+  const spouses = entries(family.spouses), children = entries(family.children), adopted = entries(family.adopted_children);
+  const hint = [spouses,children,adopted].some(rows => rows.length > 1)
+    ? '<p class="kin-hint">' + ui('Drag to reorder or tap for arrows. Only on this device.') + '</p>' : '';
+  return '<div class="kin-lineage">' + ancestors + '</div>' + hint +
+    '<div class="kin-columns"><div>' + group('Birth mother',entries(family.mother)) +
+    group('Spouses',spouses,'spouses') + '</div><div>' + group('Children',children,'children') +
+    group('Adopted children',adopted,'adopted_children') + '</div></div>';
 }
 
 export async function hydrateRelatives(target, profile, profiles, load) {
-  const family = profile.family || {};
-  const render = () => { target.innerHTML = relatives(family, id => profiles.get(id)); };
-  render();
+  const render = ready => { target.innerHTML = relativesHTML(profile, id => profiles.get(id), ready); };
+  render(false);
   const ids = [...new Set([...target.querySelectorAll('[data-kin]')].map(a => a.dataset.kin))].filter(id => !profiles.has(id));
-  // Load small summaries in batches. A missing summary keeps its original link.
+  // Wait for the default sibling sort before enabling changes to the display order.
   while (target.isConnected && ids.length) {
     await Promise.allSettled(ids.splice(0, 4).map(load));
-    if (target.isConnected) render();
+    if (target.isConnected && ids.length) render(false);
   }
+  if (!target.isConnected) return;
+  render(true);
+  for (const section of target.querySelectorAll('[data-order]')) enableKinOrder(section, profile.id);
 }
 
 export function eventColor(event) {
