@@ -20,7 +20,20 @@ class SongWangPhase5(unittest.TestCase):
   pid=self.people['王僧虔']['id'];self.assertEqual(pid,'7r6_k52_qji_ABAAAAEB');a=next(a for a in self.r if a['subject_person_id']==pid and a['predicate']=='father');self.assertEqual(a['object_person_id'],self.people['王曇首']['id']);self.assertEqual(a['qualifiers']['birth_order']['ordinal'],None)
   self.assertFalse(any(p['id']=='n06_l4p_v9e'for p in self.people.values()))
  def test_zhong_is_a_younger_brother_without_an_invented_father(self):
-  pid=self.people['王終']['id'];a=next(a for a in self.r if a['subject_person_id']==pid);self.assertEqual(a['predicate'],'brother');self.assertEqual(a['object_person_id'],self.people['王長']['id']);self.assertFalse(any(a['subject_person_id']==pid and a['predicate']=='father'for a in self.r));self.assertNotIn('family_path',self.people['王終'])
+  pid=self.people['王終']['id']
+  a=next(a for a in self.r if a['subject_person_id']==pid)
+  self.assertEqual(a['predicate'],'brother')
+  self.assertEqual(a['object_person_id'],self.people['王長']['id'])
+  self.assertFalse(any(a['subject_person_id']==pid and a['predicate']=='father'for a in self.r))
+  path=self.people['王終']['family_path']
+  self.assertEqual(path['source_assertion_id'],'a-qi032-tong-si')
+  qi=read('corpus/nanqishu/032-wangtong-assertions.json')['assertions']
+  father=next(a for a in qi if a['id']==path['source_assertion_id'])
+  self.assertEqual(father['qualifiers']['source_term'],'嗣小息佟')
+  self.assertEqual(father['predicate'],'father')
+  self.assertEqual(father['subject_person_id'],pid)
+  self.assertEqual(father['object_person_id'],path['parent_person_id'])
+  self.assertEqual(pid[:-1],path['parent_person_id'])
  def test_source_mothers_do_not_create_spouses_or_shared_birth_mothers(self):
   maternal=[a for a in self.r if a['predicate']=='mother'];self.assertEqual(len(maternal),3);self.assertTrue(all(a['qualifiers']['biological_parentage']=='not_independently_established'for a in maternal));self.assertFalse(any(a['predicate']=='spouse'for a in self.r));self.assertFalse(any(a['subject_person_id']==self.people['王終']['id']and a['predicate']=='mother'for a in self.r))
  def test_hua_family_and_anonymous_daughter_are_not_taiyuan_wang(self):
