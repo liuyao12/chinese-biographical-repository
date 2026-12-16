@@ -11,6 +11,8 @@ import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships
 import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
 import {discardLocal, readLocal, saveLocal} from './jiapu-local-profile.js';
 import {loadPlaces, treeOrigin} from './jiapu-places.js';
+import {panelName} from './jiapu-profile-panel.js';
+import {nextYear, nodeAt, personAt, rulerX, rulerYear, validYear} from './jiapu-as-of.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
@@ -53,6 +55,7 @@ function project(db) {
   for (const person of Object.values(db.people)) {
     const id = person.cbrPersonId;
     const local = readLocal(id);
+    person.localFields = local || {};
     Object.assign(person, displayPerson(person,local));
     person.events = person.events.map(e => hiddenEvents.has(e.name) ? {...e,hidden:true} : e);
     const origin = treeOrigins.get(id);
@@ -76,7 +79,7 @@ function layoutFor(db, state) {
     for (const row of [...layout.nodes, ...layout.lines, ...layout.rulerTicks]) row.x += offset;
     layout.maxR += offset;
   }
-  return {...layout, expansion};
+  return {...layout, expansion, rulerOffset:offset + jiapuNode.leftPad + layout.timelineYearWidth / 2};
 }
 
 // Measure in Jiāpu layout units. The earliest ancestor can be many screens
@@ -209,7 +212,9 @@ function chartHTML(state) {
     h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + (view.showTimeline ? Math.abs(tick.label) : h(tick.label)) + '</span>').join('');
   return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
     ';--jiapu-unit:' + unit + 'px">' + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
-    '<div class="timeline-axis" style="height:' + px(jiapuNode.rulerHeight) + '">' + ticks + '</div></div>';
+    '<div id="asof-line" hidden></div><div class="timeline-axis" title="' +
+    h(t('Select or drag a year on the ruler')) + '" style="height:' + px(jiapuNode.rulerHeight) + '">' +
+    ticks + '<span id="asof-handle" hidden></span></div></div>';
 }
 
 function dateRows(label, entries) {
@@ -278,15 +283,17 @@ function eventsHTML(profile) {
   const items = events.map(event => {
     const {name,title,startYear,endYear,posthumous,passages} = event;
     const color = getEventColors(event,true).edge;
-    const kind = posthumous ? ui('Posthumous grant') :
+    const kind = event.holdingMode === 'posthumous_naming' ? ui('Posthumous name') :
+      event.holdingMode === 'posthumous_enfeoffment' ? ui('Posthumous enfeoffment') :
+      posthumous ? ui('Posthumous grant') :
       name === '皇帝' ? ui('Reign') : h(name);
-    const style = title !== name && title !== '皇帝' ? ' · ' + h(title) : '';
+    const style = title && title !== name && title !== '皇帝' ? ' · ' + h(title) : '';
     const dates = [startYear, ...(endYear === startYear ? [] : [endYear])].map((year,i) => {
       const date = h(yearLabel(year));
       return passages ? '<a href="shiji.html#chapter=6&passage=' + encodeURIComponent(passages[i]) + '">' + date + '</a>' : date;
     });
     return '<li><span><i style="--event-color:' + h(color) + '"></i>' + kind + style + '</span>' +
-      '<small>' + dates.join('–') + (event.cbrHoldingId ? ' · CBR' : '') + '</small></li>';
+      '<small>' + dates.join('–') + (event.cbrHoldingId || event.holdingMode || event.nameChange ? ' · CBR' : '') + '</small></li>';
   });
   const note = events.some(e => e.source) ? ui('Jiāpu historical examples · Chinese calendar years') :
     events.some(e => e.passages) ? ui('Shiji 6 · editorial year alignment') : '';
@@ -475,6 +482,7 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   updateDetails(state, selected);
   delete subject.dataset.i18n;
   subject.textContent = personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
+  paintYear(state);
   details.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
   if (state.opening && !state.interacted) {
@@ -558,6 +566,7 @@ workspace.addEventListener('click', async event => {
       control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
     }
     updateDetails(state, node);
+    paintYear(state);
     if (window.matchMedia('(max-width: 780px)').matches) {
       details.classList.add('shown');
       details.focus({preventScroll:true});
@@ -613,6 +622,7 @@ document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
   const menu = menus.find(el => el.open);
   if (menu) menu.open = false;
+  else if (session?.asOf && !editing()) setYear(null);
   else if (editing() && canLeave()) finishEditing();
   else if (details.classList.contains('shown') && !editing()) closePanel();
 });
@@ -640,15 +650,111 @@ for (const button of workspace.querySelectorAll('[data-zoom]')) {
   });
 }
 
-// Let touch and trackpad scrolling stay native. Capture only intentional mouse drags.
+const yearInput = byId('asof-year');
+const yearOpen = byId('asof-open');
+yearOpen.title = t('Select or drag a year on the ruler');
+
+function paintYear(state, restore = false) {
+  const year = view.showTimeline ? state.asOf : null;
+  const active = validYear(year);
+  yearOpen.hidden = active || !view.showTimeline;
+  byId('asof-controls').hidden = !active;
+  const line = byId('asof-line'), handle = byId('asof-handle');
+  line.hidden = handle.hidden = !active;
+  if (active) {
+    yearInput.value = year;
+    line.style.left = handle.style.left = px(rulerX(state.layout,year));
+    handle.textContent = year < 0 ? '前' + -year : year;
+  }
+  if (!active && !restore && !state.datedHeading) return;
+  state.datedHeading = active;
+  const cache = new Map();
+  function at(id) {
+    const p = state.db.people[id];
+    if (!cache.has(id)) cache.set(id, personAt(p,profiles.get(p.cbrPersonId),year,p.localFields));
+    return cache.get(id);
+  }
+  // Update both text layers in place. The line must never move the tree.
+  const buttons = viewport.querySelectorAll('.timeline-person');
+  state.layout.nodes.forEach((base,i) => {
+    const p = state.db.people[base.id], current = at(base.id);
+    const button = buttons[i];
+    if (!button || !restore && current.title === p.title && current.firstname === p.firstname &&
+        current.surname === p.surname && current.addendum === p.addendum && !button.dataset.dated) return;
+    const n = nodeAt(base,p,current);
+    const html = labelHTML(n,p.inferredHometown);
+    if (button.dataset.dated === html) return;
+    button.dataset.dated = html;
+    for (const layer of button.querySelectorAll('.jiapu-label')) layer.innerHTML = html;
+    const text = (n.title || '') + (n.hometownPrefix || '') + (n.hideNameText ? '' : n.nameText || n.rawNameText || '');
+    button.setAttribute('aria-label',[text || personLabel(current),n.adoptionSuffix,n.relationshipCaption].filter(Boolean).join(' · '));
+  });
+  subject.textContent = personLabel(at(state.focusId)) || timelineName(profiles.get(state.id));
+  const selected = state.layout.nodes.find(n => n.renderKey === state.selectedKey);
+  const header = detailHeader.querySelector('.jp-name');
+  if (selected && header && !editing()) {
+    const p = at(selected.id);
+    header.innerHTML = panelName(p);
+    detailHeader.querySelector('.jp-addendum').textContent = p.addendum || '';
+  }
+}
+
+function setYear(year, reveal = false) {
+  if (!session?.layout || !view.showTimeline) return;
+  const layout = session.layout;
+  if (year !== null && (!validYear(year) || rulerX(layout,year) < 0 ||
+      rulerX(layout,year) > layout.maxR)) {
+    yearInput.value = session.asOf ?? '';
+    return;
+  }
+  session.interacted = true;
+  session.asOf = year;
+  paintYear(session,year === null);
+  if (year && reveal) {
+    const x = rulerX(layout,year) * unit;
+    const left = x - viewport.scrollLeft;
+    if (left < 28 || left > viewport.clientWidth - 28) viewport.scrollLeft = x - viewport.clientWidth / 2;
+  }
+}
+yearOpen.addEventListener('click', () => {
+  if (!session?.layout) return;
+  const node = focusNode(session);
+  const x = node.x + jiapuNode.leftPad + Math.min(node.w / 2,180);
+  setYear(rulerYear(session.layout,x),true);
+  yearInput.focus({preventScroll:true});
+  yearInput.select();
+});
+byId('asof-clear').addEventListener('click', () => setYear(null));
+yearInput.addEventListener('change', () => setYear(yearInput.valueAsNumber,true));
+yearInput.addEventListener('keydown', event => {
+  const step = {ArrowUp:1,ArrowDown:-1,ArrowLeft:-1,ArrowRight:1}[event.key];
+  if (step || event.key === 'Enter') {
+    event.preventDefault();
+    setYear(step ? nextYear(session.asOf,step) : yearInput.valueAsNumber,true);
+  }
+});
+function scrub(event) {
+  const x = event.clientX - viewport.getBoundingClientRect().left + viewport.scrollLeft;
+  setYear(rulerYear(session.layout,x / unit));
+}
+
+// The ruler drags the date. The rest of the canvas pans normally.
 let pan;
 viewport.addEventListener('pointerdown', event => {
+  if (view.showTimeline && session?.layout && event.button === 0 && event.target.closest('.timeline-axis')) {
+    event.preventDefault();
+    pan = {ruler:true,id:event.pointerId};
+    viewport.setPointerCapture(event.pointerId);
+    scrub(event);
+    return;
+  }
   if (event.pointerType !== 'mouse' || event.button !== 0) return;
   pan = {x:event.clientX,y:event.clientY,left:viewport.scrollLeft,top:viewport.scrollTop,id:event.pointerId};
 });
 viewport.addEventListener('dragstart', event => event.preventDefault());
 viewport.addEventListener('pointermove', event => {
   if (!pan || event.pointerId !== pan.id || !(event.buttons & 1)) return;
+  if (pan.ruler) return scrub(event);
   const dx = pan.x - event.clientX, dy = pan.y - event.clientY;
   if (!viewport.hasPointerCapture(pan.id)) {
     if (Math.hypot(dx,dy) < 5) return;

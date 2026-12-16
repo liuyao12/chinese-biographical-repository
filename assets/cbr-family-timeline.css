@@ -41,6 +41,19 @@ main.timeline-shell { margin: 0; padding: 0; max-width: none; }
 .timeline-tools { min-height: 40px; justify-content: center; gap: clamp(12px,3vw,44px); border-bottom: 1px solid var(--rule); }
 .timeline-tools label, .jp-radio label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
 .timeline-tools summary { color: var(--blue); }
+#asof-open { color: var(--blue); padding: 4px; }
+#asof-controls:not([hidden]) { display: inline-flex; align-items: center; border: 1px solid #bd8268; border-radius: 5px; }
+#asof-controls button { font: 18px/1 system-ui; color: #943c1b; padding: 3px 6px; }
+#asof-year { width: 62px; min-width: 0; font: 14px/1.4 Consolas, monospace; border: none; border-radius: 5px; color: #943c1b; padding: 2px 3px; }
+#asof-line { position: absolute; top: 0; bottom: 0; width: 1px; pointer-events: none; background: #ae411fc7; z-index: 1; }
+#asof-handle { position: absolute; bottom: 4px; background: #933716; color: white; font: 600 13px/20px Consolas, monospace; border-radius: 4px; padding: 0 6px; transform: translateX(-50%); }
+#asof-handle::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: solid transparent; border-width: 5px 5px 0; border-top-color: #933716; }
+.timeline-axis { cursor: ew-resize; touch-action: none; }
+.jp-addendum:empty { display: none; }
+.jp-history { padding: 4px 0; margin: 0; font-size: 14px; border: 0; }
+.jp-history summary { color: var(--blue); cursor: pointer; }
+.jp-history ul { margin: 5px 0; padding-left: 18px; }
+.jp-history small { display: block; line-height: 1.6; color: var(--muted); }
 .timeline-tools [role=switch] {
   appearance: none; width: 30px; height: 17px; border-radius: 20px; background: #b7c1ca;
   margin: 0; cursor: pointer; flex: none; padding: 2px; border: none;

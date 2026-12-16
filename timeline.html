@@ -39,6 +39,11 @@
             <summary>☰ <span data-i18n="Events">事件</span></summary>
             <div id="tree-events"></div>
           </details>
+          <button id="asof-open" type="button" data-i18n="As of">時點</button>
+          <div id="asof-controls" hidden>
+            <input id="asof-year" type="number" step="1" min="-9999" max="9999" aria-label="時點" data-i18n-aria-label="As of">
+            <button id="asof-clear" type="button" aria-label="取消時點" data-i18n-aria-label="Clear selected year">×</button>
+          </div>
         </div>
         <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region"
              aria-label="可捲動的世系圖" data-i18n-aria-label="Scrollable family timeline"></div>

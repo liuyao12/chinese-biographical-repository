@@ -21,6 +21,16 @@ const undatedHonours = {
 
 export function timelineProfile(profile) {
   const timelineEvents = cbrTitleEvents(profile);
+  for (const row of profile.posthumous_events || []) {
+    if (!Number.isInteger(row.year) || !row.year) continue;
+    timelineEvents.push({id:row.id, holdingMode:row.mode, name:'追', title:row.title,
+      posthumous:true, startYear:row.year, endYear:row.year, year:String(row.year)});
+  }
+  for (const row of profile.name_changes || []) {
+    if (timelineEvents.some(e => e.nameChange && e.startYear === row.year)) continue;
+    timelineEvents.push({id:row.id, nameChange:true, name:'改名', title:'',
+      startYear:row.year, endYear:row.year, year:String(row.year)});
+  }
   const sample = Object.hasOwn(jiapuEventIndex, profile.id) && jiapuEventIndex[profile.id];
   const reign = Object.hasOwn(qin, profile.id) && qin[profile.id];
   const timelineTitle = profile.name?.title ? '' : sample?.[1] || (reign && !profile.name ? reign[0] : '');

@@ -1,0 +1,92 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {indexPassageDocument} from '../assets/passage-refs.js';
+
+const year = y => Number.isInteger(y) && y !== 0 && Math.abs(y) <= 9999;
+const modes = new Set(['posthumous_grant','posthumous_naming','posthumous_enfeoffment']);
+
+export function honours(profile, own) {
+  const rows = [];
+  for (const h of profile.titles || []) {
+    if (!own.has(h.person_id) || !modes.has(h.mode) || h.status !== 'source_attested') continue;
+    const start = h.effective_period?.start;
+    const d = start?.normalized_date;
+    const dated = start?.status === 'source_event' && !start.normalized_date_range &&
+      start.evidence?.length && year(d?.era_year) && d.era_year > 0 && ['BCE','CE'].includes(d.era);
+    if (!h.id || !h.title || !h.evidence?.length) continue;
+    rows.push({id:h.id, mode:h.mode, title:h.title,
+      year:dated ? (d.era === 'BCE' ? -d.era_year : d.era_year) : null,
+      source_term:start?.date_expression || '', ...anchor(h.evidence[0])});
+  }
+  return rows;
+}
+
+function anchor(row) {
+  const {work_id,book_id,chapter_id,paragraph_id,table_id,table_cell_id} = row;
+  return {work_id,book_id,chapter_id,paragraph_id,table_id,table_cell_id};
+}
+
+export async function nameTransitions(root) {
+  let registry;
+  try {
+    registry = JSON.parse(await fs.readFile(path.join(root,'registry/name-transitions.json'),'utf8'));
+  } catch (err) { if (err.code !== 'ENOENT') throw err; }
+  const groups = new Map(), seen = new Set(), ids = new Set();
+  if (registry && (registry.schema_version !== 1 || registry.record_type !== 'dated_name_transitions'
+      || registry.status !== 'editorial_provisional' || registry.human_reviewed !== false
+      || !Array.isArray(registry.changes))) throw Error('invalid name transition register');
+  for (const r of registry?.changes || []) {
+    if (!r.id || ids.has(r.id) || !year(r.year) || !Number.isInteger(r.order) || r.order < 1 ||
+        !r.basis || !r.source_term || !r.person_id || !r.records?.length ||
+        (r.reference && !r.reference.startsWith('https://'))) throw Error('invalid name transition ' + r.id);
+    ids.add(r.id);
+    if (!groups.has(r.person_id)) groups.set(r.person_id,[]);
+    groups.get(r.person_id).push(r);
+  }
+
+  async function project(p, own, out) {
+    const records = (p.name_components || []).filter(r => own.has(r.person_id));
+    const dated = records.flatMap(r => (r.value_periods || []).map(period => ({
+      ...period, record_id:r.id, ...anchor(r)
+    })));
+    if (dated.length) out.name_periods = dated;
+    const changes = groups.get(p.id);
+    if (!changes) return;
+    seen.add(p.id);
+    const previous = new Map();
+    out.name_changes = [];
+    for (const row of [...changes].sort((a,b) => a.year-b.year || a.order-b.order)) {
+      const title = row.display_title;
+      if (title && (!row.reference || !title.id || !title.value || !title.basis ||
+          !title.source_term?.includes(title.value))) throw Error('unanchored display title ' + row.id);
+      const evidence = [];
+      const texts = [];
+      for (const id of row.records) {
+        const r = records.find(n => n.id === id && n.person_id === row.person_id);
+        if (!r || !/^data\/corpus\/[\w-]+\/[\w-]+\.json$/.test(r.quote_passage_ref))
+          throw Error('missing name witness ' + id);
+        const doc = indexPassageDocument(JSON.parse(await fs.readFile(path.join(root,r.quote_passage_ref),'utf8')));
+        const text = doc.texts.get(r.paragraph_id);
+        if (!text || doc.doc.id !== r.chapter_id) throw Error('invalid name passage ' + id);
+        texts.push(text);
+        evidence.push({id,...anchor(r)});
+      }
+      const keys = Object.keys(row.after);
+      if (!keys.length || keys.length !== Object.keys(row.before).length ||
+          (!row.reference && !texts.some(t => t.includes(row.source_term)))) throw Error('missing transition evidence ' + row.id);
+      for (const field of keys) {
+        const prev = previous.get(field);
+        if (!['ming','surname','zi','hao'].includes(field) ||
+            [row.before[field],row.after[field]].some(v => !v || !texts.some(t => t.includes(v))) ||
+            (prev && (prev.after[field] !== row.before[field] ||
+              (prev.year === row.year && prev.order === row.order)))) throw Error('inconsistent name change ' + row.id);
+        previous.set(field,row);
+      }
+      const {records:_,person_id,...change} = row;
+      out.name_changes.push({...change, evidence, status:registry.status, human_reviewed:registry.human_reviewed});
+    }
+  }
+  return {project, check() {
+    for (const id of groups.keys()) if (!seen.has(id)) throw Error('unresolved name transition ' + id);
+  }};
+}

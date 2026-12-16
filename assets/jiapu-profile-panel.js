@@ -105,11 +105,38 @@ export function eventColor(event) {
 }
 
 function eventChip(event) {
-  const label = event.posthumous
+  const label = event.holdingMode ? honourLabel(event.holdingMode,event.title) : event.posthumous
     ? (/帝$/.test(event.title) ? event.title : '追 ' + event.title)
     : event.name;
   return '<span class="jp-chip" style="--event:' + eventColor(event) + '" title="' + h(event.title) +
     '"><b>' + h(label) + '</b><time>' + h(event.year.replace('~','–')) + '</time></span>';
+}
+
+const honourLabel = (mode,title) => ({posthumous_naming:'諡',posthumous_enfeoffment:'追封',
+  posthumous_grant:'贈'}[mode] || '') + title;
+
+function historyNotes(profile) {
+  const source = (e,label) => {
+    if (!e?.paragraph_id) return h(label);
+    const query = new URLSearchParams({work:e.work_id,book:e.book_id,chapter:e.chapter_id,passage:e.paragraph_id});
+    return '<a href="reader.html#' + h(query.toString()) + '">' + h(label) + '</a>';
+  };
+  const changes = (profile.name_changes || []).map(row => {
+    const label = fields => Object.entries(fields).map(([k,v]) => ({zi:'字',hao:'號'}[k] || '') + v).join(' ');
+    return '<li>' + source(row.evidence[0],String(row.year)) + ' ' + h(label(row.before)) + ' → ' +
+      h(label(row.after)) + ' ' + (row.reference ? '<a href="' + h(row.reference) + '">' + h(row.source_term) + '</a>' : h(row.source_term)) +
+      '<small>' + h(row.basis + (row.display_title?.basis || '')) + '</small></li>';
+  });
+  const undated = (profile.posthumous_events || []).filter(r => r.year == null).map(row =>
+    '<li>' + source(row,honourLabel(row.mode,row.title)) + (row.source_term ? ' · ' + h(row.source_term) : '') + '</li>');
+  const group = (label,rows) => rows.length ? '<details class="jp-history"><summary>' + ui(label) +
+    ' (' + rows.length + ')</summary><ul>' + rows.join('') + '</ul></details>' : '';
+  return group('Name changes',changes) + group('Undated honours',undated);
+}
+
+export function panelName(p) {
+  return '<h2>' + (p.title ? '<span>' + h(titleOf(p)) + '</span> ' : '') +
+    '<b>' + h(nameOf(p)) + rank(p) + '</b></h2>';
 }
 
 function personDates(p, profile) {
@@ -142,9 +169,8 @@ export function profilePanel(profile, stateId, orderRows) {
   const events = p.events.map(eventChip).join('');
   return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
     '<div><div class="jp-place">' + placeHTML(profile,p,local,null) + '</div>' +
-    '<div class="jp-name"><h2>' + (p.title ? '<span>' + h(titleOf(p)) + '</span> ' : '') +
-    '<b>' + h(nameOf(p)) + rank(p) + '</b></h2></div>' +
-    (p.addendum ? '<div class="jp-addendum">' + h(p.addendum) + '</div>' : '') +
+    '<div class="jp-name">' + panelName(p) + '</div>' +
+    '<div class="jp-addendum">' + h(p.addendum || '') + '</div>' +
     '<div class="jp-actions"><span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
     '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div></div></div>' +
@@ -153,6 +179,7 @@ export function profilePanel(profile, stateId, orderRows) {
       ui('Restore CBR version') + '</button></div>' : '') +
     personDates(p,profile) + '<div class="jp-events">' + events +
     '<button type="button" data-panel="add">＋' + ui('Event') + '</button></div>' +
+    historyNotes(profile) +
     (orderRows ? '<dl class="timeline-parent-links">' + orderRows + '</dl>' : '') +
     '<div id="jp-relatives"></div>';
 }

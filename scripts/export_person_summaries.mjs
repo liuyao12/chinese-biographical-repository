@@ -1,4 +1,5 @@
 import {compactYears} from '../assets/year-display.js';
+import {honours, nameTransitions} from './timeline_history.mjs';
 import fs from 'node:fs/promises';
 import {chronology} from '../assets/sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
@@ -74,7 +75,7 @@ function boundedTitleHoldings(profile, own, titleDynasties) {
   for (const holding of profile.titles || []) {
     if (!own.has(holding.person_id) || holding.status !== 'source_attested'
         || !['imperial_rank','royal_rank','noble_rank'].includes(holding.kind)
-        || ['attestation','posthumous_grant'].includes(holding.mode)
+        || holding.mode === 'attestation' || holding.mode?.startsWith('posthumous_')
         || !holding.id || !holding.title || !holding.evidence?.length) continue;
     const start = titleYear(holding.effective_period?.start);
     const end = titleYear(holding.effective_period?.end);
@@ -91,6 +92,7 @@ function boundedTitleHoldings(profile, own, titleDynasties) {
 
 export async function generator(root) {
  const active = new Set(await activeIds(root));
+ const transitions = await nameTransitions(root);
  const titleDynasties = await loadTitleDynasties(root);
  const seenTitleClaims = new Set();
  const seenChronology = new Set();
@@ -244,6 +246,9 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if (Object.keys(nameFields).length) out.name = nameFields;
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
+  const posthumous = honours(p,own);
+  if (posthumous.length) out.posthumous_events = posthumous;
+  await transitions.project(p,own,out);
   const parents = [...(traced.ancestors[0] || []), ...traced.mother].map(row => row.person);
   Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings, parents));
   out.aliases=nameAliases(name.names);
@@ -353,6 +358,7 @@ delete out.identity_distinctions_present;
   return out;
  }
  return {load,project,assertSourceReadings() {
+   transitions.check();
    for (const id of Object.keys(chronology)) {
      if (active.has(id) && !seenChronology.has(id)) throw Error('unresolved chronology citation: ' + id);
    }
