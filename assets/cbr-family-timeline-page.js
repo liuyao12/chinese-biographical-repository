@@ -652,8 +652,11 @@ function paintYear(state, restore = false) {
   byId('asof-controls').hidden = !active;
   const line = byId('asof-line'), handle = byId('asof-handle');
   line.hidden = handle.hidden = !active;
-  for (const item of detailHeader.querySelectorAll('.jp-events li[data-from]')) {
-    const selected = active && Number(item.dataset.from) <= year && year <= Number(item.dataset.to);
+  const entries = [...detailHeader.querySelectorAll('.jp-events li[data-from]')];
+  const exact = entries.some(item => Number(item.dataset.from) === year);
+  for (const item of entries) {
+    const selected = active && (Number(item.dataset.from) === year ||
+      !exact && Number(item.dataset.from) < year && year <= Number(item.dataset.to));
     if (selected) item.setAttribute('aria-current','date');
     else item.removeAttribute('aria-current');
   }

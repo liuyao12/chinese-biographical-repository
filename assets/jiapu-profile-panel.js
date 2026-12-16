@@ -5,6 +5,7 @@ import {t, ui, getLocale} from './i18n.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {eventTimeline} from './jiapu-profile-events.js';
+import {collectionKeys,jiapuEventIndex} from './jiapu-event-index.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 import {enableKinOrder, orderedKin, readKinOrder} from './jiapu-kin-order.js';
@@ -115,9 +116,10 @@ function personDates(p, profile) {
     && p.bYear && String(p.bYear) === publishedYear(profile.life.birth);
   const birth = [(inferred ? '約' : '') + yearWithCycle(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
   const death = [yearWithCycle(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
-  const age = p.age || calculatedAge(p.bYear,p.dYear);
+  const layoutBirth = !profile.life?.birth?.length && Number(p.bYear) === profile.sampleBirth?.[0];
+  const age = p.age || (!layoutBirth && calculatedAge(p.bYear,p.dYear));
   const item = (label,value) => value ? '<span>' + ui(label) + ' <b>' + h(value) + '</b></span>' : '';
-  return '<div class="jp-dates">' + (item('Birth',birth) + item('Death',death) +
+  return '<div class="jp-dates">' + (item('Birth',birth + (layoutBirth ? '〔待考〕' : '')) + item('Death',death) +
     (age ? '<span class="jp-age"><b>' + h(getLocale() === 'en' ? 'Age ' + age : agePhrase(age)) + '</b></span>' : '') || ui('Dates unrecorded')) + '</div>';
 }
 
@@ -130,6 +132,10 @@ export function profilePanel(profile, stateId, orderRows) {
   const p = localPerson(profile);
   const local = readLocal(profile.id);
   const edit = local ? 'Edit local copy' : 'Save on this device and edit';
+  const sample = jiapuEventIndex[profile.id]?.[0] || profile.sampleBirth?.[1];
+  const collection = collectionKeys[profile.id];
+  const edition = sample && collection ? '<a href="collections.html#' + collection + '/' +
+    encodeURIComponent(sample.split('/')[1]) + '">史例</a>' : '';
   const tree = profile.id === stateId ? '' : link(profile.id, ui('Center tree on this person'));
   const source = '<a href="person.html#' + encodeURIComponent(profile.id) + '" title="' +
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
@@ -140,7 +146,7 @@ export function profilePanel(profile, stateId, orderRows) {
     '<div class="jp-actions"><span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +
     '<img src="assets/jiapu/icon-seal-yu.svg" alt="">' + ui(local ? 'Edit' : 'Save locally') + '</button></div></div></div>' +
-    '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div>' +
+    '<div class="jp-links">' + source + edition + galleryLink(profile.id) + tree + '</div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
     personDates(p,profile) + eventTimeline(p,profile) +

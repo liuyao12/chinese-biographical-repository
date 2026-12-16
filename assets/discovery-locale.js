@@ -178,6 +178,7 @@ export default {
   'Clear selected year':'取消時點',
   'Select or drag a year on the ruler':'點選或拖動時間軸以查看當時稱謂',
   'Date unknown':'未繫時',
+  'Chronology':'年譜',
   'Scrollable family timeline':'可捲動的世系圖',
   'Person details':'人物資料',
   'Open full profile page →':'開啟完整人物頁 →',

@@ -87,12 +87,35 @@ export async function nameTransitions(root) {
         evidence.push({id,...anchor(r)});
       }
       const keys = Object.keys(row.after);
+      const occasion = row.occasion;
+      // A native roster can identify a person while a separate fixed
+      // biography records the intermediate name. Require the initial name
+      // in that roster and a continuous, explicitly cited succession.
+      const witness = row.fixed_witness;
+      if (witness) {
+        if (keys.length!==1 || keys[0]!=='ming' || !witness.page ||
+            !Number.isSafeInteger(witness.revision) || witness.revision <= 0 ||
+            !Number.isSafeInteger(witness.line) || witness.line <= 0 ||
+            row.reference!=='https://zh.wikisource.org/w/index.php?oldid='+witness.revision ||
+            !row.source_term.includes('名'+row.after.ming) ||
+            (!previous.has('ming') && !texts.some(t=>t.includes(row.before.ming)))) {
+          throw Error('invalid fixed name witness ' + row.id);
+        }
+        evidence.push(witness);
+      }
+      if (occasion && ((!occasion.description && !occasion.time && !occasion.restoration) ||
+          (!!occasion.event_kind !== !!occasion.event_title) ||
+          (occasion.event_title && !occasion.description?.includes(occasion.event_title.replace(/^\[[^\]]+\]/,''))) ||
+          (occasion.time && !row.reference && !row.source_term.includes(occasion.time)) ||
+          (occasion.restoration && !changes.some(c => c.year < row.year && c.before.ming === row.after.ming)))) {
+        throw Error('inconsistent name occasion ' + row.id);
+      }
       if (!keys.length || keys.length !== Object.keys(row.before).length ||
           (!row.reference && !texts.some(t => t.includes(row.source_term)))) throw Error('missing transition evidence ' + row.id);
       for (const field of keys) {
         const prev = previous.get(field);
         if (!['ming','surname','zi','hao'].includes(field) ||
-            [row.before[field],row.after[field]].some(v => !v || !texts.some(t => t.includes(v))) ||
+            [row.before[field],row.after[field]].some(v => !v || (!witness && !texts.some(t => t.includes(v)))) ||
             (prev && (prev.after[field] !== row.before[field] ||
               (prev.year === row.year && prev.order === row.order)))) throw Error('inconsistent name change ' + row.id);
         previous.set(field,row);

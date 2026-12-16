@@ -1,8 +1,13 @@
 import {escapeHTML as h} from './core.js';
+import {sourcePassageURL} from './corpus-reader.js';
+import {nativeTableURL} from './native-table-links.js';
+import {collectionKeys} from './jiapu-event-index.js';
+import {compactYears} from './year-display.js';
 import {t,ui} from './i18n.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {nextYear,validYear} from './jiapu-as-of.js';
 import {publishedYear} from './jiapu/layout/cbr-tree.js';
+import {ageNumeral,calculatedAge,yearCycle} from './year-display.js';
 
 const honour = {posthumous_naming:'諡',posthumous_enfeoffment:'追封',posthumous_grant:'贈'};
 const other = {burial:'葬',noble_title_restoration:'復爵',noble_title_succession:'嗣爵',
@@ -18,8 +23,30 @@ export function eventColor(event) {
 }
 
 function changeLabel(before,after) {
-  const kind = Object.hasOwn(after,'ming') ? '改名' : {zi:'改字',hao:'改號',surname:'改姓'}[Object.keys(after)[0]];
-  return (kind || '') + ' ' + nameText(before) + ' → ' + nameText(after);
+  return Object.keys(after).map(k => ({ming:'初名',zi:'本字',hao:'初號',surname:'本姓'}[k] || '') +
+    before[k] + '，後改' + (k === 'surname' ? '姓' : '') + '為' + after[k]).join('，');
+}
+
+function changeNotice(row) {
+  const {time,description,restoration} = row.occasion || {};
+  const parts = [time,description];
+  const f = row.after;
+  if (f.surname) parts.push('改姓' + f.surname);
+  if (f.ming) parts.push((restoration ? '復名' : row.order > 1 ? '又改名' : '改名') + f.ming);
+  if (f.zi) parts.push((f.ming ? '字' : '改字') + f.zi);
+  if (f.hao) parts.push((f.ming ? '號' : '改號') + f.hao);
+  return parts.filter(Boolean).join('，');
+}
+
+function eventNotice(event, label, previousReign) {
+  if (event.posthumous || event.id?.startsWith('local-')) return label;
+  if (event.name === '皇帝') {
+    if (previousReign?.endYear === event.startYear) return '稱' + label;
+    return previousReign ? '復即皇帝位' : '即皇帝位';
+  }
+  if (event.name === '太子') return '立為' + (label === '太子' ? '皇太子' : label);
+  return ['王','親王','郡王','國公','郡公','公','侯','伯','子','男'].includes(event.name)
+    ? '為' + label : label;
 }
 
 export function profileRows(p,profile) {
@@ -31,20 +58,34 @@ export function profileRows(p,profile) {
   }
   for (const [kind,value,place,order] of [['birth',p.bYear,p.bPlace,0],['death',p.dYear,p.dPlace,5]]) {
     const dates = profile.life?.[kind] || [];
-    const ownDate = dates.length === 1 ? dates[0] : null;
+    const published = publishedYear(dates);
+    const same = String(value || '') === published;
+    const index = same ? dates.findIndex(d => d.choice !== 'alternative' &&
+      publishedYear([d]) === published && (published || dates.length === 1)) : -1;
+    const ownDate = dates[index];
+    const sample = kind === 'birth' && !dates.length && profile.sampleBirth &&
+      Number(value) === profile.sampleBirth[0] ? profile.sampleBirth[1] : '';
+    const evidence = profile.timeline_sources?.[kind+index];
     const date = kind === 'birth' ? p.bDate : p.dDate;
     if (!value && !date && !place && !ownDate) continue;
     const derived = kind === 'birth' && dates.some(d => d.status === 'editorial_derivation') &&
       value === publishedYear(dates);
-    add(Number(value),[t(kind === 'birth' ? 'Birth' : 'Death'),place].filter(Boolean).join(' '),
-      {order,derived,note:date || (!value || value === publishedYear(dates) ? ownDate?.source_date : '')});
+    add(Number(value),t(kind === 'birth' ? 'Birth' : 'Death') + (place ? '於' + place : ''),
+      {order,derived,vital:kind,evidence,sample,collection:collectionKeys[profile.id],
+       note:date || compactYears(ownDate?.source_date),local:!!(date || place || (!same && !sample && value))});
   }
 
-  const covered = new Set();
+  const covered = new Set(), linked = new Set();
   for (const row of profile.name_changes || []) {
     for (const [field,value] of Object.entries(row.before)) covered.add(field + ':' + value);
-    add(row.year,changeLabel(row.before,row.after),{order:1,color:eventColor({name:'改名'}),
-      evidence:row.evidence, note:row.source_term, reference:row.reference,
+    // Only combine an explicitly linked occasion with its exact dated title.
+    const reason = row.occasion;
+    const matching = reason?.event_kind && p.events?.find(e => !e.posthumous &&
+      e.startYear === row.year && e.name === reason.event_kind && e.title === reason.event_title);
+    if (matching) linked.add(matching);
+    add(row.year,changeNotice(row),{order:1,color:eventColor(matching || {name:'改名'}),
+      end:matching?.endYear ?? row.year, former:nameText(row.before),
+      evidence:[...(row.evidence || []),...(matching?.evidence || [])], note:row.source_term, reference:row.reference,
       basis:row.basis + (row.display_title?.basis || '')});
   }
   // A period start can be an attestation without a recorded renaming.
@@ -61,7 +102,8 @@ export function profileRows(p,profile) {
       (profile.aliases || []).filter(a => a.type === field).map(a => a.value);
     const current = values.length === 1 && values[0] !== alias.value && values[0];
     add(null,current ? changeLabel({[field]:alias.value},{[field]:current}) :
-      alias.source_form || nameText({[alias.type]:alias.value}),{order:1});
+      alias.source_form || nameText({[alias.type]:alias.value}),{order:1,
+        evidence:profile.timeline_sources?.[alias.type+':'+alias.value]});
   }
   for (const row of profile.person_events || []) {
     add(row.year,[row.kind || other[row.type],row.title].filter(Boolean).join(' '),
@@ -71,8 +113,9 @@ export function profileRows(p,profile) {
     add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],
       color:eventColor({name:'追'}),note:row.source_term});
   }
+  let previousReign;
   for (const event of p.events || []) {
-    if (event.holdingMode || event.nameChange) continue;
+    if (event.holdingMode || event.nameChange || linked.has(event)) continue;
     // Local event forms store only the editable fields. Avoid duplicating
     // the source-linked events when an edited list contains the same row.
     if (event.name === '改名' && profile.name_changes?.some(r => r.year === event.startYear) &&
@@ -82,46 +125,86 @@ export function profileRows(p,profile) {
     const title = (event.title || '').replace(/^\[([^\]]+)\]/,'$1');
     const label = event.posthumous ? (/帝$|^(追|贈|諡)/.test(title) ? title : '追' + title)
       : title && title !== event.name ? title : event.name;
-    const kind = event.name === '皇帝' ? t('Reign') :
-      (!event.posthumous && !label.endsWith(event.name) ? event.name : '');
-    add(event.startYear,label,{order:event.posthumous ? 6 : 2,end:event.endYear,
-      color:eventColor(event),kind,passages:event.passages});
+    add(event.startYear,eventNotice(event,label,previousReign),{order:event.posthumous ? 6 : 2,
+      end:event.endYear,color:eventColor(event),passages:event.passages,
+      sample:event.source,collection:event.collection,local:event.id?.startsWith('local-'),
+      evidence:event.evidence || profile.timeline_sources?.[event.cbrHoldingId]});
+    if (event.name === '皇帝' && !event.posthumous) previousReign = event;
   }
   return rows.sort((a,b) => (a.start ?? Infinity) - (b.start ?? Infinity) || a.order-b.order);
 }
 
 function evidenceLinks(row) {
-  const links = (row.evidence || []).filter(e => e.paragraph_id).map((e,i) => {
-    const query = new URLSearchParams({work:e.work_id,book:e.book_id,chapter:e.chapter_id,passage:e.paragraph_id});
-    return '<a href="reader.html#' + h(query.toString()) + '">' + ui('Sources') +
-      (row.evidence.length > 1 ? ' ' + (i+1) : '') + '</a>';
-  });
+  const links = (row.evidence || []).map((e,i) => {
+    if (e.revision && e.page && e.line) {
+      const title = e.page.replace(' (維基文庫點校本)/',' · ');
+      return '<a href="https://zh.wikisource.org/w/index.php?oldid=' + encodeURIComponent(e.revision) +
+        '">' + h(title) + '</a>（原始碼第' + h(e.line) + '行' +
+        (e.heading ? '，年題第' + h(e.heading) + '行' : '') + '）';
+    }
+    if (e.url?.startsWith('https://')) return '<a href="' + h(e.url) + '">' + h(e.label.replace(/(\d{4})年(\d+)月(\d+)日/g,'$1.$2.$3')) + '</a>';
+    const url = e.table_cell_id ? nativeTableURL(e) : e.paragraph_id && sourcePassageURL(e);
+    return url ? '<a href="' + h(url) + '">' + ui('Sources') +
+      (row.evidence.length > 1 ? ' ' + (i+1) : '') + '</a>' : '';
+  }).filter(Boolean);
+  if (row.sample && !links.length) {
+    const id = row.sample.split('/')[1];
+    links.push(row.collection ? '<a href="collections.html#' + encodeURIComponent(row.collection) +
+      '/' + encodeURIComponent(id) + '">家譜史例</a>' : '家譜史例 ' + h(row.sample));
+  }
+  if (row.local) links.push(ui('Local copy'));
   for (const [i,id] of (row.passages || []).entries()) links.push(
     '<a href="shiji.html#chapter=6&passage=' + encodeURIComponent(id) + '">史記 ' + (i+1) + '</a>');
   const date = h(row.note || '');
   const detail = row.reference?.startsWith('https://') ? '<a href="' + h(row.reference) + '">' + date + '</a>' : date;
-  return [detail,...links,row.basis ? '<small>' + h(row.basis) + '</small>' : ''].filter(Boolean).join(' ');
+  const period = row.start && row.end !== row.start ? h(yearText(row.start)) + '–' + dateButton(row.end) : '';
+  return [period,detail,...links,row.former ? '<small>原稱' + h(row.former) + '</small>' : '',
+    ...(row.evidence || []).filter(e=>e.note).map(e=>'<small>'+h(e.note)+'</small>'),
+    row.basis ? '<small>' + h(row.basis) + '</small>' : ''].filter(Boolean).join(' ');
 }
 
+const dateButton = y => '<button type="button" data-at-year="' + y + '">' + h(yearText(y)) + '</button>';
+
 function eventItem(row) {
-  const date = y => '<button type="button" data-at-year="' + y + '">' + h(yearText(y)) + '</button>';
-  const time = row.start ? (row.derived ? '約' : '') + date(row.start) +
-    (row.end && row.end !== row.start ? '–' + date(row.end) : '') : '';
-  const label = h(row.label) + (row.kind ? '<small>' + h(row.kind) + '</small>' : '');
+  const label = h(row.label) + (/[。！？]$/u.test(row.label) ? '' : '。') +
+    (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
+      row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
+      row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' :
+      row.end !== row.start && row.evidence?.some(e=>e.scope==='start') ? '<small class="jp-pending">終期待考</small>' : '');
   const sources = evidenceLinks(row);
-  const body = sources ? '<details><summary>' + label + '</summary><div>' + sources + '</div></details>' :
+  return sources ? '<details><summary>' + label + '</summary><div>' + sources + '</div></details>' :
     '<span>' + label + '</span>';
-  const range = row.start ? ' data-from="' + row.start + '" data-to="' + row.end + '"' : '';
-  return '<li style="--event:' + row.color + '"' + range + '><span class="jp-when">' + time +
-    '</span><i aria-hidden="true"></i>' + body + '</li>';
+}
+
+function annualEntry(p,year,items,derived) {
+  const birth = items.some(r => r.vital === 'birth');
+  const death = items.some(r => r.vital === 'death');
+  const alive = items.some(r => r.order < 6) && (!p.dYear || year <= Number(p.dYear));
+  const age = year && alive && (death && p.age ? p.age : !p.layoutBirth && calculatedAge(p.bYear,year));
+  const aged = age && /^[約约~]?\d+$/.test(String(age)) ?
+    '<span>' + (derived && !birth && !(death && p.age) ? '約' : '') + h(ageNumeral(age)) + '歲</span>' : '';
+  const heading = year ? '<div class="jp-when">' + (derived && birth ? '約' : '') + dateButton(year) +
+    '<span>' + yearCycle(year) + '</span>' + aged + '</div>' : '';
+  const range = year ? ' data-from="' + year + '" data-to="' + Math.max(...items.map(r => r.end)) + '"' : '';
+  const color = items.find(r=>r.color !== '#88969f')?.color || items[0].color;
+  return '<li style="--event:' + color + '"' + range + '><i aria-hidden="true"></i><div>' + heading +
+    '<div class="jp-notices">' + items.map(eventItem).join('') + '</div></div></li>';
 }
 
 export function eventTimeline(p,profile) {
   const rows = profileRows(p,profile);
-  const dated = rows.filter(r => r.start), undated = rows.filter(r => !r.start);
-  const list = items => '<ol>' + items.map(eventItem).join('') + '</ol>';
-  return '<section class="jp-events"><header><h3>' + ui('Personal events') + '</h3>' +
+  const dated = new Map(), undated = [];
+  for (const row of rows) {
+    if (!row.start) { undated.push(row); continue; }
+    if (!dated.has(row.start)) dated.set(row.start,[]);
+    dated.get(row.start).push(row);
+  }
+  const derived = rows.some(r=>r.vital === 'birth' && r.derived);
+  const subject = rows.some(r=>r.vital === 'birth' && r.sample) ? {...p,layoutBirth:true} : p;
+  const years = [...dated].map(([year,items]) => annualEntry(subject,year,items,derived));
+  const otherRows = undated.map(row => annualEntry(p,null,[row],false));
+  return '<section class="jp-events"><header><h3>' + ui('Chronology') + '</h3>' +
     '<button type="button" data-panel="add">＋' + ui('Event') + '</button></header>' +
-    (dated.length ? list(dated) : '') +
-    (undated.length ? '<h4>' + ui('Date unknown') + '</h4>' + list(undated) : '') + '</section>';
+    (years.length ? '<ol>' + years.join('') + '</ol>' : '') +
+    (otherRows.length ? '<h4>' + ui('Date unknown') + '</h4><ol>' + otherRows.join('') + '</ol>' : '') + '</section>';
 }

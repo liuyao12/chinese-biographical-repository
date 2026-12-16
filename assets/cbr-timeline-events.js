@@ -1,5 +1,5 @@
 import {cbrTitleEvents} from './jiapu/layout/cbr-tree.js';
-import {jiapuEventIndex} from './jiapu-event-index.js';
+import {jiapuEventIndex,periodWitnesses,collectionKeys} from './jiapu-event-index.js';
 import {jiapuSiblingYears, jiapuParentDeathYears} from './jiapu-sibling-years.js';
 
 // The CBR titles in 史記卷六 have relative dates. Keep this year-scale
@@ -52,6 +52,7 @@ export function timelineProfile(profile) {
     events.forEach(([kind,startYear,endYear,title,posthumous], index) => {
       const name = posthumous ? '追' : kind;
       append({id:'jiapu-' + source + '-' + index, source, name, startYear, endYear,
+        evidence:periodWitnesses[profile.id]?.[index],collection:collectionKeys[profile.id],
         title:title || kind, posthumous:!!posthumous});
     });
   }

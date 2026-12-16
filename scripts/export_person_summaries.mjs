@@ -1,4 +1,5 @@
 import {compactYears} from '../assets/year-display.js';
+import {chronologySources} from './chronology_sources.mjs';
 import {honours, nameTransitions, personalEvents} from './timeline_history.mjs';
 import fs from 'node:fs/promises';
 import {chronology} from '../assets/sample-chronology.js';
@@ -333,6 +334,7 @@ delete out.identity_distinctions_present;
   }
   out.life.birth = compactDates(out.life.birth);
   out.life.death = compactDates(out.life.death);
+  const editorial = {};
   const reading = directoryReading(p);
   if (reading) {
     seenDirectoryReadings.add(reading.id);
@@ -346,17 +348,21 @@ delete out.identity_distinctions_present;
     }
     // Preserve conflicting and undated source reports in the full profile.
     const death = directoryDeath(reading, out.life.death);
-    if (death) out.life.death = [death];
+    if (death) { out.life.death = [death]; editorial.death = reading; }
   }
   const dates = chronologyReading(p);
   if (dates) {
     seenChronology.add(dates.id);
     for (const key of ['death', 'birth']) {
       const row = editorialYear(dates[key], out.life[key]);
-      if (row) out.life[key] = [row];
+      if (row) {
+        out.life[key] = [row];
+        editorial[key] = {...dates[key],event:dates.event,source:dates.source};
+      }
     }
   }
   out.life.ages=out.life.ages.filter(e=>e.label);
+  chronologySources(p,own,life,out,editorial);
   return out;
  }
  return {load,project,assertSourceReadings() {

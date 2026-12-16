@@ -353,13 +353,13 @@ span.jiapu-icon { pointer-events: none; }
 .jp-events h4 { margin: 6px 0 3px; color: #68787f; font: 13px/1.5 var(--song); }
 .jp-events ol { list-style: none; margin: 0; padding: 0; }
 .jp-events li {
-  position: relative; display: grid; grid-template-columns: 88px 22px minmax(0,1fr);
-  padding: 0 3px; color: #202a32; font: 15px/26px var(--song); border-radius: 5px;
+  position: relative; display: grid; grid-template-columns: 24px minmax(0,1fr);
+  padding: 0 4px 0 0; color: #202a32; font: 15px/23px var(--song); border-radius: 5px;
 }
 .jp-events li[aria-current] { background: #fff2de; }
 .jp-events li[aria-current] .jp-when button { color: #962e0c; font-weight: bold; }
-.jp-events .jp-when { text-align: right; font: 13px/26px Consolas, monospace; color: var(--muted); }
-#timeline-detail-header .jp-when button { font: inherit; color: #405661; padding: 0 1px; cursor: pointer; }
+.jp-events .jp-when { display: flex; align-items: baseline; gap: 12px; color: #526168; font: 14px/25px var(--song); }
+#timeline-detail-header .jp-when button { font: 600 14px/25px Consolas, monospace; color: #25536c; padding: 0; cursor: pointer; }
 #timeline-detail-header .jp-when button:hover { color: var(--blue); }
 .jp-events li > i { position: relative; display: flex; justify-content: center; }
 .jp-events li > i::before { content: ""; position: absolute; top: 0; bottom: 0; width: 1px; background: #ccd6db; }
@@ -370,7 +370,9 @@ span.jiapu-icon { pointer-events: none; }
   border-radius: 50%; background: var(--event); border: 1px solid #16263433; box-shadow: 0 0 0 2px #fff;
 }
 .jp-events li > :last-child { overflow-wrap: anywhere; }
-.jp-events span small { font: 12px/1.4 system-ui,sans-serif; color: var(--muted); margin-left: 7px; }
+.jp-events .jp-notices { padding-bottom: 6px; }
+.jp-events .jp-pending { display: inline; color: #80552d; font: 12px var(--song); }
+.jp-events .jp-notices > span { display: block; }
 #timeline-detail-header .jp-events details { margin: 0; padding: 0; background: transparent; border: 0; }
 .jp-events summary { display: block; cursor: pointer; font: inherit; color: inherit; }
 .jp-events summary::-webkit-details-marker { display: none; }
