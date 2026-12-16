@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanqishu-040-zizhen-jianan', 'c-nanqishu-040-ziming', 'c-nanqishu-040-zihan', 'c-nanqishu-040-zilun', 'c-nanqishu-040-zizhen-shaoling', 'c-nanqishu-040-wudifive-mothers', 'c-nanqishu-005-wudifive-qi5', 'c-nanqishu-006-wudifive-qi6', 'c-nanqishu-045-wudifive-jun', 'c-nanqishu-035-wudifive-junmother', 'c-nanshi-044-wudifive-nan')
 F='source-evidence/nanqi040-wudifive/frames.json'
-FS='64be3957a9d412bc73018c6e178e6ca5afb13e7a327059fe4bd8bada3e08f10d'
+FS='2de3a43c2fffedad6b7d0e873f52a0160f4404c1b8d8186df722a975ed7265c6'
 R='source-evidence/nanqi040-wudifive/reading.json'
 RS='f260f1cc8625246277c72869e13bffe9cf3f03b15a2e651a91d7a437073090ab'
 PROPOSALS={}

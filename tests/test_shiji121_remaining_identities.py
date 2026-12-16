@@ -17,11 +17,11 @@ class RemainingSourceTests(unittest.TestCase):
         self.assertTrue(any(a['surface']=='太常臧' for a in people['bt2_5iy_rhq']['aliases']))
     def test_homonymous_kings_and_tang_wu_stay_distinct(self):
         people={p['id']:p for p in read('registry/persons.json')['persons']}
-        for pid in ['jps_m3k_hu4','fd5_uxa_0c9','yqp_nlb_p1p_AE','yqp_nlb_p1p_AF','tpz_x3m_e0h','y4i_pjk_4gn_AA','y97_huh_vuz_AAAAAAAAAAAAABAAAAAAA']:self.assertIn(pid,people)
+        for pid in ['nek_dsn_nih_AAAAAA','nek_dsn_nih_AAAAAAAA','yqp_nlb_p1p_AE','yqp_nlb_p1p_AF','ea8_yum_lvj_AAAAAAAAAAAAA','y4i_pjk_4gn_AA','y97_huh_vuz_AAAAAAAAAAAAABAAAAAAA']:self.assertIn(pid,people)
         p=next(p for p in read('corpus/shiji/121.json')['paragraphs'] if p['id'].endswith(':p010'))
         pairs=[m for m in p['mentions'] if m['surface'] in ['湯','武']]
         self.assertTrue(pairs)
-        for m in pairs:self.assertEqual(m['person_id'],'tpz_x3m_e0h' if m['surface']=='湯' else 'y4i_pjk_4gn_AA')
+        for m in pairs:self.assertEqual(m['person_id'],'ea8_yum_lvj_AAAAAAAAAAAAA' if m['surface']=='湯' else 'y4i_pjk_4gn_AA')
     def test_ten_decisions_keep_source_context_and_review_limits(self):
         ds=[d for d in read('corpus/shiji/121-identities.json')['decisions'] if d['id'].startswith('d-shiji121-remaining-')]
         self.assertEqual(len(ds),10)

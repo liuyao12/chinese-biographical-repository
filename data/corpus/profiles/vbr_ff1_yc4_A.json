@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "vbr_ff1_yc4_A",
+  "canonical_person_id": "vbr_ff1_yc4_A",
+  "label": "主父偃女（齊悼惠王世家未名者）",
+  "identity_note": null,
+  "review": "ai_provisional",
+  "names": [
+    "偃女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 52,
+      "category": "shijia",
+      "title": "齊悼惠王世家第二十二",
+      "paragraph_id": "c-shiji-052-qidaohui:p028",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-052-qidaohui:p028"
+      ],
+      "mention_ids": [
+        "c-shiji-052-qidaohui:m028-0109"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-052-qidaohui:m028-0109": "c-shiji-052-qidaohui:p028"
+      },
+      "mention_id": "c-shiji-052-qidaohui:m028-0109",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-052-qidaohui:m028-0109",
+          "mention_ids": [
+            "c-shiji-052-qidaohui:m028-0109"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-052",
+      "chapter_id": "c-shiji-052-qidaohui",
+      "source_id": "s-shiji-052-qidaohui",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/052.json",
+      "quote_span": [
+        74,
+        211
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-052-qidaohui",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-052",
+      "source_id": "s-shiji-052-qidaohui",
+      "chapter_ref": "data/corpus/shiji/052.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji052-039",
+      "subject_person_id": "vbr_ff1_yc4_A",
+      "predicate": "father",
+      "object_person_id": "vbr_ff1_yc4",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-052-qidaohui",
+          "source_id": "s-shiji-052-qidaohui",
+          "paragraph_id": "c-shiji-052-qidaohui:p028",
+          "person_mention_id": "c-shiji-052-qidaohui:m028-0109",
+          "quote_passage_ref": "data/corpus/shiji/052.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "偃女",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "來源明示未名近親；不補姓名，不以此改動已發人物ID或把姻親當血親。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "vbr_ff1_yc4": "主父偃（平津侯主父列傳候選）",
+    "vbr_ff1_yc4_A": "主父偃女（齊悼惠王世家未名者）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "vbr_ff1_yc4_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji052-039",
+      "subject_person_id": "vbr_ff1_yc4_A",
+      "predicate": "father",
+      "object_person_id": "vbr_ff1_yc4",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-052-qidaohui",
+          "source_id": "s-shiji-052-qidaohui",
+          "paragraph_id": "c-shiji-052-qidaohui:p028",
+          "person_mention_id": "c-shiji-052-qidaohui:m028-0109",
+          "quote_passage_ref": "data/corpus/shiji/052.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "偃女",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "來源明示未名近親；不補姓名，不以此改動已發人物ID或把姻親當血親。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-043-wangsiyuan', 'c-nanqishu-043-wangsiwei')
 F='source-evidence/nanqi043-wangsiyuan/frames.json'
-FS='1b684b9f1d5a5e11412637df75b35c66c2da4a6a35079c704961a7dbd6110912'
+FS='dee677cc0467217982a0c79be1ee19910b8342fbcc3598f85b4e35f1230104fa'
 R='source-evidence/nanqi043-wangsiyuan/reading.json'
 RS='06e6a4f8ebad910eee052fe675ea91764b2035889e0585dae26953d2d4124398'
-PROPOSALS={'tp-nanqi043-wangsiyuan-4-84': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', '6351706d3f530cb2b20753291c40fb66027847e88e0d54109a9ba99703b52179'), 'tp-nanqi043-wangsiyuan-4-88': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'f902266ffa530f364e8bd1a1e2fa46e7a6e0907baf3c749d726f42e9d8f734c1'), 'tp-nanqi043-wangsiyuan-4-99': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', '0ed9da68410a75e0c8c0aa0782de2e8c330546880a28488de93ab99527650078'), 'tp-nanqi043-wangsiyuan-4-104': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'c1407667f8d6f460d9d387e4faa1b9b7782789a72599a12f138fd3f2f7ac81ab'), 'tp-nanqi043-wangsiyuan-4-110': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'de546f79e5d6f76a63646226f840cd45f76ec2825533af9a59b77c3841e4f4d1'), 'tp-nanqi043-wangsiyuan-5-5': ('c-nanqishu-043-wangsiyuan:p005', 'b2a0d549a37a69020d6399d2329bab9dcc43117306a68f0d78616e240c623766', '0e51836da176f088ac2d446747d8ccecbd207c060519b99f4c90f578edab50b0'), 'tp-nanqi043-wangsiyuan-8-24': ('c-nanqishu-043-wangsiyuan:p008', 'de578dfb92a5080c8a1e07850dc8dd45dd211c29128559fd8378533429c1bc8c', '675bf5340bd45fcaaf7243caaf7bb292820c8e0335df682ffeb74d367d1bbac4')}
+PROPOSALS={'tp-nanqi043-wangsiyuan-4-84': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', '56cfe029773d31692016017fb085cc1dc9b9702b01038035dfe4d07d138bebbe'), 'tp-nanqi043-wangsiyuan-4-88': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'aa9c6f8695586d94deaa0e1765d2411d02884f6efd0a0a5681ff5d6fe30ed317'), 'tp-nanqi043-wangsiyuan-4-99': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'ae1aca0b6fe562bc3d38fdb8fdae0ff6261b22f299dde94529bf548043a4c1ea'), 'tp-nanqi043-wangsiyuan-4-104': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'd5f1d8feab54893afe0fcdb76caf51fae243eb5bc3757ddd53bea0098e3b5f4b'), 'tp-nanqi043-wangsiyuan-4-110': ('c-nanqishu-043-wangsiyuan:p004', 'ca63de5ff6706e34231ffc3d7c4e79b5ac4b41f600e472fa2ec9602fc11484a9', 'abc584cd98c3acb4ea3ef41a604fd306df4181baea5b8cfb01c044afdfcd89a5'), 'tp-nanqi043-wangsiyuan-5-5': ('c-nanqishu-043-wangsiyuan:p005', 'b2a0d549a37a69020d6399d2329bab9dcc43117306a68f0d78616e240c623766', '522cf015f4ada29cdf6adc0a7616c5481f96c56b612688a73b266dfc5e368593'), 'tp-nanqi043-wangsiyuan-8-24': ('c-nanqishu-043-wangsiyuan:p008', 'de578dfb92a5080c8a1e07850dc8dd45dd211c29128559fd8378533429c1bc8c', '454b2e0f6bc806656734703428d63fc26ab00bf0c83929766fa466340370487d')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -77,7 +77,7 @@ def funeral_award(holding, chapter, events, root):
             return (anchor['paragraph_id']==paragraph['id'] and 0<=anchor['start']<anchor['end']<=len(paragraph['text'])
                     and paragraph['text'][anchor['start']:anchor['end']]==anchor['surface'])
         da, ga = basis['death_anchor'], basis['grant_anchor']
-        return (holding['person_id']==death['person_id']=='0cf_pqs_mnm' and death['event_type']=='death'
+        return (holding['person_id']==death['person_id']=='7r6_k52_qji_ABDACABCC' and death['event_type']=='death'
                 and death['source_anchor']['paragraph_id']==paragraph['id']
                 and exact(da) and exact(ga) and exact(att)
                 and da['start']<=death['source_anchor']['start']<death['source_anchor']['end']<=da['end']<=ga['start']

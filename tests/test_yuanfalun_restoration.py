@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import unittest
+from scripts.passage_refs import PassageCatalog
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -8,7 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class YuanFalunRestorationTests(unittest.TestCase):
     def test_public_bundle_groups_restoration_without_inventing_a_holding(self):
-        bundle = json.loads((ROOT / 'exports/persons/2a3_ci1_y4y_A.json').read_text())
+        stored = json.loads((ROOT / 'exports/persons/2a3_ci1_y4y_A.json').read_text())
+        self.assertNotIn('passages', stored)
+        bundle = PassageCatalog(ROOT).expand(stored)
         events = bundle['person_events']
         passages = {passage['id']: passage['text'] for passage in bundle['passages']}
         self.assertEqual(len(events), 3)

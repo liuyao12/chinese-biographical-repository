@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "id": "taw_n8v_eh1_AA",
+  "canonical_person_id": "taw_n8v_eh1_AA",
+  "label": "少康",
+  "identity_note": "依《夏本紀》敘事建立；不憑同名跨卷合併。",
+  "review": "ai_provisional",
+  "names": [
+    "帝少康",
+    "少康"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji002-008",
+      "person_id": "taw_n8v_eh1_AA",
+      "title": "帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote_passage_ref": "data/corpus/shiji/002.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji002-008:a001",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "start": 14,
+          "end": 15,
+          "surface": "帝",
+          "person_mention_id": "c-shiji-002-xia:m033-0014",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-002-xia",
+              "source_id": "s-shiji-002-xia",
+              "paragraph_id": "c-shiji-002-xia:p033",
+              "quote_passage_ref": "data/corpus/shiji/002.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "依明言立或踐位保存即位事件；原文子或弟另由親屬主張解析，不以即位推出父子。帝為本文用稱，非後世追造頭銜。年月及終點未知，不以段前前任崩推定同年或精確日。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-shiji031-016",
+      "person_id": "taw_n8v_eh1_AA",
+      "title": "牧正",
+      "kind": "office",
+      "mode": "attestation",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-031-wu",
+          "source_id": "s-shiji-031-wu",
+          "paragraph_id": "c-shiji-031-wu:p032",
+          "quote": "少康爲有仍牧正。"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji031-016:a001",
+          "paragraph_id": "c-shiji-031-wu:p032",
+          "start": 138,
+          "end": 140,
+          "surface": "牧正",
+          "person_mention_id": "c-shiji-031-wu:m032-0133",
+          "usage": "narrative"
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "來源授予、自立與用稱分開；日期只錄原表述，不以死亡自動終止官爵。夫槩自立與闔廬爭位分存，不選唯一合法王號。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 2,
+      "category": "benji",
+      "title": "夏本紀第二",
+      "paragraph_id": "c-shiji-002-xia:p033",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-002-xia:p033"
+      ],
+      "mention_ids": [
+        "c-shiji-002-xia:m033-0014",
+        "c-shiji-002-xia:m033-0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-002-xia:m033-0014": "c-shiji-002-xia:p033",
+        "c-shiji-002-xia:m033-0019": "c-shiji-002-xia:p033"
+      },
+      "mention_id": "c-shiji-002-xia:m033-0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-002-xia:m033-0014",
+          "mention_ids": [
+            "c-shiji-002-xia:m033-0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-002-xia:m033-0019",
+          "mention_ids": [
+            "c-shiji-002-xia:m033-0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-002",
+      "chapter_id": "c-shiji-002-xia",
+      "source_id": "s-shiji-002-xia",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/002.json",
+      "quote_span": [
+        0,
+        117
+      ]
+    },
+    {
+      "number": 31,
+      "category": "shijia",
+      "title": "吳太伯世家第一",
+      "paragraph_id": "c-shiji-031-wu:p032",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-031-wu:p032"
+      ],
+      "mention_ids": [
+        "c-shiji-031-wu:m032-0130",
+        "c-shiji-031-wu:m032-0133",
+        "c-shiji-031-wu:m032-0146",
+        "c-shiji-031-wu:m032-0149",
+        "c-shiji-031-wu:m032-0235"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-031-wu:m032-0130": "c-shiji-031-wu:p032",
+        "c-shiji-031-wu:m032-0133": "c-shiji-031-wu:p032",
+        "c-shiji-031-wu:m032-0146": "c-shiji-031-wu:p032",
+        "c-shiji-031-wu:m032-0149": "c-shiji-031-wu:p032",
+        "c-shiji-031-wu:m032-0235": "c-shiji-031-wu:p032"
+      },
+      "mention_id": "c-shiji-031-wu:m032-0130",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-031-wu:m032-0130",
+          "mention_ids": [
+            "c-shiji-031-wu:m032-0130"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-031-wu:m032-0133",
+          "mention_ids": [
+            "c-shiji-031-wu:m032-0133"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-031-wu:m032-0146",
+          "mention_ids": [
+            "c-shiji-031-wu:m032-0146"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-031-wu:m032-0149",
+          "mention_ids": [
+            "c-shiji-031-wu:m032-0149"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-031-wu:m032-0235",
+          "mention_ids": [
+            "c-shiji-031-wu:m032-0235"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-031",
+      "chapter_id": "c-shiji-031-wu",
+      "source_id": "s-shiji-031-wu",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/031.json",
+      "quote_span": [
+        95,
+        232
+      ]
+    },
+    {
+      "number": 65,
+      "category": "",
+      "title": "王導及子孫附傳（卷六十五完整數位正文）",
+      "paragraph_id": "c-jinshu-065-wangdao-family:line120",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-065-wangdao-family:line120"
+      ],
+      "mention_ids": [
+        "c-jinshu-065-wangdao-family:line120:m0122"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-065-wangdao-family:line120:m0122": "c-jinshu-065-wangdao-family:line120"
+      },
+      "mention_id": "c-jinshu-065-wangdao-family:line120:m0122",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-065-wangdao-family:line120:m0122",
+          "mention_ids": [
+            "c-jinshu-065-wangdao-family:line120:m0122"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-065",
+      "chapter_id": "c-jinshu-065-wangdao-family",
+      "source_id": "s-jinshu-065-wangdao-family",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/065.json",
+      "quote_span": [
+        87,
+        224
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r011-c00",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r011-c00-m000",
+        "start": 1,
+        "end": 3,
+        "surface": "少康",
+        "person_id": "taw_n8v_eh1_AA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-065-wangdao-family",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-065",
+      "source_id": "s-jinshu-065-wangdao-family",
+      "chapter_ref": "data/corpus/jinshu/065.json"
+    },
+    {
+      "chapter_id": "c-shiji-002-xia",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-002",
+      "source_id": "s-shiji-002-xia",
+      "chapter_ref": "data/corpus/shiji/002.json"
+    },
+    {
+      "chapter_id": "c-shiji-031-wu",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-031",
+      "source_id": "s-shiji-031-wu",
+      "chapter_ref": "data/corpus/shiji/031.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji002-015",
+      "subject_person_id": "taw_n8v_eh1_AA",
+      "predicate": "father",
+      "object_person_id": "taw_n8v_eh1_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝相崩，子帝少康立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji002-016",
+      "subject_person_id": "taw_n8v_eh1_AAA",
+      "predicate": "father",
+      "object_person_id": "taw_n8v_eh1_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝少康崩，子帝予立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji031-037",
+      "subject_person_id": "taw_n8v_eh1_AA",
+      "predicate": "mother",
+      "object_person_id": "bas_qk7_iyc",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-031-wu",
+          "source_id": "s-shiji-031-wu",
+          "paragraph_id": "c-shiji-031-wu:p032",
+          "quote_passage_ref": "data/corpus/shiji/031.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生少康",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "只保存本篇明示父母、祖父、兄弟或妃關係；夏史引語保留敘事來源，不補未見姓名、闕代或同父同母。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "bas_qk7_iyc": "后緡",
+    "taw_n8v_eh1_A": "相",
+    "taw_n8v_eh1_AA": "少康",
+    "taw_n8v_eh1_AAA": "予（夏王）"
+  },
+  "dates": [],
+  "historicity": "legendary_tradition",
+  "name_components": [],
+  "person_ids": [
+    "taw_n8v_eh1_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji002-015",
+      "subject_person_id": "taw_n8v_eh1_AA",
+      "predicate": "father",
+      "object_person_id": "taw_n8v_eh1_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝相崩，子帝少康立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji002-016",
+      "subject_person_id": "taw_n8v_eh1_AAA",
+      "predicate": "father",
+      "object_person_id": "taw_n8v_eh1_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝少康崩，子帝予立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji031-037",
+      "subject_person_id": "taw_n8v_eh1_AA",
+      "predicate": "mother",
+      "object_person_id": "bas_qk7_iyc",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-031-wu",
+          "source_id": "s-shiji-031-wu",
+          "paragraph_id": "c-shiji-031-wu:p032",
+          "quote_passage_ref": "data/corpus/shiji/031.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生少康",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "只保存本篇明示父母、祖父、兄弟或妃關係；夏史引語保留敘事來源，不補未見姓名、闕代或同父同母。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji002-010",
+      "person_id": "taw_n8v_eh1_AA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "person_mention_id": "c-shiji-002-xia:m033-0014",
+          "quote_passage_ref": "data/corpus/shiji/002.json"
+        }
+      ],
+      "source_term": "帝少康崩",
+      "interpretation_note": "明言崩或死才保存死亡；繼位與父子分開，不以帝系序列反推年。桀走鳴條不等於原文明言卒於鳴條，故不補該卒地。上古傳說。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

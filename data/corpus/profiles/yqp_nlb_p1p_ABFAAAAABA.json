@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "yqp_nlb_p1p_ABFAAAAABA",
-  "canonical_person_id": "4cw_48w_epq",
+  "canonical_person_id": "yqp_nlb_p1p_ABFAAAAABA",
   "label": "劉萌（式侯、劉盆子父）",
   "identity_note": "依兩漢正史所錄稱謂、家系與情節定位；證據見標註段或格。",
   "review": "ai_provisional",
@@ -51,7 +51,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "hanshu-015-shi",
+      "cell_id": "hanshu-015-shi-t3-r012-c03",
+      "title": "《漢書》王子侯表式侯列",
+      "year": null,
+      "mention": {
+        "start": 6,
+        "end": 7,
+        "surface": "萌",
+        "person_id": "yqp_nlb_p1p_ABFAAAAABA",
+        "status": "contextual_provisional",
+        "interpretation_note": "按式侯兩列所屬及承襲次序辨識。",
+        "id": "hanshu-015-shi-t3-r012-c03-m000"
+      },
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-015",
+      "chapter_id": "table-chapter-hanshu-015-shi",
+      "source_id": "table-witness-hanshu-015-shi",
+      "source_revision": "2270658",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-houhanshu-011-han-transition",
@@ -71,7 +93,7 @@
   "relations": [
     {
       "id": "a-hanshu015-shi-meng-younger-brother",
-      "subject_person_id": "4cw_48w_epq",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABA",
       "object_person_id": "wmi_5k6_add",
       "predicate": "brother",
       "status": "source_attested",
@@ -100,8 +122,8 @@
     },
     {
       "id": "a-han-transitions-penzi-mengshi-father-011",
-      "subject_person_id": "sc4_vlb_6tq",
-      "object_person_id": "4cw_48w_epq",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABAA",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAABA",
       "predicate": "father",
       "qualifiers": {
         "source_term": "父萌嗣",
@@ -133,8 +155,8 @@
     },
     {
       "id": "a-han-transitions-mengshi-xian_shi-father-011",
-      "subject_person_id": "4cw_48w_epq",
-      "object_person_id": "4p9_578_tt6",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABA",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAAB",
       "predicate": "father",
       "qualifiers": {
         "source_term": "祖父憲，元帝時封爲式侯，父萌嗣",
@@ -166,16 +188,16 @@
     }
   ],
   "related_people": {
-    "4cw_48w_epq": "劉萌（式侯、劉盆子父）",
-    "4p9_578_tt6": "劉憲（式節侯）",
-    "sc4_vlb_6tq": "劉盆子（建世帝）",
-    "wmi_5k6_add": "劉霸（式哀侯）"
+    "wmi_5k6_add": "劉霸（式哀侯）",
+    "yqp_nlb_p1p_ABFAAAAAB": "劉憲（式節侯）",
+    "yqp_nlb_p1p_ABFAAAAABA": "劉萌（式侯、劉盆子父）",
+    "yqp_nlb_p1p_ABFAAAAABAA": "劉盆子（建世帝）"
   },
   "dates": [],
   "name_components": [
     {
       "id": "nc-han-surname-4cw-48w-epq",
-      "person_id": "4cw_48w_epq",
+      "person_id": "yqp_nlb_p1p_ABFAAAAABA",
       "title": null,
       "surname": "劉",
       "ming": "萌",
@@ -219,12 +241,12 @@
     }
   ],
   "person_ids": [
-    "4cw_48w_epq"
+    "yqp_nlb_p1p_ABFAAAAABA"
   ],
   "preferred_relations": [
     {
       "id": "a-hanshu015-shi-meng-younger-brother",
-      "subject_person_id": "4cw_48w_epq",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABA",
       "object_person_id": "wmi_5k6_add",
       "predicate": "brother",
       "status": "source_attested",
@@ -253,8 +275,8 @@
     },
     {
       "id": "a-han-transitions-penzi-mengshi-father-011",
-      "subject_person_id": "sc4_vlb_6tq",
-      "object_person_id": "4cw_48w_epq",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABAA",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAABA",
       "predicate": "father",
       "qualifiers": {
         "source_term": "父萌嗣",
@@ -286,8 +308,8 @@
     },
     {
       "id": "a-han-transitions-mengshi-xian_shi-father-011",
-      "subject_person_id": "4cw_48w_epq",
-      "object_person_id": "4p9_578_tt6",
+      "subject_person_id": "yqp_nlb_p1p_ABFAAAAABA",
+      "object_person_id": "yqp_nlb_p1p_ABFAAAAAB",
       "predicate": "father",
       "qualifiers": {
         "source_term": "祖父憲，元帝時封爲式侯，父萌嗣",
@@ -320,9 +342,9 @@
   ],
   "assembled_identity": {
     "person_id": "yqp_nlb_p1p_ABFAAAAABA",
-    "representative_source_person_id": "4cw_48w_epq",
+    "representative_source_person_id": "yqp_nlb_p1p_ABFAAAAABA",
     "source_person_ids": [
-      "4cw_48w_epq"
+      "yqp_nlb_p1p_ABFAAAAABA"
     ],
     "identity_equivalence_decision_ids": [],
     "parent_person_id": "yqp_nlb_p1p_ABFAAAAAB",

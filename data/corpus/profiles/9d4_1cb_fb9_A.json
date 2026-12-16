@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "9d4_1cb_fb9_A",
+  "canonical_person_id": "9d4_1cb_fb9_A",
+  "label": "劉景粹（劉誕子）",
+  "identity_note": "劉景粹（劉誕子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "景粹"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 56,
+      "category": "",
+      "title": "南齊書卷五十六·紀僧真、劉係宗等倖臣列傳",
+      "paragraph_id": "c-nanqishu-056-attendants-complete:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-056-attendants-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanqishu-056-attendants-complete:p008:m0023"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-056-attendants-complete:p008:m0023": "c-nanqishu-056-attendants-complete:p008"
+      },
+      "mention_id": "c-nanqishu-056-attendants-complete:p008:m0023",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-056-attendants-complete:p008:m0023",
+          "mention_ids": [
+            "c-nanqishu-056-attendants-complete:p008:m0023"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-056",
+      "chapter_id": "c-nanqishu-056-attendants-complete",
+      "source_id": "s-nanqishu-056-attendants-complete-ws1504717",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/056-attendants-complete.json",
+      "quote_span": [
+        0,
+        112
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-056-attendants-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-056",
+      "source_id": "s-nanqishu-056-attendants-complete-ws1504717",
+      "chapter_ref": "data/corpus/nanqishu/056-attendants-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi056-liujingcui-father",
+      "subject_person_id": "9d4_1cb_fb9_A",
+      "object_person_id": "9d4_1cb_fb9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋竟陵王誕子景粹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-056",
+          "chapter_id": "c-nanqishu-056-attendants-complete",
+          "source_id": "s-nanqishu-056-attendants-complete-ws1504717",
+          "paragraph_id": "c-nanqishu-056-attendants-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-056-attendants-complete:p008:m0023",
+          "object_person_mention_id": "c-nanqishu-056-attendants-complete:p008:m0018",
+          "quote_passage_ref": "data/corpus/nanqishu/056-attendants-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉係宗為景粹侍書。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "9d4_1cb_fb9": "隨王誕",
+    "9d4_1cb_fb9_A": "劉景粹（劉誕子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "9d4_1cb_fb9_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi056-liujingcui-father",
+      "subject_person_id": "9d4_1cb_fb9_A",
+      "object_person_id": "9d4_1cb_fb9",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "宋竟陵王誕子景粹"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-056",
+          "chapter_id": "c-nanqishu-056-attendants-complete",
+          "source_id": "s-nanqishu-056-attendants-complete-ws1504717",
+          "paragraph_id": "c-nanqishu-056-attendants-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-056-attendants-complete:p008:m0023",
+          "object_person_mention_id": "c-nanqishu-056-attendants-complete:p008:m0018",
+          "quote_passage_ref": "data/corpus/nanqishu/056-attendants-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "劉係宗為景粹侍書。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -44,7 +44,7 @@ class ParallelAristocraticFamilies(unittest.TestCase):
     def test_cross_packet_identifications_are_one_identity_with_all_passages(self):
         ds=read('corpus/jinshu/079-parallel-family-identities.json')['decisions']
         self.assertEqual(len(ds),3)
-        for label,pid in [('庾冰','4qr_wrk_3vd_D'),('王戎','48e_04a_3d8'),('郗超','57b_1cb_a1b')]:
+        for label,pid in [('庾冰','4qr_wrk_3vd_D'),('王戎','rj2_m1s_n3l_A'),('郗超','6lr_zci_i0j_CC')]:
             self.assertEqual([p['id'] for p in self.people.values() if p['label']==label],[pid])
             d=next(d for d in ds if d['person_id']==pid)
             self.assertGreaterEqual(len(d['chapter_ids']),2)
@@ -74,7 +74,7 @@ class ParallelAristocraticFamilies(unittest.TestCase):
                 self.assertIn(evidence['chapter_id'], decision['chapter_ids'])
 
     def test_east_sea_prince_yue_has_one_identity_across_received_passages(self):
-        pid = '9o2_vhv_r7y'
+        pid = 'x66_w2u_srq_A'
         self.assertNotIn('169_279_d9c', self.people)
         decision = read('corpus/jinshu/075-simayue-identities.json')['decisions'][0]
         self.assertEqual(decision['person_id'], pid)

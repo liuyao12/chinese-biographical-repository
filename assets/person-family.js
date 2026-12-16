@@ -61,7 +61,9 @@ export async function traceFamily(person, load) {
       if (r.qualifiers?.adopted_for_family_tree === false) continue;
       const subject = ids.has(r.subject_person_id), object = ids.has(r.object_person_id);
       let id;
-      if (kind === 'father' && subject && r.predicate === 'father') id = r.object_person_id;
+      // A bundle can also contain provisional identity candidates. Only its
+      // own father edge assigns this profile a place in the paternal line.
+      if (kind === 'father' && r.subject_person_id === p.id && r.predicate === 'father') id = r.object_person_id;
       // A source's son/daughter assertion does not establish the parent's sex.
       // Only explicitly typed father/mother edges are used for upper generations.
       if (kind === 'mother' && subject && r.predicate === 'mother') id = r.object_person_id;
@@ -70,7 +72,8 @@ export async function traceFamily(person, load) {
       if (['grandfather', 'great_grandfather'].includes(kind) && subject && r.predicate === kind
           && r.qualifiers?.lineage !== 'maternal') id = r.object_person_id;
       if (kind === 'spouse' && r.predicate === 'spouse') id = subject ? r.object_person_id : object ? r.subject_person_id : null;
-      if (kind === 'children' && object && ['father', 'mother'].includes(r.predicate)) id = r.subject_person_id;
+      if (kind === 'children' && object && (r.predicate === 'mother'
+          || (r.predicate === 'father' && r.object_person_id === p.id))) id = r.subject_person_id;
       if (kind === 'children' && subject && ['son', 'daughter'].includes(r.predicate)) id = r.object_person_id;
       if (id && !ids.has(id)) {
         if (!result.has(id)) result.set(id, {id, evidence: [], role: r.qualifiers?.parentage_role});
@@ -115,7 +118,7 @@ export async function traceFamily(person, load) {
   }
   async function resolve(entries) {
     const resolved = await Promise.all(entries.map(async entry => {
-      try {const p = await load(entry.id); return {...entry, person: p, id: [...own(p)].sort()[0], label: p.label};}
+      try {const p = await load(entry.id); return {...entry, person: p, label: p.label};}
       catch {return {...entry, label: person.related_people?.[entry.id] || entry.id, unavailable: true};}
     }));
     const unique = new Map();

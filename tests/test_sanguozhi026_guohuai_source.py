@@ -21,15 +21,15 @@ class GuohuaiSourceTests(unittest.TestCase):
  def test_false_character_splits_absent(self):
   self.assertFalse(any(m['start']==25 for m in PS['unit004']['mentions']));self.assertFalse(any(m['surface']=='正'and m['start']==0 for m in PS['unit015']['mentions']));self.assertFalse(any(m['surface']=='展' for m in PS['unit014']['mentions']));self.assertFalse(any(m['surface']=='備'for m in PS['unit006']['mentions']))
  def test_guoyi_other_family_not_used(self):
-  self.assertEqual(hits('unit016','奕')[0]['person_id'],'64e_ce8_aba');self.assertTrue(all(m.get('person_id')!='344_68f_98e_A'for p in PS.values()for m in p['mentions']));self.assertEqual(hits('unit016','泰業')[0]['person_id'],'64e_ce8_aba')
+  self.assertEqual(hits('unit016','奕')[0]['person_id'],'d2s_53o_65p_A');self.assertTrue(all(m.get('person_id')!='344_68f_98e_A'for p in PS.values()for m in p['mentions']));self.assertEqual(hits('unit016','泰業')[0]['person_id'],'d2s_53o_65p_A')
  def test_guohuai_common_event_and_emperor_scope(self):
-  self.assertEqual(hits('unit001','郭淮')[0]['person_id'],'d7u_f1n_let');self.assertEqual(hits('unit003','文帝')[0]['person_id'],'tix_jqk_w1o');self.assertEqual(hits('unit013','朕')[0]['person_id'],'1b6_503_da8');self.assertNotEqual(hits('unit003','文帝')[0]['person_id'],hits('unit013','朕')[0]['person_id'])
+  self.assertEqual(hits('unit001','郭淮')[0]['person_id'],'ozn_wl2_nrm_A');self.assertEqual(hits('unit003','文帝')[0]['person_id'],'dad_b77_b38_E');self.assertEqual(hits('unit013','朕')[0]['person_id'],'1b6_503_da8');self.assertNotEqual(hits('unit003','文帝')[0]['person_id'],hits('unit013','朕')[0]['person_id'])
  def test_variants_not_normalized(self):
   self.assertIn('父緼',PS['unit002']['text']);self.assertIn('父縕',PS['unit018']['text']);self.assertIn('縕作蘊',PS['unit018']['text']);self.assertEqual(hits('unit002','緼')[0]['person_id'],hits('unit018','蘊')[0]['person_id'])
  def test_unnamed_title_son_not_heir(self):
   one=hits('unit013','一子')[0];self.assertEqual(one['kind'],'unresolved');self.assertIsNone(one['person_id']);self.assertNotEqual(one.get('person_id'),hits('unit015','統')[0]['person_id'])
  def test_kin_roles_not_false_ranking(self):
-  self.assertNotEqual(hits('unit016','配')[0]['person_id'],hits('unit015','統')[0]['person_id']);self.assertEqual(hits('unit016','女')[0]['person_id'],'4rl_6u1_b3j');self.assertTrue(any('父歸屬未定'in s for s in C['annotation']['limitations']))
+  self.assertNotEqual(hits('unit016','配')[0]['person_id'],hits('unit015','統')[0]['person_id']);self.assertEqual(hits('unit016','女')[0]['person_id'],'28k_44w_ibb_A');self.assertTrue(any('父歸屬未定'in s for s in C['annotation']['limitations']))
  def test_no_unstated_fathers_added_by_later_typed_sets(self):
   path=R/'corpus/sanguozhi/026-guohuai-assertions.json'
   if not path.exists():return

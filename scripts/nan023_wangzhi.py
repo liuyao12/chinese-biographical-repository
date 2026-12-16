@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangzhi-zizhen', 'c-chenshu-009-houtian-father', 'c-chenshu-008-zhouwenyu-born-and-adopted-names')
 F='source-evidence/nan023-wangzhi/frames.json'
-FS='dcf6576ae2da55643293f4dce7bc1aff0379a4074f30f18bd60a075b00ccbbc2'
+FS='396fbf5a803e99d9dd25a388c30b28b7ae4c2246d45b7952cf260b940c92de31'
 R='source-evidence/nan023-wangzhi/reading.json'
 RS='5d122f1538f22031e9b6ed8be1357c0a07ca2fe6d50a7f6bf437363e8a359202'
 PROPOSALS={}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "5cs_x81_qgm_AB",
+  "canonical_person_id": "5cs_x81_qgm_AB",
+  "label": "范康〔范汪長子〕",
+  "identity_note": "范康〔范汪長子〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "康"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 75,
+      "category": "",
+      "title": "晉書卷七十五·范汪",
+      "paragraph_id": "c-jinshu-075-fanwang:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-075-fanwang:p006"
+      ],
+      "mention_ids": [
+        "c-jinshu-075-fanwang:p006:m0175"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-075-fanwang:p006:m0175": "c-jinshu-075-fanwang:p006"
+      },
+      "mention_id": "c-jinshu-075-fanwang:p006:m0175",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-075-fanwang:p006:m0175",
+          "mention_ids": [
+            "c-jinshu-075-fanwang:p006:m0175"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-075",
+      "chapter_id": "c-jinshu-075-fanwang",
+      "source_id": "s-jinshu-075-fanwang-ws2645530",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-fanwang.json",
+      "quote_span": [
+        140,
+        189
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-075-fanwang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-075",
+      "source_id": "s-jinshu-075-fanwang-ws2645530",
+      "chapter_ref": "data/corpus/jinshu/075-fanwang.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin075-fan-kang",
+      "subject_person_id": "5cs_x81_qgm_AB",
+      "object_person_id": "5cs_x81_qgm_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "長子康嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-fanwang",
+          "source_id": "s-jinshu-075-fanwang-ws2645530",
+          "paragraph_id": "c-jinshu-075-fanwang:p006",
+          "subject_person_mention_id": "c-jinshu-075-fanwang:p006:m0175",
+          "object_person_mention_id": "c-jinshu-075-fanwang:p006:m0040",
+          "quote_passage_ref": "data/corpus/jinshu/075-fanwang.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "康為范汪長子，嗣後早卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "5cs_x81_qgm_A": "范汪",
+    "5cs_x81_qgm_AB": "范康〔范汪長子〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-075-fanwang:kinship6-173",
+      "kind": "kinship",
+      "person_id": "5cs_x81_qgm_AB",
+      "source_quote": "長子康嗣，早卒",
+      "reading": "早卒，未具卒年。",
+      "note": "早卒，未具卒年。",
+      "paragraph_id": "c-jinshu-075-fanwang:p006",
+      "start_codepoint": 173,
+      "end_codepoint": 180,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-075-fanwang",
+      "source_id": "s-jinshu-075-fanwang-ws2645530"
+    }
+  ],
+  "person_ids": [
+    "5cs_x81_qgm_AB"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin075-fan-kang",
+      "subject_person_id": "5cs_x81_qgm_AB",
+      "object_person_id": "5cs_x81_qgm_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "長子康嗣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-fanwang",
+          "source_id": "s-jinshu-075-fanwang-ws2645530",
+          "paragraph_id": "c-jinshu-075-fanwang:p006",
+          "subject_person_mention_id": "c-jinshu-075-fanwang:p006:m0175",
+          "object_person_mention_id": "c-jinshu-075-fanwang:p006:m0040",
+          "quote_passage_ref": "data/corpus/jinshu/075-fanwang.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "康為范汪長子，嗣後早卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

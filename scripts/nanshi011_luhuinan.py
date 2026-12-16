@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-011-luhuinan', 'c-songshu-041-luhuinan', 'c-songshu-008-luhuinan-death-context', 'c-songshu-007-lu-empress-accession-context')
 F='source-evidence/nanshi011-luhuinan/frames.json'
-FS='170e75cdaaeb08b94a5963dde1ad09c4bf3934db8e70c70beafdb972b2b42d9e'
+FS='fc1b20946f9b0e1b4319c51562360bf5bcddf1789646a27a62e01953f3b59b44'
 R='source-evidence/nanshi011-luhuinan/reading.json'
 RS='bc1772a27be27214b1ee822b77dbf7d761d63429c2b0ec11796ae87836d61924'
 PROPOSALS={}
@@ -66,7 +66,7 @@ def age_recipient(age, evidence, chapter, root):
         return False
     p=chapter['paragraphs'][5]
     token=next((r for r in chapter['annotation']['person_reference_occurrences'] if r['id']==evidence.get('person_reference_id')), None)
-    return (token is not None and token['person_id']==age['person_id']=='bfe_7hz_jcb'
+    return (token is not None and token['person_id']==age['person_id']=='sde_n8n_9ko_A'
             and evidence['chapter_id']==chapter['id'] and evidence['paragraph_id']==token['paragraph_id']==p['id']
             and p['text'][token['start']:token['end']]==token['surface']=='崇憲太后'
             and evidence['quote']==p['text'] and '尋崩，時年五十五。' in p['text']

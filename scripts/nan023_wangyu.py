@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangyu-jingwen', 'c-songshu-072-jinping-xiuyou-father', 'c-songshu-094-dai-family-and-chao-xu', 'c-nanqishu-030-jiaodu-at-wangjingwens-death', 'c-songshu-008-wangjingwen-death-annal')
 F='source-evidence/nan023-wangyu/frames.json'
-FS='2c421a4e9a55d3b1221fbf54fd09432385a80bd0cc73d62f4c57b973eb771077'
+FS='8adc653e3827d031a7d268ac7e0fe0ccd5ecb8dcbba4abdbe1ad3e7cc78dbb7f'
 R='source-evidence/nan023-wangyu/reading.json'
 RS='1665964d655e58da8808672f3f2f035e8b250ffc01210dad93085d0d24b10770'
-PROPOSALS={'tp-nan023-wangyu-huangmen': ('c-nanshi-023-wangyu-jingwen:p003', 'bc40156ab3763305a6098c2e5015deb4d0b596a60e9a442b7f72522ac36d6840', '0a453c03621b75b2b6d7137fb747f44332c4d89f42623994630ce8ddac52de80')}
+PROPOSALS={'tp-nan023-wangyu-huangmen': ('c-nanshi-023-wangyu-jingwen:p003', 'bc40156ab3763305a6098c2e5015deb4d0b596a60e9a442b7f72522ac36d6840', 'd117d11dfaa419f9b09846df171206b4b65afec15e48f74f661beb9d82e5d446')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -62,7 +62,7 @@ def gift_valid(hld,ch,events,root):
     try:
         if ch['id']!='c-nanshi-023-wangyu-jingwen' or errors(ch,root):return False
         f=frame(ch,root);b=hld['posthumous_basis'];e,=hld['evidence'];a,=hld['attestations'];d=events[b['death_event_id']];p=ch['paragraphs'][-1];m,=[m for m in p['mentions']if m['id']==a['person_mention_id']]
-        return (hld in f['offices'] and d in f['life'] and d['event_type']=='death' and d['person_id']==hld['person_id']==m['person_id']=='1tc_q18_x7v'
+        return (hld in f['offices'] and d in f['life'] and d['event_type']=='death' and d['person_id']==hld['person_id']==m['person_id']=='q7m_r8k_2vn_F'
                 and m['surface']=='景文' and e['paragraph_id']==a['paragraph_id']==p['id'] and b['evidence']==d['evidence']==hld['effective_period']['start']['evidence']==[e]
                 and e['quote']==b['source_term']==p['text'] and p['text'][d['source_anchor']['start']:d['source_anchor']['end']]==b['death_term']=='賜景文死'
                 and p['text'][a['start']-2:a['end']]==b['grant_term']=='追贈開府儀同三司' and hld['title']==a['surface']=='開府儀同三司' and p['text'].endswith('時年六十。追贈開府儀同三司，諡曰懿。長子絢。'))

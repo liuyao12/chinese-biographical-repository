@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "hsg_2fk_32h_A",
+  "canonical_person_id": "hsg_2fk_32h_A",
+  "label": "文款（范諸農子）",
+  "identity_note": "文款（范諸農子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "文款"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 58,
+      "category": "",
+      "title": "南齊書卷五十八·諸國與交州（高麗、百濟存文）",
+      "paragraph_id": "c-nanqishu-058-southern-and-eastern-complete:p023",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-058-southern-and-eastern-complete:p023"
+      ],
+      "mention_ids": [
+        "c-nanqishu-058-southern-and-eastern-complete:p023:m0201"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-058-southern-and-eastern-complete:p023:m0201": "c-nanqishu-058-southern-and-eastern-complete:p023"
+      },
+      "mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0201",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0201",
+          "mention_ids": [
+            "c-nanqishu-058-southern-and-eastern-complete:p023:m0201"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-058",
+      "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
+      "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json",
+      "quote_span": [
+        166,
+        223
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-058",
+      "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
+      "chapter_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi058-wenkuan-father",
+      "subject_person_id": "hsg_2fk_32h_A",
+      "object_person_id": "hsg_2fk_32h",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "以其子文款"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-058",
+          "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
+          "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
+          "paragraph_id": "c-nanqishu-058-southern-and-eastern-complete:p023",
+          "subject_person_mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0201",
+          "object_person_mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0126",
+          "quote_passage_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊書記父永泰元年溺死而子受封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "hsg_2fk_32h": "范諸農（齊書所載林邑王，文款父）",
+    "hsg_2fk_32h_A": "文款（范諸農子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "hsg_2fk_32h_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi058-wenkuan-father",
+      "subject_person_id": "hsg_2fk_32h_A",
+      "object_person_id": "hsg_2fk_32h",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "以其子文款"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-058",
+          "chapter_id": "c-nanqishu-058-southern-and-eastern-complete",
+          "source_id": "s-nanqishu-058-southern-and-eastern-complete-ws2638629",
+          "paragraph_id": "c-nanqishu-058-southern-and-eastern-complete:p023",
+          "subject_person_mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0201",
+          "object_person_mention_id": "c-nanqishu-058-southern-and-eastern-complete:p023:m0126",
+          "quote_passage_ref": "data/corpus/nanqishu/058-southern-and-eastern-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊書記父永泰元年溺死而子受封。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

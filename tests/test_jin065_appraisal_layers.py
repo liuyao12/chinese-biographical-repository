@@ -27,6 +27,6 @@ class Jin65Appraisals(unittest.TestCase):
    self.assertRegex(p['capture_sha256'],r'^[0-9a-f]{64}$')
   for w in q['original_sources']:
    v=(R/w['raw_path']).read_bytes();self.assertEqual(hashlib.sha256(v).hexdigest(),w['raw_sha256']);self.assertEqual(v.decode()[w['raw_start']:w['raw_end']],w['quote'])
-  self.assertEqual([s['person_id']for s in q['original_sources']],['6c9_c43_555','11e_f2d_5d2'])
+  self.assertEqual([s['person_id']for s in q['original_sources']],['yqp_nlb_p1p_ACAOAAAAA','11e_f2d_5d2'])
   self.assertEqual(q['print_variant']['printed'],'筮水流慶');self.assertEqual(q['print_variant']['digital'],'巫水流慶')
   k=q['luqian_knife'];p=next(p for p in read(k['path'])['paragraphs']if p['id']==k['paragraph_id']);self.assertEqual(p['text'][k['start']:k['end']],k['source_quote'])

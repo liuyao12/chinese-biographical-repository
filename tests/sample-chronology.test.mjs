@@ -57,25 +57,25 @@ test('a changed witness, a dated field or an unresolved choice prevents projecti
 });
 
 test('an inscription and later histories can disagree without losing the alternatives', () => {
-  const {death,birth} = chronology['6qq_rkp_x1d_A'];
+  const {death,birth} = chronology['qwt_zhw_3ki_AИA'];
   assert.match(death.study[0], /墓誌/);
   assert.deepEqual([death,...death.alternatives].map(d=>d.year),[643,644,645]);
   assert.equal(birth.at,626);
   assert.equal(birth.year,619);
-  assert.equal(chronology['0va_s3x_wb4'].birth.year,501);
+  assert.equal(chronology['qvt_eq1_lcf_AIJ'].birth.year,501);
 });
 
 test('accession ages and conflicting annals remain reviewable', () => {
   const {birth} = chronology.qxk_set_wow;
   assert.deepEqual([birth.at,birth.age,birth.year],[710,16,695]);
   assert.equal(birth.alternatives[0].year,698);
-  const {death} = chronology['1ys_jvi_6wp'];
+  const {death} = chronology['dad_b77_b38_C'];
   assert.equal(death.year,260);
   assert.equal(death.alternatives[0].year,237);
 });
 
 test('modern dates use the lunar year, retaining Gregorian evidence', () => {
-  const {birth,death} = chronology['38v_rqt_2j8'];
+  const {birth,death} = chronology['qpj_a5j_hdv_A'];
   assert.match(editorialYear(birth,[]).year_label,/中國曆年/);
   assert.equal(editorialYear(death,[]).year_label,'西元1967年（中國曆年）');
   assert.match(death.study[1],/人民日報/);
@@ -85,7 +85,7 @@ test('Gregorian cases cite their boundaries and project the same year on the tre
   assert.equal(chineseYearForDate('1951-02-05','1951-02-06'),1950);
   assert.equal(chineseYearForDate('1951-02-06','1951-02-06'),1951);
   for (const d of ['1951','1951-02-29','1952-01-01']) assert.equal(chineseYearForDate(d,'1951-02-06'),null);
-  for (const [id,year,phrase] of [['qpj_a5j_hdv','1950 庚寅','年六十八歲'], ['38v_rqt_2j8','1967 丁未','年六十二歲']]) {
+  for (const [id,year,phrase] of [['qpj_a5j_hdv','1950 庚寅','年六十八歲'], ['qpj_a5j_hdv_A','1967 丁未','年六十二歲']]) {
     const {death} = chronology[id];
     assert.equal(chineseYearForDate(death.gregorian,death.newYear),death.year);
     assert.equal(editorialYear({...death,year:death.year+1},[]),null);

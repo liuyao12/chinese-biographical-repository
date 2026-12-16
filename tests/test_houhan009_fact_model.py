@@ -46,7 +46,7 @@ class Houhan009FactModel(unittest.TestCase):
   aa=[a for a in self.f['relations']if a['predicate']=='maternal_role'];self.assertEqual(len(aa),3)
   for a in aa:self.assertTrue(maternal_role_valid(a,self.ps));self.assertIsNone(a['qualifiers']['biological_mother'])
  def test_maternal_wrong_child(self):
-  a=next(a for a in self.f['relations']if a['predicate']=='maternal_role');a['subject_person_id']='0wg_vtn_yqb';self.assertFalse(maternal_role_valid(a,self.ps))
+  a=next(a for a in self.f['relations']if a['predicate']=='maternal_role');a['subject_person_id']='yqp_nlb_p1p_ACAOAAAAAAADBAA';self.assertFalse(maternal_role_valid(a,self.ps))
  def test_cannot_turn_into_birth_mother(self):
   a=next(a for a in self.f['relations']if a['predicate']=='maternal_role');a['qualifiers']['biological_mother']=True;self.assertFalse(maternal_role_valid(a,self.ps))
  def test_grandmother_lineage_unknown(self):

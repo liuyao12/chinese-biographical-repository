@@ -40,7 +40,7 @@ class XiezhuangSource(unittest.TestCase):
   for s in ['王徽','元凱']:
    m=next(m for p in D['paragraphs'] for m in p['mentions'] if m['surface']==s);self.assertIsNone(m['person_id'])
   self.assertEqual(next(m for p in D['paragraphs'] for m in p['mentions'] if m['surface']=='王徽')['candidate_person_ids'],['d8d_ced_96e'])
- def test_song_suiwang_not_nanqi_suiwang(self):self.assertNotEqual(I['隨王誕'],'4tg_ud8_zdy');self.assertTrue(any(m['surface']=='竟陵王誕' and m['person_id']==I['隨王誕'] for p in D['paragraphs'] for m in p['mentions']))
+ def test_song_suiwang_not_nanqi_suiwang(self):self.assertNotEqual(I['隨王誕'],'47p_kjh_ez7_IU');self.assertTrue(any(m['surface']=='竟陵王誕' and m['person_id']==I['隨王誕'] for p in D['paragraphs'] for m in p['mentions']))
  def test_quoted_and_narrative_emperors_separate(self):
   ms=[m for p in D['paragraphs'] for m in p['mentions']];self.assertTrue(any(m['surface']=='武帝' and m['person_id']==I['漢武帝'] for m in ms));self.assertTrue(any(m['surface']=='世祖' and m['person_id']==I['宋世祖'] for m in ms));self.assertNotEqual(I['前廢帝'],I['宋太宗'])
  def test_no_age_inferred_birth_or_title_end_dates(self):

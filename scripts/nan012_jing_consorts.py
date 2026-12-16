@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-012-jing-consorts', 'c-liangshu-006-jing-consorts', 'c-liangshu-044-jing-consorts-mother')
 F='source-evidence/nan012-jing-consorts/frames.json'
-FS='82fb11455586db17c3b50899ca9baa86c6354fdcfd0f96b12bd276730b85b3c7'
+FS='865bc7bce4a776aba194c21f02e0495bf090dbbdb0db4d7a3b2d1d2cd33e7dde'
 R='source-evidence/nan012-jing-consorts/reading.json'
 RS='4607c2a8ed2be5bc8a2654ace873ebe85ed37161c502f8e069c845c0bd81c471'
 PROPOSALS={}

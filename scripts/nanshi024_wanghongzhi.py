@@ -4,7 +4,7 @@ import hashlib,json
 CID='c-nanshi-024-wang-family'
 FRAME='source-evidence/nanshi024-wanghongzhi/frames.json'
 PRINTED='source-evidence/nanshi024-wanghongzhi/print-collation.json'
-HASHES={'source-evidence/nanshi024-wanghongzhi/frames.json': '8f7af0eadd23c3b411aeeea60a2cb532f99ee27797de5d14fa0b881bcca30b34', 'source-evidence/nanshi024-wanghongzhi/print-collation.json': '26ff2026a35d0eea6674155a37a58f6b863f71a869201953295cefc7b6841b3f', 'sources/nanshi/nanshi024-ws1765279.wikitext': '8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499'}
+HASHES={'source-evidence/nanshi024-wanghongzhi/frames.json': 'd7d29b168a8b3fdb1256265326c4a43a0a19839af290e7796ca5772d66d17313', 'source-evidence/nanshi024-wanghongzhi/print-collation.json': '26ff2026a35d0eea6674155a37a58f6b863f71a869201953295cefc7b6841b3f', 'sources/nanshi/nanshi024-ws1765279.wikitext': '8fd9281c1d58e066b75c0b6cce86fff07d6e11c8ad6426459f8e0f2139a29499'}
 PROPOSALS={'tp-nanshi024-wanghongzhi-shuzi': ('d37396fddd4f41ae5854ffe13a0eeabe3af17c2892b2604ef37724948a52afe5', '57b6db63b33e6516f0e121929ecd1641a468d84a42346bddf61d1c8e9317213e'), 'tp-nanshi024-wanghongzhi-tongzhi': ('d37396fddd4f41ae5854ffe13a0eeabe3af17c2892b2604ef37724948a52afe5', 'dffc226b06cdbfcd97a1a35199fde41c72a40d51764ec0c1d6910739286ae763')}
 
 def h(s):return hashlib.sha256(s.encode()).hexdigest()

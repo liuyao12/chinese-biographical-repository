@@ -40,17 +40,17 @@ test('a link to a person preserves all catalogue witnesses and only reviewed fra
     const header=profileEmblem(id);
     assert.equal(header.image,framed[0]?.preview||'');
     assert.equal(header.sources.length,results.length);
-    assert(portraitSources(id).includes('portraits.html?person='+id));
+    assert(portraitSources(id).includes('portraits.html?person='+encodeURIComponent(id)));
   }
   assert.equal(profileEmblem('person-zeng-guofan').credit,'晚清攝影');
-  assert.equal(profileEmblem('x1j_5uw_r2e').image,'');
-  assert.equal(selectImages(rows,{person:'x1j_5uw_r2e'}).length,2);
+  assert.equal(profileEmblem('2jz_h0s_ytm_A').image,'');
+  assert.equal(selectImages(rows,{person:'2jz_h0s_ytm_A'}).length,2);
   assert.equal(selectImages(rows,{person:'not-a-profile'}).length,0);
 });
 test('painting and photograph searches respect catalogue group, sitter and accession',()=>{
   assert.equal(selectImages(rows,{group:'至聖先賢半身像冊'}).length,120);
   assert.equal(selectImages(rows,{kind:'photo',search:'奕訢 Beato'}).length,2);
-  assert.equal(selectImages(rows,{kind:'painting',search:'1969.31',person:'odt_fio_hv6'})[0].id,144689);
+  assert.equal(selectImages(rows,{kind:'painting',search:'1969.31',person:'4yy_hhc_6f0_BCAAA'})[0].id,144689);
   assert(selectImages(rows,{kind:'linked'}).every(r=>r.person));
   assert(!selectImages(rows,{kind:'photo'}).some(r=>!r.date));
 });

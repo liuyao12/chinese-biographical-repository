@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangqiu-lu', 'c-zizhitongjian-123-wanglu-grandfather')
 F='source-evidence/nan023-wangqiu/frames.json'
-FS='8269e844fcfaa7c25e3375e593a772996c823d11de54ddc824a2f95688f08225'
+FS='f2abc161787c851aa38035202acd2ad7f85e099af9e9b0db032f1c7283f53437'
 R='source-evidence/nan023-wangqiu/reading.json'
 RS='16fdf575fc5e5560f071e25db1a0f5a43bbf8351ac07179bac9da6f56a378e38'
 PROPOSALS={}
@@ -61,4 +61,4 @@ def proposal_valid(q,ch):
 def qiu_gift(holding,ch,root):
     if ch.get('id')!='c-nanshi-023-wangqiu-lu' or errors(ch,root) or holding not in frame(ch,root)['offices']:return False
     p=ch['paragraphs'][-1];t=p['text'];b=holding['posthumous_basis'];a,=holding['attestations'];e,=holding['evidence']
-    return holding['person_id']=='3c9_d1d_870_B' and b['source_term'] in t and t[a['start']:a['end']]==holding['title'] and e['quote']==t and b['evidence']==holding['evidence']==holding['effective_period']['start']['evidence'] and holding['title'] in ['特進','金紫光祿大夫']
+    return holding['person_id']=='7r6_k52_qji_ABAAEAB' and b['source_term'] in t and t[a['start']:a['end']]==holding['title'] and e['quote']==t and b['evidence']==holding['evidence']==holding['effective_period']['start']['evidence'] and holding['title'] in ['特進','金紫光祿大夫']

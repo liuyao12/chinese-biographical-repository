@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-011-yinshuyi', 'c-songshu-080-yinshuyi-ziluan', 'c-songshu-080-yinshuyi-children', 'c-songshu-080-yinshuyi-younger-sons', 'c-songshu-017-yinshuyi-temple', 'c-wenxuan-057-yinshuyi-elegy-date', 'c-songshu-006-yinshuyi-ziluan-ranks', 'c-songshu-007-yinshuyi-ziluan-death')
 F='source-evidence/nanshi011-yinshuyi/frames.json'
-FS='f22934e6e8221936952f556e5186474a60c3ea44ae21d34795d439b9b357bcee'
+FS='b28a9801341ec0dde4a24a523ae30acf16dbdfc62162b0a052b555a3d6260243'
 R='source-evidence/nanshi011-yinshuyi/reading.json'
 RS='8bbe6ec6b6dea9feab272d109f91d21482bdc8413bf26b2ae1b6fb93b31c9a28'
 PROPOSALS={}

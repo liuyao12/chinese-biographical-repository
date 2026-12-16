@@ -7,7 +7,7 @@ CID='c-nanqishu-047-wangrong-wyd'
 RAW='source-evidence/nanqi047-wangrong-wyd/columns.txt'
 LEDGER='source-evidence/nanqi047-wangrong-wyd/reading.json'
 FRAMES='source-evidence/nanqi047-wangrong-wyd/frames.json'
-HASHES={'source-evidence/nanqi047-wangrong-wyd/columns.txt': 'b3e13ccecc0f8c15729050515a6de4188790d8f8462c2804f0031b37022b7043', 'source-evidence/nanqi047-wangrong-wyd/reading.json': 'df27e40da54fd4fab2bb86d5222f91f08081d78416a8d2943d3ef4825c33a0b6', 'source-evidence/nanqi047-wangrong-wyd/frames.json': '95182ae49aab10e3c82d2f1b3de7a2919f756ccd734067d199d20a780537f9d9'}
+HASHES={'source-evidence/nanqi047-wangrong-wyd/columns.txt': 'b3e13ccecc0f8c15729050515a6de4188790d8f8462c2804f0031b37022b7043', 'source-evidence/nanqi047-wangrong-wyd/reading.json': '05df627dedaeb495037bad6469478e8f5a88683a7c941353c35dd74a9f518542', 'source-evidence/nanqi047-wangrong-wyd/frames.json': 'b6e05715cf464228d88174c352013e0a91b9a695c7c0371af06e7646db2fa016'}
 
 def digest(text):
     return hashlib.sha256(text.encode()).hexdigest()

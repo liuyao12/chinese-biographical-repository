@@ -3,7 +3,7 @@ def named_son_valid(assertion, evidence, chapter):
     if not chapter or chapter.get('book_id') != 'b-beishi-016' or chapter['source'].get('revision_id') != 1518816:
         return False
     child_id, father_id = assertion['subject_person_id'], assertion['object_person_id']
-    if assertion.get('predicate') != 'father' or father_id != '19f_55e_8b2':
+    if assertion.get('predicate') != 'father' or father_id != '7t3_isp_x7f_AAA':
         return False
     paragraph_id = evidence['paragraph_id']
     paragraph = next((p for p in chapter['paragraphs'] if p['id'] == paragraph_id), None)

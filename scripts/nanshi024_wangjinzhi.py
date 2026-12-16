@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangjinzhi',)
 F='source-evidence/nanshi024-wangjinzhi/frames.json'
-FS='a059cfd16a895d667d5b488ad984a01584bf39b72574d6a669b112366cedc46d'
+FS='6abb0ff1b8f6c33fa587f1b830e996c48bc893e6939a627df69d1a96a5262528'
 R='source-evidence/nanshi024-wangjinzhi/reading.json'
 RS='467df57ad2c36d653a2984ba9b46b6f81475c23a72b01eb0088359d33a2c9ecb'
 PROPOSALS={}

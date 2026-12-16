@@ -64,7 +64,7 @@ class LuZouSecondPassTests(unittest.TestCase):
 
     def test_guanyiwu_jailing_and_qi_ruler_keep_event_context(self):
         p = self.chapter()['paragraphs'][12]
-        self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] in ('管夷吾', '管子')}, {'h1v_8ap_b9y'})
+        self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] in ('管夷吾', '管子')}, {'761_6ot_9wz_A'})
         self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] == '桓公'}, {'9w2_c77_53m'})
         self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] == '公子糾'}, {'fng_mjp_tdn'})
         self.assertIn('鄉使管子幽囚而不出', p['text'])
@@ -73,7 +73,7 @@ class LuZouSecondPassTests(unittest.TestCase):
 
     def test_three_lords_allusion_retains_literal_child_and_king_scope(self):
         p = self.chapter()['paragraphs'][6]
-        expected = {'九侯':'j9n_viq_5o8', '鄂侯':'pzd_z9m_2de', '文王':'y4i_pjk_4gn_A', '紂':'lwx_9yq_ad7', '子':'lse_2ct_dsn'}
+        expected = {'九侯':'j9n_viq_5o8', '鄂侯':'pzd_z9m_2de', '文王':'y4i_pjk_4gn_A', '紂':'iop_qvt_un3_AAAB', '子':'j9n_viq_5o8_A'}
         for surface, pid in expected.items():
             self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface']==surface}, {pid})
         self.assertIn('九侯有子而好', p['text'])

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "id": "sun_iqk_5jk_AACB",
+  "canonical_person_id": "sun_iqk_5jk_AACB",
+  "label": "孫希",
+  "identity_note": "依本篇具名、稱謂及其所在原句辨認；引書原字存於各自來源。",
+  "review": "ai_provisional",
+  "names": [
+    "希"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 59,
+      "category": "",
+      "title": "孫登傳",
+      "paragraph_id": "c-sanguozhi-059-deng:line020",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-059-deng:line020"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-059-deng:line020:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-059-deng:line020:m0003": "c-sanguozhi-059-deng:line020"
+      },
+      "mention_id": "c-sanguozhi-059-deng:line020:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-059-deng:line020:m0003",
+          "mention_ids": [
+            "c-sanguozhi-059-deng:line020:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-059",
+      "chapter_id": "c-sanguozhi-059-deng",
+      "source_id": "s-sanguozhi-059-deng",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json",
+      "quote_span": [
+        0,
+        44
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-sanguozhi-059-deng",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-059",
+      "source_id": "s-sanguozhi-059-deng",
+      "chapter_ref": "data/corpus/sanguozhi/059-deng.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-wu059-deng-son-xi",
+      "subject_person_id": "sun_iqk_5jk_AACB",
+      "object_person_id": "sun_iqk_5jk_AAC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子璠、希，皆早卒，次子英"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-059",
+          "chapter_id": "c-sanguozhi-059-deng",
+          "source_id": "s-sanguozhi-059-deng",
+          "paragraph_id": "c-sanguozhi-059-deng:line018",
+          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
+        },
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-059",
+          "chapter_id": "c-sanguozhi-059-deng",
+          "source_id": "s-sanguozhi-059-deng",
+          "paragraph_id": "c-sanguozhi-059-deng:line020",
+          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0003",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
+        }
+      ],
+      "interpretation_note": "前段追謚孫登，中間夾注記葬地，正文次段以子及次子續記璠、希、英。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "wu059_deng_children",
+        "child": "xi",
+        "paragraph_ids": [
+          "c-sanguozhi-059-deng:line018",
+          "c-sanguozhi-059-deng:line020"
+        ]
+      }
+    }
+  ],
+  "related_people": {
+    "sun_iqk_5jk_AAC": "孫登〔吳太子，字子高〕",
+    "sun_iqk_5jk_AACB": "孫希"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "sun_iqk_5jk_AACB"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-wu059-deng-son-xi",
+      "subject_person_id": "sun_iqk_5jk_AACB",
+      "object_person_id": "sun_iqk_5jk_AAC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子璠、希，皆早卒，次子英"
+      },
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-059",
+          "chapter_id": "c-sanguozhi-059-deng",
+          "source_id": "s-sanguozhi-059-deng",
+          "paragraph_id": "c-sanguozhi-059-deng:line018",
+          "object_person_mention_id": "c-sanguozhi-059-deng:line018:m0815",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
+        },
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-059",
+          "chapter_id": "c-sanguozhi-059-deng",
+          "source_id": "s-sanguozhi-059-deng",
+          "paragraph_id": "c-sanguozhi-059-deng:line020",
+          "subject_person_mention_id": "c-sanguozhi-059-deng:line020:m0003",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
+        }
+      ],
+      "interpretation_note": "前段追謚孫登，中間夾注記葬地，正文次段以子及次子續記璠、希、英。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "context": {
+        "kind": "wu059_deng_children",
+        "child": "xi",
+        "paragraph_ids": [
+          "c-sanguozhi-059-deng:line018",
+          "c-sanguozhi-059-deng:line020"
+        ]
+      }
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-wu059-deng3",
+      "person_id": "sun_iqk_5jk_AACB",
+      "event_type": "death",
+      "source_term": "皆早卒",
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-059",
+          "chapter_id": "c-sanguozhi-059-deng",
+          "source_id": "s-sanguozhi-059-deng",
+          "paragraph_id": "c-sanguozhi-059-deng:line020",
+          "person_mention_id": "c-sanguozhi-059-deng:line020:m0003",
+          "quote_passage_ref": "data/corpus/sanguozhi/059-deng.json"
+        }
+      ],
+      "interpretation_note": "本來源所記。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

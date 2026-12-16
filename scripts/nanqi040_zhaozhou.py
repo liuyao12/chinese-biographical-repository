@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-040-zhaozhou', 'c-nanshi-044-zhaozhou-heir', 'c-nanqishu-045-zhaozhou-baolan', 'c-zizhitongjian-144-zhaozhou-brothers')
 F='source-evidence/nanqi040-zhaozhou/frames.json'
-FS='fe4f105241a8c61f927f6542302e9cfdd0856173714b52dd4c7e8587d9763257'
+FS='9c05d3fb2e623289ffe964c0fc0c54185e67d511729ebf0562268d982900c617'
 R='source-evidence/nanqi040-zhaozhou/reading.json'
 RS='edc7ee8041cfa1396606667a0fcbf91876cb0dd91027b795efcc9b3fe3f7ac16'
-PROPOSALS={'tp-nanqi040-zhaozhou-youwei': ('c-nanqishu-040-zhaozhou:p001', '670b6026e3ddf9914f499812d017787e53f4dac6703c29f316af7d64f090171c', 'ed26b0efd365ab0619852f10eb7145938b41135c3ed9dbd29c5e7290212e4fd1')}
+PROPOSALS={'tp-nanqi040-zhaozhou-youwei': ('c-nanqishu-040-zhaozhou:p001', '670b6026e3ddf9914f499812d017787e53f4dac6703c29f316af7d64f090171c', 'c265730b64ce0b660392f04211c813f7c819cf559a2a205e88387ddc24f8b2b0')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -59,8 +59,8 @@ def proposal_valid(q,ch):
     except (KeyError,TypeError,IndexError,ValueError):return False
 
 def funeral_award(holding,chapter,events,root):
-    roles={'x3q_cqm_dup_A':('追贈昭冑散騎常侍、撫軍將軍',{'散騎常侍','撫軍將軍'}),
-           'x3q_cqm_dup_B':('昭穎黃門郎',{'黃門郎'})}
+    roles={'47p_kjh_ez7_IXA':('追贈昭冑散騎常侍、撫軍將軍',{'散騎常侍','撫軍將軍'}),
+           '47p_kjh_ez7_IXB':('昭穎黃門郎',{'黃門郎'})}
     try:
         if chapter['id']!='c-nanqishu-040-zhaozhou' or errors(chapter,root) or holding not in frame(chapter,root)['offices']:
             return False

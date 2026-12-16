@@ -14,8 +14,8 @@ class PortraitTest(unittest.TestCase):
         src = (ROOT/'assets/profile-emblem.js').read_text(encoding='utf8')
         self.assertEqual(src, generated(src,rows))
         selected = selection(rows)
-        self.assertEqual(len(selected['6qq_rkp_x1d']['sources']), 3)
-        self.assertIn('晚清攝影',selected['8qp_zze_aqa']['credit'])
+        self.assertEqual(len(selected['qwt_zhw_3ki_AИ']['sources']), 3)
+        self.assertIn('晚清攝影',selected['isp_zt5_brn_A']['credit'])
         with self.assertRaises(ValueError):
             selection([rows[2],rows[2]])
 

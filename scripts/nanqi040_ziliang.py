@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-040-ziliang', 'c-nanqishu-040-ziliang-roster', 'c-nanqishu-004-ziliang-death', 'c-songshu-090-ziliang-shaoling', 'c-songshu-093-ziliang-zhu-wife', 'c-nanqishu-038-ziliang-guards')
 F='source-evidence/nanqi040-ziliang/frames.json'
-FS='212d8a271c5edfe6a4bc59cfcd82cf6bca585f44b8bf01df68f0465cd10dd031'
+FS='f921bd9fa78a0c67f3471b467597ee19000838296902043dc5aea22798897d09'
 R='source-evidence/nanqi040-ziliang/reading.json'
 RS='2953ba69ac26afa224d7396cbbe9fec6b8d04298bc143ed1b19ce465d47d4d58'
-PROPOSALS={'tp-nanqi040-ziliang-guoziji': ('c-nanqishu-040-ziliang:p036', '914865fc41c01e000252d7765f0d88bced24b36e3279984c821e81d371b28d4a', 'ad19badd1dc5ff668dcd4a4f76122920190d48612635ff7dde64ca65028719d7')}
+PROPOSALS={'tp-nanqi040-ziliang-guoziji': ('c-nanqishu-040-ziliang:p036', '914865fc41c01e000252d7765f0d88bced24b36e3279984c821e81d371b28d4a', 'b6c94ae3529cd572dee11e190f870ad1d1b34202afb43737ea32bed60cce9092')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -65,7 +65,7 @@ def resumed_title(attestation, holding, chapter):
             '司徒':(42,60,'子良又啓曰','五年，正位司徒，給班劔二十人'),
         }
         first,last,subject,resume=supported[holding['title']]
-        if chapter['id']!='c-nanqishu-040-ziliang' or holding['person_id']!='x3q_cqm_dup':
+        if chapter['id']!='c-nanqishu-040-ziliang' or holding['person_id']!='47p_kjh_ez7_IX':
             return False
         paragraphs=chapter['paragraphs']
         source=next(p for p in paragraphs if p['source_position']['first_line']==first)
@@ -95,7 +95,7 @@ def funeral_award(holding,chapter,events,root):
         death_loc,grant=b['death_anchor'],b['grant_anchor']
         def exact(anchor):
             return anchor['paragraph_id']==p['id'] and p['text'][anchor['start']:anchor['end']]==anchor['surface']
-        return (death in frame(chapter,root)['life'] and holding['person_id']==death['person_id']=='x3q_cqm_dup'
+        return (death in frame(chapter,root)['life'] and holding['person_id']==death['person_id']=='47p_kjh_ez7_IX'
                 and death['source_anchor']['paragraph_id']==p['id'] and all(exact(v)for v in [a,death_loc,grant])
                 and death_loc['start']<=death['source_anchor']['start']<death['source_anchor']['end']<=death_loc['end']<grant['start']
                 and grant['surface']==b['grant_term']=='可追崇' and death_loc['surface']==b['death_term']=='尋薨'

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wanghui', 'c-songshu-058-wanghui-opening-and-death')
 F='source-evidence/nan023-wanghui/frames.json'
-FS='e9247323b876ae3982d871b3d3cf3f10feb20e7e7b234af8ba8359ef3e8c5aa0'
+FS='43711433e6b9e8b6bfee2e4a8a6cbf17c8f2b617c23a2e8b7f16874889c94ab1'
 R='source-evidence/nan023-wanghui/reading.json'
 RS='5f92b3b9e0f9e1f744cf3e99ddde68662cfb19d1164973a271b9e0d3ecd2275d'
 PROPOSALS={'tp-nan023-wanghui-caikuo': ('c-nanshi-023-wanghui:p005', '716bcca83bc239f77707d034589a8346bf08ce620a1bf4141521231893f52c3a', '36800e5291f4072a0e2dd8765efe4fbf97c37d7b39f82084595e3b6182eb3397')}

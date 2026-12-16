@@ -11,7 +11,7 @@ class FanCaiIdentityTests(unittest.TestCase):
         paragraph = next(p for p in chapter['paragraphs'] if p['id'].endswith(':p020'))
         chu = next(m for m in paragraph['mentions'] if m['surface'] == '楚昭王')
         qin = next(m for m in paragraph['mentions'] if m['surface'] == '昭王')
-        self.assertEqual(chu['person_id'], 'q8m_d0c_kq3_AEA')
+        self.assertEqual(chu['person_id'], '0va_zus_2zt_AAEA')
         self.assertEqual(qin['person_id'], 'ao3_0fy_d45')
         self.assertNotEqual(chu['person_id'], qin['person_id'])
         self.assertIn('包胥辭不受', paragraph['text'])
@@ -20,27 +20,27 @@ class FanCaiIdentityTests(unittest.TestCase):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())
         p13 = next(p for p in chapter['paragraphs'] if p['id'].endswith(':p013'))
         helv = next(m for m in p13['mentions'] if m['surface'] == '闔閭')
-        self.assertEqual(helv['person_id'], '5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAA')
+        self.assertEqual(helv['person_id'], 'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA')
         wu = json.loads((ROOT / 'corpus/shiji/031.json').read_text())
         p8 = next(p for p in wu['paragraphs'] if p['id'].endswith(':p008'))
         self.assertIn('季札封於延陵，故號曰延陵季子', p8['text'])
         self.assertEqual(next(m for m in p8['mentions'] if m['surface'] == '延陵季子')['person_id'],
-                         '5dm_e40_rqh_AAAAAAAAAAAAAAAAAAD')
+                         'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD')
         p24 = next(p for p in chapter['paragraphs'] if p['id'].endswith(':p024'))
         self.assertEqual(next(m for m in p24['mentions'] if m['surface'] == '齊桓公')['person_id'], '9w2_c77_53m')
-        self.assertEqual(next(m for m in p24['mentions'] if m['surface'] == '管夷吾')['person_id'], 'h1v_8ap_b9y')
+        self.assertEqual(next(m for m in p24['mentions'] if m['surface'] == '管夷吾')['person_id'], '761_6ot_9wz_A')
         self.assertIn('以為仲父', p24['text'])
 
     def test_mavfu_short_form_at_changping_is_the_son_not_zhao_she(self):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())
         mentions = [m for p in chapter['paragraphs'] for m in p['mentions'] if m['surface'] in ('馬服子', '馬服')]
         self.assertEqual(len(mentions), 2)
-        self.assertEqual({m['person_id'] for m in mentions}, {'ja0_1pr_vhk'})
+        self.assertEqual({m['person_id'] for m in mentions}, {'nrd_0cq_zyz_A'})
         lianlin = json.loads((ROOT / 'corpus/shiji/081.json').read_text())
         paragraph = next(p for p in lianlin['paragraphs'] if p['id'].endswith(':p014'))
         fathers = [m for m in paragraph['mentions'] if m['surface'] == '趙奢']
         self.assertTrue(fathers)
-        self.assertTrue(all(m['person_id'] != 'ja0_1pr_vhk' for m in fathers))
+        self.assertTrue(all(m['person_id'] != 'nrd_0cq_zyz_A' for m in fathers))
         self.assertIn('馬服君趙奢之子趙括', paragraph['text'])
 
     def test_hanzi_attribution_retains_proverb_scope(self):
@@ -59,7 +59,7 @@ class FanCaiIdentityTests(unittest.TestCase):
         paragraph = next(p for p in chapter['paragraphs'] if p['id'].endswith(':p032'))
         expected = {'商君': '2wp_usr_ncd', '吳起': '61h_0sk_4pb', '大夫種': 'gu2_fde_5bw',
                     '秦孝公': 'y97_huh_vuz_AAAAAAAAAAAAABAAAAA',
-                    '楚悼王': 'q60_34y_1zh_AAA', '句踐': 'i7a_22p_qda'}
+                    '楚悼王': 'q60_34y_1zh_AAA', '句踐': '0lu_mmj_s8t_A'}
         for surface, pid in expected.items():
             mentions = [m for m in paragraph['mentions'] if m['surface'] == surface]
             self.assertTrue(mentions)
@@ -110,7 +110,7 @@ class FanCaiIdentityTests(unittest.TestCase):
 
     def test_huaiwang_death_does_not_use_retrospective_qin_year(self):
         events = json.loads((ROOT / 'corpus/shiji/079-life-events.json').read_text())['events']
-        event = next(e for e in events if e['person_id'] == 'c2w_s7g_en0')
+        event = next(e for e in events if e['person_id'] == '42z_cse_1ka_AA')
         self.assertEqual(event['normalized_date']['era_year'], 296)
         self.assertEqual(event['normalized_date']['basis']['kind'], 'parallel_event')
         self.assertEqual(event['normalized_date']['basis']['source_event_quote'], '幽死於秦')
@@ -121,12 +121,12 @@ class FanCaiIdentityTests(unittest.TestCase):
         selected = [m for p in chapter['paragraphs'] for m in p['mentions']
                     if m['surface'] in ('文子', '田文')]
         self.assertEqual(len(selected), 3)
-        self.assertEqual({m['person_id'] for m in selected}, {'7pl_s0g_rkh'})
+        self.assertEqual({m['person_id'] for m in selected}, {'7s4_7ac_lhn_AA'})
         tian = json.loads((ROOT / 'corpus/shiji/046.json').read_text())
         older = [m for p in tian['paragraphs'] for m in p['mentions']
                  if m['surface'] in ('文子須無', '田文子', '文子')]
         self.assertTrue(older)
-        self.assertTrue(all(m['person_id'] != '7pl_s0g_rkh' for m in older))
+        self.assertTrue(all(m['person_id'] != '7s4_7ac_lhn_AA' for m in older))
 
     def test_four_person_summary_resolves_local_baigong_only(self):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())
@@ -154,7 +154,7 @@ class FanCaiIdentityTests(unittest.TestCase):
         self.assertIn('雖舜禹復生', paragraph['text'])
         selected = {m['surface']: m['person_id'] for m in paragraph['mentions']
                     if m['surface'] in ('舜', '禹')}
-        self.assertEqual(selected, {'舜': 'ddb_l4j_4j2', '禹': '6ip_dr3_fbl'})
+        self.assertEqual(selected, {'舜': 'iqs_91w_s5e_ABACAAAAB', '禹': 'iqs_91w_s5e_ABABA'})
 
     def test_jieyu_and_zhougong_are_distinct_from_quoted_companions(self):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())
@@ -171,12 +171,12 @@ class FanCaiIdentityTests(unittest.TestCase):
     def test_boyi_exemplar_is_not_shun_period_ritual_officer(self):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())
         names = [m for p in chapter['paragraphs'] for m in p['mentions'] if m['surface'] == '伯夷']
-        self.assertEqual({m['person_id'] for m in names}, {'eh7_raa_ap6'})
+        self.assertEqual({m['person_id'] for m in names}, {'98v_uic_i4i_A'})
         wudi = json.loads((ROOT / 'corpus/shiji/001.json').read_text())
         officer = next(p for p in wudi['paragraphs'] if p['id'].endswith(':p024'))
         ids = {m['person_id'] for m in officer['mentions'] if m['surface'] == '伯夷'}
         self.assertTrue(ids)
-        self.assertNotIn('eh7_raa_ap6', ids)
+        self.assertNotIn('98v_uic_i4i_A', ids)
 
     def test_strength_examples_do_not_invent_dated_deaths(self):
         chapter = json.loads((ROOT / 'corpus/shiji/079.json').read_text())

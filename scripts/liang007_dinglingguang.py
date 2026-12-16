@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-dinglingguang', 'c-nanshi-012-dinglingguang', 'c-liangshu-003-dinglingguang-death', 'c-liangshu-008-dinglingguang-tong', 'c-nanshi-053-dinglingguang-sons', 'c-liangshu-029-dinglingguang-xiu', 'c-songshu-041-dinglingguang-chen-rank')
 F='source-evidence/liang007-dinglingguang/frames.json'
-FS='118f6ba0c99ba9bb25b5b0159d81a2ca2ac067e42d46a6d394d99b9f5088dbd6'
+FS='d5e0e6fd38cbbbb8f81853d07bde5ff049e96cbea2d4ae53705e19e8e5936b6f'
 R='source-evidence/liang007-dinglingguang/reading.json'
 RS='336a59bffb2c4ae4a110367434c89266749702479768f47c254be1e9768eb27c'
 PROPOSALS={}

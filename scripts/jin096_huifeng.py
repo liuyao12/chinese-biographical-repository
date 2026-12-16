@@ -28,7 +28,7 @@ def petition_valid(a, paragraphs):
         return (q['formal_decision_date'] is None and q['formal_decision_reported'] is False and ev['quote']==p['text']
                 and wife['person_id']==a['subject_person_id'] and wife['surface']=='王氏'
                 and husband['person_id']==a['object_person_id'] and husband['surface'] in ('湣懷太子','愍懷太子')
-                and father['person_id']==q['petitioner_person_id']=='b0c_13f_c3a' and father['surface']=='衍'
+                and father['person_id']==q['petitioner_person_id']=='kwx_czc_d4c_A' and father['surface']=='衍'
                 and father['start']==petition['start'] and petition['paragraph_id']==returned['paragraph_id']==p['id']
                 and p['text'][petition['start']:petition['end']]==petition['surface'] in ('衍請絕婚','衍請絶婚')
                 and p['text'][returned['start']:returned['end']]==returned['surface']=='惠風號哭而歸'

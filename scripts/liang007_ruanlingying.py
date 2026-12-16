@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-ruanlingying', 'c-nanshi-012-ruanlingying', 'c-liangshu-005-ruanlingying-annals')
 F='source-evidence/liang007-ruanlingying/frames.json'
-FS='af479fa20eec35ef7b4d4c343a39604eca530f389ab1cda5736f77f54c9701eb'
+FS='b92abbe265b76b50e6f93f842ffae4aa718bc40fd972c4e14285fb3fd6bf7203'
 R='source-evidence/liang007-ruanlingying/reading.json'
 RS='6b3e23d719dd2f8896e45797e068427dd7a53c892eea4c7dde7f25616cfea13c'
 PROPOSALS={}

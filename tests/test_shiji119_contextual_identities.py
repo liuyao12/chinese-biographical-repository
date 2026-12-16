@@ -4,7 +4,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def read(p):return json.loads((ROOT/p).read_text())
 class XunliContextualIdentities(unittest.TestCase):
  def test_three_rulers_share_existing_cross_chapter_identities(self):
-  expected={'q8m_d0c_kq3':7,'q8m_d0c_kq3_AEA':5,'6di_ywz_ju4_AAA':4}
+  expected={'0va_zus_2zt_A':7,'0va_zus_2zt_AAEA':5,'6di_ywz_ju4_AAA':4}
   ch=read('corpus/shiji/119.json');counts={p:0 for p in expected}
   for paragraph in ch['paragraphs']:
    for m in paragraph['mentions']:

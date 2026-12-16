@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "id": "yeo_6mv_tut_ABAA",
+  "canonical_person_id": "yeo_6mv_tut_ABAA",
+  "label": "衡父",
+  "identity_note": "依本卷特定時代與敘事暫定身份；稱號同字不跨時代合併，未見本名不補造。",
+  "review": "ai_provisional",
+  "names": [
+    "衡父"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "benji",
+      "title": "秦本紀第五",
+      "paragraph_id": "c-shiji-005-qin:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-005-qin:p003"
+      ],
+      "mention_ids": [
+        "c-shiji-005-qin:m003-0147",
+        "c-shiji-005-qin:m003-0150"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-005-qin:m003-0147": "c-shiji-005-qin:p003",
+        "c-shiji-005-qin:m003-0150": "c-shiji-005-qin:p003"
+      },
+      "mention_id": "c-shiji-005-qin:m003-0147",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m003-0147",
+          "mention_ids": [
+            "c-shiji-005-qin:m003-0147"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m003-0150",
+          "mention_ids": [
+            "c-shiji-005-qin:m003-0150"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "chapter_id": "c-shiji-005-qin",
+      "source_id": "s-shiji-005-qin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/005.json",
+      "quote_span": [
+        112,
+        249
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-005-qin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "source_id": "s-shiji-005-qin",
+      "chapter_ref": "data/corpus/shiji/005.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji005-010",
+      "subject_person_id": "yeo_6mv_tut_ABAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_ABA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p003",
+          "quote": "皋狼生衡父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-011",
+      "subject_person_id": "yeo_6mv_tut_ABAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_ABAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p003",
+          "quote": "衡父生造父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "yeo_6mv_tut_ABA": "孟增",
+    "yeo_6mv_tut_ABAA": "衡父",
+    "yeo_6mv_tut_ABAAA": "造父"
+  },
+  "dates": [],
+  "historicity": "legendary_tradition",
+  "name_components": [],
+  "person_ids": [
+    "yeo_6mv_tut_ABAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji005-010",
+      "subject_person_id": "yeo_6mv_tut_ABAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_ABA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p003",
+          "quote": "皋狼生衡父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-011",
+      "subject_person_id": "yeo_6mv_tut_ABAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_ABAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p003",
+          "quote": "衡父生造父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "dkn_ge4_286_AAAAAAAAC",
+  "canonical_person_id": "dkn_ge4_286_AAAAAAAAC",
+  "label": "廬陵公主〔晉明帝女〕",
+  "identity_note": "廬陵公主〔晉明帝女〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "廬陵公主"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 75,
+      "category": "",
+      "title": "晉書卷七十五·劉惔",
+      "paragraph_id": "c-jinshu-075-liutan:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-075-liutan:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-075-liutan:p001:m0211"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-075-liutan:p001:m0211": "c-jinshu-075-liutan:p001"
+      },
+      "mention_id": "c-jinshu-075-liutan:p001:m0211",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-075-liutan:p001:m0211",
+          "mention_ids": [
+            "c-jinshu-075-liutan:p001:m0211"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-075",
+      "chapter_id": "c-jinshu-075-liutan",
+      "source_id": "s-jinshu-075-liutan-ws2645530",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/075-liutan.json",
+      "quote_span": [
+        176,
+        315
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-075-liutan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-075",
+      "source_id": "s-jinshu-075-liutan-ws2645530",
+      "chapter_ref": "data/corpus/jinshu/075-liutan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin075-luling-spouse",
+      "subject_person_id": "bic_puf_mq3_AAAB",
+      "object_person_id": "dkn_ge4_286_AAAAAAAAC",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚明帝女廬陵公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-liutan",
+          "source_id": "s-jinshu-075-liutan-ws2645530",
+          "paragraph_id": "c-jinshu-075-liutan:p001",
+          "subject_person_mention_id": "c-jinshu-075-liutan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-075-liutan:p001:m0211",
+          "quote_passage_ref": "data/corpus/jinshu/075-liutan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳記劉惔，世說排調記事稱劉恢，兩處稱謂分存。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin075-luling-father",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAC",
+      "object_person_id": "dkn_ge4_286_AAAAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尚明帝女廬陵公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-liutan",
+          "source_id": "s-jinshu-075-liutan-ws2645530",
+          "paragraph_id": "c-jinshu-075-liutan:p001",
+          "subject_person_mention_id": "c-jinshu-075-liutan:p001:m0211",
+          "object_person_mention_id": "c-jinshu-075-liutan:p001:m0208",
+          "quote_passage_ref": "data/corpus/jinshu/075-liutan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明稱明帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "bic_puf_mq3_AAAB": "劉惔",
+    "dkn_ge4_286_AAAAAAAA": "晉明帝",
+    "dkn_ge4_286_AAAAAAAAC": "廬陵公主〔晉明帝女〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "source_reading_cases": [
+    {
+      "id": "c-jinshu-075-liutan:kinship1-207",
+      "kind": "kinship",
+      "person_id": "dkn_ge4_286_AAAAAAAAC",
+      "source_quote": "尚明帝女廬陵公主",
+      "reading": "世說新語排調主稱廬陵長公主，注稱南弟，記事書劉恢。",
+      "note": "世說新語排調主稱廬陵長公主，注稱南弟，記事書劉恢。",
+      "paragraph_id": "c-jinshu-075-liutan:p001",
+      "start_codepoint": 207,
+      "end_codepoint": 215,
+      "human_reviewed": false,
+      "chapter_id": "c-jinshu-075-liutan",
+      "source_id": "s-jinshu-075-liutan-ws2645530"
+    }
+  ],
+  "person_ids": [
+    "dkn_ge4_286_AAAAAAAAC"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin075-luling-spouse",
+      "subject_person_id": "bic_puf_mq3_AAAB",
+      "object_person_id": "dkn_ge4_286_AAAAAAAAC",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚明帝女廬陵公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-liutan",
+          "source_id": "s-jinshu-075-liutan-ws2645530",
+          "paragraph_id": "c-jinshu-075-liutan:p001",
+          "subject_person_mention_id": "c-jinshu-075-liutan:p001:m0000",
+          "object_person_mention_id": "c-jinshu-075-liutan:p001:m0211",
+          "quote_passage_ref": "data/corpus/jinshu/075-liutan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳記劉惔，世說排調記事稱劉恢，兩處稱謂分存。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin075-luling-father",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAC",
+      "object_person_id": "dkn_ge4_286_AAAAAAAA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "尚明帝女廬陵公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-075",
+          "chapter_id": "c-jinshu-075-liutan",
+          "source_id": "s-jinshu-075-liutan-ws2645530",
+          "paragraph_id": "c-jinshu-075-liutan:p001",
+          "subject_person_mention_id": "c-jinshu-075-liutan:p001:m0211",
+          "object_person_mention_id": "c-jinshu-075-liutan:p001:m0208",
+          "quote_passage_ref": "data/corpus/jinshu/075-liutan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳明稱明帝女。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

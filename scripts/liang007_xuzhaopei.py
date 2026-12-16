@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-xuzhaopei', 'c-nanshi-012-xuzhaopei', 'c-nanshi-015-xuzhaopei-father', 'c-liangshu-044-xuzhaopei-children', 'c-liangshu-005-xuzhaopei-fangdeng')
 F='source-evidence/liang007-xuzhaopei/frames.json'
-FS='a00191d321a4b8b27e6cf5843b35d065a992fb75a2a76415244c5cef8ab273ec'
+FS='0e7906ab438ea16fa419dd1440b837fc127e8124bc5ce9f8fd4ae2a3eb7044d3'
 R='source-evidence/liang007-xuzhaopei/reading.json'
 RS='fca293ef4c83ea0997290446850901c25cf3b339118d41ec929d6447a7ebbc89'
 PROPOSALS={}

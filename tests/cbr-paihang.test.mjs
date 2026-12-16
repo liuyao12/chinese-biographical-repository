@@ -25,7 +25,7 @@ test('table readings require a matching native table and cell', () => {
 });
 
 test('Tang sons retain their natal ranks across maternal groups and adoptions', async () => {
-  for (const [id, count] of [['2b3_f0j_0m0',22],['6qq_rkp_x1d',14]]) {
+  for (const [id, count] of [['qwt_zhw_3ki_A',22],['qwt_zhw_3ki_AИ',14]]) {
     const children = await Promise.all((await read(id)).family.children.map(row => read(row.id)));
     const sons = children.filter(child => child.gender === 'male');
     assert.equal(sons.length, count);
@@ -36,18 +36,20 @@ test('Tang sons retain their natal ranks across maternal groups and adoptions', 
       assert.ok(!order.ordinal_source?.jiapu_sample);
     });
   }
-  assert.equal((await read('6qq_rkp_x1d_B')).birth_order.ordinal_source.book_id, 'b-jiutangshu-076');
-  assert.ok((await read('6qq_rkp_x1d_Θ')).birth_order.ordinal_source.jiapu_sample);
+  assert.equal((await read('qwt_zhw_3ki_AИB')).birth_order.ordinal_source.book_id, 'b-jiutangshu-076');
+  assert.ok((await read('qwt_zhw_3ki_AИΘ')).birth_order.ordinal_source.jiapu_sample);
 });
 
 test('the complete Taizong roster mixes dated daughters and starts undated sisters near the first child', async () => {
-  const id = '6qq_rkp_x1d';
+  const id = 'qwt_zhw_3ki_AИ';
   const tree = createCbrTree({load:async k => timelineProfile(await read(k))});
   await tree.open(id,{view:{}, fits:()=>false, update() {}});
   await tree.expand(id,{});
   const db = tree.project();
   const expected = (await read(id)).family.children.map(row => row.id);
-  assert.deepEqual(expected.slice(7,10), [id+'_F',id+'_R','1o5_fbw_ps4']);
+  assert.deepEqual(expected.slice(7,10), [id+'F',id+'R',id+'Ψ']);
+  assert.equal(new Set(expected.map(i => i.slice(id.length))).size, expected.length);
+  assert(expected.every(i => i.startsWith(id) && i.length === id.length + 1));
   for (const showTimeline of [false,true]) {
     const layout = calculateLayout(db,{rootId:treeId(id),showTimeline,collapsedNodes:[]});
     const children = layout.nodes.filter(n => n.id !== treeId(id) && !n.isSpouse).sort((a,b) => a.y-b.y);
@@ -59,8 +61,8 @@ test('the complete Taizong roster mixes dated daughters and starts undated siste
     assert.equal(years[15], years[0]);
     assert.ok(years.at(-1) <= 650);
   }
-  assert.equal(db.people[treeId(id+'_N')].bYear, '');
-  assert.deepEqual((await read(id+'_N')).life.birth, []);
+  assert.equal(db.people[treeId(id+'N')].bYear, '');
+  assert.deepEqual((await read(id+'N')).life.birth, []);
 });
 
 test('late dated daughters precede the separate estimates even if an undated sister ranks first', () => {

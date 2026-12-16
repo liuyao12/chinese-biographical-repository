@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanqishu-047-wangrong', 'c-weishu-weishou-064-guozuo-father', 'c-weishu-weishou-055-youminggen-father', 'c-hanshu-094-huhanye-origin')
 F='source-evidence/nanqi047-wangrong/frames.json'
-FS='16417aa5ec452f32d8d747502b60b2fa37c531f6af92908d006f74b3903ea1e6'
+FS='c8b7156a116b56df7ea4c76176648ef54bea3fe372fa85f91969feb1a945ea5e'
 R='source-evidence/nanqi047-wangrong/reading.json'
 RS='cd10a21bf8bb7497804432fea65c8c2e93f636692642de4106bca8bb498d86c0'
 PROPOSALS={}

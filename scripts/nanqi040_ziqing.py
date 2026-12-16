@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-040-ziqing', 'c-nanqishu-040-ziqing-mother', 'c-nanqishu-035-ziqing-princes', 'c-nanqishu-005-ziqing-situ', 'c-nanshi-044-ziqing-attendant')
 F='source-evidence/nanqi040-ziqing/frames.json'
-FS='3d37fb89f5388a3e8cc73c13a0ac9b2fc27efd649eac204f41ec9e5cc7980ce0'
+FS='96e3600c8b5000f19aab5abbcb33b21904207df898f67708aeb84ea02c4e3b04'
 R='source-evidence/nanqi040-ziqing/reading.json'
 RS='23459db533e4f72c59b7883e6c1586ae644c6617055288c8064e618f612b7d4c'
-PROPOSALS={'tp-nanqi040-ziqing-shizhong': ('c-nanqishu-040-ziqing:p003', '00a8410dd54b60d75c198b6d938368a2adf6ee350257f997c867cecbfaefbe69', 'e99da22bc71038ff7652feec89f59bba93edd15ef5245d9ee7eefbf162122953'), 'tp-nanqi040-ziqing-fujun': ('c-nanqishu-040-ziqing:p003', '00a8410dd54b60d75c198b6d938368a2adf6ee350257f997c867cecbfaefbe69', 'b9d98f921225382021ab885f25d32d0a873c00bf8dec41238e7b5118a5a9764a')}
+PROPOSALS={'tp-nanqi040-ziqing-shizhong': ('c-nanqishu-040-ziqing:p003', '00a8410dd54b60d75c198b6d938368a2adf6ee350257f997c867cecbfaefbe69', '1f0ba5050386f0a5efd6670c3f5505aafa92315f127675b5e936263c2baad21e'), 'tp-nanqi040-ziqing-fujun': ('c-nanqishu-040-ziqing:p003', '00a8410dd54b60d75c198b6d938368a2adf6ee350257f997c867cecbfaefbe69', '7b11714710ce2b3be1cd4dd6dab6c913a6b159ca53d0996adc846694d62b1725')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

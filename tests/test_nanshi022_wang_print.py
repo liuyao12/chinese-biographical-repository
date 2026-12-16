@@ -44,4 +44,4 @@ class PrintedWangAccounts(unittest.TestCase):
             candidates = {m["surface"]: m["candidate_person_ids"] for p in chapter["paragraphs"]
                           for m in p["mentions"] if m.get("candidate_person_ids")}
             self.assertEqual(candidates["兒"], ["fof_k8v_7md", "3b1_39e_aa6"])
-            self.assertEqual(candidates["袁悅"], ["c72_605_73c"])
+            self.assertEqual(candidates["袁悅"], ["9gp_kvn_8ib_A"])

@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "id": "yeo_6mv_tut_AAAAAAAAAA",
+  "canonical_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+  "label": "秦仲",
+  "identity_note": "依本卷特定時代與敘事暫定身份；稱號同字不跨時代合併，未見本名不補造。",
+  "review": "ai_provisional",
+  "names": [
+    "秦仲",
+    "仲"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji005-001",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "title": "大夫",
+      "kind": "office",
+      "mode": "grant",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji005-001:a001",
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "start": 43,
+          "end": 45,
+          "surface": "大夫",
+          "person_mention_id": "c-shiji-005-qin:m007-0000",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-005-qin",
+              "source_id": "s-shiji-005-qin",
+              "paragraph_id": "c-shiji-005-qin:p007",
+              "quote_passage_ref": "data/corpus/shiji/005.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "實任大夫、立太子、繼位與封諸侯分記；諸侯不改造具體公侯爵等。武公太子依廢事件終止，復立另存即位；竫公是賜諡，不當生前即位。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [
+    {
+      "id": "pa-shiji005-006",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "relation": "death_place",
+      "place": {
+        "source_name": "戎",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "source_term": "死於戎",
+      "interpretation_note": "依明言居、徙、死於、至而卒或葬保存原地名；戎的地域範圍不細化，酈山不默改驪山，未知今日轄區不補。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "term": "死於戎",
+      "quote": "秦仲立三年，周厲王無道，諸侯或叛之。西戎反王室，滅犬丘大駱之族。周宣王即位，乃以秦仲為大夫，誅西戎。西戎殺秦仲。秦仲立二十三年，死於戎。有子五人，其長者曰莊公。周宣王乃召莊公昆弟五人，與兵七千人，使伐西戎，破之。於是復予秦仲後，及其先大駱地犬丘并有之，為西垂大夫。"
+    }
+  ],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "benji",
+      "title": "秦本紀第五",
+      "paragraph_id": "c-shiji-005-qin:p006",
+      "count": 7,
+      "raw_count": 7,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-005-qin:p006",
+        "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:p008"
+      ],
+      "mention_ids": [
+        "c-shiji-005-qin:m006-0009",
+        "c-shiji-005-qin:m007-0000",
+        "c-shiji-005-qin:m007-0040",
+        "c-shiji-005-qin:m007-0053",
+        "c-shiji-005-qin:m007-0056",
+        "c-shiji-005-qin:m007-0110",
+        "c-shiji-005-qin:m008-0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-005-qin:m006-0009": "c-shiji-005-qin:p006",
+        "c-shiji-005-qin:m007-0000": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m007-0040": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m007-0053": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m007-0056": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m007-0110": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m008-0030": "c-shiji-005-qin:p008"
+      },
+      "mention_id": "c-shiji-005-qin:m006-0009",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m006-0009",
+          "mention_ids": [
+            "c-shiji-005-qin:m006-0009"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0000",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0040",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0040"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0053",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0053"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0056",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0056"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0110",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0110"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m008-0030",
+          "mention_ids": [
+            "c-shiji-005-qin:m008-0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "chapter_id": "c-shiji-005-qin",
+      "source_id": "s-shiji-005-qin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/005.json",
+      "quote_span": [
+        0,
+        12
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t3-r009-c04",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t3-r009-c04-m000",
+        "start": 0,
+        "end": 2,
+        "surface": "秦仲",
+        "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依本欄封國、世代及相應世家暫定同指；不同封國及不同世代的同號者分開辨認。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    },
+    {
+      "table_id": "shiji-014",
+      "cell_id": "shiji-014-r001-c06",
+      "title": "《史記·十二諸侯年表》",
+      "year": {
+        "era": "BCE",
+        "value": 841,
+        "astronomical_year": -840,
+        "precision": "year",
+        "status": "digital_editorial_equivalence",
+        "source_quote": "841",
+        "source_cell_id": "shiji-014-r001-c00"
+      },
+      "mention": {
+        "id": "shiji-014-r001-c06-m000",
+        "start": 0,
+        "end": 2,
+        "surface": "秦仲",
+        "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依本格國別、事件與本篇時間範圍核讀的完整名字暫定同指；非全域字串配對，省稱與世襲稱號另行核讀。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-014",
+      "chapter_id": "table-chapter-shiji-014",
+      "source_id": "table-witness-shiji-014",
+      "source_revision": "2607001",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-005-qin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "source_id": "s-shiji-005-qin",
+      "chapter_ref": "data/corpus/shiji/005.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-014",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-014",
+      "source_id": "table-witness-shiji-014",
+      "table_source_ref": "shiji-014"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji005-023",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p006",
+          "quote": "公伯立三年，卒。生秦仲",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-024",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote": "秦仲立二十三年，死於戎。有子五人，其長者曰莊公",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "有子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "其長者",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "yeo_6mv_tut_AAAAAAAAA": "公伯",
+    "yeo_6mv_tut_AAAAAAAAAA": "秦仲",
+    "yeo_6mv_tut_AAAAAAAAAAA": "秦莊公"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "yeo_6mv_tut_AAAAAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji005-023",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p006",
+          "quote": "公伯立三年，卒。生秦仲",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "生",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-024",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote": "秦仲立二十三年，死於戎。有子五人，其長者曰莊公",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "有子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "其長者",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji005-015",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "event_type": "birth",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p006",
+          "person_mention_id": "c-shiji-005-qin:m006-0009",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "source_term": "生秦仲",
+      "interpretation_note": "保存明言生、殺、弒或卒；世父被虜、復歸不推死亡。寧公十歲立、出子五歲立保留原文，不倒算精確生日或將在位年數加成年齡。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    },
+    {
+      "id": "le-shiji005-016",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "person_mention_id": "c-shiji-005-qin:m007-0000",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "source_term": "西戎殺秦仲",
+      "interpretation_note": "保存明言生、殺、弒或卒；世父被虜、復歸不推死亡。寧公十歲立、出子五歲立保留原文，不倒算精確生日或將在位年數加成年齡。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -33,4 +33,4 @@ def valid(assertion, evidence, chapter, root):
         return False
 
 RULES = 'source-evidence/liang016-complete/zhang-kin-rules.json'
-DIGEST = '69c65c26afaa98fa58790cfa9a949f47ad1d2e6b9dbff97df59bd20e222e88bd'
+DIGEST = '60440c89cca4d2575380c0175d32fbc36ffddbc34b3958d531832e5de8dc0341'

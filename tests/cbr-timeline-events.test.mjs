@@ -43,7 +43,7 @@ test('imperial honours, titles without dates and actual reigns remain distinct',
   assert(profile.posthumousImperial);
   assert.equal(reigns.length,0);
   assert(!source.name.title);
-  for (const id of ['qwt_zhw_3ki','dad_b77_b38','7t3_isp_x7f_A','0va_s3x_wb4']) {
+  for (const id of ['qwt_zhw_3ki','dad_b77_b38','7t3_isp_x7f_A','qvt_eq1_lcf_AIJ']) {
     const result = await render(id);
     assert(result.profile.posthumousImperial);
     assert.equal(result.reigns.length,0);
@@ -54,15 +54,15 @@ test('imperial honours, titles without dates and actual reigns remain distinct',
   ]});
   assert.equal(unknown.reigns.length,0);
   assert(!unknown.profile.posthumousImperial);
-  const restored = await render('qly_kw1_q5q');
+  const restored = await render('qwt_zhw_3ki_AИΨK');
   assert.deepEqual(restored.reigns.map(m => [m.startYear,m.endYear]), [[683,684],[705,710]]);
-  const both = await render('yn5_a6z_ydr');
+  const both = await render('tni_m8t_28z_O');
   assert(!both.profile.posthumousImperial);
   assert.equal(both.reigns.length,1);
 });
 
 test('Jiāpu colours, office points, consort transitions and dated sources survive projection', async () => {
-  const yu = await render('0va_s3x_wb4_BAZ');
+  const yu = await render('qvt_eq1_lcf_AIJBAZ');
   assert.equal(yu.marks.length,6);
   assert(yu.marks.every(mark => mark.fillColor === '#cce05c'));
   assert.equal(yu.marks.filter(mark => mark.isSingleYear).length,2);
@@ -70,9 +70,9 @@ test('Jiāpu colours, office points, consort transitions and dated sources survi
   assert.equal(wu.marks.find(mark => mark.name === '皇后').edgeColor,'#e9a85c');
   assert.equal(wu.marks.find(mark => mark.name === '皇太后').edgeColor,'#efbe85');
   assert.equal(wu.reigns[0].startYear,690);
-  const xiao = await render('0va_s3x_wb4_BA');
+  const xiao = await render('qvt_eq1_lcf_AIJBA');
   assert.equal(xiao.marks[0].edgeColor,'#29c2b8');
-  const quan = await render('572_278_cba',{title_holdings:[
+  const quan = await render('sun_iqk_5jk_AA',{title_holdings:[
     {id:'attested',title:'皇帝',kind:'imperial_rank',start_year:229,end_year:252}
   ]});
   assert.equal(quan.reigns.length,1);

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "id": "603_131_11e_C",
+  "canonical_person_id": "603_131_11e_C",
+  "label": "瓚妻〔楊駿女〕",
+  "identity_note": "瓚與楊駿女，不是楷妻。 本批已暫登本來源身份；未定跨篇同指不作等同合併，本批未新增關係斷言。",
+  "review": "ai_provisional",
+  "names": [
+    "女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 35,
+      "category": "",
+      "title": "裴楷及附傳近系",
+      "paragraph_id": "c-jinshu-035-peikai-family:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-035-peikai-family:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-035-peikai-family:p005:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-035-peikai-family:p005:m0006": "c-jinshu-035-peikai-family:p005"
+      },
+      "mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+          "mention_ids": [
+            "c-jinshu-035-peikai-family:p005:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "chapter_id": "c-jinshu-035-peikai-family",
+      "source_id": "s-jinshu-035-peikai-ws2506399",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/035-pei-family.json",
+      "quote_span": [
+        0,
+        107
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-035-peikai-family",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "source_id": "s-jinshu-035-peikai-ws2506399",
+      "chapter_ref": "data/corpus/jinshu/035-pei-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin035-pei-zan-wife",
+      "subject_person_id": "nx3_l5c_jlj_AC",
+      "predicate": "spouse",
+      "object_person_id": "603_131_11e_C",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p005",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p005:m0002",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "娶",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "sons_marriage_to_daughter",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p005:m0000",
+            "son": "c-jinshu-035-peikai-family:p005:m0002",
+            "father": "c-jinshu-035-peikai-family:p005:m0004",
+            "bride": "c-jinshu-035-peikai-family:p005:m0006"
+          },
+          "clause_start": 0,
+          "clause_end": 7,
+          "paragraph_sha256": "bd9bd117626290353abd16306983bd5e8a4786baed995fae96ecbb2dbca50d4e",
+          "revision_id": 2506399
+        }
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jin035-pei-zan-wife-father",
+      "subject_person_id": "603_131_11e_C",
+      "predicate": "father",
+      "object_person_id": "603_131_11e",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p005",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p005:m0004",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "女",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "sons_marriage_to_daughter",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p005:m0000",
+            "son": "c-jinshu-035-peikai-family:p005:m0002",
+            "father": "c-jinshu-035-peikai-family:p005:m0004",
+            "bride": "c-jinshu-035-peikai-family:p005:m0006"
+          },
+          "clause_start": 0,
+          "clause_end": 7,
+          "paragraph_sha256": "bd9bd117626290353abd16306983bd5e8a4786baed995fae96ecbb2dbca50d4e",
+          "revision_id": 2506399
+        },
+        "lineage": "paternal"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "603_131_11e": "楊駿",
+    "603_131_11e_C": "瓚妻〔楊駿女〕",
+    "nx3_l5c_jlj_AC": "瓚〔楷子，字國寶〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "603_131_11e_C"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin035-pei-zan-wife",
+      "subject_person_id": "nx3_l5c_jlj_AC",
+      "predicate": "spouse",
+      "object_person_id": "603_131_11e_C",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p005",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p005:m0002",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "娶",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "sons_marriage_to_daughter",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p005:m0000",
+            "son": "c-jinshu-035-peikai-family:p005:m0002",
+            "father": "c-jinshu-035-peikai-family:p005:m0004",
+            "bride": "c-jinshu-035-peikai-family:p005:m0006"
+          },
+          "clause_start": 0,
+          "clause_end": 7,
+          "paragraph_sha256": "bd9bd117626290353abd16306983bd5e8a4786baed995fae96ecbb2dbca50d4e",
+          "revision_id": 2506399
+        }
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jin035-pei-zan-wife-father",
+      "subject_person_id": "603_131_11e_C",
+      "predicate": "father",
+      "object_person_id": "603_131_11e",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p005",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p005:m0006",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p005:m0004",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "女",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "sons_marriage_to_daughter",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p005:m0000",
+            "son": "c-jinshu-035-peikai-family:p005:m0002",
+            "father": "c-jinshu-035-peikai-family:p005:m0004",
+            "bride": "c-jinshu-035-peikai-family:p005:m0006"
+          },
+          "clause_start": 0,
+          "clause_end": 7,
+          "paragraph_sha256": "bd9bd117626290353abd16306983bd5e8a4786baed995fae96ecbb2dbca50d4e",
+          "revision_id": 2506399
+        },
+        "lineage": "paternal"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

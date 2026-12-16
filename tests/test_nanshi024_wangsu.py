@@ -23,7 +23,7 @@ class WangSuWitnesses(unittest.TestCase):
         self.assertEqual((death['date_expression'],date['year']),('七年',471))
         self.assertTrue(relative_regnal_year_valid(date,source_age_number,chapters))
         bad = copy.deepcopy(date)
-        bad['narrative_era_scope']['era_ruler_person_id'] = 'hx8_st4_jdd'
+        bad['narrative_era_scope']['era_ruler_person_id'] = '3qs_nqa_ioa_AAAEK'
         self.assertFalse(relative_regnal_year_valid(bad,source_age_number,chapters))
         bad = dict(death,person_id=mother['person_id'])
         self.assertFalse(study.death_valid(bad,bad['evidence'][0],song,ROOT))

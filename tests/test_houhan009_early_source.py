@@ -25,7 +25,7 @@ class Houhan009EarlySource(unittest.TestCase):
  def test_one_whitewave_identity_distinct_from_linzong(self):
   p=next(p for p in self.c['paragraphs']if '黄巾郭泰' in p['text']);m=next(m for m in p['mentions']if m['surface']=='郭泰');self.assertEqual(m['person_id'],'zni_5qt_ep7');self.assertNotEqual(m['person_id'],'89b_78c_9d5')
  def test_homonymous_emperors_are_not_nearest_emperor(self):
-  p=next(p for p in self.c['paragraphs']if p['source_position']['unit_key']=='chuping01-note-08-1');a={m['surface']:m['person_id']for m in p['mentions']};self.assertEqual(a['安帝'],'7zd_hi5_fwe');self.assertNotEqual(a['安帝'],'s6y_280_81r');self.assertEqual(a['順帝'],a['敬宗'])
+  p=next(p for p in self.c['paragraphs']if p['source_position']['unit_key']=='chuping01-note-08-1');a={m['surface']:m['person_id']for m in p['mentions']};self.assertEqual(a['安帝'],'yqp_nlb_p1p_ACAOAAAAAAABA');self.assertNotEqual(a['安帝'],'dkn_ge4_286_AAAAAAAFCC');self.assertEqual(a['順帝'],a['敬宗'])
  def test_wrong_fixed_raw_sha_rejected(self):
   p=copy.deepcopy(self.c['paragraphs'][0]);p['source_position']['raw_file_sha256']='0'*64
   with self.assertRaises(ValueError):self.project(p)

@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "id": "x8q_2uu_vfw_A",
+  "canonical_person_id": "x8q_2uu_vfw_A",
+  "label": "邁〔峙子、憲嗣〕",
+  "identity_note": "峙父子關係明文；憲以之為嗣為宗祧傳承，不推生父、法律收養或生母。 本批已暫登本來源身份；未定跨篇同指不作等同合併，本批未新增關係斷言。",
+  "review": "ai_provisional",
+  "names": [
+    "邁"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 35,
+      "category": "",
+      "title": "裴楷及附傳近系",
+      "paragraph_id": "c-jinshu-035-peikai-family:p015",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-035-peikai-family:p015"
+      ],
+      "mention_ids": [
+        "c-jinshu-035-peikai-family:p015:m0046"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-035-peikai-family:p015:m0046": "c-jinshu-035-peikai-family:p015"
+      },
+      "mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+          "mention_ids": [
+            "c-jinshu-035-peikai-family:p015:m0046"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "chapter_id": "c-jinshu-035-peikai-family",
+      "source_id": "s-jinshu-035-peikai-ws2506399",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/035-pei-family.json",
+      "quote_span": [
+        11,
+        50
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-035-peikai-family",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-035",
+      "source_id": "s-jinshu-035-peikai-ws2506399",
+      "chapter_ref": "data/corpus/jinshu/035-pei-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin035-pei-mai-father",
+      "subject_person_id": "x8q_2uu_vfw_A",
+      "predicate": "father",
+      "object_person_id": "x8q_2uu_vfw",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p015",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p015:m0044",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "deceased_subject_clansmans_son_successor",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p015:m0000",
+            "clansman": "c-jinshu-035-peikai-family:p015:m0044",
+            "son": "c-jinshu-035-peikai-family:p015:m0046"
+          },
+          "clause_start": 35,
+          "clause_end": 50,
+          "paragraph_sha256": "a3529d90ba0ca954586e565c973a4df80c28869bd8dbc7bce7db91e6788ddff7",
+          "revision_id": 2506399
+        },
+        "lineage": "paternal"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jin035-pei-mai-successor",
+      "subject_person_id": "x8q_2uu_vfw_A",
+      "predicate": "ritual_successor_of",
+      "object_person_id": "nx3_l5c_jlj_AD",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p015",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p015:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "為嗣",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "deceased_subject_clansmans_son_successor",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p015:m0000",
+            "clansman": "c-jinshu-035-peikai-family:p015:m0044",
+            "son": "c-jinshu-035-peikai-family:p015:m0046"
+          },
+          "clause_start": 35,
+          "clause_end": 50,
+          "paragraph_sha256": "a3529d90ba0ca954586e565c973a4df80c28869bd8dbc7bce7db91e6788ddff7",
+          "revision_id": 2506399
+        },
+        "succession_kind": "clansmans_named_son_weisi",
+        "legal_adoption_status": "not_stated",
+        "parentage_inference": "not_inferred"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "nx3_l5c_jlj_AD": "裴憲",
+    "x8q_2uu_vfw": "峙〔憲族人、邁父〕",
+    "x8q_2uu_vfw_A": "邁〔峙子、憲嗣〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "x8q_2uu_vfw_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin035-pei-mai-father",
+      "subject_person_id": "x8q_2uu_vfw_A",
+      "predicate": "father",
+      "object_person_id": "x8q_2uu_vfw",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p015",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p015:m0044",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "deceased_subject_clansmans_son_successor",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p015:m0000",
+            "clansman": "c-jinshu-035-peikai-family:p015:m0044",
+            "son": "c-jinshu-035-peikai-family:p015:m0046"
+          },
+          "clause_start": 35,
+          "clause_end": 50,
+          "paragraph_sha256": "a3529d90ba0ca954586e565c973a4df80c28869bd8dbc7bce7db91e6788ddff7",
+          "revision_id": 2506399
+        },
+        "lineage": "paternal"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jin035-pei-mai-successor",
+      "subject_person_id": "x8q_2uu_vfw_A",
+      "predicate": "ritual_successor_of",
+      "object_person_id": "nx3_l5c_jlj_AD",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-035",
+          "source_id": "s-jinshu-035-peikai-ws2506399",
+          "chapter_id": "c-jinshu-035-peikai-family",
+          "paragraph_id": "c-jinshu-035-peikai-family:p015",
+          "subject_person_mention_id": "c-jinshu-035-peikai-family:p015:m0046",
+          "object_person_mention_id": "c-jinshu-035-peikai-family:p015:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/035-pei-family.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "為嗣",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "deceased_subject_clansmans_son_successor",
+          "roles": {
+            "head": "c-jinshu-035-peikai-family:p015:m0000",
+            "clansman": "c-jinshu-035-peikai-family:p015:m0044",
+            "son": "c-jinshu-035-peikai-family:p015:m0046"
+          },
+          "clause_start": 35,
+          "clause_end": 50,
+          "paragraph_sha256": "a3529d90ba0ca954586e565c973a4df80c28869bd8dbc7bce7db91e6788ddff7",
+          "revision_id": 2506399
+        },
+        "succession_kind": "clansmans_named_son_weisi",
+        "legal_adoption_status": "not_stated",
+        "parentage_inference": "not_inferred"
+      },
+      "interpretation_note": "只記完整原文所述及限定的上下文指涉；不由婚配、排行或宗祧承繼推未載生母、父系世距或法律收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

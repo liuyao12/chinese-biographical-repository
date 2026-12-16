@@ -14,9 +14,9 @@ def load(relative):
 
 class NanshiWangEmpresses(unittest.TestCase):
     def test_mothers_and_empresses_dowager(self):
-        six = {'iwn_c2g_zvh', 'y7i_swu_xgh', 'hx8_st4_jdd_C', 'hx8_st4_jdd_D',
-               'hx8_st4_jdd_E', 'hx8_st4_jdd_F'}
-        two = {'cti_o52_4nz_B', 'cti_o52_4nz_C'}
+        six = {'3qs_nqa_ioa_AAAEKP', '3qs_nqa_ioa_AAAEKR', '3qs_nqa_ioa_AAAEKC', '3qs_nqa_ioa_AAAEKD',
+               '3qs_nqa_ioa_AAAEKE', '3qs_nqa_ioa_AAAEKF'}
+        two = {'3qs_nqa_ioa_AAAEIB', '3qs_nqa_ioa_AAAEIC'}
         for witness in ('', '-izumo'):
             for slug, children in [('wangxianyuan', six), ('wangzhenfeng', two)]:
                 path = f'corpus/nanshi/011-{slug}{witness}'
@@ -29,7 +29,7 @@ class NanshiWangEmpresses(unittest.TestCase):
             marks = para['mentions'] + [r for r in chapter['annotation']['person_reference_occurrences']
                                         if r['paragraph_id'] == para['id']]
             dowagers = sorted((r['start'], r['person_id']) for r in marks if r['surface'] == '皇太后')
-            self.assertEqual([pid for _, pid in dowagers], ['bfe_7hz_jcb', SUBJECTS['wangxianyuan']])
+            self.assertEqual([pid for _, pid in dowagers], ['sde_n8n_9ko_A', SUBJECTS['wangxianyuan']])
 
     def test_distinguish_deaths_and_time_expressions(self):
         for witness in ('', '-izumo'):

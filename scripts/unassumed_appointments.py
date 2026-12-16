@@ -290,7 +290,7 @@ def unassumed_appointment_valid(proposal, chapter):
         expected = {'鎮軍將軍':'曆', '荊州刺史':'曆', '南蠻校尉':'領'}
         term = expected.get(role['surface'])
         if (not term or p['id'] != 'c-jinshu-043-shanjian:line050' or p['source_position']['revision_id'] != 2618531
-                or person['person_id'] != '82k_3oi_qf8' or (appointment['surface'], refusal['surface']) != (term, '不行')
+                or person['person_id'] != 'let_bbo_dbf_AE' or (appointment['surface'], refusal['surface']) != (term, '不行')
                 or p['text'].count(clause) != 1):
             return False
         pos = p['text'].index(clause)
@@ -300,7 +300,7 @@ def unassumed_appointment_valid(proposal, chapter):
         clause = '後除太常卿，以疾不就'
         return (p.get('source_position', {}).get('revision_id') == 2618531
                 and p['id'] == 'c-jinshu-043-shantao:line023' and p['text'].startswith(clause)
-                and person['person_id'] == '96a_987_925' and '濤年逾耳順' in p['text']
+                and person['person_id'] == 'let_bbo_dbf_A' and '濤年逾耳順' in p['text']
                 and (role['start'], role['end'], role['surface']) == (2, 5, '太常卿')
                 and (appointment['start'], appointment['end'], appointment['surface']) == (1, 2, '除')
                 and (refusal['start'], refusal['end'], refusal['surface']) == (8, 10, '不就'))
@@ -318,7 +318,7 @@ def unassumed_appointment_valid(proposal, chapter):
         verbs.append('領')
     if (appointment['surface'] in ('用為', '用爲') and appointment['end'] == role['start']
             and p['text'][role['end']:refusal['start']] in ('，', '') and refusal['surface'] == '固辭年老'
-            and person['surface'] == '璟' and person['person_id'] == '684_eaa_511_AAA'
+            and person['surface'] == '璟' and person['person_id'] == 'aa6_83c_juy_ABDAAA'
             and role['surface'] == '侍中' and p['text'][appointment['start']-2:appointment['start']] == '高祖'
             and chapter['id'] in ('c-liangshu-050-xiezheng', 'c-liangshu-050-xiezheng-wyd')):
         verbs.append(appointment['surface'])

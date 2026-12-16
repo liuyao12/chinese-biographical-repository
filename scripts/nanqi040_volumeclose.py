@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanqishu-040-twentythree-sons', 'c-nanqishu-040-wudi-appraisal', 'c-hanshu-051-luwenshu-qi040')
 F='source-evidence/nanqi040-volumeclose/frames.json'
-FS='6a9e40fb85f8f410548d18acc9cc60517f565316b4c0a17b4d807f6333ad4698'
+FS='22c1b16240b2bc090814f95977f13d86eda9e55f85fadf6a13beb65db2d61de5'
 R='source-evidence/nanqi040-volumeclose/reading.json'
 RS='1f00e71e9c8351b0bc6a84e795c63375881284b6074e514aba7bc99909ced5ba'
 PROPOSALS={}

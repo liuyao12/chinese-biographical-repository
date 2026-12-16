@@ -24,7 +24,7 @@ class WanglingSource(unittest.TestCase):
  def test_letter_zi_addresses_taifu_not_biological_son(self):
   p=self.ps['unit010'];st=p['text'].index('活我者子')+3;m=next(m for m in p['mentions']if m['start']==st);self.assertEqual(m['person_id'],'dkn_ge4_286_AAAA')
  def test_wang_yu_distinct_from_song_person(self):
-  m=next(m for m in self.ps['unit009']['mentions']if m['surface']=='王彧');self.assertNotEqual(m['person_id'],'1tc_q18_x7v')
+  m=next(m for m in self.ps['unit009']['mentions']if m['surface']=='王彧');self.assertNotEqual(m['person_id'],'q7m_r8k_2vn_F')
  def test_dengai_reflexive_not_nearest_zhugeke(self):
   p=self.ps['appraisal'];st=p['text'].index('不能近自見')+3;m=next(m for m in p['mentions']if m['start']==st);self.assertEqual(m['person_id'],'i24_42d_pzh')
 if __name__=='__main__':unittest.main()

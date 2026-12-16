@@ -15,7 +15,7 @@ class IdentityAlternativeBundles(unittest.TestCase):
         cls.case = next(d for d in d['decisions'] if d['id'].endswith('regency-addressee'))
     def test_valid_case_preserves_two_distinct_candidates(self):
         self.assertEqual(identity_alternative_errors(self.case, self.catalog[0]), [])
-        self.assertEqual(identity_participant_ids(self.case), {'xke_dj3_6ba_AAB', '84i_4jp_gmc'})
+        self.assertEqual(identity_participant_ids(self.case), {'xke_dj3_6ba_AAB', 'qpk_4pt_y6r_A'})
         self.assertEqual(self.case['confidence_level'], 'medium')
     def test_unknown_duplicate_empty_or_equated_alternative_is_rejected(self):
         for value in ['unknown-person', self.case['person_id'], []]:

@@ -33,7 +33,7 @@ test('each provisional reading has a CBR passage and each proposed year has a fi
 });
 
 test('preserve dated records, unresolved choices, name changes and anonymous kin', async () => {
-  const p = await data('profiles','0va_s3x_wb4');
+  const p = await data('profiles','qvt_eq1_lcf_AIJ');
   const r = directoryReading(p);
   assert.equal(directoryReading({...p, label:'蕭統母'}), null);
   assert.equal(directoryReading({...p, life_events:[]}), null);
@@ -48,18 +48,18 @@ test('preserve dated records, unresolved choices, name changes and anonymous kin
   assert.equal(readings.qvt_eq1_lcf_AE.year,undefined);
 });
 
-test('both routes to 蕭寶夤 keep the two reports and project the same death year', async () => {
-  for (const id of ['bni_9ky_npc','w4m_9tw_147_D']) {
-    const p = await data('profiles', id);
-    assert.equal(directoryReading(p).event, 'le-weishu010-baoyin-wangzhan');
-    assert(p.life_events.some(e => e.date_expression === '中興二年'));
-    assert.equal(toTreePerson(await data('summaries',id)).dYear,'530');
-  }
+test('the single 蕭寶夤 profile keeps both reports and projects the preferred death year', async () => {
+  const id = 'egx_xax_4ic_BCD';
+  const p = await data('profiles', id);
+  assert.equal(p.canonical_person_id, id);
+  assert.equal(directoryReading(p).event, 'le-weishu010-baoyin-wangzhan');
+  assert(p.life_events.some(e => e.date_expression === '中興二年'));
+  assert.equal(toTreePerson(await data('summaries',id)).dYear,'530');
 });
 
 test('the chart and panel show personal names and reserve reigns for rulers', async () => {
   for (const [id,name,year,ruled] of [
-    ['0va_s3x_wb4','統','531',false],['fo7_f8v_rmf','衍','549',true],['qvt_eq1_lcf_A','順之','492',false]
+    ['qvt_eq1_lcf_AIJ','統','531',false],['qvt_eq1_lcf_AI','衍','549',true],['qvt_eq1_lcf_A','順之','492',false]
   ]) {
     const p = timelineProfile(await data('summaries',id));
     const t = toTreePerson(p);

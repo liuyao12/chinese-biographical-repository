@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangdan-gu-yan-wyd',)
 F='source-evidence/nan023-wangdan-wyd/frames.json'
-FS='0353bc2d745d7cfdac33fbf4f350ef1693ef53d5ff2cbe0c4405b964c01dcbc5'
+FS='309318adafa7fa505de4f8a92545148cccaac6520da6df1d73fef6b554a1466f'
 R='source-evidence/nan023-wangdan-wyd/reading.json'
 RS='7c31839dc25779c844829b22a131faf5dd5869bee9366f9b1aa31bf032f19f9d'
-PROPOSALS={'tp-nan023-print-fuguo': ('c-nanshi-023-wangdan-gu-yan-wyd:p003', '0ea919c18896fbf236faf18eed8e77ca40f6d9f475c0320c05fe35c48d460d6b', 'eef7ac82253ce5a75e1c71e12653b9b72b7c70a5b427c6f6929f0b68c638c7d8')}
+PROPOSALS={'tp-nan023-print-fuguo': ('c-nanshi-023-wangdan-gu-yan-wyd:p003', '0ea919c18896fbf236faf18eed8e77ca40f6d9f475c0320c05fe35c48d460d6b', 'e866d142bb85d1b671ca327f265040c4247d88f51e37a717e13af52514a2362d')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

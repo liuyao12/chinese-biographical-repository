@@ -14,16 +14,16 @@ test('render a complete surname without assigning the label initial to the recor
 });
 
 test('portraits are keyed by CBR identity and distinguish the artwork from the subject', () => {
-  const sample = profileEmblem('6qq_rkp_x1d','李','李世民');
+  const sample = profileEmblem('qwt_zhw_3ki_AИ','李','李世民');
   assert.match(sample.image,/TangTaizongP/);
   assert.equal(sample.sources.length,3);
-  assert.match(portraitSources('6qq_rkp_x1d'),/明人繪/);
+  assert.match(portraitSources('qwt_zhw_3ki_AИ'),/明人繪/);
   assert.equal(profileEmblem('53v_rdd_jrj').credit,'清人繪');
   assert.match(profileEmblem('ce8_yhf_283_AAAAAA').credit,/傳唐/);
   assert.equal(profileEmblem('30f_010_724','楊','楊廣').image,'');
   assert.equal(profileEmblem('private','李','李世民').image,'');
   assert.equal(profileEmblem('constructor').image,'');
-  const markup = portraitHTML('6qq_rkp_x1d','李','private note');
+  const markup = portraitHTML('qwt_zhw_3ki_AИ','李','private note');
   assert.doesNotMatch(markup,/private note/);
   assert.match(markup,/referrerpolicy="no-referrer"/);
 });

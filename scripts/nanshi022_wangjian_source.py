@@ -8,7 +8,7 @@ CIDS=('c-nanshi-022-wangjian', 'c-houhanshu-052-cuiyuan-wangjian', 'c-nanqishu-0
 UNITS='source-evidence/nanshi022-wangjian-digital/units.json'
 UNITS_SHA='df4c77ea5b097b662410082347fed757c6b69d7bf508d1f6b67941132adf9fa3'
 FRAMES='source-evidence/nanshi022-wangjian-digital/kinship-frames.json'
-FRAMES_SHA='1fffecc29fc5f52418a3ceb82cff420a29ed18d7a19c5aebec680f3c5d7f41f8'
+FRAMES_SHA='c61cd3546c020e0810f3616ee2ff60bf0cd45b61185d76d4bf0b0a649f10079a'
 DEATHS='source-evidence/nanshi022-wangjian-digital/death-frames.json'
 DEATHS_SHA='94ad63f3eeada38e1c8f04030f37802342f7a8b295a113f3728da3d3e244e27d'
 QUOTES='source-evidence/nanshi022-wangjian-digital/parallel-quotes.json'
@@ -113,7 +113,7 @@ def award_valid(h,ch,events,root):
         death=events[b['death_event_id']]
         att,=h['attestations']
         return (h['status']=='source_attested'and h['mode']==mode and h['kind']==kind and b['kind']=='nan22jian_funeral_award'
-                and b['source_term']==term and b['source_anchor']==anchor(term)and b['issuer_person_reference_id']==r['id']and r['person_id']=='kix_r92_2ed'
+                and b['source_term']==term and b['source_anchor']==anchor(term)and b['issuer_person_reference_id']==r['id']and r['person_id']=='47p_kjh_ez7_I'
                 and b['recipient_person_mention_id']==att['person_mention_id']==m['id']and m['person_id']==h['person_id']==death['person_id']=='7r6_k52_qji_ABAAAAEAA'
                 and b['death_term']==death['source_term']=='薨'and death_valid(death,death['evidence'][0],ch,root)
                 and b['evidence']==h['evidence']==[e]and att['usage']=='posthumous_usage'and all(att[k]==val for k,val in anchor(h['title']).items())

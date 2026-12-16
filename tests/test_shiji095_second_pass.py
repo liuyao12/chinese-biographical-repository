@@ -13,7 +13,7 @@ class FanLiCourtIdentityTests(unittest.TestCase):
 
     def test_hongmen_and_court_people_follow_shared_events(self):
         p=self.paragraph('095',3)
-        for name,pid in [('項伯','cyi_wjz_uxt'),('項莊','nsa_bp5_1dk'),('張良','ea5_zvr_hlp')]:self.assertEqual(self.ids(p,name),{pid})
+        for name,pid in [('項伯','cyi_wjz_uxt'),('項莊','nsa_bp5_1dk'),('張良','31t_28w_hda_A')]:self.assertEqual(self.ids(p,name),{pid})
         p=self.paragraph('095',9)
         for name,pid in [('陳平','i3f_9l9_g53'),('絳侯','koy_6jg_gcc'),('呂后','i30_mjq_6q8_A')]:self.assertEqual(self.ids(p,name),{pid})
         self.assertEqual(self.ids(self.paragraph('095',8),'趙高'),{'0xx_ozc_454'})
@@ -159,7 +159,7 @@ class FanLiCrossChapterFamilyTests(unittest.TestCase):
         spouses=set()
         for a in allrows:
             if a['predicate']=='spouse' and 'nad_18h_5jc' in (a['subject_person_id'],a['object_person_id']):spouses.update({a['subject_person_id'],a['object_person_id']}-{'nad_18h_5jc'})
-        self.assertEqual(spouses,{'37j_16p_7n8_AAA','5dd_l1c_6g8'})
+        self.assertEqual(spouses,{'37j_16p_7n8_AAA','8s7_pof_xsh_A'})
         mothers=[a for a in allrows if a['id'] in ('a-shiji049-049','a-shiji049-050','a-shiji049-051')]
         self.assertEqual(len(mothers),3)
         self.assertTrue(all(a['object_person_id']=='6d6_eg1_o3a_A' and 'birth_order' not in a['qualifiers'] for a in mothers))

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangqing', 'c-liangshu-046-dukans-family-context', 'c-chenshu-009-ouyangwei-family-context', 'c-nanshi-064-dukan-wife-wang')
 F='source-evidence/nanshi024-wangqing/frames.json'
-FS='c7a1b84f5824f74523c8658840206689537e3c5c73ea407d27ac8a9e5419c958'
+FS='a3dae9fa0931533b37247d4ce6915e7bcec4220fd0add5456de012916ad16ef5'
 R='source-evidence/nanshi024-wangqing/reading.json'
 RS='f7508162912cdeaec8426655d7e3d945c2984c5732f40f906a65c7f8116e1c86'
 PROPOSALS={}

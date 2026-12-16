@@ -21,10 +21,10 @@
 
 | 對應人物 | CBR ID | 本批來源 |
 | --- | --- | --- |
-| 劉秀 | `6c9_c43_555` | 《後漢書》卷二與卷十上 |
-| 劉莊 | `rdh_7yg_9xk` | 卷二、卷三與卷十上 |
+| 劉秀 | `yqp_nlb_p1p_ACAOAAAAA` | 《後漢書》卷二與卷十上 |
+| 劉莊 | `yqp_nlb_p1p_ACAOAAAAAA` | 卷二、卷三與卷十上 |
 | 陰麗華 | `pdw_8ej_kps` | 卷二與卷十上 |
-| 劉炟 | `vag_o4u_1hl` | 卷三與卷十上 |
+| 劉炟 | `yqp_nlb_p1p_ACAOAAAAAAA` | 卷三與卷十上 |
 | 明德馬皇后 | `zba_hzr_ebw_A` | 卷十上 |
 | 賈貴人 | `j6o_yei_mtu` | 卷三與卷十上 |
 

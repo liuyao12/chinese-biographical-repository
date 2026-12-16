@@ -1,7 +1,7 @@
 """明敬皇后的婚配、身後贈號及同句父母受贈。"""
 
 WIFE = 'gjl_f5h_2a6_A'
-EMPEROR = 'w4m_9tw_147'
+EMPEROR = 'egx_xax_4ic_BC'
 FATHER = 'gjl_f5h_2a6'
 MOTHER = 'q20_pas_ain'
 CHAPTERS = {

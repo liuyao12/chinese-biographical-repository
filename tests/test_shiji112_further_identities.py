@@ -13,7 +13,7 @@ class FurtherExemplars(unittest.TestCase):
   self.assertEqual(pid('112',15,'陶朱'),pid('041',20,'范蠡'));self.assertIn('於是自謂陶朱公',para('041',20)['text']);self.assertEqual(pid('112',15,'猗頓'),pid('129',10,'猗頓'));self.assertNotEqual(pid('112',15,'陶朱'),pid('112',15,'猗頓'))
  def test_ancient_royal_names_do_not_use_han_or_yan_kings(self):
   for k in [16,18]:self.assertEqual(pid('112',k,'成'),'qna_m75_pj8');self.assertEqual(pid('112',k,'康'),'nek_dsn_nih')
-  self.assertEqual(pid('112',16,'湯'),'tpz_x3m_e0h');self.assertEqual(pid('112',16,'武'),'y4i_pjk_4gn_AA');self.assertNotEqual(pid('112',16,'武'),pid('112',2,'天子'));self.assertNotEqual(pid('112',16,'康'),'jo4_4bf_0ra_A');self.assertEqual(pid('112',29,'夏禹'),'6ip_dr3_fbl')
+  self.assertEqual(pid('112',16,'湯'),'ea8_yum_lvj_AAAAAAAAAAAAA');self.assertEqual(pid('112',16,'武'),'y4i_pjk_4gn_AA');self.assertNotEqual(pid('112',16,'武'),pid('112',2,'天子'));self.assertNotEqual(pid('112',16,'康'),'jo4_4bf_0ra_A');self.assertEqual(pid('112',29,'夏禹'),'iqs_91w_s5e_ABABA')
  def test_literary_xiangru_is_not_lins_or_buyis_son(self):
   self.assertEqual(pid('112',30,'相如'),pid('117',1,'司馬相如'));self.assertNotEqual(pid('112',30,'相如'),pid('117',1,'藺相如'));self.assertNotEqual(pid('112',30,'相如'),pid('103',20,'相如'))
  def test_zhaoyu_law_and_shaofu_are_not_warring_states_adviser(self):

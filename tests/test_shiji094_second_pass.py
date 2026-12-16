@@ -48,11 +48,11 @@ class TianDanIdentityTests(unittest.TestCase):
         self.assertEqual(self.ids(self.paragraph('094',3),'魏王'),{'kez_re1_kcr'})
         self.assertEqual(self.ids(self.paragraph('094',3),'魏王咎'),{'kez_re1_kcr'})
         self.assertEqual(self.ids(self.paragraph('094',4),'項梁'),{'5xt_rg8_7zs_A'})
-        self.assertEqual(self.ids(self.paragraph('094',5),'楚懷王'),{'c2w_s7g_en0_*A'})
+        self.assertEqual(self.ids(self.paragraph('094',5),'楚懷王'),{'42z_cse_1ka_AA*A'})
         p=self.paragraph('007',6)
         self.assertIn('自懷王入秦不反',p['text'])
         self.assertIn('求楚懷王孫心',p['text'])
-        self.assertEqual(self.ids(p,'懷王'),{'c2w_s7g_en0','c2w_s7g_en0_*A'})
+        self.assertEqual(self.ids(p,'懷王'),{'42z_cse_1ka_AA','42z_cse_1ka_AA*A'})
 
     def test_tian_jian_xian_keeps_literal_characters_and_refusal_attribution(self):
         self.assertEqual(self.ids(self.paragraph('094',3),'田間'),{'27q_nw7_jv8'})

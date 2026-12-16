@@ -7,7 +7,7 @@ CID='c-nanshi-024-wangshaozhi-wyd'
 RAW='source-evidence/nanshi024-wangshaozhi-wyd/columns.txt'
 LEDGER='source-evidence/nanshi024-wangshaozhi-wyd/reading.json'
 FRAMES='source-evidence/nanshi024-wangshaozhi-wyd/frames.json'
-HASHES={'source-evidence/nanshi024-wangshaozhi-wyd/columns.txt': 'af3de450fdc0e9b276536e944f5eb2441b4e43d32c08efdad27bd6452c20a868', 'source-evidence/nanshi024-wangshaozhi-wyd/reading.json': '767562ca49ff23a2f31e176c1d7329fcc9c13b80329eeda7d7c0c53b7cfe9727', 'source-evidence/nanshi024-wangshaozhi-wyd/frames.json': 'ec5cfcb82522c989aabf043ab2306e7ed585b18305bf0aa1e10579de084485b8'}
+HASHES={'source-evidence/nanshi024-wangshaozhi-wyd/columns.txt': 'af3de450fdc0e9b276536e944f5eb2441b4e43d32c08efdad27bd6452c20a868', 'source-evidence/nanshi024-wangshaozhi-wyd/reading.json': '767562ca49ff23a2f31e176c1d7329fcc9c13b80329eeda7d7c0c53b7cfe9727', 'source-evidence/nanshi024-wangshaozhi-wyd/frames.json': 'd98f40dcbe8e066af9ed0aee711d936ebd88abbee52d441ae1215afad9943ee9'}
 
 def digest(text):
     return hashlib.sha256(text.encode()).hexdigest()

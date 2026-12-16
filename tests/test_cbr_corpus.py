@@ -265,7 +265,7 @@ class CorpusTests(unittest.TestCase):
         self.assertIn('外孫祖母關係須保留母系兩代與原句未名母親', v.validate(self.root))
 
     def test_inheritance_rejects_unrelated_predecessor(self):
-        self.change('corpus/shiji/111-titles.json', lambda d: next(h for h in d['holdings'] if 'inheritance' in h)['inheritance'].update(predecessor_person_id='5dd_l1c_6g8'))
+        self.change('corpus/shiji/111-titles.json', lambda d: next(h for h in d['holdings'] if 'inheritance' in h)['inheritance'].update(predecessor_person_id='8s7_pof_xsh_A'))
         self.assertIn('承爵判讀缺少相符的前任爵位、父子或原詞證據', v.validate(self.root))
     def test_inheritance_rejects_changed_rank(self):
         self.change('corpus/shiji/111-titles.json', lambda d: next(h for h in d['holdings'] if 'inheritance' in h)['inheritance'].update(resolved_title='長平侯'))
@@ -498,7 +498,7 @@ class CorpusTests(unittest.TestCase):
         p=self.root/'corpus/shiji/001.xml';p.write_text(p.read_text().replace('生而神靈','改竄正文',1))
         self.assertTrue(any('正文還原' in e for e in v.validate(self.root)))
     def test_unresolved_does_not_claim_person(self):
-        def mutate(d):next(m for p in d['paragraphs'] for m in p['mentions'] if m['kind']=='unresolved').update(person_id='8jz_o3s_obt')
+        def mutate(d):next(m for p in d['paragraphs'] for m in p['mentions'] if m['kind']=='unresolved').update(person_id='iqs_91w_s5e_A')
         self.change('corpus/shiji/001.json',mutate)
         self.assertTrue(any('不得暗選' in e for e in v.validate(self.root)))
     def test_cross_chapter_identity_needs_both_sources(self):
@@ -585,9 +585,9 @@ class CorpusTests(unittest.TestCase):
     def test_zhou_succession_preserves_explicit_generations(self):
         d=json.loads((self.root/'corpus/shiji/004-assertions.json').read_text())
         claims={(a['subject_person_id'],a['predicate'],a['object_person_id']) for a in d['assertions']}
-        self.assertIn(('ttx_okj_hbd','father','qk9_ejk_fnc'),claims)
-        self.assertIn(('ttx_okj_hbd','grandfather','f3g_x6y_1iy'),claims)
-        self.assertNotIn(('ttx_okj_hbd','father','f3g_x6y_1iy'),claims)
+        self.assertIn(('qk9_ejk_fnc_A','father','qk9_ejk_fnc'),claims)
+        self.assertIn(('qk9_ejk_fnc_A','grandfather','nek_dsn_nih_AAAAAAAAA'),claims)
+        self.assertNotIn(('qk9_ejk_fnc_A','father','nek_dsn_nih_AAAAAAAAA'),claims)
 
     def test_qin_sisters_keep_literal_kinship_and_anonymity(self):
         c=json.loads((self.root/'corpus/shiji/005.json').read_text())
@@ -698,7 +698,7 @@ class CorpusTests(unittest.TestCase):
         grandfather=p['text'].index('乃求楚懷王')+2
         grandson=p['text'].index('立以為楚懷王')+3
         mentions={m['start']:m for m in p['mentions']}
-        self.assertEqual(mentions[grandfather]['person_id'],'c2w_s7g_en0')
+        self.assertEqual(mentions[grandfather]['person_id'],'42z_cse_1ka_AA')
         self.assertNotEqual(mentions[grandfather]['person_id'],mentions[grandson]['person_id'])
         relation=next(a for a in json.loads((self.root/'corpus/shiji/007-assertions.json').read_text())['assertions'] if a['predicate']=='grandfather')
         self.assertEqual(relation['subject_person_id'],mentions[grandson]['person_id'])
@@ -744,7 +744,7 @@ class CorpusTests(unittest.TestCase):
         self.assertFalse(any(m['kind']=='person' and m['start']==a for m in p['mentions']))
         claims=json.loads((self.root/'corpus/shiji/007-assertions.json').read_text())['assertions']
         self.assertFalse(any(a['subject_person_id']=='ob7_g6i_7pp' and a['predicate'] in ('ancestor','father') for a in claims))
-        self.assertFalse(any(a['object_person_id']=='ddb_l4j_4j2' for a in claims))
+        self.assertFalse(any(a['object_person_id']=='iqs_91w_s5e_ABACAAAAB' for a in claims))
     def test_title_grant_is_separate_from_retrospective_attestation(self):
         holdings=json.loads((self.root/'corpus/shiji/007-titles.json').read_text())['holdings']
         h=next(h for h in holdings if h['title']=='赤泉侯')

@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KEEP = '20b_1c2_a06'
+KEEP = 'dkn_ge4_286_AAAAIAC'
 OLD = 'yt9_gts_k6b'
 DID = 'd-songshu060-chuwei-cross-chapter'
 

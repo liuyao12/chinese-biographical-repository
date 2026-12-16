@@ -32,7 +32,7 @@ class XinanyiNamesMessengers(unittest.TestCase):
   h=next(h for h in read('corpus/shiji/116-titles.json')['holdings']if h['id']=='th-shiji116-019');self.assertEqual((h['person_id'],h['title'],h['mode']),('b1y_l5y_xmz','王','attestation'));self.assertEqual(h['jurisdictions'][0]['source_name'],'滇');self.assertTrue(all(x['status']=='unknown'for x in h['effective_period'].values()));self.assertIn('王滇',h['evidence'][0]['quote'])
  def test_commentary_brother_claim_is_typed_but_not_a_family_edge(self):
   v=self.variant;self.assertEqual(reported_relationship_errors(v,self.para),[]);self.assertFalse(v['adopted']);self.assertEqual(v['reported_relationship']['object_generation_relative_to_subject'],0)
-  p=bundle('b1y_l5y_xmz',R);self.assertTrue(any(a['predicate']=='ancestor'and a['object_person_id']=='q8m_d0c_kq3'for a in p['relations']));self.assertFalse(any(a['predicate']=='brother'and a['object_person_id']=='q8m_d0c_kq3'for a in p['relations']))
+  p=bundle('b1y_l5y_xmz',R);self.assertTrue(any(a['predicate']=='ancestor'and a['object_person_id']=='0va_zus_2zt_A'for a in p['relations']));self.assertFalse(any(a['predicate']=='brother'and a['object_person_id']=='0va_zus_2zt_A'for a in p['relations']))
  def test_commentary_cannot_invert_age_or_promote_unadopted_claim(self):
   for change in ['age','adoption','generation']:
    v=copy.deepcopy(self.variant)

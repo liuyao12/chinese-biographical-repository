@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangliang', 'c-nanshi-041-bao-zhi-lineage', 'c-nanshi-047-jiangshi-maternal-kin', 'c-liangshu-019-yueai-guang-family')
 F='source-evidence/nan023-wangliang/frames.json'
-FS='20cff4d2e537d1127e443fd18cad7f686ed7e6cd0df89834b23f4e9203ab0bb6'
+FS='3699216cd21d8bed555b9f9cdae61577f085a0b318b26b4b8b389253cbf3fa48'
 R='source-evidence/nan023-wangliang/reading.json'
 RS='3b3a244d0a08a3b4433afeacf539f4953ca7c05afc1218ed01c4298f586a19fb'
 PROPOSALS={'tp-nan023-wangliang-shizhong': ('c-nanshi-023-wangliang:p005', 'b02a6d7d7878b5357ac07c26cb2d72a90bd41fb4f24c441d18584f15d77e6efa', '2cb6af313bcfa5f05d40de57369c4d126e679ca7064841262bfbacd7baac50b0'), 'tp-nan023-wangliang-shangshuling': ('c-nanshi-023-wangliang:p005', 'b02a6d7d7878b5357ac07c26cb2d72a90bd41fb4f24c441d18584f15d77e6efa', 'f15d2a4d03c94081c6d229e2273b79bdb0eb087783e0898abb8be65eddebb151')}

@@ -1114,8 +1114,10 @@ def _validate_uncached(root=ROOT):
         for chapter in chapters.values():
             errors.extend(unresolved_title_errors(chapter, pids))
         tree_decision_ids = set()
+        tree_decisions = []
         for path in (root / 'corpus').glob('*/family-tree-decisions.json'):
             record = json.loads(path.read_text())
+            tree_decisions.extend(record['decisions'])
             check(record.get('record_type') == 'family_tree_decision_set', '編輯世系集類型無效')
             for decision in record['decisions']:
                 check(decision['id'] not in tree_decision_ids, '編輯世系決定 ID 重複'); tree_decision_ids.add(decision['id'])
@@ -1151,11 +1153,24 @@ def _validate_uncached(root=ROOT):
                           and evidence['quote'] in hit[1]['text']
                           and chapters[hit[0]]['source_id'] == evidence['source_id'], '編輯世系引句或來源不符')
         assembly_path = root / 'registry/family-assemblies.json'
+        try:
+            from scripts.paternal_ids import father_links, matches, resolve_path
+        except ImportError:
+            from paternal_ids import father_links, matches, resolve_path
+        direct, _ = father_links(family_relations, tree_decisions, chapters.values())
+        for child, assertion in direct.items():
+            parent = assertion['object_person_id']
+            check(matches(child, parent), f'父子 ID 須逐代接合：{parent} → {child}（{assertion["id"]}），請執行 scripts/paternal_ids.py 核查下支')
         assembled_ids = {m['person_id'] for a in json.loads(assembly_path.read_text())['assemblies'] for m in a['members']} if assembly_path.exists() else set()
         for person in people:
             path = person.get('family_path')
             if path is None:
                 check(not (FAMILY.fullmatch(person['id']) and len(person['id']) > 11) or person['id'] in assembled_ids, '家族後代 ID 缺少有來源的親屬路徑')
+                continue
+            try:
+                path = resolve_path(person['id'], path, assertion_index, paragraphs)
+            except ValueError as exc:
+                errors.append(str(exc))
                 continue
             parent = path.get('ancestor_person_id', path.get('parent_person_id'))
             check(parent in pids and person['id'] != parent, '家族路徑所據親屬不存在或自環')

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-033-wangsengru', 'c-nanqishu-042-wangdeyuan-names', 'c-sanguozhi-013-wangsu-posthumous-rank')
 F='source-evidence/liang033-wangsengru/frames.json'
-FS='b50f82de2e6dce5afe9858023b72c69a9707b8a9a89db61df2bff758e468e8b1'
+FS='c662483664c28722e54803099e93adf9567f23843cfddd9ff9bc131064d11a35'
 R='source-evidence/liang033-wangsengru/reading.json'
 RS='f5b129d6b1d544f1b22856da8d4557be0c582c1c1453c3773860e679ea86927b'
 PROPOSALS={'tp-liang033-wangsengru-palace': ('c-liangshu-033-wangsengru:p003', '972c9fe630f955d8a799e962a761707307fff61548dc9682834b404e95315c81', 'a2e60024272fd38832c4c83e16bd5c48c979ed6477ef5238b6e53b81db0fb4ea')}

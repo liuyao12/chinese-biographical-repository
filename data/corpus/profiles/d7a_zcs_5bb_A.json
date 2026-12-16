@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "d7a_zcs_5bb_A",
+  "canonical_person_id": "d7a_zcs_5bb_A",
+  "label": "劉氏（劉悛女，蕭寶晊妃）",
+  "identity_note": "劉氏（劉悛女，蕭寶晊妃），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "妃"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 48,
+      "category": "",
+      "title": "南齊書卷四十八·劉繪、劉瑱",
+      "paragraph_id": "c-nanqishu-048-liuhui-complete:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-048-liuhui-complete:p006"
+      ],
+      "mention_ids": [
+        "c-nanqishu-048-liuhui-complete:p006:m0036"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-048-liuhui-complete:p006:m0036": "c-nanqishu-048-liuhui-complete:p006"
+      },
+      "mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+          "mention_ids": [
+            "c-nanqishu-048-liuhui-complete:p006:m0036"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-048",
+      "chapter_id": "c-nanqishu-048-liuhui-complete",
+      "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/048-liuhui-complete.json",
+      "quote_span": [
+        1,
+        69
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-048-liuhui-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-048",
+      "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+      "chapter_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi048-liqian-daughter",
+      "subject_person_id": "d7a_zcs_5bb_A",
+      "object_person_id": "d7a_zcs_5bb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "寶晊妃，悛女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-048",
+          "chapter_id": "c-nanqishu-048-liuhui-complete",
+          "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+          "paragraph_id": "c-nanqishu-048-liuhui-complete:p006",
+          "subject_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+          "object_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0038",
+          "quote_passage_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文只載女，無本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi048-xiaobaozhi-wife",
+      "subject_person_id": "egx_xax_4ic_BBA",
+      "object_person_id": "d7a_zcs_5bb_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寶晊妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-048",
+          "chapter_id": "c-nanqishu-048-liuhui-complete",
+          "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+          "paragraph_id": "c-nanqishu-048-liuhui-complete:p006",
+          "subject_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0002",
+          "object_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+          "quote_passage_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "寶晊妃與侍婢分別照錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "d7a_zcs_5bb": "劉悛（劉繪兄，太常）",
+    "d7a_zcs_5bb_A": "劉氏（劉悛女，蕭寶晊妃）",
+    "egx_xax_4ic_BBA": "蕭寶晊（安陸王緬子，湘東王）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "d7a_zcs_5bb_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi048-liqian-daughter",
+      "subject_person_id": "d7a_zcs_5bb_A",
+      "object_person_id": "d7a_zcs_5bb",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "寶晊妃，悛女也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-048",
+          "chapter_id": "c-nanqishu-048-liuhui-complete",
+          "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+          "paragraph_id": "c-nanqishu-048-liuhui-complete:p006",
+          "subject_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+          "object_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0038",
+          "quote_passage_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "原文只載女，無本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi048-xiaobaozhi-wife",
+      "subject_person_id": "egx_xax_4ic_BBA",
+      "object_person_id": "d7a_zcs_5bb_A",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寶晊妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-048",
+          "chapter_id": "c-nanqishu-048-liuhui-complete",
+          "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+          "paragraph_id": "c-nanqishu-048-liuhui-complete:p006",
+          "subject_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0002",
+          "object_person_mention_id": "c-nanqishu-048-liuhui-complete:p006:m0036",
+          "quote_passage_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "寶晊妃與侍婢分別照錄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

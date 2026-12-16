@@ -5,7 +5,7 @@ from pathlib import Path
 
 CIDS=('c-liangshu-021-wangtai-wangyun', 'c-liangshu-029-xiaoji-wangtai', 'c-nanshi-053-xiaozong-wangtai', 'c-liangshu-002-nanxu-wangtai')
 F='source-evidence/liang021-wangtai/frames.json'
-FS='b5c56836f8749420d97f35f2440af9976d5366bef5665e79a2491d2a343cc9a4'
+FS='e3bf9c09b548bfc1797f08e6c87b6668d14604aea8169e74ba77189aa0e75d70'
 R='source-evidence/liang021-wangtai/reading.json'
 RS='a89df28b311efd58aa5bda6d68fa50dc6fa6211f551dc41b8ae737ecfbaffcaf'
 

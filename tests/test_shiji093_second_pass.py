@@ -23,11 +23,11 @@ class HanLuIdentityTests(unittest.TestCase):
     def test_new_huaiwang_is_not_earlier_captive_king(self):
         p = self.paragraph('093', 'p001')
         self.assertEqual(self.ids(p, '項梁'), {'5xt_rg8_7zs_A'})
-        self.assertEqual(self.ids(p, '懷王'), {'c2w_s7g_en0_*A'})
+        self.assertEqual(self.ids(p, '懷王'), {'42z_cse_1ka_AA*A'})
         q = self.paragraph('007', 'p006')
         self.assertIn('自懷王入秦不反', q['text'])
         self.assertIn('求楚懷王孫心', q['text'])
-        self.assertEqual(self.ids(q, '懷王'), {'c2w_s7g_en0', 'c2w_s7g_en0_*A'})
+        self.assertEqual(self.ids(q, '懷王'), {'42z_cse_1ka_AA', '42z_cse_1ka_AA*A'})
     def test_baideng_people_and_short_names_use_scoped_evidence(self):
         p = self.paragraph('093', 'p005')
         self.assertEqual(self.ids(p, '冒頓'), {'wjt_htu_081_A'})
@@ -173,7 +173,7 @@ class HanLuIdentityTests(unittest.TestCase):
     def test_lvhou_gaohou_and_weigong_have_contextual_identities(self):
         self.assertEqual(self.ids(self.paragraph('093', 'p011'), '呂后'), {'i30_mjq_6q8_A'})
         self.assertEqual(self.ids(self.paragraph('093', 'p012'), '高后'), {'i30_mjq_6q8_A'})
-        self.assertEqual(self.ids(self.paragraph('093', 'p020'), '魏公子'), {'h8u_hld_5su'})
+        self.assertEqual(self.ids(self.paragraph('093', 'p020'), '魏公子'), {'eva_gs1_9n5_AAAAAB'})
         decisions = json.loads((ROOT / 'corpus/shiji/093-equivalences.json').read_text())['decisions']
         for key in ('lvhou', 'gaohou', 'weigong'):
             d = next(d for d in decisions if d['id'] == 'eq-shiji093-lvhou-weigong-' + key)

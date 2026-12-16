@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangyuezhi', 'c-songshu-092-wangyue')
 F='source-evidence/nanshi024-wangyuezhi/frames.json'
-FS='7f071e75a0af9bc13b4d669b159894e3ae81f2ac735741847b4c05923956b617'
+FS='6f3042984b9faafb145806ffac3063b0c7513beddb1d4d9dc1dc9746d4befa21'
 R='source-evidence/nanshi024-wangyuezhi/reading.json'
 RS='c09efd7ea89e3e9b107587edb01b1b62bcac8186ad2b59f034403216634cff6c'
 PROPOSALS={}
@@ -82,8 +82,8 @@ def song_death_era_scope(date, chapter):
         refs = {r['id']:r for r in chapter['annotation']['person_reference_occurrences']}
         ruler = refs[scope['polity_reference_id']]
         subject = mentions[scope['unit_subject_mention_id']]
-        person = '326_faf_cd3_*AA'
-        if (ruler['surface'], ruler['start'], ruler['person_id']) != ('太宗', 0, 'cti_o52_4nz'):
+        person = '2hq_5un_2av_A*AA'
+        if (ruler['surface'], ruler['start'], ruler['person_id']) != ('太宗', 0, '3qs_nqa_ioa_AAAEI'):
             return False
         if (binding['record_id'] != 'le-nanshi024-wangyuezhi-song-death'
                 or binding['subject_mention_id'] != subject['id']

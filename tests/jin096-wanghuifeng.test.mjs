@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const file=p=>readFileSync(new URL('../'+p,import.meta.url)), read=p=>JSON.parse(file(p));
 const q=read('source-evidence/jin096-wanghuifeng/reading.json');
 const inv=read('data/corpus/six-dynasties-biographies.json');
-const id='y5y_cch_05n',prince='74e_68c_9ae',parent='b0c_13f_c3a';
+const id='kwx_czc_d4c_AD',prince='dkn_ge4_286_AAAAIAEA',parent='kwx_czc_d4c_A';
 test('題目分錄、殿本五上及固定見證逐字對照',()=>{
   const row=inv.biographies.find(r=>r.book_id==='b-jinshu-096'&&r.title==='湣懷太子妃王惠風');
   assert.ok(row.full_text&&row.first_pass&&row.item_reviewed&&row.entry_checked);

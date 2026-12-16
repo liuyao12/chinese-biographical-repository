@@ -65,7 +65,7 @@ class HanxinIdentityTests(unittest.TestCase):
 
     def test_zhangliang_grant_and_julu_dispute_keep_parallel_accounts(self):
         p = self.paragraph('092', 'p016')
-        self.assertEqual(self.ids(p, '張良'), {'ea5_zvr_hlp'})
+        self.assertEqual(self.ids(p, '張良'), {'31t_28w_hda_A'})
         self.assertIn('語在淮陰事中', self.paragraph('055', 'p016')['text'])
         p = self.paragraph('092', 'p019')
         self.assertEqual(self.ids(p, '張黶'), {'h1w_580_5oa'})
@@ -78,7 +78,7 @@ class HanxinIdentityTests(unittest.TestCase):
         p = self.paragraph('092', 'p019')
         self.assertEqual(self.ids(p, '大夫種'), {'gu2_fde_5bw'})
         self.assertEqual(self.ids(p, '范蠡'), {'yhm_h9f_8p0'})
-        self.assertEqual(self.ids(p, '句踐'), {'i7a_22p_qda'})
+        self.assertEqual(self.ids(p, '句踐'), {'0lu_mmj_s8t_A'})
         self.assertIn('身死亡', p['text'])
         self.assertIn('種遂自殺', self.paragraph('041', 'p013')['text'])
         self.assertIn('范蠡浮海出齊', self.paragraph('041', 'p020')['text'])
@@ -99,10 +99,10 @@ class HanxinIdentityTests(unittest.TestCase):
 
     def test_ancient_allusions_and_zhou_founders_have_scoped_identities(self):
         p = self.paragraph('092', 'p020')
-        self.assertEqual(self.ids(p, '舜'), {'ddb_l4j_4j2'})
-        self.assertEqual(self.ids(p, '禹'), {'6ip_dr3_fbl'})
+        self.assertEqual(self.ids(p, '舜'), {'iqs_91w_s5e_ABACAAAAB'})
+        self.assertEqual(self.ids(p, '禹'), {'iqs_91w_s5e_ABABA'})
         self.assertEqual(self.ids(p, '孟賁'), {'dwv_5hn_680'})
-        self.assertEqual(self.ids(self.paragraph('092', 'p026'), '堯'), {'oho_r3f_c6y'})
+        self.assertEqual(self.ids(self.paragraph('092', 'p026'), '堯'), {'iqs_91w_s5e_AAAAB'})
         p = self.paragraph('092', 'p027')
         self.assertEqual(self.ids(p, '周'), {'y4i_pjk_4gn_AD'})
         self.assertEqual(self.ids(p, '召'), {'7m7_qvm_4oj'})

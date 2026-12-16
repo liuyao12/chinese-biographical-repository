@@ -13,11 +13,11 @@ let request = 0;
 
 // Study links describe the scope of the essays, not genealogical assertions.
 const tangStudies = new Map([
-  ...['2b3_f0j_0m0_W', 'b5k_p1i_l80', 'jfc_60h_qc4', 'kyi_irf_07b'].map(id => [id, 'dou']),
-  ...['6qq_rkp_x1d_Q', 'vm8_svj_ybr', '5zm_9fi_d2k'].map(id => [id, 'suian']),
-  ...['6qq_rkp_x1d_P', 'bcd_tek_7jh', 'd3o_c06_5hf'].map(id => [id, 'nanping']),
-  ...['6qq_rkp_x1d_T', 'moi_onc_35r', 'ei2_ock_rn4', '2b3_f0j_0m0_X'].map(id => [id, 'chai']),
-  ...['6qq_rkp_x1d_Φ', 'wt2_qfn_kqm', 'q5x_ixn_ueb', '6qq_rkp_x1d_Π', 'xja_vv8_8y1', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
+  ...['qwt_zhw_3ki_AW', 'b5k_p1i_l80', 'kyi_irf_07b_A', 'kyi_irf_07b'].map(id => [id, 'dou']),
+  ...['qwt_zhw_3ki_AИQ', 'vm8_svj_ybr', '5zm_9fi_d2k'].map(id => [id, 'suian']),
+  ...['qwt_zhw_3ki_AИP', 'bcd_tek_7jh', 'd3o_c06_5hf'].map(id => [id, 'nanping']),
+  ...['qwt_zhw_3ki_AИT', 'moi_onc_35r', 'ei2_ock_rn4', 'qwt_zhw_3ki_AX'].map(id => [id, 'chai']),
+  ...['qwt_zhw_3ki_AИΦ', 'wt2_qfn_kqm', 'q5x_ixn_ueb', 'qwt_zhw_3ki_AИΠ', 'hsp_cfg_906_B', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
 ]);
 
 function setReturnLink(person) {

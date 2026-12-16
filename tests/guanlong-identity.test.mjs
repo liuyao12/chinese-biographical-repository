@@ -9,7 +9,7 @@ test('Guanlong consort and the Sui family trace to the same 宇文述', async ()
   const fatherId = 'zyu_yrx_2pz';
   const [father, consort, huaji, ancestry, registry] = await Promise.all([
     summary(fatherId),
-    summary('6gq_ul8_fue'),
+    summary('zyu_yrx_2pz_B'),
     summary('zyu_yrx_2pz_A'),
     read('corpus/xintangshu/079-yuwen-shu-identities.json'),
     read('registry/persons.json'),
