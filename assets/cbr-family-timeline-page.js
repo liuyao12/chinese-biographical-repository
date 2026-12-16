@@ -5,7 +5,6 @@ import {loadPersonSummary} from './person-summary.js';
 import {timelineName, timelineURL} from './cbr-family-timeline.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineProfile} from './cbr-timeline-events.js';
-import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
 import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
 import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
@@ -273,32 +272,15 @@ function siblingRows(profile) {
   return rows;
 }
 
-function eventsHTML(profile) {
-  const events = profile.timelineEvents;
+function eventSources(profile) {
+  const notes = [];
   if (profile.honourSource && profile.posthumousImperial) {
-    const [book, url] = profile.honourSource;
-    return '<p class="timeline-events">' + ui('Sources') + ' · <a href="' + h(url) + '">《' + h(book) + '》</a></p>';
+    const [book,url] = profile.honourSource;
+    notes.push('<a href="' + h(url) + '">《' + h(book) + '》</a>');
   }
-  if (!events.length) return '';
-  const items = events.map(event => {
-    const {name,title,startYear,endYear,posthumous,passages} = event;
-    const color = getEventColors(event,true).edge;
-    const kind = event.holdingMode === 'posthumous_naming' ? ui('Posthumous name') :
-      event.holdingMode === 'posthumous_enfeoffment' ? ui('Posthumous enfeoffment') :
-      posthumous ? ui('Posthumous grant') :
-      name === '皇帝' ? ui('Reign') : h(name);
-    const style = title && title !== name && title !== '皇帝' ? ' · ' + h(title) : '';
-    const dates = [startYear, ...(endYear === startYear ? [] : [endYear])].map((year,i) => {
-      const date = h(yearLabel(year));
-      return passages ? '<a href="shiji.html#chapter=6&passage=' + encodeURIComponent(passages[i]) + '">' + date + '</a>' : date;
-    });
-    return '<li><span><i style="--event-color:' + h(color) + '"></i>' + kind + style + '</span>' +
-      '<small>' + dates.join('–') + (event.cbrHoldingId || event.holdingMode || event.nameChange ? ' · CBR' : '') + '</small></li>';
-  });
-  const note = events.some(e => e.source) ? ui('Jiāpu historical examples · Chinese calendar years') :
-    events.some(e => e.passages) ? ui('Shiji 6 · editorial year alignment') : '';
-  return '<section class="timeline-events"><h3>' + ui('Personal events') + '</h3><ul class="timeline-holdings">' +
-    items.join('') + '</ul>' + (note ? '<small>' + note + '</small>' : '') + '</section>';
+  if (profile.timelineEvents.some(e => e.source)) notes.push(ui('Jiāpu historical examples · Chinese calendar years'));
+  if (profile.timelineEvents.some(e => e.passages)) notes.push(ui('Shiji 6 · editorial year alignment'));
+  return notes.length ? '<p class="note">' + notes.join(' · ') + '</p>' : '';
 }
 
 function summaryHTML(profile) {
@@ -352,7 +334,7 @@ function updateDetails(state, node) {
   detailBody.removeAttribute('aria-busy');
   detailStatus.hidden = detailRetry.hidden = true;
   evidence.open = evidence.hidden = false;
-  byId('evidence-summary').innerHTML = summaryHTML(profile) + eventsHTML(profile);
+  byId('evidence-summary').innerHTML = summaryHTML(profile) + eventSources(profile);
   detailHeader.innerHTML = profilePanel(profile, state.id, siblingRows(profile));
   if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
     '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
@@ -406,6 +388,15 @@ evidence.addEventListener('toggle', () => {
 });
 detailHeader.addEventListener('input', event => event.target.classList.add('changed'));
 detailHeader.addEventListener('click', event => {
+  const date = event.target.closest('button[data-at-year]');
+  if (date && session?.layout) {
+    if (!view.showTimeline) {
+      byId('timeline-workspace').querySelector('[data-view="showTimeline"]').checked = view.showTimeline = true;
+      refresh(session);
+    }
+    setYear(Number(date.dataset.atYear),true);
+    return;
+  }
   const action = event.target.closest('[data-panel]')?.dataset.panel;
   if (!action || !detailSelection) return;
   const {id} = detailSelection;
@@ -661,6 +652,11 @@ function paintYear(state, restore = false) {
   byId('asof-controls').hidden = !active;
   const line = byId('asof-line'), handle = byId('asof-handle');
   line.hidden = handle.hidden = !active;
+  for (const item of detailHeader.querySelectorAll('.jp-events li[data-from]')) {
+    const selected = active && Number(item.dataset.from) <= year && year <= Number(item.dataset.to);
+    if (selected) item.setAttribute('aria-current','date');
+    else item.removeAttribute('aria-current');
+  }
   if (active) {
     yearInput.value = year;
     line.style.left = handle.style.left = px(rulerX(state.layout,year));

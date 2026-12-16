@@ -4,7 +4,7 @@ import {escapeHTML as h} from './core.js';
 import {t, ui, getLocale} from './i18n.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineURL} from './cbr-family-timeline.js';
-import {getEventColors} from './jiapu/layout/event-colors.js';
+import {eventTimeline} from './jiapu-profile-events.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 import {enableKinOrder, orderedKin, readKinOrder} from './jiapu-kin-order.js';
@@ -99,40 +99,7 @@ export async function hydrateRelatives(target, profile, profiles, load) {
   for (const section of target.querySelectorAll('[data-order]')) enableKinOrder(section, profile.id);
 }
 
-export function eventColor(event) {
-  const color = getEventColors(event,true).edge;
-  return /^#[0-9a-f]{6}$/i.test(color) ? color : '#d6dde1';
-}
-
-function eventChip(event) {
-  const label = event.holdingMode ? honourLabel(event.holdingMode,event.title) : event.posthumous
-    ? (/帝$/.test(event.title) ? event.title : '追 ' + event.title)
-    : event.name;
-  return '<span class="jp-chip" style="--event:' + eventColor(event) + '" title="' + h(event.title) +
-    '"><b>' + h(label) + '</b><time>' + h(event.year.replace('~','–')) + '</time></span>';
-}
-
-const honourLabel = (mode,title) => ({posthumous_naming:'諡',posthumous_enfeoffment:'追封',
-  posthumous_grant:'贈'}[mode] || '') + title;
-
-function historyNotes(profile) {
-  const source = (e,label) => {
-    if (!e?.paragraph_id) return h(label);
-    const query = new URLSearchParams({work:e.work_id,book:e.book_id,chapter:e.chapter_id,passage:e.paragraph_id});
-    return '<a href="reader.html#' + h(query.toString()) + '">' + h(label) + '</a>';
-  };
-  const changes = (profile.name_changes || []).map(row => {
-    const label = fields => Object.entries(fields).map(([k,v]) => ({zi:'字',hao:'號'}[k] || '') + v).join(' ');
-    return '<li>' + source(row.evidence[0],String(row.year)) + ' ' + h(label(row.before)) + ' → ' +
-      h(label(row.after)) + ' ' + (row.reference ? '<a href="' + h(row.reference) + '">' + h(row.source_term) + '</a>' : h(row.source_term)) +
-      '<small>' + h(row.basis + (row.display_title?.basis || '')) + '</small></li>';
-  });
-  const undated = (profile.posthumous_events || []).filter(r => r.year == null).map(row =>
-    '<li>' + source(row,honourLabel(row.mode,row.title)) + (row.source_term ? ' · ' + h(row.source_term) : '') + '</li>');
-  const group = (label,rows) => rows.length ? '<details class="jp-history"><summary>' + ui(label) +
-    ' (' + rows.length + ')</summary><ul>' + rows.join('') + '</ul></details>' : '';
-  return group('Name changes',changes) + group('Undated honours',undated);
-}
+export {eventColor} from './jiapu-profile-events.js';
 
 export function panelName(p) {
   return '<h2>' + (p.title ? '<span>' + h(titleOf(p)) + '</span> ' : '') +
@@ -166,7 +133,6 @@ export function profilePanel(profile, stateId, orderRows) {
   const tree = profile.id === stateId ? '' : link(profile.id, ui('Center tree on this person'));
   const source = '<a href="person.html#' + encodeURIComponent(profile.id) + '" title="' +
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
-  const events = p.events.map(eventChip).join('');
   return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
     '<div><div class="jp-place">' + placeHTML(profile,p,local,null) + '</div>' +
     '<div class="jp-name">' + panelName(p) + '</div>' +
@@ -177,9 +143,7 @@ export function profilePanel(profile, stateId, orderRows) {
     '<div class="jp-links">' + source + galleryLink(profile.id) + tree + '</div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
-    personDates(p,profile) + '<div class="jp-events">' + events +
-    '<button type="button" data-panel="add">＋' + ui('Event') + '</button></div>' +
-    historyNotes(profile) +
+    personDates(p,profile) + eventTimeline(p,profile) +
     (orderRows ? '<dl class="timeline-parent-links">' + orderRows + '</dl>' : '') +
     '<div id="jp-relatives"></div>';
 }

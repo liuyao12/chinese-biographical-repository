@@ -5,17 +5,32 @@ import {indexPassageDocument} from '../assets/passage-refs.js';
 const year = y => Number.isInteger(y) && y !== 0 && Math.abs(y) <= 9999;
 const modes = new Set(['posthumous_grant','posthumous_naming','posthumous_enfeoffment']);
 
+function singleYear(event) {
+  const date = event?.normalized_date;
+  if (event?.normalized_date_range || !event?.evidence?.length ||
+      !year(date?.era_year) || date.era_year < 1 || !['BCE','CE'].includes(date.era)) return null;
+  return date.era === 'BCE' ? -date.era_year : date.era_year;
+}
+
+export function personalEvents(profile, own) {
+  const rows = [];
+  for (const e of profile.person_events || []) {
+    if (!own.has(e.person_id) || e.status !== 'source_attested' || !e.id || !e.evidence?.length) continue;
+    const kind = e.event_type === 'burial' ? /改葬|合葬|歸葬|祔葬|遷葬/.exec(e.source_term)?.[0] : undefined;
+    rows.push({id:e.id, type:e.event_type, year:singleYear(e), title:e.title || e.office_title,
+      kind, date:e.date_expression, ...anchor(e.evidence[0])});
+  }
+  return rows;
+}
+
 export function honours(profile, own) {
   const rows = [];
   for (const h of profile.titles || []) {
     if (!own.has(h.person_id) || !modes.has(h.mode) || h.status !== 'source_attested') continue;
     const start = h.effective_period?.start;
-    const d = start?.normalized_date;
-    const dated = start?.status === 'source_event' && !start.normalized_date_range &&
-      start.evidence?.length && year(d?.era_year) && d.era_year > 0 && ['BCE','CE'].includes(d.era);
     if (!h.id || !h.title || !h.evidence?.length) continue;
     rows.push({id:h.id, mode:h.mode, title:h.title,
-      year:dated ? (d.era === 'BCE' ? -d.era_year : d.era_year) : null,
+      year:start?.status === 'source_event' ? singleYear(start) : null,
       source_term:start?.date_expression || '', ...anchor(h.evidence[0])});
   }
   return rows;

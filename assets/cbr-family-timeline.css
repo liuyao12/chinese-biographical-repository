@@ -50,10 +50,6 @@ main.timeline-shell { margin: 0; padding: 0; max-width: none; }
 #asof-handle::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: solid transparent; border-width: 5px 5px 0; border-top-color: #933716; }
 .timeline-axis { cursor: ew-resize; touch-action: none; }
 .jp-addendum:empty { display: none; }
-.jp-history { padding: 4px 0; margin: 0; font-size: 14px; border: 0; }
-.jp-history summary { color: var(--blue); cursor: pointer; }
-.jp-history ul { margin: 5px 0; padding-left: 18px; }
-.jp-history small { display: block; line-height: 1.6; color: var(--muted); }
 .timeline-tools [role=switch] {
   appearance: none; width: 30px; height: 17px; border-radius: 20px; background: #b7c1ca;
   margin: 0; cursor: pointer; flex: none; padding: 2px; border: none;
@@ -254,7 +250,7 @@ span.jiapu-icon { pointer-events: none; }
 .jp-place a.jp-inferred { color: #707070; border-bottom: 1px dotted currentColor; }
 #timeline-detail-header .jp-addresses { background: transparent; padding: 0; margin: 2px 0; border: none; }
 .jp-addresses summary { color: var(--blue); cursor: pointer; }
-.jp-actions, .jp-links, .jp-local, .jp-dates, .jp-events, .jp-radio { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
+.jp-actions, .jp-links, .jp-local, .jp-dates, .jp-radio { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
 .jp-name { margin: 2px 0; }
 .jp-name h2 > span { font-size: 21px; }
 .jp-name h2 b { font-weight: normal; display: inline-block; max-width: 100%; }
@@ -276,10 +272,7 @@ span.jiapu-icon { pointer-events: none; }
 .jp-local { color: #815527; margin-top: 6px; }
 .jp-dates { margin: 14px 0 9px; color: var(--muted); font-size: 14px; gap: 6px 18px; }
 .jp-dates b { font: 14px Consolas, monospace; color: #19232d; }
-.jp-events { gap: 6px; margin-bottom: 15px; }
-.jp-chip { border: 1px solid var(--event); border-radius: 50px; display: inline-flex; overflow: hidden; font-size: 13px; }
-.jp-chip b { background: var(--event); font-weight: normal; padding: 0 7px; }
-.jp-chip time { padding: 0 7px 0 5px; font: 12px/1.6 Consolas,monospace; }
+
 .timeline-details dl { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 5px 10px; font-size: 13px; }
 .timeline-details dd { margin: 0; overflow-wrap: anywhere; }
 .timeline-parent-links { margin: 0 0 14px; color: var(--muted); }
@@ -354,20 +347,38 @@ span.jiapu-icon { pointer-events: none; }
 #timeline-detail-body .cbr-profile blockquote { margin-inline: 0; }
 #timeline-detail-body .person-occurrences { padding-inline-start: 1.25rem; }
 
-.timeline-holdings { list-style: none; padding: 0; font-size: .82rem; }
-.timeline-events { margin: .9rem 0; }
-.timeline-events > small { display: block; font-size: .74rem; color: #58655e; }
-.timeline-events ul { margin: 0 0 .32rem; }
-.timeline-events li small { font-size: .8rem; font-variant-numeric: tabular-nums; }
-.timeline-events li i {
-  display: inline-block;
-  width: .68rem;
-  height: .68rem;
-  margin-right: .45rem;
-  background: var(--event-color);
-  box-shadow: inset 0 0 0 1px #0001;
+.jp-events { margin: 13px 0 15px; padding: 0; border: none; }
+.jp-events header { display: flex; align-items: center; justify-content: space-between; padding: 0 0 5px; margin: 0; border: none; }
+.jp-events header h3 { font: 600 14px/1.6 var(--song); color: #334650; }
+.jp-events h4 { margin: 6px 0 3px; color: #68787f; font: 13px/1.5 var(--song); }
+.jp-events ol { list-style: none; margin: 0; padding: 0; }
+.jp-events li {
+  position: relative; display: grid; grid-template-columns: 88px 22px minmax(0,1fr);
+  padding: 0 3px; color: #202a32; font: 15px/26px var(--song); border-radius: 5px;
 }
-.timeline-holdings li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .4rem; border-top: 1px solid #e4e0d5; padding: .3rem 0; }
+.jp-events li[aria-current] { background: #fff2de; }
+.jp-events li[aria-current] .jp-when button { color: #962e0c; font-weight: bold; }
+.jp-events .jp-when { text-align: right; font: 13px/26px Consolas, monospace; color: var(--muted); }
+#timeline-detail-header .jp-when button { font: inherit; color: #405661; padding: 0 1px; cursor: pointer; }
+#timeline-detail-header .jp-when button:hover { color: var(--blue); }
+.jp-events li > i { position: relative; display: flex; justify-content: center; }
+.jp-events li > i::before { content: ""; position: absolute; top: 0; bottom: 0; width: 1px; background: #ccd6db; }
+.jp-events li:first-child > i::before { top: 13px; }
+.jp-events li:last-child > i::before { bottom: calc(100% - 13px); }
+.jp-events li > i::after {
+  content: ""; position: relative; top: 8px; width: 10px; height: 10px; box-sizing: border-box;
+  border-radius: 50%; background: var(--event); border: 1px solid #16263433; box-shadow: 0 0 0 2px #fff;
+}
+.jp-events li > :last-child { overflow-wrap: anywhere; }
+.jp-events span small { font: 12px/1.4 system-ui,sans-serif; color: var(--muted); margin-left: 7px; }
+#timeline-detail-header .jp-events details { margin: 0; padding: 0; background: transparent; border: 0; }
+.jp-events summary { display: block; cursor: pointer; font: inherit; color: inherit; }
+.jp-events summary::-webkit-details-marker { display: none; }
+.jp-events summary::after { display: inline-block; content: ""; margin: 0 0 3px 8px; width: 5px; height: 5px; border: solid #778893; border-width: 0 1px 1px 0; transform: rotate(45deg); }
+.jp-events details[open] summary::after { transform: rotate(225deg); margin-bottom: 1px; }
+.jp-events details div { font: 13px/1.65 var(--song); color: #4b5d68; padding: 1px 0 6px; }
+.jp-events details small { display: block; font: inherit; }
+.jp-events details a { color: var(--blue); }
 
 @media (max-width: 780px) {
   .timeline-workspace { display: flex; }

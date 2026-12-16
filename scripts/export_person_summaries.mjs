@@ -1,5 +1,5 @@
 import {compactYears} from '../assets/year-display.js';
-import {honours, nameTransitions} from './timeline_history.mjs';
+import {honours, nameTransitions, personalEvents} from './timeline_history.mjs';
 import fs from 'node:fs/promises';
 import {chronology} from '../assets/sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from '../assets/directory-reading.js';
@@ -248,6 +248,8 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   if (titledPeriods.length) out.title_holdings = titledPeriods;
   const posthumous = honours(p,own);
   if (posthumous.length) out.posthumous_events = posthumous;
+  const otherEvents = personalEvents(p,own);
+  if (otherEvents.length) out.person_events = otherEvents;
   await transitions.project(p,own,out);
   const parents = [...(traced.ancestors[0] || []), ...traced.mother].map(row => row.person);
   Object.assign(out, summarizeDemographics(p, demographicReadings, seenDemographicReadings, parents));

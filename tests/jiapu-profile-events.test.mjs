@@ -1,0 +1,38 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {profileRows,eventTimeline} from '../assets/jiapu-profile-events.js';
+import {timelineProfile} from '../assets/cbr-timeline-events.js';
+import {toTreePerson} from '../assets/jiapu/layout/cbr-tree.js';
+
+function timeline(id) {
+  const profile = timelineProfile(JSON.parse(readFileSync(new URL('../data/corpus/summaries/'+id+'.json',import.meta.url),'utf8')));
+  const p = toTreePerson(profile);
+  return {rows:profileRows(p,profile),html:eventTimeline(p,profile)};
+}
+test('profile timeline shows every transition, including the intermediate name in one year', () => {
+  const {rows,html} = timeline('w44_xqc_lhx_AAAB');
+  assert.deepEqual(rows.filter(r=>r.start===1102).map(r=>r.label),['改名 亶 → 烜','改名 烜 → 桓']);
+  assert.match(html,/<ol>.*data-at-year="1102".*亶 → 烜.*烜 → 桓.*<\/ol>/);
+  const xiao = timeline('syn_jn4_wiu');
+  assert.equal(xiao.rows.filter(r=>r.label.startsWith('改名')).length,1);
+  assert.match(xiao.html,/綜 字世謙 → 贊 字德文/);
+  assert.match(xiao.html,/xiaozong-wangtai%3Ap004/);
+});
+test('dated and undated former names, lifetime events and honours stay distinct', () => {
+  assert.deepEqual(timeline('175_99c_b41_AA').rows.map(r=>[r.start,r.label]),
+    [[266,'卒'],[266,'諡元'],[267,'贈司空公']]);
+  assert.deepEqual(timeline('q7m_r8k_2vn_ABAE').rows.map(r=>[r.start,r.label]),
+    [[575,'卒'],[584,'改葬'],[null,'諡恭子']]);
+  assert(timeline('tp8_bk2_zv1').rows.some(r=>r.label === '改名 如願 → 信' && r.start===null));
+  assert(timeline('fum_370_iq6_AAAA').rows.some(r=>r.label==='改字 字元休 → 字延慶' && r.start===null));
+});
+test('local events and bounded style periods sort with historical years and escape display text', () => {
+  const p = {events:[{name:'<local>',title:'<local>',startYear:3,endYear:4}]};
+  const profile = {name_periods:[{from:-4,to:1,field:'hao',value:'甲'}]};
+  const rows = profileRows(p,profile);
+  assert.deepEqual(rows.map(r=>[r.start,r.end]),[[-4,-1],[3,4]]);
+  const html = eventTimeline(p,profile);
+  assert.match(html,/號甲.*&lt;local&gt;/);
+  assert.doesNotMatch(html,/<local>/);
+});
