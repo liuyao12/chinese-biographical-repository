@@ -2232,15 +2232,19 @@ function calculateLayout(db, config) {
     const husband = db.people[husbandId];
     return { prefix: '适', name: getFormalName(husband), suffix: '' };
   };
-  const getAbsentFatherCaption = (id, visibleFatherId) => {
+  const getAbsentFatherCaption = (id, visibleFatherId, spouse = false) => {
     const child = db.people[id];
     if (!child || !['female', 'male'].includes(child.gender)) return '';
     const fatherId = String(child.bioFatherId || '').trim()
       || listedFatherByChildId.get(id)
       || getFatherId(id);
     const father = db.people[fatherId];
-    if (!father || father.gender !== 'male' || String(fatherId) === String(visibleFatherId || '')) return '';
-    const fatherName = getFormalName(father);
+    if (!fatherId || String(fatherId) === String(visibleFatherId || '')) return '';
+    const projected = spouse && child.cbrPersonId;
+    if (projected && (!child.cbrFatherLabel || fatherId !== child.bioFatherId)) return '';
+    if (father && father.gender === 'female') return '';
+    const fatherName = (father && father.gender === 'male' && getFormalName(father))
+      || (projected && child.cbrFatherLabel);
     return fatherName ? { prefix: '', name: fatherName, suffix: child.gender === 'female' ? '之女' : '之子' } : '';
   };
   const hasVisibleBirthMotherOccurrence = (childId) => {
@@ -2657,7 +2661,7 @@ function calculateLayout(db, config) {
       });
       const spouseParts = withRelationshipCaption(
         baseSpouseParts,
-        getAbsentFatherCaption(sid, getVisibleFatherId(sid, id))
+        getAbsentFatherCaption(sid, getVisibleFatherId(sid, id), true)
       );
       const spouseWidth = showTimeline
         ? getTimelineNodeWidth(sid, spouse)
@@ -2919,7 +2923,7 @@ function calculateLayout(db, config) {
         });
         const spouseParts = withRelationshipCaption(
           baseSpouseParts,
-          getAbsentFatherCaption(sid, getVisibleFatherId(sid, id))
+          getAbsentFatherCaption(sid, getVisibleFatherId(sid, id), true)
         );
         const spouseKidEntries = groupMaternalKidsBySpouse
           ? (spouseGroup && spouseGroup.kidEntries) || []

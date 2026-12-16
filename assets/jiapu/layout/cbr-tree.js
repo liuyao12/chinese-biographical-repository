@@ -106,6 +106,18 @@ function aliasAddendum(aliases) {
     alias.source_form || (aliasPrefixes[alias.type || alias.kind] || '') + alias.value.trim()))].join('、');
 }
 
+// A spouse may be visible while their natal household is still unloaded.
+// Retain only a direct, unambiguous father label for this display hint.
+function spouseFatherLabel(profile, father) {
+  if (profile.family?.ancestors?.[0]?.length !== 1 || father.length !== 1) return '';
+  const row = father[0];
+  if (row.id === profile.id || row.role === 'assembly_inferred' || row.role === 'legal_or_dynastic'
+      || row.inference_note || row.ancestry_cycle || row.ancestry_unavailable) return '';
+  const label = String(row.label || '').trim();
+  if (label === row.id || /候選|待考|未詳|不詳|未名|佚名|無名/.test(label)) return '';
+  return label.split(/[（〔(]/u, 1)[0].trim();
+}
+
 function toTreePerson(profile) {
   const label = profile.heading || profile.label || '';
   const note = /（([^（）]+)）$/.exec(profile.label || label);
@@ -144,6 +156,7 @@ function toTreePerson(profile) {
     addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''),
     bYear: publishedYear(profile.life?.birth) || (profile.sampleBirth ? String(profile.sampleBirth[0]) : ''),
     dYear: publishedDeathYear(profile), rankScope: order?.scope, parentDeathBound: profile.parentDeathBound,
+    cbrFatherLabel: spouseFatherLabel(profile, father),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',
     adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),

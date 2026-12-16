@@ -4,6 +4,38 @@ import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-time
 import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear, treeId} from '../assets/jiapu/layout/cbr-tree.js';
 
+test('a spouse names a single attested father without opening his household', async () => {
+  for (const [gender, suffix] of [['male','之子'], ['female','之女']]) {
+    const parent = {id:'father',label:'李世民（唐太宗）'};
+    for (const [parents,expected] of [
+      [[parent],'李世民' + suffix],
+      [[{...parent,label:'長孫晟〔隋〕'}],'長孫晟' + suffix],
+      [[], ''], [[parent,{id:'other',label:'他人'}], ''],
+      [[{...parent,role:'assembly_inferred'}], ''],
+      [[{...parent,role:'legal_or_dynastic'}], ''],
+      [[{...parent,cycle:true}], ''], [[{...parent,unavailable:true}], '']
+    ]) {
+      const rows = {
+        focus:{id:'focus',label:'甲',gender:gender==='male'?'female':'male',family:{spouses:[{id:'mate',label:'乙'}]}},
+        mate:{id:'mate',label:'乙',gender,family:{ancestors:[parents],adoptive_father:[{id:'adopter',label:'養父'}]}}
+      };
+      const requests = [];
+      const tree = createCbrTree({load:async id => { requests.push(id); return rows[id]; }});
+      const view = {showSpouses:true, showMaternal:false};
+      await tree.open('focus',{view,fits:()=>true,update() {}});
+      const db = tree.project();
+      assert.deepEqual(requests,['focus','mate']);
+      assert.deepEqual(Object.keys(db.people).sort(),[treeId('focus'),treeId('mate')].sort());
+      for (const showTimeline of [true,false]) {
+        const layout = calculateLayout(db,{...view,showTimeline,rootId:db.activeRootId,collapsedNodes:[]});
+        const spouse = layout.nodes.find(n=>n.isSpouse && n.id===treeId('mate'));
+        assert.equal(spouse.relationshipCaption,expected);
+        assert.equal(spouse.relationshipCaptionName,expected.slice(0,-2));
+      }
+    }
+  }
+});
+
 test('the complete paternal path includes offscreen siblings without opening their households', async () => {
   const links = (...ids) => ids.map(id => ({id}));
   const child = father => ({ancestors:[links(father)]});

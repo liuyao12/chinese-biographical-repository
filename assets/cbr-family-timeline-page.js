@@ -145,12 +145,13 @@ function nodeHTML(state, node) {
       (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
     : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
   const label = labelHTML(node);
+  const accessibleName = node.isSpouse && node.relationshipCaption ? name + ' · ' + node.relationshipCaption : name;
   return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
     '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
     ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
     ';--node-width:' + px(box.width) + ';--label-left:' + px(box.labelLeft) + ';height:' + px(node.h) + '">' +
     '<button type="button" class="timeline-person" data-action="select" data-key="' + h(node.renderKey) +
-    '" aria-pressed="' + (node.renderKey === state.selectedKey) + '" aria-label="' + h(name) + '">' +
+    '" aria-pressed="' + (node.renderKey === state.selectedKey) + '" aria-label="' + h(accessibleName) + '">' +
     backgroundHTML(node, box) + '<span class="jiapu-label jiapu-label-halo" aria-hidden="true">' + label + '</span>' +
     '<span class="jiapu-label">' + label + '</span></button>' + control + '</div>';
 }
