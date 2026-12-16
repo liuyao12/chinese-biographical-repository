@@ -1,4 +1,5 @@
 import {compactAge, compactYears, yearWithCycle, calculatedAge, agePhrase} from './year-display.js';
+import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {chronologyWitnesses} from './sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from './directory-reading.js';
 import {loadPersonSummary, personSummaryCard} from './person-summary.js';
@@ -172,7 +173,7 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   };
   const titleSuccessionEvidence = x => x.inheritance ? `<details class="person-holding-succession"><summary>${ui('Title succession evidence')}</summary><p>${h(x.inheritance.rationale)}</p><p>${x.inheritance.predecessor_relation === 'named_source_line_succession' ? '爵位來源' : ui('Predecessor')}: <a href="${h(profileURL(x.inheritance.predecessor_person_id))}">${h(p.related_people?.[x.inheritance.predecessor_person_id] || x.inheritance.predecessor_person_id)}</a></p><p><q>${h(x.inheritance.source_term)}</q></p>${x.inheritance.ritual_predecessor_person_id ? `<p>宗祧承繼所指：<a href="${h(profileURL(x.inheritance.ritual_predecessor_person_id))}">${h(p.related_people?.[x.inheritance.ritual_predecessor_person_id] || x.inheritance.ritual_predecessor_person_id)}</a>（未斷定曾實持爵）</p>` : ''}${(x.inheritance.evidence || []).map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}</details>` : '';
   const ancestryPathsHTML = x => x.ancestry_paths?.length ? `<details class="person-ancestry-paths"><summary>世系路徑與限定</summary>${x.ancestry_paths.map(route => `<section class="person-ancestry-path" data-qualification="${h(route.qualification)}"><h5>${route.qualification === 'assembly_inferred' ? '含父系暫定連接的推導路徑' : '原文關係連接路徑'}${route.cycle ? '（循環，停止追溯）' : ''}${route.unavailable ? '（資料未載入）' : ''}</h5>${route.steps.map(step => `<p>${h(step.from_label)} → ${h(step.to_label)} · ${step.qualification === 'assembly_inferred' ? '父系暫定連接' : '原文明記' + ({father:'父',grandfather:'祖父',great_grandfather:'曾祖父'}[step.relationship] || '親屬')}${step.inference_note ? `<br>${h(step.inference_note)}` : ''}</p>${step.evidence.map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}`).join('')}</section>`).join('')}</details>` : '';
-  const relativeList = entries => entries?.length ? entries.map(x => `<div class="person-family-member"><a href="${h(profileURL(x.person?.id || x.id))}">${h(x.label)}</a>${x.cycle ? '（世系循環，停止追溯）' : ''}${x.unavailable ? '（資料未載入）' : ''}${x.role === 'legal_or_dynastic' ? '（法定／宗統）' : ''}${x.role === 'assembly_inferred' ? '（父系暫定）' : ''}${x.marriage_status === 'source_attested_divorce' ? ` <small>（${h(t('Divorced (source-attested)'))}）</small>` : ''}<details><summary>親屬來源</summary>${x.inference_note ? `<p>${h(x.inference_note)}</p>` : ''}${x.evidence.map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}${ancestryPathsHTML(x)}</details></div>`).join('') : '';
+  const relativeList = entries => entries?.length ? entries.map(x => `<div class="person-family-member"><a href="${h(profileURL(x.person?.id || x.id))}">${h(titleFirstLabel(x.label))}</a>${x.cycle ? '（世系循環，停止追溯）' : ''}${x.unavailable ? '（資料未載入）' : ''}${x.role === 'legal_or_dynastic' ? '（法定／宗統）' : ''}${x.role === 'assembly_inferred' ? '（父系暫定）' : ''}${x.marriage_status === 'source_attested_divorce' ? ` <small>（${h(t('Divorced (source-attested)'))}）</small>` : ''}<details><summary>親屬來源</summary>${x.inference_note ? `<p>${h(x.inference_note)}</p>` : ''}${x.evidence.map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}${ancestryPathsHTML(x)}</details></div>`).join('') : '';
   const familyRows = family ? [
     ...family.ancestors.map((entries, i) => [ ['父','祖','曾祖'][i], entries, entries.length > 1 ? '多項來源主張，尚未統一' : '' ]),
     ['生母', family.mother, family.mother.length > 1 ? '多項生母記錄，身份或說法待整合' : ''],
@@ -206,9 +207,10 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   const names = nameDisplay.coreConflict ? nameDisplay.names : directoryName(reading, nameDisplay.names);
   const preserveLabelForPartialName = Boolean(names && !names.clan_style?.value && !names.full_name && !names.hala && names.ming && !names.surname && p.label?.endsWith(names.ming) && p.label.length > names.ming.length);
   const personalName = displayPersonalName(names);
-  const heading = names !== nameDisplay.names
+  const primaryHeading = names !== nameDisplay.names
     ? [names.title, names.surname + (names.ming || '氏')].filter(Boolean).join(' ')
     : preserveLabelForPartialName ? p.label : names && nameDisplay.canHead ? `${names.title || ''} ${personalName}`.trim() || p.label : p.label;
+  const heading = nameDisplay.coreConflict || names?.title ? primaryHeading : titleFirstLabel(p.label, primaryHeading);
   const additional = names ? nameAliases(names) : [];
   const componentAlternatives = components.flatMap(x => x.component_alternatives || []).map(a => {
     const c=a.components || {}, labels=[['surname','Surname'],['ming','Given name'],['zi','Courtesy name']].filter(([k])=>c[k]).map(([k,label])=>`${ui(label)} ${h(c[k])}`);

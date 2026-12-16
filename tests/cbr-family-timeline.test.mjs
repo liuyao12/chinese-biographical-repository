@@ -3,6 +3,40 @@ import {test} from 'node:test';
 import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-timeline.js';
 import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear, treeId} from '../assets/jiapu/layout/cbr-tree.js';
+import {titleFirstLabel} from '../assets/jiapu/layout/contextual-dynasty-title.js';
+import {directoryDisplay} from '../assets/corpus-discovery.js';
+
+test('royal titles precede names and stay separate from courtesy names and dated events', async () => {
+  for (const [label,name,title,personal,note] of [
+    ['蕭紀（武陵王）',{surname:'蕭',ming:'紀'},'武陵王','蕭紀',''],
+    ['蕭續（梁廬陵威王）',{surname:'蕭',ming:'續',title:'廬陵郡王'},'廬陵郡王','蕭續',''],
+    ['蕭瓛（字欽文，後梁義興王）',{surname:'蕭',ming:'瓛'},'後梁義興王','蕭瓛','字欽文'],
+    ['孫霸〔魯王〕',null,'魯王','孫霸',''],
+    ['劉休祐（晉平剌王）',null,'晉平剌王','劉休祐',''],
+    ['李恪〔吳王〕',{surname:'李',ming:'恪',title:'吳王',dynasty:'唐'},'[唐]吳王','李恪',''],
+    ['甲（乙王之子）',null,'','甲','（乙王之子）'],
+    ['甲（後為始安王）',null,'','甲','（後為始安王）'],
+    ['甲（楚王，吳王）',null,'','甲','（楚王，吳王）']
+  ]) {
+    const profile = {id:'focus',label,name,family:{}};
+    const tree = createCbrTree({load:async () => profile});
+    await tree.open('focus',{view:{},fits:()=>true,update(){}});
+    const db = tree.project(), person = db.people[treeId('focus')];
+    assert.equal(person.title,title,label);
+    assert.equal(person.surname + person.firstname,personal,label);
+    assert.equal(person.addendum,note,label);
+    assert.deepEqual(person.events,[]);
+    assert.equal(profile.label,label);
+  }
+});
+
+test('title-first labels also work before loading a full summary', () => {
+  const label = '蕭瓛（字欽文，後梁義興王）';
+  assert.equal(titleFirstLabel(label), '後梁義興王 蕭瓛（字欽文）');
+  assert.equal(titleFirstLabel('蕭續（梁廬陵威王）','廬陵郡王 蕭續'), '廬陵郡王 蕭續');
+  assert.equal(timelineName({label:'蕭紀（武陵王）',heading:'蕭紀'}), '武陵王 蕭紀');
+  assert.deepEqual(directoryDisplay(null,label), {title:'後梁義興王',name:'蕭瓛',jiguan:'',additional:['字欽文']});
+});
 
 test('a spouse names a single attested father without opening his household', async () => {
   for (const [gender, suffix] of [['male','之子'], ['female','之女']]) {

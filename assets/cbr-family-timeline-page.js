@@ -3,6 +3,7 @@ import {escapeHTML as h} from './core.js';
 import {applyTranslations, bindText, t, ui} from './i18n.js';
 import {loadPersonSummary} from './person-summary.js';
 import {timelineName, timelineURL} from './cbr-family-timeline.js';
+import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineProfile} from './cbr-timeline-events.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
@@ -220,12 +221,12 @@ function siblingRows(profile) {
     const parent = parents?.find(row => row.id === example.parent_person_id);
     const reading = row => ui(scope) + ' ' + h(String(row.ordinal)) + ' · ' + ordinalCitation(row.ordinal_source);
     if (order) rows += '<dt>' + ui(maternal ? 'Among this mother’s children' : 'Birth order') +
-      '</dt><dd>' + (parent ? h(parent.label) + ' · ' : '') + reading(order) + '</dd>';
+      '</dt><dd>' + (parent ? h(titleFirstLabel(parent.label)) + ' · ' : '') + reading(order) + '</dd>';
     const variants = claims.filter(row => row.ordinal !== order?.ordinal).map(reading);
     const holder = profile[field + '_claimed_by'];
     if (holder) variants.push(ordinalCitation(holder.ordinal_source) + ' ' +
       ui('Rank {rank} assigned to', {rank:example.ordinal}) + ' <a href="' + h(timelineURL(holder.person_id)) +
-      '">' + h(holder.label || holder.person_id) + '</a>');
+      '">' + h(titleFirstLabel(holder.label) || holder.person_id) + '</a>');
     if (variants.length) rows += '<dt>' + ui('Sources disagree') + '</dt><dd>' + variants.join('<br>') + '</dd>';
   }
   if (profile.sampleBirth) rows += '<dt>' + ui('Jiāpu layout year') + '</dt><dd title="' +

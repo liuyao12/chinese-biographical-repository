@@ -101,7 +101,7 @@ async function render() {
     root.innerHTML = personCard(preview, true, 'main', null)
       + '<p class="person-family-loading" role="status">正在載入家族關係…</p>';
     addSectionNavigation(root, preview);
-    document.title = preview.label + ' · 人文';
+    document.title = (root.querySelector('h1')?.textContent || preview.label) + ' · 人文';
 
     const [p, ref, familyResult] = await Promise.all([
       loadPerson(id, preview).catch(() => preview),

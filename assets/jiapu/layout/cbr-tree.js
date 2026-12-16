@@ -1,7 +1,7 @@
 // Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
 import { HAN_ROOT_ID, isCbrPersonId } from './cbr-client.js';
 import { isValidDescendantSuffix } from './id-suffix.js';
-import { normalizeDynastyTitle } from './contextual-dynasty-title.js';
+import { normalizeDynastyTitle, princelyLabelParts } from './contextual-dynasty-title.js';
 import { toChineseRank } from './chinese-rank.js';
 
 const REQUEST_BATCH = 4;
@@ -121,10 +121,13 @@ function spouseFatherLabel(profile, father) {
 function toTreePerson(profile) {
   const label = profile.heading || profile.label || '';
   const note = /（([^（）]+)）$/.exec(profile.label || label);
-  const heading = note && label.endsWith(note[0]) ? label.slice(0, -note[0].length) : label;
+  const royal = princelyLabelParts(profile.label || label);
+  const heading = royal && (!profile.label || label === profile.label) ? royal.name
+    : note && label.endsWith(note[0]) ? label.slice(0, -note[0].length) : label;
+  const extra = royal ? royal.notes.join('、') : note?.[0] || '';
   const [legacyTitle, legacyName] = /^(.+?)\s+(.+)$/.exec(heading)?.slice(1) || ['', heading];
   const name = profile.name;
-  const title = name ? name.title || '' : legacyTitle;
+  const title = (name ? name.title : legacyTitle) || (!profile.timelineTitle && royal?.title) || '';
   const surname = name?.surname || '';
   const fullName = name?.full_name || '';
   const hala = name?.hala || '';
@@ -153,7 +156,7 @@ function toTreePerson(profile) {
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
     title: qualifyTitle(title, name?.dynasty) || profile.timelineTitle || '', firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
-    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''),
+    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : extra),
     bYear: publishedYear(profile.life?.birth) || (profile.sampleBirth ? String(profile.sampleBirth[0]) : ''),
     dYear: publishedDeathYear(profile), rankScope: order?.scope, parentDeathBound: profile.parentDeathBound,
     cbrFatherLabel: spouseFatherLabel(profile, father),

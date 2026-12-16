@@ -2,6 +2,7 @@ import {agePhrase, yearWithCycle, calculatedAge} from './year-display.js';
 import {portraitHTML,galleryLink} from './portrait.js';
 import {escapeHTML as h} from './core.js';
 import {t, ui, getLocale} from './i18n.js';
+import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
@@ -39,7 +40,7 @@ function relatives(family, lookup) {
       const p = people[row.id];
       const dates = p && (p.bYear || p.dYear) ? h(year(p.bYear)) + '–' + h(year(p.dYear)) : '';
       const text = p ? '<span><span class="kin-title">' + h(titleOf(p)) + '</span> ' +
-        h(nameOf(p)) + rank(p) + note(p) + '</span><time>' + dates + '</time>' : h(row.label || row.id);
+        h(nameOf(p)) + rank(p) + note(p) + '</span><time>' + dates + '</time>' : h(titleFirstLabel(row.label) || row.id);
       return '<a class="kin-card ' + (p?.gender || 'unknown') + '" data-kin="' + h(row.id) +
         '" href="' + h(timelineURL(row.id)) + '">' + text + '</a>';
     });

@@ -130,4 +130,25 @@ function getTitleInPageContext(person, context = []) {
   return redundant ? title.slice(prefix[0].length).trimStart() : title;
 }
 
-export { createDynastyTitleResolver, getTitleInPageContext, normalizeDynastyTitle, getPersonalEventTitle };
+// Older CBR labels sometimes place a royal title among the editorial notes.
+// Read one standalone title for display only. Do not choose between grants,
+// interpret a narrative or turn a label into a dated title event.
+function princelyLabelParts(label) {
+  const match = /^([^（〔(]+?)(?:（([^（）]+)）|〔([^〔〕]+)〕|\(([^()]+)\))$/u.exec(label || '');
+  if (!match) return null;
+  const fields = (match[2] || match[3] || match[4]).split(/[，、；,]/u).map(s => s.trim());
+  const titles = fields.filter(s => /^[\u3400-\u9fff]{1,5}王$/u.test(s)
+    && !/^(?:字|號|初封|後為|追|贈|襲|受假|本文|楚篇|末楚|呂台嗣)|所載|諸王|[長中少]子|立為|賊署/u.test(s));
+  if (titles.length !== 1) return null;
+  return {title:titles[0], name:match[1].trim(), notes:fields.filter(s => s && s !== titles[0])};
+}
+
+function titleFirstLabel(label, heading = label) {
+  const parts = princelyLabelParts(label);
+  if (!parts) return heading;
+  if (heading && heading !== label && heading !== parts.name) return heading;
+  const note = parts.notes.length ? '（' + parts.notes.join('，') + '）' : '';
+  return parts.title + ' ' + parts.name + note;
+}
+
+export { princelyLabelParts, titleFirstLabel, createDynastyTitleResolver, getTitleInPageContext, normalizeDynastyTitle, getPersonalEventTitle };

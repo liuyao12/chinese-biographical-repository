@@ -1,3 +1,4 @@
+import {princelyLabelParts} from './jiapu/layout/contextual-dynasty-title.js';
 import {summarizeNameComponents,displayPersonalName} from './name-components.js';
 /** Discovery uses published indexes only; aliases never become extra people. */
 export const WORK_GROUPS = [
@@ -46,11 +47,12 @@ export function directoryDisplay(metadata, label='') {
   const n=summary.names;
   const partial=Boolean(n&&!n.clan_style?.value&&!n.full_name&&!n.hala&&n.ming&&!n.surname&&label?.endsWith(n.ming)&&label.length>n.ming.length);
   const personal=displayPersonalName(n);
-  const name=!partial&&summary.canHead&&personal?personal:label;
-  let title=summary.canHead?present(n?.title):'';
+  const royal=summary.coreConflict ? null : princelyLabelParts(label);
+  const name=!partial&&summary.canHead&&personal?personal:royal?.name || label;
+  let title=(summary.canHead ? present(n?.title) : '') || royal?.title || '';
   const usingFallback=partial||!summary.canHead||!personal;
   if(title&&(title===name||(usingFallback&&name.startsWith(title))))title='';
-  const additional=n?unique([n.zi?`字${n.zi}`:'',n.hao?`號${n.hao}`:'']):[];
+  const additional=unique([n?.zi?`字${n.zi}`:'',n?.hao?`號${n.hao}`:'',...(royal?.notes || [])]);
   return {title,jiguan:unique((metadata?.jiguan||[]).map(x=>x.value)).join('／'),name,additional};
 }
 export function directoryFacets(metadata) {

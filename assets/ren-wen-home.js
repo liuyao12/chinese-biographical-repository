@@ -1,5 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
+import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {searchPeople} from './corpus-discovery.js';
 import {loadVolumeDirectory} from './volume-directory.js';
 import {chapterMatches, peopleIndex, personSources} from './ren-wen-links.js';
@@ -52,7 +53,7 @@ export function connectHome() {
       }
       const sources = [...groups.values()].slice(0,6).map(row =>
         '<a class="rw-citation" href="' + h(row.url) + '">' + h(row.title) + '</a>');
-      output.innerHTML = '<div class="rw-identity"><a href="' + personLink(id) + '">' + h(person.label) + '</a>' +
+      output.innerHTML = '<div class="rw-identity"><a href="' + personLink(id) + '">' + h(titleFirstLabel(person.label)) + '</a>' +
         '<a href="' + treeLink(id) + '">' + ui('Family timeline') + ' ↗</a></div>' +
         '<small>CBR ' + h(id) + '</small>' + sources.join('') +
         '<a class="rw-all" href="' + personLink(id) + '">' + ui('Full profile and sources →') + '</a>';
@@ -67,7 +68,7 @@ export function connectHome() {
     if (!people) { results.innerHTML = ui('Loading sources…'); return; }
     const rows = searchPeople(people,term);
     const items = rows.slice(0,7).map(row => '<div class="rw-match"><a href="' + personLink(row.id) + '">' +
-      h(row.label) + '<small>' + h(row.id) + '</small></a><button type="button" data-person="' +
+      h(titleFirstLabel(row.label)) + '<small>' + h(row.id) + '</small></a><button type="button" data-person="' +
       h(row.id) + '">' + ui('Sources') + ' ↓</button></div>');
     results.innerHTML = items.join('') + '<a class="rw-all" href="cbr.html?' + h(new URLSearchParams({q:term}).toString()) +
       '">' + ui('Person index · {count} matches →',{count:rows.length}) + '</a>';
