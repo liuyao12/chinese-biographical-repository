@@ -124,7 +124,14 @@ button.timeline-person, button.jiapu-icon { cursor: pointer; }
   --node-border: #315949;
   --node-edge: calc(4 * var(--jiapu-unit));
 }
-.jiapu-node-background { position: absolute; inset: 0; background: var(--node-fill); pointer-events: none; }
+/* Keep the band and border stacking order local to the background, even without a fade mask. */
+.jiapu-node-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--node-fill);
+  pointer-events: none;
+}
 .jiapu-edge { position: absolute; background: var(--node-border); z-index: 2; }
 .jiapu-edge.top { inset: 0 0 auto; height: var(--node-edge); }
 .jiapu-edge.bottom { inset: auto 0 0; height: var(--node-edge); }
@@ -169,6 +176,7 @@ span.jiapu-icon { pointer-events: none; }
 .jiapu-icon-dot { border-radius: 50%; background: #55616d; }
 .jiapu-label {
   position: absolute;
+  z-index: 1;
   left: var(--label-left);
   top: 50%;
   transform: translateY(-50%);
