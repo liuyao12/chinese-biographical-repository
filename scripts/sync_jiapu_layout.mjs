@@ -23,7 +23,7 @@ const files = [
   'cbdb-geography', 'cbdb-geography-levels', 'life-format', 'event-colors',
   'id-suffix', 'layout-compaction', 'year-cycle-bands', 'contextual-dynasty-title',
   'timeline-birth-bounds', 'cbdb-relationships', 'connector-geometry',
-  'viewport-index', 'chinese-rank',
+  'viewport-index', 'chinese-rank', 'adoption-events',
 ];
 const vendor = [];
 for (const name of files) {

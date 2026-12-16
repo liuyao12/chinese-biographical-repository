@@ -8,6 +8,7 @@ import {getEventColors} from './jiapu/layout/event-colors.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 import {enableKinOrder, orderedKin, readKinOrder} from './jiapu-kin-order.js';
+import {paternalRows} from './jiapu-relationships.js';
 import {readLocal} from './jiapu-local-profile.js';
 
 const genders = {male:'Male', female:'Female', unknown:'Gender unknown'};
@@ -66,11 +67,10 @@ export function relativesHTML(profile, lookup, ready = true) {
       '<div class="kin-list">' + (cards || '<div class="kin-empty">' +
       ui(label === 'Birth mother' ? 'Unknown' : 'Not recorded') + '</div>') + '</div></section>';
   }
-  const labels = ['Father','Paternal grandfather','Paternal great-grandfather','Paternal great-great-grandfather'];
-  const lineage = (family.ancestors || []).map((rows,i) => group(labels[i] || 'Earlier ancestor', entries(rows)));
-  const depth = Math.max(0, lineage.filter(Boolean).length - 1);
-  const bar = (html,i) => html ? '<div class="kin-level" style="--indent:' + (i * 24 / Math.max(depth,1)) + '%">' + html + '</div>' : '';
-  const ancestors = lineage.filter(Boolean).reverse().map(bar).join('') + bar(group('Adoptive father',entries(family.adoptive_father)),depth);
+  const lineage = paternalRows(profile, lookup);
+  const depth = lineage[0]?.level || 0;
+  const ancestors = lineage.map(({label,rows,level}) => '<div class="kin-level" style="--indent:' +
+    ((depth - level) * 24 / Math.max(depth,1)) + '%">' + group(label,rows) + '</div>').join('');
   const spouses = entries(family.spouses), children = entries(family.children), adopted = entries(family.adopted_children);
   const hint = [spouses,children,adopted].some(rows => rows.length > 1)
     ? '<p class="kin-hint">' + ui('Drag to reorder or tap for arrows. Only on this device.') + '</p>' : '';
@@ -83,11 +83,15 @@ export function relativesHTML(profile, lookup, ready = true) {
 export async function hydrateRelatives(target, profile, profiles, load) {
   const render = ready => { target.innerHTML = relativesHTML(profile, id => profiles.get(id), ready); };
   render(false);
-  const ids = [...new Set([...target.querySelectorAll('[data-kin]')].map(a => a.dataset.kin))].filter(id => !profiles.has(id));
-  // Wait for the default sibling sort before enabling changes to the display order.
-  while (target.isConnected && ids.length) {
-    await Promise.allSettled(ids.splice(0, 4).map(load));
-    if (target.isConnected && ids.length) render(false);
+  // A father's own summary can supply the parallel adoptive line.
+  const requested = new Set();
+  while (target.isConnected) {
+    const ids = [...new Set([...target.querySelectorAll('[data-kin]')].map(a => a.dataset.kin))]
+      .filter(id => !profiles.has(id) && !requested.has(id)).slice(0,4);
+    if (!ids.length) break;
+    ids.forEach(id => requested.add(id));
+    await Promise.allSettled(ids.map(load));
+    if (target.isConnected) render(false);
   }
   if (!target.isConnected) return;
   render(true);

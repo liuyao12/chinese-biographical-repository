@@ -7,6 +7,7 @@ import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineProfile} from './cbr-timeline-events.js';
 import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
+import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
 import {displayPerson, editorValues, eventColor, eventEditor, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
 import {discardLocal, saveLocal} from './jiapu-local-profile.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
@@ -43,10 +44,11 @@ async function load(id) {
 }
 
 function layoutFor(db, state) {
-  return calculateLayout(db, {
-    ...view, rootId:db.activeRootId, focusPersonId:state.focusId, collapsedNodes:[...state.collapsed],
-    duplicateExpandedKeys:[...state.duplicates],
+  const expansion = branchExpansion(db, view.showMaternal, state.overrides);
+  const layout = calculateLayout(db, {
+    ...view, rootId:db.activeRootId, focusPersonId:state.focusId, ...expansion,
   });
+  return {...layout, expansion};
 }
 
 // Measure in Jiāpu layout units. The earliest ancestor can be many screens
@@ -85,8 +87,10 @@ function fits(state, db, candidate, owner) {
 
 function branchAction(state, node) {
   const source = state.db.people[node.id].cbrPersonId;
-  const closed = state.collapsed.has(node.id);
-  const pending = !closed && !node.isSpouse && state.tree.pending(source, view).length;
+  const {collapsedNodes, duplicateExpandedKeys} = state.layout.expansion;
+  const closed = node.usesInstanceCollapse ? !duplicateExpandedKeys.includes(occurrenceKey(node))
+    : collapsedNodes.includes(node.id);
+  const pending = (!closed || node.iconType === 'leaf') && !node.isSpouse && state.tree.pending(source, view).length;
   if (state.tree.loading.has(source)) return {key:'load', label:'Loading relatives…', busy:true};
   if (pending) return {key:'load', label:'Expand relatives'};
   if (node.iconType === 'plus') return {key:'toggle', label:'Expand relatives'};
@@ -146,7 +150,7 @@ function nodeHTML(state, node) {
       (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
     : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
   const label = labelHTML(node);
-  const accessibleName = node.isSpouse && node.relationshipCaption ? name + ' · ' + node.relationshipCaption : name;
+  const accessibleName = [name,node.adoptionSuffix,node.relationshipCaption].filter(Boolean).join(' · ');
   return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
     '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
     ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
@@ -299,17 +303,53 @@ const hiddenEvents = new Set();
 
 function updateDetails(state, node) {
   const id = state.db.people[node.id].cbrPersonId;
-  if (editing() || (detailSelection?.id === id && detailSelection.state === state)) return;
+  if (editing()) return;
+  const other = counterpart(state.layout.nodes,node);
+  const jumpLabel = node.adoptionSuffix === '出嗣' ? 'Go to adoptive family' :
+    node.adoptionSuffix === '入嗣' ? 'Go to birth family' :
+    other ? (other.isSpouse ? 'Go to married household' : 'Go to natal household') : '';
+  if (detailSelection?.id === id && detailSelection.state === state && detailSelection.jumpLabel === jumpLabel) return;
   const profile = profiles.get(id);
-  detailSelection = {id, state, stage:'summary'};
+  detailSelection = {id, state, stage:'summary', jumpLabel};
   detailBody.replaceChildren();
   detailBody.removeAttribute('aria-busy');
   detailStatus.hidden = detailRetry.hidden = true;
   evidence.open = evidence.hidden = false;
   byId('evidence-summary').innerHTML = summaryHTML(profile) + eventsHTML(profile);
   detailHeader.innerHTML = profilePanel(profile, state.id, siblingRows(profile));
+  if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
+    '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
   details.scrollTop = 0;
   void hydrateRelatives(byId('jp-relatives'), profile, profiles, load);
+}
+
+function jumpToOther(state, node) {
+  if (!node) return false;
+  let target = counterpart(state.layout.nodes,node);
+  if (!target && node.adoptionSuffix) {
+    // Reopen only the route to the other parent, preserving manual folds
+    // on the child's own two occurrences and on unrelated households.
+    const person = state.db.people[node.id];
+    const seen = new Set([node.id]);
+    let id = node.adoptionSuffix === '入嗣' ? person.bioFatherId
+      : person.adoptiveFatherIds.find(id => state.db.people[id]);
+    while (state.db.people[id] && !seen.has(id)) {
+      seen.add(id);
+      state.overrides.set(id,true);
+      id = state.db.people[id].bioFatherId;
+    }
+    refresh(state,node.renderKey);
+    target = counterpart(state.layout.nodes,node);
+  }
+  if (!target) return false;
+  state.interacted = true;
+  state.selectedKey = target.renderKey;
+  refresh(state,target.renderKey);
+  closePanel();
+  const control = viewport.querySelector('.timeline-person[aria-pressed="true"]');
+  control?.focus({preventScroll:true});
+  control?.scrollIntoView({block:'center', inline:'center'});
+  return true;
 }
 
 function finishEditing() {
@@ -331,6 +371,11 @@ detailHeader.addEventListener('click', event => {
   const action = event.target.closest('[data-panel]')?.dataset.panel;
   if (!action || !detailSelection) return;
   const {id} = detailSelection;
+  if (action === 'counterpart') {
+    const current = session.layout.nodes.find(node => node.renderKey === session.selectedKey);
+    if (!jumpToOther(session,current)) statusText('The other household is not visible.');
+    return;
+  }
   if (action === 'edit' || action === 'add') {
     evidence.hidden = true;
     detailHeader.innerHTML = profileEditor(profiles.get(id));
@@ -436,6 +481,7 @@ async function navigate() {
   evidence.hidden = true;
   details.classList.remove('shown');
   viewport.replaceChildren();
+  viewport.removeAttribute('aria-busy');
   if (session?.opening) sessions.delete(session.id);
   detailSelection = undefined;
   let id = '';
@@ -451,13 +497,15 @@ async function navigate() {
     refresh(session, undefined, true);
     return;
   }
-  const state = {id, focusId:treeId(id), tree:createCbrTree({load}), collapsed:new Set(), duplicates:new Set(), opening:true};
+  const state = {id, focusId:treeId(id), tree:createCbrTree({load}), overrides:new Map(), opening:true};
   session = state;
   sessions.set(id, state);
+  viewport.setAttribute('aria-busy','true');
   statusText('Loading the family timeline…');
   try {
-    await state.tree.open(id, {view, paternalLine:true, active:() => session === state,
+    state.ready = state.tree.open(id, {view, paternalLine:true, active:() => session === state,
       fits:(db, candidate, owner) => fits(state, db, candidate, owner), update:() => refresh(state)});
+    await state.ready;
     refresh(state);
   } catch {
     if (sessions.get(id) === state) sessions.delete(id);
@@ -467,6 +515,7 @@ async function navigate() {
     }
   } finally {
     state.opening = false;
+    if (session === state) viewport.removeAttribute('aria-busy');
   }
 }
 
@@ -481,6 +530,7 @@ workspace.addEventListener('click', async event => {
   if (action === 'select') {
     if (!canLeave()) return;
     if (editing()) { detailHeader.replaceChildren(); detailSelection = undefined; }
+    if (event.target.closest('.jiapu-adoption') && jumpToOther(state,node)) return;
     state.selectedKey = node.renderKey;
     for (const control of viewport.querySelectorAll('.timeline-person')) {
       control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
@@ -491,11 +541,16 @@ workspace.addEventListener('click', async event => {
       details.focus({preventScroll:true});
     }
   } else if (action === 'toggle') {
-    const keys = node.usesInstanceCollapse ? state.duplicates : state.collapsed;
-    const key = node.usesInstanceCollapse ? (node.duplicateInstanceKey || node.renderKey) : node.id;
-    if (keys.has(key)) keys.delete(key); else keys.add(key);
+    state.overrides.set(occurrenceKey(node), node.iconType === 'plus');
     refresh(state, node.renderKey);
-  } else if (action === 'load' && !state.opening) {
+  } else if (action === 'load') {
+    // An explicit expansion can arrive while the paternal path is opening.
+    // Finish that projection before adding this household.
+    if (state.opening) {
+      try { await state.ready; } catch { return; }
+      if (state !== session) return;
+    }
+    state.overrides.set(occurrenceKey(node), true);
     const source = state.db.people[node.id].cbrPersonId;
     const limit = Math.max(1, Math.floor(viewport.clientHeight / (unit * jiapuNode.rowStep)) - 1);
     const expansion = state.tree.expand(source, view, limit);
@@ -515,7 +570,7 @@ byId('timeline-center').addEventListener('click', () => {
   while (id && id !== session.db.activeRootId && !seen.has(id)) {
     seen.add(id);
     id = session.db.people[id]?.bioFatherId;
-    session.collapsed.delete(id);
+    session.overrides.set(id, true);
   }
   session.selectedKey = undefined;
   refresh(session, undefined, true);

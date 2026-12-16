@@ -251,6 +251,23 @@ function createCbrTree(client) {
         }
       }
     }
+    // Jiāpu draws a mother's branch through the corresponding spouse.
+    // When only her child list was opened, project the child's own father
+    // link into that household without guessing among her spouses.
+    for (const mother of Object.values(people)) {
+      if (mother.gender !== 'female' || !mother.children.length) continue;
+      for (const id of mother.children) {
+        const child = people[id];
+        const father = people[child.bioFatherId];
+        if (!father || father.gender !== 'male' || !mother.spouses.includes(father.id)) continue;
+        const family = profiles.get(child.cbrPersonId)?.family;
+        const parents = family?.ancestors?.[0];
+        if (parents?.length !== 1 || parents[0].role === 'legal_or_dynastic'
+          || parents[0].role === 'assembly_inferred' || parents[0].inference_note
+          || child.motherId !== mother.id || child.id === father.id) continue;
+        addUnique(father.children, child.id);
+      }
+    }
     return { activeRootId: root ? treeId(root) : '', people };
   }
 
