@@ -1,8 +1,44 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {placeIndex, indexPlaces} from '../scripts/export_person_summaries.mjs';
-import {bracketPlaces, inferredOrigin, placeHTML} from '../assets/jiapu-places.js';
+import {bracketPlaces, inferredOrigin, placeHTML, treeOrigin} from '../assets/jiapu-places.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
+import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
+import {createCbrTree, treeId} from '../assets/jiapu/layout/cbr-tree.js';
+
+test('tree labels abbreviate the first place and suppress only repeats of the displayed father', async () => {
+  const index = placeIndex();
+  index.origins.f = {name:'父',places:['隴西成紀','太原晉陽']};
+  index.origins.s = {name:'子',places:['隴西狄道']};
+  index.origins.d = {name:'女',places:['太原晉陽']};
+  const view = {showTimeline:true, showSpouses:true, showMaternal:false};
+  const tree = createCbrTree({load:async id => ({
+    id, gender:id === 'd' ? 'female' : 'male', label:index.origins[id].name,
+    family:id === 'f' ? {children:[{id:'s'},{id:'d'}]} : {ancestors:[[{id:'f'}]]},
+  })});
+  await tree.open('s',{view,paternalLine:true,fits:()=>false,update() {}});
+  const db = tree.project();
+  for (const p of Object.values(db.people)) p.hometown = treeOrigin({id:p.cbrPersonId},index).hometown;
+  const nodes = calculateLayout(db,{...view,rootId:db.activeRootId,collapsedNodes:[]}).nodes;
+  const prefix = id => nodes.find(n => n.id === treeId(id)).hometownPrefix;
+  assert.equal(prefix('f'),'〔隴西〕');
+  assert.equal(prefix('s'),'');
+  assert.equal(prefix('d'),'〔太原〕');
+  const son = {...db.people[treeId('s')],title:'將軍',surname:'李',firstname:'甲'};
+  assert.equal(getTreeDisplayParts(son,true,'').name,'將軍〔隴西〕李甲');
+  assert.equal(getTreeDisplayParts({...son,hometownDisplay:'狄道'},true,'隴西成紀').name,'將軍〔狄道〕李甲');
+});
+
+test('tree inference stays separate from the original place and respects unresolved identities', () => {
+  const index = placeIndex();
+  index.origins.f = {name:'父',places:['隴西成紀']};
+  index.fathers.s = 'f';
+  const p = {id:'s',jiguan:[]};
+  assert.deepEqual(treeOrigin(p,index),{hometown:['隴西成紀'],inferredFrom:'f'});
+  assert.deepEqual(p.jiguan,[]);
+  assert.deepEqual(treeOrigin({...p,identity_unresolved:true},index),{hometown:[],inferredFrom:null});
+  assert.deepEqual(treeOrigin({...p,jiguan:['太原晉陽']},null),{hometown:['太原晉陽'],inferredFrom:null});
+});
 
 test('the place index retains only the person’s sourced place names and direct, unambiguous fathers', () => {
   const index = placeIndex();

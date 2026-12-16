@@ -9,7 +9,8 @@ import {getEventColors} from './jiapu/layout/event-colors.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
 import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
 import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
-import {discardLocal, saveLocal} from './jiapu-local-profile.js';
+import {discardLocal, readLocal, saveLocal} from './jiapu-local-profile.js';
+import {loadPlaces, treeOrigin} from './jiapu-places.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
@@ -28,6 +29,7 @@ const displayUnit = () => Math.min(window.innerWidth, 390) / 750 * zoom / 100;
 const view = {showTimeline:true, showSpouses:true, showMaternal:false, timelineCycleYears:12};
 const sessions = new Map();
 const profiles = new Map();
+const treeOrigins = new Map();
 const iconFile = {plus:'plus', minus:'minus', leaf:'leaf', marriage:'link', marriageCollapsed:'link-filled'};
 let session, detailSelection;
 let unit = displayUnit();
@@ -38,9 +40,28 @@ const yearLabel = year => year < 0 ? t('{year} BCE', {year:-year}) : String(year
 const statusText = (text, params) => bindText(status, text, params);
 
 async function load(id) {
-  const profile = timelineProfile(await loadPersonSummary(id));
+  const [summary, index] = await Promise.all([loadPersonSummary(id), loadPlaces()]);
+  const profile = timelineProfile(summary);
+  treeOrigins.set(id, treeOrigin(profile,index));
   profiles.set(id, profile);
   return profile;
+}
+
+function project(db) {
+  // Use the same labels for measuring a potential branch and drawing it.
+  // Keep inferred values out of the editable profile and the saved copy.
+  for (const person of Object.values(db.people)) {
+    const id = person.cbrPersonId;
+    const local = readLocal(id);
+    Object.assign(person, displayPerson(person,local));
+    person.events = person.events.map(e => hiddenEvents.has(e.name) ? {...e,hidden:true} : e);
+    const origin = treeOrigins.get(id);
+    if (origin && !Object.hasOwn(local || {},'hometown')) {
+      person.hometown = origin.hometown;
+      person.inferredHometown = !!origin.inferredFrom && !person.hometownDisplay;
+    }
+  }
+  return db;
 }
 
 function layoutFor(db, state) {
@@ -48,6 +69,13 @@ function layoutFor(db, state) {
   const layout = calculateLayout(db, {
     ...view, rootId:db.activeRootId, focusPersonId:state.focusId, ...expansion,
   });
+  // Undated families can begin before Jiāpu's first ruler tick. Negative
+  // positions cannot be scrolled into view on the web. Move the chart as a unit.
+  const offset = -Math.min(0, ...layout.nodes.map(node => node.x));
+  if (offset) {
+    for (const row of [...layout.nodes, ...layout.lines, ...layout.rulerTicks]) row.x += offset;
+    layout.maxR += offset;
+  }
   return {...layout, expansion};
 }
 
@@ -79,7 +107,7 @@ function fits(state, db, candidate, owner) {
   if (session !== state || state.interacted) return false;
   const current = state.layout.nodes.find(node => node.id === owner && !node.isSpouse);
   if (!inFrame(current, focusFrame(state.layout.nodes, state.focusId, db.activeRootId))) return false;
-  const {nodes} = layoutFor(db, state);
+  const {nodes} = layoutFor(project(db), state);
   const frame = focusFrame(nodes, state.focusId, db.activeRootId);
   return inFrame(nodes.find(node => node.id === owner && !node.isSpouse), frame)
     && inFrame(nodes.find(node => node.id === candidate), frame);
@@ -98,13 +126,13 @@ function branchAction(state, node) {
   return null;
 }
 
-function labelHTML(node) {
+function labelHTML(node, inferredHometown) {
   const name = node.hideNameText ? '' : (node.nameText || node.rawNameText || '');
   const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
     h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
     h(node.relationshipCaptionSuffix || '') + '</span>' : '';
   return (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
-    (node.hometownPrefix ? '<span class="jiapu-hometown">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
+    (node.hometownPrefix ? '<span class="jiapu-hometown' + (inferredHometown ? ' jp-inferred' : '') + '">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
     '<span class="jiapu-name">' + h(name) + '</span>' +
     (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '') +
     (node.adoptionSuffix ? '<span class="jiapu-adoption">' + h(node.adoptionSuffix) + '</span>' : '') +
@@ -134,7 +162,7 @@ function backgroundHTML(node, box) {
 }
 
 function nodeHTML(state, node) {
-  const {cbrPersonId:source} = state.db.people[node.id];
+  const {cbrPersonId:source, inferredHometown} = state.db.people[node.id];
   const name = personLabel(state.db.people[node.id]) || timelineName(profiles.get(source));
   const action = branchAction(state, node);
   const box = nodeBox(node, action?.key === 'load');
@@ -149,8 +177,10 @@ function nodeHTML(state, node) {
       '" aria-label="' + h(t(action.label) + ' · ' + name) + '"' + iconStyle +
       (action.busy ? ' aria-disabled="true"' : '') + '>' + icon + '</button>'
     : '<span class="jiapu-icon" aria-hidden="true"' + iconStyle + '>' + icon + '</span>';
-  const label = labelHTML(node);
-  const accessibleName = [name,node.adoptionSuffix,node.relationshipCaption].filter(Boolean).join(' · ');
+  const label = labelHTML(node, inferredHometown);
+  const labelName = node.hometownPrefix ? (node.title || '') + node.hometownPrefix +
+    (node.hideNameText ? '' : node.nameText || node.rawNameText || '') : name;
+  const accessibleName = [labelName,node.adoptionSuffix,node.relationshipCaption].filter(Boolean).join(' · ');
   return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
     '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
     ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
@@ -418,16 +448,6 @@ function eventMenu(people) {
   if (menu.innerHTML !== html) menu.innerHTML = html;
 }
 
-function project(state) {
-  const db = state.tree.project();
-  for (const person of Object.values(db.people)) {
-    Object.assign(person, displayPerson(person));
-    person.events = person.events.map(e => hiddenEvents.has(e.name) ? {...e,hidden:true} : e);
-  }
-  eventMenu(db.people);
-  return db;
-}
-
 function focusNode(state) {
   return state.layout.nodes.find(node => node.id === state.focusId && !node.isSpouse);
 }
@@ -441,7 +461,8 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   if (session !== state) return;
   const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
   const {scrollLeft, scrollTop} = viewport;
-  state.db = project(state);
+  state.db = project(state.tree.project());
+  eventMenu(state.db.people);
   state.layout = layoutFor(state.db, state);
   const {nodes} = state.layout;
   if (!nodes.length) return;

@@ -81,13 +81,24 @@ export function inferredOrigin(id, index) {
   return null;
 }
 
-export function placeHTML(profile, person, local, index) {
+function originFor(profile, person, local, index) {
   const own = Object.hasOwn(local || {},'hometown') ? person.hometown :
     index?.origins[profile.id]?.places || person.hometown || [];
   const source = own.length || profile.identity_unresolved || Object.hasOwn(local || {},'hometown')
     ? null : inferredOrigin(profile.id,index);
   const origin = source ? index.origins[source] : null;
-  const places = origin?.places || own;
+  return {source, origin, places:origin?.places || own};
+}
+
+// Pass the first complete place to Jiāpu. Its layout chooses the period
+// abbreviation and compares it to the father shown for this occurrence.
+export function treeOrigin(profile, index) {
+  const {source, places} = originFor(profile,{hometown:profile.jiguan},null,index);
+  return {hometown:splitHometowns(places).map(countyPlace).filter(Boolean).slice(0,1), inferredFrom:source};
+}
+
+export function placeHTML(profile, person, local, index) {
+  const {source, origin, places} = originFor(profile,person,local,index);
   const caption = bracketPlaces(places);
   const hint = origin ? h(t('Inferred from {name}',{name:origin.name})) : '';
   const native = !caption ? '' : origin ? '<div><a class="jp-inferred" href="timeline.html#' +
