@@ -121,10 +121,17 @@ export function profileRows(p,profile) {
     if (row.type === 'title_start' && p.events?.some(e => !e.posthumous && !e.id?.startsWith('local-') && e.startYear === row.year &&
         e.title?.replace(/^\[[^\]]+\]/u,'') === row.title)) continue;
     const spouse = row.spouse_id && profile.family?.spouses?.find(r => r.id === row.spouse_id);
-    const partner = spouse?.label?.match(/氏〔([^，〕]*公主)/u)?.[1] || spouse?.label?.split(/[（〔]/u)[0];
+    const partner = spouse?.label?.match(/〔([^，〕]*公主)/u)?.[1] || spouse?.label?.split(/[（〔]/u)[0];
     const label = row.type === 'marriage' ? (partner ? '與' + partner + '成婚' : '成婚')
       : [row.kind || other[row.type],row.title].filter(Boolean).join(' ');
-    add(row.year,label,{order:row.type === 'burial' ? 7 : 3,evidence:[row],note:row.date,when:dateDetail(row.date)});
+    const wedding = row.type === 'marriage';
+    const evidence = [row];
+    const study = wedding && row.reconstruction;
+    if (study) evidence.push({url:study.url,label:study.author + '〈' + study.title + '〉' + study.publication});
+    if (wedding && row.alternative)
+      evidence.push({...row.alternative,note:'異文「' + row.alternative.source_term + '」'});
+    add(row.year,label,{order:row.type === 'burial' ? 7 : 3,evidence,note:row.date,estimatedDate:!!study,
+      when:wedding && !row.year ? row.date : dateDetail(study?.date_expression || row.date)});
   }
   for (const row of profile.posthumous_events || []) {
     add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],honour:true,
@@ -186,8 +193,9 @@ function evidenceLinks(row) {
 
 const dateButton = y => '<button type="button" data-at-year="' + y + '">' + h(yearText(y)) + '</button>';
 
-function eventItem(row) {
-  const when = row.when ? '<span class="jp-event-date">' + h(row.when) + '</span>' : '';
+function eventItem(row, estimatedYear) {
+  const prefix = row.estimatedDate && !estimatedYear ? '約' : '';
+  const when = row.when || prefix ? '<span class="jp-event-date">' + prefix + h(row.when || '') + '</span>' : '';
   const status = (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
       row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
       row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' : '');
@@ -218,12 +226,13 @@ function annualEntry(p,year,items,derived) {
   const age = year && alive && (death && p.age ? p.age : !p.layoutBirth && calculatedAge(p.bYear,year));
   const aged = age && /^[約约~]?\d+$/.test(String(age)) ?
     '<span>' + (derived && !birth && !(death && p.age) ? '約' : '') + h(ageNumeral(age)) + '歲</span>' : '';
-  const heading = year ? '<div class="jp-when">' + (derived && birth ? '約' : '') + dateButton(year) +
+  const estimated = items.every(r=>r.estimatedDate);
+  const heading = year ? '<div class="jp-when">' + (estimated || (derived && birth) ? '約' : '') + dateButton(year) +
     '<span>' + yearCycle(year) + '</span>' + aged + '</div>' : '';
   const range = year ? ' data-from="' + year + '" data-to="' + Math.max(...items.map(r => r.end)) + '"' : '';
   const color = items.find(r=>r.color !== '#88969f')?.color || items[0].color;
   return '<li style="--event:' + color + '"' + range + '><i aria-hidden="true"></i><div>' + heading +
-    '<div class="jp-notices">' + items.map(eventItem).join('') + '</div></div></li>';
+    '<div class="jp-notices">' + items.map(row=>eventItem(row,estimated)).join('') + '</div></div></li>';
 }
 
 export function eventTimeline(p,profile) {

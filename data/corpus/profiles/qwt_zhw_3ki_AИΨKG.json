@@ -6,7 +6,8 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "安樂公主"
+    "安樂公主",
+    "安樂郡主"
   ],
   "titles": [],
   "addresses": [],
@@ -88,10 +89,95 @@
         568,
         707
       ]
+    },
+    {
+      "number": 183,
+      "category": "",
+      "title": "武延秀、武崇訓傳選段",
+      "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-183-yanxiu:chongxun"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-183-yanxiu:chongxun:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-183-yanxiu:chongxun:m0026": "c-jiutangshu-183-yanxiu:chongxun"
+      },
+      "mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0026",
+          "mention_ids": [
+            "c-jiutangshu-183-yanxiu:chongxun:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-183",
+      "chapter_id": "c-jiutangshu-183-yanxiu",
+      "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/183-yanxiu.json",
+      "quote_span": [
+        0,
+        130
+      ]
+    },
+    {
+      "number": 209,
+      "category": "",
+      "title": "安樂公主再嫁武延秀",
+      "paragraph_id": "c-zizhitongjian-209-anle:wedding",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-209-anle:wedding"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-209-anle:wedding:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-209-anle:wedding:m0002": "c-zizhitongjian-209-anle:wedding"
+      },
+      "mention_id": "c-zizhitongjian-209-anle:wedding:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-209-anle:wedding:m0002",
+          "mention_ids": [
+            "c-zizhitongjian-209-anle:wedding:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-209",
+      "chapter_id": "c-zizhitongjian-209-anle",
+      "source_id": "s-zizhitongjian-209-anle-ws14175202",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/209-anle.json",
+      "quote_span": [
+        0,
+        106
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jiutangshu-183-yanxiu",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-183",
+      "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+      "chapter_ref": "data/corpus/jiutangshu/183-yanxiu.json"
+    },
     {
       "chapter_id": "c-xintangshu-081-wusansi",
       "work_id": "w-xintangshu",
@@ -105,9 +191,63 @@
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-209-anle",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-209",
+      "source_id": "s-zizhitongjian-209-anle-ws14175202",
+      "chapter_ref": "data/corpus/zizhitongjian/209-anle.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-183-yanxiu-chongxun",
+      "predicate": "spouse",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "qwt_zhw_3ki_AИΨKG",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚安樂郡主",
+        "marriage_date": {
+          "year": null,
+          "date_expression": "長安中",
+          "source_term": "長安中",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+          "reconstruction": {
+            "status": "editorial_derivation",
+            "year": 703,
+            "date_expression": "長安三年十一月",
+            "author": "趙建明",
+            "title": "杜審言《歲夜安樂公主滿月侍宴應制》詩繫年考",
+            "publication": "四川師範大學學報（社會科學版）40.4（2013），頁109",
+            "url": "https://wkxb.sicnu.edu.cn/Publish/201307/%E8%B5%B5%E5%BB%BA%E6%98%8E4.pdf#page=2"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-183",
+          "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+          "chapter_id": "c-jiutangshu-183-yanxiu",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+          "subject_person_mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0000",
+          "object_person_mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+            "start": 25,
+            "end": 30,
+            "surface": "尚安樂郡主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/183-yanxiu.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-xintangshu-081-wusansi-anle",
       "predicate": "spouse",
@@ -204,11 +344,50 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-zizhitongjian-209-anle-yanxiu",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨKG",
+      "object_person_id": "s6a_2u6_j6l_B",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "遂以延秀尚焉",
+        "marriage_date": {
+          "year": 708,
+          "date_expression": "景龍二年十一月己卯",
+          "source_term": "己卯，成禮",
+          "paragraph_id": "c-zizhitongjian-209-anle:wedding"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-209",
+          "source_id": "s-zizhitongjian-209-anle-ws14175202",
+          "chapter_id": "c-zizhitongjian-209-anle",
+          "paragraph_id": "c-zizhitongjian-209-anle:wedding",
+          "subject_person_mention_id": "c-zizhitongjian-209-anle:wedding:m0002",
+          "object_person_mention_id": "c-zizhitongjian-209-anle:wedding:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-209-anle:wedding",
+            "start": 181,
+            "end": 187,
+            "surface": "遂以延秀尚焉"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/209-anle.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "qwt_zhw_3ki_AИΨK": "李顯（唐中宗）",
     "qwt_zhw_3ki_AИΨKG": "李裹兒〔安樂公主，中宗女〕",
+    "s6a_2u6_j6l_B": "武延秀",
     "vfy_bek_4n1_B": "武崇訓"
   },
   "dates": [],
@@ -238,6 +417,53 @@
   ],
   "preferred_relations": [
     {
+      "id": "a-jiutangshu-183-yanxiu-chongxun",
+      "predicate": "spouse",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "qwt_zhw_3ki_AИΨKG",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚安樂郡主",
+        "marriage_date": {
+          "year": null,
+          "date_expression": "長安中",
+          "source_term": "長安中",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+          "reconstruction": {
+            "status": "editorial_derivation",
+            "year": 703,
+            "date_expression": "長安三年十一月",
+            "author": "趙建明",
+            "title": "杜審言《歲夜安樂公主滿月侍宴應制》詩繫年考",
+            "publication": "四川師範大學學報（社會科學版）40.4（2013），頁109",
+            "url": "https://wkxb.sicnu.edu.cn/Publish/201307/%E8%B5%B5%E5%BB%BA%E6%98%8E4.pdf#page=2"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-183",
+          "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+          "chapter_id": "c-jiutangshu-183-yanxiu",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+          "subject_person_mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0000",
+          "object_person_mention_id": "c-jiutangshu-183-yanxiu:chongxun:m0026",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-183-yanxiu:chongxun",
+            "start": 25,
+            "end": 30,
+            "surface": "尚安樂郡主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/183-yanxiu.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-xintangshu-081-wusansi-anle",
       "predicate": "spouse",
       "subject_person_id": "vfy_bek_4n1_B",
@@ -331,6 +557,44 @@
       "status": "source_attested",
       "interpretation_note": "本傳明書下嫁、再嫁或尚主。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-209-anle-yanxiu",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨKG",
+      "object_person_id": "s6a_2u6_j6l_B",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "遂以延秀尚焉",
+        "marriage_date": {
+          "year": 708,
+          "date_expression": "景龍二年十一月己卯",
+          "source_term": "己卯，成禮",
+          "paragraph_id": "c-zizhitongjian-209-anle:wedding"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-209",
+          "source_id": "s-zizhitongjian-209-anle-ws14175202",
+          "chapter_id": "c-zizhitongjian-209-anle",
+          "paragraph_id": "c-zizhitongjian-209-anle:wedding",
+          "subject_person_mention_id": "c-zizhitongjian-209-anle:wedding:m0002",
+          "object_person_mention_id": "c-zizhitongjian-209-anle:wedding:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-209-anle:wedding",
+            "start": 181,
+            "end": 187,
+            "surface": "遂以延秀尚焉"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/209-anle.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

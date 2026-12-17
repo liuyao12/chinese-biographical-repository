@@ -6,11 +6,51 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "薛萬徹"
+    "薛萬徹",
+    "萬徹"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 69,
+      "category": "",
+      "title": "薛萬徹尚丹陽公主",
+      "paragraph_id": "c-jiutangshu-069-danyang:wedding",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-069-danyang:wedding"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-069-danyang:wedding:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-069-danyang:wedding:m0000": "c-jiutangshu-069-danyang:wedding"
+      },
+      "mention_id": "c-jiutangshu-069-danyang:wedding:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-069-danyang:wedding:m0000",
+          "mention_ids": [
+            "c-jiutangshu-069-danyang:wedding:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-069",
+      "chapter_id": "c-jiutangshu-069-danyang",
+      "source_id": "s-jiutangshu-069-danyang-ws14168883",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/069-danyang.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-069-danyang",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-069",
+      "source_id": "s-jiutangshu-069-danyang-ws14168883",
+      "chapter_ref": "data/corpus/jiutangshu/069-danyang.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +109,44 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-069-danyang-xue",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AΩ",
+      "object_person_id": "j6g_mp4_jyy",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚丹陽公主",
+        "marriage_date": {
+          "year": 644,
+          "date_expression": "貞觀十八年",
+          "source_term": "十八年",
+          "paragraph_id": "c-jiutangshu-069-danyang:wedding"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-069",
+          "source_id": "s-jiutangshu-069-danyang-ws14168883",
+          "chapter_id": "c-jiutangshu-069-danyang",
+          "paragraph_id": "c-jiutangshu-069-danyang:wedding",
+          "subject_person_mention_id": "c-jiutangshu-069-danyang:wedding:m0124",
+          "object_person_mention_id": "c-jiutangshu-069-danyang:wedding:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-069-danyang:wedding",
+            "start": 123,
+            "end": 128,
+            "surface": "尚丹陽公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/069-danyang.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0735-spouse-m0742",
       "subject_person_id": "qwt_zhw_3ki_AΩ",
@@ -125,6 +210,44 @@
     "j6g_mp4_jyy"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-069-danyang-xue",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AΩ",
+      "object_person_id": "j6g_mp4_jyy",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚丹陽公主",
+        "marriage_date": {
+          "year": 644,
+          "date_expression": "貞觀十八年",
+          "source_term": "十八年",
+          "paragraph_id": "c-jiutangshu-069-danyang:wedding"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-069",
+          "source_id": "s-jiutangshu-069-danyang-ws14168883",
+          "chapter_id": "c-jiutangshu-069-danyang",
+          "paragraph_id": "c-jiutangshu-069-danyang:wedding",
+          "subject_person_mention_id": "c-jiutangshu-069-danyang:wedding:m0124",
+          "object_person_mention_id": "c-jiutangshu-069-danyang:wedding:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-069-danyang:wedding",
+            "start": 123,
+            "end": 128,
+            "surface": "尚丹陽公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/069-danyang.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0735-spouse-m0742",
       "subject_person_id": "qwt_zhw_3ki_AΩ",

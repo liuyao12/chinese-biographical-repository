@@ -5,7 +5,7 @@
   "work_id": "w-tanghuiyao",
   "book_id": "b-tanghuiyao-006",
   "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
-  "title": "《唐會要》卷六〈公主〉排行選段",
+  "title": "《唐會要》卷六〈公主〉排行與出降選段",
   "source": {
     "title": "《唐會要》卷六",
     "provider": "Wikisource",
@@ -14,7 +14,7 @@
     "accessed_on": "2026-12-08",
     "revision_id": 1485233,
     "edition": "維基文庫固定數位轉錄，未核所據刻本",
-    "extent": "高祖第三女與太宗長女兩段之開頭。",
+    "extent": "高祖第三女與太宗長女兩段之開頭。 固定修訂第49、51行，貞觀五年長樂、十一年南平出降。",
     "text_scope": "partial_chapter",
     "review_status": "text_checked",
     "image_verified": false,
@@ -29,7 +29,8 @@
     "status": "in_progress",
     "reviewer": "Codex（AI代理）",
     "human_reviewed": false,
-    "model": null
+    "model": null,
+    "completion_note": " 固定修訂第49、51行，貞觀五年長樂、十一年南平出降。"
   },
   "paragraphs": [
     {
@@ -110,7 +111,53 @@
           "status": "contextual_provisional"
         }
       ]
+    },
+    {
+      "id": "c-tanghuiyao-006-guanlong-ranks:changle",
+      "text": "貞觀五年，長樂公主出降，太宗以皇后所生，勅有司資送倍于永嘉長公主。",
+      "text_layer": "received_chapter",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-tanghuiyao-006-guanlong-ranks:changle:m0005",
+          "start": 5,
+          "end": 9,
+          "surface": "長樂公主",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИR",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李氏〔長樂公主，太宗女〕"
+        }
+      ]
+    },
+    {
+      "id": "c-tanghuiyao-006-guanlong-ranks:nanping",
+      "text": "十一年，侍中王珪子敬直尚南平公主。禮有婦見舅姑之儀，近代以來，公主出降，此禮皆廢。珪曰：「今主上欽明，動循法制，吾受公主謁見，豈爲身榮，所以成國家之美耳！」遂與其妻就位而坐，令公主親執笲，行盥饋之道，禮成而退，物議韙之。自是公主下降，有舅姑者皆備禮，自珪始也。",
+      "text_layer": "received_chapter",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0009",
+          "start": 9,
+          "end": 11,
+          "surface": "敬直",
+          "kind": "person",
+          "person_id": "bcd_tek_7jh",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "王敬直"
+        },
+        {
+          "id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0012",
+          "start": 12,
+          "end": 16,
+          "surface": "南平公主",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИP",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李氏〔南平公主，太宗女〕"
+        }
+      ]
     }
   ],
-  "text_sha256": "76619ca77a5673dacc5cac69d7cf0e9af6fa5440b7b43e778dddde2c8b785add"
+  "text_sha256": "c6d54c45f0506ff3b993837c1864e47a70738f8caba058f50bdb1073a9cf4d46"
 }

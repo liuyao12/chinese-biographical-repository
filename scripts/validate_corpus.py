@@ -3866,6 +3866,37 @@ def _validate_uncached(root=ROOT):
                     try:from scripts.punctuated_biography_career import sister_valid
                     except ImportError:from punctuated_biography_career import sister_valid
                     check(sister_valid(a, chapters[d['chapter_id']]), '有寡姊須綁完整同源雙端及姊長弟幼，不推父母婚姻')
+                if 'marriage_date' in qualifiers:
+                    wedding = qualifiers['marriage_date']
+                    valid = isinstance(wedding, dict) and a['predicate'] == 'spouse'
+                    if valid:
+                        year = wedding.get('year')
+                        term = wedding.get('source_term')
+                        valid = (isinstance(term, str) and bool(term) and
+                                 isinstance(wedding.get('date_expression'), str) and bool(wedding['date_expression']) and
+                                 'year' in wedding and (year is None or type(year) is int and 0 < abs(year) <= 9999) and
+                                 any(e.get('paragraph_id') == wedding.get('paragraph_id') and term in e.get('quote','')
+                                     for e in a['evidence']))
+                    check(valid, '婚期須繫於婚配原段，並保留原詞')
+                    if valid and 'reconstruction' in wedding:
+                        study = wedding['reconstruction']
+                        check(wedding['year'] is None and isinstance(study,dict) and
+                              study.get('status') == 'editorial_derivation' and
+                              type(study.get('year')) is int and 0 < abs(study['year']) <= 9999 and
+                              all(isinstance(study.get(k), str) and study[k].strip()
+                                  for k in ('date_expression','author','title','publication','url')) and
+                              study['url'].startswith('https://'), '婚期考訂須另署出處，與原文分存')
+                    if valid and 'alternative' in wedding:
+                        alt = wedding['alternative']
+                        other = paragraphs.get(alt.get('paragraph_id')) if isinstance(alt,dict) else None
+                        check(bool(other) and other[0] == alt.get('chapter_id') and
+                              all(alt.get(k) == chapters[other[0]][k] for k in ('work_id','book_id','source_id')) and
+                              type(alt.get('year')) is int and 0 < abs(alt['year']) <= 9999 and
+                              isinstance(alt.get('source_term'),str) and bool(alt['source_term']) and
+                              alt['source_term'] in other[1]['text'] and
+                              any(m['id'] == alt.get('person_mention_id') and
+                                  m.get('person_id') in (a['subject_person_id'],a['object_person_id'])
+                                  for m in other[1]['mentions']), '婚期異文須另繫原段及當事人')
                 if 'relative_birth_order' in qualifiers:
                     order = qualifiers['relative_birth_order']
                     check(a['predicate'] in ('brother', 'sister', 'agnatic_cousin', 'maternal_cousin'), '相對排行須為同輩親屬')

@@ -13,15 +13,6 @@ function singleYear(event) {
   return date.era === 'BCE' ? -date.era_year : date.era_year;
 }
 
-// A marriage must be dated in its own passage. Dates of betrothal,
-// investiture as empress, or a spouse's death are not wedding dates.
-const weddings = new Map([
-  ['a-early-tang-changle-zhangsun',['c-epitaph-changle-excerpts:grant-marry-death',633,'貞觀七年']],
-  ['a-houhan010a-yin-lihua-spouse',['c-houhanshu-010a-yin-lihua-marriage:p001',23,'更始元年六月']],
-  ['a-nan023-wanghou-annal-marriage',['c-chenshu-003-wang-empress-marriage-annal:p001',562,'天嘉三年秋七月己丑']],
-  ['a-song041-kin-003',['c-songshu-041-parents:p001',360,'升平四年']],
-]);
-
 export function personalEvents(profile, own) {
   const rows = [];
   for (const e of profile.person_events || []) {
@@ -41,12 +32,19 @@ export function personalEvents(profile, own) {
       year:singleYear(start),...anchor(start.evidence[0])});
   }
   for (const r of profile.relations || []) {
-    const date = weddings.get(r.id);
+    // Only an explicitly dated wedding qualifies. A betrothal, grant of
+    // rank or death elsewhere in a spouse passage cannot supply its date.
+    const date = r.qualifiers?.marriage_date;
     if (!date || r.predicate !== 'spouse' || r.status !== 'source_attested') continue;
-    const evidence = r.evidence?.find(e => e.paragraph_id === date[0]);
+    const evidence = r.evidence?.find(e => e.paragraph_id === date.paragraph_id);
     const subject = own.has(r.subject_person_id);
     if (!evidence || subject === own.has(r.object_person_id)) continue;
-    rows.push({id:r.id,type:'marriage',year:date[1],date:date[2],
+    if (!date.date_expression || (date.year !== null && !year(date.year))) continue;
+    const study = date.year === null && date.reconstruction?.status === 'editorial_derivation' &&
+      year(date.reconstruction.year) ? date.reconstruction : null;
+    rows.push({id:r.id,type:'marriage',year:study?.year ?? date.year,date:date.date_expression,
+      reconstruction:study || undefined,
+      alternative:date.alternative && {...anchor(date.alternative),source_term:date.alternative.source_term},
       spouse_id:subject ? r.object_person_id : r.subject_person_id,...anchor(evidence)});
   }
   return rows;

@@ -6,7 +6,8 @@
   "identity_note": "太平傳記以配主，與安樂傳同舞條相合。",
   "review": "ai_provisional",
   "names": [
-    "武攸暨"
+    "武攸暨",
+    "攸暨"
   ],
   "titles": [],
   "addresses": [],
@@ -59,6 +60,45 @@
         289,
         427
       ]
+    },
+    {
+      "number": 204,
+      "category": "",
+      "title": "垂拱四年薛顗兄弟事及庚寅歲太平公主再嫁",
+      "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-204-xue:taiping-wu"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-204-xue:taiping-wu:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-204-xue:taiping-wu:m0016": "c-zizhitongjian-204-xue:taiping-wu"
+      },
+      "mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0016",
+          "mention_ids": [
+            "c-zizhitongjian-204-xue:taiping-wu:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-204",
+      "chapter_id": "c-zizhitongjian-204-xue",
+      "source_id": "s-zizhitongjian-204-xue-ws14175192",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/204-xue.json",
+      "quote_span": [
+        0,
+        41
+      ]
     }
   ],
   "table_occurrences": [],
@@ -69,6 +109,13 @@
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-204-xue",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-204",
+      "source_id": "s-zizhitongjian-204-xue-ws14175192",
+      "chapter_ref": "data/corpus/zizhitongjian/204-xue.json"
     }
   ],
   "relations": [
@@ -100,6 +147,44 @@
         }
       ],
       "interpretation_note": "承嗣罷昏，後配公主者為攸暨。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-204-xue-taiping-wu",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨH",
+      "object_person_id": "vj9_8nt_v30",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "殺其妻而妻之",
+        "marriage_date": {
+          "year": 690,
+          "date_expression": "載初元年七月",
+          "source_term": "妻之",
+          "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-204",
+          "source_id": "s-zizhitongjian-204-xue-ws14175192",
+          "chapter_id": "c-zizhitongjian-204-xue",
+          "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu",
+          "subject_person_mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0004",
+          "object_person_mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu",
+            "start": 34,
+            "end": 40,
+            "surface": "殺其妻而妻之"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/204-xue.json"
+        }
+      ],
+      "interpretation_note": null,
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
@@ -163,6 +248,44 @@
         }
       ],
       "interpretation_note": "承嗣罷昏，後配公主者為攸暨。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-204-xue-taiping-wu",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΨH",
+      "object_person_id": "vj9_8nt_v30",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "殺其妻而妻之",
+        "marriage_date": {
+          "year": 690,
+          "date_expression": "載初元年七月",
+          "source_term": "妻之",
+          "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-204",
+          "source_id": "s-zizhitongjian-204-xue-ws14175192",
+          "chapter_id": "c-zizhitongjian-204-xue",
+          "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu",
+          "subject_person_mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0004",
+          "object_person_mention_id": "c-zizhitongjian-204-xue:taiping-wu:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-204-xue:taiping-wu",
+            "start": 34,
+            "end": 40,
+            "surface": "殺其妻而妻之"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/204-xue.json"
+        }
+      ],
+      "interpretation_note": null,
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

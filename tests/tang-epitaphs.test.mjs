@@ -8,10 +8,50 @@ import {eventColor,eventGroup,eventTimeline,profileRows} from '../assets/jiapu-p
 import {dateDetail,vitalDate} from '../assets/event-date.js';
 import {lifetimeTitle,personAt} from '../assets/jiapu-as-of.js';
 import {formalTitle} from '../assets/formal-title.js';
+import {personalEvents} from '../scripts/timeline_history.mjs';
 
 const root = 'qwt_zhw_3ki_A';
 const read = async file => JSON.parse(await readFile(new URL('../data/corpus/'+file+'.json',import.meta.url),'utf8'));
 const load = async suffix => timelineProfile(await read('summaries/'+root+suffix));
+
+test('a single wedding appears on both biographies without becoming a tree date', async () => {
+  for (const [princess,groom,year,detail] of [
+    ['ИR','hsp_cfg_906_AA',633,''],['ИP','bcd_tek_7jh',637,''],['Ω','j6g_mp4_jyy',644,''],
+    ['ИΨH','u7b_5aq_5wa_AAC',681,'七月'],['ИΨH','vj9_8nt_v30',690,'七月'],
+    ['ИΨKG','vfy_bek_4n1_B',703,'十一月'],['ИΨKG','s6a_2u6_j6l_B',708,'十一月己卯'],
+  ]) {
+    const bride = root+princess;
+    const ids = [];
+    for (const [id,other] of [[bride,groom],[groom,bride]]) {
+      const profile = await read('summaries/'+id);
+      const dated = timelineProfile(profile), p = toTreePerson(dated);
+      const without = timelineProfile({...profile,person_events:profile.person_events.filter(e=>e.type!=='marriage')});
+      assert.deepEqual(p,toTreePerson(without));
+      const matches = profileRows(p,dated).filter(r=>r.evidence?.[0]?.spouse_id===other);
+      assert.equal(matches.length,1);
+      const [row] = matches;
+      assert.match(row.label,/^與.+成婚$/u);
+      assert.equal(row.start,year);
+      assert.equal(row.when,detail);
+      assert.equal(row.estimatedDate,year===703);
+      if (year===703) assert.match(eventTimeline(p,dated),/約<button[^>]+>703<.*趙建明/u);
+      if (year===633) {
+        assert.equal(row.evidence[0].work_id,'w-epitaph-changle');
+        assert.equal(row.evidence[1].work_id,'w-tanghuiyao');
+        assert.match(eventTimeline(p,dated),/異文「貞觀五年」/u);
+      }
+      ids.push(row.evidence[0].id);
+    }
+    assert.equal(ids[0],ids[1]);
+  }
+});
+
+test('spousal evidence alone and dates from unrelated passages do not supply wedding dates', () => {
+  const r={id:'a',predicate:'spouse',subject_person_id:'p',object_person_id:'s',
+    status:'source_attested',evidence:[{paragraph_id:'p1'}]};
+  for (const qualifiers of [{date_expression:'明年'}, {marriage_date:{paragraph_id:'p2',year:620,date_expression:'武德三年'}}])
+    assert.deepEqual(personalEvents({relations:[{...r,qualifiers}]},new Set(['p'])),[]);
+});
 
 test('subyear dates follow the exact event and preserve the calendar of the witness',async () => {
   const emperor = await load('И'), p = toTreePerson(emperor);
