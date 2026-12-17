@@ -837,32 +837,6 @@ const spousePositionOffset = index => Math.min(10, Math.max(0, index) * 2);
 const storedSpouses = (person, people) => [...new Set((Array.isArray(person.spouses) ? person.spouses : [])
   .filter(id => people[id] && people[id] !== person))];
 
-// Offsets are drawing preferences. When possible, fill between dated partners
-// in their stored order and use the household year only when no partner anchors it.
-function proposeOrderedSpouseYears(spouses, yearFor, householdYear, offer) {
-  if (spouses.length < 2) return;
-  const anchors = spouses.map((id, index) => ({ index, year: yearFor(id) }))
-    .filter(anchor => Number.isFinite(anchor.year));
-  let rightIndex = 0;
-  spouses.forEach((id, index) => {
-    if (anchors[rightIndex]?.index === index) {
-      rightIndex += 1;
-      return;
-    }
-    const left = anchors[rightIndex - 1], right = anchors[rightIndex];
-    let year;
-    if (left && right) {
-      year = left.year + (right.year - left.year) * (index - left.index) / (right.index - left.index);
-    } else {
-      const anchor = left || right;
-      year = anchor
-        ? anchor.year + spousePositionOffset(index) - spousePositionOffset(anchor.index)
-        : Number.isFinite(householdYear) ? householdYear + spousePositionOffset(index) : null;
-    }
-    if (Number.isFinite(year)) offer(id, year);
-  });
-}
-
 function runEstimation(db) {
   if (!db || !db.people) return;
   const people = db.people;
@@ -1107,14 +1081,8 @@ function runEstimation(db) {
     if (own.length > 1 && other.length <= 1) return -spousePositionOffset(own.indexOf(sid));
     return 0;
   };
-  const applyOrderedSpousePass = () => {
-    const proposals = new Map();
-    spouseLists.forEach((spouses, partnerId) => {
-      proposeOrderedSpouseYears(spouses, getEstimate, getEstimate(partnerId),
-        (id, year) => addProposal(proposals, id, year));
-    });
-    return applyProposals(proposals);
-  };
+  // Estimate directly from the partner, never from another spouse in
+  // the list. The first spouse shares the partner's year (offset zero).
   const applySpousePass = recordedOnly => {
     const spouseProposals = new Map();
     spousesByPerson.forEach((spouses, id) => {
@@ -1224,7 +1192,6 @@ function runEstimation(db) {
   // Restart at the highest priority whenever new evidence becomes available:
   // 1. Recorded births are immutable.
   // 2. Supplied age plus recorded death anchors an estimated birth.
-  //    Prefer stored spouse order when a partner can anchor the household.
   //    Assigned sibling order still bounds proposals.
   // 3. Interpolate between dated ancestors and descendants.
   // 4. Use a spouse's recorded birth as an approximate peer age.
@@ -1236,7 +1203,6 @@ function runEstimation(db) {
   // Never average a whole marriage component over already assigned estimates.
   const passes = [
     applyAgePass,
-    applyOrderedSpousePass,
     applySiblingPass,
     () => applyGenerationPass(true),
     () => applySpousePass(true),
@@ -1293,7 +1259,28 @@ function runEstimation(db) {
     });
     if (!changed) break;
   }
-  return spousesByPerson;
+  // A partner's estimate can still move during sibling reconciliation or
+  // final timeline bounds. Only follow it when there is no competing family
+  // link. Keep an isolated couple's sole date/event anchor on the source side.
+  const familyLinks = new Set(Object.keys(parentOf));
+  entries.forEach(([id]) => {
+    if (parentOf[id]) familyLinks.add(parentOf[id].id);
+    biologicalParents(id).forEach(pid => familyLinks.add(pid));
+  });
+  const followsPartner = new Map();
+  const independent = id => familyLinks.has(id) || spousesByPerson.get(id).size !== 1
+    || recordedYears.has(id) || (parseAge(people[id].age) && parseYearValue(people[id].dYear) !== null);
+  const hasClue = id => birthCeilings.has(id) || (Array.isArray(people[id].events) && people[id].events.some(isPosthumousEvent));
+  spousesByPerson.forEach((spouses, id) => {
+    if (independent(id)) return;
+    const [partner] = spouses;
+    if (!independent(partner) && (hasClue(id) || !hasClue(partner))) return;
+    const offset = spouseOffset(id, partner);
+    followsPartner.set(id, { partner, offset });
+    const year = getEstimate(partner);
+    if (year !== null) people[id]._estBYear = toHistorical(Math.min(year + offset, birthCeilings.get(id) ?? Infinity));
+  });
+  return { spousesByPerson, followsPartner };
 }
 
 function estimateTimelineEventLabelWidth(label) {
@@ -1402,7 +1389,7 @@ function assignTimelineEventLabelPositions(events, startYear) {
 }
 
 function prepareLayout(db) {
-  return { db, spousesByPerson: runEstimation(db) };
+  return { db, ...runEstimation(db) };
 }
 
 function calculateLayout(db, config) {
@@ -1435,7 +1422,7 @@ function calculateLayout(db, config) {
     return { nodes: [], lines: [], rulerTicks: [], timelineEventBands: [], maxR: 750, maxH: 1000, timelineYearWidth: PX_PER_YEAR };
   }
 
-  const { spousesByPerson } = config.preparedData?.db === db ? config.preparedData : prepareLayout(db);
+  const { spousesByPerson, followsPartner } = config.preparedData?.db === db ? config.preparedData : prepareLayout(db);
   const resolveDynastyTitle = createDynastyTitleResolver(db.people);
   const getLayoutDisplayParts = (person, showHometown, fatherHometown, options = {}) =>
     getTreeDisplayParts(person, showHometown, fatherHometown, {
@@ -1660,21 +1647,15 @@ function calculateLayout(db, config) {
         if (!anchored.has(id)) timelineBirthYears.set(id, offsetHistoricalYear(start, index * SIBLING_GAP));
       }));
     });
-    // Even a household without dates can display its partners in stored order.
-    // Keep these offsets in the drawing only, before applying biological bounds.
-    const proposals = new Map();
-    const astronomical = year => year < 0 ? year + 1 : year;
+    // Give undated households the same initial spacing before family bounds.
     Object.entries(db.people).forEach(([id, person]) => {
-      proposeOrderedSpouseYears(storedSpouses(person, db.people),
-        sid => anchored.has(sid) ? astronomical(timelineBirthYears.get(sid)) : null,
-        astronomical(timelineBirthYears.get(id)),
-        (sid, year) => {
-          if (!proposals.has(sid)) proposals.set(sid, year);
-        });
-    });
-    proposals.forEach((year, id) => {
-      const rounded = Math.round(year);
-      timelineBirthYears.set(id, rounded <= 0 ? rounded - 1 : rounded);
+      const spouses = storedSpouses(person, db.people);
+      if (spouses.length < 2) return;
+      spouses.forEach((sid, index) => {
+        if (!anchored.has(sid) && spousesByPerson.get(sid).size === 1) {
+          timelineBirthYears.set(sid, offsetHistoricalYear(timelineBirthYears.get(id), spousePositionOffset(index)));
+        }
+      });
     });
   }
   const marriedLifespanEndLimits = new WeakMap();
@@ -1695,6 +1676,14 @@ function calculateLayout(db, config) {
     });
     constrainTimelineBirthYears(db.people, timelineBirthYears, recordedTimelineBirthIds, getFatherId,
       latestTimelineBirthYears, earliestTimelineBirthYears);
+    // Follow the actual node, including event-only and otherwise undated
+    // families. A spouse's own lifespan and event bounds still take priority.
+    followsPartner.forEach(({ partner, offset }, id) => {
+      const earliest = earliestTimelineBirthYears.get(id) ?? -Infinity;
+      const latest = latestTimelineBirthYears.get(id) ?? Infinity;
+      const year = offsetHistoricalYear(timelineBirthYears.get(partner), offset);
+      timelineBirthYears.set(id, Math.max(earliest, Math.min(latest, year)));
+    });
   }
   const timelineBirthByPerson = new WeakMap();
   Object.entries(db.people).forEach(([id, p]) => {

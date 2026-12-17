@@ -1,10 +1,46 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {timelineName, timelineURL, titlePeriods} from '../assets/cbr-family-timeline.js';
-import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
+import {calculateLayout, getTreeDisplayParts, prepareLayout} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, publishedYear, treeId} from '../assets/jiapu/layout/cbr-tree.js';
 import {titleFirstLabel} from '../assets/jiapu/layout/contextual-dynasty-title.js';
 import {directoryDisplay} from '../assets/corpus-discovery.js';
+
+test('undated spouses follow the partner’s final start, independent of a later recorded spouse', () => {
+  const person = (id, extra) => ({id, gender:'female', bYear:'', spouses:[], children:[], ...extra});
+  const starts = (partner, first, second) => {
+    const db = {activeRootId:'h', people:{
+      h: person('h', {gender:'male', spouses:['one','two','three'], ...partner}),
+      one: person('one', first), // one-sided marriage link
+      two: person('two', {spouses:['h'], ...second}),
+      three: person('three', {spouses:['h']}),
+    }};
+    const layout = calculateLayout(db, {
+      rootId:'h', showTimeline:true, showSpouses:true, preparedData:prepareLayout(db)
+    });
+    assert.equal(db.people.one.bYear, '');
+    return ['h','one','two','three'].map(id => layout.nodes.find(n => n.id === id).timelineStartYear);
+  };
+  assert.deepEqual(starts({bYear:'620'}, {}, {bYear:'647'}), [620,620,647,624]);
+  assert.deepEqual(starts({dYear:'680'}), [620,620,622,624]);
+  assert.deepEqual(starts({events:[{name:'任官', year:'622'}]}), [620,620,622,624]);
+  assert.deepEqual(starts({bYear:'620'}, {events:[{name:'在世', year:'610'}]}), [620,610,622,624]);
+  assert.deepEqual(starts({bYear:'-2'}), [-2,-2,1,3]);
+});
+
+test('an independently dated sibling takes priority over spouse alignment', () => {
+  const people = {
+    h: {gender:'male', bYear:'620', spouses:['one','two']},
+    one: {gender:'female', spouses:['h'], bioFatherId:'father'},
+    two: {gender:'female', spouses:['h']},
+    father: {gender:'male', children:['one','sister'], childOrder:['one','sister']},
+    sister: {gender:'female', bYear:'612', bioFatherId:'father'}
+  };
+  Object.entries(people).forEach(([id,p]) => {people[id] = {id, spouses:[], children:[], ...p};});
+  const layout = calculateLayout({people, activeRootId:'h'}, {rootId:'h', showSpouses:true, showTimeline:true});
+  assert.equal(layout.nodes.find(n => n.id === 'one').timelineStartYear, 610);
+  assert.equal(layout.nodes.find(n => n.id === 'two').timelineStartYear, 622);
+});
 
 test('royal titles precede names and stay separate from courtesy names and dated events', async () => {
   for (const [label,name,title,personal,note] of [
