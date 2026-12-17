@@ -1,10 +1,56 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
-import {placeIndex, indexPlaces} from '../scripts/export_person_summaries.mjs';
-import {bracketPlaces, inferredOrigin, placeHTML, treeOrigin} from '../assets/jiapu-places.js';
+import {readFile} from 'node:fs/promises';
+import {placeIndex, indexPlaces, projectJunwang} from '../scripts/export_person_summaries.mjs';
+import {bracketPlaces, inferredOrigin, placeHTML, treeOrigin, originHTML} from '../assets/jiapu-places.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
 import {calculateLayout, getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {createCbrTree, treeId} from '../assets/jiapu/layout/cbr-tree.js';
+
+test('a sourced family place precedes the personal reading without changing it', async () => {
+  const read = async file => JSON.parse(await readFile(new URL('../data/corpus/'+file+'.json',import.meta.url),'utf8'));
+  const index = await read('person-places');
+  const p = await read('summaries/hsp_cfg_906_B');
+  const relative = await read('profiles/'+p.junwang.source);
+  assert.ok(relative.addresses.some(a => a.id === p.junwang.assertion && a.place.source_name === '河南洛陽'));
+  assert.deepEqual(p.jiguan,['長安']);
+  assert.deepEqual(index.origins[p.id].places,['長安']);
+  assert.equal(index.addresses[p.id]?.residence,undefined);
+  const person = {hometown:p.jiguan};
+  const html = placeHTML(p,person,null,index);
+  assert.equal(html,'<div>'+originHTML(p)+'</div>');
+  assert.match(html,/jp-inferred.*#hsp_cfg_906_A.*>〔河南洛陽〕<\/a> 〔長安〕/);
+  assert.equal(placeHTML(p,{hometown:[]},{hometown:[]},index),'');
+  assert.equal(placeHTML(p,{hometown:['洛陽']},{hometown:['洛陽']},index),'<div>〔洛陽〕</div>');
+  const {hometown,inferredFrom} = treeOrigin(p,index);
+  assert.equal(inferredFrom,'hsp_cfg_906_A');
+  const node = {firstname:'甲',hometown,bYear:'601'};
+  assert.equal(getTreeDisplayParts(node,true,'').hometownPrefix,'〔河南〕');
+  assert.equal(getTreeDisplayParts(node,true,'河南洛陽').hometownPrefix,'');
+  for (const [id,place,jun] of [['sqv_k7p_vlx_A','河東汾陰','河東'],['tp8_bk2_zv1_I','河南洛陽','河南'],
+    ['fk8_hsc_b4m_A','遼西令支','遼西'],['28h_67o_b8e_A','渤海蓚','渤海'],['qvt_eq1_lcf_AI','蘭陵','蘭陵']]) {
+    const origin = treeOrigin(await read('summaries/'+id),index);
+    assert.deepEqual(origin.hometown,[place]);
+    assert.equal(getTreeDisplayParts({...node,hometown:origin.hometown},true,'').hometownPrefix,'〔'+jun+'〕');
+  }
+  assert.equal(bracketPlaces(['南蘭陵中都里','彭城縣綏輿里']),'〔南蘭陵〕 〔彭城縣〕');
+});
+
+test('conflicting branches, cycles and unresolved identities do not inherit a clan reading', () => {
+  const index = placeIndex();
+  Object.assign(index.fathers,{a:'f',b:'f',u:'f',x:'y',y:'x'});
+  const people = new Map(['a','b','u','x','y','f','other'].map(id=>[id,{id,identity_unresolved:id==='u'}]));
+  const readings = ['a','b','x'].map(source => {
+    index.origins[source] = {name:source,places:[source]};
+    return {place:source,source,assertion:source,priority:true};
+  });
+  projectJunwang(people,index,readings);
+  for (const p of people.values()) assert.equal(p.junwang,undefined);
+  projectJunwang(people,index,[readings[0]]);
+  assert.equal(people.get('f').junwang.source,'a');
+  assert.equal(people.get('u').junwang,undefined);
+  assert.equal(people.get('other').junwang,undefined);
+});
 
 test('tree labels abbreviate the first place and suppress only repeats of the displayed father', async () => {
   const index = placeIndex();

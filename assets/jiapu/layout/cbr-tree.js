@@ -199,6 +199,11 @@ function createCbrTree(client) {
   function project(preview = []) {
     const people = Object.fromEntries([...profiles.values()].map(profile => {
       const person = toTreePerson(profile);
+      // Display-only clan origin. Editable addresses remain the subject's own.
+      if (profile.junwang?.place && !profile.identity_unresolved) {
+        person.hometown = [profile.junwang.place, ...person.hometown.filter(p => p !== profile.junwang.place)];
+        person.inferredHometown = !profile.jiguan?.includes(profile.junwang.place);
+      }
       return [person.id, person];
     }));
     const hasUnresolvedSourceGender = id => profiles.get(people[id]?.cbrPersonId)?.gender === 'unknown';

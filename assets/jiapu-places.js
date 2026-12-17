@@ -12,7 +12,9 @@ const relations = {
 // Where the witness omits 縣, trim only identified township and ward
 // endings. 裏/里 and 邑 can themselves be part of a county name.
 export function countyPlace(name) {
-  return name.replace(/^陇西狄道$/u,'隴西狄道').replace(/^(.+?[縣县]).+$/u,'$1')
+  return name.replace(/^陇西狄道$/u,'隴西狄道').replace(/^辽西令支$/u,'遼西令支')
+    .replace(/^呉郡/u,'吳郡').replace(/^弘農郡華隂$/u,'弘農郡華陰')
+    .replace(/^南蘭陵中都里$/u,'南蘭陵').replace(/^(.+?[縣县]).+$/u,'$1')
     .replace(/(?:都鄉南仁里|潼鄉習仙里|東鄉|[户戸戶]牖[鄕鄉]|深井里|召裏|中陽里|元里|武都里|章武里|氾里|阪裏|唐裏)$/u,'')
     .replace(/^同郡$/u,'');
 }
@@ -82,9 +84,17 @@ export function inferredOrigin(id, index) {
 }
 
 function originFor(profile, person, local, index) {
-  const own = Object.hasOwn(local || {},'hometown') ? person.hometown :
+  const edited = Object.hasOwn(local || {},'hometown');
+  const own = edited ? person.hometown :
     index?.origins[profile.id]?.places || person.hometown || [];
-  const source = own.length || profile.identity_unresolved || Object.hasOwn(local || {},'hometown')
+  const clan = profile.junwang;
+  if (!edited && !profile.identity_unresolved && clan?.place) {
+    const direct = own.map(countyPlace);
+    if (direct.includes(clan.place))
+      return {places:[clan.place,...direct.filter(p => p !== clan.place)],source:null};
+    return {places:[clan.place],source:clan.source,origin:clan,personal:direct};
+  }
+  const source = own.length || profile.identity_unresolved || edited
     ? null : inferredOrigin(profile.id,index);
   const origin = source ? index.origins[source] : null;
   return {source, origin, places:origin?.paternalPlaces || origin?.places || own};
@@ -97,17 +107,29 @@ export function treeOrigin(profile, index) {
   return {hometown:splitHometowns(places).map(countyPlace).filter(Boolean).slice(0,1), inferredFrom:source};
 }
 
-export function placeHTML(profile, person, local, index) {
-  const {source, origin, places} = originFor(profile,person,local,index);
+function formatOrigin({source, origin, places, personal}) {
   const caption = bracketPlaces(places);
+  const other = personal ? bracketPlaces(personal) : '';
   const hint = origin ? h(t('Inferred from {name}',{name:origin.name})) : '';
-  const native = !caption ? '' : origin ? '<div><a class="jp-inferred" href="timeline.html#' +
+  const first = origin ? '<a class="jp-inferred" href="timeline.html#' +
     encodeURIComponent(source) + '" title="' + hint + '" aria-label="' + h(caption) + ' · ' + hint +
-    '">' + h(caption) + '</a></div>' : '<div>' + h(caption) + '</div>';
+    '">' + h(caption) + '</a>' : h(caption);
+  return caption ? first + (other ? ' ' + h(other) : '') : '';
+}
+
+export function originHTML(profile) {
+  return formatOrigin(originFor(profile,{hometown:profile.jiguan},null,null));
+}
+
+export function placeHTML(profile, person, local, index) {
+  const reading = originFor(profile,person,local,index);
+  const caption = formatOrigin(reading);
+  const native = caption ? '<div>' + caption + '</div>' : '';
   const line = (label, values) => '<span class="jp-place-label">' + ui(label) + '</span> ' +
     h([...new Set(values.map(countyPlace).filter(Boolean))].map(s => '〔' + s + '〕').join(' '));
   const display = person.hometownDisplay;
-  const extra = display && !places.includes(display) ? '<div>' + h(bracketPlaces(display)) + '</div>' : '';
+  const extra = display && !reading.places.includes(display) && !reading.personal?.includes(display)
+    ? '<div>' + h(bracketPlaces(display)) + '</div>' : '';
   const records = index?.addresses[profile.id] || {};
   const groups = Object.entries(relations).filter(([key]) => records[key]?.length);
   const total = groups.reduce((n,[key]) => n + records[key].length,0);

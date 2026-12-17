@@ -12,6 +12,7 @@ import {pathToFileURL, fileURLToPath} from 'node:url';
 import {indexDemographicReadings, summarizeDemographics} from '../assets/person-demographics.js';
 import {sortSiblingEntries} from '../assets/jiapu/layout/sibling-order.js';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
+import {countyPlace} from '../assets/jiapu-places.js';
 import {jiapuSiblingYears} from '../assets/jiapu-sibling-years.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 
@@ -421,26 +422,97 @@ function corroborateOrigins(index, inscriptions) {
   }
 }
 
+// Display selections keyed by the cited address, never by surname or ID prefix.
+// Only explicitly reviewed competing readings take priority over a personal place.
+const clanReadings = new Map([
+  ['pa-origin-e4831a699b5593c6', false], // 裴忌 河東聞喜
+  ['pa-origin-ae43e3ab55fe1ed5', false], // 何法倪 廬江灊
+  ['pa-origin-4b05835b76923949', false], // 郗鑒 高平金鄉
+  ['pa-origin-5fb1a08cb09f5556', false], // 高儉 渤海蓚
+  ['pa-origin-207cbbaf61e0df9b', true], // 長孫無忌 河南洛陽
+  ['pa-origin-e371772dc9399d24', false], // 杜如晦 京兆杜陵
+  ['pa-origin-ac15d5587bfad395', false], // 魏徵 鉅鹿曲城
+  ['pa-origin-bde96f98db0bbb53', false], // 王靈賓 琅邪臨沂
+  ['pa-origin-8d548cbdb499470b', false], // 裴邃 河東聞喜
+  ['pa-origin-932a5f8012ff55e0', false], // 袁昂 陳郡陽夏
+  ['pa-origin-9d9e16a396541f7a', false], // 褚淵 河南陽翟
+  ['pa-origin-ac87059581aa758c', false], // 柳世隆 河東解
+  ['pa-origin-205113d49ace8185', false], // 王奐 琅邪臨沂
+  ['pa-origin-45532830cc39a231', false], // 孫堅 呉郡富春
+  ['pa-origin-baec7a9323e7291a', false], // 陸遜 吳郡吳
+  ['pa-origin-caad8e0921777708', false], // 宋高祖裕 彭城縣綏輿里
+  ['pa-origin-750e436e47f4e18a', false], // 司馬茂英 河內溫
+  ['pa-origin-5fa74593019f7df6', false], // 高熲 渤海蓚
+  ['pa-origin-a7744c07d5bad861', true], // 薛道衡 河東汾陰
+  ['pa-origin-08fdc91b47db1c78', false], // 宇文泰 代武川
+  ['pa-origin-1ac00dde0ff51fa1', false], // 楊忠 弘農華陰
+  ['pa-origin-a0d14f5d35d680a9', true], // 蕭詧 蘭陵
+  ['pa-origin-4b2ce0b15954a258', true], // 獨孤信 河南洛陽
+  ['pa-origin-a703c8ffabbea0be', false], // 上官婉兒 隴西上邽
+  ['pa-origin-864844cef4dcbb45', true], // 段簡璧 辽西令支
+  ['pa-origin-e618bb04b5d2df3b', false], // 桓彝 譙國龍亢
+  ['pa-origin-2562d440f2e97c09', false], // 華表 平原高唐
+  ['pa-origin-d5371b355078006b', false], // 齊太祖道成 南蘭陵蘭陵
+]);
+
+export function projectJunwang(summaries, index, readings) {
+  function root(id) {
+    const seen = new Set();
+    while (index.fathers[id]) {
+      if (seen.has(id)) return null;
+      seen.add(id);
+      id = index.fathers[id];
+    }
+    return id;
+  }
+  const lines = new Map();
+  for (const row of readings) {
+    const key = root(row.source);
+    if (!key || !index.origins[row.source]?.places.includes(row.place)) continue;
+    // A new paternal link can join previously separate families. Don't
+    // silently choose between two different readings in that case.
+    const place = countyPlace(row.place);
+    if (lines.has(key) && lines.get(key)?.place !== place) lines.set(key,null);
+    else lines.set(key,{...row,place});
+  }
+  for (const [id,summary] of summaries) {
+    if (summary.identity_unresolved) continue;
+    const reading = lines.get(root(id));
+    if (!reading) continue;
+    const {place,source,assertion,priority} = reading;
+    const own = (index.origins[id]?.places || []).map(countyPlace);
+    if (own.length && (!priority || own[0].replace(/^河南雒陽$/u,'河南洛陽') === place)) continue;
+    summary.junwang = {place,source,assertion,name:index.origins[source].name};
+  }
+}
+
 export async function plan(root, ids = undefined, places = null) {
   const complete = ids === undefined;
+  if (complete) places ??= placeIndex();
   ids??=await activeIds(root);
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate ID');
-  const g=await generator(root),out=new Map(), inscriptions=[];
+  const g=await generator(root),out=new Map(), inscriptions=[], summaries=new Map(), readings=[];
   for(const id of ids){const p=await g.load(id);
   if(p.id!==id)throw Error('profile ID differs from index');
   const summary = await g.project(p);
   if (places) {
     indexPlaces(places,p,summary);
     for (const a of p.addresses || []) {
+      if (clanReadings.has(a.id) && a.person_id === id && a.relation === 'biographical_origin' &&
+          a.status === 'source_attested' && a.evidence?.length)
+        readings.push({source:id,assertion:a.id,place:a.place.source_name,priority:clanReadings.get(a.id)});
       if (a.person_id === id && a.relation === 'biographical_origin' && a.status === 'source_attested' &&
           a.evidence?.some(e => e.work_id?.startsWith('w-epitaph-'))) {
         inscriptions.push([id,a.place.source_name.replace(/^陇西/,'隴西')]);
       }
     }
   }
-  out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(summary)+'\n');
+  summaries.set(id,summary);
   }
  if (places) corroborateOrigins(places, inscriptions);
+ if (places) projectJunwang(summaries,places,readings);
+ for (const [id,summary] of summaries)
+   out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(summary)+'\n');
  if (complete) g.assertSourceReadings();
   return out;
 }
