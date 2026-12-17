@@ -684,6 +684,24 @@
       "url": "https://www.qiwentop.com/ji-zang/wen-zong-ji/tang-dai-mu-zhi-hui-bian-xu-ji/1/",
       "access_scope": "《唐代墓誌彙編續集》貞觀〇六一。網頁錄文未校拓片，存缺字、疑字。二月繫寢疾，八月繫合葬。",
       "human_reviewed": false
+    },
+    "r-tangjian-transcription": {
+      "title": "唐儉墓誌（唐氏家族網頁錄文）",
+      "url": "https://tangclan.com/",
+      "access_scope": "許敬宗撰，據網站「唐俭墓志（656）」錄文，未校原石或拓片。",
+      "human_reviewed": false
+    },
+    "r-litiao-transcription": {
+      "title": "故周大將軍汝南郡公徒何府君墓誌（故宮博物院《故宮學刊》王素錄文）",
+      "url": "https://img.dpm.org.cn/Uploads/File/2020/02/18/u5e4bab6ab3fc7.pdf#page=12",
+      "access_scope": "王素〈大唐西市博物館新藏北朝墓誌疏證〉，《故宮學刊》2014，第六節，頁65至67，圖八、九。據錄文，未校拓。略排版換行、誌行界符（」）及注碼，存方框與括注。誌作標、祖貴，與《周書》㯹、貴醜異。",
+      "human_reviewed": false
+    },
+    "r-douluxian-transcription": {
+      "title": "大隋故通議大夫大理卿楚國公墓誌銘（朝陽科技大學《止善》周曉薇節錄）",
+      "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/41404/1/1.pdf#page=4",
+      "access_scope": "周曉薇〈也跋新出土隋大業九年《豆盧賢墓誌》〉，《止善》33，2022年12月，頁6，蕭德言撰并書。據節錄，未校拓。略排版換行，保留「維公」後原節錄之省略號，未補文。誌祖寧為勣嗣父。卒在大業六年，九年為歸葬。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -205353,6 +205371,138 @@
         "assertions": [],
         "note": "未核出土地及出土年月。"
       }
+    },
+    "w-epitaph-tangjian": {
+      "work_id": "w-epitaph-tangjian",
+      "title": "唐儉墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 656,
+              "end_year": 656,
+              "month": 11,
+              "day": 24,
+              "precision": "day"
+            },
+            "place_as_reported": "昭陵",
+            "source_expression": "其年十一月二十四日陪葬昭陵",
+            "reference_ids": [
+              "r-tangjian-transcription"
+            ],
+            "qualification": "其年承顯慶元年。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "未核出土地及出土年月。"
+      }
+    },
+    "w-epitaph-litiao": {
+      "work_id": "w-epitaph-litiao",
+      "title": "故周大將軍汝南郡公徒何府君墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 565,
+              "end_year": 565,
+              "month": 4,
+              "day": 21,
+              "precision": "day"
+            },
+            "place_as_reported": "建忠郡三原县之丰谷原",
+            "source_expression": "五年四月廿一日",
+            "reference_ids": [
+              "r-litiao-transcription"
+            ],
+            "qualification": "葬期與卒期分錄。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "未核出土地及出土年月。"
+      }
+    },
+    "w-epitaph-douluxian": {
+      "work_id": "w-epitaph-douluxian",
+      "title": "大隋故通議大夫大理卿楚國公墓誌銘",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 613,
+              "end_year": 613,
+              "month": 3,
+              "day": 10,
+              "precision": "day"
+            },
+            "place_as_reported": "京兆郡涇陽縣之洪瀆原",
+            "source_expression": "九年歲次癸酉三月乙亥朔十日甲申",
+            "reference_ids": [
+              "r-douluxian-transcription"
+            ],
+            "qualification": "葬期與卒期分錄。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "未核出土地及出土年月。"
+      }
     }
   },
   "text_bases": {
@@ -225455,6 +225605,750 @@
     "s-xintangshu-105-clans-ws14169246": {
       "source_id": "s-xintangshu-105-clans-ws14169246",
       "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-022-continued-ws14167791": {
+      "source_id": "s-zhoushu-022-continued-ws14167791",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-048-continued-ws14167983": {
+      "source_id": "s-suishu-048-continued-ws14167983",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-036-continued-ws14158637": {
+      "source_id": "s-jinshu-036-continued-ws14158637",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-004-continued-ws14158566": {
+      "source_id": "s-jinshu-004-continued-ws14158566",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-034-continued-ws14158631": {
+      "source_id": "s-jinshu-034-continued-ws14158631",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-sanguozhi-016-continued-ws14160184": {
+      "source_id": "s-sanguozhi-016-continued-ws14160184",
+      "work_id": "w-sanguozhi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-003-continued-ws14158564": {
+      "source_id": "s-jinshu-003-continued-ws14158564",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-093-continued-ws14158760": {
+      "source_id": "s-jinshu-093-continued-ws14158760",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-032-continued-ws14158627": {
+      "source_id": "s-jinshu-032-continued-ws14158627",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jinshu-035-continued-ws14158634": {
+      "source_id": "s-jinshu-035-continued-ws14158634",
+      "work_id": "w-jinshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-sanguozhi-023-continued-ws14160198": {
+      "source_id": "s-sanguozhi-023-continued-ws14160198",
+      "work_id": "w-sanguozhi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-072-continued-ws14168892": {
+      "source_id": "s-jiutangshu-072-continued-ws14168892",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-chenshu-019-continued-ws14167274": {
+      "source_id": "s-chenshu-019-continued-ws14167274",
+      "work_id": "w-chenshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-067-continued-ws14168023": {
+      "source_id": "s-suishu-067-continued-ws14168023",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-nanshi-056-continued-ws14168197": {
+      "source_id": "s-nanshi-056-continued-ws14168197",
+      "work_id": "w-nanshi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-liangshu-034-continued-ws14167193": {
+      "source_id": "s-liangshu-034-continued-ws14167193",
+      "work_id": "w-liangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-058-continued-ws14168859": {
+      "source_id": "s-jiutangshu-058-continued-ws14168859",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-chenshu-032-continued-ws14167306": {
+      "source_id": "s-chenshu-032-continued-ws14167306",
+      "work_id": "w-chenshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-chenshu-034-continued-ws14167310": {
+      "source_id": "s-chenshu-034-continued-ws14167310",
+      "work_id": "w-chenshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-105-continued-ws14169246": {
+      "source_id": "s-xintangshu-105-continued-ws14169246",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-066-continued-ws14168021": {
+      "source_id": "s-suishu-066-continued-ws14168021",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-070-continued-ws14168403": {
+      "source_id": "s-beishi-070-continued-ws14168403",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-liangshu-036-continued-ws14167197": {
+      "source_id": "s-liangshu-036-continued-ws14167197",
+      "work_id": "w-liangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-102-continued-ws14169239": {
+      "source_id": "s-xintangshu-102-continued-ws14169239",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-liangshu-011-continued-ws14167144": {
+      "source_id": "s-liangshu-011-continued-ws14167144",
+      "work_id": "w-liangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-nanshi-060-continued-ws14168205": {
+      "source_id": "s-nanshi-060-continued-ws14168205",
+      "work_id": "w-nanshi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-liangshu-002-continued-ws14167123": {
+      "source_id": "s-liangshu-002-continued-ws14167123",
+      "work_id": "w-liangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-003-continued-ws14168793": {
+      "source_id": "s-jiutangshu-003-continued-ws14168793",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zizhitongjian-200-continued-ws14175184": {
+      "source_id": "s-zizhitongjian-200-continued-ws14175184",
+      "work_id": "w-zizhitongjian",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-080-continued-ws14168911": {
+      "source_id": "s-jiutangshu-080-continued-ws14168911",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-041-continued-ws14167969": {
+      "source_id": "s-suishu-041-continued-ws14167969",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-023-continued-ws14167793": {
+      "source_id": "s-zhoushu-023-continued-ws14167793",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-037-continued-ws14167961": {
+      "source_id": "s-suishu-037-continued-ws14167961",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-017-continued-ws14167781": {
+      "source_id": "s-zhoushu-017-continued-ws14167781",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-051-continued-ws14167989": {
+      "source_id": "s-suishu-051-continued-ws14167989",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-026-continued-ws14167799": {
+      "source_id": "s-zhoushu-026-continued-ws14167799",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-015-continued-ws14167777": {
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-060-continued-ws14168382": {
+      "source_id": "s-beishi-060-continued-ws14168382",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-068-continued-ws14168399": {
+      "source_id": "s-beishi-068-continued-ws14168399",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-019-continued-ws14167785": {
+      "source_id": "s-zhoushu-019-continued-ws14167785",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-061-continued-ws14168011": {
+      "source_id": "s-suishu-061-continued-ws14168011",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-029-continued-ws14167806": {
+      "source_id": "s-zhoushu-029-continued-ws14167806",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-079-continued-ws14168423": {
+      "source_id": "s-beishi-079-continued-ws14168423",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-039-continued-ws14167965": {
+      "source_id": "s-suishu-039-continued-ws14167965",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-065-continued-ws14168875": {
+      "source_id": "s-jiutangshu-065-continued-ws14168875",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-076-continued-ws14169186": {
+      "source_id": "s-xintangshu-076-continued-ws14169186",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-090-continued-ws14168935": {
+      "source_id": "s-jiutangshu-090-continued-ws14168935",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-114-continued-ws14169265": {
+      "source_id": "s-xintangshu-114-continued-ws14169265",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-100-continued-ws14169234": {
+      "source_id": "s-xintangshu-100-continued-ws14169234",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-080-continued-ws14168052": {
+      "source_id": "s-suishu-080-continued-ws14168052",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-060-continued-ws14168009": {
+      "source_id": "s-suishu-060-continued-ws14168009",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-030-continued-ws14167809": {
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-104-continued-ws14169244": {
+      "source_id": "s-xintangshu-104-continued-ws14169244",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-078-continued-ws14168905": {
+      "source_id": "s-jiutangshu-078-continued-ws14168905",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-084-continued-ws14169202": {
+      "source_id": "s-xintangshu-084-continued-ws14169202",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-070-continued-ws14168029": {
+      "source_id": "s-suishu-070-continued-ws14168029",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-063-continued-ws14168871": {
+      "source_id": "s-jiutangshu-063-continued-ws14168871",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-045-continued-ws14167977": {
+      "source_id": "s-suishu-045-continued-ws14167977",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-106-continued-ws14169248": {
+      "source_id": "s-xintangshu-106-continued-ws14169248",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-070-continued-ws14168887": {
+      "source_id": "s-jiutangshu-070-continued-ws14168887",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-zhoushu-048-continued-ws14167848": {
+      "source_id": "s-zhoushu-048-continued-ws14167848",
+      "work_id": "w-zhoushu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-084-continued-ws14168919": {
+      "source_id": "s-jiutangshu-084-continued-ws14168919",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-059-continued-ws14168861": {
+      "source_id": "s-jiutangshu-059-continued-ws14168861",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-089-continued-ws14169212": {
+      "source_id": "s-xintangshu-089-continued-ws14169212",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-081-continued-ws14168913": {
+      "source_id": "s-jiutangshu-081-continued-ws14168913",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-076-continued-ws14168417": {
+      "source_id": "s-beishi-076-continued-ws14168417",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-064-continued-ws14168017": {
+      "source_id": "s-suishu-064-continued-ws14168017",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-111-continued-ws14169258": {
+      "source_id": "s-xintangshu-111-continued-ws14169258",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-068-continued-ws14168881": {
+      "source_id": "s-jiutangshu-068-continued-ws14168881",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-005-continued-ws14168839": {
+      "source_id": "s-jiutangshu-005-continued-ws14168839",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-xintangshu-090-continued-ws14169214": {
+      "source_id": "s-xintangshu-090-continued-ws14169214",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-093-continued-ws14168941": {
+      "source_id": "s-jiutangshu-093-continued-ws14168941",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-008-continued-ws14168909": {
+      "source_id": "s-jiutangshu-008-continued-ws14168909",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-weishu-weishou-047-continued-ws14167497": {
+      "source_id": "s-weishu-weishou-047-continued-ws14167497",
+      "work_id": "w-weishu-weishou",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-suishu-057-continued-ws14168001": {
+      "source_id": "s-suishu-057-continued-ws14168001",
+      "work_id": "w-suishu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-beishi-030-continued-ws14168317": {
+      "source_id": "s-beishi-030-continued-ws14168317",
+      "work_id": "w-beishi",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-094-continued-ws14168943": {
+      "source_id": "s-jiutangshu-094-continued-ws14168943",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-jiutangshu-167-continued-ws14168658": {
+      "source_id": "s-jiutangshu-167-continued-ws14168658",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "維基文庫固定修訂，底本待核。"
+    },
+    "s-epitaph-tangjian-excerpts-tang656": {
+      "source_id": "s-epitaph-tangjian-excerpts-tang656",
+      "work_id": "w-epitaph-tangjian",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-tangjian-transcription"
+      ],
+      "note": "許敬宗撰，據網站「唐俭墓志（656）」錄文，未校原石或拓片。"
+    },
+    "s-epitaph-litiao-excerpts-study": {
+      "source_id": "s-epitaph-litiao-excerpts-study",
+      "work_id": "w-epitaph-litiao",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-litiao-transcription"
+      ],
+      "note": "王素〈大唐西市博物館新藏北朝墓誌疏證〉，《故宮學刊》2014，第六節，頁65至67，圖八、九。據錄文，未校拓。略排版換行、誌行界符（」）及注碼，存方框與括注。誌作標、祖貴，與《周書》㯹、貴醜異。"
+    },
+    "s-epitaph-douluxian-excerpts-study": {
+      "source_id": "s-epitaph-douluxian-excerpts-study",
+      "work_id": "w-epitaph-douluxian",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-douluxian-transcription"
+      ],
+      "note": "周曉薇〈也跋新出土隋大業九年《豆盧賢墓誌》〉，《止善》33，2022年12月，頁6，蕭德言撰并書。據節錄，未校拓。略排版換行，保留「維公」後原節錄之省略號，未補文。誌祖寧為勣嗣父。卒在大業六年，九年為歸葬。"
+    },
+    "s-zhoushu-004-continued-ws14167753": {
+      "source_id": "s-zhoushu-004-continued-ws14167753",
+      "work_id": "w-zhoushu",
       "status": "not_researched",
       "edition_id": null,
       "earliest_extant_basis_edition_id": null,

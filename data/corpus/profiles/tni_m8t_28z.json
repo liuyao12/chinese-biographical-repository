@@ -373,6 +373,45 @@
     {
       "number": 30,
       "category": "",
+      "title": "周書卷30（人物世系選段）",
+      "paragraph_id": "c-zhoushu-030-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-030-continued:p001"
+      ],
+      "mention_ids": [
+        "c-zhoushu-030-continued:p001:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-030-continued:p001:m0028": "c-zhoushu-030-continued:p001"
+      },
+      "mention_id": "c-zhoushu-030-continued:p001:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-030-continued:p001:m0028",
+          "mention_ids": [
+            "c-zhoushu-030-continued:p001:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "chapter_id": "c-zhoushu-030-continued",
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/030-continued.json",
+      "quote_span": [
+        0,
+        55
+      ]
+    },
+    {
+      "number": 30,
+      "category": "",
       "title": "《周書》卷三十　竇毅尚襄陽公主",
       "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
       "count": 1,
@@ -408,6 +447,45 @@
         0,
         32
       ]
+    },
+    {
+      "number": 60,
+      "category": "",
+      "title": "北史卷60（人物世系選段）",
+      "paragraph_id": "c-beishi-060-continued:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-060-continued:p002"
+      ],
+      "mention_ids": [
+        "c-beishi-060-continued:p002:m0107"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-060-continued:p002:m0107": "c-beishi-060-continued:p002"
+      },
+      "mention_id": "c-beishi-060-continued:p002:m0107",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-060-continued:p002:m0107",
+          "mention_ids": [
+            "c-beishi-060-continued:p002:m0107"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-060",
+      "chapter_id": "c-beishi-060-continued",
+      "source_id": "s-beishi-060-continued-ws14168382",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/060-continued.json",
+      "quote_span": [
+        72,
+        209
+      ]
     }
   ],
   "table_occurrences": [],
@@ -425,6 +503,13 @@
       "book_id": "b-beishi-014",
       "source_id": "s-beishi-014-tuoba-yuan-ws7904752",
       "chapter_ref": "data/corpus/beishi/014-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-060-continued",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-060",
+      "source_id": "s-beishi-060-continued-ws14168382",
+      "chapter_ref": "data/corpus/beishi/060-continued.json"
     },
     {
       "chapter_id": "c-zhoushu-001-imperial",
@@ -460,6 +545,13 @@
       "book_id": "b-zhoushu-013",
       "source_id": "s-zhoushu-013-guanlong-ws2432582",
       "chapter_ref": "data/corpus/zhoushu/013-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-030-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "chapter_ref": "data/corpus/zhoushu/030-continued.json"
     },
     {
       "chapter_id": "c-zhoushu-030-dou-yi-affinal",
@@ -532,6 +624,39 @@
       "status": "source_attested",
       "interpretation_note": "后傳明載配宇文泰。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-060-continued-p002-m0110",
+      "predicate": "father",
+      "subject_person_id": "tni_m8t_28z_Q",
+      "object_person_id": "tni_m8t_28z",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "文帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0110",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0107",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 107,
+            "end": 110,
+            "surface": "文帝女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },
@@ -1064,6 +1189,39 @@
       "model": null
     },
     {
+      "id": "a-zhoushu-030-continued-p001-m0031",
+      "predicate": "father",
+      "subject_person_id": "tni_m8t_28z_P",
+      "object_person_id": "tni_m8t_28z",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "太祖女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p001:m0031",
+          "object_person_mention_id": "c-zhoushu-030-continued:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p001",
+            "start": 28,
+            "end": 31,
+            "surface": "太祖女"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-zhou-xiangyang-yuwentai",
       "subject_person_id": "tni_m8t_28z_N",
       "object_person_id": "tni_m8t_28z",
@@ -1114,7 +1272,9 @@
     "tni_m8t_28z_L": "宇文邕（周武帝）",
     "tni_m8t_28z_M": "宇文毓（周明帝）",
     "tni_m8t_28z_N": "宇文氏〔周襄陽長公主〕",
-    "tni_m8t_28z_O": "宇文覺（周孝閔帝）"
+    "tni_m8t_28z_O": "宇文覺（周孝閔帝）",
+    "tni_m8t_28z_P": "宇文氏〔平原公主〕",
+    "tni_m8t_28z_Q": "宇文氏〔義安長公主〕"
   },
   "dates": [],
   "name_components": [
@@ -1208,6 +1368,39 @@
       "model": null
     },
     {
+      "id": "a-beishi-060-continued-p002-m0110",
+      "predicate": "father",
+      "subject_person_id": "tni_m8t_28z_Q",
+      "object_person_id": "tni_m8t_28z",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "文帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0110",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0107",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 107,
+            "end": 110,
+            "surface": "文帝女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-imperial-yn5-a6z-ydr-father",
       "subject_person_id": "tni_m8t_28z_O",
       "object_person_id": "tni_m8t_28z",
@@ -1732,6 +1925,39 @@
       "status": "source_attested",
       "interpretation_note": "本卷以文帝名下分列諸子。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-continued-p001-m0031",
+      "predicate": "father",
+      "subject_person_id": "tni_m8t_28z_P",
+      "object_person_id": "tni_m8t_28z",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "太祖女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p001:m0031",
+          "object_person_mention_id": "c-zhoushu-030-continued:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p001",
+            "start": 28,
+            "end": 31,
+            "surface": "太祖女"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },

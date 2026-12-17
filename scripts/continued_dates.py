@@ -1,0 +1,127 @@
+"""Verify dates read from a local regnal context or a parallel annal.
+
+Keys use a passage and the offset of its subject. A name elsewhere in the
+same chapter cannot carry the date. Keep the personal biography's age and
+the annal's precision separate even when both witnesses report one death.
+"""
+from hashlib import sha256
+
+# Each reading pins a revision, passage digest, death verb and position,
+# date, lunar year, era span and conversion reference. Offsets are codepoints.
+_READINGS = {
+    'c-jinshu-036-continued:p003@0': (
+        "s-jinshu-036-continued-ws14158637", "a09c7d87c117402af2fdc4725c20788fa99e45fe3cbc09a07253101dc1af98ed", "害之", 137, "四月癸巳", 300, "永康", "元", 300, 301, "四月癸巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-004-continued:p001@32': (
+        "s-jinshu-004-continued-ws14158566", "3478142fe213ed05c20a86d5a506aea27a2120ec71ef704c24fe588fd02e50d2", "遇害", 42, "四月癸巳", 300, "永康", "元", 300, 301, "四月癸巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-004-continued:p001@39': (
+        "s-jinshu-004-continued-ws14158566", "3478142fe213ed05c20a86d5a506aea27a2120ec71ef704c24fe588fd02e50d2", "遇害", 42, "四月癸巳", 300, "永康", "元", 300, 301, "四月癸巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-034-continued:p002@0': (
+        "s-jinshu-034-continued-ws14158631", "ee2c39a685381e7f10b46d09f77dfcfa5c3e062d98eed87c8e088e7f1a1d39b4", "卒", 61, "閏月", 284, "太康", "五", 280, 289, "閏月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-003-continued:p001@12': (
+        "s-jinshu-003-continued-ws14158564", "fa5dd4ceb718ec01cdd764d543aa9d45d05a684ccecfea2155edf32949195b97", "卒", 14, "閏月", 284, "太康", "五", 280, 289, "閏月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-032-continued:p001@6': (
+        "s-jinshu-032-continued-ws14158627", "fc5120f44e44c2f052c90d67f4e709a04f660d811a88caa0af3c842503dc530c", "崩", 133, "七年三月", 341, "咸康", "七", 335, 342, "七年三月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jinshu-035-continued:p007@10': (
+        "s-jinshu-035-continued-ws14158634", "94e37a418e1ef099ce75d0633046b78c7f0481eb44210265b11e5c16abbd2021", "誅之", 58, "四月癸巳", 300, "永康", "元", 300, 301, "四月癸巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-chenshu-019-continued:p005@0': (
+        "s-chenshu-019-continued-ws14167274", "8483803d51b82983a68735d4249fc7afa38f050fc2723ddf3575dd702bba54f4", "卒", 103, "十一年", 579, "太建", "十一", 569, 582, "十一年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-chenshu-034-continued:p003@3': (
+        "s-chenshu-034-continued-ws14167310", "44a227edd6233475068aa6fb5a907d12aa80b8fba1f5b46af4c620028e007f8f", "卒", 52, "十二年", 580, "太建", "十二", 569, 582, "十二年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-liangshu-036-continued:p003@10': (
+        "s-liangshu-036-continued-ws14167197", "6a6bf3998d6e3539c9b2179adeabb64b19bf4b61092c022ab9bcb8d09ad5caee", "卒", 64, "其年五月", 532, "中大通", "四", 529, 534, "其年五月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-xintangshu-102-continued:p001@67': (
+        "s-xintangshu-102-continued-ws14169239", "38f8dd25aa0730eae0ed166c23dafa6f068387733a5672c0356bfaf0a86f957b", "卒", 34, "十二年", 638, "貞觀", "十二", 627, 649, "十二年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-liangshu-002-continued:p001@26': (
+        "s-liangshu-002-continued-ws14167123", "467254d8f2f7ceea225b4c7a527a3d694b028d531c424f9b0ce67292829a954c", "害", 22, "五月乙亥夜", 502, "天監", "元", 502, 519, "五月乙亥夜", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jiutangshu-003-continued:p001@17': (
+        "s-jiutangshu-003-continued-ws14168793", "69f3b47e79ee07326d67bf955243442dc9a1a80da4d812e721c98297008bf0f9", "卒", 20, "五月壬申", 638, "貞觀", "十二", 627, 649, "五月壬申", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-003-continued:p002@29': (
+        "s-jiutangshu-003-continued-ws14168793", "1c221f8b4979cf7f2f810e86ecb969d27fe23e5ef24635d1aeb8977b8b8b4cca", "卒於師", 32, "四月丁未", 645, "貞觀", "十九", 627, 649, "四月丁未", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zizhitongjian-200-continued:p001@7': (
+        "s-zizhitongjian-200-continued-ws14175184", "0a9a3688befcad0acc1383924449e9f8701ed4d958cedcec8976805db7049e2c", "卒", 10, "是歲", 658, "顯慶", "三", 656, 661, "是歲", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-080-continued:p001@2': (
+        "s-jiutangshu-080-continued-ws14168911", "a0429de79dad1b3b12e0024469fbcb9a6ef55aff7027013b1035ad30ddae2bf7", "卒", 34, "明年", 658, "顯慶", "三", 656, 661, "明年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zhoushu-023-continued:p002@0': (
+        "s-zhoushu-023-continued-ws14167793", "1e35f26305a15ec0503031a4c6d9af4519f9a9fd9f1418dc732a27f87f6cfa81", "卒", 57, "十二年", 546, "大統", "十二", 535, 551, "十二年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-suishu-037-continued:p002@50': (
+        "s-suishu-037-continued-ws14167961", "fa4c5b6c0e155d71b4160f4475c5bdac74023d540495f11ee8d317b4e6056509", "卒", 10, "十五年", 595, "開皇", "十五", 581, 600, "十五年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zhoushu-017-continued:p002@148': (
+        "s-zhoushu-017-continued-ws14167781", "2fd7f872255e02a50efa218306c817c9fbe2004127adf5d4b4f5e0dff9ee8941", "薨", 92, "四年", 538, "大統", "四", 535, 551, "四年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-suishu-051-continued:p003@38': (
+        "s-suishu-051-continued-ws14167989", "922b2ae2cb8379efb1cb5c38fb8b60e2c2843594fcbc037013bad549c4d69bae", "卒", 92, "六年", 610, "大業", "六", 605, 617, "六年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zhoushu-015-continued:p003@7': (
+        "s-zhoushu-015-continued-ws14167777", "a625c97bd5dd2bbf50e2cc9d7a4d2098c1970b5f2659f0655f67b121cdc13357", "薨", 61, "三年", 568, "天和", "三", 566, 572, "三年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zhoushu-015-continued:p005@17': (
+        "s-zhoushu-015-continued-ws14167777", "3e9c44aadad268532d9b6bab6c79ae6c6247dc958d08ee0276dba4fdffdab699", "薨", 111, "元年十月", 557, "明帝", "元", 557, 560, "元年十月", "https://zh.wikisource.org/w/index.php?oldid=14167753"),
+    'c-zhoushu-019-continued:p003@49': (
+        "s-zhoushu-019-continued-ws14167785", "13d7b3ecf98402e1542ef3d4638cc036e01c9ae5a6c4127c4428a90ac812516a", "薨", 58, "五年", 565, "保定", "五", 561, 565, "五年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-suishu-039-continued:p003@11': (
+        "s-suishu-039-continued-ws14167965", "c7fb53609d5e12f7f2192aead27f919b232ab95a1b42e25a636583dacf8c1b7f", "卒", 155, "十年", 590, "開皇", "十", 581, 600, "十年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-suishu-039-continued:p006@0': (
+        "s-suishu-039-continued-ws14167965", "a2a1f06012903541c1680eeebade048b222cfe6d386d7d95c297f8cc32dc7892", "卒", 227, "十七年", 597, "開皇", "十七", 581, 600, "十七年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-zhoushu-030-continued:p003@45': (
+        "s-zhoushu-030-continued-ws14167809", "ebd5d2981c0c6bba612964efade6e2efc9986a108a487757f0e1188a51b26a33", "薨", 17, "三年五月", 583, "開皇", "三", 581, 600, "三年五月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-078-continued:p002@0': (
+        "s-jiutangshu-078-continued-ws14168905", "f316024a403292d8d1e6b55b12977ea178bc0218b697a8cdad142a1a15f3f50a", "卒", 70, "二年", 665, "麟德", "二", 664, 666, "二年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-081-continued:p006@11': (
+        "s-jiutangshu-081-continued-ws14168913", "3dc506f3ff1d08a13ad42834894526d4a3352ef76a176057cb4d7be709ffc885", "卒於家", 32, "四年", 688, "垂拱", "四", 685, 688, "四年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-081-continued:p007@1': (
+        "s-jiutangshu-081-continued-ws14168913", "b6917a9b3fec935808059e86a5d412c064bf9af3621314c1d1a101f947d0188e", "病卒", 105, "三年", 670, "總章", "三", 668, 670, "三年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-005-continued:p001@29': (
+        "s-jiutangshu-005-continued-ws14168839", "580c0be2773a1564074ba8b05e5dd4e1ac825ae540de7dbc5251eea2b30f83b3", "薨", 32, "十二月辛未", 681, "開耀", "元", 681, 682, "十二月辛未", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-008-continued:p001@18': (
+        "s-jiutangshu-008-continued-ws14168909", "572dc32ca6a188fa4cf4e9ba5ad62424d8bf234c235667fbb1edff1bbd29ae7e", "卒", 20, "八月己卯", 732, "開元", "二十", 713, 741, "八月己卯", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-jiutangshu-167-continued:p002@10': (
+        "s-jiutangshu-167-continued-ws14168658", "31b69ca1055766091d32d02797e80a3c17224d7515498684410ef17e70f6db3e", "卒", 119, "九年三月", 835, "太和", "九", 827, 835, "九年三月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4"),
+    'c-zhoushu-004-continued:p001@12': (
+        "s-zhoushu-004-continued-ws14167753", "930a22fffb1ecbe4f8cb7c2b27a8b5cdd0450e34ba3cc51624a7adc45323f55b", "薨", 14, "十月癸酉", 557, "明帝", "元", 557, 560, "十月癸酉", "https://zh.wikisource.org/w/index.php?oldid=14167753"),
+}
+
+# Biographies without a date use an independent entry for the very same person.
+_PARALLEL = {
+    'c-jinshu-036-continued': 'c-jinshu-004-continued',
+    'c-jinshu-035-continued': 'c-jinshu-004-continued',
+    'c-jinshu-034-continued': 'c-jinshu-003-continued',
+    'c-zhoushu-015-continued': 'c-zhoushu-004-continued',
+}
+
+
+def valid(date, event, chapters):
+    try:
+        e, = date['evidence']
+        chapter = chapters[e['chapter_id']]
+        p, = [q for q in chapter['paragraphs'] if q['id'] == e['paragraph_id']]
+        person, = [m for m in p['mentions'] if m['id'] == e['person_mention_id']]
+        pid = p['id']
+        text = p['text']
+        source, digest, term, start, expression, year, era, number, lo, hi, original, url = (
+            _READINGS[pid + '@' + str(person['start'])])
+        ref, = date['references']
+        columns = ref['columns']
+        regnal = date['regnal_year_mapping']
+        if (chapter['id'] in _PARALLEL and (year in (284, 300, 557))):
+            parallel = chapters[_PARALLEL[chapter['id']]]
+            if not any(m.get('person_id') == event['person_id']
+                       and _READINGS.get(q['id'] + '@' + str(m['start']), [None] * 6)[5] == year
+                       for q in parallel['paragraphs'] for m in q['mentions']):
+                return False
+        return (
+            chapter['source_id'] == source == e['source_id']
+            and sha256(text.encode()).hexdigest() == digest
+            and date['original_quote'] == e['quote'] == text
+            and event['event_type'] == 'death' and event['evidence'] == [e]
+            and event['normalized_date'] == date
+            and event['person_id'] == person['person_id'] and person['kind'] == 'person'
+            and event['source_term'] == term and text.startswith(term, start)
+            and event['source_anchor'] == dict(paragraph_id=pid, start=start,
+                                                end=start + len(term), surface=term)
+            and event['date_expression'] == expression and date['source_expression'] == original
+            and date['calendar'] == 'chinese_civil' and date['era'] == 'CE'
+            and year == date['year'] == date['era_year'] and lo <= year <= hi
+            and regnal == dict(kind='continued_regnal_context', reference_index=0,
+                              start_ce_year=lo, end_ce_year=hi, regnal_year=year-lo+1,
+                              source_number=number, era_name=era, source_era_name=era)
+            and columns['era_name'] == era and ref['url'] == url
+            and columns['first_year'] == str(lo) and columns['last_year'] == str(hi))
+    except (KeyError, IndexError, TypeError, ValueError):
+        return False

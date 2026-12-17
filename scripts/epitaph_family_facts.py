@@ -24,6 +24,14 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'continued_epitaph':
+  try:from .continued_epitaphs import validate_household
+  except ImportError:from continued_epitaphs import validate_household
+  return validate_household(c,rs,b)
+ if b.get('kind') == 'tangjian_household':
+  try:from .tang_jian import validate_household
+  except ImportError:from tang_jian import validate_household
+  return validate_household(c,rs,b)
  if b.get('kind') == 'doudan_household':
   try:from .dou_dan import validate_household
   except ImportError:from dou_dan import validate_household

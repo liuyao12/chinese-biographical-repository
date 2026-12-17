@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-jinshu-003-continued",
+  "events": [
+    {
+      "id": "le-jinshu-003-continued-p001-m0012",
+      "person_id": "56f_8f7_e9f_AA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-jinshu-003-continued:p001",
+        "start": 14,
+        "end": 15,
+        "surface": "卒"
+      },
+      "status": "source_attested",
+      "date_expression": "閏月",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-003",
+          "source_id": "s-jinshu-003-continued-ws14158564",
+          "chapter_id": "c-jinshu-003-continued",
+          "paragraph_id": "c-jinshu-003-continued:p001",
+          "quote": "閏月，鎮南大將軍、當陽侯杜預卒。",
+          "person_mention_id": "c-jinshu-003-continued:p001:m0012"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 284,
+        "year": 284,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "閏月",
+        "status": "editorial_provisional",
+        "original_quote": "閏月，鎮南大將軍、當陽侯杜預卒。",
+        "evidence": [
+          {
+            "work_id": "w-jinshu",
+            "book_id": "b-jinshu-003",
+            "source_id": "s-jinshu-003-continued-ws14158564",
+            "chapter_id": "c-jinshu-003-continued",
+            "paragraph_id": "c-jinshu-003-continued:p001",
+            "quote": "閏月，鎮南大將軍、當陽侯杜預卒。",
+            "person_mention_id": "c-jinshu-003-continued:p001:m0012"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（太康）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "太康",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西晉",
+              "era_name": "太康",
+              "first_year": "280",
+              "last_year": "289"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 280,
+          "end_ce_year": 289,
+          "regnal_year": 5,
+          "source_number": "五",
+          "era_name": "太康",
+          "source_era_name": "太康"
+        },
+        "rationale": "《晉書》卷三太康五年閏月杜預卒。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

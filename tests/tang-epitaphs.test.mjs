@@ -16,7 +16,7 @@ const load = async suffix => timelineProfile(await read('summaries/'+root+suffix
 
 test('a single wedding appears on both biographies without becoming a tree date', async () => {
   for (const [princess,groom,year,detail] of [
-    ['ИR','hsp_cfg_906_AA',633,''],['ИP','nsp_6nq_wdq_ABAB',637,''],['Ω','j6g_mp4_jyy',644,''],
+    ['ИR','a16_d7f_d7e_AAACAAAA',633,''],['ИP','nsp_6nq_wdq_ABAB',637,''],['Ω','j6g_mp4_jyy',644,''],
     ['ИΨH','u7b_5aq_5wa_AAC',681,'七月'],['ИΨH','vj9_8nt_v30',690,'七月'],
     ['ИΨKG','vfy_bek_4n1_B',703,'十一月'],['ИΨKG','s6a_2u6_j6l_B',708,'十一月己卯'],
   ]) {

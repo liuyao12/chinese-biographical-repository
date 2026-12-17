@@ -147,7 +147,8 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 parsed = 1 if number == '元' else source_age_number(number)
                 source_name = mapping.get('source_era_name', name)
                 spelling_ok = (source_name == name or (source_name, name) in
-                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧'), ('开元', '開元')))
+                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧'), ('开元', '開元'),
+                                ('显庆', '顯慶')))
                 if 'era_name_bridge' in date:
                     try:
                         from scripts.primary_era_abbreviation import valid as era_abbreviation_valid
@@ -186,6 +187,10 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 try:from scripts.wyd_song044_life import date_valid as wyd_execution_date_valid
                 except ImportError:from wyd_song044_life import date_valid as wyd_execution_date_valid
                 valid = bound_role == 'life_event' and wyd_execution_date_valid(date,bound_record,chapters or {},root)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'continued_regnal_context':
+                try: from scripts.continued_dates import valid as continued_date_valid
+                except ImportError: from continued_dates import valid as continued_date_valid
+                valid = bound_role == 'life_event' and continued_date_valid(date, bound_record, chapters)
             if isinstance(mapping, dict) and mapping.get('kind') == 'doudan_epitaph_era_span':
                 try:
                     from scripts.dou_dan import death_year_valid
@@ -5286,6 +5291,11 @@ def _validate_uncached(root=ROOT):
                 check(expression is None or isinstance(expression, str) and bool(expression), '生卒日期表述無效')
                 local_death_date = False
                 event_date = event.get('normalized_date')
+                if isinstance(event_date, dict) and event_date.get('regnal_year_mapping', {}).get('kind') == 'continued_regnal_context':
+                    try: from scripts.continued_dates import valid as continued_date_valid
+                    except ImportError: from continued_dates import valid as continued_date_valid
+                    local_death_date = continued_date_valid(event_date, event, chapters)
+                    check(local_death_date, '卒年、本人、卒詞及本紀月日須與原段相符')
                 if isinstance(event_date, dict) and ('event_evidence_binding' in event_date or 'cross_chapter_event_binding' in event_date):
                     try:
                         from scripts.local_death_date_evidence import local_death_date_evidence_valid

@@ -9,6 +9,9 @@ class WeiShu038Source(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.c=read(PREFIX+'.json');cls.ps={p['id'].split(':')[-1]:p for p in cls.c['paragraphs']};cls.ids=read('tests/fixtures/weishu038-wanghuilong.json')['identities'];cls.rels=read(PREFIX+'-assertions.json')['assertions'];cls.ts=read(PREFIX+'-titles.json')['holdings'];cls.audit=read('source-evidence/weishu038-wang44-consumption.json')['proposal_records']
+  # Preserve the original source fixture and follow the documented change to 盧道亮.
+  moved=read('source-evidence/continued/retirement-m8n_ntm_79h.json')['historical_rekey_mapping']
+  cls.ids['道亮']=moved[cls.ids['道亮']]
  def test_fixed_whole_unit_and_shared_appraisal(self):
   self.assertEqual(len(self.c['paragraphs']),9);self.assertEqual(sum(len(p['text'])for p in self.c['paragraphs']),2189);self.assertTrue(self.ps['unit001']['text'].startswith('王慧龍自云'));self.assertTrue(self.ps['unit008']['text'].endswith('遵業子松年尚書庫部郎'));self.assertTrue(self.ps['shared-appraisal']['text'].startswith('史臣曰刁雍'));self.assertEqual(len(self.ps['shared-appraisal']['text']),85)
   raw=(ROOT/self.c['source']['raw_path']).read_bytes();self.assertEqual(hashlib.sha256(raw).hexdigest(),'07faab280233959bfa89a0354119c2b67f7ad1f23c1e1b8ebd67deb6927e6deb');self.assertEqual(self.c['source']['source_commit'],'17b6525eb5aaa878b9640f5a61e90da934ce5fc4')

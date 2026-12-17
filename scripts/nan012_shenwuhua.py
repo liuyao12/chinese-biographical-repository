@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-012-shenwuhua', 'c-chenshu-007-shenwuhua', 'c-chenshu-023-shenwuhua-shen', 'c-chenshu-005-shenwuhua-annal', 'c-chenshu-028-shenwuhua-yin', 'c-zhoushu-048-shenwuhua-shen', 'c-zhoushu-048-shenwuhua-xiao', 'c-suishu-003-shenwuhua-yang', 'c-suishu-085-shenwuhua-yuwen')
 F='source-evidence/nan012-shenwuhua/frames.json'
-FS='82899594ed861b4c28b54d823aac5127d9b589628a80952c394f54aa13b459eb'
+FS='4cc4a33766ad5ba1a380822563865ad690390ee9e13973a4200f6878531a699c'
 R='source-evidence/nan012-shenwuhua/reading.json'
 RS='e14c40551d1925a1abb4e407a919d8f75dc697203076e99b640794f85f3e5479'
 PROPOSALS={}

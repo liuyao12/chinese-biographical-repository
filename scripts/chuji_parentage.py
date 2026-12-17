@@ -76,6 +76,12 @@ def sanguozhi_wei_adoption_valid(a, paragraphs):
 
 def chuji_parentage_valid(a, paragraphs, assertions):
     q = a.get('qualifiers', {})
+    if q.get('adoption_basis') == 'continued_named_heir':
+        try:
+            from scripts.continued_adoption import valid
+        except ImportError:
+            from continued_adoption import valid
+        return valid(a, paragraphs, 'adoptive_father')
     if q.get('adoption_basis') == 'named_childless_person_takes_named_heir':
         return named_childless_heir_valid(a, paragraphs, assertions)
     if q.get('adoption_basis') == 'sanguozhi_wei_adoption_unknown_parentage':

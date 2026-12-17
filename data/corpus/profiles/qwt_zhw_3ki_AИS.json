@@ -12,6 +12,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 58,
+      "category": "",
+      "title": "舊唐書卷58（人物世系選段）",
+      "paragraph_id": "c-jiutangshu-058-continued:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-058-continued:p006"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-058-continued:p006:m0008"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-058-continued:p006:m0008": "c-jiutangshu-058-continued:p006"
+      },
+      "mention_id": "c-jiutangshu-058-continued:p006:m0008",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-058-continued:p006:m0008",
+          "mention_ids": [
+            "c-jiutangshu-058-continued:p006:m0008"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-058",
+      "chapter_id": "c-jiutangshu-058-continued",
+      "source_id": "s-jiutangshu-058-continued-ws14168859",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/058-continued.json",
+      "quote_span": [
+        0,
+        112
+      ]
+    },
+    {
       "number": 83,
       "category": "",
       "title": "《新唐書》諸帝公主傳選段",
@@ -54,6 +93,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-058-continued",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-058",
+      "source_id": "s-jiutangshu-058-continued-ws14168859",
+      "chapter_ref": "data/corpus/jiutangshu/058-continued.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +108,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-058-continued-p006-r6",
+      "predicate": "spouse",
+      "subject_person_id": "m6g_q90_4ks_AAAAA",
+      "object_person_id": "qwt_zhw_3ki_AИS",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-continued-ws14168859",
+          "chapter_id": "c-jiutangshu-058-continued",
+          "paragraph_id": "c-jiutangshu-058-continued:p006",
+          "subject_person_mention_id": "c-jiutangshu-058-continued:p006:m0005",
+          "object_person_mention_id": "c-jiutangshu-058-continued:p006:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-058-continued:p006",
+            "start": 7,
+            "end": 8,
+            "surface": "尚"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/058-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0383-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИS",
@@ -98,7 +176,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0383-spouse-m0390",
       "subject_person_id": "qwt_zhw_3ki_AИS",
-      "object_person_id": "4pk_x6c_6gd",
+      "object_person_id": "m6g_q90_4ks_AAAAA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁唐義識"
@@ -129,7 +207,7 @@
     }
   ],
   "related_people": {
-    "4pk_x6c_6gd": "唐義識",
+    "m6g_q90_4ks_AAAAA": "唐義識",
     "qwt_zhw_3ki_AИ": "李世民（唐太宗）",
     "qwt_zhw_3ki_AИS": "李氏〔豫章公主，太宗女〕"
   },
@@ -159,6 +237,38 @@
     "qwt_zhw_3ki_AИS"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-058-continued-p006-r6",
+      "predicate": "spouse",
+      "subject_person_id": "m6g_q90_4ks_AAAAA",
+      "object_person_id": "qwt_zhw_3ki_AИS",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-continued-ws14168859",
+          "chapter_id": "c-jiutangshu-058-continued",
+          "paragraph_id": "c-jiutangshu-058-continued:p006",
+          "subject_person_mention_id": "c-jiutangshu-058-continued:p006:m0005",
+          "object_person_mention_id": "c-jiutangshu-058-continued:p006:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-058-continued:p006",
+            "start": 7,
+            "end": 8,
+            "surface": "尚"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/058-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0383-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИS",
@@ -195,7 +305,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0383-spouse-m0390",
       "subject_person_id": "qwt_zhw_3ki_AИS",
-      "object_person_id": "4pk_x6c_6gd",
+      "object_person_id": "m6g_q90_4ks_AAAAA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁唐義識"

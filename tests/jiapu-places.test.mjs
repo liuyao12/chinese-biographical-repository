@@ -10,7 +10,7 @@ import {createCbrTree, treeId} from '../assets/jiapu/layout/cbr-tree.js';
 test('a sourced family place precedes the personal reading without changing it', async () => {
   const read = async file => JSON.parse(await readFile(new URL('../data/corpus/'+file+'.json',import.meta.url),'utf8'));
   const index = await read('person-places');
-  const p = await read('summaries/hsp_cfg_906_B');
+  const p = await read('summaries/a16_d7f_d7e_AAACAAB');
   const relative = await read('profiles/'+p.junwang.source);
   assert.ok(relative.addresses.some(a => a.id === p.junwang.assertion && a.place.source_name === '河南洛陽'));
   assert.deepEqual(p.jiguan,['長安']);
@@ -19,11 +19,11 @@ test('a sourced family place precedes the personal reading without changing it',
   const person = {hometown:p.jiguan};
   const html = placeHTML(p,person,null,index);
   assert.equal(html,'<div>'+originHTML(p)+'</div>');
-  assert.match(html,/jp-inferred.*#hsp_cfg_906_A.*>〔河南洛陽〕<\/a> 〔長安〕/);
+  assert.match(html,/jp-inferred.*#a16_d7f_d7e_AAACAAA.*>〔河南洛陽〕<\/a> 〔長安〕/);
   assert.equal(placeHTML(p,{hometown:[]},{hometown:[]},index),'');
   assert.equal(placeHTML(p,{hometown:['洛陽']},{hometown:['洛陽']},index),'<div>〔洛陽〕</div>');
   const {hometown,inferredFrom} = treeOrigin(p,index);
-  assert.equal(inferredFrom,'hsp_cfg_906_A');
+  assert.equal(inferredFrom,'a16_d7f_d7e_AAACAAA');
   const node = {firstname:'甲',hometown,bYear:'601'};
   assert.equal(getTreeDisplayParts(node,true,'').hometownPrefix,'〔河南〕');
   assert.equal(getTreeDisplayParts(node,true,'河南洛陽').hometownPrefix,'');

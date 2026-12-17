@@ -1,0 +1,73 @@
+"""Check 出繼 and 叔父 independently against the marked dynastic histories."""
+
+from hashlib import sha256
+
+
+# For each witness, bind the subject and object to their first marked names.
+# A following offset identifies a second mention in the operative phrase.
+# The offsets apply to the complete hashed excerpt, irrespective of CBR rekeys.
+_YU = '39247cac95bcb514357e597ecebd0361bdfbe1c9c89c49d38e1bed836106d5f2'
+_CASES = {
+    'adoptive_father': {
+        'jiutangshu-072': (14168892, _YU, (0, '虞世南', 63, '世南'), (51, '寄'), 65, '繼後'),
+        'nanshi-056': (14168197, 'bf67bc3b6e0da191626bb28cf9ef33403501a0922293ce59d7e5d75c43044f4b',
+                       (0, '纘'), (9, '弘籍'), 5, '出繼'),
+        'zhoushu-019': (14167785, 'ea832542af597743567582cb43bf8857808a795d4c2b0424843c6d70cb712950',
+                        (12, '勣'), (2, '寧'), 7, '養弟永恩子勣'),
+        'suishu-039': (14167965, 'cdbaaa59d2629a6b380dc0d61d522c745aede1b7e20bee79b8a439a76b73ae14',
+                       (157, '志甯'), (168, '宣敏'), 164, '出繼叔父宣敏'),
+        'zhoushu-015': (14167777, 'c58ea7df4be3c98297187dcac1c7b269ca5d5c3dad367a7323abb6a95b0629d1',
+                        (7, '椿'), (0, '㯹'), 4, '以弼子椿嗣'),
+        'jinshu-035': (14158634, '94e37a418e1ef099ce75d0633046b78c7f0481eb44210265b11e5c16abbd2021',
+                       (71, '該', 151, '該'), (156, '凱'), 151, '該出後從伯凱'),
+    },
+    'paternal_uncle': {
+        'jiutangshu-072': (14168892, _YU, (0, '虞世南'), (51, '寄'), 49, '叔父'),
+        'chenshu-034': (14167310, '513cf92283f7ec9541ae4b0285a055c243b6d78d3ab3716f1034aaa2528ea697',
+                        (0, '玠'), (15, '隨'), 7, '叔父'),
+        'jinshu-035': (14158634, 'd0320296831efdbddb7dbd3552ff53662099af6548125fb027dfc9bf09197bfb',
+                       (0, '裴秀'), (47, '徽'), 45, '叔父徽'),
+    },
+}
+
+
+def _named(a, evidence, paragraph, role, offsets):
+    person = a[role + '_person_id']
+    for pos, surface in zip(offsets[::2], offsets[1::2]):
+        mention, = (m for m in paragraph['mentions'] if m['kind'] == 'person' and m['start'] == pos)
+        if (not person or mention['person_id'] != person
+                or mention['end'] != pos + len(surface)
+                or paragraph['text'][pos:mention['end']] != surface
+                or mention['surface'] != surface
+                or (pos == offsets[0] and mention['id'] != evidence[role + '_person_mention_id'])):
+            return False
+    return True
+
+
+def valid(a, paragraphs, predicate):
+    """Reject a swapped role, a different edition, or a changed reading of the passage."""
+    try:
+        e, = a['evidence']
+        chapter, p = paragraphs[e['paragraph_id']]
+        book = e['book_id'][2:]
+        revision, digest, child, senior, pos, term = _CASES[predicate][book]
+        if predicate == 'adoptive_father':
+            qualifiers = dict(source_term=term, adoption_basis='continued_named_heir',
+                              modern_legal_status='not_inferred')
+        else:
+            qualifiers = dict(source_term=term, lineage='paternal', generation_difference=-1)
+        anchor = dict(paragraph_id=p['id'], start=pos, end=pos + len(term), surface=term)
+        return (a['predicate'] == predicate and a['status'] == 'source_attested'
+                and a['qualifiers'] == qualifiers
+                and e['book_id'] == 'b-' + book and e['work_id'] == 'w-' + book.split('-')[0]
+                and e['chapter_id'] == chapter == 'c-' + book + '-continued'
+                and e['source_id'] == f's-{book}-continued-ws{revision}'
+                and e['paragraph_id'] == p['id'] and p['id'].startswith(chapter + ':')
+                and p['text_layer'] == 'received_chapter' and e['quote'] == p['text']
+                and sha256(p['text'].encode()).hexdigest() == digest
+                and e['relationship_anchor'] == anchor and p['text'].startswith(term, pos)
+                and a['subject_person_id'] != a['object_person_id']
+                and _named(a, e, p, 'subject', child)
+                and _named(a, e, p, 'object', senior))
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return False

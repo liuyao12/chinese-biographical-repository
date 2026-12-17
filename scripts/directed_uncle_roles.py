@@ -194,6 +194,12 @@ def _direction(p, subjects, objects, term):
 
 
 def paternal_uncle_direction_valid(assertion, paragraphs):
+    if any(e.get('chapter_id', '').endswith('-continued') for e in assertion.get('evidence', [])):
+        try:
+            from scripts.continued_adoption import valid
+        except ImportError:
+            from continued_adoption import valid
+        return valid(assertion, paragraphs, 'paternal_uncle')
     if assertion.get('id') == 'a-liang027-yinggong-uncle':
         try:
             from scripts.chenshu023_shenjunli import named

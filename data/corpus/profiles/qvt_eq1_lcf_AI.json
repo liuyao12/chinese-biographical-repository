@@ -2563,6 +2563,54 @@
       ]
     },
     {
+      "number": 56,
+      "category": "",
+      "title": "南史卷56（人物世系選段）",
+      "paragraph_id": "c-nanshi-056-continued:p005",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanshi-056-continued:p005"
+      ],
+      "mention_ids": [
+        "c-nanshi-056-continued:p005:m0012",
+        "c-nanshi-056-continued:p005:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-056-continued:p005:m0012": "c-nanshi-056-continued:p005",
+        "c-nanshi-056-continued:p005:m0030": "c-nanshi-056-continued:p005"
+      },
+      "mention_id": "c-nanshi-056-continued:p005:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-056-continued:p005:m0012",
+          "mention_ids": [
+            "c-nanshi-056-continued:p005:m0012"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanshi-056-continued:p005:m0030",
+          "mention_ids": [
+            "c-nanshi-056-continued:p005:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-056",
+      "chapter_id": "c-nanshi-056-continued",
+      "source_id": "s-nanshi-056-continued-ws14168197",
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/056-continued.json",
+      "quote_span": [
+        0,
+        51
+      ]
+    },
+    {
       "number": 58,
       "category": "",
       "title": "卷五十八：楊播、楊侃完整傳與本卷共評（部分卷）",
@@ -3541,6 +3589,13 @@
       "chapter_ref": "data/corpus/nanshi/053-xiaozong-wangtai.json"
     },
     {
+      "chapter_id": "c-nanshi-056-continued",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-056",
+      "source_id": "s-nanshi-056-continued-ws14168197",
+      "chapter_ref": "data/corpus/nanshi/056-continued.json"
+    },
+    {
       "chapter_id": "c-nanshi-059-wangsengru",
       "work_id": "w-nanshi",
       "book_id": "b-nanshi-059",
@@ -3851,7 +3906,7 @@
     {
       "id": "a-liang007-zhangshangrou-m-mother-衍",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生高祖",
@@ -4366,7 +4421,7 @@
     {
       "id": "a-liang021-wangfen-family-children-mother-武帝",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生武帝",
@@ -4393,7 +4448,7 @@
     {
       "id": "a-liang007-zhangshangrou-n-mother-衍",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生武帝",
@@ -4790,10 +4845,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nanshi-056-continued-p005-m0035",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIO",
+      "object_person_id": "qvt_eq1_lcf_AI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "第四女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-056",
+          "source_id": "s-nanshi-056-continued-ws14168197",
+          "chapter_id": "c-nanshi-056-continued",
+          "paragraph_id": "c-nanshi-056-continued:p005",
+          "subject_person_mention_id": "c-nanshi-056-continued:p005:m0035",
+          "object_person_mention_id": "c-nanshi-056-continued:p005:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-056-continued:p005",
+            "start": 32,
+            "end": 35,
+            "surface": "第四女"
+          },
+          "quote_passage_ref": "data/corpus/nanshi/056-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
-    "1dq_vh2_eru_*****AA": "張尚柔（梁太祖獻皇后）",
+    "orw_wep_nyj_A*****AA": "張尚柔（梁太祖獻皇后）",
     "q7m_r8k_2vn_ABAD": "王質",
     "q7m_r8k_2vn_ABAE": "王固",
     "qvt_eq1_lcf_A": "蕭順之",
@@ -4813,6 +4901,7 @@
     "qvt_eq1_lcf_AIL": "蕭繹（梁元帝）",
     "qvt_eq1_lcf_AIM": "蕭綱",
     "qvt_eq1_lcf_AIN": "湘東王繹",
+    "qvt_eq1_lcf_AIO": "富陽公主〔梁武帝第四女〕",
     "wch_0gk_whm_B": "郗徽"
   },
   "dates": [
@@ -8301,7 +8390,7 @@
     {
       "id": "a-liang007-zhangshangrou-m-mother-衍",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生高祖",
@@ -8816,7 +8905,7 @@
     {
       "id": "a-liang021-wangfen-family-children-mother-武帝",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生武帝",
@@ -8843,7 +8932,7 @@
     {
       "id": "a-liang007-zhangshangrou-n-mother-衍",
       "subject_person_id": "qvt_eq1_lcf_AI",
-      "object_person_id": "1dq_vh2_eru_*****AA",
+      "object_person_id": "orw_wep_nyj_A*****AA",
       "predicate": "mother",
       "qualifiers": {
         "source_term": "次生武帝",
@@ -9238,6 +9327,39 @@
       "status": "source_attested",
       "interpretation_note": "卷內明載第五子。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi-056-continued-p005-m0035",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIO",
+      "object_person_id": "qvt_eq1_lcf_AI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "第四女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-056",
+          "source_id": "s-nanshi-056-continued-ws14168197",
+          "chapter_id": "c-nanshi-056-continued",
+          "paragraph_id": "c-nanshi-056-continued:p005",
+          "subject_person_mention_id": "c-nanshi-056-continued:p005:m0035",
+          "object_person_mention_id": "c-nanshi-056-continued:p005:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-056-continued:p005",
+            "start": 32,
+            "end": 35,
+            "surface": "第四女"
+          },
+          "quote_passage_ref": "data/corpus/nanshi/056-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

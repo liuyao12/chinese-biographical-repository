@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangmai', 'c-liangshu-055-hedong-wangyu-parent', 'c-zizhitongjian-164-xiaoxun-parent', 'c-nanshi-051-xiaojing-sons', 'c-chenshu-017-wangmai-age-and-death', 'c-chenshu-005-wangmai-death-annal')
 F='source-evidence/nan023-wangmai/frames.json'
-FS='b404f73c163c9cea79afd2e940dfdfbf8466765bf015eb121ceb963511410f64'
+FS='be05bce0afd456b6ce465a3c4dfdeea0121edbd30cd265d9749c239881d6390f'
 R='source-evidence/nan023-wangmai/reading.json'
 RS='164412d782535303ba5297b90b0ef7e4a1cdf7614fbb01954643791a6afe2017'
 PROPOSALS={'tp-nan023-wangmai-guang': ('c-nanshi-023-wangmai:p006', '1886c68f8f49231149b2259f2aa2e54739d4336556d2dedb2cc1cdcde1083d92', '76495b0829e8672686778165d333786f52077c6fc7a0905e48cd9564b1b7d38d'), 'tp-nan023-wangmai-heng': ('c-nanshi-023-wangmai:p006', '1886c68f8f49231149b2259f2aa2e54739d4336556d2dedb2cc1cdcde1083d92', 'dbe7a1ce98f216ad548baac82fd4b335ce6b66d20f50010fbc77e0845e588131')}

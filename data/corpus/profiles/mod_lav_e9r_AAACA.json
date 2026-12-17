@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "id": "mod_lav_e9r_AAACA",
+  "canonical_person_id": "mod_lav_e9r_AAACA",
+  "label": "于讓",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "讓"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 30,
+      "category": "",
+      "title": "周書卷30（人物世系選段）",
+      "paragraph_id": "c-zhoushu-030-continued:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-030-continued:p002",
+        "c-zhoushu-030-continued:p003"
+      ],
+      "mention_ids": [
+        "c-zhoushu-030-continued:p002:m0004",
+        "c-zhoushu-030-continued:p003:m0110"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-030-continued:p002:m0004": "c-zhoushu-030-continued:p002",
+        "c-zhoushu-030-continued:p003:m0110": "c-zhoushu-030-continued:p003"
+      },
+      "mention_id": "c-zhoushu-030-continued:p002:m0004",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-030-continued:p002:m0004",
+          "mention_ids": [
+            "c-zhoushu-030-continued:p002:m0004"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-030-continued:p003:m0110",
+          "mention_ids": [
+            "c-zhoushu-030-continued:p003:m0110"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "chapter_id": "c-zhoushu-030-continued",
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/030-continued.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-zhoushu-030-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "chapter_ref": "data/corpus/zhoushu/030-continued.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-zhoushu-030-continued-p002-m0004",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAACA",
+      "object_person_id": "mod_lav_e9r_AAAC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子讓",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p002",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p002:m0004",
+          "object_person_mention_id": "c-zhoushu-030-continued:p002:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p002",
+            "start": 3,
+            "end": 5,
+            "surface": "子讓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-continued-p003-m0110",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAACA",
+      "object_person_id": "mod_lav_e9r_AAAC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "詮弟讓",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p003:m0110",
+          "object_person_mention_id": "c-zhoushu-030-continued:p003:m0045",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p003",
+            "start": 108,
+            "end": 111,
+            "surface": "詮弟讓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "mod_lav_e9r_AAAC": "于翼",
+    "mod_lav_e9r_AAACA": "于讓"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-zhoushu-030-continued-p002-m0004",
+      "person_id": "mod_lav_e9r_AAACA",
+      "surname": "于",
+      "ming": "讓",
+      "title": null,
+      "chapter_id": "c-zhoushu-030-continued",
+      "paragraph_id": "c-zhoushu-030-continued:p002",
+      "person_mention_ids": [
+        "c-zhoushu-030-continued:p002:m0004"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-continued-ws14167809",
+      "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+    }
+  ],
+  "person_ids": [
+    "mod_lav_e9r_AAACA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-zhoushu-030-continued-p002-m0004",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAACA",
+      "object_person_id": "mod_lav_e9r_AAAC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子讓",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p002",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p002:m0004",
+          "object_person_mention_id": "c-zhoushu-030-continued:p002:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p002",
+            "start": 3,
+            "end": 5,
+            "surface": "子讓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-continued-p003-m0110",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAACA",
+      "object_person_id": "mod_lav_e9r_AAAC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "詮弟讓",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-continued-ws14167809",
+          "chapter_id": "c-zhoushu-030-continued",
+          "paragraph_id": "c-zhoushu-030-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-030-continued:p003:m0110",
+          "object_person_mention_id": "c-zhoushu-030-continued:p003:m0045",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-continued:p003",
+            "start": 108,
+            "end": 111,
+            "surface": "詮弟讓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

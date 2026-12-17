@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "mod_lav_e9r_AAABC",
+  "canonical_person_id": "mod_lav_e9r_AAABC",
+  "label": "于象賢",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "象賢"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 15,
+      "category": "",
+      "title": "周書卷15（人物世系選段）",
+      "paragraph_id": "c-zhoushu-015-continued:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-015-continued:p004"
+      ],
+      "mention_ids": [
+        "c-zhoushu-015-continued:p004:m0390"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-015-continued:p004:m0390": "c-zhoushu-015-continued:p004"
+      },
+      "mention_id": "c-zhoushu-015-continued:p004:m0390",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-015-continued:p004:m0390",
+          "mention_ids": [
+            "c-zhoushu-015-continued:p004:m0390"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "chapter_id": "c-zhoushu-015-continued",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/015-continued.json",
+      "quote_span": [
+        355,
+        403
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-zhoushu-015-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "chapter_ref": "data/corpus/zhoushu/015-continued.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-zhoushu-015-continued-p004-m0390",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAABC",
+      "object_person_id": "mod_lav_e9r_AAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "仲文弟象賢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-015",
+          "source_id": "s-zhoushu-015-continued-ws14167777",
+          "chapter_id": "c-zhoushu-015-continued",
+          "paragraph_id": "c-zhoushu-015-continued:p004",
+          "subject_person_mention_id": "c-zhoushu-015-continued:p004:m0390",
+          "object_person_mention_id": "c-zhoushu-015-continued:p004:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-015-continued:p004",
+            "start": 387,
+            "end": 392,
+            "surface": "仲文弟象賢"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "mod_lav_e9r_AAAB": "于寔",
+    "mod_lav_e9r_AAABC": "于象賢"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-zhoushu-015-continued-p004-m0390",
+      "person_id": "mod_lav_e9r_AAABC",
+      "surname": "于",
+      "ming": "象賢",
+      "title": null,
+      "chapter_id": "c-zhoushu-015-continued",
+      "paragraph_id": "c-zhoushu-015-continued:p004",
+      "person_mention_ids": [
+        "c-zhoushu-015-continued:p004:m0390"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+    }
+  ],
+  "person_ids": [
+    "mod_lav_e9r_AAABC"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-zhoushu-015-continued-p004-m0390",
+      "predicate": "father",
+      "subject_person_id": "mod_lav_e9r_AAABC",
+      "object_person_id": "mod_lav_e9r_AAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "仲文弟象賢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-015",
+          "source_id": "s-zhoushu-015-continued-ws14167777",
+          "chapter_id": "c-zhoushu-015-continued",
+          "paragraph_id": "c-zhoushu-015-continued:p004",
+          "subject_person_mention_id": "c-zhoushu-015-continued:p004:m0390",
+          "object_person_mention_id": "c-zhoushu-015-continued:p004:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-015-continued:p004",
+            "start": 387,
+            "end": 392,
+            "surface": "仲文弟象賢"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

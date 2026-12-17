@@ -51,6 +51,45 @@
       ]
     },
     {
+      "number": 36,
+      "category": "",
+      "title": "晉書卷36（人物世系選段）",
+      "paragraph_id": "c-jinshu-036-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-036-continued:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-036-continued:p001:m0043"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-036-continued:p001:m0043": "c-jinshu-036-continued:p001"
+      },
+      "mention_id": "c-jinshu-036-continued:p001:m0043",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-036-continued:p001:m0043",
+          "mention_ids": [
+            "c-jinshu-036-continued:p001:m0043"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "chapter_id": "c-jinshu-036-continued",
+      "source_id": "s-jinshu-036-continued-ws14158637",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/036-continued.json",
+      "quote_span": [
+        8,
+        55
+      ]
+    },
+    {
       "number": 39,
       "category": "",
       "title": "王沈荀顗荀勖馮紞列傳第九",
@@ -93,6 +132,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jinshu-036-continued",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "source_id": "s-jinshu-036-continued-ws14158637",
+      "chapter_ref": "data/corpus/jinshu/036-continued.json"
+    },
+    {
       "chapter_id": "c-jinshu-039-wangxun-feng",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-039",
@@ -107,16 +153,85 @@
       "chapter_ref": "data/corpus/sanguozhi/009-caozhen.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-jinshu-036-continued-p001-m0051",
+      "predicate": "father",
+      "subject_person_id": "51f_895_62d_A",
+      "object_person_id": "51f_895_62d",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "以女妻焉",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "source_id": "s-jinshu-036-continued-ws14158637",
+          "chapter_id": "c-jinshu-036-continued",
+          "paragraph_id": "c-jinshu-036-continued:p001",
+          "subject_person_mention_id": "c-jinshu-036-continued:p001:m0051",
+          "object_person_mention_id": "c-jinshu-036-continued:p001:m0043",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-036-continued:p001",
+            "start": 50,
+            "end": 54,
+            "surface": "以女妻焉"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "51f_895_62d": "劉放"
+    "51f_895_62d": "劉放",
+    "51f_895_62d_A": "劉氏〔張華妻〕"
   },
   "dates": [],
   "name_components": [],
   "person_ids": [
     "51f_895_62d"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-jinshu-036-continued-p001-m0051",
+      "predicate": "father",
+      "subject_person_id": "51f_895_62d_A",
+      "object_person_id": "51f_895_62d",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "以女妻焉",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "source_id": "s-jinshu-036-continued-ws14158637",
+          "chapter_id": "c-jinshu-036-continued",
+          "paragraph_id": "c-jinshu-036-continued:p001",
+          "subject_person_mention_id": "c-jinshu-036-continued:p001:m0051",
+          "object_person_mention_id": "c-jinshu-036-continued:p001:m0043",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-036-continued:p001",
+            "start": 50,
+            "end": 54,
+            "surface": "以女妻焉"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/036-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

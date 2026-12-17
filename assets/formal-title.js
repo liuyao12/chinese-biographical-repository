@@ -1,8 +1,16 @@
-// Display choices from the concluding list in 《史記·高祖本紀》 and
-// the opening of 〈楚元王世家〉. The holdings link to the original passages.
-const HAN_HEADING_HOLDINGS = new Set([
+// Select an attested holding for the heading where several survive.
+// Each selected record must still belong to this person and retain its source.
+const HEADING_HOLDINGS = new Set([
   'th-shiji008-138', 'th-shiji008-139', 'th-shiji008-140',
-  'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001'
+  'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001',
+  'th-suishu-048-continued-p002-m0000-167', // 楊文紀改封上明郡公
+  'th-jinshu-003-continued-p001-m0012-9', // 杜預卒稱當陽侯
+  'th-sanguozhi-023-continued-p002-m0000-114', // 裴潛封清陽亭侯
+  'th-jiutangshu-003-continued-p001-m0017-13', // 虞世南卒稱永興縣公
+  'th-suishu-039-continued-p001-m0000-82', // 于義改封廣都縣公
+  'th-beishi-060-continued-p002-m0105-205', // 李暉改襲魏國公
+  'th-zhoushu-015-continued-p006-m0002-12', // 李衍真鄉郡公
+  'th-jiutangshu-058-continued-p005-m0003-71' // 唐儉莒國公
 ]);
 
 // A single evidenced title in a royal or noble holding is suitable for a
@@ -13,7 +21,7 @@ export function hereditaryHeadingTitle(profile) {
     && ['royal_rank', 'noble_rank'].includes(row.kind)
     && row.status === 'source_attested' && row.evidence?.length);
   const names = rows => [...new Set(rows.map(row => row.title).filter(Boolean))];
-  const preferred = names(holdings.filter(row => HAN_HEADING_HOLDINGS.has(row.id)));
+  const preferred = names(holdings.filter(row => HEADING_HOLDINGS.has(row.id)));
   if (preferred.length) return preferred.length === 1 ? preferred[0] : undefined;
   const royal = holdings.filter(row => row.kind === 'royal_rank');
   const ranks = royal.length ? royal : holdings;
@@ -99,7 +107,70 @@ const clanNames = new Map([
   ['nsp_6nq_wdq', ['王神念','壯','liangshu-039','wang',14167204,29]],
 ]);
 
+// Each editorial reading is attached to a named occurrence in one witness.
+// In particular, the rank retained in an epitaph can differ from an earlier grant.
+const continuedNames = new Map([
+  ["7hw_8jq_c1e_AAD",["楊寬","元","c-zhoushu-022-continued","p002","s-zhoushu-022-continued-ws14167791",14167791,49,null]],
+  ["7hw_8jq_c1e_AADB",["楊文思","定","c-suishu-048-continued","p001","s-suishu-048-continued-ws14167983",14167983,70,null]],
+  ["7hw_8jq_c1e_AADA",["楊文紀","恭","c-suishu-048-continued","p002","s-suishu-048-continued-ws14167983",14167983,74,null]],
+  ["56f_8f7_e9f_AA",["杜預","成","c-jinshu-034-continued","p002","s-jinshu-034-continued-ws14158631",14158631,129,null]],
+  ["56f_8f7_e9f_AABA",["杜乂","穆","c-jinshu-093-continued","p001","s-jinshu-093-continued-ws14158760",14158760,46,null]],
+  ["rkt_eme_zs3_AA",["裴秀","元","c-jinshu-035-continued","p003","s-jinshu-035-continued-ws14158634",14158634,40,null]],
+  ["rkt_eme_zs3_AAB",["頠","成","c-jinshu-035-continued","p007","s-jinshu-035-continued-ws14158634",14158634,74,null]],
+  ["rkt_eme_zs3_A",["裴潛","貞","c-sanguozhi-023-continued","p002","s-sanguozhi-023-continued-ws14160198",14160198,71,null]],
+  ["frh_ly7_3h0_AAA",["虞世南","文懿","c-jiutangshu-072-continued","p003","s-jiutangshu-072-continued-ws14168892",14168892,22,null]],
+  ["xke_dj3_6ba_AAAAAABAAAA",["褚亮","康","c-jiutangshu-072-continued","p006","s-jiutangshu-072-continued-ws14168892",14168892,48,null]],
+  ["frh_ly7_3h0_AA",["虞荔","德子","c-chenshu-019-continued","p002","s-chenshu-019-continued-ws14167274",14167274,37,null]],
+  ["n1a_l8g_9pd_A",["張弘策","愍","c-liangshu-011-continued","p001","s-liangshu-011-continued-ws14167144",14167144,20,null]],
+  ["n1a_l8g_9pd_AB",["張纘","簡憲公","c-nanshi-056-continued","p006","s-nanshi-056-continued-ws14168197",14168197,41,null]],
+  ["8vu_a1g_kkt_AAAA",["殷嶠","節","c-jiutangshu-058-continued","p002","s-jiutangshu-058-continued-ws14168859",14168859,30,null]],
+  ["m6g_q90_4ks_AAAA",["唐儉","襄","c-epitaph-tangjian-excerpts","p001","s-epitaph-tangjian-excerpts-tang656",null,166,"https://tangclan.com/"]],
+  ["xke_dj3_6ba_AAAAAAB",["褚炫","貞子","c-chenshu-034-continued","p001","s-chenshu-034-continued-ws14167310",14167310,58,null]],
+  ["a16_d7f_d7e_AAABAD",["長孫操","安","c-xintangshu-105-continued","p009","s-xintangshu-105-continued-ws14169246",14169246,42,null]],
+  ["78f_3el_c1k_A",["孔休源","貞子","c-nanshi-060-continued","p002","s-nanshi-060-continued-ws14168205",14168205,61,null]],
+  ["fcu_wmz_tug_A",["梁睿","襄","c-suishu-037-continued","p002","s-suishu-037-continued-ws14167961",14167961,102,null]],
+  ["fcu_wmz_tug",["梁禦","武昭","c-zhoushu-017-continued","p002","s-zhoushu-017-continued-ws14167781",14167781,17,null]],
+  ["a16_d7f_d7e_AAACAB",["長孫熾","靜","c-suishu-051-continued","p003","s-suishu-051-continued-ws14167989",14167989,8,null]],
+  ["mod_lav_e9r_AAA",["于謹","文","c-zhoushu-015-continued","p003","s-zhoushu-015-continued-ws14167777",14167777,75,null]],
+  ["mod_lav_e9r_AAAB",["于寔","安","c-zhoushu-015-continued","p004","s-zhoushu-015-continued-ws14167777",14167777,79,null]],
+  ["32d_7b0_b7n_AA",["李弼","武","c-zhoushu-015-continued","p005","s-zhoushu-015-continued-ws14167777",14167777,30,null]],
+  ["6ua_1cr_x8t_B",["豆盧寧","昭","c-zhoushu-019-continued","p003","s-zhoushu-019-continued-ws14167785",14167785,53,null]],
+  ["6ua_1cr_x8t_A",["豆盧永恩","敬","c-zhoushu-019-continued","p004","s-zhoushu-019-continued-ws14167785",14167785,57,null]],
+  ["3tg_ku8_ygx_AAAA",["宇文述","恭","c-suishu-061-continued","p002","s-suishu-061-continued-ws14168011",14168011,14,null]],
+  ["6ua_1cr_x8t_AA",["豆盧勣","襄","c-suishu-039-continued","p003","s-suishu-039-continued-ws14167965",14167965,65,null]],
+  ["6ua_1cr_x8t_AB",["豆盧通","安","c-suishu-039-continued","p006","s-suishu-039-continued-ws14167965",14167965,73,null]],
+  ["mod_lav_e9r_AAAA",["于義","剛","c-suishu-039-continued","p007","s-suishu-039-continued-ws14167965",14167965,4,null]],
+  ["6ua_1cr_x8t_ABA",["豆盧寬","定","c-jiutangshu-090-continued","p001","s-jiutangshu-090-continued-ws14168935",14168935,98,null]],
+  ["mod_lav_e9r_AAAC",["于翼","穆","c-zhoushu-030-continued","p003","s-zhoushu-030-continued-ws14167809",14167809,79,null]],
+  ["crx_tlm_1t6",["于休烈","元","c-xintangshu-104-continued","p003","s-xintangshu-104-continued-ws14169244",14169244,34,null]],
+  ["mod_lav_e9r_AAAAAA",["于志寧","定","c-jiutangshu-078-continued","p002","s-jiutangshu-078-continued-ws14168905",14168905,28,null]],
+  ["3tg_ku8_ygx_AAAAD",["宇文士及","縱","c-jiutangshu-063-continued","p001","s-jiutangshu-063-continued-ws14168871",14168871,43,null]],
+  ["9l1_d3a_vd2_AAAA",["岑文本","憲","c-jiutangshu-070-continued","p004","s-jiutangshu-070-continued-ws14168887",14168887,50,null]],
+  ["9l1_d3a_vd2_AA",["岑善方","敬","c-zhoushu-048-continued","p002","s-zhoushu-048-continued-ws14167848",14167848,141,null]],
+  ["88w_o81_hjw_A",["許欽寂","忠","c-jiutangshu-059-continued","p004","s-jiutangshu-059-continued-ws14168861",14168861,38,null]],
+  ["grw_7mn_87d_AAB",["許圉師","簡","c-jiutangshu-059-continued","p005","s-jiutangshu-059-continued-ws14168861",14168861,46,null]],
+  ["odl_269_dgt_A",["劉祥道","宣","c-jiutangshu-081-continued","p003","s-jiutangshu-081-continued-ws14168913",14168913,40,null]],
+  ["m8n_ntm_79h_ABBAAAAAAAAAA",["盧承慶","定","c-jiutangshu-081-continued","p007","s-jiutangshu-081-continued-ws14168913",14168913,9,null]],
+  ["8bt_jdt_r0h",["盧承業","簡","c-jiutangshu-081-continued","p007","s-jiutangshu-081-continued-ws14168913",14168913,9,null]],
+  ["j8u_2q7_0db_A",["段志玄","忠壯","c-jiutangshu-068-continued","p002","s-jiutangshu-068-continued-ws14168881",14168881,32,null]],
+  ["jii_x4q_r19_AA",["王晙","忠烈","c-jiutangshu-093-continued","p002","s-jiutangshu-093-continued-ws14168941",14168941,91,null]],
+  ["32d_7b0_b7n_AB",["李㯹","壮","c-epitaph-litiao-excerpts","p001","s-epitaph-litiao-excerpts-study",null,1,"https://img.dpm.org.cn/Uploads/File/2020/02/18/u5e4bab6ab3fc7.pdf#page=12"]],
+]);
+
 export function recordedNaming(profile, base, chronology) {
+  const entry = continuedNames.get(profile.id);
+  if (entry) {
+    const [label, title, chapter_id, section, witness, revision, line, url] = entry;
+    const paragraph_id = chapter_id + ':' + section;
+    const source = profile.occurrences?.find(o => o.chapter_id === chapter_id &&
+      o.source_id === witness && o.paragraph_ids?.includes(paragraph_id));
+    if (source && profile.label?.split(/[〔（]/u)[0] === label) {
+      return {id: 'shi-' + profile.id, mode: 'posthumous_naming', title, year: null,
+        ...(revision ? {revision, line, page: source.work_title + ' (維基文庫點校本)/卷' + source.number}
+          : {url, label: source.work_title}),
+        work_id: source.work_id, book_id: source.book_id, chapter_id, paragraph_id};
+    }
+  }
   const clan = clanNames.get(profile.id);
   if (clan) {
     const [label, title, book, section, revision, line, fief] = clan;

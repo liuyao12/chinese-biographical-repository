@@ -17,7 +17,7 @@ const tangStudies = new Map([
   ...['qwt_zhw_3ki_AИQ', 'r79_nmy_bv0_BAABA', '5zm_9fi_d2k'].map(id => [id, 'suian']),
   ...['qwt_zhw_3ki_AИP', 'nsp_6nq_wdq_ABAB', 'd3o_c06_5hf'].map(id => [id, 'nanping']),
   ...['qwt_zhw_3ki_AИT', '1bg_y8e_3z0_AAB', '1bg_y8e_3z0_AA', 'qwt_zhw_3ki_AX'].map(id => [id, 'chai']),
-  ...['qwt_zhw_3ki_AИΦ', 'wt2_qfn_kqm', 'q5x_ixn_ueb', 'qwt_zhw_3ki_AИΠ', 'hsp_cfg_906_B', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
+  ...['qwt_zhw_3ki_AИΦ', 'a16_d7f_d7e_AAABADA', 'q5x_ixn_ueb', 'qwt_zhw_3ki_AИΠ', 'a16_d7f_d7e_AAACAAB', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
 ]);
 
 function setReturnLink(person) {

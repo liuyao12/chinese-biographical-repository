@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wangxi-qian', 'c-nanqishu-032-zhangyong-brother-of-dai', 'c-nanshi-031-zhanggui-father-zhangyong', 'c-liangshu-033-zhangshuai-forebears')
 F='source-evidence/nan023-wangxi/frames.json'
-FS='31feb2088357d1d120f3415d2bde45c969a22411e01e70643c629a8687727cd8'
+FS='d1dca81da7e9309e6531f041520de0b705522a40043acb61db54c55fd9f40aef'
 R='source-evidence/nan023-wangxi/reading.json'
 RS='50362cf2ea928177eef6786b1169c6b11798267f722501d9a93c5220b5b1cde6'
 PROPOSALS={'tp-nan023-wangxi-xi': ('c-nanshi-023-wangxi-qian:p003', 'a366e4f569020a4eb967c26292a1ad8c75ef84307b4fc67dd54d57ae588a3106', '2b84912c8383fbbbfe59d5a2cb0ffbdbbcfebe49cd31bbf5ccb8af3ccfb7f086'), 'tp-nan023-wangxi-qian': ('c-nanshi-023-wangxi-qian:p004', '7b8ea20b5a0a4eea7922c96ee9ba5c901dd5dc269af876fcee69d6da97bf03cb', '8405ece01345cc4b3fff014cfb0f3a8cca3e424c2cf332ef7d86661ae8c7fd6d')}

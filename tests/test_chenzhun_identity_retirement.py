@@ -21,5 +21,5 @@ class ChenzhunIdentityTests(unittest.TestCase):
       's-jinshu-089-jishao',
   } <= sources)
  def test_pei_followup_resolves_same_source_anchor(self):
-  c=J('corpus/jinshu/089-jishao.json');m=next(m for p in c['paragraphs']for m in p['mentions']if m['surface']=='裴頠');self.assertEqual(m['kind'],'person');self.assertEqual(m['person_id'],'svm_6fh_34r');self.assertEqual(m['id'],'c-jinshu-089-jishao:p002:m0059')
+  c=J('corpus/jinshu/089-jishao.json');m=next(m for p in c['paragraphs']for m in p['mentions']if m['surface']=='裴頠');self.assertEqual(m['kind'],'person');self.assertEqual(m['person_id'],'rkt_eme_zs3_AAB');self.assertEqual(m['id'],'c-jinshu-089-jishao:p002:m0059')
 if __name__=='__main__':unittest.main()

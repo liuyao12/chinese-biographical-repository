@@ -90,7 +90,7 @@ export const jiapuSiblingYears = {
   "egx_xax_4ic_BCA": [483,"all/nqi_xia_001-AAABAA"],
   "egx_xax_4ic_BCF": [488,"all/nqi_xia_001-AAABAB"],
   "2id_twi_nzj_B": [335,"formerQin/fqn_fuu_001-AA"],
-  "hsp_cfg_906_B": [601,"tang/tang_full_tan_zhs_001-B"],
+  "a16_d7f_d7e_AAACAAB": [601,"tang/tang_full_tan_zhs_001-B"],
   "xke_dj3_6ba_AAB": [324,"all/jnn_sim_910-"],
   "yqp_nlb_p1p_AA": [-210,"all/han_liu_001-A"],
   "yqp_nlb_p1p_ABF": [-200,"all/han_liu_001-CA"],
