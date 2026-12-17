@@ -11,7 +11,11 @@ function anchoredReading(p, registry) {
   const event = r.event && p.life_events?.find(e => e.id === r.event
     && e.person_id === id && e.event_type === 'death'
     && e.source_anchor?.paragraph_id === r.paragraph);
-  const occurrence = p.occurrences?.find(o => o.paragraph_id === r.paragraph);
+  // A chapter groups all mentions under its first occurrence. A later
+  // paragraph may supply the date even if the first only names a relative.
+  const occurrence = p.occurrences?.find(o => o.paragraph_id === r.paragraph ||
+    (o.paragraph_ids?.includes(r.paragraph) &&
+     Object.values(o.mention_paragraph_ids || {}).includes(r.paragraph)));
   if (p.label?.split(/[（〔]/u)[0] !== r.label || !(r.event ? event : occurrence)) return null;
   const source = p.sources?.find(s => s.chapter_id === r.paragraph.split(':')[0]);
   if (!source) return null;

@@ -13,6 +13,19 @@ function singleYear(event) {
   return date.era === 'BCE' ? -date.era_year : date.era_year;
 }
 
+// The year numbers restart at 貞觀元年. Keep the two appointments in
+// 貞觀四年 together, and distinguish the second 殿中監 from the earlier one.
+const douAppointments = new Map([
+  [571, ['刑部尚书', '刑部尚書', '武德三年', 620]],
+  [618, ['太常卿', '太常卿', '四年', 621]],
+  [890, ['梁州刺史', '梁州刺史', '贞观元年', 627]],
+  [919, ['殿中监', '殿中監', '二年', 628]],
+  [934, ['右领军大将军', '右領軍大將軍', '四年', 630]],
+  [1004, ['大理卿', '大理卿', '其年', 630]],
+  [1082, ['莘国公', '莘國公', '九年', 635]],
+  [1147, ['宗正卿', '宗正卿', '十八年', 644]],
+]);
+
 export function personalEvents(profile, own) {
   const rows = [];
   for (const e of profile.person_events || []) {
@@ -23,6 +36,20 @@ export function personalEvents(profile, own) {
   }
   // A known day of appointment does not establish the length of a tenure.
   for (const h of profile.titles || []) {
+    const [evidence] = h.evidence || [];
+    if (own.has(h.person_id) && h.status === 'source_attested' &&
+        evidence?.source_id === 's-epitaph-doudan-excerpts-qwt061' &&
+        evidence.paragraph_id === 'c-epitaph-doudan-excerpts:p001' &&
+        evidence.person_mention_id === evidence.paragraph_id+':m0000') {
+      const mark = h.attestations?.[0];
+      const reading = douAppointments.get(mark?.start);
+      if (reading && mark.surface === reading[0] && h.title === reading[0] &&
+          mark.date_expression === reading[2]) {
+        rows.push({id:h.id, type:'title_start', title:reading[1], date:reading[2],
+          year:reading[3], ...anchor(evidence)});
+        continue;
+      }
+    }
     if (!own.has(h.person_id) || h.status !== 'source_attested' || !h.evidence?.length ||
         !['grant','accession','transfer'].includes(h.mode) || !h.title) continue;
     const {start,end} = h.effective_period || {};

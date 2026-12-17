@@ -186,6 +186,12 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 try:from scripts.wyd_song044_life import date_valid as wyd_execution_date_valid
                 except ImportError:from wyd_song044_life import date_valid as wyd_execution_date_valid
                 valid = bound_role == 'life_event' and wyd_execution_date_valid(date,bound_record,chapters or {},root)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'doudan_epitaph_era_span':
+                try:
+                    from scripts.dou_dan import death_year_valid
+                except ImportError:
+                    from dou_dan import death_year_valid
+                valid = bound_role == 'life_event' and death_year_valid(date, chapters or {})
             if isinstance(mapping, dict) and mapping.get('kind') == 'relative_ce_regnal_era_span':
                 try:
                     from scripts.relative_regnal_year import relative_regnal_year_valid

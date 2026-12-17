@@ -135,7 +135,12 @@ def chuji_parentage_valid(a, paragraphs, assertions):
             or child['person_id'] == parent['person_id']):
         return False
     term = q.get('source_term')
-    if not isinstance(term, str) or not term.startswith('出繼伯父'):
+    if not isinstance(term, str) or not term.startswith(('出繼伯父', '出後叔父')):
+        return False
+    if term.startswith('出後叔父') and (
+            term != '出後叔父' + parent['surface']
+            or child['start'] != 0 or not p['text'][child['end']:].startswith('，字')
+            or not p['text'][parent['end']:].startswith('，事所繼母')):
         return False
     starts = [i for i in range(len(p['text'])) if p['text'].startswith(term, i)]
     if not any(child['end'] <= i < parent['start']

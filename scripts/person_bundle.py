@@ -287,6 +287,14 @@ def validate_former_given_name(name, paragraph=None):
         named = {(m['start'], m['end'], m['surface']) for m in paragraph['mentions']
                  if m.get('kind') == 'person' and m.get('person_id') == name['person_id']}
         quote = name.get('quote', '')
+        # A biography can introduce the current name, followed by 本名.
+        # Require both mentions at the opening, bound to the same person.
+        full = (name.get('surname') or '') + current
+        prefix = full + '，本名'
+        if (text.startswith(prefix + former + '，') and quote == text
+                and (0, len(full), full) in named
+                and (len(prefix), len(prefix) + len(former), former) in named):
+            return
         for first, verb, second in ((former, '改名', current), (current, '初名', former)):
             clause = first + verb + second
             if not isinstance(quote, str) or clause not in quote:

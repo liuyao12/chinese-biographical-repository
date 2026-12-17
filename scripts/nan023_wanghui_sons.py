@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wanghui-yue-jun-ke', 'c-nanqishu-049-wanghui-daughter-and-court-wedding', 'c-nanqishu-032-zhangdai-family')
 F='source-evidence/nan023-wanghui_sons/frames.json'
-FS='1d5da9118f66d745920ed6e6339cb4373a4b5333507a6aba21a0afaaa227eb90'
+FS='02b0e872e544eeb838d926d9fc76564034d42874db648022379a89ac045b29b0'
 R='source-evidence/nan023-wanghui_sons/reading.json'
 RS='8cc09c855a2cc99245972d74c935af029164f30033461071d26c279536f4aa16'
 PROPOSALS={}

@@ -51,6 +51,45 @@
       ]
     },
     {
+      "number": 105,
+      "category": "",
+      "title": "新唐書卷105（上官儀表字）",
+      "paragraph_id": "c-xintangshu-105-clans:yi",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-105-clans:yi"
+      ],
+      "mention_ids": [
+        "c-xintangshu-105-clans:yi:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-105-clans:yi:m0014": "c-xintangshu-105-clans:yi"
+      },
+      "mention_id": "c-xintangshu-105-clans:yi:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-105-clans:yi:m0014",
+          "mention_ids": [
+            "c-xintangshu-105-clans:yi:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-105",
+      "chapter_id": "c-xintangshu-105-clans",
+      "source_id": "s-xintangshu-105-clans-ws14169246",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/105-clans.json",
+      "quote_span": [
+        0,
+        24
+      ]
+    },
+    {
       "number": null,
       "category": "",
       "title": "上官氏墓誌",
@@ -105,12 +144,19 @@
       "book_id": "b-jiutangshu-080",
       "source_id": "s-jiutangshu-080-guanlong-ws2588763",
       "chapter_ref": "data/corpus/jiutangshu/080-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-105-clans",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-105",
+      "source_id": "s-xintangshu-105-clans-ws14169246",
+      "chapter_ref": "data/corpus/xintangshu/105-clans.json"
     }
   ],
   "relations": [
     {
       "id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-great_grandfather-m0055",
-      "subject_person_id": "hio_ury_wj4_A",
+      "subject_person_id": "oxl_n4y_fx3_AAA",
       "object_person_id": "oxl_n4y_fx3",
       "predicate": "great_grandfather",
       "qualifiers": {
@@ -172,12 +218,45 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-xintangshu-105-clans-yi-m0000",
+      "predicate": "father",
+      "subject_person_id": "oxl_n4y_fx3_A",
+      "object_person_id": "oxl_n4y_fx3",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父弘",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-105",
+          "source_id": "s-xintangshu-105-clans-ws14169246",
+          "chapter_id": "c-xintangshu-105-clans",
+          "paragraph_id": "c-xintangshu-105-clans:yi",
+          "subject_person_mention_id": "c-xintangshu-105-clans:yi:m0000",
+          "object_person_mention_id": "c-xintangshu-105-clans:yi:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-105-clans:yi",
+            "start": 13,
+            "end": 15,
+            "surface": "父弘"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/105-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
-    "hio_ury_wj4_A": "上官婉兒〔昭容〕",
     "oxl_n4y_fx3": "上官弘",
-    "oxl_n4y_fx3_A": "上官儀"
+    "oxl_n4y_fx3_A": "上官儀",
+    "oxl_n4y_fx3_AAA": "上官婉兒〔昭容〕"
   },
   "dates": [],
   "name_components": [
@@ -207,7 +286,7 @@
   "preferred_relations": [
     {
       "id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-great_grandfather-m0055",
-      "subject_person_id": "hio_ury_wj4_A",
+      "subject_person_id": "oxl_n4y_fx3_AAA",
       "object_person_id": "oxl_n4y_fx3",
       "predicate": "great_grandfather",
       "qualifiers": {
@@ -267,6 +346,39 @@
       "status": "source_attested",
       "interpretation_note": "上官儀傳明書其父弘。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-105-clans-yi-m0000",
+      "predicate": "father",
+      "subject_person_id": "oxl_n4y_fx3_A",
+      "object_person_id": "oxl_n4y_fx3",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父弘",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-105",
+          "source_id": "s-xintangshu-105-clans-ws14169246",
+          "chapter_id": "c-xintangshu-105-clans",
+          "paragraph_id": "c-xintangshu-105-clans:yi",
+          "subject_person_mention_id": "c-xintangshu-105-clans:yi:m0000",
+          "object_person_mention_id": "c-xintangshu-105-clans:yi:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-105-clans:yi",
+            "start": 13,
+            "end": 15,
+            "surface": "父弘"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/105-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

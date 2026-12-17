@@ -12,6 +12,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 61,
+      "category": "",
+      "title": "舊唐書卷61（竇威、軌、抗、靜、誕及子孫）",
+      "paragraph_id": "c-jiutangshu-061-clans:jing",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-061-clans:jing"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-061-clans:jing:m0539"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-061-clans:jing:m0539": "c-jiutangshu-061-clans:jing"
+      },
+      "mention_id": "c-jiutangshu-061-clans:jing:m0539",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-061-clans:jing:m0539",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jing:m0539"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-061",
+      "chapter_id": "c-jiutangshu-061-clans",
+      "source_id": "s-jiutangshu-061-clans-ws14168867",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/061-clans.json",
+      "quote_span": [
+        504,
+        550
+      ]
+    },
+    {
       "number": 83,
       "category": "",
       "title": "《新唐書》諸帝公主傳選段",
@@ -54,6 +93,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-061-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-061",
+      "source_id": "s-jiutangshu-061-clans-ws14168867",
+      "chapter_ref": "data/corpus/jiutangshu/061-clans.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
@@ -62,6 +108,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-061-clans-jing-marriage-m0539",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИQ",
+      "object_person_id": "r79_nmy_bv0_BAABA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚太宗女遂安公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "subject_person_mention_id": "c-jiutangshu-061-clans:jing:m0539",
+          "object_person_mention_id": "c-jiutangshu-061-clans:jing:m0532",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-061-clans:jing",
+            "start": 535,
+            "end": 543,
+            "surface": "尚太宗女遂安公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0170-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИQ",
@@ -98,7 +176,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0170-spouse-m0177",
       "subject_person_id": "qwt_zhw_3ki_AИQ",
-      "object_person_id": "vm8_svj_ybr",
+      "object_person_id": "r79_nmy_bv0_BAABA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁竇逵"
@@ -164,7 +242,7 @@
     "5zm_9fi_d2k": "王大禮",
     "qwt_zhw_3ki_AИ": "李世民（唐太宗）",
     "qwt_zhw_3ki_AИQ": "李氏〔遂安公主，太宗女〕",
-    "vm8_svj_ybr": "竇逵"
+    "r79_nmy_bv0_BAABA": "竇逵"
   },
   "dates": [],
   "name_components": [
@@ -192,6 +270,38 @@
     "qwt_zhw_3ki_AИQ"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-061-clans-jing-marriage-m0539",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИQ",
+      "object_person_id": "r79_nmy_bv0_BAABA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚太宗女遂安公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "subject_person_mention_id": "c-jiutangshu-061-clans:jing:m0539",
+          "object_person_mention_id": "c-jiutangshu-061-clans:jing:m0532",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-061-clans:jing",
+            "start": 535,
+            "end": 543,
+            "surface": "尚太宗女遂安公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0170-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИQ",
@@ -228,7 +338,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0170-spouse-m0177",
       "subject_person_id": "qwt_zhw_3ki_AИQ",
-      "object_person_id": "vm8_svj_ybr",
+      "object_person_id": "r79_nmy_bv0_BAABA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁竇逵"

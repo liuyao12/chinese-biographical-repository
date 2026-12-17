@@ -1,0 +1,114 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-zhoushu-030-clans",
+  "assertions": [
+    {
+      "id": "a-zhoushu-030-clans-ancestry-m0025",
+      "predicate": "father",
+      "subject_person_id": "bau_6jh_5mh_A",
+      "object_person_id": "bau_6jh_5mh",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "章子統",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "quote": "竇熾字光成，扶風平陵人也。漢大鴻臚章十一世孫。章子統，靈帝時，為鴈門太守，避竇武之難，亡奔匈奴，遂為部落大人。後魏南徙，子孫因家於代，賜姓紇豆陵氏。累世仕魏，皆至大官。父畧，平遠將軍。以熾著勳，贈少保、柱國大將軍、建昌公。",
+          "subject_person_mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+          "object_person_mention_id": "c-zhoushu-030-clans:ancestry:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-clans:ancestry",
+            "start": 23,
+            "end": 26,
+            "surface": "章子統"
+          }
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-clans-zhang",
+      "predicate": "ancestor",
+      "subject_person_id": "r79_nmy_bv0_A",
+      "object_person_id": "bau_6jh_5mh",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "章十一世孫",
+        "lineage": "paternal",
+        "generation_distance": 11
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "quote": "竇熾字光成，扶風平陵人也。漢大鴻臚章十一世孫。章子統，靈帝時，為鴈門太守，避竇武之難，亡奔匈奴，遂為部落大人。後魏南徙，子孫因家於代，賜姓紇豆陵氏。累世仕魏，皆至大官。父畧，平遠將軍。以熾著勳，贈少保、柱國大將軍、建昌公。",
+          "subject_person_mention_id": "c-zhoushu-030-clans:ancestry:m0000",
+          "object_person_mention_id": "c-zhoushu-030-clans:ancestry:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-clans:ancestry",
+            "start": 17,
+            "end": 22,
+            "surface": "章十一世孫"
+          }
+        }
+      ],
+      "interpretation_note": "《周書》追述漢代先世，中間世次未詳。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-clans-gong-m0009",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_AA",
+      "object_person_id": "r79_nmy_bv0_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "第二子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "r79_nmy_bv0_A",
+          "scope": "sons_of_parent",
+          "ordinal": 2,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:gong",
+          "quote": "遂以熾第二子武當公恭為左二軍總管。",
+          "subject_person_mention_id": "c-zhoushu-030-clans:gong:m0009",
+          "object_person_mention_id": "c-zhoushu-030-clans:gong:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-clans:gong",
+            "start": 3,
+            "end": 6,
+            "surface": "第二子"
+          }
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}

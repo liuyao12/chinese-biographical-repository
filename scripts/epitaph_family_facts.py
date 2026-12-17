@@ -24,6 +24,10 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'doudan_household':
+  try:from .dou_dan import validate_household
+  except ImportError:from dou_dan import validate_household
+  return validate_household(c,rs,b)
  if b.get('kind') == 'lizhen_reburial':
   validate_lizhen(c,rs,b)
   return

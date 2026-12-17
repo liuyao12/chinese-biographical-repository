@@ -155,9 +155,9 @@ test('imperial family branches include the cited parents and reciprocal cross-ho
  await parent('ce8_yhf_283_AAAAAAB', 'ce8_yhf_283_AAAAAA');
  await married('ce8_yhf_283_AAAAAAB', 'tni_m8t_28z_LC');
  await parent('tni_m8t_28z_N', 'tni_m8t_28z');
- await married('tni_m8t_28z_N', 'qfy_ycg_1kq');
- assert.ok((await read('qfy_ycg_1kq_A')).family.mother.some(row => row.id === 'tni_m8t_28z_N'));
- await married('qfy_ycg_1kq_A', 'qwt_zhw_3ki_A');
+ await married('tni_m8t_28z_N', 'r79_nmy_bv0_CA');
+ assert.ok((await read('r79_nmy_bv0_CAA')).family.mother.some(row => row.id === 'tni_m8t_28z_N'));
+ await married('r79_nmy_bv0_CAA', 'qwt_zhw_3ki_A');
 });
 
 test('later court families link consorts and keep birth mothers distinct', async () => {
@@ -199,7 +199,7 @@ test('the Tuoba and Yuan feed connects both Wei successor courts and the Sui–T
    '7t3_isp_x7f_AAABB','7t3_isp_x7f_AAABBC','7t3_isp_x7f_AAABBCA','7t3_isp_x7f_AAABBCAA']);
  await path(['7t3_isp_x7f_AAABBCAA','7t3_isp_x7f_AAABBCAAB','7t3_isp_x7f_AAABBCAABA','7t3_isp_x7f_AAABBCAABAA','v8q_vsn_lno_C','v8q_vsn_lno']);
  await path(['7t3_isp_x7f_AAABBCAA','7t3_isp_x7f_AAABBCAAD','7t3_isp_x7f_AAABBCAADA','7t3_isp_x7f_AAABBCAADAA',
-   'tni_m8t_28z_A','tni_m8t_28z','tni_m8t_28z_N','qfy_ycg_1kq_A','qwt_zhw_3ki_A']);
+   'tni_m8t_28z_A','tni_m8t_28z','tni_m8t_28z_N','r79_nmy_bv0_CAA','qwt_zhw_3ki_A']);
  await path(['7t3_isp_x7f_AAABBCAADA','7t3_isp_x7f_AAABBCAADAC','tni_m8t_28z_O','tni_m8t_28z',
    'tni_m8t_28z_L','tni_m8t_28z_LC','ce8_yhf_283_AAAAAAB','ce8_yhf_283_AAAAAA']);
  const adopted = await read('7t3_isp_x7f_AAABBAA');

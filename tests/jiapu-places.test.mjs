@@ -27,8 +27,8 @@ test('a sourced family place precedes the personal reading without changing it',
   const node = {firstname:'甲',hometown,bYear:'601'};
   assert.equal(getTreeDisplayParts(node,true,'').hometownPrefix,'〔河南〕');
   assert.equal(getTreeDisplayParts(node,true,'河南洛陽').hometownPrefix,'');
-  for (const [id,place,jun] of [['sqv_k7p_vlx_A','河東汾陰','河東'],['tp8_bk2_zv1_I','河南洛陽','河南'],
-    ['fk8_hsc_b4m_A','遼西令支','遼西'],['28h_67o_b8e_A','渤海蓚','渤海'],['qvt_eq1_lcf_AI','蘭陵','蘭陵']]) {
+  for (const [id,place,jun] of [['okp_1tg_9jv_AAA','河東汾陰','河東'],['tp8_bk2_zv1_I','河南洛陽','河南'],
+    ['fk8_hsc_b4m_A','遼西令支','遼西'],['75i_e5v_71m_AAA','渤海蓚','渤海'],['qvt_eq1_lcf_AI','蘭陵','蘭陵']]) {
     const origin = treeOrigin(await read('summaries/'+id),index);
     assert.deepEqual(origin.hometown,[place]);
     assert.equal(getTreeDisplayParts({...node,hometown:origin.hometown},true,'').hometownPrefix,'〔'+jun+'〕');

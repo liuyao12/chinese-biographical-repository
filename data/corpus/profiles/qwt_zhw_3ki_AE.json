@@ -6,11 +6,51 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "酆王元亨"
+    "酆王元亨",
+    "酆王"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 61,
+      "category": "",
+      "title": "舊唐書卷61（竇威、軌、抗、靜、誕及子孫）",
+      "paragraph_id": "c-jiutangshu-061-clans:jin",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-061-clans:jin"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-061-clans:jin:m0218"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-061-clans:jin:m0218": "c-jiutangshu-061-clans:jin"
+      },
+      "mention_id": "c-jiutangshu-061-clans:jin:m0218",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-061-clans:jin:m0218",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jin:m0218"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-061",
+      "chapter_id": "c-jiutangshu-061-clans",
+      "source_id": "s-jiutangshu-061-clans-ws14168867",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/061-clans.json",
+      "quote_span": [
+        183,
+        293
+      ]
+    },
     {
       "number": 64,
       "category": "",
@@ -54,6 +94,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-jiutangshu-061-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-061",
+      "source_id": "s-jiutangshu-061-clans-ws14168867",
+      "chapter_ref": "data/corpus/jiutangshu/061-clans.json"
+    },
+    {
       "chapter_id": "c-jiutangshu-064-guanlong",
       "work_id": "w-jiutangshu",
       "book_id": "b-jiutangshu-064",
@@ -62,6 +109,38 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-061-clans-jin-marriage-m0216",
+      "predicate": "spouse",
+      "subject_person_id": "r79_nmy_bv0_BABA",
+      "object_person_id": "qwt_zhw_3ki_AE",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "納其女為酆王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "subject_person_mention_id": "c-jiutangshu-061-clans:jin:m0216",
+          "object_person_mention_id": "c-jiutangshu-061-clans:jin:m0218",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-061-clans:jin",
+            "start": 214,
+            "end": 221,
+            "surface": "納其女為酆王妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0044-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AE",
@@ -131,7 +210,8 @@
   "related_people": {
     "1ic_5uy_nvc": "尹氏〔高祖尹德妃，元亨母〕",
     "qwt_zhw_3ki_A": "李淵（唐高祖）",
-    "qwt_zhw_3ki_AE": "李元亨〔酆王〕"
+    "qwt_zhw_3ki_AE": "李元亨〔酆王〕",
+    "r79_nmy_bv0_BABA": "竇氏〔酆王妃〕"
   },
   "dates": [],
   "name_components": [
@@ -159,6 +239,38 @@
     "qwt_zhw_3ki_AE"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-061-clans-jin-marriage-m0216",
+      "predicate": "spouse",
+      "subject_person_id": "r79_nmy_bv0_BABA",
+      "object_person_id": "qwt_zhw_3ki_AE",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "納其女為酆王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "subject_person_mention_id": "c-jiutangshu-061-clans:jin:m0216",
+          "object_person_mention_id": "c-jiutangshu-061-clans:jin:m0218",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-061-clans:jin",
+            "start": 214,
+            "end": 221,
+            "surface": "納其女為酆王妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-jiutangshu-064-guanlong-sons-m0044-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AE",

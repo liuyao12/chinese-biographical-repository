@@ -855879,6 +855879,12 @@
             "c-weishu-weishou-024-cuidaogu:p006:m0069",
             "c-beishi-044-cuidaogu:p005:m0068"
           ]
+        },
+        {
+          "surface": "法壽",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0046"
+          ]
         }
       ],
       "evidence": [
@@ -855899,6 +855905,15 @@
           "paragraph_id": "c-beishi-044-cuidaogu:p005",
           "quote": "房法壽",
           "mention_id": "c-beishi-044-cuidaogu:p005:m0068"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0046",
+          "quote": "法壽"
         }
       ],
       "review": "ai_provisional"
@@ -880615,7 +880630,7 @@
       "identity_note": "依南史21、陳書本傳及其本紀的具名或稱謂身份，互證檔保留完整固定原證。"
     },
     {
-      "id": "g7w_9tv_iqb",
+      "id": "nsp_6nq_wdq_A",
       "label": "王僧辯",
       "status": "active",
       "historicity": "historical_tradition",
@@ -880643,7 +880658,9 @@
             "c-liangshu-028-peizhiheng-complete:p002:m0118",
             "c-liangshu-028-peizhiheng-complete:p002:m0153",
             "c-liangshu-029-xiaolun-complete:p008:m0087",
-            "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0025"
+            "c-zizhitongjian-163-xiaolun-wei-zheng:p001:m0025",
+            "c-jiutangshu-070-clans:line:m0036",
+            "c-liangshu-039-clans:wang:m0363"
           ]
         }
       ],
@@ -880761,10 +880778,46 @@
           "paragraph_id": "c-zizhitongjian-163-xiaolun-wei-zheng:p001",
           "chapter_id": "c-zizhitongjian-163-xiaolun-wei-zheng",
           "quote": "僧辯"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:line",
+          "mention_id": "c-jiutangshu-070-clans:line:m0036",
+          "quote": "僧辯"
+        },
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-039",
+          "source_id": "s-liangshu-039-clans-ws14167204",
+          "chapter_id": "c-liangshu-039-clans",
+          "paragraph_id": "c-liangshu-039-clans:wang",
+          "mention_id": "c-liangshu-039-clans:wang:m0363",
+          "quote": "僧辯"
         }
       ],
       "review": "ai_provisional",
-      "identity_note": "依南史21、陳書本傳及其本紀的具名或稱謂身份，互證檔保留完整固定原證。"
+      "identity_note": "依南史21、陳書本傳及其本紀的具名或稱謂身份，互證檔保留完整固定原證。",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq",
+        "source_assertion_id": "a-liangshu-039-clans-wang-m0363",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-liangshu-039-clans-wang-m0363",
+            "index": 0,
+            "chapter_id": "c-liangshu-039-clans",
+            "paragraph_id": "c-liangshu-039-clans:wang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "s14_u6j_1ek",
@@ -944401,7 +944454,7 @@
       }
     },
     {
-      "id": "g7w_9tv_iqb_A",
+      "id": "nsp_6nq_wdq_AA",
       "label": "王僧辯女（杜龕妻）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -944439,7 +944492,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "g7w_9tv_iqb",
+        "parent_person_id": "nsp_6nq_wdq_A",
         "source_assertion_id": "a-nanshi024-wangqing-daughter",
         "evidence": [
           {
@@ -1048219,6 +1048272,12 @@
           "mention_ids": [
             "c-jiutangshu-071-zhanglihua-weizheng:p001:m0004"
           ]
+        },
+        {
+          "surface": "徵",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0000"
+          ]
         }
       ],
       "evidence": [
@@ -1048266,6 +1048325,15 @@
           "paragraph_id": "c-jiutangshu-071-guanlong:bio-guanlong-wei-zheng",
           "mention_id": "c-jiutangshu-071-guanlong:bio-guanlong-wei-zheng:m0000",
           "quote": "魏徵"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "quote": "徵"
         }
       ],
       "review": "ai_provisional",
@@ -1166247,7 +1166315,7 @@
       "identity_note": "依本紀、世家或列傳原文定位；人名與用稱分欄。"
     },
     {
-      "id": "qfy_ycg_1kq_A",
+      "id": "r79_nmy_bv0_CAA",
       "label": "竇氏（唐太穆皇后）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1166317,7 +1166385,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "qfy_ycg_1kq",
+        "parent_person_id": "r79_nmy_bv0_CA",
         "source_assertion_id": "a-jiapu-tang-dou-empress-father",
         "evidence": [
           {
@@ -1175237,7 +1175305,7 @@
       }
     },
     {
-      "id": "qfy_ycg_1kq",
+      "id": "r79_nmy_bv0_CA",
       "label": "竇毅〔神武公〕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1175246,7 +1175314,8 @@
           "surface": "毅",
           "mention_ids": [
             "c-jiutangshu-051-imperial:l064-c000:m0021",
-            "c-zhoushu-030-dou-yi-affinal:xiangyang:m0000"
+            "c-zhoushu-030-dou-yi-affinal:xiangyang:m0000",
+            "c-beishi-061-clans:dou:m2471"
           ]
         }
       ],
@@ -1175268,10 +1175337,37 @@
           "paragraph_id": "c-zhoushu-030-dou-yi-affinal:xiangyang",
           "mention_id": "c-zhoushu-030-dou-yi-affinal:xiangyang:m0000",
           "quote": "毅"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m2471",
+          "quote": "毅"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_C",
+        "source_assertion_id": "a-beishi-061-clans-dou-m2471",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m2471",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "tni_m8t_28z_N",
@@ -1177602,6 +1177698,12 @@
           "mention_ids": [
             "c-jiutangshu-064-guanlong:sons:m0044"
           ]
+        },
+        {
+          "surface": "酆王",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jin:m0218"
+          ]
         }
       ],
       "evidence": [
@@ -1177613,6 +1177715,15 @@
           "paragraph_id": "c-jiutangshu-064-guanlong:sons",
           "mention_id": "c-jiutangshu-064-guanlong:sons:m0044",
           "quote": "酆王元亨"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "mention_id": "c-jiutangshu-061-clans:jin:m0218",
+          "quote": "酆王"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1180537,7 +1180648,7 @@
       "review": "ai_provisional"
     },
     {
-      "id": "28h_67o_b8e_B",
+      "id": "75i_e5v_71m_AAB",
       "label": "高氏",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1180582,7 +1180693,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "28h_67o_b8e",
+        "parent_person_id": "75i_e5v_71m_AA",
         "source_assertion_id": "a-jiapu-jiutangshu-051-guanlong-zhangsun-family-m0038-father-m0035",
         "evidence": [
           {
@@ -1180597,7 +1180708,7 @@
       }
     },
     {
-      "id": "28h_67o_b8e",
+      "id": "75i_e5v_71m_AA",
       "label": "高勵〔字敬德〕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1180611,7 +1180722,8 @@
         {
           "surface": "勵",
           "mention_ids": [
-            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0043"
+            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0043",
+            "c-jiutangshu-065-clans:line:m0043"
           ]
         }
       ],
@@ -1180633,13 +1180745,40 @@
           "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
           "mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0043",
           "quote": "勵"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:line",
+          "mention_id": "c-jiutangshu-065-clans:line:m0043",
+          "quote": "勵"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_A",
+        "source_assertion_id": "a-jiutangshu-065-clans-line-m0043",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-line-m0043",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "hio_ury_wj4_A",
+      "id": "oxl_n4y_fx3_AAA",
       "label": "上官婉兒〔昭容〕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1180660,6 +1180799,12 @@
           "surface": "婕妤",
           "mention_ids": [
             "c-inscription-dengcun-shangguan-full:p004:m0000"
+          ]
+        },
+        {
+          "surface": "昭容",
+          "mention_ids": [
+            "c-jiutangshu-080-clans:shangguan:m0065"
           ]
         }
       ],
@@ -1180690,6 +1180835,15 @@
           "paragraph_id": "c-inscription-dengcun-shangguan-full:p004",
           "mention_id": "c-inscription-dengcun-shangguan-full:p004:m0000",
           "quote": "婕妤"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-080",
+          "source_id": "s-jiutangshu-080-clans-ws14168911",
+          "chapter_id": "c-jiutangshu-080-clans",
+          "paragraph_id": "c-jiutangshu-080-clans:shangguan",
+          "mention_id": "c-jiutangshu-080-clans:shangguan:m0065",
+          "quote": "昭容"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1180699,15 +1180853,15 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "hio_ury_wj4",
-        "source_assertion_id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-father-m0366",
+        "parent_person_id": "oxl_n4y_fx3_AA",
+        "source_assertion_id": "a-jiutangshu-080-clans-shangguan-m0065",
         "evidence": [
           {
             "kind": "assertion_evidence",
-            "assertion_id": "a-jiapu-inscription-dengcun-shangguan-full-p003-m0000-father-m0366",
+            "assertion_id": "a-jiutangshu-080-clans-shangguan-m0065",
             "index": 0,
-            "chapter_id": "c-inscription-dengcun-shangguan-full",
-            "paragraph_id": "c-inscription-dengcun-shangguan-full:p003"
+            "chapter_id": "c-jiutangshu-080-clans",
+            "paragraph_id": "c-jiutangshu-080-clans:shangguan"
           }
         ],
         "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
@@ -1180723,13 +1180877,15 @@
           "surface": "儀",
           "mention_ids": [
             "c-jiutangshu-051-guanlong:shangguan-annal:m0015",
-            "c-inscription-dengcun-shangguan-full:p003:m0145"
+            "c-inscription-dengcun-shangguan-full:p003:m0145",
+            "c-jiutangshu-080-clans:shangguan:m0022"
           ]
         },
         {
           "surface": "上官儀",
           "mention_ids": [
-            "c-jiutangshu-080-guanlong:shangguan-yi:m0000"
+            "c-jiutangshu-080-guanlong:shangguan-yi:m0000",
+            "c-xintangshu-105-clans:yi:m0000"
           ]
         }
       ],
@@ -1180760,6 +1180916,24 @@
           "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
           "mention_id": "c-inscription-dengcun-shangguan-full:p003:m0145",
           "quote": "儀"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-080",
+          "source_id": "s-jiutangshu-080-clans-ws14168911",
+          "chapter_id": "c-jiutangshu-080-clans",
+          "paragraph_id": "c-jiutangshu-080-clans:shangguan",
+          "mention_id": "c-jiutangshu-080-clans:shangguan:m0022",
+          "quote": "儀"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-105",
+          "source_id": "s-xintangshu-105-clans-ws14169246",
+          "chapter_id": "c-xintangshu-105-clans",
+          "paragraph_id": "c-xintangshu-105-clans:yi",
+          "mention_id": "c-xintangshu-105-clans:yi:m0000",
+          "quote": "上官儀"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1180770,21 +1180944,21 @@
         "status": "contextual_provisional",
         "human_reviewed": false,
         "parent_person_id": "oxl_n4y_fx3",
-        "source_assertion_id": "a-jiapu-jiutangshu-080-guanlong-shangguan-yi-m0000-father-m0012",
+        "source_assertion_id": "a-xintangshu-105-clans-yi-m0000",
         "evidence": [
           {
             "kind": "assertion_evidence",
-            "assertion_id": "a-jiapu-jiutangshu-080-guanlong-shangguan-yi-m0000-father-m0012",
+            "assertion_id": "a-xintangshu-105-clans-yi-m0000",
             "index": 0,
-            "chapter_id": "c-jiutangshu-080-guanlong",
-            "paragraph_id": "c-jiutangshu-080-guanlong:shangguan-yi"
+            "chapter_id": "c-xintangshu-105-clans",
+            "paragraph_id": "c-xintangshu-105-clans:yi"
           }
         ],
         "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
       }
     },
     {
-      "id": "hio_ury_wj4",
+      "id": "oxl_n4y_fx3_AA",
       "label": "上官庭芝",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1180793,7 +1180967,8 @@
           "surface": "庭芝",
           "mention_ids": [
             "c-jiutangshu-051-guanlong:shangguan-annal:m0021",
-            "c-inscription-dengcun-shangguan-full:p003:m0366"
+            "c-inscription-dengcun-shangguan-full:p003:m0366",
+            "c-jiutangshu-080-clans:shangguan:m0040"
           ]
         }
       ],
@@ -1180815,10 +1180990,37 @@
           "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
           "mention_id": "c-inscription-dengcun-shangguan-full:p003:m0366",
           "quote": "庭芝"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-080",
+          "source_id": "s-jiutangshu-080-clans-ws14168911",
+          "chapter_id": "c-jiutangshu-080-clans",
+          "paragraph_id": "c-jiutangshu-080-clans:shangguan",
+          "mention_id": "c-jiutangshu-080-clans:shangguan:m0040",
+          "quote": "庭芝"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "oxl_n4y_fx3_A",
+        "source_assertion_id": "a-jiutangshu-080-clans-shangguan-m0040",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-080-clans-shangguan-m0040",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-080-clans",
+            "paragraph_id": "c-jiutangshu-080-clans:shangguan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "3af_y4e_3hg",
@@ -1180857,7 +1181059,8 @@
           "surface": "弘",
           "mention_ids": [
             "c-jiutangshu-080-guanlong:shangguan-yi:m0012",
-            "c-inscription-dengcun-shangguan-full:p003:m0055"
+            "c-inscription-dengcun-shangguan-full:p003:m0055",
+            "c-xintangshu-105-clans:yi:m0014"
           ]
         }
       ],
@@ -1180878,6 +1181081,15 @@
           "chapter_id": "c-inscription-dengcun-shangguan-full",
           "paragraph_id": "c-inscription-dengcun-shangguan-full:p003",
           "mention_id": "c-inscription-dengcun-shangguan-full:p003:m0055",
+          "quote": "弘"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-105",
+          "source_id": "s-xintangshu-105-clans-ws14169246",
+          "chapter_id": "c-xintangshu-105-clans",
+          "paragraph_id": "c-xintangshu-105-clans:yi",
+          "mention_id": "c-xintangshu-105-clans:yi:m0014",
           "quote": "弘"
         }
       ],
@@ -1180974,7 +1181186,14 @@
         {
           "surface": "襄陽公主",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-:m0021"
+            "c-xintangshu-083-guanlong:tan_imp_001-:m0021",
+            "c-jiutangshu-061-clans:dan:m0046"
+          ]
+        },
+        {
+          "surface": "襄阳公主",
+          "mention_ids": [
+            "c-epitaph-doudan-excerpts:p001:m1492"
           ]
         }
       ],
@@ -1180987,6 +1181206,24 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0021",
           "quote": "襄陽公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0046",
+          "quote": "襄陽公主"
+        },
+        {
+          "work_id": "w-epitaph-doudan",
+          "book_id": "b-epitaph-doudan-excerpts",
+          "source_id": "s-epitaph-doudan-excerpts-qwt061",
+          "chapter_id": "c-epitaph-doudan-excerpts",
+          "paragraph_id": "c-epitaph-doudan-excerpts:p001",
+          "mention_id": "c-epitaph-doudan-excerpts:p001:m1492",
+          "quote": "襄阳公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1181020,7 +1181257,7 @@
       }
     },
     {
-      "id": "b5k_p1i_l80",
+      "id": "r79_nmy_bv0_BAAC",
       "label": "竇誕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1181029,6 +1181266,19 @@
           "surface": "竇誕",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-:m0028"
+          ]
+        },
+        {
+          "surface": "誕",
+          "mention_ids": [
+            "c-xintangshu-095-clans:sons:m0034",
+            "c-jiutangshu-061-clans:dan:m0000"
+          ]
+        },
+        {
+          "surface": "公讳诞",
+          "mention_ids": [
+            "c-epitaph-doudan-excerpts:p001:m0000"
           ]
         }
       ],
@@ -1181041,10 +1181291,55 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0028",
           "quote": "竇誕"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:sons",
+          "mention_id": "c-xintangshu-095-clans:sons:m0034",
+          "quote": "誕"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0000",
+          "quote": "誕"
+        },
+        {
+          "work_id": "w-epitaph-doudan",
+          "book_id": "b-epitaph-doudan-excerpts",
+          "source_id": "s-epitaph-doudan-excerpts-qwt061",
+          "chapter_id": "c-epitaph-doudan-excerpts",
+          "paragraph_id": "c-epitaph-doudan-excerpts:p001",
+          "mention_id": "c-epitaph-doudan-excerpts:p001:m0000",
+          "quote": "公讳诞"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAA",
+        "source_assertion_id": "a-epitaph-doudan-excerpts-p001-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-epitaph-doudan-excerpts-p001-m0000",
+            "index": 0,
+            "chapter_id": "c-epitaph-doudan-excerpts",
+            "paragraph_id": "c-epitaph-doudan-excerpts:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AX",
@@ -1181061,7 +1181356,8 @@
         {
           "surface": "平陽公主",
           "mention_ids": [
-            "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005"
+            "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+            "c-jiutangshu-058-clans:line:m0093"
           ]
         }
       ],
@@ -1181081,6 +1181377,15 @@
           "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
           "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:pingyang",
           "mention_id": "c-tanghuiyao-006-guanlong-ranks:pingyang:m0005",
+          "quote": "平陽公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:line",
+          "mention_id": "c-jiutangshu-058-clans:line:m0093",
           "quote": "平陽公主"
         }
       ],
@@ -1181115,7 +1181420,7 @@
       }
     },
     {
-      "id": "ei2_ock_rn4",
+      "id": "1bg_y8e_3z0_AA",
       "label": "柴紹",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1181123,7 +1181428,16 @@
         {
           "surface": "柴紹",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-:m0048"
+            "c-xintangshu-083-guanlong:tan_imp_001-:m0048",
+            "c-jiutangshu-058-clans:line:m0000",
+            "c-xintangshu-090-clans:sons:m0000"
+          ]
+        },
+        {
+          "surface": "紹",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:duke:m0004",
+            "c-zizhitongjian-199-clans:chai:m0008"
           ]
         }
       ],
@@ -1181136,10 +1181450,64 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0048",
           "quote": "柴紹"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:line",
+          "mention_id": "c-jiutangshu-058-clans:line:m0000",
+          "quote": "柴紹"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:duke",
+          "mention_id": "c-jiutangshu-058-clans:duke:m0004",
+          "quote": "紹"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-090",
+          "source_id": "s-xintangshu-090-clans-ws14169214",
+          "chapter_id": "c-xintangshu-090-clans",
+          "paragraph_id": "c-xintangshu-090-clans:sons",
+          "mention_id": "c-xintangshu-090-clans:sons:m0000",
+          "quote": "柴紹"
+        },
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-199",
+          "source_id": "s-zizhitongjian-199-clans-ws14175182",
+          "chapter_id": "c-zizhitongjian-199-clans",
+          "paragraph_id": "c-zizhitongjian-199-clans:chai",
+          "mention_id": "c-zizhitongjian-199-clans:chai:m0008",
+          "quote": "紹"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1bg_y8e_3z0_A",
+        "source_assertion_id": "a-jiutangshu-058-clans-line-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-058-clans-line-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-058-clans",
+            "paragraph_id": "c-jiutangshu-058-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AY",
@@ -1181523,6 +1181891,12 @@
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-:m0611"
           ]
+        },
+        {
+          "surface": "永嘉公主",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:gui:m0892"
+          ]
         }
       ],
       "evidence": [
@@ -1181534,6 +1181908,15 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0611",
           "quote": "房陵公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:gui",
+          "mention_id": "c-jiutangshu-061-clans:gui:m0892",
+          "quote": "永嘉公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1181567,7 +1181950,7 @@
       }
     },
     {
-      "id": "z3u_425_ku3",
+      "id": "r79_nmy_bv0_AAAA",
       "label": "竇奉節",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1181576,6 +1181959,12 @@
           "surface": "竇奉節",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-:m0623"
+          ]
+        },
+        {
+          "surface": "奉節",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:gui:m0885"
           ]
         }
       ],
@@ -1181588,10 +1181977,37 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-:m0623",
           "quote": "竇奉節"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:gui",
+          "mention_id": "c-jiutangshu-061-clans:gui:m0885",
+          "quote": "奉節"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_AAA",
+        "source_assertion_id": "a-jiutangshu-061-clans-gui-m0885",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-gui-m0885",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:gui"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "rj0_zhq_008",
@@ -1182890,7 +1183306,8 @@
           "surface": "南平公主",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0145",
-            "c-tanghuiyao-006-guanlong-ranks:nanping:m0012"
+            "c-tanghuiyao-006-guanlong-ranks:nanping:m0012",
+            "c-jiutangshu-070-clans:marriage:m0006"
           ]
         }
       ],
@@ -1182911,6 +1183328,15 @@
           "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
           "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:nanping",
           "mention_id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0012",
+          "quote": "南平公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:marriage",
+          "mention_id": "c-jiutangshu-070-clans:marriage:m0006",
           "quote": "南平公主"
         }
       ],
@@ -1182945,7 +1183371,7 @@
       }
     },
     {
-      "id": "bcd_tek_7jh",
+      "id": "nsp_6nq_wdq_ABAB",
       "label": "王敬直",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1182959,7 +1183385,9 @@
         {
           "surface": "敬直",
           "mention_ids": [
-            "c-tanghuiyao-006-guanlong-ranks:nanping:m0009"
+            "c-tanghuiyao-006-guanlong-ranks:nanping:m0009",
+            "c-jiutangshu-070-clans:marriage:m0003",
+            "c-jiutangshu-070-clans:sons:m0104"
           ]
         }
       ],
@@ -1182981,10 +1183409,46 @@
           "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:nanping",
           "mention_id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0009",
           "quote": "敬直"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:marriage",
+          "mention_id": "c-jiutangshu-070-clans:marriage:m0003",
+          "quote": "敬直"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:sons",
+          "mention_id": "c-jiutangshu-070-clans:sons:m0104",
+          "quote": "敬直"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq_ABA",
+        "source_assertion_id": "a-jiutangshu-070-clans-sons-m0104",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-070-clans-sons-m0104",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-070-clans",
+            "paragraph_id": "c-jiutangshu-070-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "d3o_c06_5hf",
@@ -1183022,7 +1183486,8 @@
         {
           "surface": "遂安公主",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-A:m0170"
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m0170",
+            "c-jiutangshu-061-clans:jing:m0539"
           ]
         }
       ],
@@ -1183034,6 +1183499,15 @@
           "chapter_id": "c-xintangshu-083-guanlong",
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0170",
+          "quote": "遂安公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "mention_id": "c-jiutangshu-061-clans:jing:m0539",
           "quote": "遂安公主"
         }
       ],
@@ -1183068,7 +1183542,7 @@
       }
     },
     {
-      "id": "vm8_svj_ybr",
+      "id": "r79_nmy_bv0_BAABA",
       "label": "竇逵",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1183077,6 +1183551,12 @@
           "surface": "竇逵",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0177"
+          ]
+        },
+        {
+          "surface": "逵",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jing:m0532"
           ]
         }
       ],
@@ -1183089,10 +1183569,37 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0177",
           "quote": "竇逵"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "mention_id": "c-jiutangshu-061-clans:jing:m0532",
+          "quote": "逵"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAAB",
+        "source_assertion_id": "a-jiutangshu-061-clans-jing-m0532",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-jing-m0532",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:jing"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "5zm_9fi_d2k",
@@ -1183364,6 +1183871,13 @@
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0396"
           ]
+        },
+        {
+          "surface": "巴陵公主",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:sons:m0041",
+            "c-zizhitongjian-199-clans:chai:m0014"
+          ]
         }
       ],
       "evidence": [
@@ -1183375,6 +1183889,24 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0396",
           "quote": "比景公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:sons",
+          "mention_id": "c-jiutangshu-058-clans:sons:m0041",
+          "quote": "巴陵公主"
+        },
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-199",
+          "source_id": "s-zizhitongjian-199-clans-ws14175182",
+          "chapter_id": "c-zizhitongjian-199-clans",
+          "paragraph_id": "c-zizhitongjian-199-clans:chai",
+          "mention_id": "c-zizhitongjian-199-clans:chai:m0014",
+          "quote": "巴陵公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1183408,7 +1183940,7 @@
       }
     },
     {
-      "id": "moi_onc_35r",
+      "id": "1bg_y8e_3z0_AAB",
       "label": "柴令武",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1183416,7 +1183948,15 @@
         {
           "surface": "柴令武",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-A:m0408"
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m0408",
+            "c-zizhitongjian-199-clans:chai:m0004"
+          ]
+        },
+        {
+          "surface": "令武",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:sons:m0019",
+            "c-xintangshu-090-clans:sons:m0445"
           ]
         }
       ],
@@ -1183429,10 +1183969,55 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0408",
           "quote": "柴令武"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:sons",
+          "mention_id": "c-jiutangshu-058-clans:sons:m0019",
+          "quote": "令武"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-090",
+          "source_id": "s-xintangshu-090-clans-ws14169214",
+          "chapter_id": "c-xintangshu-090-clans",
+          "paragraph_id": "c-xintangshu-090-clans:sons",
+          "mention_id": "c-xintangshu-090-clans:sons:m0445",
+          "quote": "令武"
+        },
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-199",
+          "source_id": "s-zizhitongjian-199-clans-ws14175182",
+          "chapter_id": "c-zizhitongjian-199-clans",
+          "paragraph_id": "c-zizhitongjian-199-clans:chai",
+          "mention_id": "c-zizhitongjian-199-clans:chai:m0004",
+          "quote": "柴令武"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1bg_y8e_3z0_AA",
+        "source_assertion_id": "a-zizhitongjian-199-clans-chai-m0004",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-zizhitongjian-199-clans-chai-m0004",
+            "index": 0,
+            "chapter_id": "c-zizhitongjian-199-clans",
+            "paragraph_id": "c-zizhitongjian-199-clans:chai"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AИU",
@@ -1183524,7 +1184109,8 @@
         {
           "surface": "東陽公主",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-A:m0458"
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m0458",
+            "c-jiutangshu-065-clans:dongyang:m0066"
           ]
         }
       ],
@@ -1183536,6 +1184122,15 @@
           "chapter_id": "c-xintangshu-083-guanlong",
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0458",
+          "quote": "東陽公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:dongyang",
+          "mention_id": "c-jiutangshu-065-clans:dongyang:m0066",
           "quote": "東陽公主"
         }
       ],
@@ -1183570,7 +1184165,7 @@
       }
     },
     {
-      "id": "uw8_rzt_poy",
+      "id": "75i_e5v_71m_AAAA",
       "label": "高履行",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1183579,6 +1184174,14 @@
           "surface": "高履行",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0465"
+          ]
+        },
+        {
+          "surface": "履行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1646",
+            "c-jiutangshu-065-clans:dongyang:m0001",
+            "c-jiutangshu-065-clans:qi:m0000"
           ]
         }
       ],
@@ -1183591,10 +1184194,55 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0465",
           "quote": "高履行"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1646",
+          "quote": "履行"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:dongyang",
+          "mention_id": "c-jiutangshu-065-clans:dongyang:m0001",
+          "quote": "履行"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:qi",
+          "mention_id": "c-jiutangshu-065-clans:qi:m0000",
+          "quote": "履行"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1646",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1646",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AИW",
@@ -1183688,6 +1184336,12 @@
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0674"
           ]
+        },
+        {
+          "surface": "清河長公主",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0733"
+          ]
         }
       ],
       "evidence": [
@@ -1183699,6 +1184353,15 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0674",
           "quote": "清河公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0733",
+          "quote": "清河長公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1183732,7 +1184395,7 @@
       }
     },
     {
-      "id": "l2h_cpu_vnk",
+      "id": "pwc_kif_3q2_B",
       "label": "程懷亮",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1183741,6 +1184404,12 @@
           "surface": "程懷亮",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0687"
+          ]
+        },
+        {
+          "surface": "處亮",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0722"
           ]
         }
       ],
@@ -1183753,10 +1184422,37 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0687",
           "quote": "程懷亮"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0722",
+          "quote": "處亮"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "pwc_kif_3q2",
+        "source_assertion_id": "a-jiutangshu-068-clans-cheng-m0722",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-cheng-m0722",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:cheng"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AИY",
@@ -1184091,7 +1184787,9 @@
         {
           "surface": "城陽公主",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-A:m0802"
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m0802",
+            "c-jiutangshu-066-clans:dusons:m0352",
+            "c-xintangshu-096-clans:he:m0121"
           ]
         },
         {
@@ -1184134,6 +1184832,24 @@
           "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
           "mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0071",
           "quote": "城陽長公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "mention_id": "c-jiutangshu-066-clans:dusons:m0352",
+          "quote": "城陽公主"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-096",
+          "source_id": "s-xintangshu-096-clans-ws14169226",
+          "chapter_id": "c-xintangshu-096-clans",
+          "paragraph_id": "c-xintangshu-096-clans:he",
+          "mention_id": "c-xintangshu-096-clans:he:m0121",
+          "quote": "城陽公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1184167,7 +1184883,7 @@
       }
     },
     {
-      "id": "as2_2bd_ipk",
+      "id": "0zq_rbf_10d_AAAAB",
       "label": "杜荷",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1184176,6 +1184892,13 @@
           "surface": "杜荷",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m0809"
+          ]
+        },
+        {
+          "surface": "荷",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:dusons:m0333",
+            "c-xintangshu-096-clans:he:m0111"
           ]
         }
       ],
@@ -1184188,10 +1184911,46 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m0809",
           "quote": "杜荷"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "mention_id": "c-jiutangshu-066-clans:dusons:m0333",
+          "quote": "荷"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-096",
+          "source_id": "s-xintangshu-096-clans-ws14169226",
+          "chapter_id": "c-xintangshu-096-clans",
+          "paragraph_id": "c-xintangshu-096-clans:he",
+          "mention_id": "c-xintangshu-096-clans:he:m0111",
+          "quote": "荷"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "0zq_rbf_10d_AAAA",
+        "source_assertion_id": "a-xintangshu-096-clans-he-m0111",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-096-clans-he-m0111",
+            "index": 0,
+            "chapter_id": "c-xintangshu-096-clans",
+            "paragraph_id": "c-xintangshu-096-clans:he"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "u7b_5aq_5wa_AA",
@@ -1184274,6 +1185033,12 @@
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-A:m1068"
           ]
+        },
+        {
+          "surface": "高陽公主",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fangsons:m0265"
+          ]
         }
       ],
       "evidence": [
@@ -1184285,6 +1185050,15 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m1068",
           "quote": "合浦公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fangsons",
+          "mention_id": "c-jiutangshu-066-clans:fangsons:m0265",
+          "quote": "高陽公主"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1184318,7 +1185092,7 @@
       }
     },
     {
-      "id": "agm_hqq_a7b",
+      "id": "1mk_b23_h61_AAAAAB",
       "label": "房遺愛",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1184326,7 +1185100,8 @@
         {
           "surface": "遺愛",
           "mention_ids": [
-            "c-xintangshu-083-guanlong:tan_imp_001-A:m1084"
+            "c-xintangshu-083-guanlong:tan_imp_001-A:m1084",
+            "c-jiutangshu-066-clans:fangsons:m0258"
           ]
         }
       ],
@@ -1184339,10 +1185114,37 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-A",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-A:m1084",
           "quote": "遺愛"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fangsons",
+          "mention_id": "c-jiutangshu-066-clans:fangsons:m0258",
+          "quote": "遺愛"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAAAA",
+        "source_assertion_id": "a-jiutangshu-066-clans-fangsons-m0258",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-fangsons-m0258",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:fangsons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AИΞ",
@@ -1185330,7 +1186132,7 @@
       }
     },
     {
-      "id": "qf5_18d_6qc",
+      "id": "s6a_2u6_j6l_A",
       "label": "武延基",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1185339,6 +1186141,12 @@
           "surface": "武延基",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-AAA:m0425"
+          ]
+        },
+        {
+          "surface": "延基",
+          "mention_ids": [
+            "c-jiutangshu-183-yanxiu:yanji:m0005"
           ]
         }
       ],
@@ -1185351,10 +1186159,37 @@
           "paragraph_id": "c-xintangshu-083-guanlong:tan_imp_001-AAA",
           "mention_id": "c-xintangshu-083-guanlong:tan_imp_001-AAA:m0425",
           "quote": "武延基"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-183",
+          "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+          "chapter_id": "c-jiutangshu-183-yanxiu",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:yanji",
+          "mention_id": "c-jiutangshu-183-yanxiu:yanji:m0005",
+          "quote": "延基"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "s6a_2u6_j6l",
+        "source_assertion_id": "a-jiutangshu-183-yanxiu-yanji-m0005",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-183-yanxiu-yanji-m0005",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-183-yanxiu",
+            "paragraph_id": "c-jiutangshu-183-yanxiu:yanji"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "qwt_zhw_3ki_AИΨKE",
@@ -1186579,7 +1187414,7 @@
       "review": "ai_provisional"
     },
     {
-      "id": "x18_523_y2v_A",
+      "id": "0zq_rbf_10d_AAAA",
       "label": "杜如晦",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186587,7 +1187422,16 @@
         {
           "surface": "杜如晦",
           "mention_ids": [
-            "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0000"
+            "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0000",
+            "c-jiutangshu-066-clans:du:m0000",
+            "c-jiutangshu-066-clans:cai:m0025"
+          ]
+        },
+        {
+          "surface": "如晦",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:dusons:m0105",
+            "c-xintangshu-096-clans:he:m0039"
           ]
         }
       ],
@@ -1186600,6 +1187444,42 @@
           "paragraph_id": "c-jiutangshu-066-guanlong:bio-tan-duu-001-",
           "mention_id": "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0000",
           "quote": "杜如晦"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:du",
+          "mention_id": "c-jiutangshu-066-clans:du:m0000",
+          "quote": "杜如晦"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:cai",
+          "mention_id": "c-jiutangshu-066-clans:cai:m0025",
+          "quote": "杜如晦"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "mention_id": "c-jiutangshu-066-clans:dusons:m0105",
+          "quote": "如晦"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-096",
+          "source_id": "s-xintangshu-096-clans-ws14169226",
+          "chapter_id": "c-xintangshu-096-clans",
+          "paragraph_id": "c-xintangshu-096-clans:he",
+          "mention_id": "c-xintangshu-096-clans:he:m0039",
+          "quote": "如晦"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1186609,7 +1187489,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "x18_523_y2v",
+        "parent_person_id": "0zq_rbf_10d_AAA",
         "source_assertion_id": "a-jiapu-jiutangshu-066-guanlong-bio-tan-duu-001--m0000-father-m0074",
         "evidence": [
           {
@@ -1186693,7 +1187573,7 @@
       }
     },
     {
-      "id": "kyi_irf_07b_A",
+      "id": "r79_nmy_bv0_BA",
       "label": "竇榮定",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186702,6 +1187582,27 @@
           "surface": "竇榮定",
           "mention_ids": [
             "c-suishu-039-guanlong:bio-tan-dou-001-BA:m0000"
+          ]
+        },
+        {
+          "surface": "榮定",
+          "mention_ids": [
+            "c-suishu-039-clans:wife:m0024",
+            "c-suishu-039-clans:heir:m0011",
+            "c-xintangshu-095-clans:parents:m0011",
+            "c-beishi-061-clans:dou:m1685"
+          ]
+        },
+        {
+          "surface": "榮",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:kang:m0024"
+          ]
+        },
+        {
+          "surface": "荣定",
+          "mention_ids": [
+            "c-epitaph-doudan-excerpts:p001:m0116"
           ]
         }
       ],
@@ -1186714,6 +1187615,60 @@
           "paragraph_id": "c-suishu-039-guanlong:bio-tan-dou-001-BA",
           "mention_id": "c-suishu-039-guanlong:bio-tan-dou-001-BA:m0000",
           "quote": "竇榮定"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-039",
+          "source_id": "s-suishu-039-clans-ws14167965",
+          "chapter_id": "c-suishu-039-clans",
+          "paragraph_id": "c-suishu-039-clans:wife",
+          "mention_id": "c-suishu-039-clans:wife:m0024",
+          "quote": "榮定"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-039",
+          "source_id": "s-suishu-039-clans-ws14167965",
+          "chapter_id": "c-suishu-039-clans",
+          "paragraph_id": "c-suishu-039-clans:heir",
+          "mention_id": "c-suishu-039-clans:heir:m0011",
+          "quote": "榮定"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:parents",
+          "mention_id": "c-xintangshu-095-clans:parents:m0011",
+          "quote": "榮定"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:kang",
+          "mention_id": "c-jiutangshu-061-clans:kang:m0024",
+          "quote": "榮"
+        },
+        {
+          "work_id": "w-epitaph-doudan",
+          "book_id": "b-epitaph-doudan-excerpts",
+          "source_id": "s-epitaph-doudan-excerpts-qwt061",
+          "chapter_id": "c-epitaph-doudan-excerpts",
+          "paragraph_id": "c-epitaph-doudan-excerpts:p001",
+          "mention_id": "c-epitaph-doudan-excerpts:p001:m0116",
+          "quote": "荣定"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m1685",
+          "quote": "榮定"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1186723,22 +1187678,22 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "kyi_irf_07b",
-        "source_assertion_id": "a-jiapu-suishu-039-guanlong-bio-tan-dou-001-BA-m0000-father-m0012",
+        "parent_person_id": "r79_nmy_bv0_B",
+        "source_assertion_id": "a-beishi-061-clans-dou-m1685",
         "evidence": [
           {
             "kind": "assertion_evidence",
-            "assertion_id": "a-jiapu-suishu-039-guanlong-bio-tan-dou-001-BA-m0000-father-m0012",
+            "assertion_id": "a-beishi-061-clans-dou-m1685",
             "index": 0,
-            "chapter_id": "c-suishu-039-guanlong",
-            "paragraph_id": "c-suishu-039-guanlong:bio-tan-dou-001-BA"
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
           }
         ],
         "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
       }
     },
     {
-      "id": "wos_zi6_5fi",
+      "id": "2lq_yui_pjr_AAA",
       "label": "閻慶",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186746,7 +1187701,8 @@
         {
           "surface": "閻慶",
           "mention_ids": [
-            "c-beishi-061-guanlong:bio-tan-yan-001-:m0000"
+            "c-beishi-061-guanlong:bio-tan-yan-001-:m0000",
+            "c-beishi-061-clans:yan:m0000"
           ]
         },
         {
@@ -1186784,13 +1187740,40 @@
           "paragraph_id": "c-beishi-061-guanlong:yan-death",
           "mention_id": "c-beishi-061-guanlong:yan-death:m0058",
           "quote": "慶"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:yan",
+          "mention_id": "c-beishi-061-clans:yan:m0000",
+          "quote": "閻慶"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "2lq_yui_pjr_AA",
+        "source_assertion_id": "a-beishi-061-clans-yan-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-yan-m0000",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:yan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "wos_zi6_5fi_AA",
+      "id": "2lq_yui_pjr_AAAAA",
       "label": "閻立德",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186798,7 +1187781,14 @@
         {
           "surface": "閻立德",
           "mention_ids": [
-            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0000"
+            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0000",
+            "c-jiutangshu-077-clans:yan:m0000"
+          ]
+        },
+        {
+          "surface": "立德",
+          "mention_ids": [
+            "c-jiutangshu-077-clans:liben:m0015"
           ]
         }
       ],
@@ -1186811,6 +1187801,24 @@
           "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
           "mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0000",
           "quote": "閻立德"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-clans-ws14168903",
+          "chapter_id": "c-jiutangshu-077-clans",
+          "paragraph_id": "c-jiutangshu-077-clans:yan",
+          "mention_id": "c-jiutangshu-077-clans:yan:m0000",
+          "quote": "閻立德"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-clans-ws14168903",
+          "chapter_id": "c-jiutangshu-077-clans",
+          "paragraph_id": "c-jiutangshu-077-clans:liben",
+          "mention_id": "c-jiutangshu-077-clans:liben:m0015",
+          "quote": "立德"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1186820,7 +1187828,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "wos_zi6_5fi_A",
+        "parent_person_id": "2lq_yui_pjr_AAAA",
         "source_assertion_id": "a-jiapu-jiutangshu-077-guanlong-bio-tan-yan-001-AA-m0000-father-m0015",
         "evidence": [
           {
@@ -1186908,7 +1187916,7 @@
       }
     },
     {
-      "id": "28h_67o_b8e_A",
+      "id": "75i_e5v_71m_AAA",
       "label": "高儉",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186916,7 +1187924,14 @@
         {
           "surface": "高儉",
           "mention_ids": [
-            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0000"
+            "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0000",
+            "c-jiutangshu-065-clans:line:m0000"
+          ]
+        },
+        {
+          "surface": "士廉",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m0023"
           ]
         }
       ],
@@ -1186929,6 +1187944,24 @@
           "paragraph_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian",
           "mention_id": "c-jiutangshu-065-guanlong:bio-guanlong-gao-jian:m0000",
           "quote": "高儉"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:line",
+          "mention_id": "c-jiutangshu-065-clans:line:m0000",
+          "quote": "高儉"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m0023",
+          "quote": "士廉"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1186938,7 +1187971,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "28h_67o_b8e",
+        "parent_person_id": "75i_e5v_71m_AA",
         "source_assertion_id": "a-jiapu-jiutangshu-065-guanlong-bio-guanlong-gao-jian-m0000-father-m0043",
         "evidence": [
           {
@@ -1186953,7 +1187986,7 @@
       }
     },
     {
-      "id": "kns_1hf_rtn",
+      "id": "nsp_6nq_wdq_ABA",
       "label": "王珪",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1186961,7 +1187994,15 @@
         {
           "surface": "王珪",
           "mention_ids": [
-            "c-jiutangshu-070-guanlong:bio-guanlong-wang-gui:m0000"
+            "c-jiutangshu-070-guanlong:bio-guanlong-wang-gui:m0000",
+            "c-jiutangshu-070-clans:line:m0000"
+          ]
+        },
+        {
+          "surface": "珪",
+          "mention_ids": [
+            "c-jiutangshu-070-clans:marriage:m0001",
+            "c-jiutangshu-070-clans:sons:m0000"
           ]
         }
       ],
@@ -1186974,10 +1188015,55 @@
           "paragraph_id": "c-jiutangshu-070-guanlong:bio-guanlong-wang-gui",
           "mention_id": "c-jiutangshu-070-guanlong:bio-guanlong-wang-gui:m0000",
           "quote": "王珪"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:line",
+          "mention_id": "c-jiutangshu-070-clans:line:m0000",
+          "quote": "王珪"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:marriage",
+          "mention_id": "c-jiutangshu-070-clans:marriage:m0001",
+          "quote": "珪"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:sons",
+          "mention_id": "c-jiutangshu-070-clans:sons:m0000",
+          "quote": "珪"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq_AB",
+        "source_assertion_id": "a-jiutangshu-070-clans-line-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-070-clans-line-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-070-clans",
+            "paragraph_id": "c-jiutangshu-070-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "ap3_0ov_fr3",
@@ -1187034,7 +1188120,7 @@
       "review": "ai_provisional"
     },
     {
-      "id": "sqv_k7p_vlx",
+      "id": "okp_1tg_9jv_AA",
       "label": "薛道衡",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1187042,7 +1188128,8 @@
         {
           "surface": "薛道衡",
           "mention_ids": [
-            "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000"
+            "c-suishu-057-guanlong:bio-guanlong-xue-daoheng:m0000",
+            "c-suishu-057-clans:xue:m0000"
           ]
         },
         {
@@ -1187070,13 +1188157,40 @@
           "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
           "mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0018",
           "quote": "道衡"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-057",
+          "source_id": "s-suishu-057-clans-ws14168001",
+          "chapter_id": "c-suishu-057-clans",
+          "paragraph_id": "c-suishu-057-clans:xue",
+          "mention_id": "c-suishu-057-clans:xue:m0000",
+          "quote": "薛道衡"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "okp_1tg_9jv_A",
+        "source_assertion_id": "a-suishu-057-clans-xue-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-057-clans-xue-m0000",
+            "index": 0,
+            "chapter_id": "c-suishu-057-clans",
+            "paragraph_id": "c-suishu-057-clans:xue"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "sqv_k7p_vlx_A",
+      "id": "okp_1tg_9jv_AAA",
       "label": "薛收",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1187085,6 +1188199,12 @@
           "surface": "薛收",
           "mention_ids": [
             "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0000"
+          ]
+        },
+        {
+          "surface": "收",
+          "mention_ids": [
+            "c-jiutangshu-073-clans:xue:m0000"
           ]
         }
       ],
@@ -1187097,6 +1188217,15 @@
           "paragraph_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou",
           "mention_id": "c-jiutangshu-073-guanlong:bio-guanlong-xue-shou:m0000",
           "quote": "薛收"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-073",
+          "source_id": "s-jiutangshu-073-clans-ws14168894",
+          "chapter_id": "c-jiutangshu-073-clans",
+          "paragraph_id": "c-jiutangshu-073-clans:xue",
+          "mention_id": "c-jiutangshu-073-clans:xue:m0000",
+          "quote": "收"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1187106,7 +1188235,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "sqv_k7p_vlx",
+        "parent_person_id": "okp_1tg_9jv_AA",
         "source_assertion_id": "a-jiapu-jiutangshu-073-guanlong-bio-guanlong-xue-shou-m0000-father-m0018",
         "evidence": [
           {
@@ -1187282,7 +1188411,8 @@
         {
           "surface": "張公謹",
           "mention_ids": [
-            "c-xintangshu-089-guanlong:bio-guanlong-zhang-gongjin:m0000"
+            "c-xintangshu-089-guanlong:bio-guanlong-zhang-gongjin:m0000",
+            "c-jiutangshu-068-clans:zhang:m0000"
           ]
         }
       ],
@@ -1187294,6 +1188424,15 @@
           "chapter_id": "c-xintangshu-089-guanlong",
           "paragraph_id": "c-xintangshu-089-guanlong:bio-guanlong-zhang-gongjin",
           "mention_id": "c-xintangshu-089-guanlong:bio-guanlong-zhang-gongjin:m0000",
+          "quote": "張公謹"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:zhang",
+          "mention_id": "c-jiutangshu-068-clans:zhang:m0000",
           "quote": "張公謹"
         }
       ],
@@ -1188165,7 +1189304,7 @@
       "review": "ai_provisional"
     },
     {
-      "id": "3jz_m74_23j",
+      "id": "r79_nmy_bv0_A",
       "label": "竇熾",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1188173,7 +1189312,16 @@
         {
           "surface": "竇熾",
           "mention_ids": [
-            "c-beishi-061-guanlong:bio-guanlong-dou-chi:m0000"
+            "c-beishi-061-guanlong:bio-guanlong-dou-chi:m0000",
+            "c-zhoushu-030-clans:ancestry:m0000",
+            "c-beishi-061-clans:dou:m0000"
+          ]
+        },
+        {
+          "surface": "熾",
+          "mention_ids": [
+            "c-zhoushu-030-clans:gong:m0002",
+            "c-jiutangshu-061-clans:wei:m0023"
           ]
         }
       ],
@@ -1188186,10 +1189334,64 @@
           "paragraph_id": "c-beishi-061-guanlong:bio-guanlong-dou-chi",
           "mention_id": "c-beishi-061-guanlong:bio-guanlong-dou-chi:m0000",
           "quote": "竇熾"
+        },
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "mention_id": "c-zhoushu-030-clans:ancestry:m0000",
+          "quote": "竇熾"
+        },
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:gong",
+          "mention_id": "c-zhoushu-030-clans:gong:m0002",
+          "quote": "熾"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:wei",
+          "mention_id": "c-jiutangshu-061-clans:wei:m0023",
+          "quote": "熾"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m0000",
+          "quote": "竇熾"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0",
+        "source_assertion_id": "a-beishi-061-clans-dou-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m0000",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "w6e_r3e_9zl",
@@ -1189241,7 +1190443,7 @@
       "review": "ai_provisional"
     },
     {
-      "id": "kyi_irf_07b",
+      "id": "r79_nmy_bv0_B",
       "label": "竇善",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1189249,7 +1190451,9 @@
         {
           "surface": "善",
           "mention_ids": [
-            "c-suishu-039-guanlong:bio-tan-dou-001-BA:m0012"
+            "c-suishu-039-guanlong:bio-tan-dou-001-BA:m0012",
+            "c-epitaph-doudan-excerpts:p001:m0088",
+            "c-beishi-061-clans:dou:m0212"
           ]
         }
       ],
@@ -1189262,13 +1190466,49 @@
           "paragraph_id": "c-suishu-039-guanlong:bio-tan-dou-001-BA",
           "mention_id": "c-suishu-039-guanlong:bio-tan-dou-001-BA:m0012",
           "quote": "善"
+        },
+        {
+          "work_id": "w-epitaph-doudan",
+          "book_id": "b-epitaph-doudan-excerpts",
+          "source_id": "s-epitaph-doudan-excerpts-qwt061",
+          "chapter_id": "c-epitaph-doudan-excerpts",
+          "paragraph_id": "c-epitaph-doudan-excerpts:p001",
+          "mention_id": "c-epitaph-doudan-excerpts:p001:m0088",
+          "quote": "善"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m0212",
+          "quote": "善"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0",
+        "source_assertion_id": "a-beishi-061-clans-dou-m0212",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m0212",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "x18_523_y2v",
+      "id": "0zq_rbf_10d_AAA",
       "label": "杜吒",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1189276,7 +1190516,8 @@
         {
           "surface": "吒",
           "mention_ids": [
-            "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0074"
+            "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0074",
+            "c-jiutangshu-066-clans:du:m0074"
           ]
         }
       ],
@@ -1189289,10 +1190530,37 @@
           "paragraph_id": "c-jiutangshu-066-guanlong:bio-tan-duu-001-",
           "mention_id": "c-jiutangshu-066-guanlong:bio-tan-duu-001-:m0074",
           "quote": "吒"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:du",
+          "mention_id": "c-jiutangshu-066-clans:du:m0074",
+          "quote": "吒"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "0zq_rbf_10d_AA",
+        "source_assertion_id": "a-jiutangshu-066-clans-du-m0074",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-du-m0074",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:du"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "ibb_kni_gts",
@@ -1189367,7 +1190635,7 @@
       }
     },
     {
-      "id": "wos_zi6_5fi_A",
+      "id": "2lq_yui_pjr_AAAA",
       "label": "閻毗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1189376,7 +1190644,8 @@
           "surface": "毗",
           "mention_ids": [
             "c-beishi-061-guanlong:yan-marriage:m0017",
-            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015"
+            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
+            "c-jiutangshu-077-clans:yan:m0015"
           ]
         }
       ],
@@ -1189398,6 +1190667,15 @@
           "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
           "mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0015",
           "quote": "毗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-clans-ws14168903",
+          "chapter_id": "c-jiutangshu-077-clans",
+          "paragraph_id": "c-jiutangshu-077-clans:yan",
+          "mention_id": "c-jiutangshu-077-clans:yan:m0015",
+          "quote": "毗"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
@@ -1189407,7 +1190685,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "wos_zi6_5fi",
+        "parent_person_id": "2lq_yui_pjr_AAA",
         "source_assertion_id": "a-jiapu-beishi-061-guanlong-yan-marriage-m0017-father-m0012",
         "evidence": [
           {
@@ -1189467,7 +1190745,7 @@
       }
     },
     {
-      "id": "39c_wos_9nw",
+      "id": "2lq_yui_pjr_AAAAB",
       "label": "閻立本",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1189475,7 +1190753,9 @@
         {
           "surface": "立本",
           "mention_ids": [
-            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0041"
+            "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0041",
+            "c-jiutangshu-077-clans:yan:m0041",
+            "c-jiutangshu-077-clans:liben:m0000"
           ]
         }
       ],
@@ -1189488,10 +1190768,46 @@
           "paragraph_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA",
           "mention_id": "c-jiutangshu-077-guanlong:bio-tan-yan-001-AA:m0041",
           "quote": "立本"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-clans-ws14168903",
+          "chapter_id": "c-jiutangshu-077-clans",
+          "paragraph_id": "c-jiutangshu-077-clans:yan",
+          "mention_id": "c-jiutangshu-077-clans:yan:m0041",
+          "quote": "立本"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-077",
+          "source_id": "s-jiutangshu-077-clans-ws14168903",
+          "chapter_id": "c-jiutangshu-077-clans",
+          "paragraph_id": "c-jiutangshu-077-clans:liben",
+          "mention_id": "c-jiutangshu-077-clans:liben:m0000",
+          "quote": "立本"
         }
       ],
       "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
-      "review": "ai_provisional"
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "2lq_yui_pjr_AAAA",
+        "source_assertion_id": "a-jiutangshu-077-clans-yan-m0041",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-077-clans-yan-m0041",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-077-clans",
+            "paragraph_id": "c-jiutangshu-077-clans:yan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "tni_m8t_28z_B",
@@ -1192004,7 +1193320,8 @@
           "surface": "承嗣",
           "mention_ids": [
             "c-xintangshu-083-guanlong:tan_imp_001-AA:m0314",
-            "c-jiutangshu-183-yanxiu:father:m0003"
+            "c-jiutangshu-183-yanxiu:father:m0003",
+            "c-jiutangshu-183-yanxiu:yanji:m0002"
           ]
         }
       ],
@@ -1192034,6 +1193351,15 @@
           "chapter_id": "c-jiutangshu-183-yanxiu",
           "paragraph_id": "c-jiutangshu-183-yanxiu:father",
           "mention_id": "c-jiutangshu-183-yanxiu:father:m0003",
+          "quote": "承嗣"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-183",
+          "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+          "chapter_id": "c-jiutangshu-183-yanxiu",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:yanji",
+          "mention_id": "c-jiutangshu-183-yanxiu:yanji:m0002",
           "quote": "承嗣"
         }
       ],
@@ -1192404,7 +1193730,8 @@
         {
           "surface": "延秀",
           "mention_ids": [
-            "c-jiutangshu-183-yanxiu:father:m0000"
+            "c-jiutangshu-183-yanxiu:father:m0000",
+            "c-jiutangshu-183-yanxiu:yanji:m0012"
           ]
         },
         {
@@ -1192432,6 +1193759,15 @@
           "paragraph_id": "c-zizhitongjian-209-anle:wedding",
           "mention_id": "c-zizhitongjian-209-anle:wedding:m0013",
           "quote": "武延秀"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-183",
+          "source_id": "s-jiutangshu-183-yanxiu-ws14168698",
+          "chapter_id": "c-jiutangshu-183-yanxiu",
+          "paragraph_id": "c-jiutangshu-183-yanxiu:yanji",
+          "mention_id": "c-jiutangshu-183-yanxiu:yanji:m0012",
+          "quote": "延秀"
         }
       ],
       "identity_note": "《舊唐書》卷一八三武承嗣第二子，安樂公主再嫁。",
@@ -1192450,6 +1193786,3298 @@
             "index": 0,
             "chapter_id": "c-jiutangshu-183-yanxiu",
             "paragraph_id": "c-jiutangshu-183-yanxiu:father"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAA",
+      "label": "竇抗",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "抗",
+          "mention_ids": [
+            "c-suishu-039-clans:heir:m0052",
+            "c-xintangshu-095-clans:parents:m0004",
+            "c-xintangshu-095-clans:sons:m0000",
+            "c-jiutangshu-061-clans:yun:m0019",
+            "c-jiutangshu-061-clans:kang:m0000",
+            "c-jiutangshu-061-clans:jin:m0006",
+            "c-jiutangshu-061-clans:jing:m0006",
+            "c-jiutangshu-061-clans:dan:m0002",
+            "c-epitaph-doudan-excerpts:p001:m0173",
+            "c-beishi-061-clans:dou:m2308"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-039",
+          "source_id": "s-suishu-039-clans-ws14167965",
+          "chapter_id": "c-suishu-039-clans",
+          "paragraph_id": "c-suishu-039-clans:heir",
+          "mention_id": "c-suishu-039-clans:heir:m0052",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:parents",
+          "mention_id": "c-xintangshu-095-clans:parents:m0004",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:sons",
+          "mention_id": "c-xintangshu-095-clans:sons:m0000",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:yun",
+          "mention_id": "c-jiutangshu-061-clans:yun:m0019",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:kang",
+          "mention_id": "c-jiutangshu-061-clans:kang:m0000",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "mention_id": "c-jiutangshu-061-clans:jin:m0006",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "mention_id": "c-jiutangshu-061-clans:jing:m0006",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0002",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-epitaph-doudan",
+          "book_id": "b-epitaph-doudan-excerpts",
+          "source_id": "s-epitaph-doudan-excerpts-qwt061",
+          "chapter_id": "c-epitaph-doudan-excerpts",
+          "paragraph_id": "c-epitaph-doudan-excerpts:p001",
+          "mention_id": "c-epitaph-doudan-excerpts:p001:m0173",
+          "quote": "抗"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m2308",
+          "quote": "抗"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BA",
+        "source_assertion_id": "a-beishi-061-clans-dou-m2308",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m2308",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAAB",
+      "label": "竇靜",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "靜",
+          "mention_ids": [
+            "c-xintangshu-095-clans:sons:m0032",
+            "c-jiutangshu-061-clans:jing:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:sons",
+          "mention_id": "c-xintangshu-095-clans:sons:m0032",
+          "quote": "靜"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jing",
+          "mention_id": "c-jiutangshu-061-clans:jing:m0000",
+          "quote": "靜"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAA",
+        "source_assertion_id": "a-jiutangshu-061-clans-jing-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-jing-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:jing"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAAA",
+      "label": "竇衍",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "衍",
+          "mention_ids": [
+            "c-xintangshu-095-clans:sons:m0030"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:sons",
+          "mention_id": "c-xintangshu-095-clans:sons:m0030",
+          "quote": "衍"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAA",
+        "source_assertion_id": "a-xintangshu-095-clans-sons-m0030",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-095-clans-sons-m0030",
+            "index": 0,
+            "chapter_id": "c-xintangshu-095-clans",
+            "paragraph_id": "c-xintangshu-095-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAACA",
+      "label": "竇孝慈",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "孝慈",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:dan:m0282"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0282",
+          "quote": "孝慈"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAAC",
+        "source_assertion_id": "a-jiutangshu-061-clans-dan-m0282",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-dan-m0282",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:dan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAACAA",
+      "label": "竇希玠",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "希玠",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:dan:m0299"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0299",
+          "quote": "希玠"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAACA",
+        "source_assertion_id": "a-jiutangshu-061-clans-dan-m0299",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-dan-m0299",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:dan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAACB",
+      "label": "竇孝諶",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "孝諶",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:dan:m0348"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:dan",
+          "mention_id": "c-jiutangshu-061-clans:dan:m0348",
+          "quote": "孝諶"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAAC",
+        "source_assertion_id": "a-jiutangshu-061-clans-dan-m0348",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-dan-m0348",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:dan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "3yw_rnh_tqm",
+      "label": "安成長公主〔隋文帝姊〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "安成長公主",
+          "mention_ids": [
+            "c-suishu-039-clans:wife:m0006"
+          ]
+        },
+        {
+          "surface": "安成公主",
+          "mention_ids": [
+            "c-xintangshu-095-clans:parents:m0035"
+          ]
+        },
+        {
+          "surface": "萬安公主",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:kang:m0034"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-039",
+          "source_id": "s-suishu-039-clans-ws14167965",
+          "chapter_id": "c-suishu-039-clans",
+          "paragraph_id": "c-suishu-039-clans:wife",
+          "mention_id": "c-suishu-039-clans:wife:m0006",
+          "quote": "安成長公主"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:parents",
+          "mention_id": "c-xintangshu-095-clans:parents:m0035",
+          "quote": "安成公主"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:kang",
+          "mention_id": "c-jiutangshu-061-clans:kang:m0034",
+          "quote": "萬安公主"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "r79_nmy_bv0",
+      "label": "竇略",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "畧",
+          "mention_ids": [
+            "c-zhoushu-030-clans:ancestry:m0085"
+          ]
+        },
+        {
+          "surface": "略",
+          "mention_ids": [
+            "c-beishi-061-clans:dou:m0083"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "mention_id": "c-zhoushu-030-clans:ancestry:m0085",
+          "quote": "畧"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m0083",
+          "quote": "略"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "r79_nmy_bv0_AA",
+      "label": "竇恭",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "恭",
+          "mention_ids": [
+            "c-zhoushu-030-clans:gong:m0009",
+            "c-jiutangshu-061-clans:gui:m0014",
+            "c-beishi-061-clans:dou:m1584"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:gong",
+          "mention_id": "c-zhoushu-030-clans:gong:m0009",
+          "quote": "恭"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:gui",
+          "mention_id": "c-jiutangshu-061-clans:gui:m0014",
+          "quote": "恭"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m1584",
+          "quote": "恭"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_A",
+        "source_assertion_id": "a-zhoushu-030-clans-gong-m0009",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-zhoushu-030-clans-gong-m0009",
+            "index": 0,
+            "chapter_id": "c-zhoushu-030-clans",
+            "paragraph_id": "c-zhoushu-030-clans:gong"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_AAA",
+      "label": "竇軌",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "軌",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:yun:m0014",
+            "c-jiutangshu-061-clans:gui:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:yun",
+          "mention_id": "c-jiutangshu-061-clans:yun:m0014",
+          "quote": "軌"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:gui",
+          "mention_id": "c-jiutangshu-061-clans:gui:m0000",
+          "quote": "軌"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_AA",
+        "source_assertion_id": "a-jiutangshu-061-clans-gui-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-gui-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:gui"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_AB",
+      "label": "竇威",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "威",
+          "mention_ids": [
+            "c-xintangshu-095-clans:parents:m0000",
+            "c-jiutangshu-061-clans:yun:m0011",
+            "c-beishi-061-clans:dou:m1586"
+          ]
+        },
+        {
+          "surface": "竇威",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:wei:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-095",
+          "source_id": "s-xintangshu-095-clans-ws14169224",
+          "chapter_id": "c-xintangshu-095-clans",
+          "paragraph_id": "c-xintangshu-095-clans:parents",
+          "mention_id": "c-xintangshu-095-clans:parents:m0000",
+          "quote": "威"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:wei",
+          "mention_id": "c-jiutangshu-061-clans:wei:m0000",
+          "quote": "竇威"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:yun",
+          "mention_id": "c-jiutangshu-061-clans:yun:m0011",
+          "quote": "威"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m1586",
+          "quote": "威"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_A",
+        "source_assertion_id": "a-jiutangshu-061-clans-wei-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-wei-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_ABA",
+      "label": "竇惲",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "惲",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:yun:m0001"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:yun",
+          "mention_id": "c-jiutangshu-061-clans:yun:m0001",
+          "quote": "惲"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_AB",
+        "source_assertion_id": "a-jiutangshu-061-clans-yun-m0001",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-yun-m0001",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:yun"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "bau_6jh_5mh",
+      "label": "竇章",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "章",
+          "mention_ids": [
+            "c-zhoushu-030-clans:ancestry:m0017"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "mention_id": "c-zhoushu-030-clans:ancestry:m0017",
+          "quote": "章"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "bau_6jh_5mh_A",
+      "label": "竇統",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "統",
+          "mention_ids": [
+            "c-zhoushu-030-clans:ancestry:m0025"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+          "quote": "統"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "bau_6jh_5mh",
+        "source_assertion_id": "a-zhoushu-030-clans-ancestry-m0025",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-zhoushu-030-clans-ancestry-m0025",
+            "index": 0,
+            "chapter_id": "c-zhoushu-030-clans",
+            "paragraph_id": "c-zhoushu-030-clans:ancestry"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_AAB",
+      "label": "竇琮",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "琮",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:gui:m0910"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:gui",
+          "mention_id": "c-jiutangshu-061-clans:gui:m0910",
+          "quote": "琮"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_AA",
+        "source_assertion_id": "a-jiutangshu-061-clans-gui-m0910",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-gui-m0910",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:gui"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAB",
+      "label": "竇璡",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "璡",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jin:m0000",
+            "c-beishi-061-clans:dou:m2442"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "mention_id": "c-jiutangshu-061-clans:jin:m0000",
+          "quote": "璡"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m2442",
+          "quote": "璡"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BA",
+        "source_assertion_id": "a-beishi-061-clans-dou-m2442",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m2442",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BABA",
+      "label": "竇氏〔酆王妃〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "女",
+          "mention_ids": [
+            "c-jiutangshu-061-clans:jin:m0216"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-061",
+          "source_id": "s-jiutangshu-061-clans-ws14168867",
+          "chapter_id": "c-jiutangshu-061-clans",
+          "paragraph_id": "c-jiutangshu-061-clans:jin",
+          "mention_id": "c-jiutangshu-061-clans:jin:m0216",
+          "quote": "女"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BAB",
+        "source_assertion_id": "a-jiutangshu-061-clans-jin-m0216",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-061-clans-jin-m0216",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-061-clans",
+            "paragraph_id": "c-jiutangshu-061-clans:jin"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "nsp_6nq_wdq",
+      "label": "王神念",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "神念",
+          "mention_ids": [
+            "c-jiutangshu-070-clans:line:m0022"
+          ]
+        },
+        {
+          "surface": "王神念",
+          "mention_ids": [
+            "c-liangshu-039-clans:wang:m0002"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:line",
+          "mention_id": "c-jiutangshu-070-clans:line:m0022",
+          "quote": "神念"
+        },
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-039",
+          "source_id": "s-liangshu-039-clans-ws14167204",
+          "chapter_id": "c-liangshu-039-clans",
+          "paragraph_id": "c-liangshu-039-clans:wang",
+          "mention_id": "c-liangshu-039-clans:wang:m0002",
+          "quote": "王神念"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "nsp_6nq_wdq_AB",
+      "label": "王顗",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "顗",
+          "mention_ids": [
+            "c-jiutangshu-070-clans:line:m0048"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:line",
+          "mention_id": "c-jiutangshu-070-clans:line:m0048",
+          "quote": "顗"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq_A",
+        "source_assertion_id": "a-jiutangshu-070-clans-line-m0048",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-070-clans-line-m0048",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-070-clans",
+            "paragraph_id": "c-jiutangshu-070-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "0zq_rbf_10d",
+      "label": "杜徽",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "徽",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:du:m0037"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:du",
+          "mention_id": "c-jiutangshu-066-clans:du:m0037",
+          "quote": "徽"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "0zq_rbf_10d_A",
+      "label": "杜皎",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "皎",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:du:m0017"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:du",
+          "mention_id": "c-jiutangshu-066-clans:du:m0017",
+          "quote": "皎"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "0zq_rbf_10d",
+        "source_assertion_id": "a-jiutangshu-066-clans-du-m0017",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-du-m0017",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:du"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "0zq_rbf_10d_AA",
+      "label": "杜果",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "果",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:du:m0046"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:du",
+          "mention_id": "c-jiutangshu-066-clans:du:m0046",
+          "quote": "果"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "0zq_rbf_10d_A",
+        "source_assertion_id": "a-jiutangshu-066-clans-du-m0046",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-du-m0046",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:du"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m",
+      "label": "高飛雀",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "飛雀",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:line:m0014"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:line",
+          "mention_id": "c-jiutangshu-065-clans:line:m0014",
+          "quote": "飛雀"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "75i_e5v_71m_A",
+      "label": "高岳",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "岳",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:line:m0024"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:line",
+          "mention_id": "c-jiutangshu-065-clans:line:m0024",
+          "quote": "岳"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m",
+        "source_assertion_id": "a-jiutangshu-065-clans-line-m0024",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-line-m0024",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1bg_y8e_3z0",
+      "label": "柴烈",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "烈",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:line:m0015"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:line",
+          "mention_id": "c-jiutangshu-058-clans:line:m0015",
+          "quote": "烈"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "1bg_y8e_3z0_A",
+      "label": "柴慎",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "慎",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:line:m0040"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:line",
+          "mention_id": "c-jiutangshu-058-clans:line:m0040",
+          "quote": "慎"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1bg_y8e_3z0",
+        "source_assertion_id": "a-jiutangshu-058-clans-line-m0040",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-058-clans-line-m0040",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-058-clans",
+            "paragraph_id": "c-jiutangshu-058-clans:line"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AA",
+      "label": "房翼",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "翼",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fang:m0015",
+            "c-suishu-066-clans:fang:m0078"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fang",
+          "mention_id": "c-jiutangshu-066-clans:fang:m0015",
+          "quote": "翼"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0078",
+          "quote": "翼"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_A",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0078",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0078",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAA",
+      "label": "房熊",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "熊",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fang:m0035",
+            "c-suishu-066-clans:fang:m0094"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fang",
+          "mention_id": "c-jiutangshu-066-clans:fang:m0035",
+          "quote": "熊"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0094",
+          "quote": "熊"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AA",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0094",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0094",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAAA",
+      "label": "房彥謙",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "彥謙",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fang:m0047"
+          ]
+        },
+        {
+          "surface": "房彥謙",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fang",
+          "mention_id": "c-jiutangshu-066-clans:fang:m0047",
+          "quote": "彥謙"
+        },
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0000",
+          "quote": "房彥謙"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAA",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0000",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAAAA",
+      "label": "房喬",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "房喬",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fang:m0000"
+          ]
+        },
+        {
+          "surface": "玄齡",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fang:m0004",
+            "c-jiutangshu-066-clans:liang:m0072",
+            "c-jiutangshu-066-clans:fangsons:m0006"
+          ]
+        },
+        {
+          "surface": "房玄齡",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:cai:m0029",
+            "c-jiutangshu-003-clans:fang:m0364"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fang",
+          "mention_id": "c-jiutangshu-066-clans:fang:m0000",
+          "quote": "房喬"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fang",
+          "mention_id": "c-jiutangshu-066-clans:fang:m0004",
+          "quote": "玄齡"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:liang",
+          "mention_id": "c-jiutangshu-066-clans:liang:m0072",
+          "quote": "玄齡"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fangsons",
+          "mention_id": "c-jiutangshu-066-clans:fangsons:m0006",
+          "quote": "玄齡"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:cai",
+          "mention_id": "c-jiutangshu-066-clans:cai:m0029",
+          "quote": "房玄齡"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-003",
+          "source_id": "s-jiutangshu-003-clans-ws14168793",
+          "chapter_id": "c-jiutangshu-003-clans",
+          "paragraph_id": "c-jiutangshu-003-clans:fang",
+          "mention_id": "c-jiutangshu-003-clans:fang:m0364",
+          "quote": "房玄齡"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAAA",
+        "source_assertion_id": "a-jiutangshu-066-clans-fang-m0000",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-fang-m0000",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "pwc_kif_3q2",
+      "label": "程知節",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "程知節",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0000"
+          ]
+        },
+        {
+          "surface": "咬金",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0006"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0000",
+          "quote": "程知節"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0006",
+          "quote": "咬金"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "nsp_6nq_wdq_ABAA",
+      "label": "王崇基",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "崇基",
+          "mention_ids": [
+            "c-jiutangshu-070-clans:sons:m0089"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:sons",
+          "mention_id": "c-jiutangshu-070-clans:sons:m0089",
+          "quote": "崇基"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq_ABA",
+        "source_assertion_id": "a-jiutangshu-070-clans-sons-m0089",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-070-clans-sons-m0089",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-070-clans",
+            "paragraph_id": "c-jiutangshu-070-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAAB",
+      "label": "高至行",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "至行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1649"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1649",
+          "quote": "至行"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1649",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1649",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAAC",
+      "label": "高純行",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "純行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1652"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1652",
+          "quote": "純行"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1652",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1652",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAAD",
+      "label": "高真行",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "真行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1655",
+            "c-jiutangshu-065-clans:qi:m0003"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1655",
+          "quote": "真行"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:qi",
+          "mention_id": "c-jiutangshu-065-clans:qi:m0003",
+          "quote": "真行"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1655",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1655",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAAE",
+      "label": "高審行",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "審行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1658"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1658",
+          "quote": "審行"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1658",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1658",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAAF",
+      "label": "高慎行",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "慎行",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1661"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "mention_id": "c-jiutangshu-065-clans:sons:m1661",
+          "quote": "慎行"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAA",
+        "source_assertion_id": "a-jiutangshu-065-clans-sons-m1661",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-sons-m1661",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "75i_e5v_71m_AAADA",
+      "label": "高岐",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "岐",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:qi:m0018"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:qi",
+          "mention_id": "c-jiutangshu-065-clans:qi:m0018",
+          "quote": "岐"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "75i_e5v_71m_AAAD",
+        "source_assertion_id": "a-jiutangshu-065-clans-qi-m0018",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-065-clans-qi-m0018",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-065-clans",
+            "paragraph_id": "c-jiutangshu-065-clans:qi"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1bg_y8e_3z0_AAA",
+      "label": "柴哲威",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "哲威",
+          "mention_ids": [
+            "c-jiutangshu-058-clans:sons:m0001",
+            "c-xintangshu-090-clans:sons:m0442"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-058",
+          "source_id": "s-jiutangshu-058-clans-ws14168859",
+          "chapter_id": "c-jiutangshu-058-clans",
+          "paragraph_id": "c-jiutangshu-058-clans:sons",
+          "mention_id": "c-jiutangshu-058-clans:sons:m0001",
+          "quote": "哲威"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-090",
+          "source_id": "s-xintangshu-090-clans-ws14169214",
+          "chapter_id": "c-xintangshu-090-clans",
+          "paragraph_id": "c-xintangshu-090-clans:sons",
+          "mention_id": "c-xintangshu-090-clans:sons:m0442",
+          "quote": "哲威"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1bg_y8e_3z0_AA",
+        "source_assertion_id": "a-xintangshu-090-clans-sons-m0442",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-090-clans-sons-m0442",
+            "index": 0,
+            "chapter_id": "c-xintangshu-090-clans",
+            "paragraph_id": "c-xintangshu-090-clans:sons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAAAAA",
+      "label": "房遺直",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "遺直",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fangsons:m0238"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fangsons",
+          "mention_id": "c-jiutangshu-066-clans:fangsons:m0238",
+          "quote": "遺直"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAAAA",
+        "source_assertion_id": "a-jiutangshu-066-clans-fangsons-m0238",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-fangsons-m0238",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:fangsons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAAAAC",
+      "label": "房遺則",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "遺則",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:fangsons:m0089"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:fangsons",
+          "mention_id": "c-jiutangshu-066-clans:fangsons:m0089",
+          "quote": "遺則"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAAAA",
+        "source_assertion_id": "a-jiutangshu-066-clans-fangsons-m0089",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-fangsons-m0089",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:fangsons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "0zq_rbf_10d_AAAAA",
+      "label": "杜構",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "構",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:dusons:m0049",
+            "c-xintangshu-096-clans:he:m0102"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "mention_id": "c-jiutangshu-066-clans:dusons:m0049",
+          "quote": "構"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-096",
+          "source_id": "s-xintangshu-096-clans-ws14169226",
+          "chapter_id": "c-xintangshu-096-clans",
+          "paragraph_id": "c-xintangshu-096-clans:he",
+          "mention_id": "c-xintangshu-096-clans:he:m0102",
+          "quote": "構"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "0zq_rbf_10d_AAAA",
+        "source_assertion_id": "a-jiutangshu-066-clans-dusons-m0049",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-066-clans-dusons-m0049",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-066-clans",
+            "paragraph_id": "c-jiutangshu-066-clans:dusons"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "pwc_kif_3q2_A",
+      "label": "程處默",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "處默",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0713"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0713",
+          "quote": "處默"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "pwc_kif_3q2",
+        "source_assertion_id": "a-jiutangshu-068-clans-cheng-m0713",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-cheng-m0713",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:cheng"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "pwc_kif_3q2_C",
+      "label": "程處弼",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "處弼",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0753"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0753",
+          "quote": "處弼"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "pwc_kif_3q2",
+        "source_assertion_id": "a-jiutangshu-068-clans-cheng-m0753",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-cheng-m0753",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:cheng"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "pwc_kif_3q2_CA",
+      "label": "程伯獻",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "伯獻",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:cheng:m0767"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:cheng",
+          "mention_id": "c-jiutangshu-068-clans:cheng:m0767",
+          "quote": "伯獻"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "pwc_kif_3q2_C",
+        "source_assertion_id": "a-jiutangshu-068-clans-cheng-m0767",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-cheng-m0767",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:cheng"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "a3a_39z_8pk_A",
+      "label": "張大象",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "大象",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:zhang:m0738"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:zhang",
+          "mention_id": "c-jiutangshu-068-clans:zhang:m0738",
+          "quote": "大象"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "a3a_39z_8pk",
+        "source_assertion_id": "a-jiutangshu-068-clans-zhang-m0738",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-zhang-m0738",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:zhang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "a3a_39z_8pk_B",
+      "label": "張大素",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "大素",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:zhang:m0751"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:zhang",
+          "mention_id": "c-jiutangshu-068-clans:zhang:m0751",
+          "quote": "大素"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "a3a_39z_8pk",
+        "source_assertion_id": "a-jiutangshu-068-clans-zhang-m0751",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-zhang-m0751",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:zhang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "a3a_39z_8pk_C",
+      "label": "張大安",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "大安",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:zhang:m0754",
+            "c-jiutangshu-068-clans:shui:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:zhang",
+          "mention_id": "c-jiutangshu-068-clans:zhang:m0754",
+          "quote": "大安"
+        },
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:shui",
+          "mention_id": "c-jiutangshu-068-clans:shui:m0000",
+          "quote": "大安"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "a3a_39z_8pk",
+        "source_assertion_id": "a-jiutangshu-068-clans-zhang-m0754",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-zhang-m0754",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:zhang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "a3a_39z_8pk_CA",
+      "label": "張涚",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "涚",
+          "mention_ids": [
+            "c-jiutangshu-068-clans:shui:m0003"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-068",
+          "source_id": "s-jiutangshu-068-clans-ws14168881",
+          "chapter_id": "c-jiutangshu-068-clans",
+          "paragraph_id": "c-jiutangshu-068-clans:shui",
+          "mention_id": "c-jiutangshu-068-clans:shui:m0003",
+          "quote": "涚"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "a3a_39z_8pk_C",
+        "source_assertion_id": "a-jiutangshu-068-clans-shui-m0003",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-068-clans-shui-m0003",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-068-clans",
+            "paragraph_id": "c-jiutangshu-068-clans:shui"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "8ql_kox_3mb_AA",
+      "label": "魏叔玉",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "叔玉",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0043"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0043",
+          "quote": "叔玉"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "8ql_kox_3mb_A",
+        "source_assertion_id": "a-jiutangshu-071-clans-wei-m0043",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-071-clans-wei-m0043",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-071-clans",
+            "paragraph_id": "c-jiutangshu-071-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "8ql_kox_3mb_AB",
+      "label": "魏叔琬",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "叔琬",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0064"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0064",
+          "quote": "叔琬"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "8ql_kox_3mb_A",
+        "source_assertion_id": "a-jiutangshu-071-clans-wei-m0064",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-071-clans-wei-m0064",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-071-clans",
+            "paragraph_id": "c-jiutangshu-071-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "8ql_kox_3mb_AC",
+      "label": "魏叔璘",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "叔璘",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0067"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0067",
+          "quote": "叔璘"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "8ql_kox_3mb_A",
+        "source_assertion_id": "a-jiutangshu-071-clans-wei-m0067",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-071-clans-wei-m0067",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-071-clans",
+            "paragraph_id": "c-jiutangshu-071-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "8ql_kox_3mb_AD",
+      "label": "魏叔瑜",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "叔瑜",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0070"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0070",
+          "quote": "叔瑜"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "8ql_kox_3mb_A",
+        "source_assertion_id": "a-jiutangshu-071-clans-wei-m0070",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-071-clans-wei-m0070",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-071-clans",
+            "paragraph_id": "c-jiutangshu-071-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "8ql_kox_3mb_AAA",
+      "label": "魏膺",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "膺",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0120"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "mention_id": "c-jiutangshu-071-clans:wei:m0120",
+          "quote": "膺"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "8ql_kox_3mb_AA",
+        "source_assertion_id": "a-jiutangshu-071-clans-wei-m0120",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-071-clans-wei-m0120",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-071-clans",
+            "paragraph_id": "c-jiutangshu-071-clans:wei"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "okp_1tg_9jv_AAAA",
+      "label": "薛元超",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "元超",
+          "mention_ids": [
+            "c-jiutangshu-073-clans:xue:m0002"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-073",
+          "source_id": "s-jiutangshu-073-clans-ws14168894",
+          "chapter_id": "c-jiutangshu-073-clans",
+          "paragraph_id": "c-jiutangshu-073-clans:xue",
+          "mention_id": "c-jiutangshu-073-clans:xue:m0002",
+          "quote": "元超"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "okp_1tg_9jv_AAA",
+        "source_assertion_id": "a-jiutangshu-073-clans-xue-m0002",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-073-clans-xue-m0002",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-073-clans",
+            "paragraph_id": "c-jiutangshu-073-clans:xue"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "okp_1tg_9jv_AAAAA",
+      "label": "薛曜",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "曜",
+          "mention_ids": [
+            "c-jiutangshu-073-clans:xue:m0629"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-073",
+          "source_id": "s-jiutangshu-073-clans-ws14168894",
+          "chapter_id": "c-jiutangshu-073-clans",
+          "paragraph_id": "c-jiutangshu-073-clans:xue",
+          "mention_id": "c-jiutangshu-073-clans:xue:m0629",
+          "quote": "曜"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "okp_1tg_9jv_AAAA",
+        "source_assertion_id": "a-jiutangshu-073-clans-xue-m0629",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jiutangshu-073-clans-xue-m0629",
+            "index": 0,
+            "chapter_id": "c-jiutangshu-073-clans",
+            "paragraph_id": "c-jiutangshu-073-clans:xue"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_C",
+      "label": "竇岳",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "岳",
+          "mention_ids": [
+            "c-beishi-061-clans:dou:m2479"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m2479",
+          "quote": "岳"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0",
+        "source_assertion_id": "a-beishi-061-clans-dou-m2479",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m2479",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_AC",
+      "label": "竇茂",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "茂",
+          "mention_ids": [
+            "c-beishi-061-clans:dou:m1574"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m1574",
+          "quote": "茂"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_A",
+        "source_assertion_id": "a-beishi-061-clans-dou-m1574",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m1574",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "r79_nmy_bv0_BAC",
+      "label": "竇慶",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "慶",
+          "mention_ids": [
+            "c-beishi-061-clans:dou:m2384"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "mention_id": "c-beishi-061-clans:dou:m2384",
+          "quote": "慶"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "r79_nmy_bv0_BA",
+        "source_assertion_id": "a-beishi-061-clans-dou-m2384",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-dou-m2384",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:dou"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "2lq_yui_pjr",
+      "label": "閻善",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "善",
+          "mention_ids": [
+            "c-beishi-061-clans:yan:m0014"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:yan",
+          "mention_id": "c-beishi-061-clans:yan:m0014",
+          "quote": "善"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "2lq_yui_pjr_A",
+      "label": "閻提",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "提",
+          "mention_ids": [
+            "c-beishi-061-clans:yan:m0039"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:yan",
+          "mention_id": "c-beishi-061-clans:yan:m0039",
+          "quote": "提"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "2lq_yui_pjr",
+        "source_assertion_id": "a-beishi-061-clans-yan-m0039",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-yan-m0039",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:yan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "2lq_yui_pjr_AA",
+      "label": "閻進",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "進",
+          "mention_ids": [
+            "c-beishi-061-clans:yan:m0058"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:yan",
+          "mention_id": "c-beishi-061-clans:yan:m0058",
+          "quote": "進"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "2lq_yui_pjr_A",
+        "source_assertion_id": "a-beishi-061-clans-yan-m0058",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-061-clans-yan-m0058",
+            "index": 0,
+            "chapter_id": "c-beishi-061-clans",
+            "paragraph_id": "c-beishi-061-clans:yan"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "okp_1tg_9jv",
+      "label": "薛聰",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "聰",
+          "mention_ids": [
+            "c-suishu-057-clans:xue:m0016"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-057",
+          "source_id": "s-suishu-057-clans-ws14168001",
+          "chapter_id": "c-suishu-057-clans",
+          "paragraph_id": "c-suishu-057-clans:xue",
+          "mention_id": "c-suishu-057-clans:xue:m0016",
+          "quote": "聰"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "okp_1tg_9jv_A",
+      "label": "薛孝通",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "孝通",
+          "mention_ids": [
+            "c-suishu-057-clans:xue:m0025"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-057",
+          "source_id": "s-suishu-057-clans-ws14168001",
+          "chapter_id": "c-suishu-057-clans",
+          "paragraph_id": "c-suishu-057-clans:xue",
+          "mention_id": "c-suishu-057-clans:xue:m0025",
+          "quote": "孝通"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "okp_1tg_9jv",
+        "source_assertion_id": "a-suishu-057-clans-xue-m0025",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-057-clans-xue-m0025",
+            "index": 0,
+            "chapter_id": "c-suishu-057-clans",
+            "paragraph_id": "c-suishu-057-clans:xue"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_A",
+      "label": "房伯祖",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "伯祖",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0064"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0064",
+          "quote": "伯祖"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0064",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0064",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAB",
+      "label": "房子貞",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "子貞",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0178"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0178",
+          "quote": "子貞"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AA",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0178",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0178",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "1mk_b23_h61_AAAB",
+      "label": "房彥詢",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "彥詢",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0131"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0131",
+          "quote": "彥詢"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "1mk_b23_h61_AAA",
+        "source_assertion_id": "a-suishu-066-clans-fang-m0131",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-suishu-066-clans-fang-m0131",
+            "index": 0,
+            "chapter_id": "c-suishu-066-clans",
+            "paragraph_id": "c-suishu-066-clans:fang"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "a7q_g0f_8vb",
+      "label": "房諶",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "諶",
+          "mention_ids": [
+            "c-suishu-066-clans:fang:m0017"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-066",
+          "source_id": "s-suishu-066-clans-ws14168021",
+          "chapter_id": "c-suishu-066-clans",
+          "paragraph_id": "c-suishu-066-clans:fang",
+          "mention_id": "c-suishu-066-clans:fang:m0017",
+          "quote": "諶"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "nsp_6nq_wdq_B",
+      "label": "王尊業",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "尊業",
+          "mention_ids": [
+            "c-liangshu-039-clans:wang:m0331"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-liangshu",
+          "book_id": "b-liangshu-039",
+          "source_id": "s-liangshu-039-clans-ws14167204",
+          "chapter_id": "c-liangshu-039-clans",
+          "paragraph_id": "c-liangshu-039-clans:wang",
+          "mention_id": "c-liangshu-039-clans:wang:m0331",
+          "quote": "尊業"
+        }
+      ],
+      "identity_note": "依本段人名、親屬及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "nsp_6nq_wdq",
+        "source_assertion_id": "a-liangshu-039-clans-wang-m0331",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-liangshu-039-clans-wang-m0331",
+            "index": 0,
+            "chapter_id": "c-liangshu-039-clans",
+            "paragraph_id": "c-liangshu-039-clans:wang"
           }
         ],
         "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"

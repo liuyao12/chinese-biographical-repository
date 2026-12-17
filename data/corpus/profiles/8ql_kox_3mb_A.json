@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "魏徵",
-    "玄成"
+    "玄成",
+    "徵"
   ],
   "titles": [
     {
@@ -221,6 +222,45 @@
     {
       "number": 71,
       "category": "",
+      "title": "舊唐書卷71（魏徵四子及孫膺）",
+      "paragraph_id": "c-jiutangshu-071-clans:wei",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-071-clans:wei"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-071-clans:wei:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-071-clans:wei:m0000": "c-jiutangshu-071-clans:wei"
+      },
+      "mention_id": "c-jiutangshu-071-clans:wei:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "mention_ids": [
+            "c-jiutangshu-071-clans:wei:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-071",
+      "chapter_id": "c-jiutangshu-071-clans",
+      "source_id": "s-jiutangshu-071-clans-ws14168889",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/071-clans.json",
+      "quote_span": [
+        0,
+        101
+      ]
+    },
+    {
+      "number": 71,
+      "category": "",
       "title": "《舊唐書》關隴人物選段",
       "paragraph_id": "c-jiutangshu-071-guanlong:bio-guanlong-wei-zheng",
       "count": 1,
@@ -323,6 +363,13 @@
       "chapter_ref": "data/corpus/chenshu/007-zhanglihua-weizheng.json"
     },
     {
+      "chapter_id": "c-jiutangshu-071-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-071",
+      "source_id": "s-jiutangshu-071-clans-ws14168889",
+      "chapter_ref": "data/corpus/jiutangshu/071-clans.json"
+    },
+    {
       "chapter_id": "c-jiutangshu-071-guanlong",
       "work_id": "w-jiutangshu",
       "book_id": "b-jiutangshu-071",
@@ -338,6 +385,145 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0043",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AA",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子叔玉",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "8ql_kox_3mb_A",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0043",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 41,
+            "end": 45,
+            "surface": "長子叔玉"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0064",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AB",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0064",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0067",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AC",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0067",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0070",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AD",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0070",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nan012-zhanglihua-w-father",
       "subject_person_id": "8ql_kox_3mb_A",
@@ -375,7 +561,11 @@
   ],
   "related_people": {
     "8ql_kox_3mb": "魏長賢（魏徵父）",
-    "8ql_kox_3mb_A": "魏徵（字玄成，鄭國公）"
+    "8ql_kox_3mb_A": "魏徵（字玄成，鄭國公）",
+    "8ql_kox_3mb_AA": "魏叔玉",
+    "8ql_kox_3mb_AB": "魏叔琬",
+    "8ql_kox_3mb_AC": "魏叔璘",
+    "8ql_kox_3mb_AD": "魏叔瑜"
   },
   "dates": [],
   "name_components": [
@@ -404,6 +594,145 @@
     "8ql_kox_3mb_A"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0043",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AA",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子叔玉",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "8ql_kox_3mb_A",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0043",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 41,
+            "end": 45,
+            "surface": "長子叔玉"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0064",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AB",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0064",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0067",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AC",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0067",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-071-clans-wei-m0070",
+      "predicate": "father",
+      "subject_person_id": "8ql_kox_3mb_AD",
+      "object_person_id": "8ql_kox_3mb_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "徵四子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-071",
+          "source_id": "s-jiutangshu-071-clans-ws14168889",
+          "chapter_id": "c-jiutangshu-071-clans",
+          "paragraph_id": "c-jiutangshu-071-clans:wei",
+          "subject_person_mention_id": "c-jiutangshu-071-clans:wei:m0070",
+          "object_person_mention_id": "c-jiutangshu-071-clans:wei:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-071-clans:wei",
+            "start": 60,
+            "end": 63,
+            "surface": "徵四子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/071-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-nan012-zhanglihua-w-father",
       "subject_person_id": "8ql_kox_3mb_A",

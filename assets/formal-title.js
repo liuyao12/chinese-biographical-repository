@@ -38,10 +38,14 @@ export function formalTitle(base, honours, holdings = []) {
   const choices = new Map();
   for (const row of honours) {
     if (row.mode !== 'posthumous_naming' || !row.title) continue;
+    if (row.fief && row.fief !== base) continue;
     if (/[王公侯伯子男]$/u.test(row.title) && !row.title.endsWith(rank)) return null;
     const shi = row.title.endsWith(rank) ? row.title.slice(0,-1) : row.title;
     if (!shi || stem.endsWith(shi) || !/^[\p{Script=Han}]{1,4}$/u.test(shi)) return null;
-    const title = (shi.startsWith(stem) ? shi : stem + shi) + rank;
+    // 國公 is the rank. In the combined style the fief precedes the 諡
+    // directly, as in 莘安公 on 竇誕's epitaph cover.
+    const fief = base.endsWith('國公') && stem.length > 1 ? stem.slice(0, -1) : stem;
+    const title = (shi.startsWith(fief) ? shi : fief + shi) + rank;
     const years = choices.get(title) || [];
     if (Number.isInteger(row.year)) years.push(row.year);
     choices.set(title, years);
@@ -78,7 +82,36 @@ const readings = new Map([
   ['ИΨC','李孝','原王','悼','old86',21],
 ].map(([suffix, ...claim]) => ['qwt_zhw_3ki_A'+suffix,claim]));
 
+// Fixed passage readings. The holder must occur in this particular passage,
+// even when the same rank is later held by a child. No year is inferred.
+const clanNames = new Map([
+  ['1bg_y8e_3z0_AA', ['柴紹','襄','jiutangshu-058','duke',14168859,40]],
+  ['r79_nmy_bv0_BA', ['竇榮定','懿','suishu-039','heir',14167965,28]],
+  ['r79_nmy_bv0_BAAB', ['竇靜','肅','jiutangshu-061','jing',14168867,42]],
+  ['r79_nmy_bv0_BAAC', ['竇誕','安','jiutangshu-061','dan',14168867,47]],
+  ['r79_nmy_bv0_BAB', ['竇璡','安','jiutangshu-061','jin',14168867,52]],
+  ['r79_nmy_bv0_AB', ['竇威','靖','jiutangshu-061','wei',14168867,24]],
+  ['75i_e5v_71m_AAA', ['高儉','文獻','jiutangshu-065','sons',14168875,7]],
+  ['1mk_b23_h61_AAAAA', ['房喬','文昭','jiutangshu-066','fangsons',14168877,43]],
+  ['0zq_rbf_10d_AAAA', ['杜如晦','成','jiutangshu-066','dusons',14168877,61,'萊國公']],
+  ['a3a_39z_8pk', ['張公謹','襄','jiutangshu-068','zhang',14168881,36]],
+  ['nsp_6nq_wdq_ABA', ['王珪','懿','jiutangshu-070','sons',14168887,20]],
+  ['nsp_6nq_wdq', ['王神念','壯','liangshu-039','wang',14167204,29]],
+]);
+
 export function recordedNaming(profile, base, chronology) {
+  const clan = clanNames.get(profile.id);
+  if (clan) {
+    const [label, title, book, section, revision, line, fief] = clan;
+    const chapter_id = 'c-' + book + '-clans';
+    const paragraph_id = chapter_id + ':' + section;
+    const source = profile.occurrences?.find(o => o.chapter_id === chapter_id &&
+      o.source_id === 's-' + book + '-clans-ws' + revision && o.paragraph_ids?.includes(paragraph_id));
+    if (!source || profile.label?.split(/[〔（]/u)[0] !== label) return null;
+    return {id:'shi-'+profile.id, mode:'posthumous_naming', title, year:null, revision, line, fief,
+      page:source.work_title + ' (維基文庫點校本)/卷' + source.number, work_id:source.work_id,
+      book_id:source.book_id, chapter_id, paragraph_id};
+  }
   const claim = readings.get(profile.id);
   if (!claim) return null;
   const [label, expected, title, source, line, year=null] = claim;

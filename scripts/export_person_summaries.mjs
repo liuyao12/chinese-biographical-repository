@@ -246,6 +246,9 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   const posthumous = honours(p,own);
   const dates = chronologyReading(p);
   const naming = recordedNaming(p,displayTitle,dates);
+  if (naming?.fief && naming.fief !== displayTitle) {
+    posthumous.push({...naming, id:'fief-'+p.id, mode:'posthumous_enfeoffment', title:naming.fief});
+  }
   if (naming) posthumous.push(naming);
   const formal = !name.coreConflict && formalTitle(displayTitle,posthumous,
     (out.heading === p.label && /[（〔]/u.test(p.label)) || !posthumous.length ? [] :

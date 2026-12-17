@@ -14,6 +14,45 @@
   "addresses": [],
   "occurrences": [
     {
+      "number": 66,
+      "category": "",
+      "title": "舊唐書卷66（房氏、杜氏上世及子嗣）",
+      "paragraph_id": "c-jiutangshu-066-clans:dusons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-066-clans:dusons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-066-clans:dusons:m0352"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-066-clans:dusons:m0352": "c-jiutangshu-066-clans:dusons"
+      },
+      "mention_id": "c-jiutangshu-066-clans:dusons:m0352",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-066-clans:dusons:m0352",
+          "mention_ids": [
+            "c-jiutangshu-066-clans:dusons:m0352"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-066",
+      "chapter_id": "c-jiutangshu-066-clans",
+      "source_id": "s-jiutangshu-066-clans-ws14168877",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/066-clans.json",
+      "quote_span": [
+        317,
+        385
+      ]
+    },
+    {
       "number": 83,
       "category": "",
       "title": "《新唐書》諸帝公主傳選段",
@@ -50,6 +89,45 @@
       "quote_span": [
         767,
         906
+      ]
+    },
+    {
+      "number": 96,
+      "category": "",
+      "title": "新唐書卷96（杜如晦次子荷）",
+      "paragraph_id": "c-xintangshu-096-clans:he",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-096-clans:he"
+      ],
+      "mention_ids": [
+        "c-xintangshu-096-clans:he:m0121"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-096-clans:he:m0121": "c-xintangshu-096-clans:he"
+      },
+      "mention_id": "c-xintangshu-096-clans:he:m0121",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-096-clans:he:m0121",
+          "mention_ids": [
+            "c-xintangshu-096-clans:he:m0121"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-096",
+      "chapter_id": "c-xintangshu-096-clans",
+      "source_id": "s-xintangshu-096-clans-ws14169226",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/096-clans.json",
+      "quote_span": [
+        86,
+        212
       ]
     },
     {
@@ -148,14 +226,60 @@
       "chapter_ref": "data/corpus/epitaph-xuechongyun/excerpts.json"
     },
     {
+      "chapter_id": "c-jiutangshu-066-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-066",
+      "source_id": "s-jiutangshu-066-clans-ws14168877",
+      "chapter_ref": "data/corpus/jiutangshu/066-clans.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-096-clans",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-096",
+      "source_id": "s-xintangshu-096-clans-ws14169226",
+      "chapter_ref": "data/corpus/xintangshu/096-clans.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-jiutangshu-066-clans-dusons-marriage-m0352",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΘ",
+      "object_person_id": "0zq_rbf_10d_AAAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚城陽公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "subject_person_mention_id": "c-jiutangshu-066-clans:dusons:m0352",
+          "object_person_mention_id": "c-jiutangshu-066-clans:dusons:m0333",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-066-clans:dusons",
+            "start": 351,
+            "end": 356,
+            "surface": "尚城陽公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/066-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0802-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИΘ",
@@ -192,7 +316,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0802-spouse-m0809",
       "subject_person_id": "qwt_zhw_3ki_AИΘ",
-      "object_person_id": "as2_2bd_ipk",
+      "object_person_id": "0zq_rbf_10d_AAAAB",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁杜荷"
@@ -288,7 +412,7 @@
     }
   ],
   "related_people": {
-    "as2_2bd_ipk": "杜荷",
+    "0zq_rbf_10d_AAAAB": "杜荷",
     "qwt_zhw_3ki_AИ": "李世民（唐太宗）",
     "qwt_zhw_3ki_AИΘ": "李氏〔城陽公主，太宗女〕",
     "u7b_5aq_5wa_AA": "薛瓘",
@@ -320,6 +444,38 @@
     "qwt_zhw_3ki_AИΘ"
   ],
   "preferred_relations": [
+    {
+      "id": "a-jiutangshu-066-clans-dusons-marriage-m0352",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИΘ",
+      "object_person_id": "0zq_rbf_10d_AAAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚城陽公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-clans-ws14168877",
+          "chapter_id": "c-jiutangshu-066-clans",
+          "paragraph_id": "c-jiutangshu-066-clans:dusons",
+          "subject_person_mention_id": "c-jiutangshu-066-clans:dusons:m0352",
+          "object_person_mention_id": "c-jiutangshu-066-clans:dusons:m0333",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-066-clans:dusons",
+            "start": 351,
+            "end": 356,
+            "surface": "尚城陽公主"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/066-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0802-father-m0000",
       "subject_person_id": "qwt_zhw_3ki_AИΘ",
@@ -356,7 +512,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0802-spouse-m0809",
       "subject_person_id": "qwt_zhw_3ki_AИΘ",
-      "object_person_id": "as2_2bd_ipk",
+      "object_person_id": "0zq_rbf_10d_AAAAB",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁杜荷"
