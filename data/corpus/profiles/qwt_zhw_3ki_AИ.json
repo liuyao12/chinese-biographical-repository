@@ -12,7 +12,8 @@
     "太宗",
     "太宗文武聖皇帝",
     "皇帝",
-    "太宗文皂帝"
+    "太宗文皂帝",
+    "太宗文武皇帝"
   ],
   "titles": [
     {
@@ -459,6 +460,84 @@
     {
       "number": null,
       "category": "",
+      "title": "越王李貞墓誌",
+      "paragraph_id": "c-epitaph-lizhen-excerpts:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-lizhen-excerpts:p000"
+      ],
+      "mention_ids": [
+        "c-epitaph-lizhen-excerpts:p000:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-lizhen-excerpts:p000:m0028": "c-epitaph-lizhen-excerpts:p000"
+      },
+      "mention_id": "c-epitaph-lizhen-excerpts:p000:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-lizhen-excerpts:p000:m0028",
+          "mention_ids": [
+            "c-epitaph-lizhen-excerpts:p000:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-lizhen",
+      "book_id": "b-epitaph-lizhen-excerpts",
+      "chapter_id": "c-epitaph-lizhen-excerpts",
+      "source_id": "s-epitaph-lizhen-excerpts-wp88835388",
+      "work_title": "越王李貞墓誌",
+      "chapter_ref": "data/corpus/epitaph-lizhen/excerpts.json",
+      "quote_span": [
+        0,
+        134
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "汝南公主墓誌",
+      "paragraph_id": "c-epitaph-runan-excerpts:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-runan-excerpts:p000"
+      ],
+      "mention_ids": [
+        "c-epitaph-runan-excerpts:p000:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-runan-excerpts:p000:m0016": "c-epitaph-runan-excerpts:p000"
+      },
+      "mention_id": "c-epitaph-runan-excerpts:p000:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-runan-excerpts:p000:m0016",
+          "mention_ids": [
+            "c-epitaph-runan-excerpts:p000:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-runan",
+      "book_id": "b-epitaph-runan-excerpts",
+      "chapter_id": "c-epitaph-runan-excerpts",
+      "source_id": "s-epitaph-runan-excerpts",
+      "work_title": "汝南公主墓誌",
+      "chapter_ref": "data/corpus/epitaph-runan/excerpts.json",
+      "quote_span": [
+        0,
+        118
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
       "title": "大唐永泰公主誌",
       "paragraph_id": "c-epitaph-yongtai-full:p003",
       "count": 1,
@@ -511,6 +590,20 @@
       "book_id": "b-epitaph-duanjianbi-excerpts",
       "source_id": "s-epitaph-duanjianbi-excerpts",
       "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    },
+    {
+      "chapter_id": "c-epitaph-lizhen-excerpts",
+      "work_id": "w-epitaph-lizhen",
+      "book_id": "b-epitaph-lizhen-excerpts",
+      "source_id": "s-epitaph-lizhen-excerpts-wp88835388",
+      "chapter_ref": "data/corpus/epitaph-lizhen/excerpts.json"
+    },
+    {
+      "chapter_id": "c-epitaph-runan-excerpts",
+      "work_id": "w-epitaph-runan",
+      "book_id": "b-epitaph-runan-excerpts",
+      "source_id": "s-epitaph-runan-excerpts",
+      "chapter_ref": "data/corpus/epitaph-runan/excerpts.json"
     },
     {
       "chapter_id": "c-epitaph-yongtai-full",
@@ -612,6 +705,46 @@
         }
       ],
       "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-runan-third",
+      "subject_person_id": "qwt_zhw_3ki_AИO",
+      "object_person_id": "qwt_zhw_3ki_AИ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第三女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "qwt_zhw_3ki_AИ",
+          "scope": "daughters_of_parent",
+          "ordinal": 3,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-runan",
+          "book_id": "b-epitaph-runan-excerpts",
+          "chapter_id": "c-epitaph-runan-excerpts",
+          "source_id": "s-epitaph-runan-excerpts",
+          "paragraph_id": "c-epitaph-runan-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-runan-excerpts:p000:m0138",
+          "object_person_mention_id": "c-epitaph-runan-excerpts:p000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-runan-excerpts:p000",
+            "start": 16,
+            "end": 22,
+            "surface": "皇帝之第三女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-runan/excerpts.json"
+        }
+      ],
+      "interpretation_note": "據誌首，第三女為太宗諸女次序。",
       "status": "source_attested",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
@@ -2438,6 +2571,46 @@
         }
       ],
       "interpretation_note": "與《新唐書》諸公主傳相核，此處皇帝為太宗；第五女只計太宗女兒。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-early-tang-runan-third",
+      "subject_person_id": "qwt_zhw_3ki_AИO",
+      "object_person_id": "qwt_zhw_3ki_AИ",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "皇帝之第三女",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "qwt_zhw_3ki_AИ",
+          "scope": "daughters_of_parent",
+          "ordinal": 3,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-runan",
+          "book_id": "b-epitaph-runan-excerpts",
+          "chapter_id": "c-epitaph-runan-excerpts",
+          "source_id": "s-epitaph-runan-excerpts",
+          "paragraph_id": "c-epitaph-runan-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-runan-excerpts:p000:m0138",
+          "object_person_mention_id": "c-epitaph-runan-excerpts:p000:m0016",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-runan-excerpts:p000",
+            "start": 16,
+            "end": 22,
+            "surface": "皇帝之第三女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-runan/excerpts.json"
+        }
+      ],
+      "interpretation_note": "據誌首，第三女為太宗諸女次序。",
       "status": "source_attested",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,

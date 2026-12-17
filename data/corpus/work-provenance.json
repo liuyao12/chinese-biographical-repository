@@ -660,6 +660,24 @@
       "url": "https://zh.wikipedia.org/w/index.php?title=薛瓘&oldid=88835218",
       "access_scope": "核〈薛瓘〉注引崇允誌，保留引文的四處省略號。未見全誌或拓片，待核譜系、子嗣及報齡。",
       "human_reviewed": false
+    },
+    "r-lizhen-wp88835388": {
+      "title": "越王李貞墓誌錄文",
+      "url": "https://zh.wikipedia.org/w/index.php?title=李貞_(唐朝)&oldid=88835388",
+      "access_scope": "據固定修訂所引誌文，另參《無錫文博》2015年第4期第14至16頁錄文。未核石面或原拓。誌載開元六年詔陪葬，非卒年即刻之誌。",
+      "human_reviewed": false
+    },
+    "r-lizhen-wxmuseum2015": {
+      "title": "《無錫文博》2015年第4期",
+      "url": "https://www.wxmuseum.cn/StaticFile/pdfviewer/PDF/201504.pdf#page=15",
+      "access_scope": "頁14至16，核誌首、卒年、卒齡與陪葬條。",
+      "human_reviewed": false
+    },
+    "r-runan-ws486699": {
+      "title": "《全唐文》卷九九四〈大唐故汝南公主墓誌〉",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=486699",
+      "access_scope": "《全唐文》卷九九四所收傳本，原署闕名，保留未填之姓名與冊封年月。末段日期下有闕文，不據以判定卒日。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -205218,6 +205236,74 @@
         "assertions": [],
         "note": "所核引文未見，原刊與實物待查。"
       }
+    },
+    "w-epitaph-lizhen": {
+      "work_id": "w-epitaph-lizhen",
+      "title": "越王李貞墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": null,
+            "place_as_reported": "昭陵",
+            "source_expression": "以开元六年正月廿六日诏陪葬于昭陵",
+            "reference_ids": [
+              "r-lizhen-wp88835388",
+              "r-lizhen-wxmuseum2015"
+            ],
+            "qualification": "僅記詔命年月日，未定實葬日。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "reported_unearthing",
+            "date": null,
+            "place_as_reported": "昭陵陪葬區越王墓",
+            "reference_ids": [
+              "r-lizhen-wxmuseum2015"
+            ],
+            "qualification": "據文稱1972年發掘，未核報告。"
+          }
+        ]
+      }
+    },
+    "w-epitaph-runan": {
+      "work_id": "w-epitaph-runan",
+      "title": "汝南公主墓誌",
+      "transmission": "received",
+      "composition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "earliest_extant_edition": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "burial": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "excavation": {
+        "status": "not_researched",
+        "assertions": []
+      },
+      "human_reviewed": false
     }
   },
   "text_bases": {
@@ -225057,6 +225143,29 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "維基文庫固定見證，原刊待核。"
+    },
+    "s-epitaph-lizhen-excerpts-wp88835388": {
+      "source_id": "s-epitaph-lizhen-excerpts-wp88835388",
+      "work_id": "w-epitaph-lizhen",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-lizhen-wp88835388",
+        "r-lizhen-wxmuseum2015"
+      ],
+      "note": "據固定修訂所引誌文，另參《無錫文博》2015年第4期第14至16頁錄文。未核石面或原拓。誌載開元六年詔陪葬，非卒年即刻之誌。"
+    },
+    "s-epitaph-runan-excerpts": {
+      "source_id": "s-epitaph-runan-excerpts",
+      "work_id": "w-epitaph-runan",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-runan-ws486699"
+      ],
+      "note": "《全唐文》卷九九四所收傳本，原署闕名，保留未填之姓名與冊封年月。末段日期下有闕文，不據以判定卒日。"
     }
   }
 }

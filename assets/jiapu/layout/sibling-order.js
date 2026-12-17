@@ -11,12 +11,21 @@ function recordedSiblingYear(person) {
 const byYear = (a, b) => (a.year ?? Infinity) - (b.year ?? Infinity);
 const byRank = (a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity) || byYear(a, b);
 
-// Insert before the next documented younger brother. If the anchors
-// contradict the sons' 排行, keep her after the sons with her recorded year.
+// Between dated brothers, interpolate the intervening slots for display.
+// Treating every undated son as older can put a daughter born just after
+// the first anchor immediately before the last one. Never assign birth dates.
 function datedSlot(row, sons) {
+  if (row.year === null) return sons.length;
   const firstYounger = sons.findIndex(son => son.year !== null && son.year > row.year);
-  return firstYounger >= 0 && sons.slice(firstYounger).every(son => son.year === null || son.year > row.year)
-    ? firstYounger : sons.length;
+  if (firstYounger < 0 || sons.slice(firstYounger).some(son => son.year !== null && son.year <= row.year))
+    return sons.length;
+  let older = firstYounger - 1;
+  while (older >= 0 && sons[older].year === null) older--;
+  if (older < 0) return firstYounger;
+  const elapsed = year => year < 0 ? year + 1 : year;
+  const from = elapsed(sons[older].year);
+  const span = elapsed(sons[firstYounger].year) - from;
+  return older + 1 + Math.floor((elapsed(row.year) - from) * (firstYounger - older) / span);
 }
 
 function groupSiblingEntries(entries, people, childOrder = []) {

@@ -1,3 +1,4 @@
+import {formalTitle, recordedNaming, hereditaryHeadingTitle} from '../assets/formal-title.js';
 import {compactYears} from '../assets/year-display.js';
 import {chronologySources} from './chronology_sources.mjs';
 import {honours, nameTransitions, personalEvents} from './timeline_history.mjs';
@@ -12,13 +13,8 @@ import {sortSiblingEntries} from '../assets/jiapu/layout/sibling-order.js';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {jiapuSiblingYears} from '../assets/jiapu-sibling-years.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
+
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
-// Display choices from the concluding list in 《史記·高祖本紀》 and
-// the opening of 〈楚元王世家〉. The holdings link to the original passages.
-const HAN_HEADING_HOLDINGS = new Set([
-  'th-shiji008-138', 'th-shiji008-139', 'th-shiji008-140',
-  'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001'
-]);
 export async function activeIds(root) {
   const index=JSON.parse(await fs.readFile(path.join(root,'data/corpus/profiles/index.json'),'utf8'));
   if(!Array.isArray(index.profiles))throw Error('invalid profile index');
@@ -243,11 +239,23 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
     const dynasties = new Set(attributions.filter(row => row.title === displayTitle).map(row => row.dynasty));
     if (dynasties.size === 1) [nameFields.dynasty] = dynasties;
   }
+  const posthumous = honours(p,own);
+  const dates = chronologyReading(p);
+  const naming = recordedNaming(p,displayTitle,dates);
+  if (naming) posthumous.push(naming);
+  const formal = !name.coreConflict && formalTitle(displayTitle,posthumous,
+    (out.heading === p.label && /[（〔]/u.test(p.label)) || !posthumous.length ? [] :
+      (p.titles || []).filter(h => own.has(h.person_id)));
+  if (formal) {
+    out.formal_title = formal;
+    if (displayTitle && out.heading.startsWith(displayTitle+' ')) out.heading = formal.title + out.heading.slice(displayTitle.length);
+    else if (!out.heading.startsWith(formal.title)) out.heading = formal.title + ' ' + out.heading;
+    displayTitle = formal.title;
+  }
   if (displayTitle) nameFields.title = displayTitle;
   if (Object.keys(nameFields).length) out.name = nameFields;
   const titledPeriods = boundedTitleHoldings(p, own, titleDynasties);
   if (titledPeriods.length) out.title_holdings = titledPeriods;
-  const posthumous = honours(p,own);
   if (posthumous.length) out.posthumous_events = posthumous;
   const otherEvents = personalEvents(p,own);
   if (otherEvents.length) out.person_events = otherEvents;
@@ -282,22 +290,6 @@ for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of
 delete row.date_expression;
 }
 
-// A single evidenced title in a royal or noble holding is suitable for a
-// genealogy heading. Several distinct grants need an editorial selection.
-function hereditaryHeadingTitle(profile) {
-  const own = new Set(profile.person_ids || [profile.id]);
-  const holdings = (profile.titles || []).filter(row => own.has(row.person_id)
-    && ['royal_rank', 'noble_rank'].includes(row.kind)
-    && row.status === 'source_attested' && row.evidence?.length);
-  const names = rows => [...new Set(rows.map(row => row.title).filter(Boolean))];
-  const preferred = names(holdings.filter(row => HAN_HEADING_HOLDINGS.has(row.id)));
-  if (preferred.length) return preferred.length === 1 ? preferred[0] : undefined;
-  const royal = holdings.filter(row => row.kind === 'royal_rank');
-  const ranks = royal.length ? royal : holdings;
-  const grants = names(ranks.filter(row => ['grant', 'transfer'].includes(row.mode)));
-  const candidates = grants.length ? grants : names(ranks.filter(row => row.mode === 'attestation'));
-  return candidates.length === 1 ? candidates[0] : undefined;
-}
   out.qualifications=[];
 if(name.coreConflict)out.qualifications.push('姓名異說');
 if(name.changes?.some(c=>c.earlier.length))out.qualifications.push('姓名有先後');
@@ -350,7 +342,6 @@ delete out.identity_distinctions_present;
     const death = directoryDeath(reading, out.life.death);
     if (death) { out.life.death = [death]; editorial.death = reading; }
   }
-  const dates = chronologyReading(p);
   if (dates) {
     seenChronology.add(dates.id);
     for (const key of ['death', 'birth']) {
@@ -412,17 +403,41 @@ export function placeIndex() {
   return {schema_version:1, origins:Object.create(null), fathers:Object.create(null), addresses:Object.create(null)};
 }
 
+// Prefer an explicitly ancestral locality over a different personal one for
+// inheritance only when independently attested in descendants' inscriptions.
+function corroborateOrigins(index, inscriptions) {
+  for (const [id, place] of inscriptions) {
+    const seen = new Set([id]);
+    for (let f=index.fathers[id]; f && !seen.has(f); f=index.fathers[f]) {
+      seen.add(f);
+      const ancestral = index.addresses[f]?.ancestral_origin;
+      if (ancestral?.length === 1 && ancestral[0] === place && index.origins[f]) {
+        index.origins[f].paternalPlaces = ancestral;
+      }
+    }
+  }
+}
+
 export async function plan(root, ids = undefined, places = null) {
   const complete = ids === undefined;
   ids??=await activeIds(root);
   if(ids.some(id=>!safe(id))||new Set(ids).size!==ids.length)throw Error('unsafe/duplicate ID');
-  const g=await generator(root),out=new Map();
+  const g=await generator(root),out=new Map(), inscriptions=[];
   for(const id of ids){const p=await g.load(id);
   if(p.id!==id)throw Error('profile ID differs from index');
   const summary = await g.project(p);
-  if (places) indexPlaces(places,p,summary);
+  if (places) {
+    indexPlaces(places,p,summary);
+    for (const a of p.addresses || []) {
+      if (a.person_id === id && a.relation === 'biographical_origin' && a.status === 'source_attested' &&
+          a.evidence?.some(e => e.work_id?.startsWith('w-epitaph-'))) {
+        inscriptions.push([id,a.place.source_name.replace(/^陇西/,'隴西')]);
+      }
+    }
+  }
   out.set('data/corpus/summaries/'+id+'.json',JSON.stringify(summary)+'\n');
   }
+ if (places) corroborateOrigins(places, inscriptions);
  if (complete) g.assertSourceReadings();
   return out;
 }

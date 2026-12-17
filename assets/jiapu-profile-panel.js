@@ -5,6 +5,7 @@ import {t, ui, getLocale} from './i18n.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {eventTimeline} from './jiapu-profile-events.js';
+import {lifetimeTitle} from './jiapu-as-of.js';
 import {collectionKeys,jiapuEventIndex} from './jiapu-event-index.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
@@ -61,11 +62,12 @@ export function relativesHTML(profile, lookup, ready = true) {
       return '<div class="kin-row ' + (p?.gender || 'unknown') + '" data-index="' + indices.get(row.id) + '">' +
         link + controls + '</div>';
     }).join('');
-    const reset = ready && movable ? '<button type="button" class="kin-reset"' + (order.length ? '' : ' hidden') +
+    const reset = ready && movable ? '<button type="button" class="kin-save" hidden>' + ui('Save order') +
+      '</button><button type="button" class="kin-reset"' + (order.length ? '' : ' hidden') +
       '>' + ui('Reset order') + '</button>' : '';
     return '<section class="kin-group"' + (ready && movable ? ' data-order="' + key + '"' : '') +
-      '><div class="kin-heading"><h3>' + ui(label) + '</h3>' + reset + '</div>' +
-      (movable ? '<div role="status" class="kin-status"></div>' : '') +
+      '><div class="kin-heading"><h3>' + ui(label) + '</h3>' + reset +
+      (movable ? '<div role="status" class="kin-status"></div>' : '') + '</div>' +
       '<div class="kin-list">' + (cards || '<div class="kin-empty">' +
       ui(label === 'Birth mother' ? 'Unknown' : 'Not recorded') + '</div>') + '</div></section>';
   }
@@ -82,7 +84,7 @@ export function relativesHTML(profile, lookup, ready = true) {
     group('Adopted children',adopted,'adopted_children') + '</div></div>';
 }
 
-export async function hydrateRelatives(target, profile, profiles, load) {
+export async function hydrateRelatives(target, profile, profiles, load, onChange) {
   const render = ready => { target.innerHTML = relativesHTML(profile, id => profiles.get(id), ready); };
   render(false);
   // A father's own summary can supply the parallel adoptive line.
@@ -97,13 +99,13 @@ export async function hydrateRelatives(target, profile, profiles, load) {
   }
   if (!target.isConnected) return;
   render(true);
-  for (const section of target.querySelectorAll('[data-order]')) enableKinOrder(section, profile.id);
+  for (const section of target.querySelectorAll('[data-order]')) enableKinOrder(section, profile.id, onChange);
 }
 
 export {eventColor} from './jiapu-profile-events.js';
 
-export function panelName(p) {
-  return '<h2>' + (p.title ? '<span>' + h(titleOf(p)) + '</span> ' : '') +
+export function panelName(p, honour = false) {
+  return '<h2>' + (p.title ? (honour ? '<span class="jp-honour">' : '<span>') + h(titleOf(p)) + '</span> ' : '') +
     '<b>' + h(nameOf(p)) + rank(p) + '</b></h2>';
 }
 
@@ -141,7 +143,7 @@ export function profilePanel(profile, stateId, orderRows) {
     h(t('Open full profile page →')) + '"><img src="assets/jiapu/icon-bronze-mu.svg" alt="">CBR ' + h(profile.id) + ' ↗</a>';
   return '<div class="rw-person-top">' + portraitHTML(profile.id,p.surname,profile.label) +
     '<div><div class="jp-place">' + placeHTML(profile,p,local,null) + '</div>' +
-    '<div class="jp-name">' + panelName(p) + '</div>' +
+    '<div class="jp-name">' + panelName(p, !Object.hasOwn(local || {},'title') && lifetimeTitle(p,profile) !== p.title) + '</div>' +
     '<div class="jp-addendum">' + h(p.addendum || '') + '</div>' +
     '<div class="jp-actions"><span class="jp-gender ' + p.gender + '">' + ui(genders[p.gender]) + '</span>' +
     '<button type="button" class="jp-edit" data-panel="edit" title="' + h(t(edit)) + '">' +

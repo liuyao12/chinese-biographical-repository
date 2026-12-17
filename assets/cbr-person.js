@@ -2,6 +2,7 @@ import {compactAge, compactYears, yearWithCycle, calculatedAge, agePhrase} from 
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {chronologyWitnesses} from './sample-chronology.js';
 import {chronologyReading, editorialYear, directoryDeath, directoryName, directoryReading} from './directory-reading.js';
+import {formalTitle, recordedNaming, hereditaryHeadingTitle} from './formal-title.js';
 import {loadPersonSummary, personSummaryCard} from './person-summary.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {declinedNobleOutcomeUnreported,nobleHouseholds} from './noble-declination.js';
@@ -210,7 +211,17 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   const primaryHeading = names !== nameDisplay.names
     ? [names.title, names.surname + (names.ming || '氏')].filter(Boolean).join(' ')
     : preserveLabelForPartialName ? p.label : names && nameDisplay.canHead ? `${names.title || ''} ${personalName}`.trim() || p.label : p.label;
-  const heading = nameDisplay.coreConflict || names?.title ? primaryHeading : titleFirstLabel(p.label, primaryHeading);
+  const chronology = chronologyReading(p);
+  const base = names?.title || (names && hereditaryHeadingTitle(p));
+  const naming = recordedNaming(p,base,chronology);
+  const honours = (p.titles || []).filter(t => ownIDs.has(t.person_id) && t.status === 'source_attested' && t.evidence?.length);
+  if (naming) honours.push(naming);
+  const formal = !nameDisplay.coreConflict && formalTitle(base,honours,
+    primaryHeading === p.label && /[（〔]/u.test(p.label) ? [] : honours);
+  const heading = formal && primaryHeading.startsWith(formal.base+' ')
+    ? formal.title + primaryHeading.slice(formal.base.length)
+    : formal && !names?.title ? formal.title + ' ' + primaryHeading
+    : nameDisplay.coreConflict || names?.title ? primaryHeading : titleFirstLabel(p.label, primaryHeading);
   const additional = names ? nameAliases(names) : [];
   const componentAlternatives = components.flatMap(x => x.component_alternatives || []).map(a => {
     const c=a.components || {}, labels=[['surname','Surname'],['ming','Given name'],['zi','Courtesy name']].filter(([k])=>c[k]).map(([k,label])=>`${ui(label)} ${h(c[k])}`);
@@ -405,7 +416,6 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     return label && x.place?.source_name ? label + '：' + x.place.source_name : x.term;
   };
   const ageApproximation = age => ['adjacent_age_numbers', 'quoted_kin_age_designation'].includes(age.approximation?.kind) ? `（${ui('Source age approximation')}）` : '';
-  const chronology = chronologyReading(p);
   const eventDates = events => events.map(e => ({year_label:lifeYearLabel(e), choice:e.choice}));
   const born = editorialYear(chronology?.birth, eventDates(life.birth));
   const died = editorialYear(chronology?.death, eventDates(life.death));

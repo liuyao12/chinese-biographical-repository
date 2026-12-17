@@ -36,6 +36,7 @@ export default {
   'Move up': '上移',
   'Move down': '下移',
   'Reset order': '恢復原序',
+  'Save order': '儲存次序',
   'Order saved on this device': '次序已存於本機',
   'Could not save the order on this device.': '無法在本機儲存次序。',
   'Other people in this passage': '本段其他人物',

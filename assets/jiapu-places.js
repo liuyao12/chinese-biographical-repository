@@ -12,7 +12,7 @@ const relations = {
 // Where the witness omits 縣, trim only identified township and ward
 // endings. 裏/里 and 邑 can themselves be part of a county name.
 export function countyPlace(name) {
-  return name.replace(/^(.+?[縣县]).+$/u,'$1')
+  return name.replace(/^陇西狄道$/u,'隴西狄道').replace(/^(.+?[縣县]).+$/u,'$1')
     .replace(/(?:都鄉南仁里|潼鄉習仙里|東鄉|[户戸戶]牖[鄕鄉]|深井里|召裏|中陽里|元里|武都里|章武里|氾里|阪裏|唐裏)$/u,'')
     .replace(/^同郡$/u,'');
 }
@@ -87,7 +87,7 @@ function originFor(profile, person, local, index) {
   const source = own.length || profile.identity_unresolved || Object.hasOwn(local || {},'hometown')
     ? null : inferredOrigin(profile.id,index);
   const origin = source ? index.origins[source] : null;
-  return {source, origin, places:origin?.places || own};
+  return {source, origin, places:origin?.paternalPlaces || origin?.places || own};
 }
 
 // Pass the first complete place to Jiāpu. Its layout chooses the period

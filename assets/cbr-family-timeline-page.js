@@ -5,13 +5,15 @@ import {loadPersonSummary} from './person-summary.js';
 import {timelineName, timelineURL} from './cbr-family-timeline.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineProfile} from './cbr-timeline-events.js';
+import {eventGroup} from './jiapu-profile-events.js';
 import {calculateLayout} from './jiapu/layout/family-logic.js';
 import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
 import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
 import {discardLocal, readLocal, saveLocal} from './jiapu-local-profile.js';
+import {applyKinOrders} from './jiapu-kin-order.js';
 import {loadPlaces, treeOrigin} from './jiapu-places.js';
 import {panelName} from './jiapu-profile-panel.js';
-import {nextYear, nodeAt, personAt, rulerX, rulerYear, validYear} from './jiapu-as-of.js';
+import {lifetimeTitle, nextYear, nodeAt, personAt, rulerX, rulerYear, validYear} from './jiapu-as-of.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 
@@ -56,13 +58,18 @@ function project(db) {
     const local = readLocal(id);
     person.localFields = local || {};
     Object.assign(person, displayPerson(person,local));
-    person.events = person.events.map(e => hiddenEvents.has(e.name) ? {...e,hidden:true} : e);
+    if (!Object.hasOwn(local || {},'title')) person.title = lifetimeTitle(person,profiles.get(id));
+    person.events = person.events.map(e => {
+      const kind = eventGroup(e);
+      return !kind || hiddenEvents.has(kind) ? {...e,hidden:true} : e;
+    });
     const origin = treeOrigins.get(id);
     if (origin && !Object.hasOwn(local || {},'hometown')) {
       person.hometown = origin.hometown;
       person.inferredHometown = !!origin.inferredFrom && !person.hometownDisplay;
     }
   }
+  applyKinOrders(db.people, profiles);
   return db;
 }
 
@@ -320,6 +327,17 @@ const editing = () => byId('jp-editor');
 const canLeave = () => !editing()?.querySelector('.changed') || confirm(t('Discard unsaved edits?'));
 const hiddenEvents = new Set();
 
+function setBands(kind, visible) {
+  if (visible) hiddenEvents.delete(kind); else hiddenEvents.add(kind);
+  if (session?.layout) refresh(session);
+}
+
+function syncBandButtons() {
+  for (const chip of detailHeader.querySelectorAll('button[data-band]')) {
+    chip.setAttribute('aria-pressed', String(!hiddenEvents.has(chip.dataset.band)));
+  }
+}
+
 function updateDetails(state, node) {
   const id = state.db.people[node.id].cbrPersonId;
   if (editing()) return;
@@ -327,7 +345,7 @@ function updateDetails(state, node) {
   const jumpLabel = node.adoptionSuffix === '出嗣' ? 'Go to adoptive family' :
     node.adoptionSuffix === '入嗣' ? 'Go to birth family' :
     other ? (other.isSpouse ? 'Go to married household' : 'Go to natal household') : '';
-  if (detailSelection?.id === id && detailSelection.state === state && detailSelection.jumpLabel === jumpLabel) return;
+  if (detailSelection?.id === id && detailSelection.state === state && detailSelection.jumpLabel === jumpLabel) return syncBandButtons();
   const profile = profiles.get(id);
   detailSelection = {id, state, stage:'summary', jumpLabel};
   detailBody.replaceChildren();
@@ -336,11 +354,12 @@ function updateDetails(state, node) {
   evidence.open = evidence.hidden = false;
   byId('evidence-summary').innerHTML = summaryHTML(profile) + eventSources(profile);
   detailHeader.innerHTML = profilePanel(profile, state.id, siblingRows(profile));
+  syncBandButtons();
   if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
     '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
   details.scrollTop = 0;
   void hydratePlaces(detailHeader.querySelector('.jp-place'),profile);
-  void hydrateRelatives(byId('jp-relatives'), profile, profiles, load);
+  void hydrateRelatives(byId('jp-relatives'), profile, profiles, load, () => refresh(state));
 }
 
 function jumpToOther(state, node) {
@@ -388,6 +407,11 @@ evidence.addEventListener('toggle', () => {
 });
 detailHeader.addEventListener('input', event => event.target.classList.add('changed'));
 detailHeader.addEventListener('click', event => {
+  const chip = event.target.closest('button[data-band]');
+  if (chip) {
+    setBands(chip.dataset.band,hiddenEvents.has(chip.dataset.band));
+    return;
+  }
   const date = event.target.closest('button[data-at-year]');
   if (date && session?.layout) {
     if (!view.showTimeline) {
@@ -438,7 +462,10 @@ detailHeader.addEventListener('submit', event => {
 
 function eventMenu(people) {
   const names = new Set(['皇帝','太子','宰相','皇后']);
-  for (const p of Object.values(people)) for (const event of p.events) names.add(event.name);
+  for (const p of Object.values(people)) for (const event of p.events) {
+    const kind = eventGroup(event);
+    if (kind) names.add(kind);
+  }
   const menu = byId('tree-events');
   const html = [...names].map(name =>
     '<label><input type="checkbox" data-kind="' + h(name) + '"' + (hiddenEvents.has(name) ? '' : ' checked') +
@@ -620,9 +647,8 @@ document.addEventListener('keydown', event => {
 workspace.addEventListener('change', ({target}) => {
   const {view:key,kind} = target.dataset;
   if (key) view[key] = target.checked;
-  else if (kind) {
-    if (target.checked) hiddenEvents.delete(kind); else hiddenEvents.add(kind);
-  } else return;
+  else if (kind) return setBands(kind,target.checked);
+  else return;
   if (session?.layout) refresh(session);
 });
 for (const button of workspace.querySelectorAll('[data-zoom]')) {

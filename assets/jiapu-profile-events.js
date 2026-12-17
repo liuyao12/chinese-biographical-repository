@@ -4,7 +4,7 @@ import {nativeTableURL} from './native-table-links.js';
 import {collectionKeys} from './jiapu-event-index.js';
 import {compactYears} from './year-display.js';
 import {t,ui} from './i18n.js';
-import {getEventColors} from './jiapu/layout/event-colors.js';
+import {getEventColors,normalizeEventColorName} from './jiapu/layout/event-colors.js';
 import {nextYear,validYear} from './jiapu-as-of.js';
 import {publishedYear} from './jiapu/layout/cbr-tree.js';
 import {ageNumeral,calculatedAge,yearCycle} from './year-display.js';
@@ -22,6 +22,28 @@ export function eventColor(event) {
   return /^#[0-9a-f]{6}$/i.test(color) ? color : '#d6dde1';
 }
 
+// Group by the event's rank, independently of its fief and its palette.
+// A regency, adoption or posthumous honour can also contain the word 王.
+export function eventGroup(event) {
+  if (event.posthumous || event.isPosthumous) return null;
+  const name = normalizeEventColorName(event.name);
+  if (/^(追|贈|赠|諡|谥|改谥)/u.test(name)) return null;
+  if (/^(入嗣|出嗣|嗣子)/u.test(name)) return event.name;
+  if (name === '摄政王') return '攝政王';
+  if (name === '天王') return '天王';
+  if (name.endsWith('郡王')) return '郡王';
+  if (name.endsWith('王')) return '王';
+  if (name.endsWith('郡公')) return '郡公';
+  if (name.endsWith('国公')) return '國公';
+  if (name.endsWith('公')) return '公';
+  if (name.endsWith('公主')) return '公主';
+  if (name.endsWith('太子')) return '太子';
+  if (name === '皇太孙') return '皇太孫';
+  if (name.endsWith('贵妃')) return '貴妃';
+  if (name.endsWith('嫔')) return '嬪';
+  return event.name;
+}
+
 function changeLabel(before,after) {
   return Object.keys(after).map(k => ({ming:'初名',zi:'本字',hao:'初號',surname:'本姓'}[k] || '') +
     before[k] + '，後改' + (k === 'surname' ? '姓' : '') + '為' + after[k]).join('，');
@@ -36,17 +58,6 @@ function changeNotice(row) {
   if (f.zi) parts.push((f.ming ? '字' : '改字') + f.zi);
   if (f.hao) parts.push((f.ming ? '號' : '改號') + f.hao);
   return parts.filter(Boolean).join('，');
-}
-
-function eventNotice(event, label, previousReign) {
-  if (event.posthumous || event.id?.startsWith('local-')) return label;
-  if (event.name === '皇帝') {
-    if (previousReign?.endYear === event.startYear) return '稱' + label;
-    return previousReign ? '復即皇帝位' : '即皇帝位';
-  }
-  if (event.name === '太子') return '立為' + (label === '太子' ? '皇太子' : label);
-  return ['王','親王','郡王','國公','郡公','公','侯','伯','子','男'].includes(event.name)
-    ? '為' + label : label;
 }
 
 export function profileRows(p,profile) {
@@ -84,7 +95,7 @@ export function profileRows(p,profile) {
       e.startYear === row.year && e.name === reason.event_kind && e.title === reason.event_title);
     if (matching) linked.add(matching);
     add(row.year,changeNotice(row),{order:1,color:eventColor(matching || {name:'改名'}),
-      end:matching?.endYear ?? row.year, former:nameText(row.before),
+      end:matching?.endYear ?? row.year, former:nameText(row.before),band:matching,
       evidence:[...(row.evidence || []),...(matching?.evidence || [])], note:row.source_term, reference:row.reference,
       basis:row.basis + (row.display_title?.basis || '')});
   }
@@ -110,10 +121,9 @@ export function profileRows(p,profile) {
       {order:row.type === 'burial' ? 7 : 3,evidence:[row],note:row.date});
   }
   for (const row of profile.posthumous_events || []) {
-    add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],
+    add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],honour:true,
       color:eventColor({name:'追'}),note:row.source_term});
   }
-  let previousReign;
   for (const event of p.events || []) {
     if (event.holdingMode || event.nameChange || linked.has(event)) continue;
     // Local event forms store only the editable fields. Avoid duplicating
@@ -125,11 +135,11 @@ export function profileRows(p,profile) {
     const title = (event.title || '').replace(/^\[([^\]]+)\]/,'$1');
     const label = event.posthumous ? (/帝$|^(追|贈|諡)/.test(title) ? title : '追' + title)
       : title && title !== event.name ? title : event.name;
-    add(event.startYear,eventNotice(event,label,previousReign),{order:event.posthumous ? 6 : 2,
-      end:event.endYear,color:eventColor(event),passages:event.passages,
+    const notice = event.name === '太子' && label === '太子' && !event.id?.startsWith('local-') ? '皇太子' : label;
+    add(event.startYear,notice,{order:event.posthumous ? 6 : 2,
+      end:event.endYear,color:eventColor(event),passages:event.passages,band:event,honour:!eventGroup(event),
       sample:event.source,collection:event.collection,local:event.id?.startsWith('local-'),
       evidence:event.evidence || profile.timeline_sources?.[event.cbrHoldingId]});
-    if (event.name === '皇帝' && !event.posthumous) previousReign = event;
   }
   return rows.sort((a,b) => (a.start ?? Infinity) - (b.start ?? Infinity) || a.order-b.order);
 }
@@ -166,12 +176,26 @@ function evidenceLinks(row) {
 const dateButton = y => '<button type="button" data-at-year="' + y + '">' + h(yearText(y)) + '</button>';
 
 function eventItem(row) {
-  const label = h(row.label) + (/[。！？]$/u.test(row.label) ? '' : '。') +
-    (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
+  const status = (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
       row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
       row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' :
       row.end !== row.start && row.evidence?.some(e=>e.scope==='start') ? '<small class="jp-pending">終期待考</small>' : '');
   const sources = evidenceLinks(row);
+  if (row.band && row.start && !row.honour) {
+    const kind = eventGroup(row.band);
+    const title = row.label === '皇太子' ? row.label : (row.band.title || row.band.name).replace(/^\[([^\]]+)\]/,'$1');
+    const caption = row.label.includes(title) ? title : row.label;
+    const at = row.label.indexOf(caption);
+    const chip = '<button type="button" class="jp-band" data-band="' + h(kind) +
+      '" aria-pressed="true" title="顯示或隱藏全樹的「' + h(kind) + '」色帶" style="--band:' + row.color +
+      '">' + h(caption) + '</button>';
+    const text = h(row.label.slice(0,at)) + chip + h(row.label.slice(at+caption.length));
+    return '<div class="jp-band-row">' + text + status + (sources ?
+      '<details><summary aria-label="' + h(row.label) + ' ' + ui('Sources') + '"></summary><div>' +
+      sources + '</div></details>' : '') + '</div>';
+  }
+  const text = h(row.label) + (/[。！？]$/u.test(row.label) ? '' : '。');
+  const label = (row.honour ? '<span class="jp-honour">' + text + '</span>' : text) + status;
   return sources ? '<details><summary>' + label + '</summary><div>' + sources + '</div></details>' :
     '<span>' + label + '</span>';
 }
@@ -200,7 +224,13 @@ export function eventTimeline(p,profile) {
     dated.get(row.start).push(row);
   }
   const derived = rows.some(r=>r.vital === 'birth' && r.derived);
-  const subject = rows.some(r=>r.vital === 'birth' && r.sample) ? {...p,layoutBirth:true} : p;
+  let subject = rows.some(r=>r.vital === 'birth' && r.sample) ? {...p,layoutBirth:true} : p;
+  // Only the birth year was reconstructed when the witness states the age at death.
+  const ages = profile.life?.ages?.filter(a => a.context === 'at_death' && !a.approximate && a.status === 'source_attested');
+  if (derived && !p.age && ages?.length === 1 && String(p.dYear) === publishedYear(profile.life?.death)) {
+    const reported = /^(\d+)\s*歲/u.exec(ages[0].label)?.[1];
+    if (reported && Number(reported) === Number(calculatedAge(p.bYear,p.dYear))) subject = {...subject,age:reported};
+  }
   const years = [...dated].map(([year,items]) => annualEntry(subject,year,items,derived));
   const otherRows = undated.map(row => annualEntry(p,null,[row],false));
   return '<section class="jp-events"><header><h3>' + ui('Chronology') + '</h3>' +

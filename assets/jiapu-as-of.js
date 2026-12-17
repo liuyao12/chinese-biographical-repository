@@ -37,6 +37,25 @@ export function namesAt(profile, year) {
   return result;
 }
 
+// An appended 諡 on an attested rank is different from a grant of that
+// rank after death. The latter belongs only in the profile.
+export function lifetimeTitle(person, profile) {
+  const title = person.title || '';
+  if (!title || !profile) return title;
+  const plain = s => (s || '').replace(/^\[[^\]]+\]/u,'');
+  const base = profile.formal_title && plain(title).endsWith(profile.formal_title.title)
+    ? profile.formal_title.base : plain(title);
+  const events = person.events || [];
+  const matches = grant => grant && [base,plain(title)].includes(plain(grant));
+  const later = (profile.posthumousImperial && /[帝祖宗]$/u.test(title)) ||
+    events.some(e => e.posthumous && e.holdingMode !== 'posthumous_naming' && matches(e.title)) ||
+    profile.posthumous_events?.some(e => e.mode !== 'posthumous_naming' && matches(e.title));
+  if (!later) return title;
+  const held = events.filter(e => !e.posthumous && !e.isPosthumous && !e.nameChange && e.title);
+  if (held.some(e => matches(e.title))) return title;
+  return held.at(-1)?.title || '';
+}
+
 export function personAt(person, profile, year, local = {}) {
   if (!validYear(year)) return person;
   const fields = namesAt(profile, year);
@@ -54,10 +73,13 @@ export function personAt(person, profile, year, local = {}) {
     const events = person.events.filter(e => !e.nameChange && !e.posthumous);
     const dated = events.some(e => e.title || e.cbrHoldingId);
     const afterDeath = person.dYear && year > Number(person.dYear);
-    const fallback = fields.title ?? (dated && !afterDeath || profile.posthumousImperial ? '' : p.title);
+    const formal = profile.formal_title;
+    const beforeNaming = formal && (formal.year == null || year < formal.year);
+    const visibleTitle = lifetimeTitle(person,profile);
+    const historical = beforeNaming && visibleTitle.endsWith(formal.title)
+      ? visibleTitle.slice(0,-formal.title.length) + formal.base : visibleTitle;
+    const fallback = fields.title ?? (dated && !afterDeath || profile.posthumousImperial ? '' : historical);
     p.title = getTitleAtYear({...person,events,title:fallback},year);
-    const honour = person.events.filter(e => e.posthumous && !e.holdingMode && e.startYear <= year && e.title).at(-1);
-    if (!p.title && honour) p.title = honour.title;
   }
   return p;
 }

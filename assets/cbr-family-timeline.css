@@ -253,6 +253,7 @@ span.jiapu-icon { pointer-events: none; }
 .jp-actions, .jp-links, .jp-local, .jp-dates, .jp-radio { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
 .jp-name { margin: 2px 0; }
 .jp-name h2 > span { font-size: 21px; }
+.jp-name .jp-honour, .jp-events .jp-honour { color: #707981; }
 .jp-name h2 b { font-weight: normal; display: inline-block; max-width: 100%; }
 .jp-name small { font-size: 15px; white-space: nowrap; }
 .jp-addendum { font: 17px/1.45 "Kaiti SC","STKaiti",KaiTi,serif; color: #394957; }
@@ -304,7 +305,9 @@ span.jiapu-icon { pointer-events: none; }
 .kin-columns .kin-name small { margin-inline: -.2em; }
 .kin-title:empty { display: none; }
 .kin-parent { color: #374555; }
-.timeline-shell .kin-reset, .timeline-shell .kin-steps button { font: 12px/1.5 system-ui,sans-serif; }
+.kin-group[data-order] .kin-heading { position: sticky; top: 0; z-index: 2; background: var(--paper, white); padding-block: 3px; }
+.timeline-shell .kin-save, .timeline-shell .kin-reset, .timeline-shell .kin-steps button { font: 12px/1.5 system-ui,sans-serif; }
+#timeline-detail-header button.kin-save { background: var(--blue); color: white; border-radius: 4px; padding: 3px 6px; }
 .timeline-shell button.kin-grip { min-width: 26px; cursor: grab; touch-action: none; user-select: none; color: #435a6c; font: 13px system-ui,sans-serif; }
 .kin-grip span { pointer-events: none; }
 #timeline-detail-header button.kin-grip:hover, .kin-grip[aria-expanded="true"] { background: #ffffff50; text-decoration: none; }
@@ -316,7 +319,8 @@ span.jiapu-icon { pointer-events: none; }
 .kin-grabbed .kin-grip { cursor: grabbing; }
 .kin-before { box-shadow: 0 -3px var(--blue); }
 .kin-after { box-shadow: 0 3px var(--blue); }
-.kin-status:not(.kin-error) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.kin-status:empty { display: none; }
+.kin-status:not(.kin-error) { flex-basis: 100%; color: var(--muted); font: 12px/1.5 system-ui,sans-serif; }
 .kin-error { font: 13px/1.4 system-ui,sans-serif; color: #9b2831; }
 #timeline-evidence { margin-top: 20px; border-top: 1px solid var(--rule); font-size: 13px; }
 #timeline-evidence summary { cursor: pointer; padding: 13px 0; color: var(--blue); }
@@ -373,6 +377,18 @@ span.jiapu-icon { pointer-events: none; }
 .jp-events .jp-notices { padding-bottom: 6px; }
 .jp-events .jp-pending { display: inline; color: #80552d; font: 12px var(--song); }
 .jp-events .jp-notices > span { display: block; }
+#timeline-detail-header .jp-band {
+  display: inline-block; margin: 2px 3px 2px 0; padding: 1px 8px; border-radius: 6px;
+  background: var(--band); color: #17232b; border: 1px solid #17232b25;
+  font: inherit; line-height: 1.45; cursor: pointer;
+}
+#timeline-detail-header .jp-band[aria-pressed="false"] {
+  background: transparent; color: #526168; border: 1px dashed #76848b;
+  box-shadow: inset 3px 0 var(--band);
+}
+#timeline-detail-header .jp-band:hover { outline: 1px solid #526168; text-decoration: none; }
+.jp-events .jp-band-row details { display: inline; }
+.jp-events .jp-band-row summary { display: inline-block; padding: 0 9px 0 2px; min-width: 24px; }
 #timeline-detail-header .jp-events details { margin: 0; padding: 0; background: transparent; border: 0; }
 .jp-events summary { display: block; cursor: pointer; font: inherit; color: inherit; }
 .jp-events summary::-webkit-details-marker { display: none; }
@@ -392,6 +408,7 @@ span.jiapu-icon { pointer-events: none; }
   .tree-footer button { padding-inline: 5px; }
   #panel-open { display: block; }
   .timeline-details { display: none; }
+  .kin-group[data-order] .kin-heading { top: 36px; }
   .timeline-details.shown {
     display: block; position: fixed; z-index: 20; inset: auto 0 0; max-height: 78dvh; border: 0;
     border-radius: 18px 18px 0 0; box-shadow: 0 -5px 36px #1c334733; padding-top: 0;

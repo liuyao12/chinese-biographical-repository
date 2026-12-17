@@ -2216,7 +2216,7 @@ def _validate_uncached(root=ROOT):
                         explicit_naming = False
                         if isinstance(basis, dict) and isinstance(basis.get('source_term'), str):
                             term = basis['source_term']
-                            explicit_naming = bool(re.search(r'(?:諡|謚)(?:為|爲|曰)?' + re.escape(h['title']), term))
+                            explicit_naming = bool(re.search(r'(?:諡|謚|谥)(?:為|爲|为|曰)?' + re.escape(h['title']), term))
                             named = re.search(r'立號曰[「『]?' + re.escape(h['title']) + r'[」』]?', term)
                             death = basis.get('death_term')
                             if named and isinstance(death, str) and death and death in term:

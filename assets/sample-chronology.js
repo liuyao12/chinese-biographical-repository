@@ -674,7 +674,7 @@ export const chronology = {
   "qwt_zhw_3ki_AИE": {"label":"李祐","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":643,"era":"貞觀十七年","references":["舊76:47"]}},
   "qwt_zhw_3ki_AИD": {"label":"李愔","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":667,"era":"乾封二年","references":["舊76:50"]}},
   "qwt_zhw_3ki_AИK": {"label":"李惲","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":674,"era":"上元元年","references":["舊76:53"]}},
-  "qwt_zhw_3ki_AИF": {"label":"李貞","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":688,"era":"垂拱四年九月","references":["舊6:67"]}},
+  "qwt_zhw_3ki_AИF": {"label":"李貞","paragraph":"c-epitaph-lizhen-excerpts:p000","event":"le-lizhen-epitaph-death","death":{"year":686,"era":"垂拱二年九月十一日","note":"暫取較早的越王誌。誌亦記開元六年詔陪葬，係事後追述。《舊唐書》則繫於垂拱四年九月。","alternatives":[{"year":688,"era":"垂拱四年九月","references":["舊6:67"]}]}},
   "qwt_zhw_3ki_AИG": {"label":"李囂","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":632,"era":"貞觀六年","references":["舊76:66"]}},
   "qwt_zhw_3ki_AИM": {"label":"李簡","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":631,"era":"貞觀五年","references":["舊76:69"]}},
   "qwt_zhw_3ki_AИJ": {"label":"李明","paragraph":"c-jiutangshu-076-guanlong:sons","death":{"year":682,"era":"永淳元年","references":["通203:50","舊76:75"],"note":"《通鑑》繫逼令自殺事於永淳元年。本傳載降封零陵王後徙黔州，所據本年號作「永崇」。"}},

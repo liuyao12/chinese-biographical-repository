@@ -11,7 +11,8 @@
     "高祖",
     "高祖太武皇帝",
     "高祖武皇帝",
-    "武皇帝"
+    "武皇帝",
+    "神尧皇帝"
   ],
   "titles": [
     {
@@ -63,7 +64,73 @@
       "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-gao-zu-didao",
+      "person_id": "qwt_zhw_3ki_A",
+      "relation": "ancestral_origin",
+      "place": {
+        "source_name": "隴西狄道",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "隴西狄道",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": "本紀明言其先，與兩誌狄道同。與新書成紀分存，不據此斷實居。",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-001",
+          "chapter_id": "c-jiutangshu-001-imperial",
+          "source_id": "s-jiutangshu-001-imperial-d9dad87d92de",
+          "paragraph_id": "c-jiutangshu-001-imperial:l017-c000",
+          "person_mention_id": "c-jiutangshu-001-imperial:l017-c000:m0015",
+          "quote_passage_ref": "data/corpus/jiutangshu/001-imperial.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "qualifiers": {
+        "subject_scope": "ancestors_unspecified",
+        "ancestor_person_id": null,
+        "generation_distance": null
+      },
+      "term": "隴西狄道",
+      "quote": "髙祖神堯大聖大光孝皇帝姓李氏諱淵其先隴西狄道人凉武昭王暠七代孫也暠生歆歆生重耳仕魏為弘農太守重耳生熙為金門鎮將領豪傑鎮武川因家焉儀鳳中追尊宣皇帝熙生天錫仕魏為幢主大綂中贈司空儀鳳中追尊光皇帝皇祖諱虎後魏左僕射封隴西郡公與周文帝及太保李弼大司馬獨孤信等以功㕘佐命當時稱為八柱國家仍賜姓大野氏周受禪追封唐國公謚曰襄至隋文帝作相還復本姓武徳初追尊景皇帝廟號太祖陵曰永康皇考諱昞周安州總管柱國大將軍襲唐國公謚曰仁武徳初追尊元皇帝廟號世祖陵曰興寧髙祖以周天和元年生於長安七嵗襲唐國公及長倜儻豁達任性真率寛仁容衆無貴賤咸得其歡心隋受禪補千牛備身"
+    },
+    {
+      "id": "pa-gao-zu-chengji",
+      "person_id": "qwt_zhw_3ki_A",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "隴西成紀",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "隴西成紀",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": "新書紀首地望。舊書作其先隴西狄道人。參《晉書》卷八十七李暠傳與《史記》卷一〇九李廣傳，地望同異不足證世系或修史動機。",
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-001",
+          "chapter_id": "c-xintangshu-001-guanlong",
+          "source_id": "s-xintangshu-001-guanlong-ws2017024",
+          "paragraph_id": "c-xintangshu-001-guanlong:origins",
+          "person_mention_id": "c-xintangshu-001-guanlong:origins:m0012",
+          "quote_passage_ref": "data/corpus/xintangshu/001-guanlong.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "隴西成紀",
+      "quote": "高祖神堯大聖大光孝皇帝諱淵，字叔德，姓李氏，隴西成紀人也。"
+    }
+  ],
   "occurrences": [
     {
       "number": 1,
@@ -102,6 +169,45 @@
       "quote_span": [
         0,
         116
+      ]
+    },
+    {
+      "number": 1,
+      "category": "",
+      "title": "《新唐書》高祖紀宗系選段",
+      "paragraph_id": "c-xintangshu-001-guanlong:origins",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-001-guanlong:origins"
+      ],
+      "mention_ids": [
+        "c-xintangshu-001-guanlong:origins:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-001-guanlong:origins:m0012": "c-xintangshu-001-guanlong:origins"
+      },
+      "mention_id": "c-xintangshu-001-guanlong:origins:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-001-guanlong:origins:m0012",
+          "mention_ids": [
+            "c-xintangshu-001-guanlong:origins:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-001",
+      "chapter_id": "c-xintangshu-001-guanlong",
+      "source_id": "s-xintangshu-001-guanlong-ws2017024",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/001-guanlong.json",
+      "quote_span": [
+        0,
+        29
       ]
     },
     {
@@ -399,6 +505,45 @@
     {
       "number": null,
       "category": "",
+      "title": "越王李貞墓誌",
+      "paragraph_id": "c-epitaph-lizhen-excerpts:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-lizhen-excerpts:p000"
+      ],
+      "mention_ids": [
+        "c-epitaph-lizhen-excerpts:p000:m0021"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-lizhen-excerpts:p000:m0021": "c-epitaph-lizhen-excerpts:p000"
+      },
+      "mention_id": "c-epitaph-lizhen-excerpts:p000:m0021",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-lizhen-excerpts:p000:m0021",
+          "mention_ids": [
+            "c-epitaph-lizhen-excerpts:p000:m0021"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-lizhen",
+      "book_id": "b-epitaph-lizhen-excerpts",
+      "chapter_id": "c-epitaph-lizhen-excerpts",
+      "source_id": "s-epitaph-lizhen-excerpts-wp88835388",
+      "work_title": "越王李貞墓誌",
+      "chapter_ref": "data/corpus/epitaph-lizhen/excerpts.json",
+      "quote_span": [
+        0,
+        125
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
       "title": "文安縣主墓誌",
       "paragraph_id": "c-epitaph-wenan-excerpts:head",
       "count": 1,
@@ -453,6 +598,13 @@
       "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
     },
     {
+      "chapter_id": "c-epitaph-lizhen-excerpts",
+      "work_id": "w-epitaph-lizhen",
+      "book_id": "b-epitaph-lizhen-excerpts",
+      "source_id": "s-epitaph-lizhen-excerpts-wp88835388",
+      "chapter_ref": "data/corpus/epitaph-lizhen/excerpts.json"
+    },
+    {
       "chapter_id": "c-epitaph-wenan-excerpts",
       "work_id": "w-epitaph-wenan",
       "book_id": "b-epitaph-wenan-excerpts",
@@ -493,6 +645,13 @@
       "book_id": "b-tanghuiyao-006",
       "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
       "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-001-guanlong",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-001",
+      "source_id": "s-xintangshu-001-guanlong-ws2017024",
+      "chapter_ref": "data/corpus/xintangshu/001-guanlong.json"
     },
     {
       "chapter_id": "c-xintangshu-083-guanlong",

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {localFields, readLocal, saveLocal, discardLocal} from '../assets/jiapu-local-profile.js';
 import {displayPerson, eventColor, profilePanel, profileEditor, relativesHTML} from '../assets/jiapu-profile-panel.js';
-import {orderedKin, readKinOrder, saveKinOrder} from '../assets/jiapu-kin-order.js';
+import {applyKinOrders, orderedKin, readKinOrder, saveKinOrder} from '../assets/jiapu-kin-order.js';
 import {toTreePerson} from '../assets/jiapu/layout/cbr-tree.js';
 
 const profile = {
@@ -47,6 +47,24 @@ test('kin order stays on this device, isolated by profile and group, and never a
   saveKinOrder(profile.id,'children',[]);
   assert.equal(store.size,0);
   assert.match(relativesHTML(source,()=>null),/data-kin="one".*data-kin="new".*data-kin="two"/);
+});
+
+test('saved card order maps to layout IDs without inserting absent relatives or changing parentage', t => {
+  const data = new Map();
+  const previous = global.window;
+  global.window = {localStorage:{getItem:k=>data.get(k), setItem:(k,v)=>data.set(k,v)}};
+  t.after(() => {global.window=previous;});
+  const people = Object.fromEntries(['parent','a','b','c','d','x','y'].map(id =>
+    [id, {id, cbrPersonId:'src-'+id, children:[], spouses:[], gender:'male'}]));
+  Object.assign(people.parent,{children:['a','b','c','d'], spouses:['x','y']});
+  for (const id of ['c','d']) people[id].adoptiveFatherIds=['parent'];
+  saveKinOrder('src-parent','children',['src-b','missing','src-a']);
+  saveKinOrder('src-parent','adopted_children',['src-d','src-c']);
+  saveKinOrder('src-parent','spouses',['src-y','src-x']);
+  applyKinOrders(people);
+  assert.deepEqual(people.parent.childOrder,['b','a','d','c']);
+  assert.deepEqual(people.parent.children,['a','b','c','d']);
+  assert.deepEqual(people.parent.spouses,['y','x']);
 });
 
 test('local changes preserve CBR identity, kin links and citations and follow later corrections', t => {

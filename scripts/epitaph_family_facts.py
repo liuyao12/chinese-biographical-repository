@@ -24,6 +24,9 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'lizhen_reburial':
+  validate_lizhen(c,rs,b)
+  return
  if b.get('kind') == 'xue_chongyun_household':
   try:from .web_inscription_excerpts import validate_chongyun_household
   except ImportError:from web_inscription_excerpts import validate_chongyun_household
@@ -126,3 +129,33 @@ def _valid(c,rs,b):
  addresses=[a for r in rs if r['record_type']=='person_address_assertion_set'for a in r['assertions']];assert len(addresses)==2
  for relation,place,term in [('biographical_origin',hit['origin'],hit['origin']),('burial_place','舊墓在贛令墓之後','葬于舊墓在贛令墓之後')]:
   a,=[a for a in addresses if a['relation']==relation];assert a['person_id']==I('head')and a['place']=={'source_name':place,'place_id':None,'modern_identification':None}and a['source_term']==term and a['date_expression']is None and 'normalized_date'not in a;evidence(a['evidence'][0],'head')
+
+
+def validate_lizhen(chapter, records, binding):
+    """Keep the reported death distinct from rehabilitation and reburial."""
+    (paragraph,) = chapter['paragraphs']
+    text = paragraph['text']
+    assert binding['paragraph_id'] == paragraph['id']
+    assert binding['source_id'] == chapter['source_id']
+    assert hashlib.sha256(text.encode()).hexdigest() == binding['paragraph_sha256']
+    assert text.startswith('王讳贞，字贞，陇西狄道人也。')
+    assert '以垂拱二年九月十一日遇害，薨于州馆，春秋六十二。' in text
+    subject = next(m for m in paragraph['mentions'] if m['start'] == 2 and m['surface'] == '贞')
+    (death,) = [e for r in records for e in r.get('events', [])]
+    (address,) = [a for r in records for a in r.get('assertions', [])]
+    (age,) = chapter['annotation']['age_assertions']
+    for fact in (death, address, age):
+        assert fact['person_id'] == subject['person_id']
+        (evidence,) = fact['evidence']
+        assert evidence['person_mention_id'] == subject['id']
+        assert evidence['paragraph_id'] == paragraph['id'] and evidence['quote'] == text
+    assert address['relation'] == 'biographical_origin' and address['place']['source_name'] == '陇西狄道'
+    assert death['event_type'] == 'death' and death['date_expression'] == '垂拱二年九月十一日'
+    assert death['normalized_date']['year'] == 686 and age['value'] == 62
+    assert age['age_context']['life_event_id'] == death['id']
+    parts = death['epitaph_date_parts']
+    assert (parts['month'], parts['day']) == (9, 11)
+    for anchor, literal in [(parts['month_anchor'], '九月'), (parts['day_anchor'], '十一日'),
+                            (death['source_anchor'], '薨')]:
+        assert anchor['paragraph_id'] == paragraph['id']
+        assert text[anchor['start']:anchor['end']] == anchor['surface'] == literal

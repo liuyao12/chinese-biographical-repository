@@ -1,5 +1,6 @@
 import {recordAliases} from '../assets/name-components.js';
 import {chronologyWitnesses} from '../assets/sample-chronology.js';
+import {chronologyReading} from '../assets/directory-reading.js';
 import {lifeYearLabel} from '../assets/person-life.js';
 
 // References only. Do not copy source text or treat an identification as
@@ -53,6 +54,16 @@ export function chronologySources(p, own, life, summary, editorial) {
           'unresolved' : decision.preferred_event_id === e.id ? 'preferred' : 'alternative');
       });
       attach(key,claims.flatMap(r => r.evidence || []));
+      const readingWithEvent = chronologyReading(p);
+      if (readingWithEvent?.event && claims.some(e => e.id === readingWithEvent.event)) {
+        for (const alt of readingWithEvent[kind]?.alternatives || []) {
+          for (const ref of alt.references || []) {
+            const [page,revision,line,heading] = chronologyWitnesses[ref];
+            (sources[key] ||= []).push({page,revision,line,heading,
+              note:'異記 ' + alt.year + (alt.era ? '（' + alt.era + '）' : '')});
+          }
+        }
+      }
     }
   }
   attach('ages',life.ages.flatMap(a => a.evidence || []));

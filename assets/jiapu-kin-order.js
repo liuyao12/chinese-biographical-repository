@@ -1,9 +1,13 @@
 import {t} from './i18n.js';
+import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
 
 // A preference can only permute existing relatives within one list.
 // New relatives keep their current CBR positions and removed IDs disappear.
 const key = (id, group) => 'ren-wen:jiapu:order:v1:' + id + ':' + group;
+const previews = new Map();
 export function readKinOrder(id, group) {
+  const preview = previews.get(key(id, group));
+  if (preview) return preview;
   try {
     const value = JSON.parse(window.localStorage.getItem(key(id, group)));
     return Array.isArray(value) ? value.filter(id => typeof id === 'string') : [];
@@ -21,11 +25,40 @@ export function orderedKin(rows, order) {
 export function saveKinOrder(id, group, ids) {
   if (ids.length) window.localStorage.setItem(key(id, group), JSON.stringify(ids));
   else window.localStorage.removeItem(key(id, group));
+  previews.delete(key(id, group));
 }
 
-export function enableKinOrder(section, id) {
+// Operate on the fresh tree projection only. Orders use CBR identifiers,
+// whereas the layout uses its own IDs and may have only a branch loaded.
+export function applyKinOrders(people, profiles = new Map()) {
+  for (const p of Object.values(people)) {
+    const id = p.cbrPersonId;
+    const relative = treeId => ({id:people[treeId].cbrPersonId, treeId});
+    if (p.spouses.length > 1) {
+      const order = readKinOrder(id, 'spouses');
+      if (order.length) p.spouses = orderedKin(p.spouses.map(relative), order).map(row => row.treeId);
+    }
+    if (p.children.length < 2) continue;
+    const children = readKinOrder(id,'children'), adopted = readKinOrder(id,'adopted_children');
+    // A partially opened family may lack the younger dated brother used by
+    // the exporter to place a daughter. Keep the full roster's ordering.
+    const roster = profiles.get(id)?.family?.children || [];
+    const partial = roster.length > p.children.length;
+    if (!partial && !children.length && !adopted.length) continue;
+    const sorted = sortSiblingEntries(p.children.map(child => ({
+      id:child, viaAdoption:people[child].adoptiveFatherIds?.includes(p.id)
+    })), people);
+    let rows = sorted.map(row => relative(row.id));
+    if (partial) rows = orderedKin(rows, roster.map(row => row.id));
+    for (const order of [children, adopted]) rows = orderedKin(rows, order);
+    if (rows.some((row,i) => row.treeId !== sorted[i].id)) p.childOrder = rows.map(row => row.treeId);
+  }
+}
+
+export function enableKinOrder(section, id, onChange) {
   const list = section.querySelector('.kin-list');
   const reset = section.querySelector('.kin-reset');
+  const save = section.querySelector('.kin-save');
   const status = section.querySelector('[role="status"]');
   const group = section.dataset.order;
   const panel = section.closest('.timeline-details');
@@ -34,19 +67,32 @@ export function enableKinOrder(section, id) {
   const close = () => {
     for (const row of rows()) grip(row).setAttribute('aria-expanded', 'false');
   };
-  function commit(next, focus) {
-    const original = next.every((row, i) => Number(row.dataset.index) === i);
+  const pref = key(id, group);
+  save.hidden = !previews.has(pref);
+  function commit() {
+    const order = previews.get(pref);
+    if (!order) return;
     try {
-      saveKinOrder(id, group, original ? [] : next.map(row => row.querySelector('a').dataset.kin));
+      saveKinOrder(id, group, order);
     } catch {
       status.classList.add('kin-error');
       status.textContent = t('Could not save the order on this device.');
       return;
     }
+    save.hidden = true;
+    status.classList.remove('kin-error');
+    status.textContent = t(order.length ? 'Order saved on this device' : 'Reset order');
+  }
+  save.addEventListener('click', commit);
+  function previewOrder(next, focus) {
+    const original = next.every((row, i) => Number(row.dataset.index) === i);
+    previews.set(pref, original ? [] : next.map(row => row.querySelector('a').dataset.kin));
     list.replaceChildren(...next);
     reset.hidden = original;
+    save.hidden = false;
     status.classList.remove('kin-error');
-    status.textContent = t(original ? 'Reset order' : 'Order saved on this device');
+    status.textContent = '';
+    onChange?.();
     grip(focus).focus({preventScroll:true});
     focus.scrollIntoView({block:'nearest'});
   }
@@ -55,12 +101,13 @@ export function enableKinOrder(section, id) {
     if (to < 0 || to >= next.length || next[to] === row) return;
     next.splice(next.indexOf(row), 1);
     next.splice(to, 0, row);
-    commit(next, row);
+    previewOrder(next, row);
   }
   reset.addEventListener('click', () => {
     close();
     const original = rows().sort((a,b) => a.dataset.index - b.dataset.index);
-    commit(original, original[0]);
+    previewOrder(original, original[0]);
+    commit();
   });
   list.addEventListener('keydown', e => {
     if (!e.target.matches('.kin-grip')) return;

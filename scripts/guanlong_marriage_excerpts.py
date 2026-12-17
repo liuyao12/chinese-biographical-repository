@@ -4,6 +4,9 @@ from collections import Counter
 
 
 CLAUSES = {
+    'runan': [
+        ('father', '汝南郡公主', '皇帝', '皇帝之第三女', 3, 'daughters_of_parent'),
+    ],
     'changle': [
         ('father', '麗質', '皇帝', '皇帝之第五女', 5, 'daughters_of_parent'),
         ('spouse', '長樂郡公主', '長孫衝', '降殯於宗正少卿、河南長孫衝', None, None),
@@ -47,6 +50,15 @@ def validate(chapter, records, binding):
         observed.append((claim['predicate'], subject['surface'], other['surface'], term,
                          order.get('ordinal'), order.get('scope')))
     assert Counter(observed) == Counter(CLAUSES[binding['layout']])
+    if binding['layout'] == 'runan':
+        # The draft ends at the date and a lacuna. It supplies no death verb.
+        assert 'person_life_event_assertion_set' not in by_type
+        assert not chapter['annotation'].get('age_assertions')
+        (origin,) = by_type['person_address_assertion_set']['assertions']
+        assert origin['person_id'] == subject['person_id']
+        assert origin['relation'] == 'biographical_origin'
+        assert origin['place']['source_name'] == '隴西狄道' and '隴西狄道人' in p['text']
+        return
     death, = by_type['person_life_event_assertion_set']['events']
     assert death['event_type'] == 'death'
     age, = chapter['annotation']['age_assertions']

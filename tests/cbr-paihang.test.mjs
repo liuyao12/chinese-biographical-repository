@@ -47,7 +47,7 @@ test('the complete Taizong roster mixes dated daughters and starts undated siste
   await tree.expand(id,{});
   const db = tree.project();
   const expected = (await read(id)).family.children.map(row => row.id);
-  assert.deepEqual(expected.slice(7,10), [id+'F',id+'R',id+'Ψ']);
+  assert.deepEqual(expected.slice(3,10), ['B','R','E','D','K','F','Ψ'].map(s => id+s));
   assert.equal(new Set(expected.map(i => i.slice(id.length))).size, expected.length);
   assert(expected.every(i => i.startsWith(id) && i.length === id.length + 1));
   for (const showTimeline of [false,true]) {
@@ -56,7 +56,7 @@ test('the complete Taizong roster mixes dated daughters and starts undated siste
     assert.deepEqual(children.map(n => db.people[n.id].cbrPersonId), expected);
     if (!showTimeline) continue;
     const years = children.map(n => n.timelineStartYear);
-    assert.equal(years[8], 621);
+    assert.equal(years[4], 621);
     assert.equal(years[9], 628);
     assert.equal(years[15], years[0]);
     assert.ok(years.at(-1) <= 650);
