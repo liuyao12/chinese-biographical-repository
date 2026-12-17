@@ -1,5 +1,6 @@
 import {formalTitle, recordedNaming, hereditaryHeadingTitle} from '../assets/formal-title.js';
 import {compactYears} from '../assets/year-display.js';
+import {dateDetail} from '../assets/event-date.js';
 import {chronologySources} from './chronology_sources.mjs';
 import {honours, nameTransitions, personalEvents} from './timeline_history.mjs';
 import fs from 'node:fs/promises';
@@ -77,9 +78,11 @@ function boundedTitleHoldings(profile, own, titleDynasties) {
     const start = titleYear(holding.effective_period?.start);
     const end = titleYear(holding.effective_period?.end);
     if (start === null || end === null || end < start) continue;
+    const detail = dateDetail(holding.effective_period.start.date_expression);
     const dynasty = titleDynasties.get(titleClaimKey('holding', holding))?.dynasty;
     rows.push({
       id: holding.id, title: holding.title, kind: holding.kind, start_year: start, end_year: end,
+      ...(detail ? {start_date:detail} : {}),
       ...(dynasty ? {dynasty} : {})
     });
   }

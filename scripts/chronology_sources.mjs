@@ -2,6 +2,7 @@ import {recordAliases} from '../assets/name-components.js';
 import {chronologyWitnesses} from '../assets/sample-chronology.js';
 import {chronologyReading} from '../assets/directory-reading.js';
 import {lifeYearLabel} from '../assets/person-life.js';
+import {dateDetail} from '../assets/event-date.js';
 
 // References only. Do not copy source text or treat an identification as
 // evidence for an independently supplied date.
@@ -54,6 +55,14 @@ export function chronologySources(p, own, life, summary, editorial) {
           'unresolved' : decision.preferred_event_id === e.id ? 'preferred' : 'alternative');
       });
       attach(key,claims.flatMap(r => r.evidence || []));
+      // Some marked imperial births normalize only a year but the bounded
+      // birth expression itself gives the lunar month and sometimes the day.
+      if (kind === 'birth') {
+        const details = new Set(claims.filter(e => e.event_type === 'birth' &&
+          e.source_anchor?.surface === e.source_term && /月[^月]{0,12}生/u.test(e.source_term))
+          .map(e => dateDetail(e.source_term)).filter(Boolean));
+        if (details.size && !dateDetail(date.source_date)) date.date_detail = [...details].join('／');
+      }
       const readingWithEvent = chronologyReading(p);
       if (readingWithEvent?.event && claims.some(e => e.id === readingWithEvent.event)) {
         for (const alt of readingWithEvent[kind]?.alternatives || []) {

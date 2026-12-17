@@ -4,13 +4,38 @@ import {readFile} from 'node:fs/promises';
 import {timelineProfile} from '../assets/cbr-timeline-events.js';
 import {toTreePerson} from '../assets/jiapu/layout/cbr-tree.js';
 import {treeOrigin} from '../assets/jiapu-places.js';
-import {eventColor,eventGroup,eventTimeline} from '../assets/jiapu-profile-events.js';
+import {eventColor,eventGroup,eventTimeline,profileRows} from '../assets/jiapu-profile-events.js';
+import {dateDetail,vitalDate} from '../assets/event-date.js';
 import {lifetimeTitle,personAt} from '../assets/jiapu-as-of.js';
 import {formalTitle} from '../assets/formal-title.js';
 
 const root = 'qwt_zhw_3ki_A';
 const read = async file => JSON.parse(await readFile(new URL('../data/corpus/'+file+'.json',import.meta.url),'utf8'));
 const load = async suffix => timelineProfile(await read('summaries/'+root+suffix));
+
+test('subyear dates follow the exact event and preserve the calendar of the witness',async () => {
+  const emperor = await load('И'), p = toTreePerson(emperor);
+  assert.deepEqual(profileRows(p,emperor).filter(r=>r.when).map(r=>[r.when,r.label]),[
+    ['十二月戊午','生'],['三月','趙國公'],['六月庚辰','秦王'],['六月甲子','皇太子'],
+    ['八月癸亥','皇帝'],['五月己巳','卒']]);
+  assert.equal(vitalDate({...p,dYear:'650'},emperor,'death'),'');
+  assert.equal(vitalDate({...p,bDate:'正月'},emperor,'birth'),'正月');
+  assert.equal(dateDetail('泰和六年閏月丙寅朔十二日丁丑'),'閏月丙寅朔十二日丁丑');
+  assert.equal(dateDetail('某年閏四月'),'閏四月');
+  assert.equal(dateDetail('六月甲戌朔'),'六月甲戌朔');
+  assert.equal(dateDetail('圍趙十月而下之'),'');
+  assert.equal(dateDetail('據五月卒齡推算'),'');
+  const changle = await load('ИR');
+  const rows = profileRows(toTreePerson(changle),changle);
+  assert.deepEqual(rows.map(r=>[r.start,r.when,r.label]),[
+    [621,'','生'],[633,'','與長孫沖成婚'],[643,'八月十日','卒']]);
+  for (const id of ['2mj_6rl_6xs','q7m_r8k_2vn_ABAEB']) {
+    const profile = timelineProfile(await read('summaries/'+id));
+    const wedding = profileRows(toTreePerson(profile),profile).find(r=>r.start===562 && r.label.endsWith('成婚'));
+    assert.equal(wedding.when,'七月己丑');
+    assert.equal(wedding.evidence[0].paragraph_id,'c-chenshu-003-wang-empress-marriage-annal:p001');
+  }
+});
 
 test('inscriptions distinguish direct county claims from inherited ones',async () => {
   const index = await read('person-places');

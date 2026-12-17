@@ -6,6 +6,7 @@ import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineURL} from './cbr-family-timeline.js';
 import {eventTimeline} from './jiapu-profile-events.js';
 import {lifetimeTitle} from './jiapu-as-of.js';
+import {vitalDate} from './event-date.js';
 import {collectionKeys,jiapuEventIndex} from './jiapu-event-index.js';
 import {publishedYear, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {sortSiblingEntries} from './jiapu/layout/sibling-order.js';
@@ -116,8 +117,8 @@ function personDates(p, profile) {
   }
   const inferred = profile.life?.birth?.some(row => row.status === 'editorial_derivation')
     && p.bYear && String(p.bYear) === publishedYear(profile.life.birth);
-  const birth = [(inferred ? '約' : '') + yearWithCycle(p.bYear),p.bDate || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
-  const death = [yearWithCycle(p.dYear),p.dDate || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
+  const birth = [(inferred ? '約' : '') + yearWithCycle(p.bYear),vitalDate(p,profile,'birth') || (!p.bYear && sourceDate('birth')),p.bPlace].filter(Boolean).join(' ');
+  const death = [yearWithCycle(p.dYear),vitalDate(p,profile,'death') || (!p.dYear && sourceDate('death')),p.dPlace].filter(Boolean).join(' ');
   const layoutBirth = !profile.life?.birth?.length && Number(p.bYear) === profile.sampleBirth?.[0];
   const age = p.age || (!layoutBirth && calculatedAge(p.bYear,p.dYear));
   const item = (label,value) => value ? '<span>' + ui(label) + ' <b>' + h(value) + '</b></span>' : '';

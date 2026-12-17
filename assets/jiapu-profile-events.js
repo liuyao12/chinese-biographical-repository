@@ -7,6 +7,7 @@ import {t,ui} from './i18n.js';
 import {getEventColors,normalizeEventColorName} from './jiapu/layout/event-colors.js';
 import {nextYear,validYear} from './jiapu-as-of.js';
 import {publishedYear} from './jiapu/layout/cbr-tree.js';
+import {dateDetail,vitalDate} from './event-date.js';
 import {ageNumeral,calculatedAge,yearCycle} from './year-display.js';
 
 const honour = {posthumous_naming:'諡',posthumous_enfeoffment:'追封',posthumous_grant:'贈'};
@@ -82,7 +83,7 @@ export function profileRows(p,profile) {
     const derived = kind === 'birth' && dates.some(d => d.status === 'editorial_derivation') &&
       value === publishedYear(dates);
     add(Number(value),t(kind === 'birth' ? 'Birth' : 'Death') + (place ? '於' + place : ''),
-      {order,derived,vital:kind,evidence,sample,collection:collectionKeys[profile.id],
+      {order,derived,vital:kind,when:vitalDate(p,profile,kind),evidence,sample,collection:collectionKeys[profile.id],
        note:date || compactYears(ownDate?.source_date),local:!!(date || place || (!same && !sample && value))});
   }
 
@@ -117,12 +118,17 @@ export function profileRows(p,profile) {
         evidence:profile.timeline_sources?.[alias.type+':'+alias.value]});
   }
   for (const row of profile.person_events || []) {
-    add(row.year,[row.kind || other[row.type],row.title].filter(Boolean).join(' '),
-      {order:row.type === 'burial' ? 7 : 3,evidence:[row],note:row.date});
+    if (row.type === 'title_start' && p.events?.some(e => !e.posthumous && !e.id?.startsWith('local-') && e.startYear === row.year &&
+        e.title?.replace(/^\[[^\]]+\]/u,'') === row.title)) continue;
+    const spouse = row.spouse_id && profile.family?.spouses?.find(r => r.id === row.spouse_id);
+    const partner = spouse?.label?.match(/氏〔([^，〕]*公主)/u)?.[1] || spouse?.label?.split(/[（〔]/u)[0];
+    const label = row.type === 'marriage' ? (partner ? '與' + partner + '成婚' : '成婚')
+      : [row.kind || other[row.type],row.title].filter(Boolean).join(' ');
+    add(row.year,label,{order:row.type === 'burial' ? 7 : 3,evidence:[row],note:row.date,when:dateDetail(row.date)});
   }
   for (const row of profile.posthumous_events || []) {
     add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],honour:true,
-      color:eventColor({name:'追'}),note:row.source_term});
+      color:eventColor({name:'追'}),note:row.source_term,when:dateDetail(row.source_term)});
   }
   for (const event of p.events || []) {
     if (event.holdingMode || event.nameChange || linked.has(event)) continue;
@@ -136,10 +142,14 @@ export function profileRows(p,profile) {
     const label = event.posthumous ? (/帝$|^(追|贈|諡)/.test(title) ? title : '追' + title)
       : title && title !== event.name ? title : event.name;
     const notice = event.name === '太子' && label === '太子' && !event.id?.startsWith('local-') ? '皇太子' : label;
+    const start = !event.posthumous && !event.id?.startsWith('local-') && profile.person_events?.find(r =>
+      r.type === 'title_start' && r.year === event.startYear && event.title?.replace(/^\[[^\]]+\]/u,'') === r.title);
+    const evidence = event.evidence || profile.timeline_sources?.[event.cbrHoldingId];
     add(event.startYear,notice,{order:event.posthumous ? 6 : 2,
+      when:event.startDate || event.evidence?.find(r=>r.start_date)?.start_date || dateDetail(start?.date),
       end:event.endYear,color:eventColor(event),passages:event.passages,band:event,honour:!eventGroup(event),
       sample:event.source,collection:event.collection,local:event.id?.startsWith('local-'),
-      evidence:event.evidence || profile.timeline_sources?.[event.cbrHoldingId]});
+      evidence:start ? [start,...(evidence || [])] : evidence});
   }
   return rows.sort((a,b) => (a.start ?? Infinity) - (b.start ?? Infinity) || a.order-b.order);
 }
@@ -150,7 +160,8 @@ function evidenceLinks(row) {
       const title = e.page.replace(' (維基文庫點校本)/',' · ');
       return '<a href="https://zh.wikisource.org/w/index.php?oldid=' + encodeURIComponent(e.revision) +
         '">' + h(title) + '</a>（原始碼第' + h(e.line) + '行' +
-        (e.heading ? '，年題第' + h(e.heading) + '行' : '') + '）';
+        (e.heading ? '，年題第' + h(e.heading) + '行' : '') +
+        (e.month_line ? '，月分見第' + h(e.month_line) + '行' : '') + '）';
     }
     if (e.url?.startsWith('https://')) return '<a href="' + h(e.url) + '">' + h(e.label.replace(/(\d{4})年(\d+)月(\d+)日/g,'$1.$2.$3')) + '</a>';
     const url = e.table_cell_id ? nativeTableURL(e) : e.paragraph_id && sourcePassageURL(e);
@@ -176,10 +187,11 @@ function evidenceLinks(row) {
 const dateButton = y => '<button type="button" data-at-year="' + y + '">' + h(yearText(y)) + '</button>';
 
 function eventItem(row) {
+  const when = row.when ? '<span class="jp-event-date">' + h(row.when) + '</span>' : '';
   const status = (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
       row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
       row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' :
-      row.end !== row.start && row.evidence?.some(e=>e.scope==='start') ? '<small class="jp-pending">終期待考</small>' : '');
+      row.end !== row.start && row.evidence?.length && row.evidence.every(e=>e.scope==='start') ? '<small class="jp-pending">終期待考</small>' : '');
   const sources = evidenceLinks(row);
   if (row.band && row.start && !row.honour) {
     const kind = eventGroup(row.band);
@@ -190,12 +202,12 @@ function eventItem(row) {
       '" aria-pressed="true" title="顯示或隱藏全樹的「' + h(kind) + '」色帶" style="--band:' + row.color +
       '">' + h(caption) + '</button>';
     const text = h(row.label.slice(0,at)) + chip + h(row.label.slice(at+caption.length));
-    return '<div class="jp-band-row">' + text + status + (sources ?
+    return '<div class="jp-band-row">' + when + text + status + (sources ?
       '<details><summary aria-label="' + h(row.label) + ' ' + ui('Sources') + '"></summary><div>' +
       sources + '</div></details>' : '') + '</div>';
   }
   const text = h(row.label) + (/[。！？]$/u.test(row.label) ? '' : '。');
-  const label = (row.honour ? '<span class="jp-honour">' + text + '</span>' : text) + status;
+  const label = when + (row.honour ? '<span class="jp-honour">' + text + '</span>' : text) + status;
   return sources ? '<details><summary>' + label + '</summary><div>' + sources + '</div></details>' :
     '<span>' + label + '</span>';
 }

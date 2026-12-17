@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {indexPassageDocument} from '../assets/passage-refs.js';
+import {dateDetail} from '../assets/event-date.js';
 
 const year = y => Number.isInteger(y) && y !== 0 && Math.abs(y) <= 9999;
 const modes = new Set(['posthumous_grant','posthumous_naming','posthumous_enfeoffment']);
@@ -12,6 +13,15 @@ function singleYear(event) {
   return date.era === 'BCE' ? -date.era_year : date.era_year;
 }
 
+// A marriage must be dated in its own passage. Dates of betrothal,
+// investiture as empress, or a spouse's death are not wedding dates.
+const weddings = new Map([
+  ['a-early-tang-changle-zhangsun',['c-epitaph-changle-excerpts:grant-marry-death',633,'貞觀七年']],
+  ['a-houhan010a-yin-lihua-spouse',['c-houhanshu-010a-yin-lihua-marriage:p001',23,'更始元年六月']],
+  ['a-nan023-wanghou-annal-marriage',['c-chenshu-003-wang-empress-marriage-annal:p001',562,'天嘉三年秋七月己丑']],
+  ['a-song041-kin-003',['c-songshu-041-parents:p001',360,'升平四年']],
+]);
+
 export function personalEvents(profile, own) {
   const rows = [];
   for (const e of profile.person_events || []) {
@@ -19,6 +29,25 @@ export function personalEvents(profile, own) {
     const kind = e.event_type === 'burial' ? /改葬|合葬|歸葬|祔葬|遷葬/.exec(e.source_term)?.[0] : undefined;
     rows.push({id:e.id, type:e.event_type, year:singleYear(e), title:e.title || e.office_title,
       kind, date:e.date_expression, ...anchor(e.evidence[0])});
+  }
+  // A known day of appointment does not establish the length of a tenure.
+  for (const h of profile.titles || []) {
+    if (!own.has(h.person_id) || h.status !== 'source_attested' || !h.evidence?.length ||
+        !['grant','accession','transfer'].includes(h.mode) || !h.title) continue;
+    const {start,end} = h.effective_period || {};
+    if (start?.status !== 'source_event' || !singleYear(start) || singleYear(end) ||
+        !dateDetail(start.date_expression)) continue;
+    rows.push({id:h.id,type:'title_start',title:h.title,date:start.date_expression,
+      year:singleYear(start),...anchor(start.evidence[0])});
+  }
+  for (const r of profile.relations || []) {
+    const date = weddings.get(r.id);
+    if (!date || r.predicate !== 'spouse' || r.status !== 'source_attested') continue;
+    const evidence = r.evidence?.find(e => e.paragraph_id === date[0]);
+    const subject = own.has(r.subject_person_id);
+    if (!evidence || subject === own.has(r.object_person_id)) continue;
+    rows.push({id:r.id,type:'marriage',year:date[1],date:date[2],
+      spouse_id:subject ? r.object_person_id : r.subject_person_id,...anchor(evidence)});
   }
   return rows;
 }

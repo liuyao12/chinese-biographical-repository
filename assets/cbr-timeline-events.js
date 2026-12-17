@@ -21,6 +21,10 @@ const undatedHonours = {
 
 export function timelineProfile(profile) {
   const timelineEvents = cbrTitleEvents(profile);
+  for (const event of timelineEvents) {
+    const date = profile.title_holdings.find(h => h.id === event.cbrHoldingId)?.start_date;
+    if (date) event.startDate = date;
+  }
   for (const row of profile.posthumous_events || []) {
     if (!Number.isInteger(row.year) || !row.year) continue;
     timelineEvents.push({id:row.id, holdingMode:row.mode, name:'追', title:row.title,
