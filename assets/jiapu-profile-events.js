@@ -178,7 +178,7 @@ function evidenceLinks(row) {
     '<a href="shiji.html#chapter=6&passage=' + encodeURIComponent(id) + '">史記 ' + (i+1) + '</a>');
   const date = h(row.note || '');
   const detail = row.reference?.startsWith('https://') ? '<a href="' + h(row.reference) + '">' + date + '</a>' : date;
-  const period = row.start && row.end !== row.start ? h(yearText(row.start)) + '–' + dateButton(row.end) : '';
+  const period = !row.band && row.start && row.end !== row.start ? h(yearText(row.start)) + '–' + dateButton(row.end) : '';
   return [period,detail,...links,row.former ? '<small>原稱' + h(row.former) + '</small>' : '',
     ...(row.evidence || []).filter(e=>e.note).map(e=>'<small>'+h(e.note)+'</small>'),
     row.basis ? '<small>' + h(row.basis) + '</small>' : ''].filter(Boolean).join(' ');
@@ -190,8 +190,7 @@ function eventItem(row) {
   const when = row.when ? '<span class="jp-event-date">' + h(row.when) + '</span>' : '';
   const status = (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
       row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
-      row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' :
-      row.end !== row.start && row.evidence?.length && row.evidence.every(e=>e.scope==='start') ? '<small class="jp-pending">終期待考</small>' : '');
+      row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' : '');
   const sources = evidenceLinks(row);
   if (row.band && row.start && !row.honour) {
     const kind = eventGroup(row.band);

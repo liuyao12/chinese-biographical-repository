@@ -82,5 +82,7 @@ test('a chip identifies a shared rank without absorbing other kinds of events',a
   assert.doesNotMatch(html,/為秦王/);
   assert.match(html,/data-band="太子"[^>]*>皇太子<\/button>/);
   assert.match(html,/data-band="皇帝"[^>]*>皇帝<\/button>/);
+  assert.match(html,/八月癸亥<\/span><button [^>]*data-band="皇帝"/);
+  assert.doesNotMatch(html,/626–|618–|終期待考/);
   assert.doesNotMatch(html,/立為|即<|<\/button>位/);
 });
