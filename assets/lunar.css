@@ -42,6 +42,11 @@ h3 {font-size:1.23rem;line-height:1.6;margin:.4rem 0}
 strong {color:var(--red)}
 blockquote {margin:.8rem 0 .4rem;border-left:2px solid #bb9b79;padding-left:1rem;font-size:1.05rem}
 cite {font-style:normal;font-size:.86rem}
+.witness,.siblings {font-size:.85rem;color:var(--muted);margin-top:.85rem}
+.warning {color:var(--red);font-weight:600}
+.witness+blockquote {margin-top:.24rem}
+.siblings {display:flex;flex-wrap:wrap;gap:.3rem .8rem;border-top:1px dotted var(--line);padding-top:.55rem}
+article:target {outline:2px solid #bb9b79;outline-offset:.25rem;scroll-margin:1.5rem}
 details {font-size:.85rem;margin-top:.7rem;overflow-wrap:anywhere}
 summary {cursor:pointer;color:var(--muted)}
 footer {border-top:1px solid var(--line);margin:3rem 0;padding-top:1.2rem}

@@ -1,15 +1,17 @@
 """Chronological scan. A date mention is not itself a verified event."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import re
 from scripts.chinese_civil_years import numeral
 from .sources import heading_year
+from .chronology import switches, regime, EXCLUDED
 from .tables import CYCLE, following, resolve
 
 GZ = "(?:" + "|".join(CYCLE) + ")"
 N = "[一二三四五六七八九十]"
 MONTH = r"(?<![數餘逾凡歷積近每至今凡百千])(?:閏(?:正|十(?:有?[一二])?|[一二三四五六七八九])?|後九|後十二|正|十(?:有?[一二])?|[一二三四五六七八九臘冬腊]|[子丑寅卯辰巳午未申酉戌亥])月(?!餘|之久|之間|有餘)"
-DAY = rf"(?P<gz>{GZ})(?P<phase>[朔晦])?|(?P<invalid>[甲乙丙丁戊己庚辛壬癸][末已戍]|已[丑卯巳未酉亥])|(?P<num>初{N}日?|(?:[二三]?十|廿)[一二三四五六七八九]?日|[一二三四五六七八九]日)|(?P<edge>朔|晦)|(?P<relative>明日|翌日|越日|次日|翼日|是日)"
+VARIANT = r"(?P<variant>（[甲乙丙丁戊己庚辛壬癸]）〔[甲乙丙丁戊己庚辛壬癸]〕[子丑寅卯辰巳午未申酉戌亥])"
+DAY = rf"{VARIANT}|(?P<gz>{GZ})(?P<phase>[朔晦])?|(?P<invalid>[甲乙丙丁戊己庚辛壬癸][末已戍]|已[丑卯巳未酉亥])|(?P<num>初{N}日?|(?:[二三]?十|廿)[一二三四五六七八九]?日|[一二三四五六七八九]日)|(?P<edge>朔|晦)|(?P<relative>明日|翌日|越日|次日|翼日|是日)"
 TOKEN = re.compile(rf"(?P<month>〔[春夏秋冬]?{MONTH}〕|{MONTH})|{DAY}")
 ORD = r"(元|十有[一二三四五六七八九]|[一二三四五六七八九十]{1,3})年"
 REGNAL = re.compile(
@@ -93,6 +95,7 @@ class Context:
     last: int = None
     last_ref: str = None
     conflict: bool = False
+    year_note: str = None
 
     def reset_month(self):
         self.month = self.month_ref = self.last = self.last_ref = None
@@ -101,6 +104,7 @@ class Context:
     def setyear(self, y, pid, s, polity=None, era=None):
         self.year, self.year_ref, self.polity, self.era = y, (pid, s), polity, era
         self.conflict = False
+        self.year_note = None
         self.reset_month()
 
 
@@ -178,12 +182,26 @@ def annal_year(ctx, key, pid, s, tag, tables):
         allowed = [
             "劉宋" if v <= 3 else "南齊" if v <= 5 else "南梁" if v <= 8 else "陳"
         ]
+        if v == 6:
+            allowed.append("南齊")
+        if v == 9:
+            allowed.append("南梁")
+        if v == 1:
+            allowed.append("東晉")
+        if v == 4:
+            allowed.append("劉宋")
     if book == "beishi":
         allowed = (
             ["北魏", "東魏", "西魏"]
             if v <= 5
             else ["北齊"] if v <= 8 else ["北周"] if v <= 10 else ["隋"]
         )
+        if v == 6:
+            allowed.extend(["北魏", "東魏"])
+        if v == 9:
+            allowed.extend(["北魏", "西魏"])
+        if v == 11:
+            allowed.append("北周")
     if tag.startswith("h") and s in tables.names:
         ctx.era = s
         ctx.year = None
@@ -201,7 +219,9 @@ def annal_year(ctx, key, pid, s, tag, tables):
                 if len(near) == 1:
                     pairs = near
             p, y = pairs[0] if len(pairs) == 1 else (None, None)
+            prior_note = ctx.year_note if not m[1] else None
             ctx.setyear(y, pid, m[0], p, era)
+            ctx.year_note = prior_note
     return tag.startswith("h")
 
 
@@ -229,11 +249,22 @@ def month_value(term, ctx):
     return {"正": 1, "冬": 11, "臘": 12, "腊": 12}.get(label, numeral(label)), leap
 
 
-def date_candidates(ctx, tables):
-    polities = [ctx.polity] if ctx.polity else frames(ctx.year)
-    return [
+def date_candidates(ctx, tables, key):
+    polities = (
+        regime(key, ctx.year, ctx.month, ctx.polity) if ctx.polity else frames(ctx.year)
+    )
+    candidates = [
         r for p in polities for r in tables.months[ctx.year, p, ctx.month, ctx.leap]
     ]
+    exact = [r for r in candidates if r.era == ctx.era]
+    if (
+        exact
+        and key == "weishu-weishou-011"
+        and ctx.year in (531, 532)
+        and ctx.era in ("普泰", "中興")
+    ):
+        return exact
+    return candidates
 
 
 def classify(term, body):
@@ -256,13 +287,38 @@ def classify(term, body):
 def scan(key, blocks, ctx, tables):
     distance = 0
     frame = ctx
+    readings = (
+        switches(key, blocks) if any(p.startswith("ws-") for p, *_ in blocks) else {}
+    )
     for pid, tag, text, mentions in blocks:
         ctx = frame
+        if key.startswith("beiqishu-") and text.startswith(
+            "全文以中華書局、一九七二年"
+        ):
+            # Modern printer's date in the edition credit, retained in the witness.
+            continue
         s = mask(text)
         stripped = re.sub(r"^[0-9０-９]+[、.．　 ]*", "", s).strip()
-        if annal_year(
+        heading = annal_year(
             ctx, key, pid, text if key.startswith("zizhi") else stripped, tag, tables
-        ):
+        )
+        pending = list(readings.get(pid, ()))
+
+        def apply_readings(position):
+            while pending and pending[0][0] <= position:
+                _, term, year, polity, era, note = pending.pop(0)
+                # An in-year accession does not erase a preceding explicit
+                # month. In the Southern History one transition omits the
+                # intervening tenth month; leave its following days unplaced.
+                if ctx.year == year and key != "nanshi-009":
+                    ctx.year_ref = (pid, term)
+                    ctx.polity, ctx.era = polity, era
+                else:
+                    ctx.setyear(year, pid, term, polity, era)
+                ctx.year_note = note
+
+        apply_readings(0)
+        if heading:
             continue
         # A biographical opening may date a birth under an earlier dynasty.
         # Keep this frame local to the passage and check the explicit year cycle.
@@ -278,6 +334,11 @@ def scan(key, blocks, ctx, tables):
         tokens = []
         for m in TOKEN.finditer(s):
             a, b = m.span()
+            excluded = EXCLUDED.get(f"{pid}@{a}")
+            if excluded:
+                if excluded[0] != text[a:b]:
+                    raise ValueError((pid, a, excluded))
+                continue
             left = s[:a].rstrip()
             right = s[b:].lstrip()
             boundary = (
@@ -337,6 +398,18 @@ def scan(key, blocks, ctx, tables):
             tokens.append(m)
         for j, m in enumerate(tokens):
             a, b = m.span()
+            apply_readings(a)
+            if (
+                key == "houhanshu-006"
+                and pid.endswith(":b0006.0")
+                and m["month"]
+                and s[:a].endswith("收還延光三年")
+            ):
+                # The old edict is quoted inside a later order to withdraw it.
+                # The next paragraph continues in December of the fourth year.
+                ctx = replace(frame)
+                ctx.setyear(124, pid, "延光三年", "東漢", "延光")
+                ctx.year_note = "收還舊詔，九月丁酉指上年廢太子之日，非本年奏請之日。"
             term = m[0]
             before = s[:a]
             quoted = before.rfind("「") > before.rfind("」")
@@ -373,13 +446,13 @@ def scan(key, blocks, ctx, tables):
                     a = pos
             evidence = text[a:b]
             reason, match = None, None
-            rows = date_candidates(ctx, tables)
+            rows = date_candidates(ctx, tables, key)
             parent = None
             if m["relative"] and re.search("或今日[^。]{0,10}$", before):
                 reason = "hypothetical_example"
             elif m["relative"] and re.search("若|將必|聞卿|必有", s[b : b + 5]):
                 reason = "possible_prediction"
-            elif m["gz"] and before.endswith(("〔", "（", "(")):
+            elif m["variant"] or m["gz"] and before.endswith(("〔", "（", "(")):
                 reason = "variant"
             elif quoted:
                 reason = "embedded_speech"
@@ -441,6 +514,7 @@ def scan(key, blocks, ctx, tables):
                 quote_span=[a, end],
                 original=evidence,
                 year_ref=ctx.year_ref,
+                year_note=ctx.year_note,
                 month_ref=ctx.month_ref,
                 relative_to=parent,
                 year=row.year if row else ctx.year,
@@ -462,4 +536,5 @@ def scan(key, blocks, ctx, tables):
                 description=body[:120],
                 human_reviewed=False,
             )
+        apply_readings(len(text))
         distance += len(text)

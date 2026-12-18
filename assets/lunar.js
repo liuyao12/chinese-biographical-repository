@@ -88,7 +88,7 @@ function grid() {
   }));
   $('explain').textContent=t(month<0?'No modern equivalent assumed for these historical names.':'Counts are events per lunar day.');
 }
-async function card(e,scheduled) {
+async function card(e,scheduled,siblings) {
   const el=node('article');
   el.id=e.id;
   const meta=node('div',undefined,'meta');
@@ -97,7 +97,7 @@ async function card(e,scheduled) {
   meta.append(node('strong',year+' · '+e.polity),node('span',label(e.month,e.leap)+days[e.day]),node('span',e.category),
     node('span',t(['Provisional','Major candidate','Selected'][e.significance])));
   el.append(meta,node('h3',e.headline));
-  if (e.significance===2) el.append(node('p',e.description));
+  if (e.significance===2 && e.description!==e.headline+'。') el.append(node('p',e.description));
   const details=node('details');
   details.append(node('summary',t('Source and conversion')+' · JDN '+e.jdn));
   for (const a of e.assertions) {
@@ -113,15 +113,31 @@ async function card(e,scheduled) {
     const cite=node('cite');
     cite.append(link((src.path?'史記 · ':'')+src.title+' ↗',src.permalink));
     if (src.comparison) cite.append(' · ',link(t('Read the comparison'),src.comparison));
-    el.append(node('blockquote',quote),cite);
     const c=a.calendar;
     const other=c && [c.polity,label(c.month,c.leap)+days[c.day],'JDN '+c.jdn].join(' · ');
+    if (a.date_span || a.reason || (c && c.jdn!==e.jdn)) {
+      const warning=c && c.jdn!==e.jdn;
+      const kind=warning?'Different witness date':a.reason==='month_only'?'Recorded month only':a.reason?'Date unresolved':'Date in this witness';
+      el.append(node('p',[t(kind),a.original,warning?other:null].filter(Boolean).join(' · '),warning?'witness warning':'witness'));
+    }
+    el.append(node('blockquote',quote),cite);
     details.append(node('p',[src.book,a.year_ref?.[1],a.month_ref?.[2],a.original,other,
       a.reason?t('Date unresolved')+' · '+a.reason:'DDBC t_month #'+a.ddbc,
-      a.paragraph_id,a.quote_span?.join('–'),a.relative_to].filter(Boolean).join(' · ')));
+      a.paragraph_id,a.date_span?.join('–'),a.quote_span?.join('–'),a.relative_to,a.year_note].filter(Boolean).join(' · ')));
   }
   if (e.uncertainty) el.append(node('p',e.uncertainty,'muted'));
   el.append(details);
+  const related=(e.same_entry||[]).filter(id=>siblings.has(id));
+  if (related.length) {
+    const row=node('div',undefined,'siblings');
+    row.append(node('span',t('Other actions in the same entry')));
+    for (const id of related) {
+      const a=node('a',siblings.get(id));
+      a.href='#'+id;
+      row.append(a);
+    }
+    el.append(row);
+  }
   return el;
 }
 // Intl only labels contemporary publication days. Historical dates come from the ledger.
@@ -147,10 +163,12 @@ async function render() {
   $('records').replaceChildren(node('p',t('Loading the calendar…')));
   try {
     const list=ahead?await lookahead():(await entries(month)).filter(e=>e.day===day&&e.leap===leap&&accepts(e)).map(e=>[e]);
-    const cards=await Promise.all(list.map(args=>card(...args)));
+    const siblings=new Map(list.map(([e])=>[e.id,e.headline]));
+    const cards=await Promise.all(list.map(([e,date])=>card(e,date,siblings)));
     if (id!==renderID) return;
     $('date').textContent=title+' · '+t('{n} entries',{n:list.length});
     $('records').replaceChildren(...(cards.length?cards:[node('p',t('No matches.'))]));
+    if (siblings.has(location.hash?.slice(1))) $(location.hash.slice(1))?.scrollIntoView();
   } catch(err) {
     if (id===renderID) $('records').textContent=t('Could not load calendar data.');
     console.error(err);

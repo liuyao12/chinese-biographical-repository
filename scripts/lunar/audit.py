@@ -37,7 +37,7 @@ def audit(key, blocks, records):
                 left, right = body[:i], body[match.end() :]
                 if left.endswith(
                     ("歲在", "歲次", "歲實", "年在", "今茲")
-                ) or right.startswith(("年", "歲", "之年")):
+                ) or right.startswith(("年", "歲", "之年", "終入宋年", "始係西晉")):
                     status = "year_context"
                 elif left.endswith(
                     ("建元", "改元", "年號", "《", "蒲")

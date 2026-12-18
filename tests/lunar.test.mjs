@@ -45,6 +45,17 @@ test('calendar filters, citations, leap day and rolling window',async()=>{
     assert(has('shu-346'));
     assert.equal(get('records').children.length,1);
     for (const key of ['importance','category','source','dynasty']) get(key).value='';
+    get('months').children[0].onclick();
+    get('days').children[0].onclick();
+    await tick();
+    const inauguration=get('records').children.find(e=>e.id==='zhou-enthrone-557');
+    const related=inauguration.children.find(el=>el.className==='siblings');
+    assert(related.children.some(el=>el.href==='#zhou-pardon-557'));
+    get('months').children[9].onclick();
+    get('days').children[1].onclick();
+    await tick();
+    const change=get('records').children.find(e=>e.id==='liang-era-555');
+    assert.equal(change.children.filter(el=>el.className==='witness warning').length,2);
     get('intercalary').onclick();
     get('months').children[0].onclick();
     get('days').children[5].onclick();
