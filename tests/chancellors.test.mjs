@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {nativeProfileURL, nativeProfileReturn} from '../assets/native-table-links.js';
 import {volumeModel, volumeLanding} from '../assets/volume-directory.js';
+import {sourcePassageURL} from '../assets/corpus-reader.js';
 import {assembleTables,findCells,layout,reveal,lineAt} from '../assets/chancellor-grid.js';
 import {readFileSync} from 'node:fs';
 const read = name => JSON.parse(readFileSync(new URL('../data/historical-tables/'+name+'.json', import.meta.url)));
@@ -9,6 +10,35 @@ const data = read('chancellors');
 const originals = new Map(data.tables.filter(t=>t.fragments.some(f=>f.rows.some(r=>r.native))).map(t=>[t.id,read(t.id)]));
 const grid = assembleTables(data, originals);
 const cells = Array.from(grid.cells.values()), parts=cells.flatMap(c=>c.parts.filter(p=>p.mark));
+
+test('biographies resolve to their own local passage, with separate source and editorial links',()=>{
+  const load = path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url)));
+  const index = load('data/corpus/xintangshu/index.json');
+  const links = cells.filter(c=>c.biography);
+  assert.equal(links.length,44);
+  assert.deepEqual(links.filter(c=>c.biography.original_link).map(c=>c.biography.name),['孔穎達','孔戣']);
+  for (const cell of links) {
+    const {target,name,excerpt} = cell.biography;
+    const entry = index.chapters.find(e=>e.chapter_id===target.chapter_id);
+    const chapter = load(entry.path);
+    assert.equal(chapter.work_id,target.work_id);
+    assert.equal(chapter.book_id,target.book_id);
+    assert.equal(chapter.id,entry.chapter_id);
+    const passage = chapter.paragraphs.find(p=>p.id===target.paragraph_id);
+    assert.ok(passage.text.includes(cell.parts[0].value),name);
+    assert.ok(sourcePassageURL(target).includes('passage='+encodeURIComponent(passage.id)));
+    if (!excerpt) {
+      assert.equal(passage,chapter.paragraphs[0]);
+      assert.ok(chapter.paragraphs.every(p=>p.annotation_status==='pending'));
+      assert.equal(chapter.source.image_verified,false);
+    }
+  }
+  const [other,minister] = findCells(grid,'王珪');
+  assert.equal(other.biography,undefined);
+  assert.equal(minister.biography.target.book_id,'b-xintangshu-098');
+  assert.ok(findCells(grid,'蕭瑀')[0].parts[0].mark.person_id);
+  assert.equal(findCells(grid,'蕭瑀')[0].biography.name,'蕭瑀');
+});
 
 test('all 11 parts have fixed witnesses and use the existing directory and cell IDs',()=>{
   const directory = JSON.parse(readFileSync(new URL('../data/corpus/chapter-directory.json',import.meta.url)));

@@ -39,6 +39,10 @@ main { padding:0 3vw 2vh; display:flex; flex:1; flex-direction:column; min-heigh
 .backlink { grid-column:2; align-self:center; justify-self:end; margin-right:8px; color:var(--rust); border:0; font:16px var(--serif) }
 .guide { gap:18px; color:#576559; font-size:13px; padding:9px 0 11px }
 #count { margin-left:auto }
+.bio-badge,#biographies { display:inline-block; font:600 12px/20px system-ui,sans-serif; padding:0 5px; min-height:20px; border:1px solid #a9babb; color:#225361; background:#eff6f5; border-radius:4px; text-decoration:none; white-space:nowrap }
+.bio-badge { margin-inline:4px; vertical-align:1px }
+.bio-badge:hover,#biographies:hover { color:white; background:#225361 }
+.bio-link { font-weight:600; color:#225361 }
 #notes { background:none; color:var(--ink); border:0; padding:0; min-height:24px; text-decoration:underline; text-underline-offset:4px }
 #sheet { overflow:auto; flex:1; min-height:130px; border:1px solid #bac4b6; background:var(--paper); overscroll-behavior:contain; overflow-anchor:none; scroll-padding:42px 0 0 var(--gutter) }
 #loading { padding:1em }

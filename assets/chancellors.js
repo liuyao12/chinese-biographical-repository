@@ -1,6 +1,7 @@
 import {bindText, t, ui} from './i18n.js';
 import {escapeHTML as h, safeURL} from './core.js';
 import {nativeProfileURL} from './native-table-links.js';
+import {sourcePassageURL} from './corpus-reader.js';
 import {assembleTables, layout, reveal, findCells, lineAt} from './chancellor-grid.js';
 
 const $ = selector => document.querySelector(selector);
@@ -21,11 +22,24 @@ function profile(cell, mark) {
   return nativeProfileURL(mark.person_id, {...table.source, table_id:table.id, cell_id:cell.id});
 }
 
-function marked(cell) {
+function biographyLink(bio, compact = false) {
+  const key = bio.excerpt ? 'Biography excerpt' : 'Biography';
+  const label = bio.name + ' · ' + t(key) + ' · ' + bio.note;
+  const text = compact ? t(bio.excerpt ? 'Excerpt' : 'Bio') : bio.name + ' · ' + t(key);
+  return `<a class="${compact?'bio-badge':'bio-link'}" href="${h(sourcePassageURL(bio.target))}"
+    title="${h(label)}" aria-label="${h(label)}">${h(text)}</a>`;
+}
+
+function marked(cell, badge = false) {
+  let first = true;
   return cell.parts.map(({value, mark}) => {
     if (!mark) return h(value);
-    if (mark.person_id) return `<a class="linked" href="${h(profile(cell,mark))}" title="${h(t('Provisional identification'))}">${h(value)}</a>`;
-    return `<span class="pending" title="${h(t(roles[mark.role]))} · ${h(t('Unresolved name'))}">${h(value)}</span>`;
+    const extra = first && badge && cell.biography ? biographyLink(cell.biography,true) : '';
+    first = false;
+    const name = mark.person_id
+      ? `<a class="linked" href="${h(profile(cell,mark))}" title="${h(t('Provisional identification'))}">${h(value)}</a>`
+      : `<span class="pending" title="${h(t(roles[mark.role]))} · ${h(t('Unresolved name'))}">${h(value)}</span>`;
+    return name + extra;
   }).join('');
 }
 
@@ -62,7 +76,7 @@ function renderLine(index) {
     </button></div>` + (link ? `<button class="backlink" title="${h(t('Go to the preceding branch'))}">↑ ${h(firstName(link))}</button>` : '') + cells.map(c =>
     `<div role="cell" aria-colindex="${c.column+offset+2}" style="grid-column:${c.column+offset+2}" data-id="${h(c.id)}"
       class="entry${selected === c ? ' active' : ''}${closed.has(c.id) ? ' folded' : ''}">
-      ${c.branch ? toggleButton(c.id,firstName(c)) : ''}<div class="text" tabindex="0" title="${h(t('Source cell'))}">${marked(c)}</div></div>`
+      ${c.branch ? toggleButton(c.id,firstName(c)) : ''}<div class="text" tabindex="0" title="${h(t('Source cell'))}">${marked(c,true)}</div></div>`
   ).join('');
   return el;
 }
@@ -191,6 +205,7 @@ function inspect(cell) {
   $('#detail-title').textContent = `${table.source.title.split('/').at(-1)} · ${fragment.heading}`;
   $('#detail').innerHTML = `${ui('Source line {line} · column {column}',{line:cell.row.source.source_row,column:cell.column+1})}
     <blockquote lang="zh-Hant">${marked(cell)}</blockquote>
+    ${cell.biography ? `<p>${biographyLink(cell.biography)} ${ui(cell.biography.original_link ? 'Transcription link' : 'Editorial link')}<br>${h(cell.biography.note)}</p>` : ''}
     <ul>${cell.parts.filter(p=>p.mark).map(({value,mark}) => `<li>${mark.person_id
       ? `<a href="${h(profile(cell,mark))}">${h(value)}</a> · ${ui('Provisional identification')}`
       : `${h(value)} · ${ui(roles[mark.role])} · ${ui('Unresolved name')}`}
@@ -215,6 +230,30 @@ function evidence({row,group}) {
     link.href = address(cell);
     link.onclick = event=>{event.preventDefault();dialog.close();show(cell);};
     $('#detail').append(link);
+  }
+  dialog.showModal();
+}
+
+function biographies() {
+  $('#detail-title').textContent = t('New Tang History biographies');
+  const links = Array.from(grid.cells.values()).filter(c=>c.biography);
+  links.sort((a,b)=>a.biography.target.book_id.localeCompare(b.biography.target.book_id));
+  $('#detail').innerHTML = `<p>${ui('Biography links open at the cited paragraph. Excerpts cover only the selected text.')}</p>`;
+  for (const cell of links) {
+    const {biography:bio} = cell;
+    const item = document.createElement('p');
+    item.innerHTML = `${h(bio.target.book_id.slice(-3))} · ${biographyLink(bio)}<br><small>${ui(bio.original_link ? 'Transcription link' : 'Editorial link')} · ${h(bio.note)}</small>`;
+    const jump = document.createElement('a');
+    jump.textContent = t('Source cell');
+    jump.href = '#cell=' + cell.id;
+    jump.onclick = event=>{
+      event.preventDefault();
+      dialog.close();
+      if (clans.value && clans.value !== cell.row.section.surname) changeClan('');
+      show(cell);
+    };
+    item.querySelector('a').after(jump);
+    $('#detail').append(item);
   }
   dialog.showModal();
 }
@@ -288,7 +327,7 @@ function changeClan(name) {
 }
 
 function install() {
-  for (const el of [clans,families,query,$('#fold'),$('#notes')]) el.disabled = false;
+  for (const el of [clans,families,query,$('#fold'),$('#notes'),$('#biographies')]) el.disabled = false;
   $('#loading').hidden = true;
   $('#grid').hidden = false;
   update();
@@ -298,6 +337,7 @@ function install() {
   $('#fold').onclick = () => foldAll(true);
   $('#unfold').onclick = () => foldAll(false);
   $('#notes').onclick = notes;
+  $('#biographies').onclick = biographies;
   query.oninput = search;
   query.form.onsubmit = event => {event.preventDefault(); step(1);};
   $('#prev').onclick = () => step(-1);

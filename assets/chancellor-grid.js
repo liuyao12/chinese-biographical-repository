@@ -43,8 +43,8 @@ export function assembleTables(data, originals) {
           while (stack.length && stack.at(-1).column >= column) stack.pop().end = row.index;
           const parent = stack.at(-1);
           if (parent) parent.branch = true;
-          const cell = {id, row, column, text, parts, parent, branch:false,
-            height:Math.max(72, 22 + 26 * Math.ceil(glyphs.length / 9))};
+          const cell = {id, row, column, text, parts, parent, branch:false, biography:item.biography,
+            height:Math.max(72, 22 + 26 * Math.ceil((glyphs.length + (item.biography ? 5 : 0)) / 9))};
           cells.set(id,cell);
           row.cells.push(cell);
           stack.push(cell);

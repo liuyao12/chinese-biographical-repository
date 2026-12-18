@@ -7,6 +7,7 @@ import re
 
 from .chancellor_names import anchors
 from .chancellor_groups import attach_groups
+from .chancellor_biographies import biography
 from .table_passage_refs import TablePassages
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,7 +78,8 @@ def import_volume(folder, passages, volume, suffix, revision, digest):
                 continue
             assert waiting and line.startswith('|')
             waiting = False
-            cells = [plain(c) for c in line[1:].split('||')]
+            raw_cells = line[1:].split('||')
+            cells = [plain(c) for c in raw_cells]
             assert len(cells) == 12 and any(cells)
             rid = fragment['id'] + f'-r{n:04d}'
             native = existing.pop(rid, None)
@@ -99,7 +101,12 @@ def import_volume(folder, passages, volume, suffix, revision, digest):
                 else:
                     cell['text'] = text
                 unresolved = []
-                for start,end,role in anchors(volume,n,col,text):
+                spans = anchors(volume,n,col,text)
+                first = text[spans[0][0]:spans[0][1]]
+                route = biography(volume,n,col,raw_cells[col],clan,first)
+                if route:
+                    cell['biography'] = route
+                for start,end,role in spans:
                     match = linked.pop((start,end),None)
                     if match:
                         assert text[start:end] == match['surface']
