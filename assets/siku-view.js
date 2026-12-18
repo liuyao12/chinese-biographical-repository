@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
-import {catalogue, historyURL, bodyHTML, noteHTML, citation, edition, headingLine} from './siku.js';
+import {catalogue, historyURL, bodyHTML, noteHTML, citation, edition, headingLine, yuHTML} from './siku.js';
 
 const el = id => document.getElementById(id);
 const directory = el('sk-directory'), side = el('sk-side'), list = el('sk-list');
@@ -64,7 +64,7 @@ function start({entries,endings}) {
     const info = el('sk-notes');
     info.innerHTML = '<h3>' + h(entry.title) + '</h3>' +
       (connected ? '<a class="sk-route" href="' + h(connected) + '">' + ui('Read the history') + ' ↗</a>' : '') +
-      related + (notes ? '<h4>維基文庫 · ' + ui('Textual notes') + '</h4>' + notes : '') +
+      related + yuHTML(entry) + (notes ? '<h4>維基文庫 · ' + ui('Textual notes') + '</h4>' + notes : '') +
       '<div class="sk-credit">' + citation(entry) + '<p>' +
       ui('Transcribed from the Zhejiang edition on Wikisource. Headings and notes separated. Images not collated.') + '</p></div>';
     info.scrollTop = 0;
@@ -89,6 +89,7 @@ function start({entries,endings}) {
     select(low);
   }
   function jump() {
+    document.querySelector('.sk-fragment')?.classList.remove('sk-fragment');
     const id = location.hash.slice(1);
     if (!id) { track(); return; }
     const paragraph = el(id);
@@ -99,17 +100,25 @@ function start({entries,endings}) {
     }
     const i = entries.findIndex(e => e.id === id || id.startsWith(e.id + '-'));
     if (i < 0) return;
-    if (compact.matches) {directory.open = false; side.open = /-n\d+$/.test(id);}
-    else if (/-n\d+$/.test(id)) side.open = true;
+    const annotation = /-(n\d+|yu)$/.test(id);
+    if (compact.matches) {directory.open = false; side.open = annotation;}
+    else if (annotation) side.open = true;
     select(i);
     const target = el(id);
     if (!target) return;
+    // A fragment may predate the asynchronously inserted text on a direct visit.
+    target.classList.add('sk-fragment');
     if (target.closest('#sk-notes')) {
       const sectionTop = sections[i].getBoundingClientRect().top;
       if (sectionTop > (compact.matches ? 52 : 12) || sections[i].getBoundingClientRect().bottom < 0)
         sections[i].scrollIntoView();
       const box = el('sk-notes');
       box.scrollTop += target.getBoundingClientRect().top - box.getBoundingClientRect().top - 8;
+    } else if (target.matches('.sk-anchor, .sk-mark')) {
+      const top = sections[i].getBoundingClientRect().top;
+      const targetTop = target.getBoundingClientRect().top;
+      const offset = compact.matches ? 46 : 0;
+      window.scrollBy(0, Math.max(top - offset, targetTop - offset - 190));
     } else target.scrollIntoView();
   }
   window.addEventListener('hashchange',jump);

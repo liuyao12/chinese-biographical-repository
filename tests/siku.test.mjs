@@ -2,11 +2,30 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync,realpathSync} from 'node:fs';
-import {assemble,bodyHTML,noteHTML,historyURL} from '../assets/siku.js';
+import {assemble,bodyHTML,noteHTML,historyURL,yuHTML} from '../assets/siku.js';
 
 const json = path => JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
 const volumes = ['045','046'].map(n => json('data/corpus/siku-zongmu/'+n+'.json'));
-const {entries,byWork,endings} = assemble(volumes);
+const yu = json('data/corpus/siku-zongmu/yu-jiaxi.json');
+const {entries,byWork,endings} = assemble(volumes,yu);
+test('Yu Jiaxi references distinguish the 13 catalogue entries from the independent Shiji essay',()=>{
+  const linked=entries.filter(e=>e.yu);
+  assert.equal(linked.length,14);
+  assert.equal(linked.filter(e=>e.yu.reading.volume==='卷三').length,10);
+  assert.equal(linked.filter(e=>e.yu.reading.volume==='卷四').length,3);
+  assert.equal(byWork.get('w-shiji').yu.reading.essay,'太史公書亡篇考');
+  assert.doesNotMatch(yuHTML(byWork.get('w-shiji')),/四庫提要辨證/);
+  assert.equal(byWork.get('w-sanguozhi').yu,undefined);
+  assert.match(yuHTML(entries.find(e=>e.title==='三國志辨誤')),/僅據篇目/);
+  const targets=['當以知幾爲是也','以昭所注司馬彪續漢書志與范書合爲一編','貞觀中詔','或唐以前其表早佚','疑原書六十卷爲子顯敘傳','則疑隋志舛訛'];
+  assert.deepEqual(linked.filter(e=>e.yu.reading.summary).map(e=>{
+    const r=e.yu.reading;
+    assert.ok(bodyHTML(e,true).includes('id="'+e.id+'-passage"'));
+    assert.ok(yuHTML(e,true).includes('siku.html#'+e.id+'-passage'));
+    assert.match(yuHTML(e),/據轉引撮要/);
+    return Array.from(e.paragraphs.find(p=>p.id===r.paragraph_id).text).slice(r.start,r.end).join('');
+  }),targets);
+});
 test('Each printed passage has one stable location in the two pinned witnesses',()=>{
   assert.equal(new Set(entries.map(e=>e.id)).size,entries.length);
   assert.deepEqual(volumes.map(v=>v.source.revision),[13500207,13500209]);

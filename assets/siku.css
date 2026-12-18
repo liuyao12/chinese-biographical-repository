@@ -44,6 +44,14 @@
 .sk-unit.sk-closing p:first-of-type { color:var(--rw-ochre); text-indent:0; }
 .sk-mark { scroll-margin-top:10rem; text-indent:0; text-decoration:none; line-height:1; }
 .sk-mark:target,#sk-notes p:target { background:#f9e8bd; }
+#sk-notes :target { scroll-margin-top:15rem; }
+.sk-anchor { color:inherit; text-decoration:underline dotted var(--rw-ochre) 1px; text-underline-offset:6px; scroll-margin-top:11rem; }
+.sk-anchor:is(:hover,:target,.sk-fragment),.sk-yu:is(:target,.sk-fragment) { background:#faeed3; }
+.sk-yu { padding:10px 6px; margin-top:8px; border-block:1px solid var(--rw-rule); font-size:13px; }
+#sk-history .sk-yu { background:transparent; padding:0 0 6px; }
+#sk-history .sk-yu summary { font-size:14px; padding:6px 0; }
+#sk-history .sk-yu p { margin:.4em 0; }
+.sk-yu h4 { font-size:15px; margin:.4em 0; }
 #sk-side { grid-column:3; grid-row:1; }
 #sk-side,#sk-history { border-left:1px solid var(--rw-rule); padding-left:clamp(14px,1.6vw,30px); }
 #sk-notes,#sk-close,.sk-history-body,#sk-directory,#sk-side,#sk-history { overflow:auto; scrollbar-width:thin; }

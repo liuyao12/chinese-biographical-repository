@@ -1,5 +1,9 @@
 export default {
   'Bibliographies':'目錄學',
+  'Index reference only':'僅據篇目',
+  'Summary from a secondary quotation':'據轉引撮要',
+  'Corresponding passage':'對應原文',
+  'History index':'史部目錄',
   'Open in the catalogue':'在總目中閱讀',
   'Read the history':'閱讀此史',
   'Section close':'類末案語',

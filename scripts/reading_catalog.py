@@ -25,7 +25,7 @@ def outputs(root=None):
     chapters, excerpts, other_chapters = {}, {}, []
     for path in sorted((root / 'corpus').glob('*/*.json')):
         chapter = json.loads(path.read_text())
-        if chapter.get('record_type') == 'bibliographic_chapter':
+        if chapter.get('record_type') in ('bibliographic_chapter', 'bibliographic_commentary'):
             # Shared with the work margins. Pages materializes the canonical link.
             public = directory / path.parent.name / path.name
             if not public.is_symlink() or public.resolve() != path.resolve():

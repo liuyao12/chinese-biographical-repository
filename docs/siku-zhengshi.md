@@ -11,6 +11,8 @@
 
 ## 結構與覆核
 
+余嘉錫考辨另見 `yu-jiaxi.json`。依[史部目錄](https://yujiaxi.wordpress.com/四庫提要弁証/『四庫提要辨証』史部目録/)比對卷三十條、卷四三條。〈三國志辨誤〉屬同名辨誤書。未核到引文者僅列篇目。〈後漢書〉、〈晉書〉、〈宋書〉、〈南齊書〉、〈陳書〉及另篇〈太史公書亡篇考〉的撮要均據[《史通》箋記〈古今正史第二〉轉引](https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=83489701&knowledgeId=83489749&rtag=)。以段落 ID 及 Unicode 碼位起訖指向《總目》相應原句，起點含、終點不含。`locator` 供尋找轉引處。未核余氏原書，亦未以其說改訂本文。
+
 兩卷以 `bibliographic_chapter` 保存於 `corpus/siku-zongmu/`，分列卷、篇、段落和書目項 ID。書目項的 `paragraph_ids` 依次指向原文。正文按原段分行，解開維基連結與字形保護標記，拆出書名、卷數、版本。校字保留模板首參數，第二參數與原頁腳註另存於 `notes`，位置以段首起算的 Unicode 碼位數表示。原頁書名、專名、紀年格式僅記為見證標記，不據此建立人物或推定同一身份。書目對讀只用逐項對應的 `target_work_id`。例如《新五代史記》指向 `w-xinwudaishi`，不將《五代史記纂誤》併入。
 
 兩個閱讀入口均經 `data/corpus/siku-zongmu/` 的相對連結讀取正文。部署時由 `scripts/stage_chapter_links.py` 實體化。新增異本須獨立記錄修訂版及篇、段落 ID。
