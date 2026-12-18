@@ -16,6 +16,17 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_cui_shi_death_uses_parallel_year_only(self):
+        stem = 'xintangshu/099-boling'
+        bio, annal = data(stem), data('zizhitongjian/210-boling')
+        chapters = {c['id']: c for c in (bio, annal)}
+        event, = data(stem + '-life-events')['events']
+        date = event['normalized_date']
+        self.assertEqual((713, 'year'), (date['year'], date['precision']))
+        self.assertTrue(valid(date, event, chapters))
+        annal['paragraphs'][0]['text'] = annal['paragraphs'][0]['text'].replace('開元元年', '開元二年')
+        self.assertFalse(valid(date, event, chapters))
+
     def test_early_death_needs_the_grant_biography_and_parallel_annal(self):
         annal = data('jiutangshu/001-xuanwu')
         bio = data('jiutangshu/064-guanlong')

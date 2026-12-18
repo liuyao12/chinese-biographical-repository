@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from scripts.table_evidence import table_evidence_errors
+from scripts.person_bundle import validate_former_given_name
 from scripts.continued_epitaphs import validate_liu_li, validate_xiaochuren
 
 
@@ -16,6 +17,44 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_cui_di_renamed_without_a_known_year(self):
+        folder = ROOT / 'corpus/xintangshu'
+        chapter = read(folder / '099-boling.json')
+        records = read(folder / '099-boling-names.json')['records']
+        name, = [r for r in records if r['ming'] == '澄']
+        self.assertIn({'type': 'former_ming', 'value': '滌'}, name['aliases'])
+        row, = [p for p in chapter['paragraphs'] if p['id'] == name['paragraph_id']]
+        validate_former_given_name(name, row)
+        for offset in (0, 3):
+            changed = deepcopy(row)
+            next(m for m in changed['mentions'] if m['start'] == offset)['person_id'] = 'other'
+            with self.assertRaises(ValueError):
+                validate_former_given_name(name, changed)
+
+    def test_boling_cui_preserves_distinct_witnesses(self):
+        corpus = ROOT / 'corpus'
+        table = read(ROOT / 'data/historical-tables/xintangshu-072c-families.json')
+        people = {m['surface']: m['person_id'] for f in table['fragments'] for row in f['rows']
+                  for c in row['cells'] for m in c['person_mentions']}
+        assertions = read(corpus / 'xintangshu/072c-families-assertions.json')['assertions']
+        fathers = {a['subject_person_id']: a['object_person_id'] for a in assertions}
+        self.assertEqual(people['擢'], fathers[people['液']])
+        self.assertEqual(people['泌'], fathers[people['諷']])
+        for name in ('論', '涖'):
+            self.assertNotIn(people[name], fathers)
+        epitaph = read(corpus / 'quantangwen/232-boling.json')
+        sons = {m['surface']: m['person_id'] for m in epitaph['paragraphs'][0]['mentions']
+                if m['surface'] in ('湜', '泌', '液', '滌')}
+        self.assertEqual(4, len(set(sons.values())))
+        self.assertNotEqual(people['液'], sons['液'])
+        kin = read(corpus / 'quantangwen/232-boling-assertions.json')['assertions']
+        self.assertEqual([sons['湜']], [a['subject_person_id'] for a in kin
+                          if a['predicate'] == 'mother' and a['subject_person_id'] in sons.values()])
+        for book in ('jiutangshu/074-guanlong', 'xintangshu/099-boling'):
+            relations = read(corpus / (book + '-assertions.json'))['assertions']
+            self.assertEqual([sons['液']], [a['object_person_id'] for a in relations
+                             if a['subject_person_id'] == people['論'] and a['predicate'] == 'father'])
+
     def test_lanling_xiao(self):
         path = ROOT / 'corpus/xintangshu/071-xia-families-assertions.json'
         rows = read(path)['assertions']

@@ -9,6 +9,10 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-xintangshu-099-boling:l102@14': (
+        's-xintangshu-099-boling-ws14169232', '586ec4c8cf9ce5c6c6b5b1cb1979765e48ca7d99c5d8dfa60e2de6a1e6ecdccd',
+        '賜死', 148, None, 713, '開元', '元', 713, 741, '賜死',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
     'c-jinshu-087-ancestry:p002@0': (
         "s-jinshu-087-ancestry-ws14158746", "2e89b9a64e27b95d7c5cfa5e612c8bbfd89467c4c5d74ddcbe220d576b6f4742", "薨", 154, "十三年", 417, "義熙", "十三", 405, 418, "十三年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
     'c-beishi-003-branches:p001@8': (
@@ -189,7 +193,25 @@ def valid(date, event, chapters):
         source, digest, term, start, expression, year, era, number, lo, hi, original, url = (
             _xuanwu_reading(chapter, p, person) if chapter['id'] == 'c-zizhitongjian-191-xuanwu'
             else _READINGS[pid + '@' + str(person['start'])])
-        ref, = date['references']
+        if pid == 'c-xintangshu-099-boling:l102':
+            ref, parallel_event, heading = date['references']
+            witness = chapters['c-zizhitongjian-210-boling']
+            if (parallel_event['quote'] != '乃追賜死於荊州'
+                    or heading['quote'] != witness['paragraphs'][0]['text'].splitlines()[0]
+                    or parallel_event['url'] != witness['source']['permalink']
+                    or heading['url'] != parallel_event['url']):
+                return False
+            # The parallel account dates the death to the year only.
+            row, = witness['paragraphs']
+            if (witness['source_id'] != 's-zizhitongjian-210-boling-ws14175204'
+                    or row['id'] != 'c-zizhitongjian-210-boling:l255'
+                    or sha256(row['text'].encode()).hexdigest() !=
+                    'e005f4c449b1f65f5dbfc509f9fe37fed447da4ce4a91f429cbb8d567e411838'
+                    or not any(m['surface'] == '崔湜' and m['person_id'] == event['person_id']
+                               for m in row['mentions'])):
+                return False
+        else:
+            ref, = date['references']
         columns = ref['columns']
         regnal = date['regnal_year_mapping']
         if (chapter['id'] in _PARALLEL and (year in (284, 300, 557))):

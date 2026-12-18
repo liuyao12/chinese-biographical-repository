@@ -16,6 +16,13 @@ const scan=x=>{if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){ass
 people.p.name_components=[{person_id:'p',surname:'裴',ming:'秀',zi:'季彥',hao:'某號',title:'鉅鹿公'}];const titled=await g.project(people.p);assert.equal(titled.heading,'鉅鹿公 裴秀');assert.deepEqual(titled.name,{surname:'裴',ming:'秀',title:'鉅鹿公'});assert.ok(titled.aliases.some(x=>x.type==='hao'&&x.value==='某號'));
 people.p.name_components=[{person_id:'p',surname:'裴',title:'夫人',clan_style:{value:'裴氏'}}];assert.deepEqual((await g.project(people.p)).name,{surname:'裴',title:'夫人',clan_style:'裴氏'});
 people.p.name_components=[{surname:'裴',ming:'秀'},{surname:'裴',ming:'脩'}]; assert.deepEqual((await g.project(people.p)).name,{surname:'裴'});
+const common={person_id:'p',surname:'崔',chapter_id:'bio',paragraph_id:'bio:p001'};
+people.p.name_components=[{...common,ming:'滌'},{...common,ming:'澄',aliases:[{type:'former_ming',value:'滌'}]}];
+const renamed=await g.project(people.p);
+assert.equal(renamed.heading,'崔澄');
+assert.equal(renamed.name.ming,'澄');
+assert.equal(renamed.aliases[0].value,'滌');
+assert.ok(!renamed.name_changes?.length);
 people.p.name_components=[{person_id:'p',ming:'秀',zi:'季彥'}];people.p.label='裴秀';assert.equal((await g.project(people.p)).heading,'裴秀');
 // Explicit source age approximation and typed birthplace/deathplace normalization.
 people.p.age_assertions.push({person_id:'p',source_number:'五六',value:6,approximation:{kind:'adjacent_age_numbers'},age_context:{kind:'during_life'}});

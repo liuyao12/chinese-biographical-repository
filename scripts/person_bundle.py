@@ -295,6 +295,12 @@ def validate_former_given_name(name, paragraph=None):
                 and (0, len(full), full) in named
                 and (len(prefix), len(prefix) + len(former), former) in named):
             return
+        # An appended biography may omit the surname, as in 澄本名滌，玄宗改焉。
+        prefix = current + '本名'
+        if (quote == text and text.startswith(prefix + former + '，玄宗改焉。')
+                and (0, len(current), current) in named
+                and (len(prefix), len(prefix) + len(former), former) in named):
+            return
         for first, verb, second in ((former, '改名', current), (current, '初名', former)):
             clause = first + verb + second
             if not isinstance(quote, str) or clause not in quote:

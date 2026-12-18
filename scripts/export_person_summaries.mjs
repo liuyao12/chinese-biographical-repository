@@ -163,6 +163,16 @@ return cache.get(id);
  }
  async function project(p) {
   const name = summarizeNameComponents(p.name_components, p.preferred_name_component_readings);
+  // A biography may give the old and new names without dating the grant.
+  // Keep both records and use the later name for the undated tree heading.
+  const change = name.changes?.[0];
+  if (change?.earlier.length && !name.coreConflict && !name.names.ming &&
+      name.names.surname && !name.names.full_name && !name.names.clan_style &&
+      name.changes.every(c => c.former === change.former && c.later === change.later) &&
+      name.records.every(r => r.person_id === p.id && (!r.ming || [change.former,change.later].includes(r.ming)))) {
+    name.names.ming = change.later;
+    name.canHead = true;
+  }
   const title = profileTitlePreference(p);
   const life = summarizeLife(p);
   const traced = await traceFamily(p, load);
