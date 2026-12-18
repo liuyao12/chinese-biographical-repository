@@ -10,13 +10,13 @@ GZ = "(?:" + "|".join(CYCLE) + ")"
 N = "[一二三四五六七八九十]"
 MONTH = r"(?<![數餘逾凡歷積近每至今凡百千])(?:閏(?:正|十(?:有?[一二])?|[一二三四五六七八九])?|後九|後十二|正|十(?:有?[一二])?|[一二三四五六七八九臘冬腊]|[子丑寅卯辰巳午未申酉戌亥])月(?!餘|之久|之間|有餘)"
 DAY = rf"(?P<gz>{GZ})(?P<phase>[朔晦])?|(?P<invalid>[甲乙丙丁戊己庚辛壬癸][末已戍]|已[丑卯巳未酉亥])|(?P<num>初{N}日?|(?:[二三]?十|廿)[一二三四五六七八九]?日|[一二三四五六七八九]日)|(?P<edge>朔|晦)|(?P<relative>明日|翌日|越日|次日|翼日|是日)"
-TOKEN = re.compile(rf"(?P<month>{MONTH})|{DAY}")
+TOKEN = re.compile(rf"(?P<month>〔[春夏秋冬]?{MONTH}〕|{MONTH})|{DAY}")
 ORD = r"(元|十有[一二三四五六七八九]|[一二三四五六七八九十]{1,3})年"
 REGNAL = re.compile(
     r"^(?:漢高祖|漢|秦始皇|秦二世|孝[文景惠]皇帝|高祖|高后|漢王|始皇帝|始皇|二世皇帝|二世)?([前中後]?)"
     + ORD
 )
-BOUNDARY = "。，、；：！？　！）〉」』"
+BOUNDARY = "。，、；：！？　！）〉」』”"
 # Calendar of the annalistic frame. The reported actor may belong to a rival state.
 FRAMES = [
     (-206, "秦"),
@@ -209,6 +209,7 @@ def configure(tables):
     tables.names = {era for era, n in tables.eras if era and "（" not in era}
     names = "|".join(sorted(map(re.escape, tables.names), key=lambda s: (-len(s), s)))
     tables.era_re = re.compile(r"^(?:漢|魏|晉|吳|蜀|宋)?(" + names + r")?" + ORD)
+    tables.birth_re = re.compile(rf"({names}){ORD}歲[在次]({GZ})(?={MONTH}{GZ}夜?生)")
 
 
 def month_value(term, ctx):
@@ -254,13 +255,26 @@ def classify(term, body):
 
 def scan(key, blocks, ctx, tables):
     distance = 0
+    frame = ctx
     for pid, tag, text, mentions in blocks:
+        ctx = frame
         s = mask(text)
         stripped = re.sub(r"^[0-9０-９]+[、.．　 ]*", "", s).strip()
         if annal_year(
             ctx, key, pid, text if key.startswith("zizhi") else stripped, tag, tables
         ):
             continue
+        # A biographical opening may date a birth under an earlier dynasty.
+        # Keep this frame local to the passage and check the explicit year cycle.
+        birth = tables.birth_re.search(s)
+        if birth and "「" not in s[: birth.start()]:
+            era, n, cycle = birth.groups()
+            pairs = tables.eras[era, numeral(n.replace("有", ""))]
+            ctx = Context()
+            if len(pairs) == 1:
+                polity, year = next(iter(pairs))
+                ctx.setyear(year, pid, birth[0], polity, era)
+                ctx.conflict = CYCLE[(year - 4) % 60] != cycle
         tokens = []
         for m in TOKEN.finditer(s):
             a, b = m.span()
@@ -270,6 +284,8 @@ def scan(key, blocks, ctx, tables):
                 not left or left[-1] in BOUNDARY + "月年春夏秋冬" or left.isdigit()
             )
             if m["month"]:
+                if birth and a == birth.end():
+                    boundary = True
                 if m[0][0] in "子丑寅卯辰巳午未申酉戌亥" and ctx.year not in (761, 762):
                     continue
                 if right.startswith(
@@ -281,6 +297,10 @@ def scan(key, blocks, ctx, tables):
                 ):
                     continue
             elif m["gz"] or m["invalid"]:
+                if left.endswith("自") and re.match(rf"(?:不食)?至[于於]?{GZ}", right):
+                    boundary = True
+                if re.search(r"〔[春夏秋冬]?[^〕]{1,4}月〕$", left):
+                    boundary = True
                 if right.startswith(
                     ("年", "歲", "月", "時", "旬", "日生人")
                 ) or left.endswith(("歲在", "歲次", "太歲", "年在", "歲星在", "年號", "甲子曆", "日名")):
@@ -341,20 +361,23 @@ def scan(key, blocks, ctx, tables):
             if m["month"]:
                 if quoted:
                     continue
-                month, leap = month_value(term, ctx)
+                label = re.sub(r"^〔[春夏秋冬]?(?=.+月)", "", term).rstrip("〕")
+                month, leap = month_value(label, ctx)
                 ctx.reset_month()
                 ctx.month, ctx.leap, ctx.month_ref = month, leap, (pid, a, term)
                 if nxt and not nxt["month"] and not gap.strip(" ，、"):
                     continue
             elif ctx.month_ref and ctx.month_ref[0] == pid:
                 pos = ctx.month_ref[1]
-                if not s[pos + len(ctx.month_ref[2]) : a].strip(" ，、"):
+                if not text[pos + len(ctx.month_ref[2]) : a].strip(" ，、"):
                     a = pos
             evidence = text[a:b]
             reason, match = None, None
             rows = date_candidates(ctx, tables)
             parent = None
-            if m["relative"] and re.search("若|將必|聞卿|必有", s[b : b + 5]):
+            if m["relative"] and re.search("或今日[^。]{0,10}$", before):
+                reason = "hypothetical_example"
+            elif m["relative"] and re.search("若|將必|聞卿|必有", s[b : b + 5]):
                 reason = "possible_prediction"
             elif m["gz"] and before.endswith(("〔", "（", "(")):
                 reason = "variant"
@@ -370,6 +393,8 @@ def scan(key, blocks, ctx, tables):
                 reason = "outside_table"
             elif ctx.conflict:
                 reason = "year_conflict"
+            elif ctx.month_ref and ctx.month_ref[2].startswith("〔"):
+                reason = "variant"
             elif m["relative"]:
                 parent = ctx.last_ref
                 if ctx.last is not None and distance + a <= 200 and ctx.last_ref:
@@ -397,12 +422,17 @@ def scan(key, blocks, ctx, tables):
                 ctx.last_ref = aid if row else None
                 distance = -b
             # A date's immediate narrative is a proposal. Keep the full span for re-reading.
+            interval = m["gz"] and nxt and nxt["gz"] and before.endswith("自")
+            if interval and gap in ("不食至于", "不食至於"):
+                end = nxt.end()
             end = min(
                 end, next((i + 1 for i in range(b, end) if s[i] in "。！？"), end)
             )
             if end < len(s) and s[end] in "」』" and s[end - 1] in "。！？":
                 end += 1
             body = re.sub(r" +", "", s[b:end].strip(" ，、。；"))
+            if interval and body == "至":
+                body = ""
             cat = classify(term, gap[: end - b])
             yield dict(
                 id=aid,

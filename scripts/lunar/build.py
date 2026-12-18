@@ -8,6 +8,7 @@ from pathlib import Path
 from .acquire import CACHE, LOCK, DDBC_HASH, digest
 from .sources import witnesses, write, dumps
 from .parser import scan, Context, configure
+from .audit import audit
 from .tables import Tables
 
 OUT = LOCK.parent
@@ -45,6 +46,7 @@ def run(extend=False):
     ] + [package.parent / "chinese_civil_years.py"]
     version = DDBC_HASH + digest(b"".join(p.read_bytes() for p in components))
     ctx = Context()
+    audits = {}
     for key, info, blocks in witnesses(extend):
         if (
             not key.startswith("zizhi")
@@ -55,6 +57,7 @@ def run(extend=False):
         passages.update({p: s for p, tag, s, ms in blocks})
         sources[key] = info
         records, ctx = checkpoint(key, info, blocks, ctx, tables, version)
+        audits[key] = audit(key, blocks, records)
         ledger.extend(records)
     write(CACHE / "ledger.jsonl", "".join(dumps(a) + "\n" for a in ledger))
     write(
@@ -85,6 +88,10 @@ def run(extend=False):
     from .export import export
 
     export(sources, passages, ledger, tables)
+    totals = Counter()
+    for result in audits.values():
+        totals.update(result["counts"])
+    write(OUT / "sexagenary.json", dumps(dict(totals=totals, chapters=audits)) + "\n")
     return sources, passages, ledger
 
 

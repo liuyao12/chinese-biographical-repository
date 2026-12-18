@@ -4,6 +4,26 @@
 # Fields: identifier, anchors, headline, description, category, persons, places, qualification.
 READINGS = [
     (
+        "liu-yu-363",
+        "songshu-001:b0002.0@231 nanshi-001:b0003.0@107",
+        "劉裕出生",
+        "《宋書》《南史》本紀都記宋武帝劉裕生於晉哀帝興寧元年三月壬寅夜。",
+        "出生",
+        "劉裕",
+        "",
+        "癸亥紀年，壬寅紀日。祖居京口的記載不作出生地證據。",
+    ),
+    (
+        "fast-496",
+        "weishu-weishou-007下:b0127.0@23 beishi-003:b0030.0@337 zizhitongjian-140:b0007.36@7",
+        "北魏孝文帝因旱停膳",
+        "因久旱不雨，孝文帝自癸未至乙酉停膳。《魏書》記乙酉夜大雨。",
+        "紀事",
+        "北魏孝文帝",
+        "",
+        "取停膳起日。乙酉為七月二十四，與起日相距兩天。",
+    ),
+    (
         "qin-tour-210",
         "shiji-006:p048@4 zizhitongjian-007:b0072.0@4",
         "秦始皇出巡",

@@ -9,6 +9,7 @@ from types import SimpleNamespace
 import unittest
 
 from scripts.lunar.acquire import CACHE, LOCK, inventory
+from scripts.lunar.audit import audit
 from scripts.lunar.parser import Context, configure, month_value, scan
 from scripts.lunar.sources import heading_year
 from scripts.lunar.tables import Month, Tables, ganzhi, resolve
@@ -94,6 +95,24 @@ class CalendarTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             source_assertion(a, {"p": "甲" + s})
 
+    def test_birth_year_and_cycle_audit(self):
+        blocks = [
+            ("p", "p", "帝以建初四年歲在己卯十一月壬戌夜生。〈甲子〉", []),
+            ("q", "p", "壬戌，記事。", []),
+        ]
+        rows = list(scan("houhanshu-003", blocks, Context(), self.t))
+        self.assertEqual(rows[0]["original"], "十一月壬戌")
+        self.assertEqual(rows[0]["day"], 11)
+        self.assertEqual(rows[1]["reason"], "missing_year")
+        self.assertEqual(
+            audit("houhanshu-003", blocks, rows)["counts"],
+            dict(ledger=2, year_context=1, annotation=1),
+        )
+        supplied = [("p", "p", "建初四年〔十一月〕壬戌，記事。", [])]
+        (row,) = scan("houhanshu-003", supplied, Context(), self.t)
+        self.assertEqual(row["reason"], "variant")
+        self.assertIsNone(row["jdn"])
+
     @unittest.skipUnless((CACHE / "ddbc.zip").exists(), "optional pinned archive")
     def test_parallel_regimes(self):
         t = Tables()
@@ -118,6 +137,12 @@ class ProjectionTest(unittest.TestCase):
         )
         self.assertEqual(len([k for k in src if k.startswith("zizhitongjian")]), 294)
         report = load("coverage")
+        pairs = load("sexagenary")
+        self.assertEqual(set(pairs["chapters"]), set(src))
+        self.assertEqual(
+            sum((Counter(r["counts"]) for r in pairs["chapters"].values()), Counter()),
+            pairs["totals"],
+        )
         self.assertEqual(set(report["chapters"]), set(src))
         totals = Counter()
         for k, c in report["chapters"].items():
