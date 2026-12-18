@@ -95,7 +95,8 @@ def import_volume(number, raw):
                          title=group + '類末', paragraph_ids=[])
             entries.append(entry)
         pid = f'{cid}:p{len(paragraphs)+1:03}'
-        paragraphs.append(dict(id=pid, **transcribe(line)))
+        # Upstream marks are witness data, separate from CBR entity mentions.
+        paragraphs.append(dict(id=pid, mentions=[], **transcribe(line)))
         entry['paragraph_ids'].append(pid)
     assert ordinal == {45: 23, 46: 22}[number]
     return dict(record_type='bibliographic_chapter', schema_version=1, id=cid, work_id='w-'+WORK,
@@ -108,7 +109,7 @@ def import_volume(number, raw):
                 image_verified=False, human_reviewed=False,
                 contribution=dict(agent='Codex', model=None, scope='卷篇結構、書目與二十四史對應。未作人物判定。'),
                 text_sha256=hashlib.sha256('\n\n'.join(p['text'] for p in paragraphs).encode()).hexdigest(),
-                entries=entries, paragraphs=paragraphs)
+                annotation={}, entries=entries, paragraphs=paragraphs)
 
 
 if __name__ == '__main__':

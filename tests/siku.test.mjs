@@ -33,10 +33,12 @@ test('Each printed passage has one stable location in the two pinned witnesses',
     const path='corpus/siku-zongmu/04'+(i+5)+'.json';
     assert.equal(realpathSync(new URL('../data/'+path,import.meta.url)),realpathSync(new URL('../'+path,import.meta.url)));
     const ids=v.paragraphs.map(p=>p.id);
+    assert.deepEqual(v.annotation,{});
     assert.deepEqual(v.entries.flatMap(e=>e.paragraph_ids),ids);
     assert.equal(new Set(ids).size,ids.length);
     assert.equal(createHash('sha256').update(v.paragraphs.map(p=>p.text).join('\n\n')).digest('hex'),v.text_sha256);
     for(const p of v.paragraphs){
+      assert.deepEqual(p.mentions,[]);
       assert.ok(p.id.startsWith(v.id+':'));
       assert.doesNotMatch(p.text,/[{}<>\[\]]/);
       for(const mark of p.marks) assert.ok(mark.start>=0 && mark.end>mark.start && mark.end<=Array.from(p.text).length);
