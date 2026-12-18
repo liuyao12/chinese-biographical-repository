@@ -68,7 +68,9 @@ main { padding:0 3vw 2vh; display:flex; flex:1; flex-direction:column; min-heigh
 .pending,.linked { color:var(--ink); text-underline-offset:4px; text-decoration:underline dotted; text-decoration-color:#608176 }
 .linked { color:var(--rust); text-decoration:underline solid }
 .text .pending, .text .linked { font-weight:700 }
-.toggle { position:absolute; top:10px; left:5px; min-height:26px; width:26px; padding:0; line-height:24px; font-size:18px; color:var(--ink) }
+.toggle { position:absolute; top:10px; left:5px; min-height:26px; width:26px; padding:0; display:grid; place-items:center; color:var(--ink) }
+.toggle::before { content:""; width:7px; height:7px; border-right:2px solid; border-bottom:2px solid; transform:translateX(-2px) rotate(-45deg) }
+.toggle[aria-expanded="true"]::before { transform:translateY(-2px) rotate(45deg) }
 .toggle[aria-expanded="false"] { background:var(--ink); color:white }
 .toggle[aria-expanded="false"]:hover { color:var(--ink) }
 dialog { width:min(92vw,510px); color:inherit; background:var(--paper); padding:24px; border-radius:8px; border:1px solid var(--rule) }

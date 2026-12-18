@@ -31,11 +31,10 @@ function marked(cell) {
 
 const firstName = cell => cell.parts.find(p=>p.mark).value;
 
-function toggleButton(cell) {
-  if (!cell.branch) return '';
-  const folded = closed.has(cell.id);
-  const label = t(folded ? 'Unfold branch at {name}' : 'Fold branch at {name}', {name:firstName(cell)});
-  return `<button class="toggle" aria-expanded="${!folded}" aria-label="${h(label)}" title="${h(label)}">${folded ? '+' : '−'}</button>`;
+function toggleButton(id, name) {
+  const expanded = !closed.has(id);
+  const label = t(expanded ? 'Fold branch at {name}' : 'Unfold branch at {name}', {name});
+  return `<button class="toggle" aria-expanded="${expanded}" aria-label="${h(label)}" title="${h(label)}"></button>`;
 }
 
 function renderLine(index) {
@@ -49,12 +48,10 @@ function renderLine(index) {
   el.style.top = top + 'px';
   el.style.height = size + 'px';
   if (group) {
-    const expanded = !closed.has(group.id);
-    const label = t(expanded ? 'Fold branch at {name}' : 'Unfold branch at {name}',{name:group.label});
     el.className = 'line group';
     el.style.setProperty('--depth',depth);
     el.innerHTML = `<div role="rowheader" aria-colspan="13">
-      <button class="toggle" aria-label="${h(label)}" aria-expanded="${expanded}">${expanded?'−':'+'}</button>
+      ${toggleButton(group.id,group.label)}
       <button class="evidence" title="${h(t('Shared ancestry'))}">${h(t('{name} · {count} tables',{name:group.label,count:group.fragments.length}))}</button>
       <small>${h(table.volume.slice(1))}</small></div>`;
     return el;
@@ -65,7 +62,7 @@ function renderLine(index) {
     </button></div>` + (link ? `<button class="backlink" title="${h(t('Go to the preceding branch'))}">↑ ${h(firstName(link))}</button>` : '') + cells.map(c =>
     `<div role="cell" aria-colindex="${c.column+offset+2}" style="grid-column:${c.column+offset+2}" data-id="${h(c.id)}"
       class="entry${selected === c ? ' active' : ''}${closed.has(c.id) ? ' folded' : ''}">
-      ${toggleButton(c)}<div class="text" tabindex="0" title="${h(t('Source cell'))}">${marked(c)}</div></div>`
+      ${c.branch ? toggleButton(c.id,firstName(c)) : ''}<div class="text" tabindex="0" title="${h(t('Source cell'))}">${marked(c)}</div></div>`
   ).join('');
   return el;
 }
