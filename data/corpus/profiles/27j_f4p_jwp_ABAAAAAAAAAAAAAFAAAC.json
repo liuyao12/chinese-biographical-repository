@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+  "canonical_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+  "label": "李瓚〔字道璋〕",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "瓚"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 39,
+      "category": "",
+      "title": "魏書卷39（人物世系選段）",
+      "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-weishu-weishou-039-ancestry:p003"
+      ],
+      "mention_ids": [
+        "c-weishu-weishou-039-ancestry:p003:m0511"
+      ],
+      "mention_paragraph_ids": {
+        "c-weishu-weishou-039-ancestry:p003:m0511": "c-weishu-weishou-039-ancestry:p003"
+      },
+      "mention_id": "c-weishu-weishou-039-ancestry:p003:m0511",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-weishu-weishou-039-ancestry:p003:m0511",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p003:m0511"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-039",
+      "chapter_id": "c-weishu-weishou-039-ancestry",
+      "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/039-ancestry.json",
+      "quote_span": [
+        476,
+        540
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-weishu-weishou-039-ancestry",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-039",
+      "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+      "chapter_ref": "data/corpus/weishu-weishou/039-ancestry.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-weishu-weishou-039-ancestry-p003-m0511",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑾弟瓚",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "subject_person_mention_id": "c-weishu-weishou-039-ancestry:p003:m0511",
+          "object_person_mention_id": "c-weishu-weishou-039-ancestry:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+            "start": 509,
+            "end": 512,
+            "surface": "瑾弟瓚"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/039-ancestry.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA": "李韶",
+    "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC": "李瓚〔字道璋〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-weishu-weishou-039-ancestry-p003-m0511",
+      "person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+      "surname": "李",
+      "ming": "瓚",
+      "title": null,
+      "chapter_id": "c-weishu-weishou-039-ancestry",
+      "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+      "person_mention_ids": [
+        "c-weishu-weishou-039-ancestry:p003:m0511"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "道璋"
+        }
+      ],
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-039",
+      "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+      "quote_passage_ref": "data/corpus/weishu-weishou/039-ancestry.json"
+    }
+  ],
+  "person_ids": [
+    "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-weishu-weishou-039-ancestry-p003-m0511",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑾弟瓚",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "subject_person_mention_id": "c-weishu-weishou-039-ancestry:p003:m0511",
+          "object_person_mention_id": "c-weishu-weishou-039-ancestry:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+            "start": 509,
+            "end": 512,
+            "surface": "瑾弟瓚"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/039-ancestry.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

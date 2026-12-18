@@ -9,6 +9,8 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-jinshu-087-ancestry:p002@0': (
+        "s-jinshu-087-ancestry-ws14158746", "2e89b9a64e27b95d7c5cfa5e612c8bbfd89467c4c5d74ddcbe220d576b6f4742", "薨", 154, "十三年", 417, "義熙", "十三", 405, 418, "十三年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
     'c-beishi-003-branches:p001@8': (
         "s-beishi-003-branches-ws14168260", "da68ec93230df7e4997fb1a2d9044104b6bfaa7e3469a136e2e906bf6a50b756", "薨", 9, "六月甲辰", 481, "太和", "五", 477, 499, "六月甲辰", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
     'c-beishi-002-branches:p001@9': (

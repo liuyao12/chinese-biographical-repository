@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 CHAPTER = 'c-chenshu-007-wuying-consorts'
-MANIFEST = {'corpus/chenshu/007-wuying-consorts.json': '0ed54a756a4acd7667a1692d9926b39592a72bc6ef09ef57d10210a32cf3c211', 'corpus/chenshu/007-wuying-consorts-assertions.json': 'a0c0dbae48cd2f44e62c0f2a7ab62f3cbba53a6d974fafbc2d904ce7d413e039', 'corpus/chenshu/007-wuying-consorts-life-events.json': '2fd07f04fbda2cab410c7e43b825907dfa523dcbcc3810507c8f38816ff0cac1', 'corpus/chenshu/007-wuying-consorts.xml': '33cd124c3304acd069aebb1d27dbfb4c22976d62de4df4964bb5171dd4987c7b', 'source-evidence/chen007-wuying-consorts/columns.txt': 'af8dccf903767b99c9a789debedbd5e19b346e21cea98059d5bc194c76e387d9', 'source-evidence/chen007-wuying-consorts/column-collation.json': 'b3f880e4e66ec1f3c239ace1193a0ed63cb5db1f80b358e7c7e6dc0b0c9028d8'}
+MANIFEST = {'corpus/chenshu/007-wuying-consorts.json': '9b452c4e5deddbcf6971c626e0b29e6fbb0d2a539492f345997957cf38dba5c3', 'corpus/chenshu/007-wuying-consorts-assertions.json': '9add3910c3950a774b490f64260e1e661ab2ed7f7854e4633f2719f43bac725c', 'corpus/chenshu/007-wuying-consorts-life-events.json': 'a0fea231c5674c9c8113598c3fb15bbfa8b3a57ad6614a49ba5ee11b813df83f', 'corpus/chenshu/007-wuying-consorts.xml': '817305690c40391284606514eee5cec98a326c4cbf41c2ba86b8047c49266f81', 'source-evidence/chen007-wuying-consorts/columns.txt': 'af8dccf903767b99c9a789debedbd5e19b346e21cea98059d5bc194c76e387d9', 'source-evidence/chen007-wuying-consorts/column-collation.json': 'b3f880e4e66ec1f3c239ace1193a0ed63cb5db1f80b358e7c7e6dc0b0c9028d8'}
 NATIVE = 'corpus/chenshu/007-wuying-consorts.json'
 LEDGER = 'source-evidence/chen007-wuying-consorts/column-collation.json'
 

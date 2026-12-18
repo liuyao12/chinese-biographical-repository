@@ -8,9 +8,9 @@ CIDS=('c-nanshi-022-wangjian', 'c-houhanshu-052-cuiyuan-wangjian', 'c-nanqishu-0
 UNITS='source-evidence/nanshi022-wangjian-digital/units.json'
 UNITS_SHA='df4c77ea5b097b662410082347fed757c6b69d7bf508d1f6b67941132adf9fa3'
 FRAMES='source-evidence/nanshi022-wangjian-digital/kinship-frames.json'
-FRAMES_SHA='c61cd3546c020e0810f3616ee2ff60bf0cd45b61185d76d4bf0b0a649f10079a'
+FRAMES_SHA='f4e8576deb0ff6662c9812a0e070c9568c96f0302a2c9174809fa4fe8adb022f'
 DEATHS='source-evidence/nanshi022-wangjian-digital/death-frames.json'
-DEATHS_SHA='94ad63f3eeada38e1c8f04030f37802342f7a8b295a113f3728da3d3e244e27d'
+DEATHS_SHA='cb2efa3a7ac7d9bdd3dadc00c6d0910f30fc2221d3a3405ddf9b86ec02affa48'
 QUOTES='source-evidence/nanshi022-wangjian-digital/parallel-quotes.json'
 QUOTES_SHA='2e80d7e1e940ce8bff67ab7c1952a9f0d48780022396b021f32303795e97bc6a'
 

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wanghuan', 'c-nanqishu-049-wanghuan-final-family', 'c-liangshu-027-wanghuan-daughter-and-yinrui', 'c-weishu-weishou-063-wangsu-father-and-brother', 'c-gujin-xingshi-shu-bianzheng-014-wangpuyao-and-wangyan', 'c-nanqishu-043-wangsiyuan-father-and-cousin', 'c-nanqishu-042-wangyan-father-and-grandfather', 'c-weishu-weishou-071-peishuye-father', 'c-nanqishu-003-wanghuan-execution-date')
 F='source-evidence/nan023-wanghuan/frames.json'
-FS='c8dce6234088c30e1da6416f2ba830e0b762d1a4e9b085fbfe425575c18db6e0'
+FS='ed4a9ff1f9624c9ee23ecfdf951e24b3028711f08aafdade2d04526f16d53c2d'
 R='source-evidence/nan023-wanghuan/reading.json'
 RS='5ec63d921c06c0a7208670e2d3aafdc9baeeaa873830088fb25d482821b24705'
 PROPOSALS={}

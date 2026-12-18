@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-012-liujingyan', 'c-chenshu-007-liujingyan', 'c-nanshi-038-liujingyan-liujia', 'c-liangshu-021-liujingyan-yan', 'c-chenshu-028-liujingyan-children', 'c-chenshu-036-liujingyan-shuling')
 F='source-evidence/nan012-liujingyan/frames.json'
-FS='531d08e6e0fd5046caf5e564514e11e3591e4e4ff0924d349defcdb32954758f'
+FS='0e26c8b02597c5d8125fbe94e0301e560d80abe5048c88851347735629efd594'
 R='source-evidence/nan012-liujingyan/reading.json'
 RS='5715fb52ed50b0e53e5112f84c30bdb334579c6a19713f5a2dfe02311f29e35b'
 PROPOSALS={}

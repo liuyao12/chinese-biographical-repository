@@ -7,6 +7,26 @@ from hashlib import sha256
 
 # Child -> father, revision, cell digests in that order, literal headings.
 _PAIRS = {
+    'xintangshu-072a-families-t434-r0436-c01': (
+        'xintangshu-072a-families-t434-r0436-c00', '14169165',
+        '0ed93bcdc01d66558bc56db62b565dda83a1a114236e959f2a47ebb83ef611c0',
+        'b7d0a25e0cdd06d30e334eec172dd5ff2d762cc846f44b05da894986bbca1d10', '韶', '承'),
+    'xintangshu-072a-families-t434-r0436-c02': (
+        'xintangshu-072a-families-t434-r0436-c01', '14169165',
+        '300eee18d18a603bb02c3323e8e3391193371b9c09a87ac0d2573a2da7352489',
+        '0ed93bcdc01d66558bc56db62b565dda83a1a114236e959f2a47ebb83ef611c0', '璵', '韶'),
+    'xintangshu-072a-families-t434-r0446-c02': (
+        'xintangshu-072a-families-t434-r0436-c01', '14169165',
+        '3862b9ebc33efb32b2bfbab605495e73e1ac65563dd3f500d801d78e49a80689',
+        '0ed93bcdc01d66558bc56db62b565dda83a1a114236e959f2a47ebb83ef611c0', '瑾', '韶'),
+    'xintangshu-072a-families-t434-r0446-c03': (
+        'xintangshu-072a-families-t434-r0446-c02', '14169165',
+        '2496aede9b3ba63b119d1615ac4bc706d4b97ab83de28dd97213f72455155703',
+        '3862b9ebc33efb32b2bfbab605495e73e1ac65563dd3f500d801d78e49a80689', '蒨之', '瑾'),
+    'xintangshu-072a-families-t434-r0476-c04': (
+        'xintangshu-072a-families-t434-r0446-c03', '14169165',
+        '6fab5eb646818f25fd249ddc96412288c3d764f15aed9f710c08711179b35a98',
+        '2496aede9b3ba63b119d1615ac4bc706d4b97ab83de28dd97213f72455155703', '武卿', '蒨之'),
     'xintangshu-071a-families-t940-r0942-c01': (
         'xintangshu-071a-families-t940-r0942-c00', '14169160',
         'f1ec97e5171ab2763166487ef0c7c7ee826734c3242a003c8ac73a71faa98311',

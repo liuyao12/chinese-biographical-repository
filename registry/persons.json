@@ -276019,7 +276019,8 @@
           "surface": "柳下惠",
           "mention_ids": [
             "c-shiji-047-kong:m072-0021",
-            "c-shiji-067-disciples:m002-0053"
+            "c-shiji-067-disciples:m002-0053",
+            "c-xintangshu-073a-ancestry:p001:m0003"
           ]
         },
         {
@@ -276105,6 +276106,15 @@
           "paragraph_id": "c-sanguozhi-053-peixuan:line024",
           "mention_id": "c-sanguozhi-053-peixuan:line024:m0035",
           "quote": "惠"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0003",
+          "quote": "柳下惠"
         }
       ]
     },
@@ -327718,7 +327728,8 @@
         {
           "surface": "信",
           "mention_ids": [
-            "c-shiji-073-baiwang:m010-0194"
+            "c-shiji-073-baiwang:m010-0194",
+            "c-beishi-100-ancestry:p001:m0001"
           ]
         },
         {
@@ -327824,6 +327835,15 @@
           "chapter_id": "c-shiji-109-liguang",
           "paragraph_id": "c-shiji-109-liguang:p001",
           "quote": "李信"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0001",
+          "quote": "信"
         }
       ]
     },
@@ -362785,7 +362805,9 @@
             "c-shiji-110-xiongnu:m031-0103",
             "c-shiji-111-wei-huo:m017-0014",
             "c-shiji-111-wei-huo:m017-0072",
-            "c-shiji-111-wei-huo:m017-0074"
+            "c-shiji-111-wei-huo:m017-0074",
+            "c-beishi-100-ancestry:p001:m0092",
+            "c-jinshu-087-ancestry:p001:m0029"
           ]
         },
         {
@@ -363742,6 +363764,24 @@
           "paragraph_id": "c-sanguozhi-053-zhanghong:line014-pei02-01",
           "mention_id": "c-sanguozhi-053-zhanghong:line014-pei02-01:m0333",
           "quote": "李廣"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0092",
+          "quote": "廣"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0029",
+          "quote": "廣"
         }
       ]
     },
@@ -367390,7 +367430,8 @@
             "c-shiji-109-liguang:m015-0222",
             "c-shiji-109-liguang:m015-0248",
             "c-shiji-109-liguang:m015-0260",
-            "c-shiji-111-wei-huo:m019-0374"
+            "c-shiji-111-wei-huo:m019-0374",
+            "c-beishi-100-ancestry:p001:m0123"
           ]
         },
         {
@@ -367467,8 +367508,35 @@
           "chapter_id": "c-shiji-111-wei-huo",
           "paragraph_id": "c-shiji-111-wei-huo:p019",
           "quote": "敢"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0123",
+          "quote": "敢"
         }
-      ]
+      ],
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0123",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0123",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "ps5_4pq_4uj",
@@ -368227,6 +368295,12 @@
             "c-shiji-109-liguang:m015-0044",
             "c-shiji-109-liguang:m015-0062"
           ]
+        },
+        {
+          "surface": "當戶",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0118"
+          ]
         }
       ],
       "evidence": [
@@ -368253,8 +368327,35 @@
           "chapter_id": "c-shiji-109-liguang",
           "paragraph_id": "c-shiji-109-liguang:p015",
           "quote": "當戸"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "quote": "當戶"
         }
-      ]
+      ],
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0118",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0118",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "27j_f4p_jwp_C",
@@ -368266,7 +368367,8 @@
           "surface": "椒",
           "mention_ids": [
             "c-shiji-109-liguang:m015-0009",
-            "c-shiji-109-liguang:m015-0050"
+            "c-shiji-109-liguang:m015-0050",
+            "c-beishi-100-ancestry:p001:m0121"
           ]
         }
       ],
@@ -368282,8 +368384,35 @@
           "chapter_id": "c-shiji-109-liguang",
           "paragraph_id": "c-shiji-109-liguang:p015",
           "quote": "椒"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0121",
+          "quote": "椒"
         }
-      ]
+      ],
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0121",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0121",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "27j_f4p_jwp_BA",
@@ -368308,7 +368437,8 @@
             "c-shiji-110-xiongnu:m059-0115",
             "c-shiji-110-xiongnu:m059-0135",
             "c-shiji-110-xiongnu:m059-0137",
-            "c-shiji-110-xiongnu:m059-0158"
+            "c-shiji-110-xiongnu:m059-0158",
+            "c-beishi-100-ancestry:p001:m0128"
           ]
         },
         {
@@ -368447,8 +368577,35 @@
           "paragraph_id": "c-sanguozhi-065-weiyiao-complete:p012",
           "chapter_id": "c-sanguozhi-065-weiyiao-complete",
           "quote": "李陵"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0128",
+          "quote": "陵"
         }
-      ]
+      ],
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_B",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0128",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0128",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "27j_f4p_jwp_AA",
@@ -368481,7 +368638,8 @@
         {
           "surface": "禹",
           "mention_ids": [
-            "c-shiji-109-liguang:m015-0262"
+            "c-shiji-109-liguang:m015-0262",
+            "c-beishi-100-ancestry:p001:m0152"
           ]
         }
       ],
@@ -368491,8 +368649,35 @@
           "chapter_id": "c-shiji-109-liguang",
           "paragraph_id": "c-shiji-109-liguang:p015",
           "quote": "禹"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0152",
+          "quote": "禹"
         }
-      ]
+      ],
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_A",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0152",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0152",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
       "id": "wjt_htu_081_AABC",
@@ -520615,7 +520800,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAB",
+      "id": "mgo_0pm_n6l_ABAAAB",
       "label": "柳元景",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889583,7 +889768,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n",
+      "id": "mgo_0pm_n6l_ABA",
       "label": "柳卓",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889592,7 +889777,8 @@
           "surface": "卓",
           "mention_ids": [
             "c-songshu-077-liuping-wangjian:p001:m0015",
-            "c-zhoushu-042-branches:p001:m0014"
+            "c-zhoushu-042-branches:p001:m0014",
+            "c-xintangshu-073a-ancestry:p002:m0006"
           ]
         }
       ],
@@ -889614,13 +889800,40 @@
           "paragraph_id": "c-zhoushu-042-branches:p001",
           "mention_id": "c-zhoushu-042-branches:p001:m0014",
           "quote": "卓"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0006",
+          "quote": "卓"
         }
       ],
       "review": "ai_provisional",
-      "identity_note": "柳元景曾祖，汝南太守。"
+      "identity_note": "柳元景曾祖，汝南太守。",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_AB",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p002-m0006",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p002-m0006",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "5jc_z9b_i2n_A",
+      "id": "mgo_0pm_n6l_ABAA",
       "label": "柳恬",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889629,7 +889842,8 @@
           "surface": "恬",
           "mention_ids": [
             "c-songshu-077-liuping-wangjian:p001:m0033",
-            "xintangshu-073a-families-t173-r0183-c00-m000"
+            "xintangshu-073a-families-t173-r0183-c00-m000",
+            "c-xintangshu-073a-ancestry:p002:m0032"
           ]
         }
       ],
@@ -889655,14 +889869,41 @@
           "mention_id": "xintangshu-073a-families-t173-r0183-c00-m000",
           "quote": "恬",
           "source_quote": "恬，西涼太守。"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0032",
+          "quote": "恬"
         }
       ],
       "review": "ai_provisional",
       "identity_note": "柳元景祖，西河太守。",
-      "evidence_scope": "corpus_and_native_table_mentions"
+      "evidence_scope": "corpus_and_native_table_mentions",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_ABA",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p002-m0032",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p002-m0032",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "5jc_z9b_i2n_AA",
+      "id": "mgo_0pm_n6l_ABAAA",
       "label": "柳憑",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889717,7 +889958,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_A",
+        "parent_person_id": "mgo_0pm_n6l_ABAA",
         "source_assertion_id": "a-xintangshu-073a-families-t173-r0183-c01-father",
         "evidence": [
           {
@@ -889733,7 +889974,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAA",
+      "id": "mgo_0pm_n6l_ABAAAA",
       "label": "柳叔宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889788,7 +890029,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAA",
         "source_assertion_id": "a-xintangshu-073a-families-t173-r0183-c02-father",
         "evidence": [
           {
@@ -889804,7 +890045,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAA",
+      "id": "mgo_0pm_n6l_ABAAAAA",
       "label": "柳世隆",
       "status": "active",
       "historicity": "historical_tradition",
@@ -889999,7 +890240,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAA",
         "source_assertion_id": "a-nanshi-038-branches-p003-m0000",
         "evidence": [
           {
@@ -928056,7 +928297,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAC",
+      "id": "mgo_0pm_n6l_ABAAAC",
       "label": "柳僧景（柳元景弟）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -928091,7 +928332,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAA",
         "source_assertion_id": null,
         "parent_connection": {
           "type": "shared_father_through_siblings",
@@ -1028016,7 +1028257,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAD",
+      "id": "mgo_0pm_n6l_ABAAAD",
       "label": "柳叔珍（義陽內史）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1028084,7 +1028325,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAA",
         "source_assertion_id": "a-xintangshu-073a-families-t173-r0193-c02-father",
         "evidence": [
           {
@@ -1028101,7 +1028342,7 @@
       "evidence_scope": "corpus_and_native_table_mentions"
     },
     {
-      "id": "5jc_z9b_i2n_AADA",
+      "id": "mgo_0pm_n6l_ABAAADA",
       "label": "柳慶遠（字文和）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1028218,7 +1028459,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AAD",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAD",
         "source_assertion_id": "a-liang043-qingyuan-shuzhen",
         "evidence": [
           {
@@ -1028240,7 +1028481,7 @@
       "evidence_scope": "corpus_and_native_table_mentions"
     },
     {
-      "id": "5jc_z9b_i2n_AADAA",
+      "id": "mgo_0pm_n6l_ABAAADAA",
       "label": "柳津（字元舉）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1028322,7 +1028563,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AADA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADA",
         "source_assertion_id": "a-liangshu-009-branches-p002-m0239",
         "evidence": [
           {
@@ -1028338,7 +1028579,7 @@
       "evidence_scope": "corpus_and_native_table_mentions"
     },
     {
-      "id": "5jc_z9b_i2n_AADAAA",
+      "id": "mgo_0pm_n6l_ABAAADAAA",
       "label": "柳仲禮（司州刺史）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1028632,7 +1028873,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AADAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADAA",
         "source_assertion_id": "a-nanshi-038-branches-p001-m0025",
         "evidence": [
           {
@@ -1028648,7 +1028889,7 @@
       "evidence_scope": "corpus_and_native_table_mentions"
     },
     {
-      "id": "5jc_z9b_i2n_AADAAB",
+      "id": "mgo_0pm_n6l_ABAAADAAB",
       "label": "柳敬禮（柳仲禮弟）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1028796,7 +1029037,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AADAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADAA",
         "source_assertion_id": "a-liang043-jingli-jin",
         "evidence": [
           {
@@ -1042572,7 +1042813,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAA",
+      "id": "mgo_0pm_n6l_ABAAAAAA",
       "label": "柳惲（字文暢）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1042660,7 +1042901,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAA",
         "source_assertion_id": "a-nan012-liujingyan-f-yun-father",
         "evidence": [
           {
@@ -1042686,7 +1042927,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAAA",
+      "id": "mgo_0pm_n6l_ABAAAAAAA",
       "label": "柳偃（字彥遊）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1042779,7 +1043020,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AAAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAAA",
         "source_assertion_id": "a-nan012-liujingyan-f-偃-father",
         "evidence": [
           {
@@ -1042813,7 +1043054,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAAAB",
+      "id": "mgo_0pm_n6l_ABAAAAAAAB",
       "label": "柳盼（柳敬言弟）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1042911,7 +1043152,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AAAAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAAAA",
         "source_assertion_id": "a-nan012-liujingyan-f-盼-father",
         "evidence": [
           {
@@ -1042945,7 +1043186,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAAAA",
+      "id": "mgo_0pm_n6l_ABAAAAAAAA",
       "label": "柳敬言（陳宣帝皇后）",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1043103,7 +1043344,7 @@
       "family_path": {
         "connection": "father",
         "generation_distance": 1,
-        "parent_person_id": "5jc_z9b_i2n_AAAAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAAAA",
         "source_assertion_id": "a-nan012-liujingyan-m-father",
         "evidence": [
           {
@@ -1193192,7 +1193433,7 @@
       "evidence_scope": "corpus_and_native_table_mentions"
     },
     {
-      "id": "bwe_mr1_cwg_AA",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAA",
       "label": "李義琰",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1193301,7 +1193542,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "bwe_mr1_cwg_A",
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAA",
         "source_assertion_id": "a-jiutangshu-081-continued-p002-m0000",
         "evidence": [
           {
@@ -1204064,7 +1204305,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AADB",
+      "id": "mgo_0pm_n6l_ABAAADB",
       "label": "柳季遠",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1204114,7 +1204355,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAD",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAD",
         "source_assertion_id": "a-zhoushu-042-branches-p001-m0049",
         "evidence": [
           {
@@ -1204129,7 +1204370,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AADBA",
+      "id": "mgo_0pm_n6l_ABAAADBA",
       "label": "柳遐",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1204274,7 +1204515,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AADB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADB",
         "source_assertion_id": "a-zhoushu-042-branches-p001-m0000",
         "evidence": [
           {
@@ -1204289,7 +1204530,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AADBAA",
+      "id": "mgo_0pm_n6l_ABAAADBAA",
       "label": "柳莊〔字思敬〕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1204384,7 +1204625,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AADBA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADBA",
         "source_assertion_id": "a-zhoushu-042-branches-p004-m0074",
         "evidence": [
           {
@@ -1204399,7 +1204640,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AADBAB",
+      "id": "mgo_0pm_n6l_ABAAADBAB",
       "label": "柳靖",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1204449,7 +1204690,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AADBA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAADBA",
         "source_assertion_id": "a-zhoushu-042-branches-p004-m0072",
         "evidence": [
           {
@@ -1211887,7 +1212128,7 @@
       }
     },
     {
-      "id": "bwe_mr1_cwg_A",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAA",
       "label": "李玄德",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1211932,7 +1212173,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "bwe_mr1_cwg",
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBA",
         "source_assertion_id": "a-xintangshu-072a-families-t434-r0476-c05-father",
         "evidence": [
           {
@@ -1213065,7 +1213306,7 @@
       }
     },
     {
-      "id": "bwe_mr1_cwg_AAA",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAAA",
       "label": "李巢",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1213095,7 +1213336,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "bwe_mr1_cwg_AA",
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAA",
         "source_assertion_id": "a-xintangshu-105-continued-p007-m0001",
         "evidence": [
           {
@@ -1220442,7 +1220683,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABA",
+      "id": "mgo_0pm_n6l_ABAAABA",
       "label": "柳慶宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220472,7 +1220713,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0002",
         "evidence": [
           {
@@ -1220487,7 +1220728,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABB",
+      "id": "mgo_0pm_n6l_ABAAABB",
       "label": "柳嗣宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220537,7 +1220778,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0033",
         "evidence": [
           {
@@ -1220552,7 +1220793,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABC",
+      "id": "mgo_0pm_n6l_ABAAABC",
       "label": "柳紹宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220582,7 +1220823,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0051",
         "evidence": [
           {
@@ -1220597,7 +1220838,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABD",
+      "id": "mgo_0pm_n6l_ABAAABD",
       "label": "柳共宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220627,7 +1220868,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0054",
         "evidence": [
           {
@@ -1220642,7 +1220883,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABE",
+      "id": "mgo_0pm_n6l_ABAAABE",
       "label": "柳孝宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220672,7 +1220913,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0057",
         "evidence": [
           {
@@ -1220687,7 +1220928,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABF",
+      "id": "mgo_0pm_n6l_ABAAABF",
       "label": "柳文宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220717,7 +1220958,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0060",
         "evidence": [
           {
@@ -1220732,7 +1220973,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABG",
+      "id": "mgo_0pm_n6l_ABAAABG",
       "label": "柳仲宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220762,7 +1221003,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0063",
         "evidence": [
           {
@@ -1220777,7 +1221018,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABH",
+      "id": "mgo_0pm_n6l_ABAAABH",
       "label": "柳成宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220807,7 +1221048,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0066",
         "evidence": [
           {
@@ -1220822,7 +1221063,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABI",
+      "id": "mgo_0pm_n6l_ABAAABI",
       "label": "柳季宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220852,7 +1221093,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0069",
         "evidence": [
           {
@@ -1220867,7 +1221108,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABJ",
+      "id": "mgo_0pm_n6l_ABAAABJ",
       "label": "柳承宗",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220897,7 +1221138,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0104",
         "evidence": [
           {
@@ -1220912,7 +1221153,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AABBA",
+      "id": "mgo_0pm_n6l_ABAAABBA",
       "label": "柳纂〔柳嗣宗子〕",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1220942,7 +1221183,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AABB",
+        "parent_person_id": "mgo_0pm_n6l_ABAAABB",
         "source_assertion_id": "a-songshu-077-branches-p002-m0111",
         "evidence": [
           {
@@ -1221049,7 +1221290,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAB",
+      "id": "mgo_0pm_n6l_ABAAAAAB",
       "label": "柳悅",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1221079,7 +1221320,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAA",
         "source_assertion_id": "a-nanshi-038-branches-p004-m0002",
         "evidence": [
           {
@@ -1221094,7 +1221335,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAC",
+      "id": "mgo_0pm_n6l_ABAAAAAC",
       "label": "柳惔",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1221189,7 +1221430,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAA",
         "source_assertion_id": "a-liangshu-012-branches-p001-m0000",
         "evidence": [
           {
@@ -1221204,7 +1221445,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAACA",
+      "id": "mgo_0pm_n6l_ABAAAAACA",
       "label": "柳照",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1221249,7 +1221490,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAAAC",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAAC",
         "source_assertion_id": "a-liangshu-012-branches-p003-m0136",
         "evidence": [
           {
@@ -1221264,7 +1221505,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAAD",
+      "id": "mgo_0pm_n6l_ABAAAAAD",
       "label": "柳忱",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1221314,7 +1221555,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAAA",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAA",
         "source_assertion_id": "a-liangshu-012-branches-p004-m0000",
         "evidence": [
           {
@@ -1221329,7 +1221570,7 @@
       }
     },
     {
-      "id": "5jc_z9b_i2n_AAAADA",
+      "id": "mgo_0pm_n6l_ABAAAAADA",
       "label": "柳範",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1221359,7 +1221600,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "5jc_z9b_i2n_AAAAD",
+        "parent_person_id": "mgo_0pm_n6l_ABAAAAAD",
         "source_assertion_id": "a-liangshu-012-branches-p005-m0174",
         "evidence": [
           {
@@ -1223605,7 +1223846,7 @@
       }
     },
     {
-      "id": "bwe_mr1_cwg",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBA",
       "label": "李武卿",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1223632,12 +1223873,31 @@
           "source_quote": "武卿。"
         }
       ],
-      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "identity_note": "新唐書卷七十二上，武卿欄上承蒨之。出後禮之說待核墓誌，未另繫嗣父。",
       "review": "ai_provisional",
-      "evidence_scope": "corpus_and_native_table_mentions"
+      "evidence_scope": "corpus_and_native_table_mentions",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABB",
+        "source_assertion_id": "a-xintangshu-072a-families-t434-r0476-c04-father",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-families-t434-r0476-c04-father",
+            "index": 0,
+            "chapter_id": "table-chapter-xintangshu-072a-families",
+            "table_id": "xintangshu-072a-families",
+            "table_cell_id": "xintangshu-072a-families-t434-r0446-c03"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
     },
     {
-      "id": "bwe_mr1_cwg_AAB",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAAB",
       "label": "李起",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1223672,7 +1223932,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "bwe_mr1_cwg_AA",
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAA",
         "source_assertion_id": "a-xintangshu-072a-families-t434-r0476-c07-father",
         "evidence": [
           {
@@ -1223688,7 +1223948,7 @@
       }
     },
     {
-      "id": "bwe_mr1_cwg_AABA",
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAABA",
       "label": "李詢甫",
       "status": "active",
       "historicity": "historical_tradition",
@@ -1223723,7 +1223983,7 @@
         "generation_distance": 1,
         "status": "contextual_provisional",
         "human_reviewed": false,
-        "parent_person_id": "bwe_mr1_cwg_AAB",
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABBAAAB",
         "source_assertion_id": "a-xintangshu-072a-families-t434-r0476-c08-father",
         "evidence": [
           {
@@ -1224722,6 +1224982,3288 @@
           "paragraph_id": "c-quantangwen-264-branches:p001",
           "mention_id": "c-quantangwen-264-branches:p001:m0810",
           "quote": "甄氏"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "mgo_0pm_n6l",
+      "label": "柳軌〔晉吏部尚書〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "軌",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0037"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0037",
+          "quote": "軌"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "mgo_0pm_n6l_A",
+      "label": "柳景猷",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "景猷",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0046"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "quote": "景猷"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p001-m0046",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p001-m0046",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "mgo_0pm_n6l_AA",
+      "label": "柳耆",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "耆",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0056"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0056",
+          "quote": "耆"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_A",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p001-m0056",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p001-m0056",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "mgo_0pm_n6l_AB",
+      "label": "柳純〔平陽太守不拜〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "純",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0058",
+            "c-xintangshu-073a-ancestry:p002:m0004"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0058",
+          "quote": "純"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0004",
+          "quote": "純"
+        }
+      ],
+      "identity_note": "乾隆四年校刊南史卷三十八首葉上記平陽太守不拜。與晉巴東監軍同名，未定同人。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_A",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p001-m0058",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p001-m0058",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "mgo_0pm_n6l_ABAB",
+      "label": "柳輔〔卓子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "輔",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p002:m0030"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0030",
+          "quote": "輔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_ABA",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p002-m0030",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p002-m0030",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "mgo_0pm_n6l_ABAC",
+      "label": "柳傑〔卓子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "傑",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p002:m0034"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0034",
+          "quote": "傑"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_ABA",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p002-m0034",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p002-m0034",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "mgo_0pm_n6l_ABAD",
+      "label": "柳奮〔卓子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "奮",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p002:m0036"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p002",
+          "mention_id": "c-xintangshu-073a-ancestry:p002:m0036",
+          "quote": "奮"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "mgo_0pm_n6l_ABA",
+        "source_assertion_id": "a-xintangshu-073a-ancestry-p002-m0036",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-073a-ancestry-p002-m0036",
+            "index": 0,
+            "chapter_id": "c-xintangshu-073a-ancestry",
+            "paragraph_id": "c-xintangshu-073a-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABA",
+      "label": "李承公",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "承公",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0171"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0171",
+          "quote": "承公"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_AB",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0171",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0171",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAA",
+      "label": "李先〔蜀郡太守〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "先",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0074"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0074",
+          "quote": "先"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0074",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0074",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAA",
+      "label": "李長宗",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "長宗",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0185"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0185",
+          "quote": "長宗"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0185",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0185",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAA",
+      "label": "李況〔博士〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "況",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0193"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0193",
+          "quote": "況"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0193",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0193",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAA",
+      "label": "李本〔字上明〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "本",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0199"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0199",
+          "quote": "本"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0199",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0199",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAA",
+      "label": "李次公",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "次公",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0211"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "quote": "次公"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0211",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0211",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAA",
+      "label": "李軌〔字逸文〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "軌",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0221"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0221",
+          "quote": "軌"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0221",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0221",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAA",
+      "label": "李隆〔字業緒〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "隆",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0233"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0233",
+          "quote": "隆"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0233",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0233",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "label": "李雍〔字俊熙〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "雍",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0241",
+            "c-jinshu-087-ancestry:p001:m0101"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "quote": "雍"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0101",
+          "quote": "雍"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0241",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0241",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAA",
+      "label": "李柔〔字德遠〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "柔",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0268",
+            "c-beishi-100-ancestry:p002:m0000",
+            "c-jinshu-087-ancestry:p001:m0105"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0268",
+          "quote": "柔"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0000",
+          "quote": "柔"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0105",
+          "quote": "柔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p001-m0268",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p001-m0268",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAA",
+      "label": "李弇",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "弇",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p002:m0002",
+            "c-beishi-100-ancestry:p002:m0140",
+            "c-jinshu-087-ancestry:p001:m0116"
+          ]
+        },
+        {
+          "surface": "良",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p002:m0078"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0002",
+          "quote": "弇"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0078",
+          "quote": "良"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0140",
+          "quote": "弇"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0116",
+          "quote": "弇"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p002-m0002",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p002-m0002",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAA",
+      "label": "李昶〔字仲堅〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "昶",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p002:m0181",
+            "c-beishi-100-ancestry:p003:m0017",
+            "c-jinshu-087-ancestry:p001:m0133"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0181",
+          "quote": "昶"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0017",
+          "quote": "昶"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0133",
+          "quote": "昶"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p002-m0181",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p002-m0181",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+      "label": "李暠",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "暠",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0004",
+            "c-jinshu-087-ancestry:p001:m0004",
+            "c-weishu-weishou-039-ancestry:p001:m0022"
+          ]
+        },
+        {
+          "surface": "武詔王",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p004:m0009"
+          ]
+        },
+        {
+          "surface": "玄盛",
+          "mention_ids": [
+            "c-jinshu-087-ancestry:p001:m0146",
+            "c-jinshu-087-ancestry:p002:m0000",
+            "c-jinshu-087-ancestry:p003:m0010"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0004",
+          "quote": "暠"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p004",
+          "mention_id": "c-beishi-100-ancestry:p004:m0009",
+          "quote": "武詔王"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0004",
+          "quote": "暠"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0146",
+          "quote": "玄盛"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p002",
+          "mention_id": "c-jinshu-087-ancestry:p002:m0000",
+          "quote": "玄盛"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p003",
+          "mention_id": "c-jinshu-087-ancestry:p003:m0010",
+          "quote": "玄盛"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0022",
+          "quote": "暠"
+        }
+      ],
+      "identity_note": "北史序傳自李廣至暠逐代數得十五世，晉書卷八十七作十六世孫。漢晉間世次據後出家世追述，未以同時材料逐世證實。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAA",
+        "source_assertion_id": "a-jinshu-087-ancestry-p001-m0004",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jinshu-087-ancestry-p001-m0004",
+            "index": 0,
+            "chapter_id": "c-jinshu-087-ancestry",
+            "paragraph_id": "c-jinshu-087-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAA",
+      "label": "李譚〔西涼〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "譚",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0716"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0716",
+          "quote": "譚"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0716",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0716",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAB",
+      "label": "李歆〔字士業〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "歆",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0718",
+            "c-beishi-100-ancestry:p004:m0003",
+            "c-jinshu-087-ancestry:p003:m0004",
+            "c-weishu-weishou-039-ancestry:p001:m0074"
+          ]
+        },
+        {
+          "surface": "後主",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p005:m0000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0718",
+          "quote": "歆"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p004",
+          "mention_id": "c-beishi-100-ancestry:p004:m0003",
+          "quote": "歆"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0000",
+          "quote": "後主"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p003",
+          "mention_id": "c-jinshu-087-ancestry:p003:m0004",
+          "quote": "歆"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0074",
+          "quote": "歆"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p004-m0003",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p004-m0003",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p004"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAC",
+      "label": "李讓〔字士遜〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "讓",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0720",
+            "c-beishi-100-ancestry:p005:m0003"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0720",
+          "quote": "讓"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0003",
+          "quote": "讓"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0720",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0720",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAD",
+      "label": "李愔〔字士正〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "愔",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0722",
+            "c-beishi-100-ancestry:p005:m0059"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0722",
+          "quote": "愔"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0059",
+          "quote": "愔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0722",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0722",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAE",
+      "label": "李恂〔字士如〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "恂",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0724",
+            "c-beishi-100-ancestry:p005:m0076"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0724",
+          "quote": "恂"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0076",
+          "quote": "恂"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0724",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0724",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAF",
+      "label": "李翻",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "翻",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0726",
+            "c-beishi-100-ancestry:p005:m0105",
+            "c-weishu-weishou-039-ancestry:p001:m0028"
+          ]
+        },
+        {
+          "surface": "飜",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0013"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0726",
+          "quote": "翻"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0105",
+          "quote": "翻"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0028",
+          "quote": "翻"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0013",
+          "quote": "飜"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0726",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0726",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAG",
+      "label": "李豫〔字士寧〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "豫",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0728",
+            "c-beishi-100-ancestry:p005:m0145"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0728",
+          "quote": "豫"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0145",
+          "quote": "豫"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0728",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0728",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAH",
+      "label": "李宏〔字士贊〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "宏",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0730",
+            "c-beishi-100-ancestry:p005:m0159"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0730",
+          "quote": "宏"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0159",
+          "quote": "宏"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0730",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0730",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAI",
+      "label": "李眺〔字士遠〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "眺",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0732",
+            "c-beishi-100-ancestry:p005:m0176"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0732",
+          "quote": "眺"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0176",
+          "quote": "眺"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0732",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0732",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAJ",
+      "label": "李亮〔字士融〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "亮",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p003:m0734",
+            "c-beishi-100-ancestry:p005:m0189"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0734",
+          "quote": "亮"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p005",
+          "mention_id": "c-beishi-100-ancestry:p005:m0189",
+          "quote": "亮"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+        "source_assertion_id": "a-beishi-100-ancestry-p003-m0734",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-beishi-100-ancestry-p003-m0734",
+            "index": 0,
+            "chapter_id": "c-beishi-100-ancestry",
+            "paragraph_id": "c-beishi-100-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "9ag_e3w_3d2",
+      "label": "李仲翔",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "仲翔",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0026",
+            "c-jinshu-087-ancestry:p001:m0040"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0026",
+          "quote": "仲翔"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0040",
+          "quote": "仲翔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "9ag_e3w_3d2_A",
+      "label": "李伯考",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "伯考",
+          "mention_ids": [
+            "c-jinshu-087-ancestry:p001:m0074"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "mention_id": "c-jinshu-087-ancestry:p001:m0074",
+          "quote": "伯考"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "9ag_e3w_3d2",
+        "source_assertion_id": "a-jinshu-087-ancestry-p001-m0074",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-jinshu-087-ancestry-p001-m0074",
+            "index": 0,
+            "chapter_id": "c-jinshu-087-ancestry",
+            "paragraph_id": "c-jinshu-087-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+      "label": "李寶",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "李寶",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0000"
+          ]
+        },
+        {
+          "surface": "寶",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p002:m0013",
+            "c-xintangshu-072a-ancestry:p001:m0035"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0000",
+          "quote": "李寶"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0013",
+          "quote": "寶"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0035",
+          "quote": "寶"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAF",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0035",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0035",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAA",
+      "label": "李承〔字伯業〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "承",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0362",
+            "c-weishu-weishou-039-ancestry:p002:m0000",
+            "c-xintangshu-072a-ancestry:p001:m0110",
+            "xintangshu-072a-families-t434-r0436-c00-m000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0362",
+          "quote": "承"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0000",
+          "quote": "承"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0110",
+          "quote": "承"
+        },
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "table_cell_id": "xintangshu-072a-families-t434-r0436-c00",
+          "mention_id": "xintangshu-072a-families-t434-r0436-c00-m000",
+          "quote": "承",
+          "source_quote": "承字伯業，後魏滎陽太守、姑臧穆侯。"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0362",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0362",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      },
+      "evidence_scope": "corpus_and_native_table_mentions"
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAB",
+      "label": "李茂〔寶子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "茂",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0364",
+            "c-weishu-weishou-039-ancestry:p002:m0095",
+            "c-xintangshu-072a-ancestry:p001:m0112"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0364",
+          "quote": "茂"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0095",
+          "quote": "茂"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0112",
+          "quote": "茂"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0364",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0364",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAC",
+      "label": "李輔〔寶子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "輔",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0366",
+            "c-xintangshu-072a-ancestry:p001:m0114"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0366",
+          "quote": "輔"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0114",
+          "quote": "輔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0366",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0366",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAD",
+      "label": "李佐〔寶子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "佐",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0368",
+            "c-xintangshu-072a-ancestry:p001:m0116"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0368",
+          "quote": "佐"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0116",
+          "quote": "佐"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0368",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0368",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAE",
+      "label": "李公業",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "公業",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0370",
+            "c-xintangshu-072a-ancestry:p001:m0118"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0370",
+          "quote": "公業"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0118",
+          "quote": "公業"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0370",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0370",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAF",
+      "label": "李沖〔寶子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "沖",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p001:m0373",
+            "c-weishu-weishou-039-ancestry:p002:m0209",
+            "c-xintangshu-072a-ancestry:p001:m0121"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p001",
+          "mention_id": "c-weishu-weishou-039-ancestry:p001:m0373",
+          "quote": "沖"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0209",
+          "quote": "沖"
+        },
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0121",
+          "quote": "沖"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p001-m0373",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p001-m0373",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+      "label": "李韶",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "韶",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0018",
+            "c-weishu-weishou-039-ancestry:p002:m0176",
+            "c-weishu-weishou-039-ancestry:p003:m0000",
+            "xintangshu-072a-families-t434-r0436-c01-m000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0018",
+          "quote": "韶"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0176",
+          "quote": "韶"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0000",
+          "quote": "韶"
+        },
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "table_cell_id": "xintangshu-072a-families-t434-r0436-c01",
+          "mention_id": "xintangshu-072a-families-t434-r0436-c01-m000",
+          "quote": "韶",
+          "source_quote": "韶字元伯，定州刺史，襲姑臧文恭侯。"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p002-m0176",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p002-m0176",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      },
+      "evidence_scope": "corpus_and_native_table_mentions"
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAB",
+      "label": "李彥〔承子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "彥",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p002:m0191"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0191",
+          "quote": "彥"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p002-m0191",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p002-m0191",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAC",
+      "label": "李虔〔承子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "虔",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p002:m0193"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0193",
+          "quote": "虔"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p002-m0193",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p002-m0193",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAD",
+      "label": "李蕤〔承子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "蕤",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p002:m0195"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p002",
+          "mention_id": "c-weishu-weishou-039-ancestry:p002:m0195",
+          "quote": "蕤"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p002-m0195",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p002-m0195",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p002"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAA",
+      "label": "李璵〔字道璠〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "璵",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0000",
+            "c-weishu-weishou-039-ancestry:p003:m0277",
+            "xintangshu-072a-families-t434-r0436-c02-m000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0000",
+          "quote": "璵"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0277",
+          "quote": "璵"
+        },
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "table_cell_id": "xintangshu-072a-families-t434-r0436-c02",
+          "mention_id": "xintangshu-072a-families-t434-r0436-c02-m000",
+          "quote": "璵",
+          "source_quote": "璵字道璠，北齊前將軍、安城縣伯。"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p003-m0277",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p003-m0277",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      },
+      "evidence_scope": "corpus_and_native_table_mentions"
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAB",
+      "label": "李瑾〔字道瑜〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "瑾",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0002",
+            "c-weishu-weishou-039-ancestry:p003:m0303",
+            "xintangshu-072a-families-t434-r0446-c02-m000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0002",
+          "quote": "瑾"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0303",
+          "quote": "瑾"
+        },
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "table_cell_id": "xintangshu-072a-families-t434-r0446-c02",
+          "mention_id": "xintangshu-072a-families-t434-r0446-c02-m000",
+          "quote": "瑾",
+          "source_quote": "瑾字道瑜，後魏通直散騎侍郎、文恭侯。"
+        }
+      ],
+      "identity_note": "河陰遇害，魏書卷三十九記年四十九，北史卷一百記年三十九，不推生年。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p003-m0303",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p003-m0303",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      },
+      "evidence_scope": "corpus_and_native_table_mentions"
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABA",
+      "label": "李產之",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "產之",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0150",
+            "c-weishu-weishou-039-ancestry:p003:m0464"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0150",
+          "quote": "產之"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0464",
+          "quote": "產之"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAB",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p003-m0464",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p003-m0464",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAABB",
+      "label": "李蒨之",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "茜之",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0251"
+          ]
+        },
+        {
+          "surface": "蒨之",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p003:m0497",
+            "xintangshu-072a-families-t434-r0446-c03-m000"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0251",
+          "quote": "茜之"
+        },
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0497",
+          "quote": "蒨之"
+        },
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "table_cell_id": "xintangshu-072a-families-t434-r0446-c03",
+          "mention_id": "xintangshu-072a-families-t434-r0446-c03-m000",
+          "quote": "蒨之",
+          "source_quote": "蒨之字曼容，北齊尚書考功郎中。"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAB",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p003-m0497",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p003-m0497",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      },
+      "evidence_scope": "corpus_and_native_table_mentions"
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAAC",
+      "label": "李瓚〔字道璋〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "瓚",
+          "mention_ids": [
+            "c-weishu-weishou-039-ancestry:p003:m0511"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-039",
+          "source_id": "s-weishu-weishou-039-ancestry-ws14167480",
+          "chapter_id": "c-weishu-weishou-039-ancestry",
+          "paragraph_id": "c-weishu-weishou-039-ancestry:p003",
+          "mention_id": "c-weishu-weishou-039-ancestry:p003:m0511",
+          "quote": "瓚"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAAA",
+        "source_assertion_id": "a-weishu-weishou-039-ancestry-p003-m0511",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-weishu-weishou-039-ancestry-p003-m0511",
+            "index": 0,
+            "chapter_id": "c-weishu-weishou-039-ancestry",
+            "paragraph_id": "c-weishu-weishou-039-ancestry:p003"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFB",
+      "label": "李懷達",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "懷達",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0037"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0037",
+          "quote": "懷達"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAF",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0037",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0037",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFC",
+      "label": "李抗〔翻子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "抗",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0040"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0040",
+          "quote": "抗"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAF",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0040",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0040",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCA",
+      "label": "李思穆",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "思穆",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0050"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0050",
+          "quote": "思穆"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFC",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0050",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0050",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCAA",
+      "label": "李奬〔字道休〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "奬",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0071"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0071",
+          "quote": "奬"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCA",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0071",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0071",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCAAA",
+      "label": "李瓌〔奬子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "瓌",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0087"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0087",
+          "quote": "瓌"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCAA",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0087",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0087",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCAAAA",
+      "label": "李斌〔瓌子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "斌",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0094"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0094",
+          "quote": "斌"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFCAAA",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0094",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0094",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFAG",
+      "label": "李仁宗〔寶子〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "仁宗",
+          "mention_ids": [
+            "c-xintangshu-072a-ancestry:p001:m0123"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-ancestry-ws14169165",
+          "chapter_id": "c-xintangshu-072a-ancestry",
+          "paragraph_id": "c-xintangshu-072a-ancestry:p001",
+          "mention_id": "c-xintangshu-072a-ancestry:p001:m0123",
+          "quote": "仁宗"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional",
+      "family_path": {
+        "connection": "father",
+        "generation_distance": 1,
+        "status": "contextual_provisional",
+        "human_reviewed": false,
+        "parent_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAAFA",
+        "source_assertion_id": "a-xintangshu-072a-ancestry-p001-m0123",
+        "evidence": [
+          {
+            "kind": "assertion_evidence",
+            "assertion_id": "a-xintangshu-072a-ancestry-p001-m0123",
+            "index": 0,
+            "chapter_id": "c-xintangshu-072a-ancestry",
+            "paragraph_id": "c-xintangshu-072a-ancestry:p001"
+          }
+        ],
+        "interpretation_note": "依所引父子陳述接合父系。保留原來源的時代、傳說性與異說，分支字元不表示排行。"
+      }
+    },
+    {
+      "id": "xaf_z62_0vd",
+      "label": "柳安〔解縣〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "安",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0008"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0008",
+          "quote": "安"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "h3x_9i5_wcg",
+      "label": "柳隗",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "隗",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0017"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0017",
+          "quote": "隗"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "f4m_cym_828",
+      "label": "柳豐〔光祿勳〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "豐",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0026"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "mention_id": "c-xintangshu-073a-ancestry:p001:m0026",
+          "quote": "豐"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "z0w_d70_mst",
+      "label": "李元曠",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "元曠",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0014"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "mention_id": "c-beishi-100-ancestry:p001:m0014",
+          "quote": "元曠"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "265_8uy_mxk",
+      "label": "梁氏〔李弇妻〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "梁氏",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p002:m0082",
+            "c-beishi-100-ancestry:p003:m0029"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p002",
+          "mention_id": "c-beishi-100-ancestry:p002:m0082",
+          "quote": "梁氏"
+        },
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p003",
+          "mention_id": "c-beishi-100-ancestry:p003:m0029",
+          "quote": "梁氏"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "cv1_s82_n1r",
+      "label": "尹氏〔西涼〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "尹氏",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p004:m0059",
+            "c-jinshu-087-ancestry:p003:m0053"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p004",
+          "mention_id": "c-beishi-100-ancestry:p004:m0059",
+          "quote": "尹氏"
+        },
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p003",
+          "mention_id": "c-jinshu-087-ancestry:p003:m0053",
+          "quote": "尹氏"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "o17_i2e_a5k",
+      "label": "李壽之",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "壽之",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0317"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0317",
+          "quote": "壽之"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "ja7_263_wil",
+      "label": "李禮之",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "禮之",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0339"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "quote": "禮之"
+        }
+      ],
+      "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+      "review": "ai_provisional"
+    },
+    {
+      "id": "i9i_xvs_q1d",
+      "label": "鄭氏〔李禮之妻〕",
+      "status": "active",
+      "historicity": "historical_tradition",
+      "aliases": [
+        {
+          "surface": "鄭氏",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0352"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "mention_id": "c-beishi-100-ancestry:p006:m0352",
+          "quote": "鄭氏"
         }
       ],
       "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
