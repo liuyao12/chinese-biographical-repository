@@ -16,6 +16,34 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_xuanwu_execution_applies_only_to_the_named_sons(self):
+        stem = 'zizhitongjian/191-xuanwu'
+        ch = data(stem)
+        chapters = {ch['id']: ch}
+        events = data(stem + '-life-events')['events']
+        marks = {m['person_id']: m for m in ch['paragraphs'][3]['mentions']}
+        self.assertEqual(len(events), 10)
+        self.assertEqual({marks[e['person_id']]['surface'] for e in events},
+                         set('承道 承德 承訓 承明 承義 承業 承鸞 承獎 承裕 承度'.split()))
+        for e in events:
+            self.assertTrue(valid(e['normalized_date'], e, chapters))
+            self.assertEqual((626, '六月庚申'), (e['normalized_date']['year'], e['date_expression']))
+        for index in (0, 1, 2, 4):
+            changed = copy.deepcopy(ch)
+            changed['paragraphs'][index]['text'] += '甲'
+            self.assertFalse(valid(events[0]['normalized_date'], events[0], {ch['id']: changed}))
+        for m in marks.values():
+            if m['surface'] in ('建成', '元吉'):
+                e = copy.deepcopy(events[0])
+                e['person_id'] = m['person_id']
+                for evidence in (e['evidence'], e['normalized_date']['evidence']):
+                    evidence[0]['person_mention_id'] = m['id']
+                self.assertFalse(valid(e['normalized_date'], e, chapters))
+        jc = data('jiutangshu/064-guanlong')
+        early, = [p for p in jc['paragraphs'] if '太原王承宗早卒' in p['text']]
+        eldest, = [m['person_id'] for m in early['mentions'] if '承宗' in m['surface']]
+        self.assertNotIn(eldest, {e['person_id'] for e in events})
+
     def test_annal_actor_and_date(self):
         stem = 'jinshu/004-continued'
         chapter = data(stem)
