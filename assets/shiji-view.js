@@ -1,4 +1,5 @@
 import {linkChapter} from './ren-wen-crossrefs.js';
+import {showNotice} from './siku.js';
 import {setReadingDirectory} from './reading-directory.js';
 import {revealSourceTarget} from './reading-layout.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
@@ -12,6 +13,7 @@ import {safeSourceURL} from './historical-tables.js';
 import {mountHistoricalTable} from './historical-table-view.js';
 import {bindPersonCards} from './cbr-person.js';
 import {historicalTableMarkup} from './historical-table-markup.js';
+showNotice('w-shiji');
 const $ = id => document.getElementById(id);
 let index, people, selected, category = 'all', ticket = 0;
 const cache = new Map();

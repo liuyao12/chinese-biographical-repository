@@ -1,4 +1,5 @@
 import {linkChapter} from './ren-wen-crossrefs.js';
+import {showNotice} from './siku.js';
 import {setReadingDirectory} from './reading-directory.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
 import {crossChapterReferences} from './cross-chapter-references.js';
@@ -57,6 +58,7 @@ async function render(keepScroll=false) {
   const previousWork = work?.id;
   work=manifest.works.find(w=>w.id===params.get('work')) || (!params.has('work')?manifest.works.find(w=>w.reader_kind==='corpus'):null);
   if (previousWork && previousWork !== work?.id) $('chapter-search').value = '';
+  if (previousWork !== work?.id) showNotice(work?.id);
   if (!work || work.reader_kind!=='corpus' || !catalogPath(work.catalog_path)) {
     index=null;selected=null;list();$('corpus-content').innerHTML=`<p>${ui('This source is not available in the imported catalog.')}</p>`;return;
   }
