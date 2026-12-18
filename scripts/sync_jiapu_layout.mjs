@@ -5,8 +5,9 @@ const source = process.argv[2];
 if (!source) throw Error('Usage: node scripts/sync_jiapu_layout.mjs <Jiāpu source directory>');
 // The profile header can be synced independently of the canvas renderer.
 const profileOnly = process.argv.includes('--profile-only');
+const familyOnly = process.argv.includes('--family-logic-only');
 const emblemPath = path.join(source,'utils','profile-emblem.js');
-try {
+if (!familyOnly) try {
   const input = await readFile(emblemPath, 'utf8');
   const module = input.replace('function profileEmblem(', 'export function profileEmblem(')
     .replace(/\nmodule\.exports = \{ profileEmblem \};\s*$/, '');
@@ -27,6 +28,7 @@ const files = [
 ];
 const vendor = [];
 for (const name of files) {
+  if (familyOnly && name !== 'family-logic') continue;
   const file = name + '.js';
   let text = await readFile(path.join(source, 'utils', file), 'utf8');
   // Preserve Jiāpu's implementation. Translate only the module boundary for Pages.

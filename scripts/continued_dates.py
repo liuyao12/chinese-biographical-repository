@@ -124,6 +124,51 @@ def _xuanwu_reading(chapter, paragraph, person):
             'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3')
 
 
+def death_bound_errors(chapters, records):
+    """Keep the inference about the eldest son separate from dated deaths."""
+    errors = []
+    for chapter in chapters.values():
+        for b in chapter['annotation'].get('death_bounds', []):
+            try:
+                if not _chengzong_bound(b, chapter, chapters, records):
+                    errors.append('卒年界限與封王、早卒或坐誅名單不合')
+            except (KeyError, ValueError, TypeError, IndexError, StopIteration):
+                errors.append('卒年界限缺原文或封爵依據')
+    return errors
+
+
+def _chengzong_bound(b, annal, chapters, records):
+    if annal['source_id'] != 's-jiutangshu-001-xuanwu-ws14168496':
+        return False
+    grant, incident = annal['paragraphs']
+    digest = sha256('\n\n'.join(p['text'] for p in (grant, incident)).encode()).hexdigest()
+    holding, = [h for r in records if r.get('record_type') == 'title_holding_assertion_set'
+                for h in r['holdings'] if h['id'] == b['lower_event_id']]
+    start = holding['effective_period']['start']
+    subject, = [m for m in grant['mentions'] if m['id'] == b['mention_id']]
+    biography = chapters['c-jiutangshu-064-guanlong']
+    (row, eldest), = [(p, m) for p in biography['paragraphs'] for m in p['mentions']
+                      if m['id'] == b['biography_mention_id']]
+    parallel = chapters['c-zizhitongjian-191-xuanwu']
+    names = parallel['paragraphs'][3]
+    # Reuse the fixed witness and context check for the entire execution list.
+    _xuanwu_reading(parallel, names, next(m for m in names['mentions'] if m['start'] == 6))
+    return (digest == '2c1bae4d8fecaf7d5477ba12c1d6492eb6dadb4b4cfed4e5b3c39d2b1da778cd'
+            and b['id'] == 'db-jiutangshu-001-xuanwu-l88-m0069'
+            and b['status'] == 'editorial_inference' and b['human_reviewed'] is False
+            and b['calendar'] == 'chinese_civil' and b['interpretation_note']
+            and subject['person_id'] == eldest['person_id'] == b['person_id'] == holding['person_id']
+            and subject['surface'] == '承宗' and holding['title'] == '太原王'
+            and holding['mode'] == 'grant' and start['evidence'][0]['person_mention_id'] == subject['id']
+            and b['not_before'] == start['normalized_date']['year'] == 620
+            and biography['source_id'] == 's-jiutangshu-064-guanlong-ws2573897'
+            and row['text'][eldest['start']:eldest['end'] + 2] == '太原王承宗早卒'
+            and b['execution_list_paragraph_id'] == names['id']
+            and all(m.get('person_id') != b['person_id'] for m in names['mentions'])
+            and b['not_after'] == 626 and b['before_event'] == {
+                'paragraph_id': incident['id'], 'date_expression': '六月庚申', 'exclusive': True})
+
+
 # Biographies without a date use an independent entry for the very same person.
 _PARALLEL = {
     'c-jinshu-036-continued': 'c-jinshu-004-continued',

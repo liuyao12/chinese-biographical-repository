@@ -1547,6 +1547,7 @@ function calculateLayout(db, config) {
   const recordedTimelineBirthIds = showTimeline
     ? new Set(Object.keys(db.people).filter(id => parseBirthYear(db.people[id]) !== null)) : null;
   const lifetimeEventBounds = new WeakMap();
+  const inferredDeathEnds = new WeakMap();
   Object.entries(db.people).forEach(([id, p]) => {
     let year = getBYear(db, id);
     const bounds = { first: Infinity, last: -Infinity };
@@ -1557,6 +1558,20 @@ function calculateLayout(db, config) {
         if (range.endYear !== 0) bounds.last = Math.max(bounds.last, range.endYear);
       });
     });
+    // A source-based interval constrains geometry only. Never populate dYear
+    // or derive an age from its upper limit. Leave competing readings open.
+    const interval = p.deathBounds?.length === 1 && p.deathBounds[0];
+    if (showTimeline && interval && !isLivingPerson(p) && parseYearValue(p.dYear) === null
+        && (!parseAge(p.age) || parseAge(p.age).estimated)) {
+      const lower = parseYearValue(interval.not_before);
+      const upper = parseYearValue(interval.not_after);
+      if (lower !== null && upper !== null && lower >= (parseBirthYear(p) ?? -Infinity)
+          && Math.max(lower, bounds.last) < Math.min(upper, getFirstPosthumousYear(p), CURRENT_YEAR)) {
+        bounds.first = Math.min(bounds.first, lower);
+        bounds.last = Math.max(bounds.last, lower);
+        inferredDeathEnds.set(p, Math.min(upper, getFirstPosthumousYear(p), CURRENT_YEAR));
+      }
+    }
     lifetimeEventBounds.set(p, bounds);
     if (showTimeline && !recordedTimelineBirthIds.has(id)) {
       // Retain the two-year visual lead-in, without assuming an event age.
@@ -1738,6 +1753,7 @@ function calculateLayout(db, config) {
     if (isLivingPerson(p)) return CURRENT_YEAR;
     const deathYear = parseYearValue(p && p.dYear);
     if (deathYear !== null) return Math.min(deathYear, CURRENT_YEAR);
+    if (inferredDeathEnds.has(p)) return inferredDeathEnds.get(p);
     const exactAge = getUndatedExactAge(p);
     if (exactAge !== null) return offsetHistoricalYear(timelineBirthByPerson.get(p), exactAge - 1);
     const knownAge = getKnownAge(p);
@@ -1764,6 +1780,10 @@ function calculateLayout(db, config) {
     if (getUndatedExactAge(p) !== null) return null;
     // Extending the left edge must not shift the existing estimated endpoint.
     const rawBirthYear = Number.isFinite(p && p._estBYear) ? p._estBYear : timelineBirthByPerson.get(p);
+    if (inferredDeathEnds.has(p)) {
+      const lastAlive = lifetimeEventBounds.get(p).last;
+      return 100 * (lastAlive - bYear) / (inferredDeathEnds.get(p) - bYear);
+    }
     if (Number.isFinite(getFirstPosthumousYear(p))) {
       const boxEnd = getTimelineBoxEndYear(p, rawBirthYear);
       if (boxEnd <= bYear) return null;

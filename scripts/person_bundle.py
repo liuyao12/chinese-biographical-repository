@@ -429,6 +429,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
             ids = expanded
     related_equivalences = [d for d in equivalences if ids.intersection(d['person_ids'])]
     mentions, relations, titles, identities, addresses, life_events, ages, person_events, age_differences = [], [], [], [], [], [], [], [], []
+    death_bounds = []
     family_counts = []
     person_references = []
     table_occurrences, occurrence_cells = [], {}
@@ -444,6 +445,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                 for ref in record['annotation'].get('person_reference_occurrences', [])
                 if ref['person_id'] in ids)
             ages.extend(a for a in record['annotation'].get('age_assertions', []) if a['person_id'] in ids)
+            death_bounds.extend(b for b in record['annotation'].get('death_bounds', []) if b['person_id'] in ids)
             family_counts.extend(a for a in record['annotation'].get('family_count_reports', []) if a['parent_person_id'] in ids)
             age_differences.extend(a for a in record['annotation'].get('age_difference_assertions', []) if ids.intersection((a['person_id'], a['reference_person_id'])))
             for paragraph in record['paragraphs']:
@@ -954,6 +956,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                if any('chinese_civil_year' in e for e in life_events + person_events) else {}),
             **({'life_event_date_decisions': date_decisions, 'selected_life_event_dates': selected_life_dates} if date_decisions else {}),
             **({'age_assertions': ages} if ages else {}),
+            **({'death_bounds': death_bounds} if death_bounds else {}),
             **({'family_count_reports': family_counts} if family_counts else {}),
             **({'age_difference_assertions': age_differences} if age_differences else {}),
             'mentions': mentions, 'relations': relations, 'title_holdings': titles, 'address_assertions': addresses,

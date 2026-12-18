@@ -159,6 +159,7 @@ function toTreePerson(profile) {
     addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : extra),
     bYear: publishedYear(profile.life?.birth) || (profile.sampleBirth ? String(profile.sampleBirth[0]) : ''),
     dYear: publishedDeathYear(profile), rankScope: order?.scope, parentDeathBound: profile.parentDeathBound,
+    ...(profile.life?.death_bounds && {deathBounds: profile.life.death_bounds}),
     cbrFatherLabel: spouseFatherLabel(profile, father),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',

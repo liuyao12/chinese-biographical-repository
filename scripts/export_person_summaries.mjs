@@ -273,6 +273,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   out.jiguan=[...new Set((p.addresses||[]).filter(a=>(p.person_ids||[p.id]).includes(a.person_id)&&['biographical_origin','native_place'].includes(a.relation)).map(a=>a.place?.source_name).filter(Boolean))];
   out.life=out.life_summary;
 delete out.life_summary;
+if(p.death_bounds?.length && !out.life.death?.length)out.life.death_bounds=p.death_bounds;
   const birthDerivations = life.ages.filter(age => age.birth_year_derivation);
   if (birthDerivations.length) {
     out.life.birth_derivations = birthDerivations.map(age => ({
