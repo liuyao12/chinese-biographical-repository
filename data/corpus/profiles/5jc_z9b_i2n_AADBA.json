@@ -7,7 +7,9 @@
   "review": "ai_provisional",
   "names": [
     "遐",
-    "柳遐"
+    "柳遐",
+    "柳霞",
+    "霞"
   ],
   "titles": [
     {
@@ -153,6 +155,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-zhoushu-042-branches-p003-m0007-36",
+      "person_id": "5jc_z9b_i2n_AADBA",
+      "title": "霍州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p003",
+          "person_mention_id": "c-zhoushu-042-branches:p003:m0007",
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-042-branches-p003-m0007-36:a01",
+          "paragraph_id": "c-zhoushu-042-branches:p003",
+          "start": 36,
+          "end": 40,
+          "surface": "霍州刺史",
+          "person_mention_id": "c-zhoushu-042-branches:p003:m0007",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -185,9 +235,117 @@
       "model": null,
       "term": "河東解",
       "quote": "柳遐，字子升，河東解人，宋太尉元景從孫也。祖叔珍，義陽內史，事見《南史》。父季遠，梁宜都太守。"
+    },
+    {
+      "id": "pa-zhoushu-042-branches-p001-m0000-6",
+      "person_id": "5jc_z9b_i2n_AADBA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "河東解",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "河東解",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "河東解",
+      "quote": "柳霞字子昇，河東解人也。曾祖卓，晉汝南太守，始自本郡徙居襄陽。祖叔珍，宋員外散騎常侍、義陽內史。父季遠，梁臨川王諮議參軍、宜都太守。"
     }
   ],
   "occurrences": [
+    {
+      "number": 42,
+      "category": "",
+      "title": "周書卷42（人物世系選段）",
+      "paragraph_id": "c-zhoushu-042-branches:p001",
+      "count": 5,
+      "raw_count": 5,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-042-branches:p001",
+        "c-zhoushu-042-branches:p002",
+        "c-zhoushu-042-branches:p003",
+        "c-zhoushu-042-branches:p004"
+      ],
+      "mention_ids": [
+        "c-zhoushu-042-branches:p001:m0000",
+        "c-zhoushu-042-branches:p002:m0000",
+        "c-zhoushu-042-branches:p003:m0007",
+        "c-zhoushu-042-branches:p003:m0041",
+        "c-zhoushu-042-branches:p004:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-042-branches:p001:m0000": "c-zhoushu-042-branches:p001",
+        "c-zhoushu-042-branches:p002:m0000": "c-zhoushu-042-branches:p002",
+        "c-zhoushu-042-branches:p003:m0007": "c-zhoushu-042-branches:p003",
+        "c-zhoushu-042-branches:p003:m0041": "c-zhoushu-042-branches:p003",
+        "c-zhoushu-042-branches:p004:m0000": "c-zhoushu-042-branches:p004"
+      },
+      "mention_id": "c-zhoushu-042-branches:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p002:m0000",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p003:m0007",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p003:m0007"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p003:m0041",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p003:m0041"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p004:m0000",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p004:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "chapter_id": "c-zhoushu-042-branches",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/042-branches.json",
+      "quote_span": [
+        0,
+        66
+      ]
+    },
     {
       "number": 66,
       "category": "",
@@ -321,6 +479,13 @@
       "book_id": "b-suishu-066",
       "source_id": "s-suishu-066-continued-ws14168021",
       "chapter_ref": "data/corpus/suishu/066-continued.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-042-branches",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "chapter_ref": "data/corpus/zhoushu/042-branches.json"
     }
   ],
   "relations": [
@@ -488,9 +653,178 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-r1",
+      "predicate": "ancestor",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖卓",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 12,
+            "end": 15,
+            "surface": "曾祖卓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父季遠",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 48,
+            "end": 51,
+            "surface": "父季遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p002-r4",
+      "predicate": "paternal_uncle",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "世父慶遠",
+        "lineage": "paternal",
+        "generation_difference": -1
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p002",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p002:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p002:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p002",
+            "start": 31,
+            "end": 35,
+            "surface": "世父慶遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p004-m0072",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBAB",
+      "object_person_id": "5jc_z9b_i2n_AADBA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "有十子，靖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p004",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p004:m0072",
+          "object_person_mention_id": "c-zhoushu-042-branches:p004:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p004",
+            "start": 68,
+            "end": 73,
+            "surface": "有十子，靖"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p004-m0074",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBAA",
+      "object_person_id": "5jc_z9b_i2n_AADBA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "靖、莊",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p004",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p004:m0074",
+          "object_person_mention_id": "c-zhoushu-042-branches:p004:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p004",
+            "start": 72,
+            "end": 75,
+            "surface": "靖、莊"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "5jc_z9b_i2n": "柳卓",
+    "5jc_z9b_i2n_AADA": "柳慶遠（字文和）",
     "5jc_z9b_i2n_AADB": "柳季遠",
     "5jc_z9b_i2n_AADBA": "柳遐",
     "5jc_z9b_i2n_AADBAA": "柳莊〔字思敬〕",
@@ -541,6 +875,31 @@
       "book_id": "b-suishu-066",
       "source_id": "s-suishu-066-continued-ws14168021",
       "quote_passage_ref": "data/corpus/suishu/066-continued.json"
+    },
+    {
+      "id": "nc-zhoushu-042-branches-p001-m0000",
+      "person_id": "5jc_z9b_i2n_AADBA",
+      "surname": "柳",
+      "ming": "遐",
+      "title": null,
+      "chapter_id": "c-zhoushu-042-branches",
+      "paragraph_id": "c-zhoushu-042-branches:p001",
+      "person_mention_ids": [
+        "c-zhoushu-042-branches:p001:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "子昇"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
     }
   ],
   "person_ids": [
@@ -705,6 +1064,173 @@
             "surface": "祖季遠"
           },
           "quote_passage_ref": "data/corpus/suishu/066-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-r1",
+      "predicate": "ancestor",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖卓",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 12,
+            "end": 15,
+            "surface": "曾祖卓"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父季遠",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 48,
+            "end": 51,
+            "surface": "父季遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p002-r4",
+      "predicate": "paternal_uncle",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "世父慶遠",
+        "lineage": "paternal",
+        "generation_difference": -1
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p002",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p002:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p002:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p002",
+            "start": 31,
+            "end": 35,
+            "surface": "世父慶遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p004-m0072",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBAB",
+      "object_person_id": "5jc_z9b_i2n_AADBA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "有十子，靖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p004",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p004:m0072",
+          "object_person_mention_id": "c-zhoushu-042-branches:p004:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p004",
+            "start": 68,
+            "end": 73,
+            "surface": "有十子，靖"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p004-m0074",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBAA",
+      "object_person_id": "5jc_z9b_i2n_AADBA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "靖、莊",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p004",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p004:m0074",
+          "object_person_mention_id": "c-zhoushu-042-branches:p004:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p004",
+            "start": 72,
+            "end": 75,
+            "surface": "靖、莊"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
         }
       ],
       "interpretation_note": null,

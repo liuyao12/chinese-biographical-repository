@@ -194,7 +194,7 @@ def _direction(p, subjects, objects, term):
 
 
 def paternal_uncle_direction_valid(assertion, paragraphs):
-    if any(e.get('chapter_id', '').endswith('-continued') for e in assertion.get('evidence', [])):
+    if any(e.get('chapter_id', '').endswith(('-continued', '-branches')) for e in assertion.get('evidence', [])):
         try:
             from scripts.continued_adoption import valid
         except ImportError:

@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "恪",
-    "宣武皇帝"
+    "宣武皇帝",
+    "宣武"
   ],
   "titles": [],
   "addresses": [],
@@ -98,6 +99,45 @@
       "quote_span": [
         0,
         70
+      ]
+    },
+    {
+      "number": 23,
+      "category": "",
+      "title": "北史卷23（人物世系選段）",
+      "paragraph_id": "c-beishi-023-branches:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-023-branches:p002"
+      ],
+      "mention_ids": [
+        "c-beishi-023-branches:p002:m0059"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-023-branches:p002:m0059": "c-beishi-023-branches:p002"
+      },
+      "mention_id": "c-beishi-023-branches:p002:m0059",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-023-branches:p002:m0059",
+          "mention_ids": [
+            "c-beishi-023-branches:p002:m0059"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-023",
+      "chapter_id": "c-beishi-023-branches",
+      "source_id": "s-beishi-023-branches-ws14168303",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/023-branches.json",
+      "quote_span": [
+        24,
+        107
       ]
     },
     {
@@ -221,6 +261,13 @@
       "book_id": "b-beishi-019",
       "source_id": "s-beishi-019-tuoba-yuan-ws11123015",
       "chapter_ref": "data/corpus/beishi/019-tuoba-yuan.json"
+    },
+    {
+      "chapter_id": "c-beishi-023-branches",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-023",
+      "source_id": "s-beishi-023-branches-ws14168303",
+      "chapter_ref": "data/corpus/beishi/023-branches.json"
     },
     {
       "chapter_id": "c-nanqishu-057-northern-wei-complete",
@@ -360,6 +407,38 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-beishi-023-branches-p002-r5",
+      "predicate": "spouse",
+      "subject_person_id": "tig_euy_xnr_ADA",
+      "object_person_id": "7t3_isp_x7f_AAABBCAAE",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "納其女為後"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-023",
+          "source_id": "s-beishi-023-branches-ws14168303",
+          "chapter_id": "c-beishi-023-branches",
+          "paragraph_id": "c-beishi-023-branches:p002",
+          "subject_person_mention_id": "c-beishi-023-branches:p002:m0063",
+          "object_person_mention_id": "c-beishi-023-branches:p002:m0059",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-023-branches:p002",
+            "start": 61,
+            "end": 66,
+            "surface": "納其女為後"
+          },
+          "quote_passage_ref": "data/corpus/beishi/023-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
@@ -367,7 +446,8 @@
     "7t3_isp_x7f_AAABBCAAE": "元恪（北魏宣武皇帝）",
     "7t3_isp_x7f_AAABBCAAEA": "北魏肅宗孝明帝詡",
     "e8c_ec1_579": "胡太后〔北魏〕",
-    "ewn_bb9_soe": "高氏（北魏孝文文昭皇后）"
+    "ewn_bb9_soe": "高氏（北魏孝文文昭皇后）",
+    "tig_euy_xnr_ADA": "于氏〔宣武順皇后〕"
   },
   "dates": [
     {
@@ -577,6 +657,38 @@
       "status": "source_attested",
       "interpretation_note": "宣武子詡之生母為宣武充華。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-023-branches-p002-r5",
+      "predicate": "spouse",
+      "subject_person_id": "tig_euy_xnr_ADA",
+      "object_person_id": "7t3_isp_x7f_AAABBCAAE",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "納其女為後"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-023",
+          "source_id": "s-beishi-023-branches-ws14168303",
+          "chapter_id": "c-beishi-023-branches",
+          "paragraph_id": "c-beishi-023-branches:p002",
+          "subject_person_mention_id": "c-beishi-023-branches:p002:m0063",
+          "object_person_mention_id": "c-beishi-023-branches:p002:m0059",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-023-branches:p002",
+            "start": 61,
+            "end": 66,
+            "surface": "納其女為後"
+          },
+          "quote_passage_ref": "data/corpus/beishi/023-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

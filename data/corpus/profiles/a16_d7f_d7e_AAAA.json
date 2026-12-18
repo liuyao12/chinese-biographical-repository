@@ -6,11 +6,51 @@
   "identity_note": "令其子彥等領騎，承稚從之句；北史子産另存異文，不憑彥合晉王彥。",
   "review": "ai_provisional",
   "names": [
-    "彥"
+    "彥",
+    "子彥"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 22,
+      "category": "",
+      "title": "北史卷22（人物世系選段）",
+      "paragraph_id": "c-beishi-022-branches:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-022-branches:p009"
+      ],
+      "mention_ids": [
+        "c-beishi-022-branches:p009:m0071"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-022-branches:p009:m0071": "c-beishi-022-branches:p009"
+      },
+      "mention_id": "c-beishi-022-branches:p009:m0071",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-022-branches:p009:m0071",
+          "mention_ids": [
+            "c-beishi-022-branches:p009:m0071"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-022",
+      "chapter_id": "c-beishi-022-branches",
+      "source_id": "s-beishi-022-branches-ws14168301",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/022-branches.json",
+      "quote_span": [
+        36,
+        91
+      ]
+    },
     {
       "number": 58,
       "category": "",
@@ -49,19 +89,137 @@
         342,
         478
       ]
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "新唐書卷72上（宰相世系表序）",
+      "paragraph_id": "c-xintangshu-072a-branches:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-072a-branches:p002"
+      ],
+      "mention_ids": [
+        "c-xintangshu-072a-branches:p002:m0098"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-072a-branches:p002:m0098": "c-xintangshu-072a-branches:p002"
+      },
+      "mention_id": "c-xintangshu-072a-branches:p002:m0098",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-072a-branches:p002:m0098",
+          "mention_ids": [
+            "c-xintangshu-072a-branches:p002:m0098"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "chapter_id": "c-xintangshu-072a-branches",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json",
+      "quote_span": [
+        63,
+        122
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-beishi-022-branches",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-022",
+      "source_id": "s-beishi-022-branches-ws14168301",
+      "chapter_ref": "data/corpus/beishi/022-branches.json"
+    },
     {
       "chapter_id": "c-weishu-weishou-058-yangbo-yangkan",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
       "source_id": "s-weishu-weishou-058-yangbo-ws2087998",
       "chapter_ref": "data/corpus/weishu-weishou/058-yangbo-yangkan.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-072a-branches",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-beishi-022-branches-p009-r16",
+      "predicate": "mother",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "hkf_j6x_3nx",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "張氏二子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-022",
+          "source_id": "s-beishi-022-branches-ws14168301",
+          "chapter_id": "c-beishi-022-branches",
+          "paragraph_id": "c-beishi-022-branches:p009",
+          "subject_person_mention_id": "c-beishi-022-branches:p009:m0071",
+          "object_person_mention_id": "c-beishi-022-branches:p009:m0066",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-022-branches:p009",
+            "start": 66,
+            "end": 70,
+            "surface": "張氏二子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/022-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-022-branches-p009-m0071",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "a16_d7f_d7e_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "前妻張氏二子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-022",
+          "source_id": "s-beishi-022-branches-ws14168301",
+          "chapter_id": "c-beishi-022-branches",
+          "paragraph_id": "c-beishi-022-branches:p009",
+          "subject_person_mention_id": "c-beishi-022-branches:p009:m0071",
+          "object_person_mention_id": "c-beishi-022-branches:p009:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-022-branches:p009",
+            "start": 64,
+            "end": 70,
+            "surface": "前妻張氏二子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/022-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-weishu058-yang-009",
       "subject_person_id": "a16_d7f_d7e_AAAA",
@@ -87,18 +245,137 @@
       "human_reviewed": false,
       "reviewer": "Codex（AI代理）",
       "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p002-m0098",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "a16_d7f_d7e_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：子裕、子彥",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p002",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p002:m0098",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p002:m0068",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p002",
+            "start": 92,
+            "end": 100,
+            "surface": "二子：子裕、子彥"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "a16_d7f_d7e_AAA": "長孫稚〔楊侃傳〕",
-    "a16_d7f_d7e_AAAA": "彥〔長孫稚子〕"
+    "a16_d7f_d7e_AAAA": "彥〔長孫稚子〕",
+    "hkf_j6x_3nx": "張氏〔長孫稚妻〕"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-072a-branches-p002-m0098",
+      "person_id": "a16_d7f_d7e_AAAA",
+      "surname": "長孫",
+      "ming": "彥",
+      "title": null,
+      "chapter_id": "c-xintangshu-072a-branches",
+      "paragraph_id": "c-xintangshu-072a-branches:p002",
+      "person_mention_ids": [
+        "c-xintangshu-072a-branches:p002:m0098"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+    }
+  ],
   "person_ids": [
     "a16_d7f_d7e_AAAA"
   ],
   "preferred_relations": [
+    {
+      "id": "a-beishi-022-branches-p009-r16",
+      "predicate": "mother",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "hkf_j6x_3nx",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "張氏二子"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-022",
+          "source_id": "s-beishi-022-branches-ws14168301",
+          "chapter_id": "c-beishi-022-branches",
+          "paragraph_id": "c-beishi-022-branches:p009",
+          "subject_person_mention_id": "c-beishi-022-branches:p009:m0071",
+          "object_person_mention_id": "c-beishi-022-branches:p009:m0066",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-022-branches:p009",
+            "start": 66,
+            "end": 70,
+            "surface": "張氏二子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/022-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-022-branches-p009-m0071",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "a16_d7f_d7e_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "前妻張氏二子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-022",
+          "source_id": "s-beishi-022-branches-ws14168301",
+          "chapter_id": "c-beishi-022-branches",
+          "paragraph_id": "c-beishi-022-branches:p009",
+          "subject_person_mention_id": "c-beishi-022-branches:p009:m0071",
+          "object_person_mention_id": "c-beishi-022-branches:p009:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-022-branches:p009",
+            "start": 64,
+            "end": 70,
+            "surface": "前妻張氏二子"
+          },
+          "quote_passage_ref": "data/corpus/beishi/022-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-weishu058-yang-009",
       "subject_person_id": "a16_d7f_d7e_AAAA",
@@ -123,6 +400,39 @@
       "interpretation_note": "稚主語後令其子彥領騎；不合王彥。",
       "human_reviewed": false,
       "reviewer": "Codex（AI代理）",
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p002-m0098",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAAA",
+      "object_person_id": "a16_d7f_d7e_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：子裕、子彥",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p002",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p002:m0098",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p002:m0068",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p002",
+            "start": 92,
+            "end": 100,
+            "surface": "二子：子裕、子彥"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
       "model": null
     }
   ],

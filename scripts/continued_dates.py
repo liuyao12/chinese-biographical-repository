@@ -9,6 +9,28 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-beishi-003-branches:p001@8': (
+        "s-beishi-003-branches-ws14168260", "da68ec93230df7e4997fb1a2d9044104b6bfaa7e3469a136e2e906bf6a50b756", "薨", 9, "六月甲辰", 481, "太和", "五", 477, 499, "六月甲辰", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-beishi-002-branches:p001@9': (
+        "s-beishi-002-branches-ws14168258", "5d33d1192fbb96192371d383e827165a9d4d30b63e58a56e2eddc7287e9228b1", "薨", 12, "正月戊子", 437, "太延", "三", 435, 439, "正月戊子", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-beishi-002-branches:p002@37': (
+        "s-beishi-002-branches-ws14168258", "2abcecef8699b42b0ed5dc6b9f0272d07dcf6da11d8429c07aa6f937c162f3c3", "薨", 41, "十月己巳", 451, "正平", "元", 451, 452, "十月己巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-weishu-weishou-031-branches:p004@90': (
+        "s-weishu-weishou-031-branches-ws14167464", "0dc953405885630ebc8a671281800ee0cd3fd077cdff8602fc0fbc2eac7d5740", "卒", 5, "八月", 501, "景明", "二", 500, 503, "八月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
+    'c-liangshu-009-branches:p002@20': (
+        "s-liangshu-009-branches-ws14167139", "85b7aa9a99907cc60de65be23fe6653a2c6d16ba519e24cb2d2ac786e4bfdf34", "卒", 41, "明年春", 514, "天監", "十三", 502, 519, "明年春", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-nanqishu-024-branches:p001@57': (
+        "s-nanqishu-024-branches-ws14165916", "acdb1b392afa4d5b5015d6e5b54fc9b6ec4b55de26c9d9c278810d9ed1123db9", "卒", 3, "九年", 491, "永明", "九", 483, 493, "九年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-liangshu-012-branches:p003@20': (
+        "s-liangshu-012-branches-ws14167146", "11aafbfbdd7c14728b0f4b7c47147f6b694dfe7d8602d9ead0d5567b73cc090d", "卒", 81, "六年十月", 507, "天監", "六", 502, 519, "六年十月", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-liangshu-012-branches:p005@6': (
+        "s-liangshu-012-branches-ws14167146", "31b01e942e7df2b935114f66aa671bc732e71f4c80de502f212273064cdcfa12", "卒", 153, "十年", 511, "天監", "十", 502, 519, "十年", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-songshu-007-branches:p001@27': (
+        "s-songshu-007-branches-ws14165036", "a5548313826a49a3a9a86a9eef847a5dd31098394d5c6da2377d570b457d6c0e", "誅", 10, "八月癸酉", 465, "永光", "元", 465, 465, "八月癸酉", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
+    'c-jiutangshu-012-branches:p001@5': (
+        "s-jiutangshu-012-branches-ws14168547", "0d045b85403e0a76851bc960f1944333799c36c0dd25c9b493949016048b337d", "卒", 24, "九月庚申", 785, "貞元", "元", 785, 805, "九月庚申", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4"),
+    'c-epitaph-liwanshun-excerpts:p001@15': (
+        "s-epitaph-liwanshun-excerpts-study", "14eedf01a6be72a4b2b06a1a8add467e3738e465d494fe309544dad82c69cee3", "薨", 815, "六月六日", 661, "龍朔", "元", 661, 663, "六月六日", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"),
     'c-jinshu-036-continued:p003@0': (
         "s-jinshu-036-continued-ws14158637", "a09c7d87c117402af2fdc4725c20788fa99e45fe3cbc09a07253101dc1af98ed", "害之", 137, "四月癸巳", 300, "永康", "元", 300, 301, "四月癸巳", "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"),
     'c-jinshu-004-continued:p001@32': (

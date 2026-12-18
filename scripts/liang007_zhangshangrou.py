@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-zhangshangrou', 'c-nanshi-012-zhangshangrou', 'c-jinshu-036-zhangshangrou-forebears')
 F='source-evidence/liang007-zhangshangrou/frames.json'
-FS='336a7b96b00bec72aacf799004db5672d55aecf0c3d69b9fbad3559dcec54d50'
+FS='eb0fd28abef34d134b8c503147994b45dfa54c7d8d2007dfcda01db7ea7fa1be'
 R='source-evidence/liang007-zhangshangrou/reading.json'
 RS='f2fdb7c48742394bc35d00b587b7cf41788a2c6cfe0ac6f3cbc296cf29764faa'
 PROPOSALS={}

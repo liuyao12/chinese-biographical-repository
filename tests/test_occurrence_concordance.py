@@ -92,6 +92,8 @@ class Concordance(unittest.TestCase):
   expected=J(R/'tests/fixtures/occurrence-concordance/original-anchors.json');by={p['id']:p for p in d['paragraphs']};corrected=0
   mapping=J(R/'source-evidence/xunyou-ancestor-assembly/rekey-fidelity.json')['historical_rekey_mapping']
   pei=J(R/'source-evidence/continued/retirement-rkt_eme_zs3.json')['historical_rekey_mapping']
+  onward=J(R/'source-evidence/branches/retirement-t4b_ak9_4nx.json')['historical_rekey_mapping']
+  pei={key:onward.get(value,value) for key,value in pei.items()}
   mid='c-sanguozhi-010-xunyu-xunyou-jiaxu:full:u012:m0011';wid='w-pingyuan-ni-heng-zhuan'
   for p in expected:
    current=by[p['id']];self.assertEqual(current['text'],p['text']);mentions={m['id']:m for m in current['mentions']}

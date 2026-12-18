@@ -505,6 +505,45 @@
     {
       "number": null,
       "category": "",
+      "title": "大唐故聞喜縣主墓志",
+      "paragraph_id": "c-epitaph-liwanshun-excerpts:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-liwanshun-excerpts:p001"
+      ],
+      "mention_ids": [
+        "c-epitaph-liwanshun-excerpts:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-liwanshun-excerpts:p001:m0022": "c-epitaph-liwanshun-excerpts:p001"
+      },
+      "mention_id": "c-epitaph-liwanshun-excerpts:p001:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-liwanshun-excerpts:p001:m0022",
+          "mention_ids": [
+            "c-epitaph-liwanshun-excerpts:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-liwanshun",
+      "book_id": "b-epitaph-liwanshun-excerpts",
+      "chapter_id": "c-epitaph-liwanshun-excerpts",
+      "source_id": "s-epitaph-liwanshun-excerpts-study",
+      "work_title": "大唐故聞喜縣主墓志",
+      "chapter_ref": "data/corpus/epitaph-liwanshun/excerpts.json",
+      "quote_span": [
+        0,
+        127
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
       "title": "越王李貞墓誌",
       "paragraph_id": "c-epitaph-lizhen-excerpts:p000",
       "count": 1,
@@ -596,6 +635,13 @@
       "book_id": "b-epitaph-duanjianbi-excerpts",
       "source_id": "s-epitaph-duanjianbi-excerpts",
       "chapter_ref": "data/corpus/epitaph-duanjianbi/excerpts.json"
+    },
+    {
+      "chapter_id": "c-epitaph-liwanshun-excerpts",
+      "work_id": "w-epitaph-liwanshun",
+      "book_id": "b-epitaph-liwanshun-excerpts",
+      "source_id": "s-epitaph-liwanshun-excerpts-study",
+      "chapter_ref": "data/corpus/epitaph-liwanshun/excerpts.json"
     },
     {
       "chapter_id": "c-epitaph-lizhen-excerpts",
@@ -698,6 +744,40 @@
       ],
       "interpretation_note": "承前高密大長公主。第四女為高祖諸女排行，與《新唐書》的高祖女、段綸妻相合。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-epitaph-liwanshun-excerpts-p001-r3",
+      "predicate": "ancestor",
+      "subject_person_id": "qwt_zhw_3ki_AAG",
+      "object_person_id": "qwt_zhw_3ki_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖武皇帝之孙",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-liwanshun",
+          "book_id": "b-epitaph-liwanshun-excerpts",
+          "source_id": "s-epitaph-liwanshun-excerpts-study",
+          "chapter_id": "c-epitaph-liwanshun-excerpts",
+          "paragraph_id": "c-epitaph-liwanshun-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-liwanshun-excerpts:p001:m0015",
+          "object_person_mention_id": "c-epitaph-liwanshun-excerpts:p001:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-liwanshun-excerpts:p001",
+            "start": 22,
+            "end": 29,
+            "surface": "高祖武皇帝之孙"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-liwanshun/excerpts.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
@@ -2826,6 +2906,7 @@
     "qwt_zhw_3ki": "李昞（唐世祖）",
     "qwt_zhw_3ki_A": "李淵（唐高祖）",
     "qwt_zhw_3ki_AA": "李建成〔隱太子〕",
+    "qwt_zhw_3ki_AAG": "李婉順",
     "qwt_zhw_3ki_AB": "李玄霸〔衛王〕",
     "qwt_zhw_3ki_AC": "李元吉〔巢王〕",
     "qwt_zhw_3ki_AD": "李智雲〔楚王〕",
@@ -2990,6 +3071,40 @@
       ],
       "interpretation_note": "承前高密大長公主。第四女為高祖諸女排行，與《新唐書》的高祖女、段綸妻相合。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-epitaph-liwanshun-excerpts-p001-r3",
+      "predicate": "ancestor",
+      "subject_person_id": "qwt_zhw_3ki_AAG",
+      "object_person_id": "qwt_zhw_3ki_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖武皇帝之孙",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-liwanshun",
+          "book_id": "b-epitaph-liwanshun-excerpts",
+          "source_id": "s-epitaph-liwanshun-excerpts-study",
+          "chapter_id": "c-epitaph-liwanshun-excerpts",
+          "paragraph_id": "c-epitaph-liwanshun-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-liwanshun-excerpts:p001:m0015",
+          "object_person_mention_id": "c-epitaph-liwanshun-excerpts:p001:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-liwanshun-excerpts:p001",
+            "start": 22,
+            "end": 29,
+            "surface": "高祖武皇帝之孙"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-liwanshun/excerpts.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

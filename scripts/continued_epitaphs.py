@@ -1,4 +1,4 @@
-"""Check the two Northern Dynasties and Sui epitaph excerpts against fixed transcriptions."""
+"""Check Northern Dynasties, Sui and Tang epitaph excerpts against fixed transcriptions."""
 
 from hashlib import sha256
 
@@ -98,3 +98,71 @@ def validate_household(c, rs, b):
         assert name['paragraph_id'] == p['id'] and name['quote'] == p['text']
         mark, = [m for m in marks if m['person_id'] == name['person_id']]
         assert name['person_mention_ids'] == [mark['id']]
+
+
+# The father's collective list does not identify a mother for all four sons.
+_LIU_LI = {
+    'liwanshun': (
+        '14eedf01a6be72a4b2b06a1a8add467e3738e465d494fe309544dad82c69cee3',
+        (15, '李', '婉順', '不娘', 661, '六月六日', '薨'),
+        ((15, 'spouse', 2, '刘应道妻'), (15, 'father', 30, '隐太子第二女'),
+         (15, 'ancestor', 22, '高祖武皇帝之孙'))),
+    'liuyingdao': (
+        '928779b7c50d087a9571f47061c556a9cb37924948fad63c79dee2bd7eb28c78',
+        (3, '劉', '應道', '玄壽', 680, '七月四日', '奄垂孤放'),
+        ((3, 'father', 285, '考樂平府君諱林甫'), (285, 'father', 134, '即府君之大父'),
+         (134, 'father', 111, '矜生會'), (111, 'father', 72, '子矜'),
+         (72, 'ancestor', 25, '遐六葉孫藻'), (3, 'ancestor', 25, '十代祖遐'),
+         (1166, 'mother', 1601, '先妣聞喜縣主'),
+         *((pos, 'father', 3, '子獻臣、廣業、友賢、令植等')
+           for pos in (1166, 2125, 2128, 2131)))),
+}
+
+
+def validate_liu_li(c, records, binding):
+    slug, = (s for s in _LIU_LI if c['id'] == f'c-epitaph-{s}-excerpts')
+    digest, (pos, surname, ming, zi, year, date, verb), kin = _LIU_LI[slug]
+    p, = c['paragraphs']
+    assert p['text_layer'] == 'epitaph_as_modernly_transcribed'
+    assert sha256(p['text'].encode()).hexdigest() == digest
+    assert c['source_id'] == f's-epitaph-{slug}-excerpts-study'
+    assert binding == dict(kind='liu_li_household', source_id=c['source_id'],
+                           paragraph_id=p['id'], paragraph_sha256=digest)
+    marks = {m['start']: m for m in p['mentions'] if m['kind'] == 'person'}
+    subject = marks[pos]['person_id']
+    types = {r['record_type']: r for r in records}
+    assert len(types) == len(records)
+    relations = types['person_assertion_set']['assertions']
+    assert len(relations) == len(kin)
+    for left, pred, right, term in kin:
+        a, = (a for a in relations if a['predicate'] == pred
+              and a['subject_person_id'] == marks[left]['person_id']
+              and a['object_person_id'] == marks[right]['person_id'])
+        q = a['qualifiers']
+        assert q['source_term'] == term
+        if pred == 'ancestor':
+            assert q['generation_distance'] == {15: 2, 72: 6, 3: 10}[left]
+        if pred == 'father' and left == 15:
+            assert q['birth_order']['scope'] == 'daughters_of_parent'
+            assert q['birth_order']['ordinal'] == 2
+        e, = a['evidence']
+        assert e['paragraph_id'] == p['id'] and e['source_id'] == c['source_id']
+        assert e['subject_person_mention_id'] == marks[left]['id']
+        assert e['object_person_mention_id'] == marks[right]['id']
+        assert e['relationship_anchor']['surface'] == term
+    name, = (n for n in types['person_name_component_set']['records'] if n['person_id'] == subject)
+    assert (name['surname'], name['ming']) == (surname, ming)
+    assert name['aliases'] == [dict(type='zi', value=zi)]
+    death, = types['person_life_event_assertion_set']['events']
+    assert death['person_id'] == subject and death['event_type'] == 'death'
+    assert death['normalized_date']['year'] == year and death['date_expression'] == date
+    assert death['source_term'] == verb and p['text'].index(date) < death['source_anchor']['start']
+    ages = c['annotation'].get('age_assertions', [])
+    if slug == 'liuyingdao':
+        age, = ages
+        assert age['person_id'] == subject and age['value'] == 68
+        address, = types['person_address_assertion_set']['assertions']
+        assert address['person_id'] == subject and address['source_term'] == '廣平易陽'
+    else:
+        # 春秋卅 is incompatible with the chronology of the named father.
+        assert not ages and 'person_address_assertion_set' not in types

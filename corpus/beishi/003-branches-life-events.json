@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-beishi-003-branches",
+  "events": [
+    {
+      "id": "le-beishi-003-branches-p001-m0008",
+      "person_id": "hi6_u7c_msf_A",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-beishi-003-branches:p001",
+        "start": 9,
+        "end": 10,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "六月甲辰",
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-003",
+          "source_id": "s-beishi-003-branches-ws14168260",
+          "chapter_id": "c-beishi-003-branches",
+          "paragraph_id": "c-beishi-003-branches:p001",
+          "quote": "六月甲辰，中山王睿薨。",
+          "person_mention_id": "c-beishi-003-branches:p001:m0008"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 481,
+        "year": 481,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "六月甲辰",
+        "status": "editorial_provisional",
+        "original_quote": "六月甲辰，中山王睿薨。",
+        "evidence": [
+          {
+            "work_id": "w-beishi",
+            "book_id": "b-beishi-003",
+            "source_id": "s-beishi-003-branches-ws14168260",
+            "chapter_id": "c-beishi-003-branches",
+            "paragraph_id": "c-beishi-003-branches:p001",
+            "quote": "六月甲辰，中山王睿薨。",
+            "person_mention_id": "c-beishi-003-branches:p001:m0008"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（太和）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "太和",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北魏",
+              "era_name": "太和",
+              "first_year": "477",
+              "last_year": "499"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 477,
+          "end_ce_year": 499,
+          "regnal_year": 5,
+          "source_number": "五",
+          "era_name": "太和",
+          "source_era_name": "太和"
+        },
+        "rationale": "本卷所繫太和五年，據原文年次或本紀月日。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

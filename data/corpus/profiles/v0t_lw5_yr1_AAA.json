@@ -57,6 +57,54 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-xintangshu-072a-branches-p001-m0028-34",
+      "person_id": "v0t_lw5_yr1_AAA",
+      "title": "散騎郎",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-xintangshu-072a-branches-p001-m0028-34:a01",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "start": 34,
+          "end": 37,
+          "surface": "散騎郎",
+          "person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
@@ -126,6 +174,45 @@
         59,
         162
       ]
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "新唐書卷72上（宰相世系表序）",
+      "paragraph_id": "c-xintangshu-072a-branches:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-072a-branches:p001"
+      ],
+      "mention_ids": [
+        "c-xintangshu-072a-branches:p001:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-072a-branches:p001:m0028": "c-xintangshu-072a-branches:p001"
+      },
+      "mention_id": "c-xintangshu-072a-branches:p001:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "mention_ids": [
+            "c-xintangshu-072a-branches:p001:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "chapter_id": "c-xintangshu-072a-branches",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json",
+      "quote_span": [
+        0,
+        62
+      ]
     }
   ],
   "table_occurrences": [],
@@ -136,6 +223,13 @@
       "book_id": "b-jinshu-044",
       "source_id": "s-jinshu-044-liyin",
       "chapter_ref": "data/corpus/jinshu/044-liyin.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-072a-branches",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json"
     }
   ],
   "relations": [
@@ -190,6 +284,72 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-m0028",
+      "predicate": "father",
+      "subject_person_id": "v0t_lw5_yr1_AAA",
+      "object_person_id": "v0t_lw5_yr1_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生固",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 27,
+            "end": 29,
+            "surface": "生固"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-m0039",
+      "predicate": "father",
+      "subject_person_id": "v0t_lw5_yr1_AAAA",
+      "object_person_id": "v0t_lw5_yr1_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生志",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0039",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 38,
+            "end": 40,
+            "surface": "生志"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
@@ -198,7 +358,33 @@
     "v0t_lw5_yr1_AAAA": "李志〔字彥道〕"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-072a-branches-p001-m0028",
+      "person_id": "v0t_lw5_yr1_AAA",
+      "surname": "李",
+      "ming": "固",
+      "title": null,
+      "chapter_id": "c-xintangshu-072a-branches",
+      "paragraph_id": "c-xintangshu-072a-branches:p001",
+      "person_mention_ids": [
+        "c-xintangshu-072a-branches:p001:m0028"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "萬基"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+    }
+  ],
   "person_ids": [
     "v0t_lw5_yr1_AAA"
   ],
@@ -252,6 +438,72 @@
       "interpretation_note": "此條按本句所明言。",
       "status": "source_attested",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-m0028",
+      "predicate": "father",
+      "subject_person_id": "v0t_lw5_yr1_AAA",
+      "object_person_id": "v0t_lw5_yr1_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生固",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 27,
+            "end": 29,
+            "surface": "生固"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-m0039",
+      "predicate": "father",
+      "subject_person_id": "v0t_lw5_yr1_AAAA",
+      "object_person_id": "v0t_lw5_yr1_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生志",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0039",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 38,
+            "end": 40,
+            "surface": "生志"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

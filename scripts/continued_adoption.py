@@ -7,6 +7,17 @@ from hashlib import sha256
 # A following offset identifies a second mention in the operative phrase.
 # The offsets apply to the complete hashed excerpt, irrespective of CBR rekeys.
 _YU = '39247cac95bcb514357e597ecebd0361bdfbe1c9c89c49d38e1bed836106d5f2'
+_BRANCH_CASES = {'adoptive_father': {'c-weishu-weishou-031-branches:p009': (
+        14167464, 'ee92ddbb7a1d9e58a6fa3f0796cd62a336043abc9f3f6a180cb9ae698c5d0511', (13, '永超'), (45, '于忠'), 13, '永超為子')},
+ 'paternal_uncle': {'c-zhoushu-042-branches:p002': (
+        14167834, '4b0bb1026bd46855de0cfa307d7c4aaf57958c4164c9f167458823e70adbe47b', (0, '霞'), (33, '慶遠'), 31, '世父慶遠'),
+    'c-liangshu-009-branches:p001': (
+        14167139, '216f64d81262b335c79b46fbff5b326170d156b944ca507bb187f0896dd6912a', (0, '柳慶遠'), (16, '元景'), 14, '伯父元景'),
+    'c-nanshi-038-branches:p003': (
+        14168160, '43c30a43dae6faee377c7f6aaeb23873c5297fadcc7379c7d327ef34adb2589f', (0, '世隆'), (6, '元景'), 6, '元景弟子'),
+    'c-xintangshu-106-branches:p001': (
+        14169248, 'b72bd313f591b11055eb17a0a05231cc72f88dc9012db9b4871eec7be2ca2e90', (0, '齊賢'), (15, '應道'), 13, '從父應道')}}
+
 _CASES = {
     'adoptive_father': {
         'jiutangshu-072': (14168892, _YU, (0, '虞世南', 63, '世南'), (51, '寄'), 65, '繼後'),
@@ -50,7 +61,9 @@ def valid(a, paragraphs, predicate):
         e, = a['evidence']
         chapter, p = paragraphs[e['paragraph_id']]
         book = e['book_id'][2:]
-        revision, digest, child, senior, pos, term = _CASES[predicate][book]
+        group = 'branches' if chapter.endswith('-branches') else 'continued'
+        revision, digest, child, senior, pos, term = (_BRANCH_CASES[predicate][p['id']]
+            if group == 'branches' else _CASES[predicate][book])
         if predicate == 'adoptive_father':
             qualifiers = dict(source_term=term, adoption_basis='continued_named_heir',
                               modern_legal_status='not_inferred')
@@ -59,9 +72,9 @@ def valid(a, paragraphs, predicate):
         anchor = dict(paragraph_id=p['id'], start=pos, end=pos + len(term), surface=term)
         return (a['predicate'] == predicate and a['status'] == 'source_attested'
                 and a['qualifiers'] == qualifiers
-                and e['book_id'] == 'b-' + book and e['work_id'] == 'w-' + book.split('-')[0]
-                and e['chapter_id'] == chapter == 'c-' + book + '-continued'
-                and e['source_id'] == f's-{book}-continued-ws{revision}'
+                and e['book_id'] == 'b-' + book and e['work_id'] == 'w-' + book.rsplit('-', 1)[0]
+                and e['chapter_id'] == chapter == 'c-' + book + '-' + group
+                and e['source_id'] == f's-{book}-{group}-ws{revision}'
                 and e['paragraph_id'] == p['id'] and p['id'].startswith(chapter + ':')
                 and p['text_layer'] == 'received_chapter' and e['quote'] == p['text']
                 and sha256(p['text'].encode()).hexdigest() == digest

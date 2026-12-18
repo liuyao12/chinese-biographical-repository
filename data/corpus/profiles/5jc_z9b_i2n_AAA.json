@@ -8,7 +8,56 @@
   "names": [
     "叔宗"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-nanshi-038-branches-p003-m0013-20",
+      "person_id": "5jc_z9b_i2n_AAA",
+      "title": "建威參軍事",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "source_id": "s-nanshi-038-branches-ws14168160",
+          "chapter_id": "c-nanshi-038-branches",
+          "paragraph_id": "c-nanshi-038-branches:p003",
+          "person_mention_id": "c-nanshi-038-branches:p003:m0013",
+          "quote_passage_ref": "data/corpus/nanshi/038-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-nanshi-038-branches-p003-m0013-20:a01",
+          "paragraph_id": "c-nanshi-038-branches:p003",
+          "start": 20,
+          "end": 25,
+          "surface": "建威參軍事",
+          "person_mention_id": "c-nanshi-038-branches:p003:m0013",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -49,9 +98,70 @@
         0,
         30
       ]
+    },
+    {
+      "number": 38,
+      "category": "",
+      "title": "南史卷38（人物世系選段）",
+      "paragraph_id": "c-nanshi-038-branches:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanshi-038-branches:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-038-branches:p003:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-038-branches:p003:m0013": "c-nanshi-038-branches:p003"
+      },
+      "mention_id": "c-nanshi-038-branches:p003:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-038-branches:p003:m0013",
+          "mention_ids": [
+            "c-nanshi-038-branches:p003:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "chapter_id": "c-nanshi-038-branches",
+      "source_id": "s-nanshi-038-branches-ws14168160",
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/038-branches.json",
+      "quote_span": [
+        0,
+        29
+      ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-073a-families",
+      "cell_id": "xintangshu-073a-families-t173-r0183-c02",
+      "title": "新唐書卷73上宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-073a-families-t173-r0183-c02-m000",
+        "person_id": "5jc_z9b_i2n_AAA",
+        "start": 0,
+        "end": 2,
+        "surface": "叔宗",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073a",
+      "chapter_id": "table-chapter-xintangshu-073a-families",
+      "source_id": "table-witness-xintangshu-073a-families",
+      "source_revision": "14169171",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-nanqishu-024-liushilong-wangjian",
@@ -59,6 +169,20 @@
       "book_id": "b-nanqishu-024",
       "source_id": "s-nanqishu-024-liushilong-wangjian-ws1507882",
       "chapter_ref": "data/corpus/nanqishu/024-liushilong-wangjian.json"
+    },
+    {
+      "chapter_id": "c-nanshi-038-branches",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "source_id": "s-nanshi-038-branches-ws14168160",
+      "chapter_ref": "data/corpus/nanshi/038-branches.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-073a-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073a",
+      "source_id": "table-witness-xintangshu-073a-families",
+      "table_source_ref": "xintangshu-073a-families"
     }
   ],
   "relations": [
@@ -89,14 +213,140 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-nanshi-038-branches-p003-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAAA",
+      "object_person_id": "5jc_z9b_i2n_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父叔宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "source_id": "s-nanshi-038-branches-ws14168160",
+          "chapter_id": "c-nanshi-038-branches",
+          "paragraph_id": "c-nanshi-038-branches:p003",
+          "subject_person_mention_id": "c-nanshi-038-branches:p003:m0000",
+          "object_person_mention_id": "c-nanshi-038-branches:p003:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-038-branches:p003",
+            "start": 12,
+            "end": 15,
+            "surface": "父叔宗"
+          },
+          "quote_passage_ref": "data/corpus/nanshi/038-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-families-t173-r0183-c02-father",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAA",
+      "object_person_id": "5jc_z9b_i2n_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "憑",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "chapter_id": "table-chapter-xintangshu-073a-families",
+          "source_id": "table-witness-xintangshu-073a-families",
+          "source_revision": "14169171",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073a-families-t173-r0183-c01",
+          "subject_table_cell_id": "xintangshu-073a-families-t173-r0183-c02",
+          "subject_quote": "叔宗字雙麟，宋建威參軍。",
+          "subject_mention_id": "xintangshu-073a-families-t173-r0183-c02-m000",
+          "object_mention_id": "xintangshu-073a-families-t173-r0183-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-families-t173-r0183-c03-father",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAAA",
+      "object_person_id": "5jc_z9b_i2n_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "叔宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "chapter_id": "table-chapter-xintangshu-073a-families",
+          "source_id": "table-witness-xintangshu-073a-families",
+          "source_revision": "14169171",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073a-families-t173-r0183-c02",
+          "subject_table_cell_id": "xintangshu-073a-families-t173-r0183-c03",
+          "subject_quote": "世隆字彥緒，南齊尚書令、貞陽忠武公。",
+          "subject_mention_id": "xintangshu-073a-families-t173-r0183-c03-m000",
+          "object_mention_id": "xintangshu-073a-families-t173-r0183-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "5jc_z9b_i2n_AA": "柳憑",
     "5jc_z9b_i2n_AAA": "柳叔宗",
     "5jc_z9b_i2n_AAAA": "柳世隆"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-nanshi-038-branches-p003-m0013",
+      "person_id": "5jc_z9b_i2n_AAA",
+      "surname": "柳",
+      "ming": "叔宗",
+      "title": null,
+      "chapter_id": "c-nanshi-038-branches",
+      "paragraph_id": "c-nanshi-038-branches:p003",
+      "person_mention_ids": [
+        "c-nanshi-038-branches:p003:m0013"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "雙驎"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-038",
+      "source_id": "s-nanshi-038-branches-ws14168160",
+      "quote_passage_ref": "data/corpus/nanshi/038-branches.json"
+    }
+  ],
   "person_ids": [
     "5jc_z9b_i2n_AAA"
   ],
@@ -126,6 +376,105 @@
       ],
       "interpretation_note": "依固定原句核對稱謂及親屬方向。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi-038-branches-p003-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAAA",
+      "object_person_id": "5jc_z9b_i2n_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父叔宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "source_id": "s-nanshi-038-branches-ws14168160",
+          "chapter_id": "c-nanshi-038-branches",
+          "paragraph_id": "c-nanshi-038-branches:p003",
+          "subject_person_mention_id": "c-nanshi-038-branches:p003:m0000",
+          "object_person_mention_id": "c-nanshi-038-branches:p003:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-038-branches:p003",
+            "start": 12,
+            "end": 15,
+            "surface": "父叔宗"
+          },
+          "quote_passage_ref": "data/corpus/nanshi/038-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-families-t173-r0183-c02-father",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAA",
+      "object_person_id": "5jc_z9b_i2n_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "憑",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "chapter_id": "table-chapter-xintangshu-073a-families",
+          "source_id": "table-witness-xintangshu-073a-families",
+          "source_revision": "14169171",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073a-families-t173-r0183-c01",
+          "subject_table_cell_id": "xintangshu-073a-families-t173-r0183-c02",
+          "subject_quote": "叔宗字雙麟，宋建威參軍。",
+          "subject_mention_id": "xintangshu-073a-families-t173-r0183-c02-m000",
+          "object_mention_id": "xintangshu-073a-families-t173-r0183-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-families-t173-r0183-c03-father",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AAAA",
+      "object_person_id": "5jc_z9b_i2n_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "叔宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "chapter_id": "table-chapter-xintangshu-073a-families",
+          "source_id": "table-witness-xintangshu-073a-families",
+          "source_revision": "14169171",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073a-families-t173-r0183-c02",
+          "subject_table_cell_id": "xintangshu-073a-families-t173-r0183-c03",
+          "subject_quote": "世隆字彥緒，南齊尚書令、貞陽忠武公。",
+          "subject_mention_id": "xintangshu-073a-families-t173-r0183-c03-m000",
+          "object_mention_id": "xintangshu-073a-families-t173-r0183-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

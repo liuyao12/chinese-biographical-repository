@@ -47,6 +47,12 @@ def table_cell(table, cell_id):
 
 
 def table_evidence_errors(evidence, tables, subject, object_id, predicate=None):
+    if evidence.get('relationship_layout') == 'tang_genealogy_columns':
+        if __package__:
+            from .tang_genealogy import genealogy_errors
+        else:
+            from tang_genealogy import genealogy_errors
+        return genealogy_errors(evidence, tables, subject, object_id, predicate)
     if evidence.get('relationship_layout') == 'founder_generation_column':
         return founder_generation_errors(evidence, tables, subject, object_id, predicate)
     if evidence.get('relationship_layout') == 'named_founder_with_parent_label':

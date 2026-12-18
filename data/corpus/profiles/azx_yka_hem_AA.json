@@ -100,7 +100,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-073c-families",
+      "cell_id": "xintangshu-073c-families-t530-r0532-c05",
+      "title": "新唐書卷73下宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-073c-families-t530-r0532-c05-m000",
+        "person_id": "azx_yka_hem_AA",
+        "start": 0,
+        "end": 2,
+        "surface": "北叟",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073c",
+      "chapter_id": "table-chapter-xintangshu-073c-families",
+      "source_id": "table-witness-xintangshu-073c-families",
+      "source_revision": "14169173",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-jiutangshu-084-continued",
@@ -108,6 +130,13 @@
       "book_id": "b-jiutangshu-084",
       "source_id": "s-jiutangshu-084-continued-ws14168919",
       "chapter_ref": "data/corpus/jiutangshu/084-continued.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-073c-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073c",
+      "source_id": "table-witness-xintangshu-073c-families",
+      "table_source_ref": "xintangshu-073c-families"
     }
   ],
   "relations": [
@@ -140,6 +169,39 @@
         }
       ],
       "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073c-families-t530-r0532-c05-father",
+      "predicate": "father",
+      "subject_person_id": "azx_yka_hem_AA",
+      "object_person_id": "azx_yka_hem_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "處俊",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073c-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073c",
+          "chapter_id": "table-chapter-xintangshu-073c-families",
+          "source_id": "table-witness-xintangshu-073c-families",
+          "source_revision": "14169173",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073c-families-t530-r0532-c04",
+          "subject_table_cell_id": "xintangshu-073c-families-t530-r0532-c05",
+          "subject_quote": "北叟，司諫郎。",
+          "subject_mention_id": "xintangshu-073c-families-t530-r0532-c05-m000",
+          "object_mention_id": "xintangshu-073c-families-t530-r0532-c04-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073c-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
@@ -204,6 +266,39 @@
         }
       ],
       "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073c-families-t530-r0532-c05-father",
+      "predicate": "father",
+      "subject_person_id": "azx_yka_hem_AA",
+      "object_person_id": "azx_yka_hem_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "處俊",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-073c-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073c",
+          "chapter_id": "table-chapter-xintangshu-073c-families",
+          "source_id": "table-witness-xintangshu-073c-families",
+          "source_revision": "14169173",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-073c-families-t530-r0532-c04",
+          "subject_table_cell_id": "xintangshu-073c-families-t530-r0532-c05",
+          "subject_quote": "北叟，司諫郎。",
+          "subject_mention_id": "xintangshu-073c-families-t530-r0532-c05-m000",
+          "object_mention_id": "xintangshu-073c-families-t530-r0532-c04-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-073c-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

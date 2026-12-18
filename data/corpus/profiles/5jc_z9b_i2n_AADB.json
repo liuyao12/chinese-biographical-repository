@@ -104,10 +104,145 @@
       "human_reviewed": false,
       "model": null,
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-zhoushu-042-branches-p001-m0049-53",
+      "person_id": "5jc_z9b_i2n_AADB",
+      "title": "臨川王諮議參軍",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-042-branches-p001-m0049-53:a01",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "start": 53,
+          "end": 60,
+          "surface": "臨川王諮議參軍",
+          "person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-zhoushu-042-branches-p001-m0049-61",
+      "person_id": "5jc_z9b_i2n_AADB",
+      "title": "宜都太守",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-042-branches-p001-m0049-61:a01",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "start": 61,
+          "end": 65,
+          "surface": "宜都太守",
+          "person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 42,
+      "category": "",
+      "title": "周書卷42（人物世系選段）",
+      "paragraph_id": "c-zhoushu-042-branches:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-042-branches:p001"
+      ],
+      "mention_ids": [
+        "c-zhoushu-042-branches:p001:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-042-branches:p001:m0049": "c-zhoushu-042-branches:p001"
+      },
+      "mention_id": "c-zhoushu-042-branches:p001:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "mention_ids": [
+            "c-zhoushu-042-branches:p001:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "chapter_id": "c-zhoushu-042-branches",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/042-branches.json",
+      "quote_span": [
+        14,
+        66
+      ]
+    },
     {
       "number": 66,
       "category": "",
@@ -202,6 +337,13 @@
       "book_id": "b-suishu-066",
       "source_id": "s-suishu-066-continued-ws14168021",
       "chapter_ref": "data/corpus/suishu/066-continued.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-042-branches",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "chapter_ref": "data/corpus/zhoushu/042-branches.json"
     }
   ],
   "relations": [
@@ -303,6 +445,72 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父季遠",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 48,
+            "end": 51,
+            "surface": "父季遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0049",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADB",
+      "object_person_id": "5jc_z9b_i2n_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖叔珍",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0032",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 31,
+            "end": 34,
+            "surface": "祖叔珍"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
@@ -330,6 +538,25 @@
       "book_id": "b-suishu-066",
       "source_id": "s-suishu-066-continued-ws14168021",
       "quote_passage_ref": "data/corpus/suishu/066-continued.json"
+    },
+    {
+      "id": "nc-zhoushu-042-branches-p001-m0049",
+      "person_id": "5jc_z9b_i2n_AADB",
+      "surname": "柳",
+      "ming": "季遠",
+      "title": null,
+      "chapter_id": "c-zhoushu-042-branches",
+      "paragraph_id": "c-zhoushu-042-branches:p001",
+      "person_mention_ids": [
+        "c-zhoushu-042-branches:p001:m0049"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-042",
+      "source_id": "s-zhoushu-042-branches-ws14167834",
+      "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
     }
   ],
   "person_ids": [
@@ -428,6 +655,72 @@
             "surface": "祖季遠"
           },
           "quote_passage_ref": "data/corpus/suishu/066-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADBA",
+      "object_person_id": "5jc_z9b_i2n_AADB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父季遠",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 48,
+            "end": 51,
+            "surface": "父季遠"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-042-branches-p001-m0049",
+      "predicate": "father",
+      "subject_person_id": "5jc_z9b_i2n_AADB",
+      "object_person_id": "5jc_z9b_i2n_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖叔珍",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-042",
+          "source_id": "s-zhoushu-042-branches-ws14167834",
+          "chapter_id": "c-zhoushu-042-branches",
+          "paragraph_id": "c-zhoushu-042-branches:p001",
+          "subject_person_mention_id": "c-zhoushu-042-branches:p001:m0049",
+          "object_person_mention_id": "c-zhoushu-042-branches:p001:m0032",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-042-branches:p001",
+            "start": 31,
+            "end": 34,
+            "surface": "祖叔珍"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/042-branches.json"
         }
       ],
       "interpretation_note": null,
