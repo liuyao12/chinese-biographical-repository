@@ -70,7 +70,7 @@ function catalogueHTML(works) {
       <p class="home-source-author">${h(w.author || '')}</p>
       <p class="home-source-count">${Number.isInteger(w.reading_unit_count)
         ? (w.reading_unit_count ? ui('{count} reading units', {count:w.reading_unit_count}) : ui('Source text not yet imported'))
-        : ui('Browse volume directory →')}</p>
+        : ui('Browse volume directory →')}</p>${w.id === 'w-xintangshu' ? `<a href="chancellors.html">${ui('Tang chancellor genealogies')} →</a>` : ''}
     </article>`).join('')}</div>
   </section>`).join('');
 }
