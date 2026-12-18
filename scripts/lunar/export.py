@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from datetime import date, timedelta
 import re
 from .acquire import CACHE, LOCK, digest
-from .editorial import READINGS, BIRTHS
+from .editorial import READINGS, BIRTHS, ALTERNATIVES
 from .sources import dumps, write
 from .tables import resolve
 from .comparisons import compare
@@ -80,11 +80,23 @@ def assemble(ledger, passages, counts):
         a = rows[0]
         if not a["jdn"] or any(r["jdn"] and r["jdn"] != a["jdn"] for r in rows):
             raise ValueError(name)
+        for ref in ALTERNATIVES.get(name, ()):
+            alt = by_id[ref]
+            if not alt["jdn"] or alt["jdn"] == a["jdn"]:
+                raise ValueError((name, ref))
+            rows.append(alt)
+        evidence = []
         for i, r in enumerate(rows):
             if r["id"] in used:
                 raise ValueError(r["id"])
             used.add(r["id"])
             counts[r["key"]]["duplicates" if i else "events"] += 1
+            assertion = source_assertion(r, passages)
+            if r["jdn"] and (r["polity"], r["jdn"]) != (a["polity"], a["jdn"]):
+                assertion["calendar"] = {
+                    k: r[k] for k in ("year", "month", "leap", "day", "polity", "jdn")
+                }
+            evidence.append(assertion)
         events.append(
             dict(
                 id=name,
@@ -101,7 +113,7 @@ def assemble(ledger, passages, counts):
                 people=people,
                 places=places,
                 uncertainty=note,
-                assertions=[source_assertion(r, passages) for r in rows],
+                assertions=evidence,
             )
         )
 
@@ -187,16 +199,25 @@ def editorial(events):
             e for e in events if not e["leap"] and e["month"] == m and e["day"] == d
         ]
         matches.sort(key=lambda e: (-e["significance"], e["year"] >= 618, e["jdn"]))
+        leads = [e["id"] for e in matches if e["significance"] == 2]
+        pick = {0: "changan-316", 2: "birth-wang", 6: "birth-hu", 38: "birth-su"}.get(
+            offset, leads[0] if leads else None
+        )
+        if pick not in leads:
+            raise ValueError(("missing editorial selection", m, d))
+        review = {
+            1: ["王安石生辰另說，見次日異文，勿重複刊發。"],
+            6: ["北齊紀文繫梁元帝即位於今日，見十一月十二異文，勿重複刊發。"],
+        }
         days.append(
             dict(
                 publish_on=str(date(2026, 12, 19) + timedelta(days=offset)),
                 month=m,
                 day=d,
-                leads=[e["id"] for e in matches if e["significance"] == 2],
+                primary=pick,
+                leads=leads,
                 candidates=[e["id"] for e in matches],
-                review=(
-                    ["王安石生辰另說，見次日異文，勿重複刊發。"] if offset == 1 else []
-                ),
+                review=review.get(offset, []),
             )
         )
     return dict(
@@ -241,6 +262,25 @@ def export(sources, passages, ledger, tables):
                 }
             )
     events = assemble(ledger, passages, counts)
+    discrepancies = [a for a in anomalies if a["reason"] in ERRORS]
+    for e in events:
+        for a in e["assertions"]:
+            alternate = a.get("calendar")
+            if alternate and alternate["jdn"] != e["jdn"]:
+                counts[a["key"]]["discrepancies"] += 1
+                discrepancies.append(
+                    dict(
+                        reason="different_witness_day",
+                        event=e["id"],
+                        key=a["key"],
+                        paragraph_id=a["paragraph_id"],
+                        quote_span=a["quote_span"],
+                        original=a["original"],
+                        ddbc=a["ddbc"],
+                        adopted_jdn=e["jdn"],
+                        **alternate,
+                    )
+                )
     supplements = {}
     events.extend(birthdays(tables, supplements))
     for e in events:
@@ -277,7 +317,7 @@ def export(sources, passages, ledger, tables):
     save("coverage.json", stats)
     save("comparisons.json", list(compare(tables)))
     save("supplements.json", supplements)
-    save("discrepancies.json", [a for a in anomalies if a["reason"] in ERRORS])
+    save("discrepancies.json", discrepancies)
     schedule = editorial(events)
     save("lookahead.json", schedule)
     selections = {e["id"]: e for e in events if e["significance"] == 2}

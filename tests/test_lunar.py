@@ -183,6 +183,19 @@ class ProjectionTest(unittest.TestCase):
             events["birth-hu"]["jdn"], date(1891, 12, 17).toordinal() + 1721425
         )
         days = load("lookahead")["days"]
+        jiangling = events["jiangling-552"]
+        self.assertEqual(jiangling["day"], 12)
+        self.assertEqual(
+            [
+                (a["calendar"]["day"], a["calendar"]["jdn"] - jiangling["jdn"])
+                for a in jiangling["assertions"]
+                if "calendar" in a
+            ],
+            [(17, 5), (17, 5)],
+        )
+        self.assertEqual(
+            sum(a.get("event") == jiangling["id"] for a in load("discrepancies")), 2
+        )
         self.assertEqual(len(days), 41)
         self.assertEqual(days[-1]["publish_on"], "2027-01-28")
         for i, name in [
@@ -193,6 +206,9 @@ class ProjectionTest(unittest.TestCase):
         ]:
             self.assertIn(name, days[i]["leads"])
         for d in days:
+            self.assertIn(d["primary"], d["leads"])
+            self.assertTrue(any(events[k]["year"] < 618 for k in d["leads"]))
+            self.assertTrue(set(d["leads"]).issubset(d["candidates"]))
             for k in d["candidates"]:
                 e = events[k]
                 self.assertEqual(

@@ -114,7 +114,9 @@ async function card(e,scheduled) {
     cite.append(link((src.path?'史記 · ':'')+src.title+' ↗',src.permalink));
     if (src.comparison) cite.append(' · ',link(t('Read the comparison'),src.comparison));
     el.append(node('blockquote',quote),cite);
-    details.append(node('p',[src.book,a.year_ref?.[1],a.month_ref?.[2],a.original,
+    const c=a.calendar;
+    const other=c && [c.polity,label(c.month,c.leap)+days[c.day],'JDN '+c.jdn].join(' · ');
+    details.append(node('p',[src.book,a.year_ref?.[1],a.month_ref?.[2],a.original,other,
       a.reason?t('Date unresolved')+' · '+a.reason:'DDBC t_month #'+a.ddbc,
       a.paragraph_id,a.quote_span?.join('–'),a.relative_to].filter(Boolean).join(' · ')));
   }
