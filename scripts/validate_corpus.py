@@ -5933,9 +5933,12 @@ def _validate_uncached(root=ROOT):
             validate_inferred_surname(n, all_name_records, chapters, family_relations, root=root)
         try:
             from scripts.epitaph_family_facts import errors as epitaph_fact_errors
+            from scripts.continued_dates import death_bound_errors
         except ImportError:
             from epitaph_family_facts import errors as epitaph_fact_errors
+            from continued_dates import death_bound_errors
         errors.extend(epitaph_fact_errors(chapters, catalog[1]))
+        errors.extend(death_bound_errors(chapters, catalog[1]))
         try:
             from scripts.biography_source_details import errors as biography_detail_errors
         except ImportError:

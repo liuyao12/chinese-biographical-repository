@@ -4,7 +4,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.continued_dates import valid
+from scripts.continued_dates import death_bound_errors, valid
 from scripts.continued_epitaphs import validate_household
 
 
@@ -16,6 +16,23 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_early_death_needs_the_grant_biography_and_parallel_annal(self):
+        annal = data('jiutangshu/001-xuanwu')
+        bio = data('jiutangshu/064-guanlong')
+        executions = data('zizhitongjian/191-xuanwu')
+        titles = data('jiutangshu/001-xuanwu-titles')
+        chapters = {c['id']: c for c in (annal, bio, executions)}
+        bound, = annal['annotation']['death_bounds']
+        self.assertEqual([], death_bound_errors(chapters, [titles]))
+        for key, value in [('not_before',619), ('not_after',625), ('person_id','other'),
+                           ('status','source_event'), ('biography_mention_id','other'),
+                           ('lower_event_id',titles['holdings'][0]['id'])]:
+            annal['annotation']['death_bounds'] = [dict(bound, **{key:value})]
+            self.assertTrue(death_bound_errors(chapters, [titles]), key)
+        annal['annotation']['death_bounds'] = [bound]
+        executions['paragraphs'][3]['text'] += '承宗'
+        self.assertTrue(death_bound_errors(chapters, [titles]))
+
     def test_xuanwu_execution_applies_only_to_the_named_sons(self):
         stem = 'zizhitongjian/191-xuanwu'
         ch = data(stem)

@@ -152,7 +152,10 @@ export function profilePanel(profile, stateId, orderRows) {
     '<div class="jp-links">' + source + edition + galleryLink(profile.id) + tree + '</div>' +
     (local ? '<div class="jp-local">' + ui('Local copy') + '<button type="button" data-panel="reset">' +
       ui('Restore CBR version') + '</button></div>' : '') +
-    personDates(p,profile) + eventTimeline(p,profile) +
+    personDates(p,profile) +
+    (!p.dYear ? (profile.life?.death_bounds || []).map(b =>
+      '<p class="jp-death-inference">' + h(b.interpretation_note) + '</p>').join('') : '') +
+    eventTimeline(p,profile) +
     (orderRows ? '<dl class="timeline-parent-links">' + orderRows + '</dl>' : '') +
     '<div id="jp-relatives"></div>';
 }
