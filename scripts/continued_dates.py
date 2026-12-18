@@ -9,6 +9,18 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-quantangwen-193-kinship:l4@2': (
+        's-quantangwen-193-kinship-ws8728748', 'd379e5a34592e9d4ca0a72f68fa1ee0eaeece72a3b45d2cdfda917d302a66f73',
+        '薨', 710, '十五年冬十一月二十五日', 641, '貞觀', '十五', 627, 649, '十五年冬十一月二十五日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-072-continued:p006@0': (
+        's-jiutangshu-072-continued-ws14168892', '0491a5784c6d9587f1353c2f27c64a50879413024b8c93ee56d42cf5b0dbc3e4',
+        '卒', 24, None, 647, '貞觀', '二十一', 627, 649, '卒',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-quantangwen-360-kinship:l2@69': (
+        's-quantangwen-360-kinship-ws1142614', '2185254cb98546fe97709acac1092be366c297c6868fb7f22df8d08f4a6a9aaf',
+        '卒', 71, '天寶三載五月五日', 744, '天寶', '三', 742, 756, '天寶三載五月五日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
     'c-xintangshu-099-boling:l102@14': (
         's-xintangshu-099-boling-ws14169232', '586ec4c8cf9ce5c6c6b5b1cb1979765e48ca7d99c5d8dfa60e2de6a1e6ecdccd',
         '賜死', 148, None, 713, '開元', '元', 713, 741, '賜死',
@@ -182,6 +194,48 @@ _PARALLEL = {
 }
 
 
+def office_year_valid(date, holding, chapters):
+    """The stele and annals omit the era name at these changes of office."""
+    try:
+        proof, = date['evidence']
+        chapter = chapters[proof['chapter_id']]
+        row, = [p for p in chapter['paragraphs'] if p['id'] == proof['paragraph_id']]
+        mention, = [m for m in row['mentions'] if m['id'] == proof['person_mention_id']]
+        boundary = holding['effective_period']['start']
+        if row['id'] == 'c-quantangwen-193-kinship:l4':
+            source, digest = ('s-quantangwen-193-kinship-ws8728748',
+                              'd379e5a34592e9d4ca0a72f68fa1ee0eaeece72a3b45d2cdfda917d302a66f73')
+            era, lo, hi, year, num, expression = '貞觀', 627, 649, 633, '七', '七年'
+            subject, term, titles = '義童', '七年', {'恒州刺史'}
+        elif row['id'] == 'c-xintangshu-003-kinship:l66':
+            source, digest = ('s-xintangshu-003-kinship-ws14168984',
+                              'f5376b43ad26f343574eb3aeb607035e6278164b622e271823f467789cde2d0a')
+            era, lo, hi, year, num, expression = '永徽', 650, 656, 652, '三', '三年正月'
+            subject, term, titles = '遂良', '己巳', {'吏部尚書', '同中書門下三品'}
+            opening = chapter['paragraphs'][0]
+            if opening['id'] != 'c-xintangshu-003-kinship:l44' or not opening['text'].startswith('永徽元年'):
+                return False
+        else:
+            return False
+        ref, = date['references']
+        return (chapter['source_id'] == source == proof['source_id']
+                and sha256(row['text'].encode()).hexdigest() == digest
+                and row['text'] == date['original_quote'] == proof['quote']
+                and holding['person_id'] == mention['person_id'] and mention['surface'] == subject
+                and holding['title'] in titles and holding['kind'] == 'office' and holding['mode'] == 'grant'
+                and boundary['evidence'] == [proof] == holding['evidence']
+                and boundary['normalized_date'] == date and boundary['date_expression'] == term
+                and date['calendar'] == 'chinese_civil' and date['era'] == 'CE'
+                and date['year'] == year == date['era_year'] and date['source_expression'] == expression
+                and date['regnal_year_mapping'] == dict(kind='continued_office_year', reference_index=0,
+                    start_ce_year=lo, end_ce_year=hi, regnal_year=year-lo+1,
+                    source_number=num, era_name=era, source_era_name=era)
+                and ref['columns'] == dict(dynasty='唐', era_name=era, first_year=str(lo), last_year=str(hi))
+                and ref['url'] == 'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3')
+    except (KeyError, IndexError, TypeError, ValueError):
+        return False
+
+
 def valid(date, event, chapters):
     try:
         e, = date['evidence']
@@ -208,6 +262,19 @@ def valid(date, event, chapters):
                     or sha256(row['text'].encode()).hexdigest() !=
                     'e005f4c449b1f65f5dbfc509f9fe37fed447da4ce4a91f429cbb8d567e411838'
                     or not any(m['surface'] == '崔湜' and m['person_id'] == event['person_id']
+                               for m in row['mentions'])):
+                return False
+        elif pid == 'c-jiutangshu-072-continued:p006':
+            ref, parallel_event, heading = date['references']
+            witness = chapters['c-jiutangshu-080-kinship']
+            row, = [q for q in witness['paragraphs'] if q['id'] == 'c-jiutangshu-080-kinship:l38']
+            quote = '二十一年，以本官檢校大理卿，尋丁父憂解。明年，起復舊職'
+            if (witness['source_id'] != 's-jiutangshu-080-kinship-ws14168911'
+                    or parallel_event['quote'] != quote or quote not in row['text']
+                    or heading['quote'] != '二十一年' or '貞觀十年' not in row['text']
+                    or parallel_event['url'] != witness['source']['permalink']
+                    or heading['url'] != parallel_event['url']
+                    or not any(m['surface'] == '亮' and m['person_id'] == event['person_id']
                                for m in row['mentions'])):
                 return False
         else:

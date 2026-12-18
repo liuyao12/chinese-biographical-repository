@@ -1,6 +1,9 @@
 // Select an attested holding for the heading where several survive.
 // Each selected record must still belong to this person and retain its source.
 const HEADING_HOLDINGS = new Set([
+  'th-jiutangshu-004-kinship-l41-m0020-16', // 褚遂良進河南郡公
+  'th-quantangwen-193-kinship-l4-m0002-1191', // 王義童建昌公
+  'th-epitaph-lufu-excerpts-p001-m0026-23', // 盧愷進侯
   'th-shiji008-138', 'th-shiji008-139', 'th-shiji008-140',
   'th-shiji008-141', 'th-shiji008-142', 'th-shiji050-001',
   'th-suishu-048-continued-p002-m0000-167', // 楊文紀改封上明郡公
@@ -110,6 +113,7 @@ const clanNames = new Map([
 // Each editorial reading is attached to a named occurrence in one witness.
 // In particular, the rank retained in an epitaph can differ from an earlier grant.
 const continuedNames = new Map([
+  ['xke_dj3_6ba_AAAAAABAAAAB',['褚遂良','文忠','c-tanghuiyao-080-kinship','l83','s-tanghuiyao-080-kinship-ws2276029',2276029,83,'https://zh.wikisource.org/w/index.php?oldid=2276029']],
   ["27j_f4p_jwp_ABAAAAAAAAAAA",["李弇","景","c-beishi-100-ancestry","p002","s-beishi-100-ancestry-ws14168467",14168467,13,null]],
   ["27j_f4p_jwp_ABAAAAAAAAAAAA",["李昶","簡","c-beishi-100-ancestry","p002","s-beishi-100-ancestry-ws14168467",14168467,13,null]],
   ["27j_f4p_jwp_ABAAAAAAAAAAAAA",["李暠","武昭","c-beishi-100-ancestry","p003","s-beishi-100-ancestry-ws14168467",14168467,15,null]],

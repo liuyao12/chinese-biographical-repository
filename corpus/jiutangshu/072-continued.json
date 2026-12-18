@@ -30,7 +30,49 @@
     "completion_note": "傳記、世系與紀事節錄，固定修訂原始碼行 12、14、22、22、42、48。續核親屬、官歷及異文。",
     "reviewer": "Codex（AI代理）",
     "human_reviewed": false,
-    "model": null
+    "model": null,
+    "age_assertions": [
+      {
+        "id": "age-jiutangshu-072-continued-p006-m0000",
+        "person_id": "xke_dj3_6ba_AAAAAABAAAA",
+        "value": 88,
+        "source_number": "八十八",
+        "source_term": "時年八十八",
+        "unit": "source_age_years",
+        "counting": "unspecified_source_age",
+        "birth_year": null,
+        "status": "source_attested",
+        "date_expression": null,
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-072",
+            "source_id": "s-jiutangshu-072-continued-ws14168892",
+            "chapter_id": "c-jiutangshu-072-continued",
+            "paragraph_id": "c-jiutangshu-072-continued:p006",
+            "quote": "亮奉表陳謝。及寢疾，詔遣醫藥救療，中使候問不絕。卒時年八十八。太宗甚悼惜之，不視朝一日，贈太常卿，陪葬昭陵，謚曰康。長子遂賢，守雍王友。次子遂良，自有傳。",
+            "person_mention_id": "c-jiutangshu-072-continued:p006:m0000"
+          }
+        ],
+        "age_context": {
+          "kind": "at_death",
+          "life_event_id": "le-jiutangshu-072-continued-p006-m0000"
+        },
+        "interpretation_note": "據卒時所記年齡。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false,
+        "model": null,
+        "birth_year_derivation": {
+          "kind": "inclusive_chinese_year_count",
+          "status": "editorial_derivation",
+          "calendar": "chinese_civil",
+          "year_numbering": "astronomical",
+          "year": 560,
+          "death_event_id": "le-jiutangshu-072-continued-p006-m0000",
+          "rationale": "據卒年及享年，按中國曆年首尾兼計。"
+        }
+      }
+    ]
   },
   "paragraphs": [
     {

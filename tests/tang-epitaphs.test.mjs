@@ -62,6 +62,9 @@ test('subyear dates follow the exact event and preserve the calendar of the witn
   assert.equal(vitalDate({...p,bDate:'正月'},emperor,'birth'),'正月');
   assert.equal(dateDetail('泰和六年閏月丙寅朔十二日丁丑'),'閏月丙寅朔十二日丁丑');
   assert.equal(dateDetail('某年閏四月'),'閏四月');
+  assert.equal(dateDetail('天寶三載五月五日'),'五月五日');
+  assert.equal(dateDetail('天宝三载五月五日'),'五月五日');
+  assert.equal(dateDetail('天寶三載至四載八月'),'');
   assert.equal(dateDetail('六月甲戌朔'),'六月甲戌朔');
   assert.equal(dateDetail('圍趙十月而下之'),'');
   assert.equal(dateDetail('據五月卒齡推算'),'');

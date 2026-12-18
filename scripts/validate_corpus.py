@@ -32,6 +32,12 @@ def source_age_number(number):
 
 def direct_source_age_valid(age):
     number = age.get('source_number')
+    if (isinstance(number, str) and age.get('source_term') == '春秋' + number
+            and age.get('age_context', {}).get('kind') == 'at_death'):
+        return (type(age.get('value')) is int and age['value'] == source_age_number(number)
+                and bool(age.get('evidence')) and all(
+                    re.search(r'卒[^。；]*，春秋' + re.escape(number) + r'[。；]', e.get('quote', ''))
+                    for e in age['evidence']))
     if (isinstance(number, str) and age.get('source_term') == number + '而卒'
             and age.get('age_context', {}).get('kind') == 'at_death'):
         term = age['source_term']
@@ -187,6 +193,10 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 try:from scripts.wyd_song044_life import date_valid as wyd_execution_date_valid
                 except ImportError:from wyd_song044_life import date_valid as wyd_execution_date_valid
                 valid = bound_role == 'life_event' and wyd_execution_date_valid(date,bound_record,chapters or {},root)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'continued_office_year':
+                try: from scripts.continued_dates import office_year_valid
+                except ImportError: from continued_dates import office_year_valid
+                valid = bound_role == 'start' and office_year_valid(date, bound_record, chapters)
             if isinstance(mapping, dict) and mapping.get('kind') == 'continued_regnal_context':
                 try: from scripts.continued_dates import valid as continued_date_valid
                 except ImportError: from continued_dates import valid as continued_date_valid

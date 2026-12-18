@@ -6,7 +6,8 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "韓王元嘉"
+    "韓王元嘉",
+    "韓王"
   ],
   "titles": [],
   "addresses": [],
@@ -49,6 +50,84 @@
         35,
         174
       ]
+    },
+    {
+      "number": 66,
+      "category": "",
+      "title": "舊唐書卷六十六　房玄齡女",
+      "paragraph_id": "c-jiutangshu-066-kinship:l31",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-066-kinship:l31"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-066-kinship:l31:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-066-kinship:l31:m0013": "c-jiutangshu-066-kinship:l31"
+      },
+      "mention_id": "c-jiutangshu-066-kinship:l31:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-066-kinship:l31:m0013",
+          "mention_ids": [
+            "c-jiutangshu-066-kinship:l31:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-066",
+      "chapter_id": "c-jiutangshu-066-kinship",
+      "source_id": "s-jiutangshu-066-kinship-ws14168877",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/066-kinship.json",
+      "quote_span": [
+        0,
+        42
+      ]
+    },
+    {
+      "number": 195,
+      "category": "",
+      "title": "資治通鑑卷一九五　房玄齡姻親",
+      "paragraph_id": "c-zizhitongjian-195-kinship:l106",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-195-kinship:l106"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-195-kinship:l106:m0082"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-195-kinship:l106:m0082": "c-zizhitongjian-195-kinship:l106"
+      },
+      "mention_id": "c-zizhitongjian-195-kinship:l106:m0082",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-195-kinship:l106:m0082",
+          "mention_ids": [
+            "c-zizhitongjian-195-kinship:l106:m0082"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-195",
+      "chapter_id": "c-zizhitongjian-195-kinship",
+      "source_id": "s-zizhitongjian-195-kinship-ws14175174",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/195-kinship.json",
+      "quote_span": [
+        47,
+        102
+      ]
     }
   ],
   "table_occurrences": [],
@@ -59,6 +138,20 @@
       "book_id": "b-jiutangshu-064",
       "source_id": "s-jiutangshu-064-guanlong-ws2573897",
       "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-066-kinship",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-066",
+      "source_id": "s-jiutangshu-066-kinship-ws14168877",
+      "chapter_ref": "data/corpus/jiutangshu/066-kinship.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-195-kinship",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-195",
+      "source_id": "s-zizhitongjian-195-kinship-ws14175174",
+      "chapter_ref": "data/corpus/zizhitongjian/195-kinship.json"
     }
   ],
   "relations": [
@@ -126,9 +219,42 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-jiutangshu-066-kinship-l31-marriage-m0011",
+      "predicate": "spouse",
+      "subject_person_id": "1mk_b23_h61_AAAAAD",
+      "object_person_id": "qwt_zhw_3ki_AH",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "女爲韓王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-kinship-ws14168877",
+          "chapter_id": "c-jiutangshu-066-kinship",
+          "paragraph_id": "c-jiutangshu-066-kinship:l31",
+          "subject_person_mention_id": "c-jiutangshu-066-kinship:l31:m0011",
+          "object_person_mention_id": "c-jiutangshu-066-kinship:l31:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-066-kinship:l31",
+            "start": 11,
+            "end": 16,
+            "surface": "女爲韓王妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/066-kinship.json"
+        }
+      ],
+      "interpretation_note": "韓王據同書六十四元嘉傳改封。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "1mk_b23_h61_AAAAAD": "房氏〔韓王妃〕",
     "3tg_ku8_ygx_AAAAB": "宇文氏〔高祖宇文昭儀，元嘉母〕",
     "qwt_zhw_3ki_A": "李淵（唐高祖）",
     "qwt_zhw_3ki_AH": "李元嘉〔韓王〕"
@@ -221,6 +347,38 @@
       "status": "source_attested",
       "interpretation_note": "這一列按妃嬪分列，原文「生」明記生母。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-066-kinship-l31-marriage-m0011",
+      "predicate": "spouse",
+      "subject_person_id": "1mk_b23_h61_AAAAAD",
+      "object_person_id": "qwt_zhw_3ki_AH",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "女爲韓王妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-066",
+          "source_id": "s-jiutangshu-066-kinship-ws14168877",
+          "chapter_id": "c-jiutangshu-066-kinship",
+          "paragraph_id": "c-jiutangshu-066-kinship:l31",
+          "subject_person_mention_id": "c-jiutangshu-066-kinship:l31:m0011",
+          "object_person_mention_id": "c-jiutangshu-066-kinship:l31:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-066-kinship:l31",
+            "start": 11,
+            "end": 16,
+            "surface": "女爲韓王妃"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/066-kinship.json"
+        }
+      ],
+      "interpretation_note": "韓王據同書六十四元嘉傳改封。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

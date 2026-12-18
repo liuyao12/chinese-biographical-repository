@@ -16,6 +16,29 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_chu_liang_year_depends_on_sons_mourning(self):
+        stem = 'jiutangshu/072-continued'
+        bio, son = data(stem), data('jiutangshu/080-kinship')
+        chapters = {c['id']: c for c in (bio, son)}
+        event, = [e for e in data(stem + '-life-events')['events']
+                  if e['person_id'] == 'xke_dj3_6ba_AAAAAABAAAA']
+        date = event['normalized_date']
+        self.assertEqual((647, 'year'), (date['year'], date['precision']))
+        self.assertTrue(valid(date, event, chapters))
+        row = son['paragraphs'][0]
+        row['text'] = row['text'].replace('丁父憂', '丁母憂')
+        self.assertFalse(valid(date, event, chapters))
+
+    def test_lu_lady_death_and_prospective_burial(self):
+        stem = 'quantangwen/360-kinship'
+        chapter = data(stem)
+        event, = data(stem + '-life-events')['events']
+        date = event['normalized_date']
+        self.assertEqual((744, '天寶三載五月五日'), (date['year'], event['date_expression']))
+        self.assertTrue(valid(date, event, {chapter['id']: chapter}))
+        event['date_expression'] = '三十日庚申'
+        self.assertFalse(valid(date, event, {chapter['id']: chapter}))
+
     def test_cui_shi_death_uses_parallel_year_only(self):
         stem = 'xintangshu/099-boling'
         bio, annal = data(stem), data('zizhitongjian/210-boling')

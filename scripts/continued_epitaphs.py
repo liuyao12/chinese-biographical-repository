@@ -3,6 +3,69 @@
 from hashlib import sha256
 
 
+# 韓濤 pp. 89–90. Positions refer to the transcription, independent of CBR numbering.
+# A repeated name after 字 belongs to the same subject. Each kin term has its own endpoints.
+_LU = {
+    'luwan': ('ee4f24acbd00991047a01f210d9c3c43a88979812ddb7bfb734bb6f8c9803979',
+        (3, 19, 30, 40, 54), ((2, 1, '高祖恺'), (3, 2, '曾祖玄成'), (4, 3, '祖元懿'), (0, 4, '公之长女')),
+        {0: '婉', 2: '玄成', 3: '元懿', 4: '謙'}, '姝妹', '范阳'),
+    'lufu': ('fd662ada61a22915fa9942838403f0f85c6504385772702d1fc7e51abfd5bd10',
+        (2, 5, 26, 45, 53, 66, 75, 87), ((4, 3, '生卫州刺史少儒'), (5, 4, '生朝散大夫、晋州司士初庆'),
+        (6, 5, '生宋州砀山丞混'), (0, 6, '生公'), (7, 0, '有子一人曰穆'), (0, 2, '五代祖兵礼吏尚书、容城侯恺')),
+        {0: '甫', 4: '少儒', 5: '初慶', 7: '穆'}, '甫', None),
+    'simalu': ('046edbcc33c5a7952e690a186a30af7833e6f2a8a73e475b1d55553c06968ada',
+        (0, 13, 34, 54), ((3, 2, '祖少儒'), (0, 3, '父贞庆')), {3: '貞慶'}, None, '范阳'),
+    'luyoudu': ('44b55f17e2c9b776de064f05bf5f26b46a48b0a46cc34c537bac48d806955bdf',
+        (2, 6, 49, 60), ((3, 2, '义丘之孙'), (0, 3, '习训之仲子')),
+        {0: '友度', 2: '義丘', 3: '習訓'}, '友度', '范阳'),
+}
+
+
+def validate_fanyang_lu(c, records, binding):
+    slug, = [key for key in _LU if c['id'] == f'c-epitaph-{key}-excerpts']
+    digest, positions, links, names, zi, place = _LU[slug]
+    p, = c['paragraphs']
+    assert c['source_id'] == f's-epitaph-{slug}-excerpts-study'
+    assert p['id'] == c['id'] + ':p001' and p['text_layer'] == 'epitaph_as_modernly_transcribed'
+    assert sha256(p['text'].encode()).hexdigest() == digest
+    assert binding == dict(kind='fanyang_lu_household', source_id=c['source_id'],
+                           paragraph_id=p['id'], paragraph_sha256=digest)
+    witness = c['source']['transcription_witness']
+    assert witness['original_stone_or_rubbing_image_verified'] is False
+    assert witness['pdf_sha256'] == 'b433218892f137747a48567a29beab33d8fbbccc7db6b075f9bd8dbfcd5820da'
+    marks = p['mentions']
+    assert tuple(m['start'] for m in marks) == positions
+    ids = [m['person_id'] for m in marks]
+    repeated = slug in ('lufu', 'luyoudu')
+    assert (ids[0] == ids[1]) == repeated and len(set(ids)) == len(ids) - repeated
+    sets = {r['record_type']: r for r in records}
+    assert len(sets) == len(records) == 2 + bool(place)
+    assertions = sets['person_assertion_set']['assertions']
+    assert len(assertions) == len(links)
+    for child, parent, term in links:
+        a, = [r for r in assertions if r['qualifiers']['source_term'] == term]
+        e, = a['evidence']
+        assert (a['subject_person_id'], a['object_person_id']) == (ids[child], ids[parent])
+        assert e['subject_person_mention_id'] == marks[child]['id']
+        assert e['object_person_mention_id'] == marks[parent]['id']
+        assert e['quote'] == p['text'] and e['relationship_anchor']['surface'] == term
+        if term.startswith('五代祖'):
+            assert a['predicate'] == 'ancestor' and a['qualifiers']['generation_distance'] == 5
+        else:
+            assert a['predicate'] == 'father'
+        order = a['qualifiers'].get('birth_order', {})
+        assert order.get('ordinal') == {'公之长女': 1, '习训之仲子': 2}.get(term)
+    rows = sets['person_name_component_set']['records']
+    assert len(rows) == len(names)
+    for index, expected in names.items():
+        row, = [r for r in rows if r['person_id'] == ids[index]]
+        assert row['ming'] == expected and marks[index]['id'] in row['person_mention_ids']
+        assert row.get('aliases', []) == ([dict(type='zi', value=zi)] if index == 0 else [])
+    if place:
+        address, = sets['person_address_assertion_set']['assertions']
+        assert address['person_id'] == ids[0] and address['source_term'] == place
+
+
 # The offsets index the cited text.  They survive changes to a family's person IDs.
 _READINGS = {
     'litiao': {

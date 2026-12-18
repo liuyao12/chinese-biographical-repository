@@ -24,6 +24,10 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
+ if b.get('kind') == 'fanyang_lu_household':
+  try:from .continued_epitaphs import validate_fanyang_lu
+  except ImportError:from continued_epitaphs import validate_fanyang_lu
+  return validate_fanyang_lu(c,rs,b)
  if b.get('kind') == 'xiaochuren_household':
   try:from .continued_epitaphs import validate_xiaochuren
   except ImportError:from continued_epitaphs import validate_xiaochuren

@@ -1,0 +1,107 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-jiutangshu-072-continued",
+  "events": [
+    {
+      "id": "le-jiutangshu-072-continued-p006-m0000",
+      "person_id": "xke_dj3_6ba_AAAAAABAAAA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-072-continued:p006",
+        "start": 24,
+        "end": 25,
+        "surface": "卒"
+      },
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-072",
+          "source_id": "s-jiutangshu-072-continued-ws14168892",
+          "chapter_id": "c-jiutangshu-072-continued",
+          "paragraph_id": "c-jiutangshu-072-continued:p006",
+          "quote": "亮奉表陳謝。及寢疾，詔遣醫藥救療，中使候問不絕。卒時年八十八。太宗甚悼惜之，不視朝一日，贈太常卿，陪葬昭陵，謚曰康。長子遂賢，守雍王友。次子遂良，自有傳。",
+          "person_mention_id": "c-jiutangshu-072-continued:p006:m0000"
+        }
+      ],
+      "interpretation_note": "卒年據同書卷八十遂良貞觀二十一年丁父憂，明年起復。傳記卒時年八十八。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 647,
+        "year": 647,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "卒",
+        "status": "editorial_provisional",
+        "original_quote": "亮奉表陳謝。及寢疾，詔遣醫藥救療，中使候問不絕。卒時年八十八。太宗甚悼惜之，不視朝一日，贈太常卿，陪葬昭陵，謚曰康。長子遂賢，守雍王友。次子遂良，自有傳。",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-072",
+            "source_id": "s-jiutangshu-072-continued-ws14168892",
+            "chapter_id": "c-jiutangshu-072-continued",
+            "paragraph_id": "c-jiutangshu-072-continued:p006",
+            "quote": "亮奉表陳謝。及寢疾，詔遣醫藥救療，中使候問不絕。卒時年八十八。太宗甚悼惜之，不視朝一日，贈太常卿，陪葬昭陵，謚曰康。長子遂賢，守雍王友。次子遂良，自有傳。",
+            "person_mention_id": "c-jiutangshu-072-continued:p006:m0000"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（貞觀）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "貞觀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞觀",
+              "first_year": "627",
+              "last_year": "649"
+            }
+          },
+          {
+            "title": "舊唐書卷八十褚遂良傳",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=14168911",
+            "quote": "二十一年，以本官檢校大理卿，尋丁父憂解。明年，起復舊職",
+            "scope": "received_parallel_event",
+            "image_verified": false
+          },
+          {
+            "title": "舊唐書卷八十褚遂良傳",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=14168911",
+            "quote": "二十一年",
+            "scope": "received_regnal_year_attestation",
+            "image_verified": false
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 627,
+          "end_ce_year": 649,
+          "regnal_year": 21,
+          "source_number": "二十一",
+          "era_name": "貞觀",
+          "source_era_name": "貞觀"
+        },
+        "rationale": "卒年據同書卷八十遂良貞觀二十一年丁父憂，明年起復。傳記卒時年八十八。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false,
+        "basis": {
+          "kind": "parallel_event",
+          "source_event_quote": "卒時年八十八",
+          "reference_url": "https://zh.wikisource.org/w/index.php?oldid=14168911",
+          "reference_event_quote": "二十一年，以本官檢校大理卿，尋丁父憂解。明年，起復舊職",
+          "reference_year_quote": "二十一年"
+        }
+      }
+    }
+  ]
+}

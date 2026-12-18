@@ -1,0 +1,80 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_assertion_set",
+  "chapter_id": "c-epitaph-luyoudu-excerpts",
+  "assertions": [
+    {
+      "id": "a-epitaph-luyoudu-excerpts-p001-m0060",
+      "predicate": "father",
+      "subject_person_id": "pi1_lat_mg2_A",
+      "object_person_id": "pi1_lat_mg2",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "义丘之孙",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-luyoudu",
+          "book_id": "b-epitaph-luyoudu-excerpts",
+          "source_id": "s-epitaph-luyoudu-excerpts-study",
+          "chapter_id": "c-epitaph-luyoudu-excerpts",
+          "paragraph_id": "c-epitaph-luyoudu-excerpts:p001",
+          "quote": "公讳友度，字友度，范阳人也。太公封齐，尚书匡魏。世为门子，启迪前人。公隋吏部尚书凯之曾孙，千牛备身义丘之孙，亳州钟离县丞习训之仲子……",
+          "subject_person_mention_id": "c-epitaph-luyoudu-excerpts:p001:m0060",
+          "object_person_mention_id": "c-epitaph-luyoudu-excerpts:p001:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-luyoudu-excerpts:p001",
+            "start": 49,
+            "end": 53,
+            "surface": "义丘之孙"
+          }
+        }
+      ],
+      "interpretation_note": "據祖父及父連敘。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-epitaph-luyoudu-excerpts-p001-m0002",
+      "predicate": "father",
+      "subject_person_id": "pi1_lat_mg2_AA",
+      "object_person_id": "pi1_lat_mg2_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "习训之仲子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "pi1_lat_mg2_A",
+          "scope": "sons_of_parent",
+          "ordinal": 2,
+          "position": "unspecified",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-luyoudu",
+          "book_id": "b-epitaph-luyoudu-excerpts",
+          "source_id": "s-epitaph-luyoudu-excerpts-study",
+          "chapter_id": "c-epitaph-luyoudu-excerpts",
+          "paragraph_id": "c-epitaph-luyoudu-excerpts:p001",
+          "quote": "公讳友度，字友度，范阳人也。太公封齐，尚书匡魏。世为门子，启迪前人。公隋吏部尚书凯之曾孙，千牛备身义丘之孙，亳州钟离县丞习训之仲子……",
+          "subject_person_mention_id": "c-epitaph-luyoudu-excerpts:p001:m0002",
+          "object_person_mention_id": "c-epitaph-luyoudu-excerpts:p001:m0060",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-luyoudu-excerpts:p001",
+            "start": 60,
+            "end": 65,
+            "surface": "习训之仲子"
+          }
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ]
+}

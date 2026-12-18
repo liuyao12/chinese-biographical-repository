@@ -70,7 +70,7 @@ test('all 11 parts have fixed witnesses and use the existing directory and cell 
     }
   }
   const nativeRows = grid.rows.filter(r=>r.source.native);
-  assert.equal(nativeRows.length,47);
+  assert.equal(nativeRows.length,87);
   for (const row of nativeRows) {
     const original = originals.get(row.section.table.id).fragments.flatMap(f=>f.rows).find(r=>r.id===row.source.id);
     assert.ok(row.source.cells.every(c=>!Object.hasOwn(c,'text')));
@@ -80,12 +80,12 @@ test('all 11 parts have fixed witnesses and use the existing directory and cell 
 
 test('each mention has a separate anchor, including repeated and supplementary characters',()=>{
   assert.equal(new Set(parts.map(p=>p.mark.id)).size,parts.length);
-  assert.equal(parts.filter(p=>p.mark.person_id).length,110);
+  assert.equal(parts.filter(p=>p.mark.person_id).length,181);
   const persons = JSON.parse(readFileSync(new URL('../data/corpus/persons.json',import.meta.url)));
   const ids = new Set(parts.map(p=>p.mark.person_id).filter(Boolean));
-  assert.equal(ids.size,109);
+  assert.equal(ids.size,180);
   for (const id of ids) assert.equal(persons[id].id,id);
-  assert.equal(parts.filter(p=>!p.mark.person_id).length,16542);
+  assert.equal(parts.filter(p=>!p.mark.person_id).length,16471);
   assert.equal(findCells(grid,'穀熟令，生潁')[0].parts.filter(p=>p.mark).length,17);
   assert.equal(findCells(grid,'八子：承休')[0].parts.filter(p=>p.mark).length,22);
   const [long] = findCells(grid,'𤩁');

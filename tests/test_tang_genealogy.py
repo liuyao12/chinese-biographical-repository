@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from scripts.table_evidence import table_evidence_errors
+from scripts.paternal_ids import matches
 from scripts.person_bundle import validate_former_given_name
 from scripts.continued_epitaphs import validate_liu_li, validate_xiaochuren
 
@@ -17,6 +18,49 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_chu_and_fang_table_limits(self):
+        for book, child, father, unresolved in [
+            ('072c', '彥季', '遂良', '璆'), ('071-xia', '琯', '融', '式')
+        ]:
+            table = read(ROOT / f'data/historical-tables/xintangshu-{book}-families.json')
+            people = {m['surface']: m['person_id'] for f in table['fragments'] for row in f['rows']
+                      for c in row['cells'] for m in c['person_mentions']}
+            rows = read(ROOT / f'corpus/xintangshu/{book}-families-assertions.json')['assertions']
+            fathers = {a['subject_person_id']: a['object_person_id'] for a in rows}
+            self.assertEqual(fathers[people[child]], people[father])
+            self.assertNotIn(people.get(unresolved), fathers)
+        self.assertNotEqual(people['諶'], 'a7q_g0f_8vb')
+
+    def test_stele_children_and_day_variants(self):
+        corpus = ROOT / 'corpus'
+        rows = read(corpus / 'quantangwen/193-kinship-assertions.json')['assertions']
+        self.assertFalse(any(a['predicate'] == 'mother' for a in rows))
+        self.assertEqual(sum(a['predicate'] == 'father' and '子師' in a['qualifiers']['source_term']
+                             for a in rows), 4)
+        for book, day in [('jiutangshu/004', '乙酉'), ('xintangshu/003', '甲申'),
+                          ('zizhitongjian/199', '甲申')]:
+            chapter = read(corpus / (book + '-kinship.json'))
+            reading, = chapter['annotation']['execution_day_readings']
+            anchor = reading['source_anchor']
+            p, = [p for p in chapter['paragraphs'] if p['id'] == anchor['paragraph_id']]
+            self.assertTrue(p['text'][anchor['start']:anchor['end']].endswith(day))
+        events = read(corpus / 'jiutangshu/004-kinship-life-events.json')['events']
+        self.assertEqual({(e['normalized_date']['year'], e['date_expression']) for e in events},
+                         {(653, '二月')})
+
+    def test_lu_epitaph_generations(self):
+        from scripts.continued_epitaphs import validate_fanyang_lu
+        for slug in ('luwan', 'lufu', 'simalu', 'luyoudu'):
+            folder = ROOT / ('corpus/epitaph-' + slug)
+            chapter = read(folder / 'excerpts.json')
+            binding = chapter['annotation']['epitaph_fact_binding']
+            records = [read(folder / ('excerpts-' + key + '.json')) for key in
+                       ['assertions', 'names'] + ([] if slug == 'lufu' else ['addresses'])]
+            validate_fanyang_lu(chapter, records, binding)
+            records[0]['assertions'][0]['object_person_id'] = 'wrong-parent'
+            with self.assertRaises(AssertionError):
+                validate_fanyang_lu(chapter, records, binding)
+
     def test_cui_di_renamed_without_a_known_year(self):
         folder = ROOT / 'corpus/xintangshu'
         chapter = read(folder / '099-boling.json')
@@ -64,7 +108,7 @@ class TangGenealogyTest(unittest.TestCase):
         self.assertIn(('恕', '鉞'), links)
         self.assertFalse({'建', '沔'} & {a for a, b in links})
         for row in rows:
-            self.assertEqual(row['subject_person_id'][:-1], row['object_person_id'])
+            self.assertTrue(matches(row['subject_person_id'], row['object_person_id']))
 
     def test_xiaochuren(self):
         folder = ROOT / 'corpus/epitaph-xiaochuren'
