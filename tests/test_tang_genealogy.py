@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 from scripts.table_evidence import table_evidence_errors
-from scripts.continued_epitaphs import validate_liu_li
+from scripts.continued_epitaphs import validate_liu_li, validate_xiaochuren
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +16,36 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_lanling_xiao(self):
+        path = ROOT / 'corpus/xintangshu/071-xia-families-assertions.json'
+        rows = read(path)['assertions']
+        links = {(r['evidence'][0]['subject_quote'].split('，')[0].rstrip('。'),
+                  r['evidence'][0]['quote'].split('，')[0]) for r in rows}
+        self.assertEqual({a for a, b in links if b == '銳'}, {'守業', '守道', '守規'})
+        self.assertIn(('恕', '鉞'), links)
+        self.assertFalse({'建', '沔'} & {a for a, b in links})
+        for row in rows:
+            self.assertEqual(row['subject_person_id'][:-1], row['object_person_id'])
+
+    def test_xiaochuren(self):
+        folder = ROOT / 'corpus/epitaph-xiaochuren'
+        chapter = read(folder / 'excerpts.json')
+        records = [read(p) for p in folder.glob('excerpts-*.json') if 'titles' not in p.name]
+        binding = chapter['annotation']['epitaph_fact_binding']
+        validate_xiaochuren(chapter, records, binding)
+        for key in ('mother', 'spouse', 'father'):
+            modified = deepcopy(records)
+            household, = [r for r in modified if r['record_type'] == 'person_assertion_set']
+            rel = next(a for a in household['assertions'] if a['predicate'] == key)
+            rel['object_person_id'] = rel['subject_person_id']
+            with self.assertRaises((KeyError, AssertionError)):
+                validate_xiaochuren(chapter, modified, binding)
+        for key, value in [('count', 1), ('surname', '王')]:
+            modified = deepcopy(chapter)
+            modified['annotation']['collective_marriages'][0][key] = value
+            with self.assertRaises(AssertionError):
+                validate_xiaochuren(modified, records, binding)
+
     def test_pairs(self):
         checked = 0
         for path in (ROOT / 'corpus/xintangshu').glob('*-families-assertions.json'):

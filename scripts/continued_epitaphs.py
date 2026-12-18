@@ -166,3 +166,67 @@ def validate_liu_li(c, records, binding):
     else:
         # 春秋卅 is incompatible with the chronology of the named father.
         assert not ages and 'person_address_assertion_set' not in types
+
+
+def validate_xiaochuren(c, records, binding):
+    """傅圖 01643，史語所釋文頁二至三。附表與誌文分讀。"""
+    p, = c['paragraphs']
+    digest = '9b9f919903e025ca382d0a6b5a5c620f6f8302d9c36fae8e418bae2415730f45'
+    assert c['id'] == 'c-epitaph-xiaochuren-excerpts'
+    assert c['source_id'] == 's-epitaph-xiaochuren-excerpts-study'
+    assert p['id'] == c['id'] + ':p001'
+    assert sha256(p['text'].encode()).hexdigest() == digest
+    assert binding == dict(kind='xiaochuren_household', paragraph_id=p['id'],
+                           paragraph_sha256=digest, source_id=c['source_id'])
+    marks = p['mentions']
+    assert [(m['surface'], m['start']) for m in marks] == [
+        ('士明', 7), ('處仁', 12), ('濬', 106), ('元', 116), ('符', 125),
+        ('王氏', 182), ('守勳', 856), ('守彬', 897), ('一女', 962), ('懷正', 975)]
+    ids = [m['person_id'] for m in marks]
+    assert len(set(ids)) == len(ids)
+    types = {r['record_type']: r for r in records}
+    expected = {
+        ('father', 3, 2): ('曾祖諱濬', None), ('father', 4, 3): ('祖諱元', None),
+        ('father', 1, 4): ('第四子', 4), ('mother', 1, 5): ('母瑯瑘王氏', None),
+        ('ancestor', 1, 2): ('曾祖諱濬', 3), ('ancestor', 1, 3): ('祖諱元', 2),
+        ('father', 6, 1): ('長曰守勳', 1), ('father', 7, 1): ('少曰守彬', 2),
+        ('father', 8, 1): ('一女', None), ('spouse', 8, 9): ('適襄州節度副使康長子懷正', None)}
+    assert len(types) == len(records) == 4
+    for a in types['person_assertion_set']['assertions']:
+        i, j = ids.index(a['subject_person_id']), ids.index(a['object_person_id'])
+        term, number = expected.pop((a['predicate'], i, j))
+        q = a['qualifiers']
+        assert q['source_term'] == term
+        if a['predicate'] == 'ancestor':
+            assert q['generation_distance'] == number
+        else:
+            assert q.get('birth_order', {}).get('ordinal') == number
+        e, = a['evidence']
+        assert e['subject_person_mention_id'] == marks[i]['id']
+        assert e['object_person_mention_id'] == marks[j]['id']
+        assert e['relationship_anchor']['surface'] == term
+    assert not expected
+    for r in records:
+        for row in r.get('assertions', r.get('events', r.get('records', []))):
+            proof, = row.get('evidence', [row])
+            assert proof['paragraph_id'] == p['id'] and proof['quote'] == p['text']
+    a = c['annotation']
+    wives, = a['collective_marriages']
+    assert (wives['count'], wives['origin'], wives['surname']) == (3, '清河', '張')
+    assert wives['person_id'] == ids[1] and wives['person_mention_id'] == marks[1]['id']
+    author = a['author_kinship']
+    assert author['author_mention_id'] == marks[0]['id']
+    assert author['subject_mention_id'] == marks[1]['id']
+    for row, text in [(wives, '公三娶，夫人皆清河張氏'), (author, '從姪前鄉貢進士士明撰')]:
+        anchor = row['source_anchor']
+        assert anchor['paragraph_id'] == p['id']
+        assert p['text'][anchor['start']:anchor['end']] == anchor['surface'] == text
+    death, = types['person_life_event_assertion_set']['events']
+    age, = a['age_assertions']
+    assert death['person_id'] == age['person_id'] == ids[1]
+    assert death['event_type'] == 'death' and death['source_term'] == '沒'
+    assert death['date_expression'] == '顯德三年二月八日'
+    assert death['normalized_date']['year'] == 956 and age['value'] == 54
+    assert age['birth_year_derivation']['year'] == 903
+    assert {(r['person_id'], r['source_term']) for r in
+            types['person_address_assertion_set']['assertions']} == {(ids[1], '蘭陵'), (ids[5], '瑯瑘')}

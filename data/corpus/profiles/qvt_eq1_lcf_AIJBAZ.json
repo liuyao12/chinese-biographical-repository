@@ -99,9 +99,148 @@
         0,
         34
       ]
+    },
+    {
+      "number": 101,
+      "category": "",
+      "title": "新唐書卷一百一　蕭定",
+      "paragraph_id": "c-xintangshu-101-lanling:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-101-lanling:p001"
+      ],
+      "mention_ids": [
+        "c-xintangshu-101-lanling:p001:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-101-lanling:p001:m0006": "c-xintangshu-101-lanling:p001"
+      },
+      "mention_id": "c-xintangshu-101-lanling:p001:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-101-lanling:p001:m0006",
+          "mention_ids": [
+            "c-xintangshu-101-lanling:p001:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-101",
+      "chapter_id": "c-xintangshu-101-lanling",
+      "source_id": "s-xintangshu-101-lanling-ws14169236",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/101-lanling.json",
+      "quote_span": [
+        0,
+        107
+      ]
+    },
+    {
+      "number": 185,
+      "category": "",
+      "title": "舊唐書卷一百八十五下　蕭定",
+      "paragraph_id": "c-jiutangshu-185c-lanling:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-185c-lanling:p001"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-185c-lanling:p001:m0020"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-185c-lanling:p001:m0020": "c-jiutangshu-185c-lanling:p001"
+      },
+      "mention_id": "c-jiutangshu-185c-lanling:p001:m0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-185c-lanling:p001:m0020",
+          "mention_ids": [
+            "c-jiutangshu-185c-lanling:p001:m0020"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-185c",
+      "chapter_id": "c-jiutangshu-185c-lanling",
+      "source_id": "s-jiutangshu-185c-lanling-ws14168704",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/185c-lanling.json",
+      "quote_span": [
+        0,
+        121
+      ]
+    },
+    {
+      "number": 396,
+      "category": "",
+      "title": "全唐文卷三九六　惠源和尚神空誌銘",
+      "paragraph_id": "c-quantangwen-396-lanling:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-quantangwen-396-lanling:p001"
+      ],
+      "mention_ids": [
+        "c-quantangwen-396-lanling:p001:m0069"
+      ],
+      "mention_paragraph_ids": {
+        "c-quantangwen-396-lanling:p001:m0069": "c-quantangwen-396-lanling:p001"
+      },
+      "mention_id": "c-quantangwen-396-lanling:p001:m0069",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-quantangwen-396-lanling:p001:m0069",
+          "mention_ids": [
+            "c-quantangwen-396-lanling:p001:m0069"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-quantangwen",
+      "book_id": "b-quantangwen-396",
+      "chapter_id": "c-quantangwen-396-lanling",
+      "source_id": "s-quantangwen-396-lanling-ws1981358",
+      "work_title": "全唐文",
+      "chapter_ref": "data/corpus/quantangwen/396-lanling.json",
+      "quote_span": [
+        34,
+        170
+      ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-071-xia-families",
+      "cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+      "title": "新唐書卷71下宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+        "person_id": "qvt_eq1_lcf_AIJBAZ",
+        "start": 0,
+        "end": 1,
+        "surface": "瑀",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071-xia",
+      "chapter_id": "table-chapter-xintangshu-071-xia-families",
+      "source_id": "table-witness-xintangshu-071-xia-families",
+      "source_revision": "14169163",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-jiutangshu-063-xiao-marriage",
@@ -111,11 +250,39 @@
       "chapter_ref": "data/corpus/jiutangshu/063-xiao-marriage.json"
     },
     {
+      "chapter_id": "c-jiutangshu-185c-lanling",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-185c",
+      "source_id": "s-jiutangshu-185c-lanling-ws14168704",
+      "chapter_ref": "data/corpus/jiutangshu/185c-lanling.json"
+    },
+    {
+      "chapter_id": "c-quantangwen-396-lanling",
+      "work_id": "w-quantangwen",
+      "book_id": "b-quantangwen-396",
+      "source_id": "s-quantangwen-396-lanling-ws1981358",
+      "chapter_ref": "data/corpus/quantangwen/396-lanling.json"
+    },
+    {
       "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
       "work_id": "w-tanghuiyao",
       "book_id": "b-tanghuiyao-006",
       "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
       "chapter_ref": "data/corpus/tanghuiyao/006-guanlong-ranks.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-101-lanling",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-101",
+      "source_id": "s-xintangshu-101-lanling-ws14169236",
+      "chapter_ref": "data/corpus/xintangshu/101-lanling.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-071-xia-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071-xia",
+      "source_id": "table-witness-xintangshu-071-xia-families",
+      "table_source_ref": "xintangshu-071-xia-families"
     }
   ],
   "relations": [
@@ -186,6 +353,107 @@
       "model": null
     },
     {
+      "id": "a-jiutangshu-185c-lanling-ancestor-3",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCBA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀曾孫",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-185c",
+          "source_id": "s-jiutangshu-185c-lanling-ws14168704",
+          "chapter_id": "c-jiutangshu-185c-lanling",
+          "paragraph_id": "c-jiutangshu-185c-lanling:p001",
+          "subject_person_mention_id": "c-jiutangshu-185c-lanling:p001:m0000",
+          "object_person_mention_id": "c-jiutangshu-185c-lanling:p001:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-185c-lanling:p001",
+            "start": 20,
+            "end": 23,
+            "surface": "瑀曾孫"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/185c-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-quantangwen-396-lanling-p001-m0089",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "大父諱瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-396",
+          "source_id": "s-quantangwen-396-lanling-ws1981358",
+          "chapter_id": "c-quantangwen-396-lanling",
+          "paragraph_id": "c-quantangwen-396-lanling:p001",
+          "subject_person_mention_id": "c-quantangwen-396-lanling:p001:m0089",
+          "object_person_mention_id": "c-quantangwen-396-lanling:p001:m0069",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-396-lanling:p001",
+            "start": 66,
+            "end": 70,
+            "surface": "大父諱瑀"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/396-lanling.json"
+        }
+      ],
+      "interpretation_note": "據惠源誌大父、父連文，與唐表所列給事中互證。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-quantangwen-396-lanling-ancestor-2",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "大父諱瑀",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-396",
+          "source_id": "s-quantangwen-396-lanling-ws1981358",
+          "chapter_id": "c-quantangwen-396-lanling",
+          "paragraph_id": "c-quantangwen-396-lanling:p001",
+          "subject_person_mention_id": "c-quantangwen-396-lanling:p001:m0045",
+          "object_person_mention_id": "c-quantangwen-396-lanling:p001:m0069",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-396-lanling:p001",
+            "start": 66,
+            "end": 70,
+            "surface": "大父諱瑀"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/396-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-early-tang-xiaorui-yu-huiyao",
       "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
       "object_person_id": "qvt_eq1_lcf_AIJBAZ",
@@ -217,12 +485,149 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_quote": "銳，駙馬都尉，太常卿。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0125-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZB",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0125-c03",
+          "subject_quote": "鍇，虞部郎中。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0125-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0127-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0127-c03",
+          "subject_quote": "鉞，給事中。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0127-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-101-lanling-ancestor-3",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCBA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀曾孫",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-101",
+          "source_id": "s-xintangshu-101-lanling-ws14169236",
+          "chapter_id": "c-xintangshu-101-lanling",
+          "paragraph_id": "c-xintangshu-101-lanling:p001",
+          "subject_person_mention_id": "c-xintangshu-101-lanling:p001:m0000",
+          "object_person_mention_id": "c-xintangshu-101-lanling:p001:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-101-lanling:p001",
+            "start": 6,
+            "end": 9,
+            "surface": "瑀曾孫"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/101-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "qvt_eq1_lcf_AIJBA": "蕭巋（字仁遠，後梁明帝）",
     "qvt_eq1_lcf_AIJBAZ": "蕭瑀〔宋國公〕",
-    "qvt_eq1_lcf_AIJBAZA": "蕭銳"
+    "qvt_eq1_lcf_AIJBAZA": "蕭銳",
+    "qvt_eq1_lcf_AIJBAZB": "蕭鍇",
+    "qvt_eq1_lcf_AIJBAZC": "蕭釴",
+    "qvt_eq1_lcf_AIJBAZCA": "惠源",
+    "qvt_eq1_lcf_AIJBAZCBA": "蕭定"
   },
   "dates": [],
   "name_components": [
@@ -318,6 +723,107 @@
       "model": null
     },
     {
+      "id": "a-jiutangshu-185c-lanling-ancestor-3",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCBA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀曾孫",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-185c",
+          "source_id": "s-jiutangshu-185c-lanling-ws14168704",
+          "chapter_id": "c-jiutangshu-185c-lanling",
+          "paragraph_id": "c-jiutangshu-185c-lanling:p001",
+          "subject_person_mention_id": "c-jiutangshu-185c-lanling:p001:m0000",
+          "object_person_mention_id": "c-jiutangshu-185c-lanling:p001:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-185c-lanling:p001",
+            "start": 20,
+            "end": 23,
+            "surface": "瑀曾孫"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/185c-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-quantangwen-396-lanling-p001-m0089",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "大父諱瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-396",
+          "source_id": "s-quantangwen-396-lanling-ws1981358",
+          "chapter_id": "c-quantangwen-396-lanling",
+          "paragraph_id": "c-quantangwen-396-lanling:p001",
+          "subject_person_mention_id": "c-quantangwen-396-lanling:p001:m0089",
+          "object_person_mention_id": "c-quantangwen-396-lanling:p001:m0069",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-396-lanling:p001",
+            "start": 66,
+            "end": 70,
+            "surface": "大父諱瑀"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/396-lanling.json"
+        }
+      ],
+      "interpretation_note": "據惠源誌大父、父連文，與唐表所列給事中互證。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-quantangwen-396-lanling-ancestor-2",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "大父諱瑀",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-396",
+          "source_id": "s-quantangwen-396-lanling-ws1981358",
+          "chapter_id": "c-quantangwen-396-lanling",
+          "paragraph_id": "c-quantangwen-396-lanling:p001",
+          "subject_person_mention_id": "c-quantangwen-396-lanling:p001:m0045",
+          "object_person_mention_id": "c-quantangwen-396-lanling:p001:m0069",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-396-lanling:p001",
+            "start": 66,
+            "end": 70,
+            "surface": "大父諱瑀"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/396-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-early-tang-xiaorui-yu-huiyao",
       "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
       "object_person_id": "qvt_eq1_lcf_AIJBAZ",
@@ -346,6 +852,139 @@
       ],
       "interpretation_note": "同句明記蕭瑀子銳，與《舊唐書》傳末承嗣者合。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_quote": "銳，駙馬都尉，太常卿。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0125-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZB",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0125-c03",
+          "subject_quote": "鍇，虞部郎中。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0125-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0127-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0127-c03",
+          "subject_quote": "鉞，給事中。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0127-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-101-lanling-ancestor-3",
+      "predicate": "ancestor",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZCBA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀曾孫",
+        "lineage": "paternal",
+        "generation_distance": 3
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-101",
+          "source_id": "s-xintangshu-101-lanling-ws14169236",
+          "chapter_id": "c-xintangshu-101-lanling",
+          "paragraph_id": "c-xintangshu-101-lanling:p001",
+          "subject_person_mention_id": "c-xintangshu-101-lanling:p001:m0000",
+          "object_person_mention_id": "c-xintangshu-101-lanling:p001:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-101-lanling:p001",
+            "start": 6,
+            "end": 9,
+            "surface": "瑀曾孫"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/101-lanling.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

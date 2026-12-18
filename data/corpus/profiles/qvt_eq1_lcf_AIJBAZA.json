@@ -130,7 +130,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-071-xia-families",
+      "cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+      "title": "新唐書卷71下宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+        "person_id": "qvt_eq1_lcf_AIJBAZA",
+        "start": 0,
+        "end": 1,
+        "surface": "銳",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071-xia",
+      "chapter_id": "table-chapter-xintangshu-071-xia-families",
+      "source_id": "table-witness-xintangshu-071-xia-families",
+      "source_revision": "14169163",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-jiutangshu-063-xiao-marriage",
@@ -152,6 +174,13 @@
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-071-xia-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071-xia",
+      "source_id": "table-witness-xintangshu-071-xia-families",
+      "table_source_ref": "xintangshu-071-xia-families"
     }
   ],
   "relations": [
@@ -254,6 +283,138 @@
       "model": null
     },
     {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_quote": "銳，駙馬都尉，太常卿。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c04",
+          "subject_quote": "守業，衞州刺史。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0121-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAB",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0121-c04",
+          "subject_quote": "守道。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0121-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0123-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0123-c04",
+          "subject_quote": "守規。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0123-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0009-spouse-m0016",
       "subject_person_id": "qwt_zhw_3ki_AИN",
       "object_person_id": "qvt_eq1_lcf_AIJBAZA",
@@ -289,6 +450,9 @@
   "related_people": {
     "qvt_eq1_lcf_AIJBAZ": "蕭瑀〔宋國公〕",
     "qvt_eq1_lcf_AIJBAZA": "蕭銳",
+    "qvt_eq1_lcf_AIJBAZAA": "蕭守業",
+    "qvt_eq1_lcf_AIJBAZAB": "蕭守道",
+    "qvt_eq1_lcf_AIJBAZAC": "蕭守規",
     "qwt_zhw_3ki_AИN": "李氏〔襄城公主，太宗女〕"
   },
   "dates": [],
@@ -411,6 +575,138 @@
       ],
       "interpretation_note": "同句明記蕭瑀子銳，與《舊唐書》傳末承嗣者合。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c03-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "瑀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c02",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_quote": "銳，駙馬都尉，太常卿。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0119-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0119-c04",
+          "subject_quote": "守業，衞州刺史。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0119-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0121-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAB",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0121-c04",
+          "subject_quote": "守道。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0121-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071-xia-families-t61-r0123-c04-father",
+      "predicate": "father",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZAC",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "銳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071-xia-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071-xia",
+          "chapter_id": "table-chapter-xintangshu-071-xia-families",
+          "source_id": "table-witness-xintangshu-071-xia-families",
+          "source_revision": "14169163",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071-xia-families-t61-r0119-c03",
+          "subject_table_cell_id": "xintangshu-071-xia-families-t61-r0123-c04",
+          "subject_quote": "守規。",
+          "subject_mention_id": "xintangshu-071-xia-families-t61-r0123-c04-m000",
+          "object_mention_id": "xintangshu-071-xia-families-t61-r0119-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071-xia-families.json"
+        }
+      ],
+      "interpretation_note": "上接前列同支父欄，空格與行次不作個人排行。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

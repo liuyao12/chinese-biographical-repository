@@ -714,6 +714,12 @@
       "url": "https://www.qiwentop.com/ji-zang/wen-zong-ji/tang-dai-mu-zhi-hui-bian-xu-ji/1/",
       "access_scope": "龍朔六，誌文署劉應道妻。據網頁轉錄，未核原拓，字號錄文有疑。",
       "human_reviewed": false
+    },
+    "r-xiaochuren-transcription": {
+      "title": "蕭處仁墓誌（中央研究院歷史語言研究所）",
+      "url": "https://ihparchive.ihp.sinica.edu.tw/ihpkm/upload/dk/000000007/3698000b/xiaochuren20161213.pdf",
+      "access_scope": "中央研究院歷史語言研究所傅圖01643，林明、林思吟、吳蕎安、柳立言、楊景堯、劉祥光釋文第2至3頁。未校原拓。保留誌中字形和釋者校字，不取附圖推接上世。",
+      "human_reviewed": false
     }
   },
   "editions": {
@@ -205673,6 +205679,50 @@
         "assertions": [],
         "note": "未核出土地及出土年月。"
       }
+    },
+    "w-epitaph-xiaochuren": {
+      "work_id": "w-epitaph-xiaochuren",
+      "title": "蕭處仁墓誌",
+      "transmission": "excavated",
+      "human_reviewed": false,
+      "composition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "本次未核撰文或刊石年月。"
+      },
+      "earliest_extant_edition": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "古誌與實際轉載見證分錄；原拓的傳印年代待查。"
+      },
+      "burial": {
+        "status": "reported",
+        "assertions": [
+          {
+            "event_kind": "burial",
+            "date": {
+              "calendar": "chinese_civil",
+              "year_numbering": "astronomical",
+              "start_year": 956,
+              "end_year": 956,
+              "month": 7,
+              "day": 24,
+              "precision": "day"
+            },
+            "place_as_reported": "洛京河南縣平樂鄉樂善里之原",
+            "source_expression": "以其年七月二十四日奉神柩歸葬於洛京河南縣平樂鄉樂善里之原",
+            "reference_ids": [
+              "r-xiaochuren-transcription"
+            ],
+            "qualification": "其年承顯德三年，三夫人祔。"
+          }
+        ]
+      },
+      "excavation": {
+        "status": "unknown",
+        "assertions": [],
+        "note": "未核出土地及出土年月。"
+      }
     }
   },
   "text_bases": {
@@ -226996,6 +227046,53 @@
       "earliest_extant_basis_edition_id": null,
       "reference_ids": [],
       "note": "北宋宰相世系表序追述，非先世同時記錄。未校武英殿本。"
+    },
+    "s-quantangwen-396-lanling-ws1981358": {
+      "source_id": "s-quantangwen-396-lanling-ws1981358",
+      "work_id": "w-quantangwen",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "楊休烈〈大唐濟度寺故大德比邱尼惠源和尚神空誌銘〉原始碼第二行。"
+    },
+    "s-jiutangshu-185c-lanling-ws14168704": {
+      "source_id": "s-jiutangshu-185c-lanling-ws14168704",
+      "work_id": "w-jiutangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "蕭定傳原始碼第163、165行。維基文庫點校本，未核武英殿本。"
+    },
+    "s-xintangshu-101-lanling-ws14169236": {
+      "source_id": "s-xintangshu-101-lanling-ws14169236",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "蕭定傳原始碼第116行。維基文庫點校本，未核武英殿本。"
+    },
+    "s-epitaph-xiaochuren-excerpts-study": {
+      "source_id": "s-epitaph-xiaochuren-excerpts-study",
+      "work_id": "w-epitaph-xiaochuren",
+      "status": "unknown",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [
+        "r-xiaochuren-transcription"
+      ],
+      "note": "中央研究院歷史語言研究所傅圖01643，林明、林思吟、吳蕎安、柳立言、楊景堯、劉祥光釋文第2至3頁。未校原拓。保留誌中字形和釋者校字，不取附圖推接上世。"
+    },
+    "table-witness-xintangshu-071-xia-families": {
+      "source_id": "table-witness-xintangshu-071-xia-families",
+      "work_id": "w-xintangshu",
+      "status": "not_researched",
+      "edition_id": null,
+      "earliest_extant_basis_edition_id": null,
+      "reference_ids": [],
+      "note": "據維基文庫所錄北宋譜表。以原始碼行定位，省欄寬及格邊空白，空格不補名。第119行建上有闕代，未立父子。第123行沔待核，未接守規。第127行鉞與惠源誌釴同為瑀子、給事中。欄題留空。未校刻本。"
     }
   }
 }
