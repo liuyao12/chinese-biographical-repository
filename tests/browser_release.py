@@ -231,6 +231,24 @@ with sync_playwright() as pw:
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
             page.screenshot(path=str(a.output/f'hanshu-{width}.png'))
         report['crossWorkReaderAndDerivedFamily']=True
+        goto('calendar.html?month=11&day=11')
+        expect(page.locator('#changan-316 blockquote')).to_have_count(2)
+        expect(page.locator('#white-tiger-79')).to_contain_text('白虎觀')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+        page.screenshot(path=str(a.output/'lunar-mobile.png'))
+        page.set_viewport_size({'width':1200,'height':900})
+        page.locator('#importance').select_option('2')
+        page.locator('#source').select_option('jinshu')
+        expect(page.locator('#shu-346')).to_be_visible()
+        page.locator('button[type=reset]').click()
+        page.locator('#intercalary').click()
+        page.locator('#months button').first.click()
+        page.locator('#days button').nth(5).click()
+        expect(page.locator('#shao-426')).to_contain_text('公布')
+        goto('calendar.html?month=11&day=30')
+        expect(page.locator('#eclipse-178 blockquote')).to_have_count(3)
+        page.screenshot(path=str(a.output/'lunar-desktop.png'))
+        report['historicalCalendar']=True
         assert not report['pageErrors'],report['pageErrors']
         assert not report['failedRequests'],report['failedRequests']
         report['passed']=True
