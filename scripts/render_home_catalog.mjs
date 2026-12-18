@@ -2,6 +2,7 @@ import {readFileSync, readdirSync} from 'node:fs';
 import {groupWorks, workURL} from '../assets/corpus-discovery.js';
 import {escapeHTML as h, safeURL} from '../assets/core.js';
 import {ui} from '../assets/i18n.js';
+import {epitaphTexts, versionLabels} from './epitaph_texts.mjs';
 
 // Earlier received texts and inventory-only finds have no corpus reader route.
 // Reference their existing witnesses without copying any transcription.
@@ -29,14 +30,33 @@ function additionalEpitaphs() {
   return entries;
 }
 
-function epitaphHTML(group) {
-  return `<details class="home-source-group" id="home-sources-epitaphs">
-    <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:group.works.length})}</small></h2></summary>
-    <p>${ui('Received texts and excavated inscriptions')}</p>
-    <ul>${group.works.map(w => `<li ${w.href ? 'data-source' : 'data-work'}="${h(w.id)}">
-      <a href="${h(w.href || workURL(w))}">${h(w.title)}${w.collection ? ' ↗' : ''}</a>
+function epitaphEntry(w) {
+  if (!w.witnesses) return `<li ${w.href ? 'data-source' : 'data-work'}="${h(w.id)}">
+      <a href="${h(w.href || workURL(w))}">${h(w.title)}${w.collection && !w.chapter_id ? ' ↗' : ''}</a>
       <small>${h([w.author,w.collection].filter(Boolean).join(' '))}${w.catalogueOnly ? ui('Catalogue only') : ''}</small>
-    </li>`).join('')}</ul>
+    </li>`;
+  return `<li data-epitaph="${h(w.id)}"><details>
+      <summary>${h(w.title)} <small class="version-count">${ui('{count} versions', {count:w.witnesses.length})}</small>
+        <small class="version-types">${w.author ? h(w.author)+' · ' : ''}${w.witnesses.map(v => ui(versionLabels[v.kind])).join(' · ')}</small>
+      </summary>
+      <div class="epitaph-versions">${w.witnesses.map(v => `<div ${v.local ? 'data-work' : 'data-source'}="${h(v.id)}">
+        <a href="${h(v.href)}">${h(v.title)}${v.local ? '' : ' ↗'}</a>
+        <small>${h(v.provenance)}</small>${v.kind === 'stone_reported' ? ui('Published comparison · rubbing not checked') : ''}
+      </div>`).join('')}</div>
+    </details></li>`;
+}
+
+function epitaphHTML(group) {
+  const registry = new URL('../registry/epitaph-texts.json', import.meta.url);
+  const {texts, collected_chapters} = JSON.parse(readFileSync(registry, 'utf8'));
+  const chapters = collected_chapters.map(row => ({...row, id:row.chapter_id,
+    href:'reader.html#' + new URLSearchParams({work:row.work_id,chapter:row.chapter_id})}));
+  const entries = epitaphTexts(group.works.concat(chapters), texts);
+  return `<details class="home-source-group" id="home-sources-epitaphs">
+    <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:entries.length})}</small></h2></summary>
+    <p>${ui('Received texts and excavated inscriptions')}</p>
+    <ul class="epitaph-highlights">${entries.filter(w => w.witnesses).map(epitaphEntry).join('')}</ul>
+    <ul>${entries.filter(w => !w.witnesses).map(epitaphEntry).join('')}</ul>
   </details>`;
 }
 

@@ -49,6 +49,24 @@
 #home-sources-epitaphs li a { display: block; color: var(--rw-ink); font: 17px/1.55 var(--rw-song); }
 #home-sources-epitaphs li a:hover { color: var(--rw-ochre); text-decoration: underline; }
 #home-sources-epitaphs li small:empty { display: none; }
+#home-sources-epitaphs .epitaph-highlights {
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr));
+  gap: 12px; margin: 12px 0 20px;
+}
+#home-sources-epitaphs .epitaph-highlights:not(:has(li:not([hidden]))) { display: none; }
+#home-sources-epitaphs .epitaph-highlights li {
+  padding: 13px 16px; background: #f3ede3; border: 0; border-left: 3px solid var(--rw-ochre);
+}
+#home-sources-epitaphs .epitaph-highlights li:has(details[open]) { grid-column: 1 / -1; }
+#home-sources-epitaphs .version-count { color: var(--rw-ochre); font-weight: 600; white-space: nowrap; }
+#home-sources-epitaphs .version-types { display: block; margin: 4px 0 0 18px; }
+#home-sources-epitaphs li summary { color: var(--rw-ink); padding: 0; font: 17px/1.55 var(--rw-song); }
+#home-sources-epitaphs li summary:hover { color: var(--rw-ochre); }
+#home-sources-epitaphs .epitaph-versions {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 16px 20px; margin: 12px 0 6px;
+}
+#home-sources-epitaphs .epitaph-versions > div { border-left: 2px solid var(--rw-rule); padding-left: 12px; }
+#home-sources-epitaphs li details div > span { display: block; color: var(--rw-ochre); font-size: 13px; }
 #home-library .home-source-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 20px; }
 #home-library .home-source-card { padding: 16px 0; background: none; border: 0; border-bottom: 1px solid var(--rw-rule); border-radius: 0; }
 #home-library .home-source-card h3 { margin: 0; font: 500 21px/1.45 var(--rw-song); }

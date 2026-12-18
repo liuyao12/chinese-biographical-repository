@@ -30,11 +30,13 @@ test('received and excavated epitaphs share one list without absorbing other sou
 });
 test('published homepage groups individual witnesses and preserves their destinations',()=>{
  const home=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
- const lists=[...home.matchAll(/<details [^>]*id="home-sources-epitaphs"[^>]*>([\s\S]*?)<\/details>/g)];
+ const lists=[...home.matchAll(/<details [^>]*id="home-sources-epitaphs"[^>]*>([\s\S]*?)<\/ul>\s*<\/details>/g)];
  assert.equal(lists.length,1);
  const list=lists[0][1];
  assert.doesNotMatch(list,/home-source-card/);
  assert.doesNotMatch(home.replace(lists[0][0],''), /data-work="[^"]*epitaph|上官氏墓誌/);
+ assert.match(list,/class="epitaph-highlights"/);
+ assert.match(list,/work=w-quantangwen&amp;chapter=c-quantangwen-396-lanling/);
  for (const id of ['w-inscription-dengcun-shangguan','w-lu-regent-epitaph','w-epitaph-liumeizi-stone','w-epitaph-liumeizi-brick']) {
    assert.ok(list.includes('href="reader.html#work='+id+'"'));
  }
@@ -42,6 +44,10 @@ test('published homepage groups individual witnesses and preserves their destina
  assert.match(list,/《昌黎先生集》卷三十二/);
  assert.match(list,/inscriptions\.html#liangjiazhuang-epitaph/);
  assert.match(list,/僅有著錄/);
+ assert.equal(list.match(/data-epitaph="epitaph-liumeizi"/g).length,1);
+ assert.equal(list.match(/data-epitaph="epitaph-dugu-shenshu"/g).length,1);
+ assert.match(list,/李行諶/);
+ assert.match(list,/李行純/);
 });
 test('book links use existing readers and safely encode identifiers',()=>{assert.equal(workURL({id:'w-shiji',reader_kind:'shiji'}),'shiji.html');assert.equal(workURL({id:'w-jinshu',reader_kind:'corpus'}),'reader.html#work=w-jinshu');assert.ok(!workURL({id:'w-<bad>&',reader_kind:'corpus'}).includes('<'));});
 import fs from 'node:fs';

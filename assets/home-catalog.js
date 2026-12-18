@@ -12,10 +12,11 @@ export function loadHomeCatalog() {
   if (epitaphs && section === 'epitaphs') epitaphs.open = true;
   const groups = [...root.querySelectorAll('.home-source-group')].map(section => ({
     section,
-    cards: [...section.querySelectorAll('[data-work], [data-source]')].map(card => ({
+    cards: [...section.querySelectorAll('.home-source-card, li')].map(card => ({
       card,
-      terms: [card.querySelector('a').textContent, card.querySelector('.home-source-author, small').textContent]
-        .map(value => value.toLocaleLowerCase())
+      versions: card.querySelector('details'),
+      terms: [...card.querySelectorAll('a, summary, small, .home-source-author')]
+        .map(node => node.textContent.toLocaleLowerCase())
     }))
   }));
   let beforeSearch;
@@ -26,8 +27,16 @@ export function loadHomeCatalog() {
     for (const {section, cards} of groups) {
       let matches = 0;
       const allEpitaphs = section === epitaphs && ['墓誌','墓志','epitaph','epitaphs'].includes(term);
-      for (const {card, terms} of cards) {
+      for (const item of cards) {
+        const {card, terms, versions} = item;
         card.hidden = !allEpitaphs && !terms.some(value => value.includes(term));
+        if (versions && term && !allEpitaphs && !card.hidden) {
+          item.wasOpen ??= versions.open;
+          versions.open = true;
+        } else if (versions && item.wasOpen !== undefined) {
+          versions.open = item.wasOpen;
+          delete item.wasOpen;
+        }
         if (!card.hidden) matches++;
       }
       section.hidden = !matches;
@@ -37,7 +46,7 @@ export function loadHomeCatalog() {
           section.open = beforeSearch;
           beforeSearch = undefined;
         }
-        section.querySelector('summary small').innerHTML = ui('{count} entries', {count:matches});
+        section.querySelector(':scope > summary small').innerHTML = ui('{count} entries', {count:matches});
       }
       count += matches;
     }
