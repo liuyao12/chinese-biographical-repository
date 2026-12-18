@@ -101,6 +101,29 @@ _READINGS = {
         "s-zhoushu-004-continued-ws14167753", "930a22fffb1ecbe4f8cb7c2b27a8b5cdd0450e34ba3cc51624a7adc45323f55b", "薨", 14, "十月癸酉", 557, "明帝", "元", 557, 560, "十月癸酉", "https://zh.wikisource.org/w/index.php?oldid=14167753"),
 }
 
+def _xuanwu_reading(chapter, paragraph, person):
+    """Check the annal headings as well as the ten names governed by 皆坐誅."""
+    if (chapter['source']['revision_id'] != 14175165 or
+            chapter['source']['permalink'] != 'https://zh.wikisource.org/w/index.php?oldid=14175165'):
+        raise ValueError('unexpected witness')
+    rows = chapter['paragraphs']
+    if [p['id'] for p in rows] != [chapter['id'] + ':l' + str(i) for i in (164, 222, 244, 250, 254)]:
+        raise ValueError('year, month and adjacent day entries required')
+    digest = sha256('\n\n'.join(p['text'] for p in rows).encode()).hexdigest()
+    if digest != '9d6e03ce79b8ecc71a7e31ee5aa29d45bcbe9874dab525b5dc0dcfd979b8a1e9':
+        raise ValueError('武德九年六月庚申 context changed')
+    # 建成 and 元吉 introduce the lists. Neither father is one of the ten.
+    offsets = (6, 12, 18, 24, 30, 39, 45, 51, 57, 63)
+    if paragraph is not rows[3] or person['start'] not in offsets:
+        raise ValueError('person outside the two lists')
+    start = person['start']
+    if person['end'] != start + 2 or person['surface'] != paragraph['text'][start:start + 2]:
+        raise ValueError('name does not match the annal')
+    return ('s-zizhitongjian-191-xuanwu-ws14175165', sha256(paragraph['text'].encode()).hexdigest(),
+            '皆坐誅', 66, '六月庚申', 626, '武德', '九', 618, 626, '六月庚申',
+            'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3')
+
+
 # Biographies without a date use an independent entry for the very same person.
 _PARALLEL = {
     'c-jinshu-036-continued': 'c-jinshu-004-continued',
@@ -119,7 +142,8 @@ def valid(date, event, chapters):
         pid = p['id']
         text = p['text']
         source, digest, term, start, expression, year, era, number, lo, hi, original, url = (
-            _READINGS[pid + '@' + str(person['start'])])
+            _xuanwu_reading(chapter, p, person) if chapter['id'] == 'c-zizhitongjian-191-xuanwu'
+            else _READINGS[pid + '@' + str(person['start'])])
         ref, = date['references']
         columns = ref['columns']
         regnal = date['regnal_year_mapping']

@@ -6,7 +6,8 @@
   "identity_note": "《舊唐書》卷六十四〈隱太子建成〉所列建成子。",
   "review": "ai_provisional",
   "names": [
-    "汝南王承明"
+    "汝南王承明",
+    "承明"
   ],
   "titles": [
     {
@@ -98,6 +99,45 @@
         4,
         120
       ]
+    },
+    {
+      "number": 191,
+      "category": "",
+      "title": "資治通鑑卷一九一　武德九年六月",
+      "paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-191-xuanwu:l250"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-191-xuanwu:l250:m0024"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-191-xuanwu:l250:m0024": "c-zizhitongjian-191-xuanwu:l250"
+      },
+      "mention_id": "c-zizhitongjian-191-xuanwu:l250:m0024",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-191-xuanwu:l250:m0024",
+          "mention_ids": [
+            "c-zizhitongjian-191-xuanwu:l250:m0024"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-191",
+      "chapter_id": "c-zizhitongjian-191-xuanwu",
+      "source_id": "s-zizhitongjian-191-xuanwu-ws14175165",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/191-xuanwu.json",
+      "quote_span": [
+        0,
+        75
+      ]
     }
   ],
   "table_occurrences": [],
@@ -108,6 +148,13 @@
       "book_id": "b-jiutangshu-064",
       "source_id": "s-jiutangshu-064-guanlong-ws2573897",
       "chapter_ref": "data/corpus/jiutangshu/064-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-191-xuanwu",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-191",
+      "source_id": "s-zizhitongjian-191-xuanwu-ws14175165",
+      "chapter_ref": "data/corpus/zizhitongjian/191-xuanwu.json"
     }
   ],
   "relations": [
@@ -149,7 +196,62 @@
     "qwt_zhw_3ki_AA": "李建成〔隱太子〕",
     "qwt_zhw_3ki_AAE": "李承明〔汝南王〕"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 626,
+      "year": 626,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "六月庚申",
+      "status": "editorial_provisional",
+      "original_quote": "建成子安陸王承道、河東王承德、武安王承訓、汝南王承明、鉅鹿王承義，元吉子梁郡王承業、漁陽王承鸞、普安王承獎、江夏王承裕、義陽王承度，皆坐誅，仍絕屬籍。",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-191",
+          "source_id": "s-zizhitongjian-191-xuanwu-ws14175165",
+          "chapter_id": "c-zizhitongjian-191-xuanwu",
+          "paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+          "person_mention_id": "c-zizhitongjian-191-xuanwu:l250:m0024",
+          "quote_passage_ref": "data/corpus/zizhitongjian/191-xuanwu.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（武德）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "武德",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "唐",
+            "era_name": "武德",
+            "first_year": "618",
+            "last_year": "626"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "continued_regnal_context",
+        "reference_index": 0,
+        "start_ce_year": 618,
+        "end_ce_year": 626,
+        "regnal_year": 9,
+        "source_number": "九",
+        "era_name": "武德",
+        "source_era_name": "武德"
+      },
+      "rationale": "本卷修訂14175165第164行年題、第222行六月、第244行庚申至第254行辛酉前，第250行合記建成、元吉各五子。依教育部年號表換算。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-zizhitongjian-191-xuanwu-l250-m0024",
+      "person_id": "qwt_zhw_3ki_AAE",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
   "name_components": [
     {
       "id": "name-early-tang-jiancheng-son-5",
@@ -206,7 +308,87 @@
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-zizhitongjian-191-xuanwu-l250-m0024",
+      "person_id": "qwt_zhw_3ki_AAE",
+      "event_type": "death",
+      "source_term": "皆坐誅",
+      "source_anchor": {
+        "paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+        "start": 66,
+        "end": 69,
+        "surface": "皆坐誅"
+      },
+      "status": "source_attested",
+      "date_expression": "六月庚申",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-191",
+          "source_id": "s-zizhitongjian-191-xuanwu-ws14175165",
+          "chapter_id": "c-zizhitongjian-191-xuanwu",
+          "paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+          "person_mention_id": "c-zizhitongjian-191-xuanwu:l250:m0024",
+          "quote_passage_ref": "data/corpus/zizhitongjian/191-xuanwu.json"
+        }
+      ],
+      "interpretation_note": "《通鑑》繫於武德九年六月庚申條，十名共一誅詞。庚申為編年所繫。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 626,
+        "year": 626,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "六月庚申",
+        "status": "editorial_provisional",
+        "original_quote": "建成子安陸王承道、河東王承德、武安王承訓、汝南王承明、鉅鹿王承義，元吉子梁郡王承業、漁陽王承鸞、普安王承獎、江夏王承裕、義陽王承度，皆坐誅，仍絕屬籍。",
+        "evidence": [
+          {
+            "work_id": "w-zizhitongjian",
+            "book_id": "b-zizhitongjian-191",
+            "source_id": "s-zizhitongjian-191-xuanwu-ws14175165",
+            "chapter_id": "c-zizhitongjian-191-xuanwu",
+            "paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+            "person_mention_id": "c-zizhitongjian-191-xuanwu:l250:m0024",
+            "quote_passage_ref": "data/corpus/zizhitongjian/191-xuanwu.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（武德）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "武德",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "武德",
+              "first_year": "618",
+              "last_year": "626"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 618,
+          "end_ce_year": 626,
+          "regnal_year": 9,
+          "source_number": "九",
+          "era_name": "武德",
+          "source_era_name": "武德"
+        },
+        "rationale": "本卷修訂14175165第164行年題、第222行六月、第244行庚申至第254行辛酉前，第250行合記建成、元吉各五子。依教育部年號表換算。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }
