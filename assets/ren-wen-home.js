@@ -11,15 +11,17 @@ const treeLink = id => 'timeline.html#' + encodeURIComponent(id);
 
 function chapterSearch() {
   const input = el('book-query');
+  // Single epitaphs already have direct links under the shared heading.
+  const epitaphs = new Set([...document.querySelectorAll('#home-sources-epitaphs [data-work]')].map(row => row.dataset.work));
   let directory;
   async function find() {
     const term = input.value.trim();
     const output = el('rw-chapters');
     if (!term) { output.replaceChildren(); return; }
-    directory ||= loadVolumeDirectory();
-    const matches = chapterMatches((await directory).works,term);
+    directory ||= loadVolumeDirectory().then(({works}) => works.filter(work => !epitaphs.has(work.work_id)));
+    const matches = chapterMatches(await directory,term);
     if (input.value.trim() !== term) return;
-    if (matches.length && !document.querySelector('.home-source-card:not([hidden])')) {
+    if (matches.length && !document.querySelector('.home-source-group:not([hidden])')) {
       el('home-source-total').innerHTML = ui('Chapter directory · {count}',{count:matches.length});
     }
     output.innerHTML = matches.length ? '<h3>' + ui('Chapter directory · {count}',{count:matches.length}) +

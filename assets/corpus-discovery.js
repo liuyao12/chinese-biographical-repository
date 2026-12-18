@@ -5,12 +5,16 @@ export const WORK_GROUPS = [
   {key:'early',title:'Early histories and chronological works',ids:['w-shiji','w-hanshu','w-houhanshu','w-zizhitongjian','w-zuozhuan-zhushu']},
   {key:'medieval',title:'Three Kingdoms, Jin and Northern and Southern Dynasties',ids:['w-sanguozhi','w-jinshu','w-songshu','w-nanqishu','w-liangshu','w-chenshu','w-beiqishu','w-zhoushu','w-weishu-weishou','w-beishi','w-nanshi']},
   {key:'later',title:'Sui, Tang and later dynastic histories',ids:['w-suishu','w-jiutangshu','w-xintangshu','w-jiuwudaishi','w-xinwudaishi','w-songshi','w-liaoshi','w-jinshi','w-yuanshi','w-mingshi']},
-  {key:'other',title:'Epitaphs, genealogies and reference works',ids:[]}
+  {key:'epitaphs',title:'Epitaphs',ids:['w-inscription-guyuan-m3-brick','w-inscription-guyuan-m3-cover']},
+  {key:'other',title:'Other works and sources',ids:[]}
 ];
 export function groupWorks(works) {
   const assigned=new Set();
   return WORK_GROUPS.map(group=>({...group,works:works.filter(w=>{
-    const match=group.key==='other'?!assigned.has(w.id):group.ids.includes(w.id);
+    if (assigned.has(w.id)) return false;
+    const match = group.key === 'other' || group.ids.includes(w.id) ||
+      (group.key === 'epitaphs' && (w.genre === 'epitaph' || /-epitaph(?:-|$)/.test(w.id) ||
+        /[墓壙][誌志]/.test(w.title)));
     if(match)assigned.add(w.id);return match;
   })})).filter(g=>g.works.length);
 }

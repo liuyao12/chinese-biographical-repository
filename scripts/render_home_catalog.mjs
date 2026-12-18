@@ -1,11 +1,49 @@
-import {readFileSync} from 'node:fs';
+import {readFileSync, readdirSync} from 'node:fs';
 import {groupWorks, workURL} from '../assets/corpus-discovery.js';
-import {escapeHTML as h} from '../assets/core.js';
+import {escapeHTML as h, safeURL} from '../assets/core.js';
 import {ui} from '../assets/i18n.js';
 
+// Earlier received texts and inventory-only finds have no corpus reader route.
+// Reference their existing witnesses without copying any transcription.
+function additionalEpitaphs() {
+  const sources = new URL('../sources/', import.meta.url);
+  const entries = [];
+  for (const name of readdirSync(sources).sort()) {
+    if (!name.endsWith('.json')) continue;
+    const source = JSON.parse(readFileSync(new URL(name, sources), 'utf8'));
+    if (source.genre !== 'epitaph') continue;
+    const href = safeURL(source.witness.permalink);
+    if (!href) throw Error('Invalid epitaph link: ' + source.id);
+    // Both pieces in this revision of 昌黎先生集 have title-based section anchors.
+    const link = source.witness.revision_id === 1614621 ? href + '#' + encodeURIComponent(source.title) : href;
+    entries.push({id:source.id, title:source.title, genre:source.genre, href:link,
+      author:source.authors.join('、'), collection:source.bibliography.work});
+  }
+  const inventory = new URL('../source-evidence/excavated-inscriptions/inventory.json', import.meta.url);
+  for (const row of JSON.parse(readFileSync(inventory, 'utf8')).witnesses) {
+    if (row.status === 'catalogued' && /[墓壙][誌志]/.test(row.title)) {
+      entries.push({id:row.id, title:row.title, catalogueOnly:true,
+        href:'inscriptions.html#' + encodeURIComponent(row.id)});
+    }
+  }
+  return entries;
+}
+
+function epitaphHTML(group) {
+  return `<details class="home-source-group" id="home-sources-epitaphs">
+    <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:group.works.length})}</small></h2></summary>
+    <p>${ui('Received texts and excavated inscriptions')}</p>
+    <ul>${group.works.map(w => `<li ${w.href ? 'data-source' : 'data-work'}="${h(w.id)}">
+      <a href="${h(w.href || workURL(w))}">${h(w.title)}${w.collection ? ' ↗' : ''}</a>
+      <small>${h([w.author,w.collection].filter(Boolean).join(' '))}${w.catalogueOnly ? ui('Catalogue only') : ''}</small>
+    </li>`).join('')}</ul>
+  </details>`;
+}
+
 function catalogueHTML(works) {
-  const groups = groupWorks(works.map(w => ({...w, title:w.display_title || w.title})));
-  return groups.map(group => `<section class="home-source-group" id="home-sources-${h(group.key)}">
+  const entries = works.map(w => ({...w, title:w.display_title || w.title, href:undefined}));
+  const groups = groupWorks(entries.concat(additionalEpitaphs()));
+  return groups.map(group => group.key === 'epitaphs' ? epitaphHTML(group) : `<section class="home-source-group" id="home-sources-${h(group.key)}">
     <h2>${ui(group.title)}</h2>
     <div class="home-source-grid">${group.works.map(w => `<article class="home-source-card" data-work="${h(w.id)}">
       <h3><a href="${h(workURL(w))}">《${h(w.title)}》</a></h3>
