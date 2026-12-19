@@ -1,6 +1,8 @@
 // Select an attested holding for the heading where several survive.
 // Each selected record must still belong to this person and retain its source.
 const HEADING_HOLDINGS = new Set([
+  'th-suishu-055-households-l29-m0002-175', // 獨孤楷進封汝陽郡公
+  'th-jiutangshu-057-households-l11-m0001-760', // 裴寂魏國公
   'th-jiutangshu-004-kinship-l41-m0020-16', // 褚遂良進河南郡公
   'th-quantangwen-193-kinship-l4-m0002-1191', // 王義童建昌公
   'th-epitaph-lufu-excerpts-p001-m0026-23', // 盧愷進侯
@@ -113,6 +115,13 @@ const clanNames = new Map([
 // Each editorial reading is attached to a named occurrence in one witness.
 // In particular, the rank retained in an epitaph can differ from an earlier grant.
 const continuedNames = new Map([
+  ["t4b_ak9_4nx_ABBAAAAAABBA",["裴矩","敬","c-jiutangshu-063-households","l38","s-jiutangshu-063-households-ws14168871",14168871,38,null]],
+  ["ap3_0ov_fr3_AA",["楊恭仁","孝","c-jiutangshu-062-households","l31","s-jiutangshu-062-households-ws14168869",14168869,31,null]],
+  ["y6o_wxm_5o6_A",["獨孤楷","恭","c-suishu-055-households","l29","s-suishu-055-households-ws14167997",14167997,29,null]],
+  ["knq_g7g_08e_AAAAAAAAAAC",["獨孤及","憲","c-xintangshu-162-households","l33","s-xintangshu-162-households-ws14169371",14169371,33,null]],
+  ["ap3_0ov_fr3_A",["楊雄","德","c-suishu-043-households","l23","s-suishu-043-households-ws14167973",14167973,31,null]],
+  ["ap3_0ov_fr3_ABAD",["楊執一","忠","c-quantangwen-229-households","l2","s-quantangwen-229-households-ws1972660",1972660,8,null]],
+  ["y6o_wxm_5o6_B",["獨孤盛","武節","c-suishu-071-households","l36","s-suishu-071-households-ws14168031",14168031,36,null]],
   ['xke_dj3_6ba_AAAAAABAAAAB',['褚遂良','文忠','c-tanghuiyao-080-kinship','l83','s-tanghuiyao-080-kinship-ws2276029',2276029,83,'https://zh.wikisource.org/w/index.php?oldid=2276029']],
   ["27j_f4p_jwp_ABAAAAAAAAAAA",["李弇","景","c-beishi-100-ancestry","p002","s-beishi-100-ancestry-ws14168467",14168467,13,null]],
   ["27j_f4p_jwp_ABAAAAAAAAAAAA",["李昶","簡","c-beishi-100-ancestry","p002","s-beishi-100-ancestry-ws14168467",14168467,13,null]],

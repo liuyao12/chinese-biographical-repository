@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-quantangwen-419-households",
+  "events": [
+    {
+      "id": "le-quantangwen-419-households-l2-m0021",
+      "person_id": "2tb_stz_vra_A",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-quantangwen-419-households:l2",
+        "start": 24,
+        "end": 25,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "大曆十年歲在乙卯十月辛酉朔六日丙寅",
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-419",
+          "source_id": "s-quantangwen-419-households-ws484596",
+          "chapter_id": "c-quantangwen-419-households",
+          "paragraph_id": "c-quantangwen-419-households:l2",
+          "quote": "維大曆十年歲在乙卯十月辛酉朔六日丙寅，貴妃獨孤氏薨，粵明日，追諡曰「貞懿皇后」，殯於內殿之西階。十三年十月癸酉，乃命門下侍郎同平章事常袞持節冊命，以其月二十五日丁酉，遷座於莊陵。",
+          "person_mention_id": "c-quantangwen-419-households:l2:m0021"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 775,
+        "year": 775,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "大曆十年",
+        "status": "editorial_provisional",
+        "original_quote": "維大曆十年歲在乙卯十月辛酉朔六日丙寅，貴妃獨孤氏薨，粵明日，追諡曰「貞懿皇后」，殯於內殿之西階。十三年十月癸酉，乃命門下侍郎同平章事常袞持節冊命，以其月二十五日丁酉，遷座於莊陵。",
+        "evidence": [
+          {
+            "work_id": "w-quantangwen",
+            "book_id": "b-quantangwen-419",
+            "source_id": "s-quantangwen-419-households-ws484596",
+            "chapter_id": "c-quantangwen-419-households",
+            "paragraph_id": "c-quantangwen-419-households:l2",
+            "quote": "維大曆十年歲在乙卯十月辛酉朔六日丙寅，貴妃獨孤氏薨，粵明日，追諡曰「貞懿皇后」，殯於內殿之西階。十三年十月癸酉，乃命門下侍郎同平章事常袞持節冊命，以其月二十五日丁酉，遷座於莊陵。",
+            "person_mention_id": "c-quantangwen-419-households:l2:m0021"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（大曆）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "大曆",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "大曆",
+              "first_year": "766",
+              "last_year": "779"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 766,
+          "end_ce_year": 779,
+          "regnal_year": 10,
+          "source_number": "十",
+          "era_name": "大曆",
+          "source_era_name": "大曆"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

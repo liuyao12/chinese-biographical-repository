@@ -9,6 +9,38 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-quantangwen-565-households:l2@2': (
+        's-quantangwen-565-households-ws480537', '16238a0f0330e3e0e2d240c63fc6c8fc60280a8204568c874de0b31fd9a2b1ec',
+        '卒於其家', 405, '十年正月，病遂殆。甲午', 815, '元和', '十', 806, 820, '十年正月，病遂殆。甲午',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
+    'c-jiutangshu-057-households:l19@51': (
+        's-jiutangshu-057-households-ws14168857', '5f86f90a5b881ba73a7e063c89497f41ec4e06b383b14dbc0e3982fd8a066221',
+        '卒', 489, '三年', 629, '貞觀', '三', 627, 649, '三年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-quantangwen-393-households:l2@0': (
+        's-quantangwen-393-households-ws8731172', '6a9f5cd2ad17567ca547ce515be1897b6835c1b641561bd34eb140b553b5bfb7',
+        '終', 1122, '二年七月七日', 743, '天寶', '二', 742, 756, '二年七月七日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-quantangwen-393-households:l4@0': (
+        's-quantangwen-393-households-ws8731172', 'ddceed083639553727c4c98612a24508009393c0483b79cfcd6cd697d525b37b',
+        '終', 204, '明年歲在戊戌七月二十四日', 758, '乾元', '元', 758, 760, '明年歲在戊戌七月二十四日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-062-households:l31@1': (
+        's-jiutangshu-062-households-ws14168869', '09a0f26e304aadbc9e4f2f65ab65bd9d1bd1e7d77741ed09df5ea4bb30d086df',
+        '卒', 725, '十三年', 639, '貞觀', '十三', 627, 649, '十三年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-062-households:l39@157': (
+        's-jiutangshu-062-households-ws14168869', 'b64777be6d66565fcc4269a3660d1bd70aea5596139a5d87cf0562daba9ad436',
+        '二十一年卒', 545, '二十一年', 647, '貞觀', '二十一', 627, 649, '二十一年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-xintangshu-007-households:l311@31': (
+        's-xintangshu-007-households-ws14168993', '57154f4254989f7191231ad454c1ce4e425855c70ae729489c4fc8d7145a0a71',
+        '薨', 32, '七月戊戌', 796, '貞元', '十二', 785, 805, '七月戊戌',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
+    'c-jiutangshu-011-households:l327@108': (
+        's-jiutangshu-011-households-ws14168525', '4acffa89073a23eb8b2585b6eec3970cfeb24a64f6ade22be31292a696d12449',
+        '薨', 112, '乙未', 774, '大曆', '九', 766, 779, '乙未',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
     'c-quantangwen-193-kinship:l4@2': (
         's-quantangwen-193-kinship-ws8728748', 'd379e5a34592e9d4ca0a72f68fa1ee0eaeece72a3b45d2cdfda917d302a66f73',
         '薨', 710, '十五年冬十一月二十五日', 641, '貞觀', '十五', 627, 649, '十五年冬十一月二十五日',

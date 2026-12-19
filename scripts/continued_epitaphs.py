@@ -3,6 +3,73 @@
 from hashlib import sha256
 
 
+def validate_tang_wives(c, records, binding):
+    """Bind kin, ages and dates to the two transcriptions, independent of person IDs."""
+    wang = c['id'] == 'c-epitaph-wangzhangsun-excerpts'
+    slug = 'wangzhangsun' if wang else 'peishouer'
+    assert c['id'] == f'c-epitaph-{slug}-excerpts'
+    assert c['source_id'] == f's-epitaph-{slug}-excerpts-study'
+    if wang:
+        digest = 'b3e6e664d650e9211c93cb26e331d86791e3b05881bca937ef9a0b23c9731639'
+        document = '9c9d1388286bec78a5110abe15724a59447304ba16230209485688fbdec56291'
+        offsets = [7, 56, 98, 116, 154, 472]
+        links = [('father', 3, 2, '曾祖敞'), ('father', 4, 3, '祖義[常?]'),
+                 ('father', 1, 4, '父朝散大夫'), ('spouse', 1, 0, '王美暢夫人故長孫氏'),
+                 ('mother', 5, 1, '子昕等')]
+        names, places = {1: None}, {1: '河南郡', 0: '太原'}
+    else:
+        digest = '4df29dcbd7dd5bda81f4a05816ba5b93876af7df1a2e12989b26fac95475cfab'
+        document = 'b1445bef084e2c5fd32d1e34b1201aee11ec6e3afaca91e444276d90f2adbea9'
+        offsets = [14, 31, 50, 66, 85]
+        links = [('father', 3, 2, '讓之之曾孫'), ('father', 4, 3, '掞之孫'),
+                 ('father', 1, 4, '恭道之長女'), ('spouse', 1, 0, '臨都公韋府君夫人裴氏')]
+        names, places = {1: '首兒', 3: '掞', 4: '恭道'}, {1: '河東聞喜'}
+    p, = c['paragraphs']
+    assert p['id'] == c['id'] + ':p001' and p['text_layer'] == 'epitaph_as_modernly_transcribed'
+    assert sha256(p['text'].encode()).hexdigest() == digest
+    assert binding == dict(kind='tang_wives', source_id=c['source_id'],
+                           paragraph_id=p['id'], paragraph_sha256=digest)
+    witness = c['source']['transcription_witness']
+    assert witness['original_stone_or_rubbing_image_verified'] is False
+    assert witness['document_sha256'] == document
+    marks = p['mentions']
+    assert [m['start'] for m in marks] == offsets
+    ids = [m['person_id'] for m in marks]
+    assert len(set(ids)) == len(offsets)
+    sets = {r['record_type']: r for r in records}
+    assert len(sets) == len(records) == 3 + wang
+    assertions = sets['person_assertion_set']['assertions']
+    assert len(assertions) == len(links)
+    for kind, a, b, term in links:
+        row, = [r for r in assertions if r['qualifiers']['source_term'] == term]
+        e, = row['evidence']
+        assert (row['predicate'], row['subject_person_id'], row['object_person_id']) == (kind, ids[a], ids[b])
+        assert (e['subject_person_mention_id'], e['object_person_mention_id']) == (marks[a]['id'], marks[b]['id'])
+        assert e['quote'] == p['text'] and e['relationship_anchor']['surface'] == term
+        order = row['qualifiers'].get('birth_order', {})
+        if term == '恭道之長女':
+            assert order['scope'] == 'daughters_of_parent' and order['ordinal'] == 1
+        else:
+            assert not order
+    for expected, key, field, kind in [(names, 'person_name_component_set', 'ming', 'records'),
+                                       (places, 'person_address_assertion_set', 'source_term', 'assertions')]:
+        rows = sets[key][kind]
+        assert len(rows) == len(expected)
+        assert {r['person_id']: r[field] for r in rows} == {ids[i]: value for i, value in expected.items()}
+    ages = c['annotation'].get('age_assertions', [])
+    assert len(ages) == int(wang)
+    if wang:
+        events = sets['person_life_event_assertion_set']['events']
+        assert len(events) == 2
+        for i, term, date, year in [(0, '奠楹俄及', '聖曆元年', 698), (1, '薨', '大足元年六[月]廿六日', 701)]:
+            event, = [r for r in events if r['person_id'] == ids[i]]
+            assert (event['source_term'], event['date_expression'], event['normalized_date']['year']) == (term, date, year)
+        age, = ages
+        assert age['person_id'] == ids[1] and age['source_term'] == '春秋五十有四'
+        assert age['value'] == 54 and age['age_context']['life_event_id'] == event['id']
+        assert age['birth_year_derivation']['year'] == 648
+
+
 # 韓濤 pp. 89–90. Positions refer to the transcription, independent of CBR numbering.
 # A repeated name after 字 belongs to the same subject. Each kin term has its own endpoints.
 _LU = {

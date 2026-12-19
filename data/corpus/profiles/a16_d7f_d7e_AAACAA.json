@@ -103,6 +103,45 @@
     {
       "number": 51,
       "category": "",
+      "title": "舊唐書卷五十一　文德皇后異母兄安業",
+      "paragraph_id": "c-jiutangshu-051-households:l29",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-051-households:l29"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-051-households:l29:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-051-households:l29:m0013": "c-jiutangshu-051-households:l29"
+      },
+      "mention_id": "c-jiutangshu-051-households:l29:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-051-households:l29:m0013",
+          "mention_ids": [
+            "c-jiutangshu-051-households:l29:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "chapter_id": "c-jiutangshu-051-households",
+      "source_id": "s-jiutangshu-051-households-ws14168843",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/051-households.json",
+      "quote_span": [
+        0,
+        114
+      ]
+    },
+    {
+      "number": 51,
+      "category": "",
       "title": "隋書卷51（人物世系選段）",
       "paragraph_id": "c-suishu-051-continued:p004",
       "count": 1,
@@ -267,7 +306,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-072a-families",
+      "cell_id": "xintangshu-072a-families-t14-r0036-c01",
+      "title": "新唐書卷72上宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-072a-families-t14-r0036-c01-m000",
+        "person_id": "a16_d7f_d7e_AAACAA",
+        "start": 0,
+        "end": 1,
+        "surface": "晟",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "chapter_id": "table-chapter-xintangshu-072a-families",
+      "source_id": "table-witness-xintangshu-072a-families",
+      "source_revision": "14169165",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-jiutangshu-051-guanlong",
@@ -275,6 +336,13 @@
       "book_id": "b-jiutangshu-051",
       "source_id": "s-jiutangshu-051-guanlong-ws2646536",
       "chapter_ref": "data/corpus/jiutangshu/051-guanlong.json"
+    },
+    {
+      "chapter_id": "c-jiutangshu-051-households",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-051",
+      "source_id": "s-jiutangshu-051-households-ws14168843",
+      "chapter_ref": "data/corpus/jiutangshu/051-households.json"
     },
     {
       "chapter_id": "c-jiutangshu-065-continued",
@@ -303,6 +371,13 @@
       "book_id": "b-xintangshu-076",
       "source_id": "s-xintangshu-076-continued-ws14169186",
       "chapter_ref": "data/corpus/xintangshu/076-continued.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-072a-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "table-witness-xintangshu-072a-families",
+      "table_source_ref": "xintangshu-072a-families"
     }
   ],
   "relations": [
@@ -368,6 +443,39 @@
       "status": "source_attested",
       "interpretation_note": "后妃傳明記高氏為長孫晟妻。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-051-households-l29-m0258",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAC",
+      "object_person_id": "a16_d7f_d7e_AAACAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "異母兄安業",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-households-ws14168843",
+          "chapter_id": "c-jiutangshu-051-households",
+          "paragraph_id": "c-jiutangshu-051-households:l29",
+          "subject_person_mention_id": "c-jiutangshu-051-households:l29:m0258",
+          "object_person_mention_id": "c-jiutangshu-051-households:l29:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-households:l29",
+            "start": 255,
+            "end": 260,
+            "surface": "異母兄安業"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-households.json"
+        }
+      ],
+      "interpretation_note": "據傳首后父晟及下文異母兄，與新唐書七十六互校。唐表列安業低一代。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },
@@ -504,6 +612,72 @@
       "model": null
     },
     {
+      "id": "a-xintangshu-072a-families-t14-r0036-c01-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAA",
+      "object_person_id": "a16_d7f_d7e_AAACA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "兕",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0032-c00",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0036-c01",
+          "subject_quote": "晟字季晟，隋淮陽太守、齊獻公。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0036-c01-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0032-c00-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0044-c02-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "晟",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0036-c01",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c02",
+          "subject_quote": "无忌字輔幾，相太宗高宗。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c02-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0036-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-xintangshu-076-continued-p001-m0028",
       "predicate": "father",
       "subject_person_id": "a16_d7f_d7e_AAACAA",
@@ -542,7 +716,8 @@
     "a16_d7f_d7e_AAACA": "長孫兕",
     "a16_d7f_d7e_AAACAA": "長孫晟",
     "a16_d7f_d7e_AAACAAA": "長孫無忌",
-    "a16_d7f_d7e_AAACAAB": "長孫氏〔太宗文德皇后，治母〕"
+    "a16_d7f_d7e_AAACAAB": "長孫氏〔太宗文德皇后，治母〕",
+    "a16_d7f_d7e_AAACAAC": "長孫安業"
   },
   "dates": [],
   "name_components": [
@@ -661,6 +836,39 @@
       "model": null
     },
     {
+      "id": "a-jiutangshu-051-households-l29-m0258",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAC",
+      "object_person_id": "a16_d7f_d7e_AAACAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "異母兄安業",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-051",
+          "source_id": "s-jiutangshu-051-households-ws14168843",
+          "chapter_id": "c-jiutangshu-051-households",
+          "paragraph_id": "c-jiutangshu-051-households:l29",
+          "subject_person_mention_id": "c-jiutangshu-051-households:l29:m0258",
+          "object_person_mention_id": "c-jiutangshu-051-households:l29:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-051-households:l29",
+            "start": 255,
+            "end": 260,
+            "surface": "異母兄安業"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/051-households.json"
+        }
+      ],
+      "interpretation_note": "據傳首后父晟及下文異母兄，與新唐書七十六互校。唐表列安業低一代。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiutangshu-065-continued-p001-m0162",
       "predicate": "father",
       "subject_person_id": "a16_d7f_d7e_AAACAA",
@@ -789,6 +997,72 @@
       "status": "source_attested",
       "interpretation_note": "無忌本傳明載父晟。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0036-c01-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAA",
+      "object_person_id": "a16_d7f_d7e_AAACA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "兕",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0032-c00",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0036-c01",
+          "subject_quote": "晟字季晟，隋淮陽太守、齊獻公。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0036-c01-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0032-c00-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0044-c02-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "晟",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0036-c01",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c02",
+          "subject_quote": "无忌字輔幾，相太宗高宗。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c02-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0036-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     },

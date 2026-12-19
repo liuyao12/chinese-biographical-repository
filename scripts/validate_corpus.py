@@ -32,6 +32,26 @@ def source_age_number(number):
 
 def direct_source_age_valid(age):
     number = age.get('source_number')
+    # These clauses have an unusual formula or no punctuation.
+    clauses = {
+        'c-quantangwen-393-households:l2': ('春秋五十七', '寢疾終於位，春秋五十七。'),
+        'c-quantangwen-393-households:l4': ('享壽六十有四', '終於會稽，享壽六十有四。'),
+        'c-quantangwen-229-households:l2': ('享年六十有五', '享年六十有五，開元十四年正月二日，薨於官舍。'),
+        'c-epitaph-wangzhangsun-excerpts:p001': ('春秋五十有四', '薨于汝州私第春秋五十有四夫人'),
+    }
+    evidence = age.get('evidence') or []
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') in clauses:
+        term, clause = clauses[evidence[0]['paragraph_id']]
+        return (age.get('source_term') == term and number == term[2:]
+                and type(age.get('value')) is int and age['value'] == source_age_number(number)
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and evidence[0].get('quote', '').count(clause) == 1)
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') == 'c-quantangwen-409-households:l2':
+        return (age.get('source_term') == '其壽也，五十有三年' and number == '五十有三'
+                and type(age.get('value')) is int and age['value'] == 53
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and '奄忽捐館。其時也，大曆十二年夏四月二十九日；其地也，常州之路寢；其壽也，五十有三年。'
+                in evidence[0].get('quote', ''))
     if (isinstance(number, str) and age.get('source_term') == '春秋' + number
             and age.get('age_context', {}).get('kind') == 'at_death'):
         return (type(age.get('value')) is int and age['value'] == source_age_number(number)

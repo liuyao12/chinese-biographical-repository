@@ -554,7 +554,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-072b-families",
+      "cell_id": "xintangshu-072b-families-t597-r0599-c01",
+      "title": "新唐書卷72中宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-072b-families-t597-r0599-c01-m000",
+        "person_id": "nsp_6nq_wdq_A",
+        "start": 0,
+        "end": 2,
+        "surface": "僧辯",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072b",
+      "chapter_id": "table-chapter-xintangshu-072b-families",
+      "source_id": "table-witness-xintangshu-072b-families",
+      "source_revision": "14169169",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-chenshu-017-wangchong-complete",
@@ -632,6 +654,13 @@
       "book_id": "b-zizhitongjian-163",
       "source_id": "s-zizhitongjian-163-xiaolun-wei-zheng-ws803203",
       "chapter_ref": "data/corpus/zizhitongjian/163-xiaolun-wei-zheng.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-072b-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072b",
+      "source_id": "table-witness-xintangshu-072b-families",
+      "table_source_ref": "xintangshu-072b-families"
     }
   ],
   "relations": [
@@ -841,6 +870,72 @@
       "status": "source_attested",
       "interpretation_note": "傳首明言龕為僧辯婿；段內具其妻王氏，陳書卷三亦稱僧辯女婿杜龕。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072b-families-t597-r0599-c01-father",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_A",
+      "object_person_id": "nsp_6nq_wdq",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "神念",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072b-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072b",
+          "chapter_id": "table-chapter-xintangshu-072b-families",
+          "source_id": "table-witness-xintangshu-072b-families",
+          "source_revision": "14169169",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072b-families-t597-r0599-c00",
+          "subject_table_cell_id": "xintangshu-072b-families-t597-r0599-c01",
+          "subject_quote": "僧辯，太尉、永寧公。",
+          "subject_mention_id": "xintangshu-072b-families-t597-r0599-c01-m000",
+          "object_mention_id": "xintangshu-072b-families-t597-r0599-c00-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072b-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072b-families-t597-r0599-c02-father",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_AB",
+      "object_person_id": "nsp_6nq_wdq_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "僧辯",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072b-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072b",
+          "chapter_id": "table-chapter-xintangshu-072b-families",
+          "source_id": "table-witness-xintangshu-072b-families",
+          "source_revision": "14169169",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072b-families-t597-r0599-c01",
+          "subject_table_cell_id": "xintangshu-072b-families-t597-r0599-c02",
+          "subject_quote": "顗，侍中、樂陵守。",
+          "subject_mention_id": "xintangshu-072b-families-t597-r0599-c02-m000",
+          "object_mention_id": "xintangshu-072b-families-t597-r0599-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072b-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }
@@ -1064,6 +1159,72 @@
       "status": "source_attested",
       "interpretation_note": "傳首明言龕為僧辯婿；段內具其妻王氏，陳書卷三亦稱僧辯女婿杜龕。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072b-families-t597-r0599-c01-father",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_A",
+      "object_person_id": "nsp_6nq_wdq",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "神念",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072b-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072b",
+          "chapter_id": "table-chapter-xintangshu-072b-families",
+          "source_id": "table-witness-xintangshu-072b-families",
+          "source_revision": "14169169",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072b-families-t597-r0599-c00",
+          "subject_table_cell_id": "xintangshu-072b-families-t597-r0599-c01",
+          "subject_quote": "僧辯，太尉、永寧公。",
+          "subject_mention_id": "xintangshu-072b-families-t597-r0599-c01-m000",
+          "object_mention_id": "xintangshu-072b-families-t597-r0599-c00-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072b-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072b-families-t597-r0599-c02-father",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_AB",
+      "object_person_id": "nsp_6nq_wdq_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "僧辯",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072b-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072b",
+          "chapter_id": "table-chapter-xintangshu-072b-families",
+          "source_id": "table-witness-xintangshu-072b-families",
+          "source_revision": "14169169",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072b-families-t597-r0599-c01",
+          "subject_table_cell_id": "xintangshu-072b-families-t597-r0599-c02",
+          "subject_quote": "顗，侍中、樂陵守。",
+          "subject_mention_id": "xintangshu-072b-families-t597-r0599-c02-m000",
+          "object_mention_id": "xintangshu-072b-families-t597-r0599-c01-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072b-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

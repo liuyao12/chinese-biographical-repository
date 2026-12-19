@@ -7,11 +7,51 @@
   "review": "ai_provisional",
   "names": [
     "長孫沖",
-    "長孫衝"
+    "長孫衝",
+    "沖"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 65,
+      "category": "",
+      "title": "舊唐書卷六十五　長孫無忌、安世及子孫",
+      "paragraph_id": "c-jiutangshu-065-households:l36",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-065-households:l36"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-065-households:l36:m0055"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-065-households:l36:m0055": "c-jiutangshu-065-households:l36"
+      },
+      "mention_id": "c-jiutangshu-065-households:l36:m0055",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-065-households:l36:m0055",
+          "mention_ids": [
+            "c-jiutangshu-065-households:l36:m0055"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "chapter_id": "c-jiutangshu-065-households",
+      "source_id": "s-jiutangshu-065-households-ws14168875",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/065-households.json",
+      "quote_span": [
+        20,
+        156
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -49,6 +89,54 @@
       "quote_span": [
         163,
         301
+      ]
+    },
+    {
+      "number": 105,
+      "category": "",
+      "title": "新唐書卷一〇五　無忌族人",
+      "paragraph_id": "c-xintangshu-105-households:l30",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-105-households:l30"
+      ],
+      "mention_ids": [
+        "c-xintangshu-105-households:l30:m0480",
+        "c-xintangshu-105-households:l30:m0554"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-105-households:l30:m0480": "c-xintangshu-105-households:l30",
+        "c-xintangshu-105-households:l30:m0554": "c-xintangshu-105-households:l30"
+      },
+      "mention_id": "c-xintangshu-105-households:l30:m0480",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-105-households:l30:m0480",
+          "mention_ids": [
+            "c-xintangshu-105-households:l30:m0480"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-xintangshu-105-households:l30:m0554",
+          "mention_ids": [
+            "c-xintangshu-105-households:l30:m0554"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-105",
+      "chapter_id": "c-xintangshu-105-households",
+      "source_id": "s-xintangshu-105-households-ws14169246",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/105-households.json",
+      "quote_span": [
+        445,
+        579
       ]
     },
     {
@@ -91,7 +179,29 @@
       ]
     }
   ],
-  "table_occurrences": [],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-072a-families",
+      "cell_id": "xintangshu-072a-families-t14-r0044-c03",
+      "title": "新唐書卷72上宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-072a-families-t14-r0044-c03-m000",
+        "person_id": "a16_d7f_d7e_AAACAAAA",
+        "start": 0,
+        "end": 1,
+        "surface": "沖",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "chapter_id": "table-chapter-xintangshu-072a-families",
+      "source_id": "table-witness-xintangshu-072a-families",
+      "source_revision": "14169165",
+      "quote_ref": "cell"
+    }
+  ],
   "sources": [
     {
       "chapter_id": "c-epitaph-changle-excerpts",
@@ -101,11 +211,32 @@
       "chapter_ref": "data/corpus/epitaph-changle/excerpts.json"
     },
     {
+      "chapter_id": "c-jiutangshu-065-households",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-households-ws14168875",
+      "chapter_ref": "data/corpus/jiutangshu/065-households.json"
+    },
+    {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-105-households",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-105",
+      "source_id": "s-xintangshu-105-households-ws14169246",
+      "chapter_ref": "data/corpus/xintangshu/105-households.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-072a-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "table-witness-xintangshu-072a-families",
+      "table_source_ref": "xintangshu-072a-families"
     }
   ],
   "relations": [
@@ -198,6 +329,138 @@
       "model": null
     },
     {
+      "id": "a-xintangshu-072a-families-t14-r0044-c03-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "无忌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c02",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_quote": "沖，祕書監、駙馬都尉。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0044-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c04",
+          "subject_quote": "延，通事舍人。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0068-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAB",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0068-c04",
+          "subject_quote": "絢。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0068-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0070-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAC",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0070-c04",
+          "subject_quote": "頊。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0070-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001-A-m0191-spouse-m0198",
       "subject_person_id": "qwt_zhw_3ki_AИR",
       "object_person_id": "a16_d7f_d7e_AAACAAAA",
@@ -233,6 +496,9 @@
   "related_people": {
     "a16_d7f_d7e_AAACAAA": "長孫無忌",
     "a16_d7f_d7e_AAACAAAA": "長孫沖",
+    "a16_d7f_d7e_AAACAAAAA": "長孫延",
+    "a16_d7f_d7e_AAACAAAAB": "長孫絢",
+    "a16_d7f_d7e_AAACAAAAC": "長孫頊",
     "qwt_zhw_3ki_AИR": "李氏〔長樂公主，太宗女〕"
   },
   "dates": [],
@@ -345,6 +611,138 @@
       ],
       "interpretation_note": "墓誌明記長孫衝為無忌長子；與《新唐書》同為長樂公主之夫。沖／衝由同一婚姻及官稱核為同人。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0044-c03-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "无忌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c02",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_quote": "沖，祕書監、駙馬都尉。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0044-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0044-c04",
+          "subject_quote": "延，通事舍人。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0044-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0068-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAB",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0068-c04",
+          "subject_quote": "絢。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0068-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-families-t14-r0070-c04-father",
+      "predicate": "father",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAAC",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沖",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-072a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "chapter_id": "table-chapter-xintangshu-072a-families",
+          "source_id": "table-witness-xintangshu-072a-families",
+          "source_revision": "14169165",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-072a-families-t14-r0044-c03",
+          "subject_table_cell_id": "xintangshu-072a-families-t14-r0070-c04",
+          "subject_quote": "頊。",
+          "subject_mention_id": "xintangshu-072a-families-t14-r0070-c04-m000",
+          "object_mention_id": "xintangshu-072a-families-t14-r0044-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-072a-families.json"
+        }
+      ],
+      "interpretation_note": "承同支前列父欄。未據表列順序定排行。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

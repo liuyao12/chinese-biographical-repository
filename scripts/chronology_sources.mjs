@@ -4,6 +4,14 @@ import {chronologyReading} from '../assets/directory-reading.js';
 import {lifeYearLabel} from '../assets/person-life.js';
 import {dateDetail} from '../assets/event-date.js';
 
+// A month in the annal can precede several unrelated entries. Use only
+// the specific readings checked against the dated death clauses.
+const deathReadings = new Map([
+  ['le-jiutangshu-011-households-l327-m0108', ['乙未', '四月乙未']],
+  ['le-zizhitongjian-185-households-l14-m0461', ['丙辰', '三月丙辰']],
+  ['le-quantangwen-565-households-l2-m0002', ['十年正月，病遂殆。甲午', '正月甲午']],
+]);
+
 // References only. Do not copy source text or treat an identification as
 // evidence for an independently supplied date.
 export function chronologySources(p, own, life, summary, editorial) {
@@ -55,6 +63,14 @@ export function chronologySources(p, own, life, summary, editorial) {
           'unresolved' : decision.preferred_event_id === e.id ? 'preferred' : 'alternative');
       });
       attach(key,claims.flatMap(r => r.evidence || []));
+      if (kind === 'death') {
+        for (const claim of claims) {
+          const reading = deathReadings.get(claim.id);
+          if (reading && claim.event_type === 'death' && reading[0] === claim.date_expression) {
+            date.date_detail = reading[1];
+          }
+        }
+      }
       // Some marked imperial births normalize only a year but the bounded
       // birth expression itself gives the lunar month and sometimes the day.
       if (kind === 'birth') {

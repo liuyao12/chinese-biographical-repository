@@ -6,11 +6,61 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "長廣公主"
+    "長廣公主",
+    "桂陽公主"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 62,
+      "category": "",
+      "title": "舊唐書卷六十二　楊恭仁、師道",
+      "paragraph_id": "c-jiutangshu-062-households:l31",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-062-households:l31",
+        "c-jiutangshu-062-households:l39"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-062-households:l31:m0672",
+        "c-jiutangshu-062-households:l39:m0181"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-062-households:l31:m0672": "c-jiutangshu-062-households:l31",
+        "c-jiutangshu-062-households:l39:m0181": "c-jiutangshu-062-households:l39"
+      },
+      "mention_id": "c-jiutangshu-062-households:l31:m0672",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-062-households:l31:m0672",
+          "mention_ids": [
+            "c-jiutangshu-062-households:l31:m0672"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-062-households:l39:m0181",
+          "mention_ids": [
+            "c-jiutangshu-062-households:l39:m0181"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-062",
+      "chapter_id": "c-jiutangshu-062-households",
+      "source_id": "s-jiutangshu-062-households-ws14168869",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/062-households.json",
+      "quote_span": [
+        637,
+        776
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -53,6 +103,13 @@
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jiutangshu-062-households",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-062",
+      "source_id": "s-jiutangshu-062-households-ws14168869",
+      "chapter_ref": "data/corpus/jiutangshu/062-households.json"
+    },
     {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
@@ -130,7 +187,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0446-spouse-m0561",
       "subject_person_id": "qwt_zhw_3ki_AZ",
-      "object_person_id": "72h_1jf_w2b",
+      "object_person_id": "ap3_0ov_fr3_AD",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "更嫁楊師道"
@@ -161,7 +218,7 @@
     }
   ],
   "related_people": {
-    "72h_1jf_w2b": "楊師道",
+    "ap3_0ov_fr3_AD": "楊師道",
     "qwt_zhw_3ki_A": "李淵（唐高祖）",
     "qwt_zhw_3ki_AZ": "李氏〔長廣公主，高祖女〕",
     "uzu_ktt_xv5": "趙慈景"
@@ -260,7 +317,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0446-spouse-m0561",
       "subject_person_id": "qwt_zhw_3ki_AZ",
-      "object_person_id": "72h_1jf_w2b",
+      "object_person_id": "ap3_0ov_fr3_AD",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "更嫁楊師道"

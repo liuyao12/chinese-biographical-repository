@@ -656,7 +656,7 @@ export const chronology = {
   "75i_e5v_71m_AAA": {"label":"高儉","paragraph":"c-jiutangshu-065-guanlong:bio-guanlong-gao-jian","birth":{"year":576,"references":["舊65:7"],"age":72,"at":647},"death":{"year":647,"era":"貞觀二十一年正月壬辰","references":["舊3:311","舊65:7"]}},
   "nsp_6nq_wdq_ABA": {"label":"王珪","paragraph":"c-jiutangshu-070-guanlong:bio-guanlong-wang-gui","birth":{"year":571,"references":["舊70:20"],"age":69,"at":639},"death":{"year":639,"era":"貞觀十三年","references":["通195:108"]}},
   "qvt_eq1_lcf_AIJBA": {"label":"蕭巋","paragraph":"c-suishu-036-guanlong:xiao-wife","birth":{"year":542,"references":["周48:72"],"age":44,"at":585}},
-  "72h_1jf_w2b": {"label":"楊師道","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-","death":{"year":647,"era":"貞觀二十一年","references":["舊62:44"]}},
+  "ap3_0ov_fr3_AD": {"label":"楊師道","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-","death":{"year":647,"era":"貞觀二十一年","references":["舊62:44"]}},
   "s6a_2u6_j6l_A": {"label":"武延基","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AAA","death":{"year":701,"era":"大足元年","references":["通207:78"]}},
   "vfy_bek_4n1_B": {"label":"武崇訓","paragraph":"c-xintangshu-083-guanlong:tan_imp_001-AAA","death":{"year":707,"era":"景龍元年","references":["舊7:75"]}},
   "oxl_n4y_fx3_A": {"label":"上官儀","paragraph":"c-jiutangshu-051-guanlong:shangguan-annal","death":{"year":664,"era":"麟德元年","references":["舊4:305"]}},

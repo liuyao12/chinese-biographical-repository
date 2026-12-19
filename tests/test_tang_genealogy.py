@@ -18,6 +18,39 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_pei_fan_both_fathers(self):
+        from scripts.continued_adoption import valid
+        stem = ROOT / 'corpus/beishi'
+        chapter = read(stem / '038-households.json')
+        ps = {p['id']: (chapter['id'], p) for p in chapter['paragraphs']}
+        rows = read(stem / '038-households-assertions.json')['assertions']
+        heir, = [a for a in rows if a['predicate'] == 'adoptive_father']
+        birth, = [a for a in rows if a['predicate'] == 'father'
+                  and a['subject_person_id'] == heir['subject_person_id']]
+        self.assertTrue(matches(birth['subject_person_id'], birth['object_person_id']))
+        self.assertTrue(valid(heir, ps, 'adoptive_father'))
+        heir['object_person_id'] = birth['object_person_id']
+        self.assertFalse(valid(heir, ps, 'adoptive_father'))
+
+    def test_epitaph_parents_and_dates(self):
+        from scripts.continued_epitaphs import validate_tang_wives
+        for name in ('peishouer', 'wangzhangsun'):
+            root = ROOT / ('corpus/epitaph-' + name)
+            c = read(root / 'excerpts.json')
+            sets = [read(p) for p in root.glob('excerpts-*.json') if p.stem != 'excerpts-titles']
+            binding = c['annotation']['epitaph_fact_binding']
+            validate_tang_wives(c, sets, binding)
+            if name == 'wangzhangsun':
+                events, = [r['events'] for r in sets if 'events' in r]
+                death, = [e for e in events if e['source_term'] == '薨']
+                death['normalized_date']['year'] = 703  # construction, not death
+            else:
+                links, = [r['assertions'] for r in sets if r['record_type'] == 'person_assertion_set']
+                first, = [a for a in links if a['qualifiers']['source_term'] == '恭道之長女']
+                first['qualifiers']['birth_order']['scope'] = 'sons_of_parent'
+            with self.assertRaises(AssertionError):
+                validate_tang_wives(c, sets, binding)
+
     def test_chu_and_fang_table_limits(self):
         for book, child, father, unresolved in [
             ('072c', '彥季', '遂良', '璆'), ('071-xia', '琯', '融', '式')

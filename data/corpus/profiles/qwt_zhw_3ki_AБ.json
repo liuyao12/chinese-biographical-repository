@@ -6,11 +6,51 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "臨海公主"
+    "臨海公主",
+    "臨海長公主"
   ],
   "titles": [],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "舊唐書卷五十七　裴寂",
+      "paragraph_id": "c-jiutangshu-057-households:l19",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-057-households:l19"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-057-households:l19:m0523"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-057-households:l19:m0523": "c-jiutangshu-057-households:l19"
+      },
+      "mention_id": "c-jiutangshu-057-households:l19:m0523",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-057-households:l19:m0523",
+          "mention_ids": [
+            "c-jiutangshu-057-households:l19:m0523"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-057",
+      "chapter_id": "c-jiutangshu-057-households",
+      "source_id": "s-jiutangshu-057-households-ws14168857",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/057-households.json",
+      "quote_span": [
+        488,
+        556
+      ]
+    },
     {
       "number": 83,
       "category": "",
@@ -49,16 +89,69 @@
         777,
         916
       ]
+    },
+    {
+      "number": 88,
+      "category": "",
+      "title": "新唐書卷八十八　裴寂傳",
+      "paragraph_id": "c-xintangshu-088-pei-ji:p007",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-088-pei-ji:p007"
+      ],
+      "mention_ids": [
+        "c-xintangshu-088-pei-ji:p007:m0292"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-088-pei-ji:p007:m0292": "c-xintangshu-088-pei-ji:p007"
+      },
+      "mention_id": "c-xintangshu-088-pei-ji:p007:m0292",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-088-pei-ji:p007:m0292",
+          "mention_ids": [
+            "c-xintangshu-088-pei-ji:p007:m0292"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-088",
+      "chapter_id": "c-xintangshu-088-pei-ji",
+      "source_id": "s-xintangshu-088-pei-ji-ws14169210",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/088-pei-ji.json",
+      "quote_span": [
+        257,
+        323
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-jiutangshu-057-households",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-057",
+      "source_id": "s-jiutangshu-057-households-ws14168857",
+      "chapter_ref": "data/corpus/jiutangshu/057-households.json"
+    },
     {
       "chapter_id": "c-xintangshu-083-guanlong",
       "work_id": "w-xintangshu",
       "book_id": "b-xintangshu-083",
       "source_id": "s-xintangshu-083-guanlong-ws2432856",
       "chapter_ref": "data/corpus/xintangshu/083-guanlong.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-088-pei-ji",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-088",
+      "source_id": "s-xintangshu-088-pei-ji-ws14169210",
+      "chapter_ref": "data/corpus/xintangshu/088-pei-ji.json"
     }
   ],
   "relations": [
@@ -98,7 +191,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0812-spouse-m0819",
       "subject_person_id": "qwt_zhw_3ki_AБ",
-      "object_person_id": "jyi_8yw_jno",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAADA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁裴律師"
@@ -129,9 +222,9 @@
     }
   ],
   "related_people": {
-    "jyi_8yw_jno": "裴律師",
     "qwt_zhw_3ki_A": "李淵（唐高祖）",
-    "qwt_zhw_3ki_AБ": "李氏〔臨海公主，高祖女〕"
+    "qwt_zhw_3ki_AБ": "李氏〔臨海公主，高祖女〕",
+    "t4b_ak9_4nx_ABBAAAAAAAAAADA": "裴律師"
   },
   "dates": [],
   "name_components": [
@@ -195,7 +288,7 @@
     {
       "id": "a-jiapu-xintangshu-083-guanlong-tan_imp_001--m0812-spouse-m0819",
       "subject_person_id": "qwt_zhw_3ki_AБ",
-      "object_person_id": "jyi_8yw_jno",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAADA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "下嫁裴律師"

@@ -7,7 +7,11 @@ from hashlib import sha256
 # A following offset identifies a second mention in the operative phrase.
 # The offsets apply to the complete hashed excerpt, irrespective of CBR rekeys.
 _YU = '39247cac95bcb514357e597ecebd0361bdfbe1c9c89c49d38e1bed836106d5f2'
-_BRANCH_CASES = {'adoptive_father': {'c-weishu-weishou-031-branches:p009': (
+_BRANCH_CASES = {'adoptive_father': {
+    'c-beishi-038-households:l78': (
+        14168335, 'adbdc011c104a511c0081af3957e7ac12d0579abe5b0bfb4278f62c09b116217',
+        (1692, '樊'), (330, '讓之', 1696, '讓之'), 1694, '出後讓之'),
+    'c-weishu-weishou-031-branches:p009': (
         14167464, 'ee92ddbb7a1d9e58a6fa3f0796cd62a336043abc9f3f6a180cb9ae698c5d0511', (13, '永超'), (45, '于忠'), 13, '永超為子')},
  'paternal_uncle': {'c-zhoushu-042-branches:p002': (
         14167834, '4b0bb1026bd46855de0cfa307d7c4aaf57958c4164c9f167458823e70adbe47b', (0, '霞'), (33, '慶遠'), 31, '世父慶遠'),
@@ -61,9 +65,9 @@ def valid(a, paragraphs, predicate):
         e, = a['evidence']
         chapter, p = paragraphs[e['paragraph_id']]
         book = e['book_id'][2:]
-        group = 'branches' if chapter.endswith('-branches') else 'continued'
+        group = chapter.rsplit('-', 1)[-1]
         revision, digest, child, senior, pos, term = (_BRANCH_CASES[predicate][p['id']]
-            if group == 'branches' else _CASES[predicate][book])
+            if group in ('branches', 'households') else _CASES[predicate][book])
         if predicate == 'adoptive_father':
             qualifiers = dict(source_term=term, adoption_basis='continued_named_heir',
                               modern_legal_status='not_inferred')

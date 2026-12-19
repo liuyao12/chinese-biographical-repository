@@ -63,6 +63,8 @@ test('subyear dates follow the exact event and preserve the calendar of the witn
   assert.equal(dateDetail('泰和六年閏月丙寅朔十二日丁丑'),'閏月丙寅朔十二日丁丑');
   assert.equal(dateDetail('某年閏四月'),'閏四月');
   assert.equal(dateDetail('天寶三載五月五日'),'五月五日');
+  assert.equal(dateDetail('大足元年六[月]廿六日'),'六月廿六日');
+  assert.equal(dateDetail('大曆十年歲在乙卯十月辛酉朔六日丙寅'),'十月辛酉朔六日丙寅');
   assert.equal(dateDetail('天宝三载五月五日'),'五月五日');
   assert.equal(dateDetail('天寶三載至四載八月'),'');
   assert.equal(dateDetail('六月甲戌朔'),'六月甲戌朔');

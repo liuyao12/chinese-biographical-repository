@@ -16,6 +16,17 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_dugu_tongli_and_wife_have_separate_dates(self):
+        stem = 'quantangwen/393-households'
+        chapter = data(stem)
+        chapters = {chapter['id']: chapter}
+        events = data(stem + '-life-events')['events']
+        self.assertEqual({(743, '二年七月七日'), (758, '明年歲在戊戌七月二十四日')},
+                         {(e['normalized_date']['year'], e['date_expression']) for e in events})
+        for event in events:
+            self.assertTrue(valid(event['normalized_date'], event, chapters))
+        self.assertFalse(valid(events[0]['normalized_date'], events[1], chapters))
+
     def test_chu_liang_year_depends_on_sons_mourning(self):
         stem = 'jiutangshu/072-continued'
         bio, son = data(stem), data('jiutangshu/080-kinship')

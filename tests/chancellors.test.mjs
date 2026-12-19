@@ -29,7 +29,13 @@ test('biographies resolve to their own local passage, with separate source and e
     assert.ok(sourcePassageURL(target).includes('passage='+encodeURIComponent(passage.id)));
     if (!excerpt) {
       assert.equal(passage,chapter.paragraphs[0]);
-      assert.ok(chapter.paragraphs.every(p=>p.annotation_status==='pending'));
+      if (chapter.id==='c-xintangshu-088-pei-ji') {
+        assert.equal(passage.mentions[0].surface,'裴寂');
+        assert.ok(chapter.paragraphs.slice(0,7).every(p=>p.annotation_status==='in_progress' && p.mentions.length));
+        assert.ok(chapter.paragraphs.slice(7).every(p=>p.annotation_status==='pending' && !p.mentions.length));
+      } else {
+        assert.ok(chapter.paragraphs.every(p=>p.annotation_status==='pending'));
+      }
       assert.equal(chapter.source.image_verified,false);
     }
   }
@@ -47,7 +53,7 @@ test('all 11 parts have fixed witnesses and use the existing directory and cell 
   assert.equal(grid.sections.length,243);
   assert.equal(grid.rows.length,7207);
   assert.equal(cells.length,13931);
-  assert.equal(originals.size,7);
+  assert.equal(originals.size,8);
   for (const table of data.tables) {
     assert.equal(table.source.chapter_id,'table-chapter-'+table.id);
     const landing = volumeLanding(volumes,table.source.book_id);
@@ -70,7 +76,7 @@ test('all 11 parts have fixed witnesses and use the existing directory and cell 
     }
   }
   const nativeRows = grid.rows.filter(r=>r.source.native);
-  assert.equal(nativeRows.length,87);
+  assert.equal(nativeRows.length,167);
   for (const row of nativeRows) {
     const original = originals.get(row.section.table.id).fragments.flatMap(f=>f.rows).find(r=>r.id===row.source.id);
     assert.ok(row.source.cells.every(c=>!Object.hasOwn(c,'text')));
@@ -80,12 +86,12 @@ test('all 11 parts have fixed witnesses and use the existing directory and cell 
 
 test('each mention has a separate anchor, including repeated and supplementary characters',()=>{
   assert.equal(new Set(parts.map(p=>p.mark.id)).size,parts.length);
-  assert.equal(parts.filter(p=>p.mark.person_id).length,181);
+  assert.equal(parts.filter(p=>p.mark.person_id).length,317);
   const persons = JSON.parse(readFileSync(new URL('../data/corpus/persons.json',import.meta.url)));
   const ids = new Set(parts.map(p=>p.mark.person_id).filter(Boolean));
-  assert.equal(ids.size,180);
+  assert.equal(ids.size,316);
   for (const id of ids) assert.equal(persons[id].id,id);
-  assert.equal(parts.filter(p=>!p.mark.person_id).length,16471);
+  assert.equal(parts.filter(p=>!p.mark.person_id).length,16335);
   assert.equal(findCells(grid,'穀熟令，生潁')[0].parts.filter(p=>p.mark).length,17);
   assert.equal(findCells(grid,'八子：承休')[0].parts.filter(p=>p.mark).length,22);
   const [long] = findCells(grid,'𤩁');

@@ -11,7 +11,8 @@ const dayOnly = new RegExp('^(?:'+day+'|'+cycle+'[朔晦望]?)$','u');
 
 export function dateDetail(value) {
   const parts = String(value || '').split('／').map(raw => {
-    const date = raw.replace(/^.*（原文[：:]\s*(.+)）$/u,'$1').trim();
+    const date = raw.replace(/^.*（原文[：:]\s*(.+)）$/u,'$1').trim()
+      .replace('大足元年六[月]廿六日', '大足元年六月廿六日');
     if (/推算|推定|月餘|月余|月而|旬日|[年載载月日]至.{0,8}月/u.test(date)) return '';
     if (dayOnly.test(date)) return date;
     return calendarDate.exec(date)?.[1]?.replace(/[，、]/gu,'') || '';
