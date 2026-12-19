@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
-import {catalogue, historyURL, bodyHTML, noteHTML, citation, edition, headingLine, yuHTML} from './siku.js';
+import {catalogue, historyURL, bodyHTML, noteHTML, citation, edition, headingLine, yuHTML, bindScans} from './siku.js';
 
 const el = id => document.getElementById(id);
 const directory = el('sk-directory'), side = el('sk-side'), list = el('sk-list');
@@ -19,6 +19,7 @@ function row(entry) {
 }
 
 function start({entries,endings}) {
+  bindScans(side);
   const stream = el('sk-text');
   stream.innerHTML = entries.map(row).join('');
   let volume;
