@@ -148,6 +148,44 @@ export function bindScans(root) {
   });
 }
 
+function transcriptionHTML({transcription:t,scan}) {
+  const pdf = h(safeURL(scan.url));
+  const paragraphs = t.paragraphs.map(p => {
+    const chars = Array.from(p.text);
+    const breaks = new Map(t.pages.filter(page=>page.paragraph_id===p.id)
+      .map(page=>[page.offset,page.printed]));
+    const tag = p.role==='quotation' ? 'blockquote' : 'p';
+    const label = p.role==='quotation' ? ui('Quoted from the catalogue') : ui('Yu Jiaxi’s comments');
+    let content = '', offset = 0;
+    function through(end) {
+      while (offset < end) {
+        const printed = breaks.get(offset);
+        if (printed !== undefined) {
+          const page = scan.first + printed - scan.printed_first;
+          content += '<a class="sk-page-link" href="' + pdf + '#page=' + page +
+            '" target="_blank" rel="noopener" aria-label="PDF · ' + printed + '">〔' + printed + '〕</a>';
+        }
+        content += h(chars[offset++]);
+      }
+    }
+    for (const note of p.notes) {
+      through(note.start);
+      content += '<small>';
+      through(note.end);
+      content += '</small>';
+    }
+    through(chars.length);
+    return '<h4>' + label + '</h4><' + tag + ' id="' + h(p.id) +
+      '" data-source-text>' + content + '</' + tag + '>';
+  }).join('');
+  return '<div class="sk-transcription"><div class="sk-meta">' + h(scan.title) +
+    '</div><details class="sk-original"><summary>' + ui('Periodical text · full entry') +
+    '</summary>' + scanHTML(scan) + '</details><div class="sk-meta">' +
+    ui('Transcription awaiting review. Page numbers open the original PDF.') + '</div>' +
+    '<div class="sk-heading">' + [t.heading,t.attribution,t.section].map(h).join('　') +
+    '</div>' + paragraphs + '<div class="sk-credit">' + h(t.method) + '</div></div>';
+}
+
 export function yuHTML(entry, history=false) {
   if (!entry.yu) return '';
   const {reading:r,source} = entry.yu;
@@ -157,7 +195,9 @@ export function yuHTML(entry, history=false) {
     '《' + h(source.title) + '》' + h(r.volume) + '〈' + h(r.title) + '〉');
   const index = r.volume ? link(source.index.url,r.title,ui('History index')) : '';
   let content = title;
-  if (r.excerpt) {
+  if (r.transcription) {
+    content += transcriptionHTML(r);
+  } else if (r.excerpt) {
     const label = r.scan ? (r.scan.kind==='periodical' ? 'Periodical text · full entry' :
       'Quoted in the collation notes') : 'Quoted excerpt · traditional characters';
     content += '<h4>' + h(r.topic) + '</h4><blockquote data-source-text>「' + h(r.excerpt) +
