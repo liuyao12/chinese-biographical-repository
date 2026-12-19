@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-052-chuai-family-clauses', 'c-nanshi-028-chuai-family-clauses')
 F='source-evidence/nan023-chuaicontext/frames.json'
-FS='57475eb73f3d9de876e7a62f9614375d3563d5eee34f5760398bca935c5b656b'
+FS='5bb809f85720249162aa56868cf70de89c3d9b685d561ae21972b27a4d4c8bcc'
 R='source-evidence/nan023-chuaicontext/reading.json'
 RS='aff230085b00117679ae965c718fa7ef3155d0a6b39cfb7bf99425d3a94322c4'
 PROPOSALS={}

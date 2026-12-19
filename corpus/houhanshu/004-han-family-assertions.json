@@ -5,8 +5,8 @@
   "assertions": [
     {
       "id": "a-han-family-he-zhang-father-004",
-      "subject_person_id": "3e7_rht_k5z",
-      "object_person_id": "vag_o4u_1hl",
+      "subject_person_id": "yqp_nlb_p1p_ACAOAAAAAAAA",
+      "object_person_id": "yqp_nlb_p1p_ACAOAAAAAAA",
       "predicate": "father",
       "qualifiers": {
         "source_term": "肅宗第四子也",
@@ -38,7 +38,7 @@
     },
     {
       "id": "a-han-family-he-hemother-mother-004",
-      "subject_person_id": "3e7_rht_k5z",
+      "subject_person_id": "yqp_nlb_p1p_ACAOAAAAAAAA",
       "object_person_id": "jbr_i2u_2jo",
       "predicate": "mother",
       "qualifiers": {
@@ -70,8 +70,8 @@
     },
     {
       "id": "a-han-family-shang-he-father-004",
-      "subject_person_id": "t35_vpv_t7g",
-      "object_person_id": "3e7_rht_k5z",
+      "subject_person_id": "yqp_nlb_p1p_ACAOAAAAAAAAA",
+      "object_person_id": "yqp_nlb_p1p_ACAOAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
         "source_term": "和帝少子也",
@@ -98,6 +98,39 @@
       "status": "source_attested",
       "interpretation_note": "據所引正文，親屬端點按原句所指。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhanshu-004-han-family-care-m0000",
+      "predicate": "raised_by",
+      "subject_person_id": "yqp_nlb_p1p_ACAOAAAAAAAA",
+      "object_person_id": "uoo_3lo_4z0_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "竇后養帝以爲己子",
+        "care_basis": "named_child_care"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-004",
+          "source_id": "s-houhanshu-004-han-family-ws2457366",
+          "chapter_id": "c-houhanshu-004-han-family",
+          "paragraph_id": "c-houhanshu-004-han-family:line011-c000",
+          "quote": "孝和皇帝諱肈，肅宗第四子也。母梁貴人，爲竇皇后所譖，憂卒，竇后養帝以爲己子。建初七年，立爲皇太子。",
+          "subject_person_mention_id": "c-houhanshu-004-han-family:line011-c000:m0000",
+          "object_person_mention_id": "c-houhanshu-004-han-family:line011-c000:m0020",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-004-han-family:line011-c000",
+            "start": 29,
+            "end": 37,
+            "surface": "竇后養帝以爲己子"
+          }
+        }
+      ],
+      "interpretation_note": "據原文養育之稱，所生另記。",
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

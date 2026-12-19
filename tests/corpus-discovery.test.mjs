@@ -13,7 +13,41 @@ test('exact names rank before partial matches and source names are never convert
  const rows=[{id:'a',label:'王安',names:['王安']},{id:'b',label:'安',names:['安']},{id:'c',label:'謝𤣥',names:['謝𤣥']}];assert.equal(searchPeople(rows,'安')[0].id,'b');assert.equal(searchPeople(rows,'玄').length,0);assert.equal(rows[2].label,'謝𤣥');
 });
 test('all catalog works occur once, including new works not hardcoded into the homepage',()=>{
- const rows=[{id:'w-shiji'},{id:'w-jinshu'},{id:'w-epitaph-new'},{id:'w-future-work'}];const groups=groupWorks(rows);assert.deepEqual(groups.flatMap(g=>g.works).map(w=>w.id),rows.map(w=>w.id));assert.equal(groups.at(-1).works.length,2);
+ const rows=[{id:'w-shiji'},{id:'w-jinshu'},{id:'w-epitaph-new'},{id:'w-future-work'}];
+ const groups=groupWorks(rows);
+ assert.deepEqual(groups.flatMap(g=>g.works),rows);
+ assert.deepEqual(groups.find(g=>g.key==='epitaphs').works,[rows[2]]);
+ assert.deepEqual(groups.find(g=>g.key==='other').works,[rows[3]]);
+});
+test('received and excavated epitaphs share one list without absorbing other sources',()=>{
+ const epitaphs = [
+   {id:'s-example',genre:'epitaph'}, {id:'w-example-epitaph'},
+   {id:'w-inscription-example',title:'某氏墓誌'}, {id:'w-example',title:'某公墓志銘'}
+ ];
+ const others = [{id:'w-collection',title:'某氏文集'}, {id:'w-inscription-deed',title:'某氏買地券'}];
+ const groups=groupWorks([...others,...epitaphs]);
+ assert.deepEqual(groups.map(g=>g.works),[epitaphs,others]);
+});
+test('published homepage groups individual witnesses and preserves their destinations',()=>{
+ const home=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const lists=[...home.matchAll(/<details [^>]*id="home-sources-epitaphs"[^>]*>([\s\S]*?)<\/ul>\s*<\/details>/g)];
+ assert.equal(lists.length,1);
+ const list=lists[0][1];
+ assert.doesNotMatch(list,/home-source-card/);
+ assert.doesNotMatch(home.replace(lists[0][0],''), /data-work="[^"]*epitaph|上官氏墓誌/);
+ assert.match(list,/class="epitaph-highlights"/);
+ assert.match(list,/work=w-quantangwen&amp;chapter=c-quantangwen-396-lanling/);
+ for (const id of ['w-inscription-dengcun-shangguan','w-lu-regent-epitaph','w-epitaph-liumeizi-stone','w-epitaph-liumeizi-brick']) {
+   assert.ok(list.includes('href="reader.html#work='+id+'"'));
+ }
+ assert.match(list,/柳子厚墓誌銘/);
+ assert.match(list,/《昌黎先生集》卷三十二/);
+ assert.match(list,/inscriptions\.html#liangjiazhuang-epitaph/);
+ assert.match(list,/僅有著錄/);
+ assert.equal(list.match(/data-epitaph="epitaph-liumeizi"/g).length,1);
+ assert.equal(list.match(/data-epitaph="epitaph-dugu-shenshu"/g).length,1);
+ assert.match(list,/李行諶/);
+ assert.match(list,/李行純/);
 });
 test('book links use existing readers and safely encode identifiers',()=>{assert.equal(workURL({id:'w-shiji',reader_kind:'shiji'}),'shiji.html');assert.equal(workURL({id:'w-jinshu',reader_kind:'corpus'}),'reader.html#work=w-jinshu');assert.ok(!workURL({id:'w-<bad>&',reader_kind:'corpus'}).includes('<'));});
 import fs from 'node:fs';

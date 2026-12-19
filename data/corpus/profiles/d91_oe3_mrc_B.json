@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "d91_oe3_mrc_B",
+  "canonical_person_id": "d91_oe3_mrc_B",
+  "label": "馮氏（北魏孝文廢后，齊書小馮）",
+  "identity_note": "馮氏（北魏孝文廢后，齊書小馮），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "小馮",
+    "皇后"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "南齊書卷五十七·北魏（原題魏虜）",
+      "paragraph_id": "c-nanqishu-057-northern-wei-complete:p035",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-057-northern-wei-complete:p035"
+      ],
+      "mention_ids": [
+        "c-nanqishu-057-northern-wei-complete:p035:m0026",
+        "c-nanqishu-057-northern-wei-complete:p035:m0125"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-057-northern-wei-complete:p035:m0026": "c-nanqishu-057-northern-wei-complete:p035",
+        "c-nanqishu-057-northern-wei-complete:p035:m0125": "c-nanqishu-057-northern-wei-complete:p035"
+      },
+      "mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+          "mention_ids": [
+            "c-nanqishu-057-northern-wei-complete:p035:m0026"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0125",
+          "mention_ids": [
+            "c-nanqishu-057-northern-wei-complete:p035:m0125"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-057",
+      "chapter_id": "c-nanqishu-057-northern-wei-complete",
+      "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json",
+      "quote_span": [
+        0,
+        128
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-057-northern-wei-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-057",
+      "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi057-feng-younger-father",
+      "subject_person_id": "d91_oe3_mrc_B",
+      "object_person_id": "d91_oe3_mrc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "昌黎王馮莎二女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p035",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段分大小馮。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi057-feng-younger-spouse",
+      "subject_person_id": "d91_oe3_mrc_B",
+      "object_person_id": "7t3_isp_x7f_AAABBCAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "小馮為宏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p035",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0029",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本句記皇后；後接太子母異說。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "7t3_isp_x7f_AAABBCAA": "北魏高祖孝文帝宏",
+    "d91_oe3_mrc": "馮莎（齊書所載北魏昌黎王）",
+    "d91_oe3_mrc_B": "馮氏（北魏孝文廢后，齊書小馮）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "d91_oe3_mrc_B"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi057-feng-younger-father",
+      "subject_person_id": "d91_oe3_mrc_B",
+      "object_person_id": "d91_oe3_mrc",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "昌黎王馮莎二女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p035",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段分大小馮。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi057-feng-younger-spouse",
+      "subject_person_id": "d91_oe3_mrc_B",
+      "object_person_id": "7t3_isp_x7f_AAABBCAA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "小馮為宏皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p035",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0026",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p035:m0029",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本句記皇后；後接太子母異說。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

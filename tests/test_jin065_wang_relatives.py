@@ -49,4 +49,4 @@ class WangRelatives(unittest.TestCase):
   ds={x['id']:x for x in read('corpus/jinshu/065-life-events.json')['events']};g=[x for x in hol if x['id'].startswith('th-jin065-relatives-')];self.assertEqual(len(g),4)
   for x in g:
    self.assertTrue(gift_valid(x,self.para,self.ms,ds));bad=copy.deepcopy(x);bad['posthumous_basis']['death_event_id']='unrelated';self.assertFalse(gift_valid(bad,self.para,self.ms,ds))
-  kin=next(x for x in read('corpus/jinshu/065-assertions.json')['assertions']if x['id']=='a-jin065-mi-hua-elder');self.assertEqual(kin['subject_person_id'],'3c9_d1d_870');self.assertEqual(kin['object_person_id'],'7r6_k52_qji_ABAAFAB')
+  kin=next(x for x in read('corpus/jinshu/065-assertions.json')['assertions']if x['id']=='a-jin065-mi-hua-elder');self.assertEqual(kin['subject_person_id'],'7r6_k52_qji_ABAAEA');self.assertEqual(kin['object_person_id'],'7r6_k52_qji_ABAAFAB')

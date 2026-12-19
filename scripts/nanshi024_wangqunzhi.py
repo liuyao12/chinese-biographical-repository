@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-052-wangqunzhi', 'c-nanshi-024-wangqunzhi', 'c-nanshi-024-wangqunzhi-heading-context')
 F='source-evidence/nanshi024-wangqunzhi/frames.json'
-FS='ab3656b9fbd8c442f0d619b02757b1ba03ceecdaf0984e4c2a8926ca19ffd5e6'
+FS='d8adddbb7936a409f99c9c9473dee7801427718e402fb449af952b6392467a02'
 R='source-evidence/nanshi024-wangqunzhi/reading.json'
 RS='f4feaf801c823fd248eeccd51c3fb610dc2b8c922750d6a18a8c5919fd982c8b'
-PROPOSALS={'tp-nan024-wangqunzhi-shian': ('c-nanqishu-052-wangqunzhi:p002', 'd58ac625595f13a73d593f180cb2cf21bb6959d410654259708904fca5c131a1', 'de73e242bc471d9d6db813ae4f5adebf055a1512aca3c71dc7d11f1d2f36c4a4')}
+PROPOSALS={'tp-nan024-wangqunzhi-shian': ('c-nanqishu-052-wangqunzhi:p002', 'd58ac625595f13a73d593f180cb2cf21bb6959d410654259708904fca5c131a1', '47f062f0b30c0bbe38c7e62a15920a7150bbef43f1a6f1343b10d0fa351747cd')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

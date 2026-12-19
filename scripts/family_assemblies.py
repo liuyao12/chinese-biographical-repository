@@ -177,7 +177,7 @@ def load_assemblies(root, catalog):
             elif parent is None and pid != root_id:
                 raise ValueError('非根組裝人物缺少父系連接')
             if parent is not None:
-                if parent not in rows or not pid.startswith(root_id + '_'):
+                if parent not in rows or not pid.startswith(root_id + ('_' if len(root_id) == 11 else '')):
                     raise ValueError('組裝父親不在同族')
                 connection = member.get('parent_connection')
                 if connection:

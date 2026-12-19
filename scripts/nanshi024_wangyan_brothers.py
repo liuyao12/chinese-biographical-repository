@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangdeyuan', 'c-nanshi-024-wangxu-yan', 'c-nanqishu-042-wangxu-yan')
 F='source-evidence/nanshi024-wangyan-brothers/frames.json'
-FS='eb69ad5506923f4061121855b580072be84b54a14c077035ba9f1dea35756a7f'
+FS='6ea55f205bf5a2ae881844a30b7ea2371c96ada192b0060c3038979aea0474c7'
 R='source-evidence/nanshi024-wangyan-brothers/reading.json'
 RS='ffe65770e87396f3e35c8936f5a770d90a931693ef25141bda26862763bf2ce1'
 PROPOSALS={}

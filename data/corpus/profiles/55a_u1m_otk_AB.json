@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "55a_u1m_otk_AB",
+  "canonical_person_id": "55a_u1m_otk_AB",
+  "label": "徐氏（徐孝嗣女，蕭寶玄舊妃）",
+  "identity_note": "徐氏（徐孝嗣女，蕭寶玄舊妃），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 50,
+      "category": "",
+      "title": "南齊書卷五十·文惠太子二王及明帝七王",
+      "paragraph_id": "c-nanqishu-050-princes-complete:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-050-princes-complete:p008"
+      ],
+      "mention_ids": [
+        "c-nanqishu-050-princes-complete:p008:m0011"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-050-princes-complete:p008:m0011": "c-nanqishu-050-princes-complete:p008"
+      },
+      "mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+          "mention_ids": [
+            "c-nanqishu-050-princes-complete:p008:m0011"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-050",
+      "chapter_id": "c-nanqishu-050-princes-complete",
+      "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/050-princes-complete.json",
+      "quote_span": [
+        0,
+        112
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-050-princes-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-050",
+      "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+      "chapter_ref": "data/corpus/nanqishu/050-princes-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi050-baoxuan-wife",
+      "subject_person_id": "egx_xax_4ic_BCB",
+      "object_person_id": "55a_u1m_otk_AB",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寶玄娶尚書令徐孝嗣女爲妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-050",
+          "chapter_id": "c-nanqishu-050-princes-complete",
+          "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+          "paragraph_id": "c-nanqishu-050-princes-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0002",
+          "object_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/050-princes-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "後接孝嗣被誅離絕，妃與少姬分敘。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi050-xu-wangfei-father",
+      "subject_person_id": "55a_u1m_otk_AB",
+      "object_person_id": "55a_u1m_otk_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徐孝嗣女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-050",
+          "chapter_id": "c-nanqishu-050-princes-complete",
+          "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+          "paragraph_id": "c-nanqishu-050-princes-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+          "object_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0008",
+          "quote_passage_ref": "data/corpus/nanqishu/050-princes-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "姓名僅見其父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "55a_u1m_otk_A": "徐孝嗣",
+    "55a_u1m_otk_AB": "徐氏（徐孝嗣女，蕭寶玄舊妃）",
+    "egx_xax_4ic_BCB": "蕭寶玄"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "55a_u1m_otk_AB"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi050-baoxuan-wife",
+      "subject_person_id": "egx_xax_4ic_BCB",
+      "object_person_id": "55a_u1m_otk_AB",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "寶玄娶尚書令徐孝嗣女爲妃"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-050",
+          "chapter_id": "c-nanqishu-050-princes-complete",
+          "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+          "paragraph_id": "c-nanqishu-050-princes-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0002",
+          "object_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+          "quote_passage_ref": "data/corpus/nanqishu/050-princes-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "後接孝嗣被誅離絕，妃與少姬分敘。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-qi050-xu-wangfei-father",
+      "subject_person_id": "55a_u1m_otk_AB",
+      "object_person_id": "55a_u1m_otk_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "徐孝嗣女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-050",
+          "chapter_id": "c-nanqishu-050-princes-complete",
+          "source_id": "s-nanqishu-050-princes-complete-ws2272731",
+          "paragraph_id": "c-nanqishu-050-princes-complete:p008",
+          "subject_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0011",
+          "object_person_mention_id": "c-nanqishu-050-princes-complete:p008:m0008",
+          "quote_passage_ref": "data/corpus/nanqishu/050-princes-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "姓名僅見其父名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-021-wangjian-sons-context', 'c-nanqishu-050-xiaobaoyuan-wangjian', 'c-houhanshu-082-lihe-wangjian', 'c-houhanshu-063-ligu-wangjian', 'c-liangshu-003-wangjian-death')
 F='source-evidence/liang021-wangjiansihui/frames.json'
-FS='f7b4311884db3009b0cc96a2e9b2463937a09d177d21ef8bd8e4adbbb031eb09'
+FS='3bf44c15e53115a98e2586c35d0a48fa9c121bfd05fc9184f191e8b5ff808308'
 R='source-evidence/liang021-wangjiansihui/reading.json'
 RS='bd6c569f0820428ca19920b59aa40fe1093fbc794ef0b533d0a0b52a65e51db0'
 PROPOSALS={'tp-liang021-wangjiansihui-yuanwai': ('c-liangshu-021-wangjian-sons-context:p002', '29769b5a021f356ec6ff47ccc8f5d91eda2d042312cefebd6ef55146f6c25fab', '2a1bdda6051107e8e05e92aaa21bb5cb5418f7e36701c54ebf0c4e75f721eae8')}

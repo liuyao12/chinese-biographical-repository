@@ -7,7 +7,7 @@ def read(name):return json.loads((ROOT/name).read_text())
 
 class WangYanFamilyAccounts(unittest.TestCase):
     def test_distinguishes_three_mentions_of_zhan(self):
-        ch=read('corpus/nanshi/024-wangdeyuan.json');p=ch['paragraphs'][0];ids={m['surface']:m['person_id']for m in p['mentions']};self.assertEqual(ids['湛'],ids['德元']);self.assertEqual(len({ids['湛'],ids['江湛'],ids['劉湛']}),3);self.assertEqual(ch['annotation']['person_reference_occurrences'][0]['person_id'],'kix_r92_2ed');self.assertFalse(errors(ch,ROOT));m=next(m for m in p['mentions']if m['surface']=='江湛');m['person_id']=ids['湛'];self.assertTrue(errors(ch,ROOT))
+        ch=read('corpus/nanshi/024-wangdeyuan.json');p=ch['paragraphs'][0];ids={m['surface']:m['person_id']for m in p['mentions']};self.assertEqual(ids['湛'],ids['德元']);self.assertEqual(len({ids['湛'],ids['江湛'],ids['劉湛']}),3);self.assertEqual(ch['annotation']['person_reference_occurrences'][0]['person_id'],'47p_kjh_ez7_I');self.assertFalse(errors(ch,ROOT));m=next(m for m in p['mentions']if m['surface']=='江湛');m['person_id']=ids['湛'];self.assertTrue(errors(ch,ROOT))
 
     def test_sibling_order_and_execution_witnesses(self):
         for work,number in [('nanshi','024'),('nanqishu','042')]:

@@ -387,6 +387,7 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 
 </style>
 <!-- end initial styles -->
+<link rel="stylesheet" href="assets/ren-wen.css">
 </head>
 <body class="library-home">
 <script>if (location.hash) document.body.classList.remove('library-home');</script>
@@ -394,9 +395,11 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 <header class="masthead">
 <a aria-label="人文首頁" class="brand" data-i18n-aria-label="Ren-Wen home" href="./"><span lang="zh-Hant">人文</span><span>REN-WEN<small><span data-i18n="People through texts. Texts in context.">以文識人，因人讀文。</span></small></span></a>
 <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
-    <a href="./?section=sources" aria-current="page"><span data-i18n="Book catalogue">史書目錄</span></a>
+    <a href="./?section=people"><span data-i18n="People">人物</span></a>
+    <a href="./?section=sources"><span data-i18n="Texts">文獻</span></a>
+    <a href="timeline.html#qvt_eq1_lcf_AIJBAZA"><span data-i18n="Family timeline">世系圖</span></a>
     <a href="shiji.html#category=biao"><span data-i18n="Historical tables">年表</span></a>
-    <a href="cbr.html"><span data-i18n="Person index">人物索引</span></a>
+    <a href="inscriptions.html"><span data-i18n="Excavated inscriptions">出土銘刻</span></a>
     <details class="public-more">
       <summary><span data-i18n="More indexes">更多索引</span></summary>
       <div>
@@ -412,20 +415,54 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
   </nav>
 <small data-release-info class="release-info">r2026.09.09</small></header>
 <main id="home-library">
-<section id="published-sources" aria-labelledby="home-title">
-  <div class="catalogue-heading"><div>
-    <h1 id="home-title" data-i18n="Book catalogue">史書目錄</h1>
-    <p class="home-lead" data-i18n="Choose a work to browse its volumes and read the collected passages.">選一部書，循卷目讀原文。</p>
-  </div><label class="home-search" for="book-query"><span data-i18n="Find a title or author">搜尋書名或作者</span>
-    <input type="search" id="book-query" autocomplete="off" placeholder="例如：史記、陳壽" data-i18n-placeholder="e.g. 史記, 陳壽" aria-controls="home-source-catalog">
-  </label></div>
+<div class="rw-columns">
+  <section id="published-people" aria-labelledby="people-heading">
+    <div class="rw-heading">
+      <h1 id="people-heading"><a href="cbr.html"><span lang="zh-Hant">人</span><span data-i18n="People">人物</span></a></h1>
+      <a href="cbr.html" id="rw-population" data-i18n="Person index">人物索引</a>
+    </div>
+    <form class="rw-search" action="cbr.html" role="search">
+      <label for="rw-name" data-i18n="Search people, names or ID">搜尋人物、異名或 ID</label>
+      <input type="search" id="rw-name" name="q" autocomplete="off" placeholder="姓名、異名或 CBR ID" data-i18n-placeholder="Name, alias or CBR ID" aria-controls="rw-people">
+      <button type="submit" aria-label="搜尋人物" data-i18n-aria-label="Search people">↗</button>
+    </form>
+    <nav class="rw-quick">
+      <a href="timeline.html#qvt_eq1_lcf_AIJBAZA" data-i18n="Family timeline">世系圖</a>
+      <a href="tang-families.html" data-i18n="Tang family studies">唐代家族考讀</a>
+      <a href="portraits.html" data-i18n="Paintings and photographs">繪畫與照片</a>
+      <a href="library.html" data-i18n="Qing biographies">清代人物傳記</a>
+    </nav>
+    <div id="rw-people" aria-live="polite"></div>
+    <details id="rw-concordance">
+      <summary data-i18n="People in the sources">人物與出處</summary>
+      <div class="rw-examples">
+        <button type="button" data-person="qvt_eq1_lcf_AIJBAZA">蕭銳</button>
+        <button type="button" data-person="tp8_bk2_zv1_D">獨孤藏</button>
+        <button type="button" data-person="7r6_k52_qji_ABDBAAA">王玉龜</button>
+        <button type="button" data-person="yqp_nlb_p1p_A">劉邦</button>
+      </div>
+      <div id="rw-witnesses" aria-live="polite"></div>
+    </details>
+  </section>
+  <section id="published-sources" aria-labelledby="home-title">
+    <div class="rw-heading">
+      <h1 id="home-title"><a href="?section=sources"><span lang="zh-Hant">文</span><span data-i18n="Texts">文獻</span></a></h1>
+      <span id="home-source-total" role="status"></span>
+    </div>
+    <label class="rw-search" for="book-query"><span data-i18n="Find a title or author">搜尋書名或作者</span>
+      <input type="search" id="book-query" autocomplete="off" placeholder="書名、作者或篇名" data-i18n-placeholder="Work, author or chapter title" aria-controls="home-source-catalog rw-chapters">
+    </label>
+    <div id="rw-chapters"></div>
   <nav class="home-topic-links" aria-label="按文獻類別瀏覽" data-i18n-aria-label="Browse by collection">
     <a href="?section=early" data-i18n="Early histories">秦漢經史與通史</a>
     <a href="?section=medieval" data-i18n="Three Kingdoms through the Southern and Northern Dynasties">三國兩晉南北朝</a>
     <a href="?section=later" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</a>
-    <a href="?section=other" data-i18n="Epitaphs, genealogies and reference works">墓誌、譜系與參考文獻</a>
+    <a href="chancellors.html" data-i18n="Tang chancellor genealogies">唐宰相世系表</a>
+    <a href="?section=epitaphs" data-i18n="Epitaphs">墓誌</a>
+    <a href="?section=other" data-i18n="Other works and sources">其他著作與文獻</a>
+    <a href="siku.html">四庫全書總目提要</a>
   </nav>
-  <div class="catalogue-status"><span id="home-source-total" role="status"></span></div>
+
   <div id="home-source-catalog"><!-- published book catalogue -->
 <section class="home-source-group" id="home-sources-early">
     <h2><span lang="zh-Hant" data-i18n="Early histories and chronological works">秦漢經史與編年通史</span></h2>
@@ -440,7 +477,7 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
     </article><article class="home-source-card" data-work="w-zizhitongjian">
       <h3><a href="reader.html#work=w-zizhitongjian">《資治通鑑》</a></h3>
       <p class="home-source-author">司馬光</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:30}">30 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:45}">45 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-zuozhuan-zhushu">
       <h3><a href="reader.html#work=w-zuozhuan-zhushu">《春秋左傳注疏》</a></h3>
       <p class="home-source-author">杜預注；陸德明音義；孔穎達疏</p>
@@ -448,77 +485,77 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
     </article><article class="home-source-card" data-work="w-houhanshu">
       <h3><a href="reader.html#work=w-houhanshu">《後漢書》</a></h3>
       <p class="home-source-author">范曄</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:35}">35 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:42}">42 項原文／選錄</span></p>
     </article></div>
   </section><section class="home-source-group" id="home-sources-medieval">
     <h2><span lang="zh-Hant" data-i18n="Three Kingdoms, Jin and Northern and Southern Dynasties">三國兩晉南北朝</span></h2>
     <div class="home-source-grid"><article class="home-source-card" data-work="w-sanguozhi">
       <h3><a href="reader.html#work=w-sanguozhi">《三國志》</a></h3>
       <p class="home-source-author">陳壽</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:186}">186 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:188}">188 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-jinshu">
       <h3><a href="reader.html#work=w-jinshu">《晉書》</a></h3>
       <p class="home-source-author">房玄齡等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:438}">438 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:446}">446 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-songshu">
       <h3><a href="reader.html#work=w-songshu">《宋書》</a></h3>
       <p class="home-source-author">沈約</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:253}">253 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:255}">255 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-nanqishu">
       <h3><a href="reader.html#work=w-nanqishu">《南齊書》</a></h3>
       <p class="home-source-author">蕭子顯</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:232}">232 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:233}">233 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-nanshi">
       <h3><a href="reader.html#work=w-nanshi">《南史》</a></h3>
       <p class="home-source-author">李延壽</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:253}">253 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:256}">256 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-weishu-weishou">
       <h3><a href="reader.html#work=w-weishu-weishou">《魏書》</a></h3>
       <p class="home-source-author">魏收（傳世本題署）</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:23}">23 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:30}">30 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-beishi">
       <h3><a href="reader.html#work=w-beishi">《北史》</a></h3>
       <p class="home-source-author">李延壽（傳世本題署）</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:28}">28 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:52}">52 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-liangshu">
       <h3><a href="reader.html#work=w-liangshu">《梁書》</a></h3>
       <p class="home-source-author">姚思廉</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:131}">131 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:139}">139 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-chenshu">
       <h3><a href="reader.html#work=w-chenshu">《陳書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:69}">69 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:72}">72 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-beiqishu">
       <h3><a href="reader.html#work=w-beiqishu">《北齊書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:4}">4 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-zhoushu">
       <h3><a href="reader.html#work=w-zhoushu">《周書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:17}">17 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:39}">39 項原文／選錄</span></p>
     </article></div>
   </section><section class="home-source-group" id="home-sources-later">
     <h2><span lang="zh-Hant" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</span></h2>
     <div class="home-source-grid"><article class="home-source-card" data-work="w-xintangshu">
       <h3><a href="reader.html#work=w-xintangshu">《新唐書》</a></h3>
       <p class="home-source-author">歐陽修、宋祁等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:8}">8 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:74}">74 項原文／選錄</span></p><a href="chancellors.html"><span lang="zh-Hant" data-i18n="Tang chancellor genealogies">唐宰相世系表</span> →</a>
     </article><article class="home-source-card" data-work="w-suishu">
       <h3><a href="reader.html#work=w-suishu">《隋書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:35}">35 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:62}">62 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-jiutangshu">
       <h3><a href="reader.html#work=w-jiutangshu">《舊唐書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:46}">46 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:104}">104 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-jiuwudaishi">
       <h3><a href="reader.html#work=w-jiuwudaishi">《舊五代史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="Source text not yet imported">正文尚未收錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-xinwudaishi">
       <h3><a href="reader.html#work=w-xinwudaishi">《新五代史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="Source text not yet imported">正文尚未收錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-songshi">
       <h3><a href="reader.html#work=w-songshi">《宋史》</a></h3>
       <p class="home-source-author"></p>
@@ -540,43 +577,207 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <p class="home-source-author"></p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:24}">24 項原文／選錄</span></p>
     </article></div>
-  </section><section class="home-source-group" id="home-sources-other">
-    <h2><span lang="zh-Hant" data-i18n="Epitaphs, genealogies and reference works">墓誌、譜系與參考文獻</span></h2>
+  </section><details class="home-source-group" id="home-sources-epitaphs">
+    <summary><h2><span lang="zh-Hant" data-i18n="Epitaphs">墓誌</span> <small><span lang="zh-Hant" data-i18n="{count} entries" data-i18n-params="{&quot;count&quot;:57}">57 項</span></small></h2></summary>
+    <p><span lang="zh-Hant" data-i18n="Received texts and excavated inscriptions">傳世文集與出土銘刻</span></p>
+    <ul class="epitaph-highlights"><li data-epitaph="epitaph-liumeizi"><details>
+      <summary>劉媚子墓誌 <small class="version-count"><span lang="zh-Hant" data-i18n="{count} versions" data-i18n-params="{&quot;count&quot;:2}">2 種版本</span></small>
+        <small class="version-types"><span lang="zh-Hant" data-i18n="Excavated stone">出土石本</span> · <span lang="zh-Hant" data-i18n="Excavated brick">出土磚本</span></small>
+      </summary>
+      <div class="epitaph-versions"><div data-work="w-epitaph-liumeizi-stone">
+        <a href="reader.html#work=w-epitaph-liumeizi-stone">劉媚子石墓誌</a>
+        <small>南京象山 M9 · 石本 · 《故宮學刊》2016 年表一第19號</small>
+      </div><div data-work="w-epitaph-liumeizi-brick">
+        <a href="reader.html#work=w-epitaph-liumeizi-brick">劉媚子磚墓誌</a>
+        <small>南京象山 M9 · 磚本 · 《故宮學刊》2016 年表一第18號，末欄待核</small>
+      </div></div>
+    </details></li><li data-epitaph="epitaph-dugu-shenshu"><details>
+      <summary>獨孤申叔墓誌 <small class="version-count"><span lang="zh-Hant" data-i18n="{count} versions" data-i18n-params="{&quot;count&quot;:2}">2 種版本</span></small>
+        <small class="version-types">柳宗元 · <span lang="zh-Hant" data-i18n="Received text">傳世本</span> · <span lang="zh-Hant" data-i18n="Excavated stone">出土石本</span></small>
+      </summary>
+      <div class="epitaph-versions"><div data-source="dugu-shenshu-quantangwen-588">
+        <a href="https://zh.wikisource.org/w/index.php?oldid=14200564#%E4%BA%A1%E5%8F%8B%E6%95%85%E7%A7%98%E6%9B%B8%E7%9C%81%E6%A0%A1%E6%9B%B8%E9%83%8E%E7%8D%A8%E5%AD%A4%E5%90%9B%E5%A2%93%E7%A2%A3">亡友故秘書省校書郎獨孤君墓碣 ↗</a>
+        <small>《全唐文》卷五百八十八 · 末段友人名作「李行諶」</small>
+      </div><div data-source="dugu-shenshu-changan-1999">
+        <a href="https://ir.lib.shimane-u.ac.jp/40685/files/10066#page=4">唐故祕書省校書郎獨孤君墓志 ↗</a>
+        <small>1999 年長安縣出土，西安碑林博物館藏 · 戸崎哲彦，頁2–4，錄作「李行純」</small><span lang="zh-Hant" data-i18n="Published comparison · rubbing not checked">據研究所引，未核拓片</span>
+      </div></div>
+    </details></li></ul>
+    <ul><li data-work="w-epitaph-wangminzhi">
+      <a href="reader.html#work=w-epitaph-wangminzhi">王閩之墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-yangshu">
+      <a href="reader.html#work=w-epitaph-yangshu">楊舒墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wangyi">
+      <a href="reader.html#work=w-epitaph-wangyi">王翊墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wanglingyuan">
+      <a href="reader.html#work=w-epitaph-wanglingyuan">王令媛墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-yuanzhan">
+      <a href="reader.html#work=w-epitaph-yuanzhan">元湛墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-cuihong">
+      <a href="reader.html#work=w-epitaph-cuihong">崔鴻墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-cuihun">
+      <a href="reader.html#work=w-epitaph-cuihun">崔混墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wenqiao">
+      <a href="reader.html#work=w-epitaph-wenqiao">溫嶠墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wenshizhi">
+      <a href="reader.html#work=w-epitaph-wenshizhi">溫式之墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-shixian">
+      <a href="reader.html#work=w-epitaph-shixian">晉城陽簡侯石尠墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-shiding">
+      <a href="reader.html#work=w-epitaph-shiding">處士石定墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wangjianzhi">
+      <a href="reader.html#work=w-epitaph-wangjianzhi">王建之墓誌</a>
+      <small></small>
+    </li><li data-work="w-inscription-guyuan-m3-brick">
+      <a href="reader.html#work=w-inscription-guyuan-m3-brick">戴雙受墓磚</a>
+      <small></small>
+    </li><li data-work="w-inscription-guyuan-m3-cover">
+      <a href="reader.html#work=w-inscription-guyuan-m3-cover">戴□福母塚蓋磚</a>
+      <small></small>
+    </li><li data-work="w-inscription-dengcun-shangguan">
+      <a href="reader.html#work=w-inscription-dengcun-shangguan">上官氏墓誌</a>
+      <small></small>
+    </li><li data-work="w-lu-regent-epitaph">
+      <a href="reader.html#work=w-lu-regent-epitaph">皇明監國魯王壙誌</a>
+      <small>朱術桂等</small>
+    </li><li data-work="w-epitaph-yongtai">
+      <a href="reader.html#work=w-epitaph-yongtai">大唐永泰公主誌</a>
+      <small>徐彥伯</small>
+    </li><li data-work="w-epitaph-duguxin">
+      <a href="reader.html#work=w-epitaph-duguxin">獨孤信墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-lijiancheng">
+      <a href="reader.html#work=w-epitaph-lijiancheng">李建成墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-changle">
+      <a href="reader.html#work=w-epitaph-changle">長樂公主墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-duanjianbi">
+      <a href="reader.html#work=w-epitaph-duanjianbi">邳國夫人段氏墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wenan">
+      <a href="reader.html#work=w-epitaph-wenan">文安縣主墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-xuechongjian">
+      <a href="reader.html#work=w-epitaph-xuechongjian">薛崇簡墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-xuechongyun">
+      <a href="reader.html#work=w-epitaph-xuechongyun">薛崇允墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-lizhen">
+      <a href="reader.html#work=w-epitaph-lizhen">越王李貞墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-runan">
+      <a href="reader.html#work=w-epitaph-runan">汝南公主墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-doudan">
+      <a href="reader.html#work=w-epitaph-doudan">竇誕墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-tangjian">
+      <a href="reader.html#work=w-epitaph-tangjian">唐儉墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-litiao">
+      <a href="reader.html#work=w-epitaph-litiao">故周大將軍汝南郡公徒何府君墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-douluxian">
+      <a href="reader.html#work=w-epitaph-douluxian">大隋故通議大夫大理卿楚國公墓誌銘</a>
+      <small></small>
+    </li><li data-work="w-epitaph-liuyingdao">
+      <a href="reader.html#work=w-epitaph-liuyingdao">大唐故秘書少監劉府君墓志銘並序</a>
+      <small></small>
+    </li><li data-work="w-epitaph-liwanshun">
+      <a href="reader.html#work=w-epitaph-liwanshun">大唐故聞喜縣主墓志</a>
+      <small></small>
+    </li><li data-work="w-epitaph-xiaochuren">
+      <a href="reader.html#work=w-epitaph-xiaochuren">蕭處仁墓誌</a>
+      <small>蕭士明</small>
+    </li><li data-work="w-epitaph-luwan">
+      <a href="reader.html#work=w-epitaph-luwan">盧婉墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-lufu">
+      <a href="reader.html#work=w-epitaph-lufu">盧甫墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-simalu">
+      <a href="reader.html#work=w-epitaph-simalu">司馬公夫人盧氏墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-luyoudu">
+      <a href="reader.html#work=w-epitaph-luyoudu">盧友度墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-peishouer">
+      <a href="reader.html#work=w-epitaph-peishouer">裴首兒墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wangzhangsun">
+      <a href="reader.html#work=w-epitaph-wangzhangsun">王美暢夫人長孫氏墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-douhansheng">
+      <a href="reader.html#work=w-epitaph-douhansheng">竇含生墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-doulukuan">
+      <a href="reader.html#work=w-epitaph-doulukuan">芮定公豆盧寬碑</a>
+      <small></small>
+    </li><li data-work="w-epitaph-douluqinwang">
+      <a href="reader.html#work=w-epitaph-douluqinwang">豆盧欽望碑</a>
+      <small></small>
+    </li><li data-work="w-epitaph-doulu-guifei">
+      <a href="reader.html#work=w-epitaph-doulu-guifei">睿宗豆盧貴妃墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-doulu-guifei-lineage">
+      <a href="reader.html#work=w-epitaph-doulu-guifei-lineage">睿宗豆盧貴妃墓誌世系異錄</a>
+      <small></small>
+    </li><li data-work="w-epitaph-hebaliang">
+      <a href="reader.html#work=w-epitaph-hebaliang">賀拔亮墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-lishangdan">
+      <a href="reader.html#work=w-epitaph-lishangdan">李尚旦墓誌</a>
+      <small></small>
+    </li><li data-work="w-epitaph-cuidoulu">
+      <a href="reader.html#work=w-epitaph-cuidoulu">岐王府祭酒崔公豆盧夫人墓誌</a>
+      <small></small>
+    </li><li data-source="s-hanyu-lidaogu-muzhiming">
+      <a href="https://zh.wikisource.org/w/index.php?oldid=1614621#%E5%94%90%E6%95%85%E6%98%AD%E6%AD%A6%E6%A0%A1%E5%B0%89%E5%AE%88%E5%B7%A6%E9%87%91%E5%90%BE%E8%A1%9B%E5%B0%87%E8%BB%8D%E6%9D%8E%E5%85%AC%E5%A2%93%E8%AA%8C%E9%8A%98">唐故昭武校尉守左金吾衛將軍李公墓誌銘 ↗</a>
+      <small>韓愈 《昌黎先生集》卷三十二</small>
+    </li><li data-source="s-hanyu-liu-zongyuan-muzhiming">
+      <a href="https://zh.wikisource.org/w/index.php?oldid=2124026">柳子厚墓誌銘 ↗</a>
+      <small>韓愈 《全唐文》卷五百六十三</small>
+    </li><li data-source="s-hanyu-zhengqun-muzhiming">
+      <a href="https://zh.wikisource.org/w/index.php?oldid=1614621#%E5%94%90%E6%95%85%E6%9C%9D%E6%95%A3%E5%A4%A7%E5%A4%AB%E5%B0%9A%E6%9B%B8%E5%BA%AB%E9%83%A8%E9%83%8E%E4%B8%AD%E9%84%AD%E5%90%9B%E5%A2%93%E8%AA%8C%E9%8A%98">唐故朝散大夫尚書庫部郎中鄭君墓誌銘 ↗</a>
+      <small>韓愈 《昌黎先生集》卷三十二</small>
+    </li><li data-source="s-huangfushi-hanyu-muzhiming">
+      <a href="https://zh.wikisource.org/w/index.php?oldid=2632494">韓文公墓誌銘（並序） ↗</a>
+      <small>皇甫湜 《全唐文》卷六百八十七</small>
+    </li><li data-source="caozhuang-m1">
+      <a href="inscriptions.html#caozhuang-m1">隋煬帝墓誌</a>
+      <small><span lang="zh-Hant" data-i18n="Catalogue only">僅有著錄</span></small>
+    </li><li data-source="qianliu-m2">
+      <a href="inscriptions.html#qianliu-m2">顧忖墓誌</a>
+      <small><span lang="zh-Hant" data-i18n="Catalogue only">僅有著錄</span></small>
+    </li><li data-source="liangjiazhuang-epitaph">
+      <a href="inscriptions.html#liangjiazhuang-epitaph">李靜訓墓誌</a>
+      <small><span lang="zh-Hant" data-i18n="Catalogue only">僅有著錄</span></small>
+    </li><li data-source="c-quantangwen-396-lanling">
+      <a href="reader.html#work=w-quantangwen&amp;chapter=c-quantangwen-396-lanling">大唐濟度寺故大德比邱尼惠源和尚神空誌銘</a>
+      <small>楊休烈 《全唐文》卷三九六</small>
+    </li></ul>
+  </details><section class="home-source-group" id="home-sources-other">
+    <h2><span lang="zh-Hant" data-i18n="Other works and sources">其他著作與文獻</span></h2>
     <div class="home-source-grid"><article class="home-source-card" data-work="w-gujin-tongxingminglu">
       <h3><a href="reader.html#work=w-gujin-tongxingminglu">《古今同姓名錄》</a></h3>
       <p class="home-source-author">傳梁元帝撰、唐陸善經續、元葉森補（依WYG卷題，原本未校）</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wangminzhi">
-      <h3><a href="reader.html#work=w-epitaph-wangminzhi">《王閩之墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-yangshu">
-      <h3><a href="reader.html#work=w-epitaph-yangshu">《楊舒墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wangyi">
-      <h3><a href="reader.html#work=w-epitaph-wangyi">《王翊墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wanglingyuan">
-      <h3><a href="reader.html#work=w-epitaph-wanglingyuan">《王令媛墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-yuanzhan">
-      <h3><a href="reader.html#work=w-epitaph-yuanzhan">《元湛墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-cefu-yuangui">
       <h3><a href="reader.html#work=w-cefu-yuangui">《冊府元龜》</a></h3>
       <p class="home-source-author">王欽若等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-cuihong">
-      <h3><a href="reader.html#work=w-epitaph-cuihong">《崔鴻墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-cuihun">
-      <h3><a href="reader.html#work=w-epitaph-cuihun">《崔混墓誌》</a></h3>
-      <p class="home-source-author"></p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-shishuoxinyu">
       <h3><a href="reader.html#work=w-shishuoxinyu">《世說新語》</a></h3>
@@ -610,14 +811,6 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <h3><a href="reader.html#work=w-gujin-xingshi-shu-bianzheng">《古今姓氏書辯證》</a></h3>
       <p class="home-source-author">鄧名世</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wenqiao">
-      <h3><a href="reader.html#work=w-epitaph-wenqiao">《溫嶠墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wenshizhi">
-      <h3><a href="reader.html#work=w-epitaph-wenshizhi">《溫式之墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-wenxuan">
       <h3><a href="reader.html#work=w-wenxuan">《昭明文選》</a></h3>
       <p class="home-source-author">蕭統編</p>
@@ -626,40 +819,8 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <h3><a href="reader.html#work=w-jiankang-shilu">《建康實錄》</a></h3>
       <p class="home-source-author">許嵩</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:3}">3 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-shixian">
-      <h3><a href="reader.html#work=w-epitaph-shixian">《晉城陽簡侯石尠墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-shiding">
-      <h3><a href="reader.html#work=w-epitaph-shiding">《處士石定墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wangjianzhi">
-      <h3><a href="reader.html#work=w-epitaph-wangjianzhi">《王建之墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-liumeizi-stone">
-      <h3><a href="reader.html#work=w-epitaph-liumeizi-stone">《劉媚子石墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-liumeizi-brick">
-      <h3><a href="reader.html#work=w-epitaph-liumeizi-brick">《劉媚子磚墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-inscription-guyuan-m3-brick">
-      <h3><a href="reader.html#work=w-inscription-guyuan-m3-brick">《戴雙受墓磚》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-inscription-guyuan-m3-cover">
-      <h3><a href="reader.html#work=w-inscription-guyuan-m3-cover">《戴□福母塚蓋磚》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-inscription-xianshu-m5-deed">
       <h3><a href="reader.html#work=w-inscription-xianshu-m5-deed">《羅道訓買地券》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-inscription-dengcun-shangguan">
-      <h3><a href="reader.html#work=w-inscription-dengcun-shangguan">《上官氏墓誌》</a></h3>
       <p class="home-source-author"></p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-inscription-liangjiazhuang-coffin">
@@ -670,10 +831,6 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <h3><a href="reader.html#work=w-qingshigao">《清史稿》</a></h3>
       <p class="home-source-author">趙爾巽等</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:36}">36 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-lu-regent-epitaph">
-      <h3><a href="reader.html#work=w-lu-regent-epitaph">《皇明監國魯王壙誌》</a></h3>
-      <p class="home-source-author">朱術桂等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-nanjiangyishi">
       <h3><a href="reader.html#work=w-nanjiangyishi">《南疆繹史勘本》</a></h3>
       <p class="home-source-author">溫睿臨原本，李瑤勘本</p>
@@ -686,39 +843,39 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <h3><a href="reader.html#work=w-xuhouhanshu-haojing">《續後漢書》</a></h3>
       <p class="home-source-author">郝經</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-yongtai">
-      <h3><a href="reader.html#work=w-epitaph-yongtai">《大唐永泰公主誌》</a></h3>
-      <p class="home-source-author">徐彥伯</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-duguxin">
-      <h3><a href="reader.html#work=w-epitaph-duguxin">《獨孤信墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-lijiancheng">
-      <h3><a href="reader.html#work=w-epitaph-lijiancheng">《李建成墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-changle">
-      <h3><a href="reader.html#work=w-epitaph-changle">《長樂公主墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-duanjianbi">
-      <h3><a href="reader.html#work=w-epitaph-duanjianbi">《邳國夫人段氏墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-epitaph-wenan">
-      <h3><a href="reader.html#work=w-epitaph-wenan">《文安縣主墓誌》</a></h3>
-      <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article><article class="home-source-card" data-work="w-tanghuiyao">
       <h3><a href="reader.html#work=w-tanghuiyao">《唐會要》</a></h3>
       <p class="home-source-author">王溥</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:6}">6 項原文／選錄</span></p>
+    </article><article class="home-source-card" data-work="w-quantangwen">
+      <h3><a href="reader.html#work=w-quantangwen">《全唐文》</a></h3>
+      <p class="home-source-author">董誥等編</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:13}">13 項原文／選錄</span></p>
+    </article><article class="home-source-card" data-work="w-liuyizhiyilu">
+      <h3><a href="reader.html#work=w-liuyizhiyilu">《六藝之一錄》</a></h3>
+      <p class="home-source-author">倪濤</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+    </article><article class="home-source-card" data-work="w-jinshilu">
+      <h3><a href="reader.html#work=w-jinshilu">《金石錄》</a></h3>
+      <p class="home-source-author">趙明誠</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+    </article><article class="home-source-card" data-work="w-douluen-inscription">
+      <h3><a href="reader.html#work=w-douluen-inscription">《周少保幽州刺史豆盧公之碑》</a></h3>
+      <p class="home-source-author">庾信</p>
       <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
     </article></div>
   </section>
-<!-- end published book catalogue --></div>
+<!-- end published book catalogue -->
+<section class="home-source-group" id="home-sources-bibliography">
+  <h2 data-i18n="Bibliographies">目錄學</h2>
+  <article class="home-source-card" data-source="w-siku-zongmu">
+    <h3><a href="siku.html">《欽定四庫全書總目提要》</a></h3>
+    <p class="home-source-author">永瑢、紀昀等 · 浙本 · 史部正史類 · 卷四十五、四十六</p>
+  </article>
+</section></div>
 <p><a href="inscriptions.html">出土銘刻與發掘報告目錄</a></p>
-</section>
+  </section>
+</div>
 <section class="home-qing"><div><h2 data-i18n="Qing biographies">清代人物傳記</h2><p data-i18n="Browse ECCP biographies and linked Qing materials. This collection has its own biography catalog.">瀏覽《清代名人傳略》（ECCP）及相關清代史料，另有獨立傳記目錄。</p></div><a href="library.html" data-i18n="Browse all biographies">傳記目錄</a><a href="./#eccp-zeng-guofan">曾國藩</a></section>
 
 <footer class="home-footer"><p data-i18n="A reading unit may be a complete biography or a cited excerpt. The catalog states its exact scope.">各項可能是完整本傳或引用選段；具體範圍以篇目說明為準。</p><p data-i18n="Text editions are being migrated to the Wuyingdian editions. Existing witnesses retain their actual edition labels; migration is not yet complete.">傳世史書正改採武英殿本。現存見證仍依實際版本標示，底本遷移尚未完成。</p><p data-i18n="Imported text and provisional identification do not mean completed scholarly review.">已匯入文本與暫定身份，不表示學術覆核已完成。</p></footer>

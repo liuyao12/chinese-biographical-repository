@@ -2,6 +2,12 @@
 
 
 def non_parental_relation_valid(assertion, paragraphs, assertions=None):
+    if assertion.get('qualifiers', {}).get('care_basis') == 'named_child_care':
+        try:
+            from scripts.continued_adoption import care_valid
+        except ImportError:
+            from continued_adoption import care_valid
+        return care_valid(assertion, paragraphs)
     if assertion.get('qualifiers', {}).get('succession_kind') == 'chen023_nephew_as_heir':
         try: from scripts.chenshu023_shenjunli import succession_valid
         except ImportError: from chenshu023_shenjunli import succession_valid

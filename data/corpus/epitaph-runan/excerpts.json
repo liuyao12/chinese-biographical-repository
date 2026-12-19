@@ -1,0 +1,88 @@
+{
+  "format_version": "0.2",
+  "record_type": "marked_chapter",
+  "id": "c-epitaph-runan-excerpts",
+  "work_id": "w-epitaph-runan",
+  "book_id": "b-epitaph-runan-excerpts",
+  "source_id": "s-epitaph-runan-excerpts",
+  "title": "汝南公主墓誌",
+  "source": {
+    "title": "汝南公主墓誌",
+    "provider": "維基文庫固定修訂 486699",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=486699",
+    "permalink": "https://zh.wikisource.org/w/index.php?oldid=486699",
+    "revision_id": null,
+    "accessed_on": "2026-12-17",
+    "edition": "維基文庫《全唐文》卷九九四所引〈大唐故汝南公主墓誌〉，未核墨跡或刻石。",
+    "extent": "《全唐文》卷九九四所收傳本，原署闕名，保留未填之姓名與冊封年月。末段日期下有闕文，不據以判定卒日。",
+    "text_scope": "partial_chapter",
+    "image_verified": false,
+    "review_status": "text_checked",
+    "rights": "僅收公版古代碑誌節錄；不收錄現代文章或圖版。",
+    "license_scope": "classical_inscription_text_only",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "normalization": {
+      "character_conversion": "保留所用見證字形與缺字符號；人物標籤使用繁體。",
+      "extraction_note": "取固定修訂正文首段，保留闕字標記。"
+    },
+    "transcription_witness": {
+      "kind": "published_web_inscription_excerpts",
+      "reported_transcription_author": "維基文庫固定修訂 486699",
+      "original_stone_or_rubbing_image_verified": false,
+      "excavation_publication_plate_verified": false,
+      "passage_fingerprints": [
+        {
+          "paragraph_id": "c-epitaph-runan-excerpts:p000",
+          "locus": "起公主諱至車服徽章事優前典。",
+          "sha256": "e67a2ba7a686a0606c0045c54b8b67c41f84c7d20653994d513bbfa3beffabc6"
+        }
+      ]
+    }
+  },
+  "annotation": {
+    "status": "in_progress",
+    "completion_note": "《全唐文》卷九九四所收傳本，原署闕名，保留未填之姓名與冊封年月。末段日期下有闕文，不據以判定卒日。",
+    "epitaph_fact_binding": {
+      "kind": "guanlong_marriage_excerpts",
+      "layout": "runan"
+    },
+    "reviewer": "Codex（AI代理）",
+    "human_reviewed": false,
+    "model": null
+  },
+  "paragraphs": [
+    {
+      "id": "c-epitaph-runan-excerpts:p000",
+      "text": "公主諱（闕）字（闕）隴西狄道人，皇帝之第三女也。天潢疏潤，圓折浮夜光之采；若木分暉，穠華照朝陽之色，故能聰穎外發，閑明內映。訓範生知，尚觀箴於女史；言容成則，猶習禮於公宮。至於怡色就養，佩分晨省，敬愛兼極，左右無方。加以學殫綈素，藝兼鞶紩，令問芳猷，儀型閨閫。某年某月，有詔封汝南郡公主，錫重圭瑞，禮崇湯沐，車服徽章，事優前典。",
+      "text_layer": "epitaph_as_modernly_transcribed",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-epitaph-runan-excerpts:p000:m0016",
+          "start": 16,
+          "end": 18,
+          "surface": "皇帝",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИ",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "誌末明記貞觀，與《新唐書》太宗公主傳相核。"
+        },
+        {
+          "id": "c-epitaph-runan-excerpts:p000:m0138",
+          "start": 138,
+          "end": 143,
+          "surface": "汝南郡公主",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИO",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "誌題、皇帝之第三女與封號互證，姓名未填。"
+        }
+      ],
+      "witness_locator": {
+        "locus": "起公主諱至車服徽章事優前典。",
+        "selected_text_sha256": "e67a2ba7a686a0606c0045c54b8b67c41f84c7d20653994d513bbfa3beffabc6"
+      }
+    }
+  ],
+  "text_sha256": "e67a2ba7a686a0606c0045c54b8b67c41f84c7d20653994d513bbfa3beffabc6"
+}

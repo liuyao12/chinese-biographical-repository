@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "7y2_w80_i71_B",
+  "canonical_person_id": "7y2_w80_i71_B",
+  "label": "司馬鬱〔淮南王允子、嗣柬〕",
+  "identity_note": "司馬鬱〔淮南王允子、嗣柬〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "鬱"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 64,
+      "category": "",
+      "title": "晉書卷六十四·司馬柬",
+      "paragraph_id": "c-jinshu-064-simajian:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-064-simajian:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-064-simajian:p003:m0044"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-064-simajian:p003:m0044": "c-jinshu-064-simajian:p003"
+      },
+      "mention_id": "c-jinshu-064-simajian:p003:m0044",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-064-simajian:p003:m0044",
+          "mention_ids": [
+            "c-jinshu-064-simajian:p003:m0044"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-064",
+      "chapter_id": "c-jinshu-064-simajian",
+      "source_id": "s-jinshu-064-simajian-ws2622004",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/064-simajian.json",
+      "quote_span": [
+        9,
+        86
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-064-simajian",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-064",
+      "source_id": "s-jinshu-064-simajian-ws2622004",
+      "chapter_ref": "data/corpus/jinshu/064-simajian.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin064-qinjian-yu-father",
+      "subject_person_id": "7y2_w80_i71_B",
+      "object_person_id": "7y2_w80_i71",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "淮南王允子鬱"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-064",
+          "chapter_id": "c-jinshu-064-simajian",
+          "source_id": "s-jinshu-064-simajian-ws2622004",
+          "paragraph_id": "c-jinshu-064-simajian:p003",
+          "subject_person_mention_id": "c-jinshu-064-simajian:p003:m0044",
+          "object_person_mention_id": "c-jinshu-064-simajian:p003:m0039",
+          "quote_passage_ref": "data/corpus/jinshu/064-simajian.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "淮南王允子鬱為秦王柬嗣。與簡文帝子鬱非同一人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "7y2_w80_i71": "司馬允〔淮南王、鎮東將軍〕",
+    "7y2_w80_i71_B": "司馬鬱〔淮南王允子、嗣柬〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "7y2_w80_i71_B"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin064-qinjian-yu-father",
+      "subject_person_id": "7y2_w80_i71_B",
+      "object_person_id": "7y2_w80_i71",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "淮南王允子鬱"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-064",
+          "chapter_id": "c-jinshu-064-simajian",
+          "source_id": "s-jinshu-064-simajian-ws2622004",
+          "paragraph_id": "c-jinshu-064-simajian:p003",
+          "subject_person_mention_id": "c-jinshu-064-simajian:p003:m0044",
+          "object_person_mention_id": "c-jinshu-064-simajian:p003:m0039",
+          "quote_passage_ref": "data/corpus/jinshu/064-simajian.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "淮南王允子鬱為秦王柬嗣。與簡文帝子鬱非同一人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

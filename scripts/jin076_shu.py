@@ -17,7 +17,7 @@ def yun_congbo_valid(assertion, paragraphs):
                 and e['paragraph_id'] == chap + ':' + key
                 and t.count(phrase) == 1 and e['quote'] == t
                 and assertion['predicate'] == 'agnatic_senior_kin'
-                and assertion['subject_person_id'] == child['person_id'] == 'a04_d8f_416'
+                and assertion['subject_person_id'] == child['person_id'] == '7r6_k52_qji_ABCAB'
                 and assertion['object_person_id'] == elder['person_id']
                 and assertion['qualifiers']['kinship_structure'] == dict(
                     lineage='paternal', generation_difference=-1, collateral=True, distance=None,

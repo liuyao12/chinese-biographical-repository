@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanqishu-043-jiangxiao-marriage',)
 F='source-evidence/nan023-jiangcontext/frames.json'
-FS='9db6af9a5f7a9792e18135e49edee74ff02d2b49b3ca444a7059e678be1d9e14'
+FS='96a91e50242eba44c3b5882d516af897cc661f8563b9aa9cd850f1eb9a67c50b'
 R='source-evidence/nan023-jiangcontext/reading.json'
 RS='b0491b912c95cd8c945b3b92a298853a64bf661a112b1e59904cf6c148c0e0c0'
 PROPOSALS={}

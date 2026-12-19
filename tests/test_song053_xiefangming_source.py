@@ -19,15 +19,15 @@ class FangmingSource(unittest.TestCase):
  def test_book053_other_source_preserved(self):
   old=J(ROOT/'corpus/songshu/053-yu-dengzhi.json');self.assertEqual(old['id'],'c-songshu-053-yu-dengzhi');w=next(x for x in J(ROOT/'registry/works.json')['works']if x['id']=='w-songshu');b=next(x for x in w['books']if x['number']==53);self.assertIn(old['id'],b['chapter_ids']);self.assertIn(C['id'],b['chapter_ids'])
  def test_existing_apr_and_issued_huilian(self):
-  ms=[m for p in C['paragraphs']for m in p['mentions']];self.assertTrue(any(m['surface']=='謝方明'and m['person_id']=='apr_7dg_tdd'for m in ms));self.assertTrue(any(m['surface']=='惠連'and m['person_id']=='apr_7dg_tdd_A'for m in ms))
+  ms=[m for p in C['paragraphs']for m in p['mentions']];self.assertTrue(any(m['surface']=='謝方明'and m['person_id']=='1a3_b0c_e6d_B'for m in ms));self.assertTrue(any(m['surface']=='惠連'and m['person_id']=='1a3_b0c_e6d_BA'for m in ms))
  def test_father_and_grandfather_not_swapped(self):
-  self.assertTrue(any(a['subject_person_id']=='apr_7dg_tdd'and a['predicate']=='father'and a['object_person_id']=='1a3_b0c_e6d'for a in A));self.assertTrue(any(a['subject_person_id']=='apr_7dg_tdd'and a['predicate']=='grandfather'and a['object_person_id']=='1b1_d4d_bb8'for a in A));self.assertFalse(any(a['subject_person_id']=='apr_7dg_tdd'and a['predicate']=='father'and a['object_person_id']=='1b1_d4d_bb8'for a in A))
- def test_no_direct_chong_father_tie_in_native(self):self.assertFalse(any(a['subject_person_id']=='1a3_b0c_e6d'and a['predicate']=='father'and a['object_person_id']=='1b1_d4d_bb8'for a in A))
+  self.assertTrue(any(a['subject_person_id']=='1a3_b0c_e6d_B'and a['predicate']=='father'and a['object_person_id']=='1a3_b0c_e6d'for a in A));self.assertTrue(any(a['subject_person_id']=='1a3_b0c_e6d_B'and a['predicate']=='grandfather'and a['object_person_id']=='aa6_83c_juy_F'for a in A));self.assertFalse(any(a['subject_person_id']=='1a3_b0c_e6d_B'and a['predicate']=='father'and a['object_person_id']=='aa6_83c_juy_F'for a in A))
+ def test_no_direct_chong_father_tie_in_native(self):self.assertFalse(any(a['subject_person_id']=='1a3_b0c_e6d'and a['predicate']=='father'and a['object_person_id']=='aa6_83c_juy_F'for a in A))
  def test_chong_provisional_and_dependent_nanshi(self):
   e=J(ROOT/'source-evidence/song053-chong-identity-review.json');self.assertEqual(e['status'],'editorial_provisional_identity_adoption');self.assertFalse(e['human_reviewed']);self.assertIn('非額外獨立',e['dependent_parallel']['note']);self.assertGreaterEqual(len(e['evidence']),4)
- def test_no_fangming_adoption(self):self.assertFalse(any(a['subject_person_id']=='apr_7dg_tdd'and a['predicate']=='adoptive_father'for a in A))
+ def test_no_fangming_adoption(self):self.assertFalse(any(a['subject_person_id']=='1a3_b0c_e6d_B'and a['predicate']=='adoptive_father'for a in A))
  def test_bofu_miao_not_father_or_son(self):
-  self.assertTrue(any(a['predicate']=='paternal_uncle'and a['object_person_id']=='1b1_d4d_bb8_A'for a in A));self.assertFalse(any(a['predicate']=='father'and a['object_person_id']=='1b1_d4d_bb8_A'for a in A))
+  self.assertTrue(any(a['predicate']=='paternal_uncle'and a['object_person_id']=='aa6_83c_juy_FA'for a in A));self.assertFalse(any(a['predicate']=='father'and a['object_person_id']=='aa6_83c_juy_FA'for a in A))
  def test_jingren_two_people(self):
   x=J(ROOT/'source-evidence/song053-xiejingren-name-bridge.json');pid=x['person_id'];self.assertNotEqual(pid,'740_57f_3ec');self.assertTrue(any(m['surface']=='景仁'and m['person_id']==pid for m in C['paragraphs'][0]['mentions']));self.assertTrue(any(m['surface']=='殷景仁'and m['person_id']=='740_57f_3ec'for m in C['paragraphs'][-1]['mentions']))
  def test_jingren_direct_name_bridge(self):
@@ -37,9 +37,9 @@ class FangmingSource(unittest.TestCase):
  def test_sister_no_shared_parents_invented(self):
   a=next(a for a in A if a['predicate']=='sister');self.assertNotIn('shared_father',a['qualifiers']);self.assertNotIn('shared_mother',a['qualifiers']);self.assertIsNone(a['qualifiers']['relative_birth_order']['younger_ordinal'])
  def test_huixuan_brother_not_son_or_heir(self):
-  x=next(a for a in A if a['predicate']=='brother');self.assertEqual(x['object_person_id'],'apr_7dg_tdd_A');self.assertFalse(any(a['subject_person_id']==x['subject_person_id']and a['predicate']in ['father','adoptive_father','ritual_successor_of']for a in A));self.assertIn('無子弟惠宣',C['paragraphs'][-1]['text'])
+  x=next(a for a in A if a['predicate']=='brother');self.assertEqual(x['object_person_id'],'1a3_b0c_e6d_BA');self.assertFalse(any(a['subject_person_id']==x['subject_person_id']and a['predicate']in ['father','adoptive_father','ritual_successor_of']for a in A));self.assertIn('無子弟惠宣',C['paragraphs'][-1]['text'])
  def test_bofu_older_than_father_is_typed_not_child_vs_uncle(self):
-  qs=J(ROOT/'source-evidence/song053-fangming-typed-proposals.json')['proposals'];q=next(x for x in qs if x['kind']=='paternal_uncle_older_than_named_father');c=q['proposed_constraint'];self.assertEqual((c['older_person_id'],c['younger_person_id'],c['operator']),('1b1_d4d_bb8_A','1a3_b0c_e6d','lt'));self.assertIsNone(c['older_ordinal']);self.assertIsNone(c['younger_ordinal']);self.assertEqual(q['status'],'not_imported')
+  qs=J(ROOT/'source-evidence/song053-fangming-typed-proposals.json')['proposals'];q=next(x for x in qs if x['kind']=='paternal_uncle_older_than_named_father');c=q['proposed_constraint'];self.assertEqual((c['older_person_id'],c['younger_person_id'],c['operator']),('aa6_83c_juy_FA','1a3_b0c_e6d','lt'));self.assertIsNone(c['older_ordinal']);self.assertIsNone(c['younger_ordinal']);self.assertEqual(q['status'],'not_imported')
  def test_bare_mother_and_huixuan_father_not_forced_by_model(self):
   qs=J(ROOT/'source-evidence/song053-fangming-typed-proposals.json')['proposals'];m=next(x for x in qs if x['kind']=='maternal_role_bare_unnamed_mother')['proposed_relationship'];self.assertIsNone(m['biological_mother']);self.assertIsNone(m['father_person_id']);self.assertTrue(any(x['kind']=='parent_through_younger_brother'and x['status']=='not_imported'for x in qs))
  def test_qinshu_no_absolute_order(self):self.assertTrue(all('birth_order'not in a['qualifiers']for a in A));self.assertTrue(all(a.get('qualifiers',{}).get('kinship_structure',{}).get('common_ancestor_person_id')is None for a in A))

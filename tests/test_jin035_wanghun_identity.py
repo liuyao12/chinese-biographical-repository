@@ -24,4 +24,4 @@ class WangHunIdentity(unittest.TestCase):
   self.assertNotIn('wqv_0yh_new',{p['id']for p in reg});self.assertIn('wqv_0yh_new',retired_person_ids(ROOT))
   aa=json.loads((ROOT/'corpus/jinshu/035-pei-family-assertions.json').read_text())['assertions']
   a=next(a for a in aa if a['id']=='a-jin035-pei-kai-wife-father')
-  self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),('5mr_fbg_vop','father','a8f_ec8_e74_AB'))
+  self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),('a8f_ec8_e74_ABD','father','a8f_ec8_e74_AB'))

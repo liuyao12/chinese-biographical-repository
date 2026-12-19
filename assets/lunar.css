@@ -1,0 +1,60 @@
+:root {color-scheme:light;--ink:#202e2d;--red:#913a2c;--line:#dcd9cd;--muted:#526763;--paper:#faf9f4;font:16px/1.65 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+* {box-sizing:border-box}
+body,h1,h2,p,blockquote {margin:0}
+a {color:var(--red);text-decoration-thickness:1px;text-underline-offset:.23em}
+header,main {max-width:1240px;margin:auto;padding:0 4vw}
+header {display:flex;align-items:center;gap:1.4em;min-height:4.5rem;border-bottom:1px solid var(--line);font-size:.9rem}
+header div {margin-left:auto}
+header a {text-decoration:none;color:var(--ink)}
+.brand,h1,h2,h3,blockquote,#months,#days {font-family:"Songti TC","Noto Serif TC",serif}
+.brand {font-weight:bold;font-size:1.55rem;color:var(--red);letter-spacing:.1em}
+h1 {font-size:clamp(2rem,4vw,3rem);letter-spacing:.06em;margin-top:.7em}
+.intro,.muted,footer,#status,.meta {color:var(--muted)}
+button,select {font:inherit;border:1px solid var(--line);border-radius:4px;color:inherit;background:#fffefa;cursor:pointer}
+button {padding:.4em .7em}
+button:hover {border-color:var(--red);color:var(--red)}
+button[aria-pressed=true] {background:var(--red);color:white;border-color:var(--red)}
+header button {border:none;font-size:.8rem}
+form {display:grid;grid-template-columns:1fr 1fr 1.4fr 1fr auto;gap:1rem;align-items:end;margin:1.6rem 0 .6rem}
+label {font-size:.84rem;color:var(--muted);min-width:0}
+select {margin-top:.35em;width:100%;color:var(--ink);height:2.6rem;padding:0 .55em;font-size:1rem}
+form button {height:2.6rem}
+#status {font-size:.87rem;padding:.4rem 0 1.2rem;min-height:2.8rem}
+.layout {display:grid;grid-template-columns:minmax(360px,42%) 1fr;gap:5%;align-items:start}
+aside {position:sticky;top:1rem}
+.switch {display:flex;gap:.4rem;font-size:.89rem}
+#months,#days {display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+#months {margin:1rem 0}
+#months button,#days button {padding:.35rem 0}
+#days button {font-size:1.08rem;line-height:1.5;background:color-mix(in srgb,#b45c36 var(--density),white)}
+#days button[aria-pressed=true] {background:var(--red)}
+#days small {display:block;font: .8rem/1.6 system-ui;color:var(--muted)}
+#days button[aria-pressed=true] small {color:white}
+.muted,.links,footer,.meta {font-size:.85rem}
+.muted,.links {margin:.9rem 0}
+.links {display:flex;flex-wrap:wrap;gap:1rem}
+#ahead {width:100%;border-color:var(--red);color:var(--red);font-weight:600}
+#ahead[aria-pressed=true] {color:white}
+h2 {font-size:1.7rem;border-bottom:2px solid var(--ink);padding-bottom:.5rem}
+article {padding:1.2rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+h3 {font-size:1.23rem;line-height:1.6;margin:.4rem 0}
+.meta {display:flex;gap:.6em;flex-wrap:wrap;align-items:baseline}
+strong {color:var(--red)}
+blockquote {margin:.8rem 0 .4rem;border-left:2px solid #bb9b79;padding-left:1rem;font-size:1.05rem}
+cite {font-style:normal;font-size:.86rem}
+details {font-size:.85rem;margin-top:.7rem;overflow-wrap:anywhere}
+summary {cursor:pointer;color:var(--muted)}
+footer {border-top:1px solid var(--line);margin:3rem 0;padding-top:1.2rem}
+@media(max-width:780px){
+  header {gap:.65rem;font-size:.8rem;flex-wrap:wrap}
+  header button {padding:.3rem}
+  form {grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1rem}
+  form button {grid-column:span 2;height:auto;padding:.15rem}
+  .layout {display:block}
+  aside {position:static}
+  section {scroll-margin-top:1rem}
+  #days button,#months button {padding:.18rem 0;font-size:.96rem}
+  #months {margin:.6rem 0}
+  .switch {font-size:.8rem;flex-wrap:wrap}
+  .intro {font-size:.9rem}
+}

@@ -1,0 +1,620 @@
+{
+  "schema_version": 1,
+  "id": "8zw_lx6_9le_AA",
+  "canonical_person_id": "8zw_lx6_9le_AA",
+  "label": "滕含",
+  "identity_note": "按本批完整傳文單元辨識；不由同姓合併，不補未見父母、生母、生卒。",
+  "review": "ai_provisional",
+  "names": [
+    "滕含",
+    "含"
+  ],
+  "titles": [
+    {
+      "id": "th-w067-wen-50",
+      "person_id": "8zw_lx6_9le_AA",
+      "title": "奮威長史",
+      "kind": "office",
+      "mode": "attestation",
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-067",
+          "chapter_id": "c-jinshu-067-wenqiao",
+          "source_id": "s-jinshu-067-wenqiao",
+          "paragraph_id": "c-jinshu-067-wenqiao:line056",
+          "person_mention_id": "c-jinshu-067-wenqiao:line056:m0236",
+          "quote_passage_ref": "data/corpus/jinshu/067-wenqiao.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-w043-wen-50:a",
+          "paragraph_id": "c-jinshu-067-wenqiao:line056",
+          "start": 232,
+          "end": 236,
+          "surface": "奮威長史",
+          "person_mention_id": "c-jinshu-067-wenqiao:line056:m0236",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "本來源官稱或所任，未受另記。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-phase4-t-002",
+      "person_id": "8zw_lx6_9le_AA",
+      "title": "建成長史",
+      "kind": "office",
+      "mode": "attestation",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-094",
+          "source_id": "s-zizhitongjian-094-xiyang-kinship",
+          "chapter_id": "c-zizhitongjian-094-xiyang-kinship",
+          "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+          "person_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+          "quote_passage_ref": "data/corpus/zizhitongjian/094.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-phase4-t-002:a001",
+          "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+          "start": 12,
+          "end": 16,
+          "surface": "建成長史",
+          "person_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+          "usage": "narrative",
+          "date_expression": "二月，丙戌",
+          "normalized_date": {
+            "era": "CE",
+            "era_year": 329,
+            "year": 329,
+            "year_numbering": "astronomical",
+            "precision": "year",
+            "calendar": "chinese_civil",
+            "status": "editorial_provisional",
+            "source_expression": "二月，丙戌",
+            "original_quote": "二月，丙戌，諸軍攻石頭。建成長史滕含擊蘇逸，大破之。蘇碩帥驍勇數百，渡准而戰，溫嶠擊斬之。韓晃等懼，以其眾就張健於曲阿，門隘不得出，更相蹈藉，死者萬數。西軍獲蘇逸，斬之。滕含部將曹據抱帝奔溫嶠船，群臣見帝，頓首號泣請罪。殺西陽王羕，並其二子播、充、孫崧及彭城王雄。陶侃與任讓有舊，為請其死。帝曰：「是殺吾侍中、右衛者，不可赦也。」乃殺之。司徒導入石頭，令取故節，陶侃笑曰：「蘇武節似不如是。」導有慚色。丁亥，大赦。",
+            "evidence": [
+              {
+                "work_id": "w-zizhitongjian",
+                "book_id": "b-zizhitongjian-094",
+                "source_id": "s-zizhitongjian-094-xiyang-kinship",
+                "chapter_id": "c-zizhitongjian-094-xiyang-kinship",
+                "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+                "person_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+                "quote_passage_ref": "data/corpus/zizhitongjian/094.json"
+              }
+            ],
+            "references": [
+              {
+                "title": "固定修訂原行紀年語境",
+                "url": "https://zh.wikisource.org/w/index.php?title=資治通鑑/卷094&oldid=2312212",
+                "quote": " 顯宗成皇帝上之下咸和四年（己丑、公元三二九年）",
+                "scope": "calendar_context_layer",
+                "image_verified": false
+              }
+            ],
+            "calendar_context": {
+              "context_id": "cal-context-phase5-002",
+              "event_anchor": {
+                "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+                "start": 12,
+                "end": 16,
+                "surface": "建成長史"
+              }
+            },
+            "rationale": "年數依獨立固定來源語境；僅適用精確事件錨點，正文不補字。",
+            "reviewer": "Codex",
+            "human_reviewed": false,
+            "model": null
+          }
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "來源限定用稱或任授；不把未載紀年補成單年，不以死亡結束全部職爵。兼領與職掌按原詞保留。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 22,
+      "category": "",
+      "title": "王儉及王遜傳",
+      "paragraph_id": "c-nanshi-022-wangjian:p010",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanshi-022-wangjian:p010"
+      ],
+      "mention_ids": [
+        "c-nanshi-022-wangjian:p010:m0085"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-022-wangjian:p010:m0085": "c-nanshi-022-wangjian:p010"
+      },
+      "mention_id": "c-nanshi-022-wangjian:p010:m0085",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-022-wangjian:p010:m0085",
+          "mention_ids": [
+            "c-nanshi-022-wangjian:p010:m0085"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-022",
+      "chapter_id": "c-nanshi-022-wangjian",
+      "source_id": "s-nanshi-022-wangjian-ws1477957",
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json",
+      "quote_span": [
+        50,
+        187
+      ]
+    },
+    {
+      "number": 57,
+      "category": "",
+      "title": "晉書卷五十七·滕修",
+      "paragraph_id": "c-jinshu-057-teng-xiu:p003",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-057-teng-xiu:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-057-teng-xiu:p003:m0002",
+        "c-jinshu-057-teng-xiu:p003:m0059"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-057-teng-xiu:p003:m0002": "c-jinshu-057-teng-xiu:p003",
+        "c-jinshu-057-teng-xiu:p003:m0059": "c-jinshu-057-teng-xiu:p003"
+      },
+      "mention_id": "c-jinshu-057-teng-xiu:p003:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-057-teng-xiu:p003:m0002",
+          "mention_ids": [
+            "c-jinshu-057-teng-xiu:p003:m0002"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-057-teng-xiu:p003:m0059",
+          "mention_ids": [
+            "c-jinshu-057-teng-xiu:p003:m0059"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-057",
+      "chapter_id": "c-jinshu-057-teng-xiu",
+      "source_id": "s-jinshu-057-teng-xiu-ws2413329",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-teng-xiu.json",
+      "quote_span": [
+        0,
+        69
+      ]
+    },
+    {
+      "number": 67,
+      "category": "",
+      "title": "晉書卷六十七·溫嶠傳",
+      "paragraph_id": "c-jinshu-067-wenqiao:line056",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-067-wenqiao:line056"
+      ],
+      "mention_ids": [
+        "c-jinshu-067-wenqiao:line056:m0236"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-067-wenqiao:line056:m0236": "c-jinshu-067-wenqiao:line056"
+      },
+      "mention_id": "c-jinshu-067-wenqiao:line056:m0236",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-067-wenqiao:line056:m0236",
+          "mention_ids": [
+            "c-jinshu-067-wenqiao:line056:m0236"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-067",
+      "chapter_id": "c-jinshu-067-wenqiao",
+      "source_id": "s-jinshu-067-wenqiao",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/067-wenqiao.json",
+      "quote_span": [
+        201,
+        298
+      ]
+    },
+    {
+      "number": 73,
+      "category": "",
+      "title": "《晉書》卷七十三〈庾懌及統〉〈庾冰及子希等〉〈庾條〉",
+      "paragraph_id": "c-jinshu-073-yu-yi-bing-tiao:line094",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-073-yu-yi-bing-tiao:line094"
+      ],
+      "mention_ids": [
+        "c-jinshu-073-yu-yi-bing-tiao:line094:m0084"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-073-yu-yi-bing-tiao:line094:m0084": "c-jinshu-073-yu-yi-bing-tiao:line094"
+      },
+      "mention_id": "c-jinshu-073-yu-yi-bing-tiao:line094:m0084",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-073-yu-yi-bing-tiao:line094:m0084",
+          "mention_ids": [
+            "c-jinshu-073-yu-yi-bing-tiao:line094:m0084"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-073",
+      "chapter_id": "c-jinshu-073-yu-yi-bing-tiao",
+      "source_id": "s-jinshu-073-yu-yi-bing-tiao",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/073-yu-yi-bing-tiao.json",
+      "quote_span": [
+        49,
+        186
+      ]
+    },
+    {
+      "number": 94,
+      "category": "",
+      "title": "西陽王羕伏誅紀事親屬旁證",
+      "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-094-xiyang-kinship:line126"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+        "c-zizhitongjian-094-xiyang-kinship:line126:m0085"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-094-xiyang-kinship:line126:m0016": "c-zizhitongjian-094-xiyang-kinship:line126",
+        "c-zizhitongjian-094-xiyang-kinship:line126:m0085": "c-zizhitongjian-094-xiyang-kinship:line126"
+      },
+      "mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+          "mention_ids": [
+            "c-zizhitongjian-094-xiyang-kinship:line126:m0016"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0085",
+          "mention_ids": [
+            "c-zizhitongjian-094-xiyang-kinship:line126:m0085"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-094",
+      "chapter_id": "c-zizhitongjian-094-xiyang-kinship",
+      "source_id": "s-zizhitongjian-094-xiyang-kinship",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/094.json",
+      "quote_span": [
+        0,
+        118
+      ]
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "蘇峻亂中逸、碩完整紀事段",
+      "paragraph_id": "c-jinshu-100-phase5-sujun:line125",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-100-phase5-sujun:line125"
+      ],
+      "mention_ids": [
+        "c-jinshu-100-phase5-sujun:line125:m0476"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-100-phase5-sujun:line125:m0476": "c-jinshu-100-phase5-sujun:line125"
+      },
+      "mention_id": "c-jinshu-100-phase5-sujun:line125:m0476",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-100-phase5-sujun:line125:m0476",
+          "mention_ids": [
+            "c-jinshu-100-phase5-sujun:line125:m0476"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "chapter_id": "c-jinshu-100-phase5-sujun",
+      "source_id": "s-jinshu-100-phase5",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/100.json",
+      "quote_span": [
+        441,
+        578
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-057-teng-xiu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-057",
+      "source_id": "s-jinshu-057-teng-xiu-ws2413329",
+      "chapter_ref": "data/corpus/jinshu/057-teng-xiu.json"
+    },
+    {
+      "chapter_id": "c-jinshu-067-wenqiao",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-067",
+      "source_id": "s-jinshu-067-wenqiao",
+      "chapter_ref": "data/corpus/jinshu/067-wenqiao.json"
+    },
+    {
+      "chapter_id": "c-jinshu-073-yu-yi-bing-tiao",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-073",
+      "source_id": "s-jinshu-073-yu-yi-bing-tiao",
+      "chapter_ref": "data/corpus/jinshu/073-yu-yi-bing-tiao.json"
+    },
+    {
+      "chapter_id": "c-jinshu-100-phase5-sujun",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-100",
+      "source_id": "s-jinshu-100-phase5",
+      "chapter_ref": "data/corpus/jinshu/100.json"
+    },
+    {
+      "chapter_id": "c-nanshi-022-wangjian",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-022",
+      "source_id": "s-nanshi-022-wangjian-ws1477957",
+      "chapter_ref": "data/corpus/nanshi/022-wangjian.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-094-xiyang-kinship",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-094",
+      "source_id": "s-zizhitongjian-094-xiyang-kinship",
+      "chapter_ref": "data/corpus/zizhitongjian/094.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin057-volume-teng-han",
+      "subject_person_id": "8zw_lx6_9le_AA",
+      "object_person_id": "8zw_lx6_9le_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "並子含"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "chapter_id": "c-jinshu-057-teng-xiu",
+          "source_id": "s-jinshu-057-teng-xiu-ws2413329",
+          "paragraph_id": "c-jinshu-057-teng-xiu:p003",
+          "subject_person_mention_id": "c-jinshu-057-teng-xiu:p003:m0002",
+          "object_person_mention_id": "c-jinshu-057-teng-xiu:p003:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-teng-xiu.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "並為上文請改諡的滕修之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "8zw_lx6_9le_A": "滕並〔滕修子、上表改諡〕",
+    "8zw_lx6_9le_AA": "滕含"
+  },
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 329,
+      "year": 329,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "status": "editorial_provisional",
+      "source_expression": "二月，丙戌",
+      "original_quote": "二月，丙戌，諸軍攻石頭。建成長史滕含擊蘇逸，大破之。蘇碩帥驍勇數百，渡准而戰，溫嶠擊斬之。韓晃等懼，以其眾就張健於曲阿，門隘不得出，更相蹈藉，死者萬數。西軍獲蘇逸，斬之。滕含部將曹據抱帝奔溫嶠船，群臣見帝，頓首號泣請罪。殺西陽王羕，並其二子播、充、孫崧及彭城王雄。陶侃與任讓有舊，為請其死。帝曰：「是殺吾侍中、右衛者，不可赦也。」乃殺之。司徒導入石頭，令取故節，陶侃笑曰：「蘇武節似不如是。」導有慚色。丁亥，大赦。",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-094",
+          "source_id": "s-zizhitongjian-094-xiyang-kinship",
+          "chapter_id": "c-zizhitongjian-094-xiyang-kinship",
+          "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+          "person_mention_id": "c-zizhitongjian-094-xiyang-kinship:line126:m0016",
+          "quote_passage_ref": "data/corpus/zizhitongjian/094.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "固定修訂原行紀年語境",
+          "url": "https://zh.wikisource.org/w/index.php?title=資治通鑑/卷094&oldid=2312212",
+          "quote": " 顯宗成皇帝上之下咸和四年（己丑、公元三二九年）",
+          "scope": "calendar_context_layer",
+          "image_verified": false
+        }
+      ],
+      "calendar_context": {
+        "context_id": "cal-context-phase5-002",
+        "event_anchor": {
+          "paragraph_id": "c-zizhitongjian-094-xiyang-kinship:line126",
+          "start": 12,
+          "end": 16,
+          "surface": "建成長史"
+        }
+      },
+      "rationale": "年數依獨立固定來源語境；僅適用精確事件錨點，正文不補字。",
+      "reviewer": "Codex",
+      "human_reviewed": false,
+      "model": null,
+      "record_id": "th-phase4-t-002",
+      "person_id": "8zw_lx6_9le_AA",
+      "attestation_id": "th-phase4-t-002:a001",
+      "date_role": "attestation",
+      "title": "建成長史"
+    }
+  ],
+  "name_components": [
+    {
+      "person_id": "8zw_lx6_9le_AA",
+      "title": null,
+      "surname": "滕",
+      "ming": "含",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-073",
+      "chapter_id": "c-jinshu-073-yu-yi-bing-tiao",
+      "source_id": "s-jinshu-073-yu-yi-bing-tiao",
+      "paragraph_id": "c-jinshu-073-yu-yi-bing-tiao:line094",
+      "note": "原文具名用稱分錄姓、名；不把官名、王號或字當本名，不改寫原字。",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "model": null,
+      "quote_passage_ref": "data/corpus/jinshu/073-yu-yi-bing-tiao.json"
+    }
+  ],
+  "person_ids": [
+    "8zw_lx6_9le_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin057-volume-teng-han",
+      "subject_person_id": "8zw_lx6_9le_AA",
+      "object_person_id": "8zw_lx6_9le_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "並子含"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "chapter_id": "c-jinshu-057-teng-xiu",
+          "source_id": "s-jinshu-057-teng-xiu-ws2413329",
+          "paragraph_id": "c-jinshu-057-teng-xiu:p003",
+          "subject_person_mention_id": "c-jinshu-057-teng-xiu:p003:m0002",
+          "object_person_mention_id": "c-jinshu-057-teng-xiu:p003:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-teng-xiu.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "並為上文請改諡的滕修之子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-jin057-volume-teng-han-death",
+      "person_id": "8zw_lx6_9le_AA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-jinshu-057-teng-xiu:p003",
+        "start": 54,
+        "end": 55,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "chapter_id": "c-jinshu-057-teng-xiu",
+          "source_id": "s-jinshu-057-teng-xiu-ws2413329",
+          "paragraph_id": "c-jinshu-057-teng-xiu:p003",
+          "person_mention_id": "c-jinshu-057-teng-xiu:p003:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/057-teng-xiu.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

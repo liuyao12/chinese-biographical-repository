@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "id": "27j_f4p_jwp_ABAAAAAAAAA",
+  "canonical_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+  "label": "李雍〔字俊熙〕",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "雍"
+  ],
+  "titles": [
+    {
+      "id": "th-beishi-100-ancestry-p001-m0241-252",
+      "person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "title": "尚書郎",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-beishi-100-ancestry-p001-m0241-252:a01",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "start": 252,
+          "end": 255,
+          "surface": "尚書郎",
+          "person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 87,
+      "category": "",
+      "title": "晉書卷87（人物世系選段）",
+      "paragraph_id": "c-jinshu-087-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-087-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-087-ancestry:p001:m0101"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-087-ancestry:p001:m0101": "c-jinshu-087-ancestry:p001"
+      },
+      "mention_id": "c-jinshu-087-ancestry:p001:m0101",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-087-ancestry:p001:m0101",
+          "mention_ids": [
+            "c-jinshu-087-ancestry:p001:m0101"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-087",
+      "chapter_id": "c-jinshu-087-ancestry",
+      "source_id": "s-jinshu-087-ancestry-ws14158746",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/087-ancestry.json",
+      "quote_span": [
+        66,
+        149
+      ]
+    },
+    {
+      "number": 100,
+      "category": "",
+      "title": "北史卷100（人物世系選段）",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-100-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-beishi-100-ancestry:p001:m0241"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-100-ancestry:p001:m0241": "c-beishi-100-ancestry:p001"
+      },
+      "mention_id": "c-beishi-100-ancestry:p001:m0241",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0241"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "chapter_id": "c-beishi-100-ancestry",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json",
+      "quote_span": [
+        206,
+        293
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-100-ancestry",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json"
+    },
+    {
+      "chapter_id": "c-jinshu-087-ancestry",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-087",
+      "source_id": "s-jinshu-087-ancestry-ws14158746",
+      "chapter_ref": "data/corpus/jinshu/087-ancestry.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0241",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生雍",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0233",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 240,
+            "end": 242,
+            "surface": "生雍"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0268",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "雍生柔",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0268",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 266,
+            "end": 269,
+            "surface": "雍生柔"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jinshu-087-ancestry-p001-r4",
+      "predicate": "ancestor",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖雍",
+        "lineage": "paternal",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "subject_person_mention_id": "c-jinshu-087-ancestry:p001:m0004",
+          "object_person_mention_id": "c-jinshu-087-ancestry:p001:m0101",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-087-ancestry:p001",
+            "start": 99,
+            "end": 102,
+            "surface": "高祖雍"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/087-ancestry.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "27j_f4p_jwp_ABAAAAAAAA": "李隆〔字業緒〕",
+    "27j_f4p_jwp_ABAAAAAAAAA": "李雍〔字俊熙〕",
+    "27j_f4p_jwp_ABAAAAAAAAAA": "李柔〔字德遠〕",
+    "27j_f4p_jwp_ABAAAAAAAAAAAAA": "李暠"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-100-ancestry-p001-m0241",
+      "person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "surname": "李",
+      "ming": "雍",
+      "title": null,
+      "chapter_id": "c-beishi-100-ancestry",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "person_mention_ids": [
+        "c-beishi-100-ancestry:p001:m0241"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "俊熙"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+    }
+  ],
+  "person_ids": [
+    "27j_f4p_jwp_ABAAAAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0241",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生雍",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0233",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 240,
+            "end": 242,
+            "surface": "生雍"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0268",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "雍生柔",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0268",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0241",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 266,
+            "end": 269,
+            "surface": "雍生柔"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jinshu-087-ancestry-p001-r4",
+      "predicate": "ancestor",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高祖雍",
+        "lineage": "paternal",
+        "generation_distance": 4
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-087",
+          "source_id": "s-jinshu-087-ancestry-ws14158746",
+          "chapter_id": "c-jinshu-087-ancestry",
+          "paragraph_id": "c-jinshu-087-ancestry:p001",
+          "subject_person_mention_id": "c-jinshu-087-ancestry:p001:m0004",
+          "object_person_mention_id": "c-jinshu-087-ancestry:p001:m0101",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-087-ancestry:p001",
+            "start": 99,
+            "end": 102,
+            "surface": "高祖雍"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/087-ancestry.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

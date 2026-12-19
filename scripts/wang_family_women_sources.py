@@ -87,7 +87,7 @@ def errors(ch,root):
     return []
 # SOURCE-SPECIFIC KINSHIP FRAMES
 FRAMES_PATH = 'source-evidence/wang-family-women/kinship-frames.json'
-FRAMES_SHA = '766de5b0563fc84207f92f0d84fcb5e6a305c7e42821d346010feebebbe526ed'
+FRAMES_SHA = '90cb506e947d742166ccc706533d5cae2edd5e776c917f06a72cd760af05d21f'
 
 
 def kin_valid(a,ch,root):

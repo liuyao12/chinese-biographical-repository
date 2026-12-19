@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wanghui-yue-jun-ke', 'c-nanqishu-049-wanghui-daughter-and-court-wedding', 'c-nanqishu-032-zhangdai-family')
 F='source-evidence/nan023-wanghui_sons/frames.json'
-FS='d1bb7d5abd1b1441284e1e93592f5a45c5556bb844bc641a10f33fe4af72344e'
+FS='02b0e872e544eeb838d926d9fc76564034d42874db648022379a89ac045b29b0'
 R='source-evidence/nan023-wanghui_sons/reading.json'
 RS='8cc09c855a2cc99245972d74c935af029164f30033461071d26c279536f4aa16'
 PROPOSALS={}
@@ -27,7 +27,7 @@ def errors(ch,root):
         u=frame(ch,root);s=ch['source'];ps=ch['paragraphs'];raw=source(root,u['source_path'],u['raw_sha256']);ls=raw.splitlines(keepends=True)
         if (ch['source_id'],s['raw_path'],s['raw_file_sha256'],s['revision_id'],s['image_verified'])!=(u['source_id'],u['source_path'],u['raw_sha256'],u['revision_id'],False):raise ValueError('底本')
         if ch['id']=='c-nanqishu-032-zhangdai-family' and len(ps)>1:
-            ext=json.loads(source(root,'source-evidence/nanqi032-biographies/issued-zhangdai-extension.json','cb3c69cf1157ba3379d43640e45aed409f5b36dd9c7493bf6702dee4a002d1f2'))
+            ext=json.loads(source(root,'source-evidence/nanqi032-biographies/issued-zhangdai-extension.json','1e3749f94069511c6cf3ebec67ca4409e5b86ecc22c58b73ed01d09b132e4eae'))
             old=ext['old_first_paragraph']
             if hd(ch)!=ext['full_sha256'] or ps[0]!=old or hd([old['source_position']])!=u['positions_sha256'] or hd([old['mentions']])!=u['mentions_sha256'] or h(old['text'])!=u['body_sha256'] or hd(ext['old_annotation'])!=u['annotation_sha256']:raise ValueError('張岱傳首與全傳')
             for p in ps:
@@ -52,7 +52,7 @@ def side_errors(d,ch,root,key):
     try:
         k={'assertions':'kin','holdings':'offices','events':'life'}[key]
         if ch['id']=='c-nanqishu-032-zhangdai-family' and len(ch['paragraphs'])>1:
-            ext=json.loads(source(root,'source-evidence/nanqi032-biographies/issued-zhangdai-extension.json','cb3c69cf1157ba3379d43640e45aed409f5b36dd9c7493bf6702dee4a002d1f2'))
+            ext=json.loads(source(root,'source-evidence/nanqi032-biographies/issued-zhangdai-extension.json','1e3749f94069511c6cf3ebec67ca4409e5b86ecc22c58b73ed01d09b132e4eae'))
             if hd(d[key]) not in ext['side_records'][key]:raise ValueError('張岱父祖及合併後各側檔')
             return []
         if d[key]!=frame(ch,root)[k]:raise ValueError('原證')

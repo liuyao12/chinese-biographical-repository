@@ -2,6 +2,7 @@ import {escapeHTML as h,safeURL} from './core.js';
 import {ui} from './i18n.js';
 import {chapterDirectoryMap,sourceCitation} from './source-caption.js';
 import {sourcePassageURL} from './corpus-reader.js';
+import {nativeTableURL} from './native-table-links.js';
 const empty=()=>({schema_version:1,works:[]});
 export function usableVolumeDirectory(value) {
  if(value?.schema_version!==1 || !Array.isArray(value.works))return empty();
@@ -42,6 +43,11 @@ export function volumeLanding(model,bookId) {
  const source=model.work.source;
  const url=safeURL(source?.revision_url || source?.url);
  const footer=url?`<footer class="corpus-note"><a href="${h(url)}" target="_blank" rel="noopener">${ui('Navigation directory source')} ↗</a><p>${h(source.qualification || '')}</p></footer>`:'';
- const html=`<div class="chapter-intro" data-volume-placeholder="${h(book.book_id)}"><h1>${h(title)}</h1><p>${ui('Volume directory; not an imported source text')}</p>${book.entries.length?`<nav>${book.entries.map((e,i)=>`<p><a href="${h(sourcePassageURL(e))}">${h(title)}${selection(e,i+1)}</a></p>`).join('')}</nav>`:`<p>${ui('Source text not yet imported')}</p>`}${footer}</div>`;
+ const table = book.book_id.slice(2) + '-families';
+ const grid = model.work.work_id === 'w-xintangshu' && book.number >= 71 && book.number <= 75 &&
+   nativeTableURL({table_id:table,book_id:bookId,work_id:model.work.work_id,chapter_id:'table-chapter-'+table});
+ const extra = grid ? `<p><a href="${h(grid)}">${ui('Tang chancellor genealogies')} →</a></p>` : '';
+ const entries = book.entries.map((e,i)=>`<p><a href="${h(sourcePassageURL(e))}">${h(title)}${selection(e,i+1)}</a></p>`).join('');
+ const html=`<div class="chapter-intro" data-volume-placeholder="${h(book.book_id)}"><h1>${h(title)}</h1><p>${ui('Volume directory; not an imported source text')}</p>${extra||entries?`<nav>${extra}${entries}</nav>`:`<p>${ui('Source text not yet imported')}</p>`}${footer}</div>`;
  return {title,html,imported_count:book.entries.length};
 }

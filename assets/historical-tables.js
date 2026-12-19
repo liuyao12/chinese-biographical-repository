@@ -4,7 +4,7 @@ export function safeSourceURL(value) {
 }
 export function yearLabel(year, language = 'zh-Hant') {
   if (!year || !['BCE', 'CE'].includes(year.era) || !Number.isInteger(year.value) || year.value < 1) return language === 'en' ? 'Unresolved year' : '年份未定';
-  return language === 'en' ? `${year.value} ${year.era}` : `西元${year.era === 'BCE' ? '前' : ''} ${year.value} 年`;
+  return language === 'en' ? `${year.value} ${year.era}` : `${year.era === 'BCE' ? '前' : ''}${year.value}`;
 }
 export function continuousRows(table) {
   const rows = [], ids = new Set();

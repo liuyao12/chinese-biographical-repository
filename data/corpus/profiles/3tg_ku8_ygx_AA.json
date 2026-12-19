@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "id": "3tg_ku8_ygx_AA",
+  "canonical_person_id": "3tg_ku8_ygx_AA",
+  "label": "宇文文孤",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "文孤",
+    "孤"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 29,
+      "category": "",
+      "title": "周書卷29（人物世系選段）",
+      "paragraph_id": "c-zhoushu-029-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-029-continued:p001"
+      ],
+      "mention_ids": [
+        "c-zhoushu-029-continued:p001:m0022"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-029-continued:p001:m0022": "c-zhoushu-029-continued:p001"
+      },
+      "mention_id": "c-zhoushu-029-continued:p001:m0022",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-029-continued:p001:m0022",
+          "mention_ids": [
+            "c-zhoushu-029-continued:p001:m0022"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-029",
+      "chapter_id": "c-zhoushu-029-continued",
+      "source_id": "s-zhoushu-029-continued-ws14167806",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/029-continued.json",
+      "quote_span": [
+        0,
+        33
+      ]
+    },
+    {
+      "number": 79,
+      "category": "",
+      "title": "北史卷79（人物世系選段）",
+      "paragraph_id": "c-beishi-079-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-079-continued:p001"
+      ],
+      "mention_ids": [
+        "c-beishi-079-continued:p001:m0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-079-continued:p001:m0027": "c-beishi-079-continued:p001"
+      },
+      "mention_id": "c-beishi-079-continued:p001:m0027",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-079-continued:p001:m0027",
+          "mention_ids": [
+            "c-beishi-079-continued:p001:m0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-079",
+      "chapter_id": "c-beishi-079-continued",
+      "source_id": "s-beishi-079-continued-ws14168423",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/079-continued.json",
+      "quote_span": [
+        0,
+        55
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-079-continued",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-079",
+      "source_id": "s-beishi-079-continued-ws14168423",
+      "chapter_ref": "data/corpus/beishi/079-continued.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-029-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-029",
+      "source_id": "s-zhoushu-029-continued-ws14167806",
+      "chapter_ref": "data/corpus/zhoushu/029-continued.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-079-continued-p001-m0041",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AAA",
+      "object_person_id": "3tg_ku8_ygx_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖孤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-079",
+          "source_id": "s-beishi-079-continued-ws14168423",
+          "chapter_id": "c-beishi-079-continued",
+          "paragraph_id": "c-beishi-079-continued:p001",
+          "subject_person_mention_id": "c-beishi-079-continued:p001:m0041",
+          "object_person_mention_id": "c-beishi-079-continued:p001:m0027",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-079-continued:p001",
+            "start": 26,
+            "end": 28,
+            "surface": "祖孤"
+          },
+          "quote_passage_ref": "data/corpus/beishi/079-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-079-continued-p001-m0027",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AA",
+      "object_person_id": "3tg_ku8_ygx_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖長壽",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-079",
+          "source_id": "s-beishi-079-continued-ws14168423",
+          "chapter_id": "c-beishi-079-continued",
+          "paragraph_id": "c-beishi-079-continued:p001",
+          "subject_person_mention_id": "c-beishi-079-continued:p001:m0027",
+          "object_person_mention_id": "c-beishi-079-continued:p001:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-079-continued:p001",
+            "start": 21,
+            "end": 25,
+            "surface": "曾祖長壽"
+          },
+          "quote_passage_ref": "data/corpus/beishi/079-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-029-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AAA",
+      "object_person_id": "3tg_ku8_ygx_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父文孤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-029",
+          "source_id": "s-zhoushu-029-continued-ws14167806",
+          "chapter_id": "c-zhoushu-029-continued",
+          "paragraph_id": "c-zhoushu-029-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-029-continued:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-029-continued:p001:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-029-continued:p001",
+            "start": 21,
+            "end": 24,
+            "surface": "父文孤"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/029-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-029-continued-p001-m0022",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AA",
+      "object_person_id": "3tg_ku8_ygx_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖長壽",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-029",
+          "source_id": "s-zhoushu-029-continued-ws14167806",
+          "chapter_id": "c-zhoushu-029-continued",
+          "paragraph_id": "c-zhoushu-029-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-029-continued:p001:m0022",
+          "object_person_mention_id": "c-zhoushu-029-continued:p001:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-029-continued:p001",
+            "start": 17,
+            "end": 20,
+            "surface": "祖長壽"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/029-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "3tg_ku8_ygx_A": "宇文長壽",
+    "3tg_ku8_ygx_AA": "宇文文孤",
+    "3tg_ku8_ygx_AAA": "宇文盛〔述父〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-zhoushu-029-continued-p001-m0022",
+      "person_id": "3tg_ku8_ygx_AA",
+      "surname": "宇文",
+      "ming": "文孤",
+      "title": null,
+      "chapter_id": "c-zhoushu-029-continued",
+      "paragraph_id": "c-zhoushu-029-continued:p001",
+      "person_mention_ids": [
+        "c-zhoushu-029-continued:p001:m0022"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-029",
+      "source_id": "s-zhoushu-029-continued-ws14167806",
+      "quote_passage_ref": "data/corpus/zhoushu/029-continued.json"
+    }
+  ],
+  "person_ids": [
+    "3tg_ku8_ygx_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-079-continued-p001-m0041",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AAA",
+      "object_person_id": "3tg_ku8_ygx_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖孤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-079",
+          "source_id": "s-beishi-079-continued-ws14168423",
+          "chapter_id": "c-beishi-079-continued",
+          "paragraph_id": "c-beishi-079-continued:p001",
+          "subject_person_mention_id": "c-beishi-079-continued:p001:m0041",
+          "object_person_mention_id": "c-beishi-079-continued:p001:m0027",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-079-continued:p001",
+            "start": 26,
+            "end": 28,
+            "surface": "祖孤"
+          },
+          "quote_passage_ref": "data/corpus/beishi/079-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-079-continued-p001-m0027",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AA",
+      "object_person_id": "3tg_ku8_ygx_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖長壽",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-079",
+          "source_id": "s-beishi-079-continued-ws14168423",
+          "chapter_id": "c-beishi-079-continued",
+          "paragraph_id": "c-beishi-079-continued:p001",
+          "subject_person_mention_id": "c-beishi-079-continued:p001:m0027",
+          "object_person_mention_id": "c-beishi-079-continued:p001:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-079-continued:p001",
+            "start": 21,
+            "end": 25,
+            "surface": "曾祖長壽"
+          },
+          "quote_passage_ref": "data/corpus/beishi/079-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-029-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AAA",
+      "object_person_id": "3tg_ku8_ygx_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父文孤",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-029",
+          "source_id": "s-zhoushu-029-continued-ws14167806",
+          "chapter_id": "c-zhoushu-029-continued",
+          "paragraph_id": "c-zhoushu-029-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-029-continued:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-029-continued:p001:m0022",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-029-continued:p001",
+            "start": 21,
+            "end": 24,
+            "surface": "父文孤"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/029-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-029-continued-p001-m0022",
+      "predicate": "father",
+      "subject_person_id": "3tg_ku8_ygx_AA",
+      "object_person_id": "3tg_ku8_ygx_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖長壽",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-029",
+          "source_id": "s-zhoushu-029-continued-ws14167806",
+          "chapter_id": "c-zhoushu-029-continued",
+          "paragraph_id": "c-zhoushu-029-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-029-continued:p001:m0022",
+          "object_person_mention_id": "c-zhoushu-029-continued:p001:m0018",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-029-continued:p001",
+            "start": 17,
+            "end": 20,
+            "surface": "祖長壽"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/029-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -348,7 +348,38 @@
       "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-e937a3cc68e6564f",
+      "person_id": "e2r_5iw_ui0_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "彭城",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "彭城",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-048",
+          "source_id": "s-nanqishu-048-liuhui-complete-ws1511898",
+          "chapter_id": "c-nanqishu-048-liuhui-complete",
+          "paragraph_id": "c-nanqishu-048-liuhui-complete:p001",
+          "person_mention_id": "c-nanqishu-048-liuhui-complete:p001:m0002",
+          "quote_passage_ref": "data/corpus/nanqishu/048-liuhui-complete.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "彭城",
+      "quote": "　　劉繪字士章，彭城人，太常悛弟也。父勉，宋末權貴，門多人客，使繪與之共語，應接流暢。勉喜曰：「汝後若束帶立朝，可與賔客言矣。」解褐著作郎，太祖太尉行參軍。太祖見而歎曰：「劉公爲不亡也。」"
+    }
+  ],
   "occurrences": [
     {
       "number": 33,
@@ -727,7 +758,7 @@
     },
     {
       "id": "a-liang043-xiaochuo-hui",
-      "subject_person_id": "di1_zqb_t0f",
+      "subject_person_id": "e2r_5iw_ui0_AAB",
       "object_person_id": "e2r_5iw_ui0_AA",
       "predicate": "father",
       "qualifiers": {
@@ -861,9 +892,9 @@
   ],
   "related_people": {
     "d7a_zcs_5bb": "劉悛（劉繪兄，太常）",
-    "di1_zqb_t0f": "劉孝綽",
     "e2r_5iw_ui0_A": "劉勔",
     "e2r_5iw_ui0_AA": "劉繪（字士章）",
+    "e2r_5iw_ui0_AAB": "劉孝綽",
     "kbs_cao_fni": "劉瑱〔謝𤅢觴酌友〕",
     "sw8_tlg_wtm": "劉繪母（原傳未具名）"
   },
@@ -1030,7 +1061,7 @@
     },
     {
       "id": "a-liang043-xiaochuo-hui",
-      "subject_person_id": "di1_zqb_t0f",
+      "subject_person_id": "e2r_5iw_ui0_AAB",
       "object_person_id": "e2r_5iw_ui0_AA",
       "predicate": "father",
       "qualifiers": {

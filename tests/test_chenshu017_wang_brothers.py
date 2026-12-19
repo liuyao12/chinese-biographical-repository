@@ -92,7 +92,7 @@ class ChenWangBrothers(unittest.TestCase):
         opening = chapter['paragraphs'][0]
         deaths = {m['start']: m['person_id'] for m in opening['mentions'] if m['surface'] == '王'}
         self.assertEqual(deaths[opening['text'].index('王薨於湘州')], 'z8c_kq5_fri_A')
-        self.assertEqual(deaths[opening['text'].index('王薨，行州府事')], 'fo7_f8v_rmf_G')
+        self.assertEqual(deaths[opening['text'].index('王薨，行州府事')], 'qvt_eq1_lcf_AIG')
         pr = read('source-evidence/chenshu017-wangyuan/wangchong-wuyingdian.json')
         self.assertEqual(len(pr['columns']), 33)
         self.assertIn('佐藩莅人', ''.join(v['text'] for v in pr['columns']))

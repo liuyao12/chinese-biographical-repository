@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-jiutangshu-084-continued",
+  "events": [
+    {
+      "id": "le-jiutangshu-084-continued-p002-m0000",
+      "person_id": "azx_yka_hem_A",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-084-continued:p002",
+        "start": 12,
+        "end": 13,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "開耀元年",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-084",
+          "source_id": "s-jiutangshu-084-continued-ws14168919",
+          "chapter_id": "c-jiutangshu-084-continued",
+          "paragraph_id": "c-jiutangshu-084-continued:p002",
+          "quote": "處俊遷太子少保。開耀元年薨，年七十五，",
+          "person_mention_id": "c-jiutangshu-084-continued:p002:m0000"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 681,
+        "year": 681,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "開耀元年",
+        "status": "editorial_provisional",
+        "original_quote": "處俊遷太子少保。開耀元年薨，年七十五，",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-084",
+            "source_id": "s-jiutangshu-084-continued-ws14168919",
+            "chapter_id": "c-jiutangshu-084-continued",
+            "paragraph_id": "c-jiutangshu-084-continued:p002",
+            "quote": "處俊遷太子少保。開耀元年薨，年七十五，",
+            "person_mention_id": "c-jiutangshu-084-continued:p002:m0000"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（開耀）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "開耀",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "開耀",
+              "first_year": "681",
+              "last_year": "682"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 681,
+          "end_ce_year": 682,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "開耀",
+          "source_era_name": "開耀"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

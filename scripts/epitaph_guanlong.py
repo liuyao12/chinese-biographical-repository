@@ -61,14 +61,25 @@ def validate(chapter, records, binding):
         assert name['paragraph_id'] == paragraph['id'] and name['quote'] == paragraph['text']
         assert name['person_mention_ids'] == [position['id']]
 
-    assert all(record['record_type'] in {'person_name_component_set', 'person_assertion_set'} for record in records)
+    kinds = {'person_name_component_set', 'person_assertion_set'}
+    if binding['kind'] == 'epitaph_named_three_ancestor_clauses':
+        kinds.add('person_address_assertion_set')
+    assert all(record['record_type'] in kinds for record in records)
     if binding['kind'] == 'epitaph_named_three_ancestor_clauses':
         lineage, designation = binding['paragraphs']
         paragraph, positions = proof(lineage, ('subject', 'father', 'grandfather', 'great_grandfather'))
         text = paragraph['text']
-        origin = re.match(r'(?P<head>婕妤姓(?P<surname>[^，。]{1,3}))，[^，。]+人也，', text)
+        origin = re.match(r'(?P<head>婕妤姓(?P<surname>[^，。]{1,3}))，(?P<place>[^，。]+)人也，', text)
         assert origin
         words(positions['subject'], 0, origin['head'])
+        address, = [a for record in records if record['record_type'] == 'person_address_assertion_set'
+                    for a in record['assertions']]
+        assert address['person_id'] == positions['subject']['person_id']
+        assert address['relation'] == 'biographical_origin' and address['status'] == 'source_attested'
+        assert address['place']['source_name'] == address['source_term'] == origin['place']
+        evidence, = address['evidence']
+        assert evidence['paragraph_id'] == paragraph['id'] and evidence['quote'] == text
+        assert evidence['person_mention_id'] == positions['subject']['id']
         assert len({mark['person_id'] for mark in positions.values()}) == 4
         expected = {}
         end = origin.end()

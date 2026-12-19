@@ -23,8 +23,8 @@ def second_mother_group_valid(assertion, evidence, chapter, root):
                 and p['id'] == evidence['paragraph_id'] == father['paragraph_id']
                 and evidence['quote'] == text == clause + '，'
                 and assertion['qualifiers']['source_term'] == clause and assertion['predicate'] == 'father'
-                and assertion['object_person_id'] == father['person_id'] == 'rtd_v0b_nyn'
-                and assertion['subject_person_id'] == son['person_id'] == 'rtd_v0b_nyn_E'
+                and assertion['object_person_id'] == father['person_id'] == 'qvt_eq1_lcf_AIM'
+                and assertion['subject_person_id'] == son['person_id'] == 'qvt_eq1_lcf_AIME'
                 and father['start'] == 0 and text[father['start']:father['end']] == father['surface'] == '太宗'
                 and son['start'] == text.index('大心') and text[son['start']:son['end']] == son['surface'] == '大心')
     except (KeyError, OSError, UnicodeError, TypeError, ValueError, IndexError):

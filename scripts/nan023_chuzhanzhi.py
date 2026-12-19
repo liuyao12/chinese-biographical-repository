@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-052-chuzhanzhi-brother-and-sons', 'c-nanshi-028-chuzhanzhi-son-and-sons', 'c-nanqishu-023-chuyuan-father-grandfather')
 F='source-evidence/nan023-chuzhanzhi/frames.json'
-FS='c1e178bd7269d40765477d5ff041e00d5377cad1a898442e1a01f9560adb0e8a'
+FS='3a803c9571d8f8d62471e8a257cbd3c6b70dd39418254391a8b0ac9b66464ef1'
 R='source-evidence/nan023-chuzhanzhi/reading.json'
 RS='364391eeeec1df1449157f07ec0c3fc544b3441458107d404194c1749781eba8'
 PROPOSALS={}

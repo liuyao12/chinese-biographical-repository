@@ -6,7 +6,8 @@
   "identity_note": null,
   "review": "ai_provisional",
   "names": [
-    "當戸"
+    "當戸",
+    "當戶"
   ],
   "titles": [
     {
@@ -54,6 +55,45 @@
   ],
   "addresses": [],
   "occurrences": [
+    {
+      "number": 100,
+      "category": "",
+      "title": "北史卷100（人物世系選段）",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-100-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-beishi-100-ancestry:p001:m0118"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-100-ancestry:p001:m0118": "c-beishi-100-ancestry:p001"
+      },
+      "mention_id": "c-beishi-100-ancestry:p001:m0118",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0118"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "chapter_id": "c-beishi-100-ancestry",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json",
+      "quote_span": [
+        83,
+        220
+      ]
+    },
     {
       "number": 109,
       "category": "liezhuan",
@@ -124,6 +164,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-100-ancestry",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json"
+    },
+    {
       "chapter_id": "c-shiji-109-liguang",
       "work_id": "w-shiji",
       "book_id": "b-shiji-109",
@@ -132,6 +179,72 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0118",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_B",
+      "object_person_id": "27j_f4p_jwp",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "廣子當戶、椒、敢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0092",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 116,
+            "end": 124,
+            "surface": "廣子當戶、椒、敢"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0128",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_BA",
+      "object_person_id": "27j_f4p_jwp_B",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "當戶子陵",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0128",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 125,
+            "end": 129,
+            "surface": "當戶子陵"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji109-005",
       "subject_person_id": "27j_f4p_jwp_B",
@@ -187,6 +300,72 @@
     "27j_f4p_jwp_B"
   ],
   "preferred_relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0118",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_B",
+      "object_person_id": "27j_f4p_jwp",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "廣子當戶、椒、敢",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0092",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 116,
+            "end": 124,
+            "surface": "廣子當戶、椒、敢"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0128",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_BA",
+      "object_person_id": "27j_f4p_jwp_B",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "當戶子陵",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0128",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0118",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 125,
+            "end": 129,
+            "surface": "當戶子陵"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji109-005",
       "subject_person_id": "27j_f4p_jwp_B",

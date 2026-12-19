@@ -2,7 +2,7 @@
 import json,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-MAPPING={'6l4_h2o_qll':'jqy_1fv_u7v','46o_tfb_rlc':'ubt_idy_jr8','r4u_mw5_3u3':'5dm_e40_rqh','5va_k17_tk7':'y4i_pjk_4gn_A','81b_bpq_qcv':'y4i_pjk_4gn_AA','282_wxp_l9r':'y4i_pjk_4gn_AD','xv9_2k8_d07':'qna_m75_pj8','doa_gbf_ent':'nek_dsn_nih'}
+MAPPING={'6l4_h2o_qll':'jqy_1fv_u7v','46o_tfb_rlc':'jqy_1fv_u7v_AAA','r4u_mw5_3u3':'jqy_1fv_u7v_AAAAAAAAAAAA','5va_k17_tk7':'y4i_pjk_4gn_A','81b_bpq_qcv':'y4i_pjk_4gn_AA','282_wxp_l9r':'y4i_pjk_4gn_AD','xv9_2k8_d07':'qna_m75_pj8','doa_gbf_ent':'nek_dsn_nih'}
 def read(p):return json.loads((ROOT/p).read_text())
 class ZhouQuotedIdentityTests(unittest.TestCase):
  def test_eight_identifications_have_both_quoted_story_and_zhou_context(self):

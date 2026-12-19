@@ -1,7 +1,7 @@
 """《晉書》卷八十主傳的親屬語、未就與篇終主語。"""
 
 CHAPTER = 'c-jinshu-080-wangxizhi-family'
-PERSON = '326_faf_cd3'
+PERSON = '2hq_5un_2av_A'
 ENDING = '年五十九卒，贈金紫光祿大夫。諸子遵父先旨，固讓不受。'
 
 
@@ -31,7 +31,7 @@ def end_subject_valid(context, evidence, person_id, chapter):
 
 def collateral_valid(a, paragraphs):
     term = a.get('qualifiers', {}).get('source_term')
-    people = {'司徒導之從子也': ('導', '7r6_k52_qji_ABAA'), '從伯敦、導': ('敦', '39o_b6y_n74')}
+    people = {'司徒導之從子也': ('導', '7r6_k52_qji_ABAA'), '從伯敦、導': ('敦', '7r6_k52_qji_ABBA')}
     if (term not in people or a.get('predicate') != 'agnatic_senior_kin' or a.get('subject_person_id') != PERSON
             or a.get('qualifiers', {}).get('kinship_structure') != dict(lineage='paternal',generation_difference=-1,
                collateral=True,distance=None,common_ancestor_person_id=None,subject_relative_age='unknown') or len(a.get('evidence', [])) != 1):

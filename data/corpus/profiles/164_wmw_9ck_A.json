@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "164_wmw_9ck_A",
+  "canonical_person_id": "164_wmw_9ck_A",
+  "label": "渾邪王子（未名；人數未詳）（衛將軍驃騎列傳候選）",
+  "identity_note": null,
+  "review": "ai_provisional",
+  "names": [
+    "子"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 111,
+      "category": "liezhuan",
+      "title": "衛將軍驃騎列傳第五十一",
+      "paragraph_id": "c-shiji-111-wei-huo:p011",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-111-wei-huo:p011"
+      ],
+      "mention_ids": [
+        "c-shiji-111-wei-huo:m011-0119"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-111-wei-huo:m011-0119": "c-shiji-111-wei-huo:p011"
+      },
+      "mention_id": "c-shiji-111-wei-huo:m011-0119",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-111-wei-huo:m011-0119",
+          "mention_ids": [
+            "c-shiji-111-wei-huo:m011-0119"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-111",
+      "chapter_id": "c-shiji-111-wei-huo",
+      "source_id": "s-shiji111-wei-huo",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/111.json",
+      "quote_span": [
+        84,
+        151
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-111-wei-huo",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-111",
+      "source_id": "s-shiji111-wei-huo",
+      "chapter_ref": "data/corpus/shiji/111.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji111-018",
+      "subject_person_id": "164_wmw_9ck_A",
+      "predicate": "father",
+      "object_person_id": "164_wmw_9ck",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-111-wei-huo",
+          "source_id": "s-shiji111-wei-huo",
+          "paragraph_id": "c-shiji-111-wei-huo:p011",
+          "quote_passage_ref": "data/corpus/shiji/111.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "渾邪王子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "渾邪王子明示親子稱謂，保留未名子候選；原文未出姓名、排行、母親或明示人數，不拆造多名子弟。冀獲單于子為意圖，不記已捕獲。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "164_wmw_9ck": "渾邪王（匈奴列傳第37段未名）",
+    "164_wmw_9ck_A": "渾邪王子（未名；人數未詳）（衛將軍驃騎列傳候選）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "164_wmw_9ck_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji111-018",
+      "subject_person_id": "164_wmw_9ck_A",
+      "predicate": "father",
+      "object_person_id": "164_wmw_9ck",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-111-wei-huo",
+          "source_id": "s-shiji111-wei-huo",
+          "paragraph_id": "c-shiji-111-wei-huo:p011",
+          "quote_passage_ref": "data/corpus/shiji/111.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "渾邪王子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "渾邪王子明示親子稱謂，保留未名子候選；原文未出姓名、排行、母親或明示人數，不拆造多名子弟。冀獲單于子為意圖，不記已捕獲。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

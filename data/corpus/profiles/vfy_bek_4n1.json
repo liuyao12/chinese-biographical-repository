@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "id": "vfy_bek_4n1",
+  "canonical_person_id": "vfy_bek_4n1",
+  "label": "武三思",
+  "identity_note": "方城縣主父，誌稱故梁宣王三思，與太原武氏對讀。",
+  "review": "ai_provisional",
+  "names": [
+    "三思",
+    "武三思"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 81,
+      "category": "",
+      "title": "節湣太子重俊傳選段",
+      "paragraph_id": "c-xintangshu-081-wusansi:p000",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-081-wusansi:p000"
+      ],
+      "mention_ids": [
+        "c-xintangshu-081-wusansi:p000:m0070",
+        "c-xintangshu-081-wusansi:p000:m0091"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-081-wusansi:p000:m0070": "c-xintangshu-081-wusansi:p000",
+        "c-xintangshu-081-wusansi:p000:m0091": "c-xintangshu-081-wusansi:p000"
+      },
+      "mention_id": "c-xintangshu-081-wusansi:p000:m0070",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-081-wusansi:p000:m0070",
+          "mention_ids": [
+            "c-xintangshu-081-wusansi:p000:m0070"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-xintangshu-081-wusansi:p000:m0091",
+          "mention_ids": [
+            "c-xintangshu-081-wusansi:p000:m0091"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-081",
+      "chapter_id": "c-xintangshu-081-wusansi",
+      "source_id": "s-xintangshu-081-wusansi-ws14169196",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/081-wusansi.json",
+      "quote_span": [
+        35,
+        127
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "薛崇簡墓誌",
+      "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-xuechongjian-excerpts:p000"
+      ],
+      "mention_ids": [
+        "c-epitaph-xuechongjian-excerpts:p000:m0788"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-xuechongjian-excerpts:p000:m0788": "c-epitaph-xuechongjian-excerpts:p000"
+      },
+      "mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0788",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0788",
+          "mention_ids": [
+            "c-epitaph-xuechongjian-excerpts:p000:m0788"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-xuechongjian",
+      "book_id": "b-epitaph-xuechongjian-excerpts",
+      "chapter_id": "c-epitaph-xuechongjian-excerpts",
+      "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978",
+      "work_title": "薛崇簡墓誌",
+      "chapter_ref": "data/corpus/epitaph-xuechongjian/excerpts.json",
+      "quote_span": [
+        753,
+        890
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-epitaph-xuechongjian-excerpts",
+      "work_id": "w-epitaph-xuechongjian",
+      "book_id": "b-epitaph-xuechongjian-excerpts",
+      "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978",
+      "chapter_ref": "data/corpus/epitaph-xuechongjian/excerpts.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-081-wusansi",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-081",
+      "source_id": "s-xintangshu-081-wusansi-ws14169196",
+      "chapter_ref": "data/corpus/xintangshu/081-wusansi.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-epitaph-xuechongjian-excerpts-fangcheng-father",
+      "predicate": "father",
+      "subject_person_id": "vfy_bek_4n1_A",
+      "object_person_id": "vfy_bek_4n1",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "故梁宣王三思之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xuechongjian",
+          "book_id": "b-epitaph-xuechongjian-excerpts",
+          "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978",
+          "chapter_id": "c-epitaph-xuechongjian-excerpts",
+          "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0775",
+          "object_person_mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0788",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+            "start": 784,
+            "end": 792,
+            "surface": "故梁宣王三思之女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xuechongjian/excerpts.json"
+        }
+      ],
+      "interpretation_note": "女承上句夫人，未言排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-081-wusansi-chongxun-father",
+      "predicate": "father",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "vfy_bek_4n1",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "崇訓又三思子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-081",
+          "source_id": "s-xintangshu-081-wusansi-ws14169196",
+          "chapter_id": "c-xintangshu-081-wusansi",
+          "paragraph_id": "c-xintangshu-081-wusansi:p000",
+          "subject_person_mention_id": "c-xintangshu-081-wusansi:p000:m0088",
+          "object_person_mention_id": "c-xintangshu-081-wusansi:p000:m0091",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-081-wusansi:p000",
+            "start": 88,
+            "end": 94,
+            "surface": "崇訓又三思子"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/081-wusansi.json"
+        }
+      ],
+      "interpretation_note": "明文父子，又稱尚安樂公主。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "vfy_bek_4n1": "武三思",
+    "vfy_bek_4n1_A": "武氏〔方城縣主〕",
+    "vfy_bek_4n1_B": "武崇訓"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "name-epitaph-xuechongjian-sansi",
+      "person_id": "vfy_bek_4n1",
+      "surname": null,
+      "ming": "三思",
+      "chapter_id": "c-epitaph-xuechongjian-excerpts",
+      "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+      "quote": "故梁宣王三思之女",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "display_reading": {
+        "status": "editorial_provisional",
+        "human_reviewed": false,
+        "scope": "this_record",
+        "source_value": "三思",
+        "basis": "據本誌題及所列三代主婚、夫人父名，與《新唐書》公主傳互校。簡體字轉繁體僅供顯示，保留原錄及誌題所用薛姓。",
+        "fields": {
+          "ming": "三思",
+          "surname": "武"
+        }
+      },
+      "work_id": "w-epitaph-xuechongjian",
+      "book_id": "b-epitaph-xuechongjian-excerpts",
+      "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978"
+    },
+    {
+      "id": "name-xintangshu-081-sansi",
+      "person_id": "vfy_bek_4n1",
+      "surname": "武",
+      "ming": "三思",
+      "chapter_id": "c-xintangshu-081-wusansi",
+      "paragraph_id": "c-xintangshu-081-wusansi:p000",
+      "quote": "武三思",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-081",
+      "source_id": "s-xintangshu-081-wusansi-ws14169196"
+    }
+  ],
+  "person_ids": [
+    "vfy_bek_4n1"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-epitaph-xuechongjian-excerpts-fangcheng-father",
+      "predicate": "father",
+      "subject_person_id": "vfy_bek_4n1_A",
+      "object_person_id": "vfy_bek_4n1",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "故梁宣王三思之女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xuechongjian",
+          "book_id": "b-epitaph-xuechongjian-excerpts",
+          "source_id": "s-epitaph-xuechongjian-excerpts-wp93843978",
+          "chapter_id": "c-epitaph-xuechongjian-excerpts",
+          "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+          "subject_person_mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0775",
+          "object_person_mention_id": "c-epitaph-xuechongjian-excerpts:p000:m0788",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xuechongjian-excerpts:p000",
+            "start": 784,
+            "end": 792,
+            "surface": "故梁宣王三思之女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xuechongjian/excerpts.json"
+        }
+      ],
+      "interpretation_note": "女承上句夫人，未言排行。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-081-wusansi-chongxun-father",
+      "predicate": "father",
+      "subject_person_id": "vfy_bek_4n1_B",
+      "object_person_id": "vfy_bek_4n1",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "崇訓又三思子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-081",
+          "source_id": "s-xintangshu-081-wusansi-ws14169196",
+          "chapter_id": "c-xintangshu-081-wusansi",
+          "paragraph_id": "c-xintangshu-081-wusansi:p000",
+          "subject_person_mention_id": "c-xintangshu-081-wusansi:p000:m0088",
+          "object_person_mention_id": "c-xintangshu-081-wusansi:p000:m0091",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-081-wusansi:p000",
+            "start": 88,
+            "end": 94,
+            "surface": "崇訓又三思子"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/081-wusansi.json"
+        }
+      ],
+      "interpretation_note": "明文父子，又稱尚安樂公主。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

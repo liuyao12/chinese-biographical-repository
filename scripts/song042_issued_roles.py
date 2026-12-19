@@ -1,7 +1,7 @@
 """Verify released source MIDs that moved from aliases to their referential layer."""
 ALLOWED={
-    ('c-songshu-042-wanghong:line059',0,'少帝'):'0ab_f5d_337',
-    ('c-songshu-042-wanghong:line059',20,'太祖'):'3bh_k4m_fg4',
+    ('c-songshu-042-wanghong:line059',0,'少帝'):'3qs_nqa_ioa_AAAD',
+    ('c-songshu-042-wanghong:line059',20,'太祖'):'3qs_nqa_ioa_AAAE',
     ('c-songshu-042-wanghong:line087',305,'王太保'):'7r6_k52_qji_ABAAAAA',
 }
 

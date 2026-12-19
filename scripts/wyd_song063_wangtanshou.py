@@ -10,10 +10,10 @@ DATA = 'source-evidence/song063-wang/wyd-reading.json'
 FRAMES = 'source-evidence/song063-wang/wyd-native-frames.json'
 RAW_SHA = 'a3ae53ead4a5ba2ebf8aa47e120cc69353f39fd44f82d0cd41d25b5d91fcb275'
 DATA_SHA = '742e3eb56bd9805b99b4229f08bf1568daa298e42e4e04cead11edf849cfe7d1'
-FRAMES_SHA = '72a33138045e903bd9869850a13600ca5def9cc42a682d25014b21428926c170'
+FRAMES_SHA = '136d17cf1e4d8bd9a52a681c0e834895a04194dfb6fb92c26e8bf5d42030b332'
 TEXT_SHA = '59752959c8df363d592527a44ea3767a516021f51dba15d7146bf35ef78260c9'
 WANG = '7r6_k52_qji_ABAAAAE'
-EMPEROR = '3bh_k4m_fg4'
+EMPEROR = '3qs_nqa_ioa_AAAE'
 
 
 def checked(root,rel,digest):

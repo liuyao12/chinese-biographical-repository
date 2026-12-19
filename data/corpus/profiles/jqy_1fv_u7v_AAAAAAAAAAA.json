@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "id": "jqy_1fv_u7v_AAAAAAAAAAA",
+  "canonical_person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+  "label": "公叔祖類",
+  "identity_note": "依《周本紀》特定敘事建立；稱號與未見本名不補造，不按同名全庫合併。",
+  "review": "ai_provisional",
+  "names": [
+    "公叔祖類",
+    "公祖類"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 4,
+      "category": "benji",
+      "title": "周本紀第四",
+      "paragraph_id": "c-shiji-004-zhou:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-004-zhou:p004"
+      ],
+      "mention_ids": [
+        "c-shiji-004-zhou:m004-0059",
+        "c-shiji-004-zhou:m004-0065"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-004-zhou:m004-0059": "c-shiji-004-zhou:p004",
+        "c-shiji-004-zhou:m004-0065": "c-shiji-004-zhou:p004"
+      },
+      "mention_id": "c-shiji-004-zhou:m004-0059",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-004-zhou:m004-0059",
+          "mention_ids": [
+            "c-shiji-004-zhou:m004-0059"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-004-zhou:m004-0065",
+          "mention_ids": [
+            "c-shiji-004-zhou:m004-0065"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-004",
+      "chapter_id": "c-shiji-004-zhou",
+      "source_id": "s-shiji-004-zhou",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/004.json",
+      "quote_span": [
+        24,
+        163
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r014-c07",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r014-c07-m001",
+        "start": 3,
+        "end": 6,
+        "surface": "公祖類",
+        "person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    },
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r015-c07",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r015-c07-m000",
+        "start": 0,
+        "end": 3,
+        "surface": "公祖類",
+        "person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-004-zhou",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-004",
+      "source_id": "s-shiji-004-zhou",
+      "chapter_ref": "data/corpus/shiji/004.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji004-013",
+      "subject_person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "jqy_1fv_u7v_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-004-zhou:p004",
+          "quote": "亞圉卒，子公叔祖類立",
+          "chapter_id": "c-shiji-004-zhou",
+          "source_id": "s-shiji-004-zhou"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "僅記本文明示關係，不由繼位推導父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji004-014",
+      "subject_person_id": "jqy_1fv_u7v_AAAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-004-zhou:p004",
+          "quote": "公叔祖類卒，子古公亶父立",
+          "chapter_id": "c-shiji-004-zhou",
+          "source_id": "s-shiji-004-zhou"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "僅記本文明示關係，不由繼位推導父子。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "jqy_1fv_u7v_AAAAAAAAAA": "亞圉",
+    "jqy_1fv_u7v_AAAAAAAAAAA": "公叔祖類",
+    "jqy_1fv_u7v_AAAAAAAAAAAA": "古公亶父"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "jqy_1fv_u7v_AAAAAAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji004-013",
+      "subject_person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "jqy_1fv_u7v_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-004-zhou:p004",
+          "quote": "亞圉卒，子公叔祖類立",
+          "chapter_id": "c-shiji-004-zhou",
+          "source_id": "s-shiji-004-zhou"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "僅記本文明示關係，不由繼位推導父子。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji004-014",
+      "subject_person_id": "jqy_1fv_u7v_AAAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-004-zhou:p004",
+          "quote": "公叔祖類卒，子古公亶父立",
+          "chapter_id": "c-shiji-004-zhou",
+          "source_id": "s-shiji-004-zhou"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "僅記本文明示關係，不由繼位推導父子。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji004-014",
+      "person_id": "jqy_1fv_u7v_AAAAAAAAAAA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-004-zhou",
+          "source_id": "s-shiji-004-zhou",
+          "paragraph_id": "c-shiji-004-zhou:p004",
+          "person_mention_id": "c-shiji-004-zhou:m004-0059",
+          "quote_passage_ref": "data/corpus/shiji/004.json"
+        }
+      ],
+      "source_term": "公叔祖類卒",
+      "interpretation_note": "保存本段明言出生或卒；后稷出生故事具傳說性，不補生父、公元年或全部爵位終點。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "id": "0lu_mmj_s8t_AAAAA",
+  "canonical_person_id": "0lu_mmj_s8t_AAAAA",
+  "label": "翳（越世家候選）",
+  "identity_note": null,
+  "review": "ai_provisional",
+  "names": [
+    "王翳"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji041-015",
+      "person_id": "0lu_mmj_s8t_AAAAA",
+      "title": "王",
+      "kind": "royal_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji041-015:a001",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "start": 26,
+          "end": 27,
+          "surface": "王",
+          "person_mention_id": "c-shiji-041-yue:m015-0026",
+          "usage": "narrative"
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-041-yue",
+              "source_id": "s-shiji-041-yue",
+              "paragraph_id": "c-shiji-041-yue:p015",
+              "quote_passage_ref": "data/corpus/shiji/041.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "授予、既有用稱與辭印分開；原文未給日期者不補，未知端點不由卒日、入質、逃亡或首次用稱推造。 本段明示此人立君，作王號開始事件，日期未載；後世越王世系及紀年異說仍待覆核。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 41,
+      "category": "shijia",
+      "title": "越王勾踐世家第十一",
+      "paragraph_id": "c-shiji-041-yue:p015",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-041-yue:p015"
+      ],
+      "mention_ids": [
+        "c-shiji-041-yue:m015-0026",
+        "c-shiji-041-yue:m015-0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-041-yue:m015-0026": "c-shiji-041-yue:p015",
+        "c-shiji-041-yue:m015-0030": "c-shiji-041-yue:p015"
+      },
+      "mention_id": "c-shiji-041-yue:m015-0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-041-yue:m015-0026",
+          "mention_ids": [
+            "c-shiji-041-yue:m015-0026"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-041-yue:m015-0030",
+          "mention_ids": [
+            "c-shiji-041-yue:m015-0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-041",
+      "chapter_id": "c-shiji-041-yue",
+      "source_id": "s-shiji-041-yue",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/041.json",
+      "quote_span": [
+        0,
+        51
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-041-yue",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-041",
+      "source_id": "s-shiji-041-yue",
+      "chapter_ref": "data/corpus/shiji/041.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji041-006",
+      "subject_person_id": "0lu_mmj_s8t_AAAAA",
+      "predicate": "father",
+      "object_person_id": "0lu_mmj_s8t_AAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "王翁卒，子王翳立",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "依明示子、生育或母稱保存來源主張；繼位本身不作父子，祖先不作父親，不補闕代、母名或確切時段。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji041-007",
+      "subject_person_id": "0lu_mmj_s8t_AAAAAA",
+      "predicate": "father",
+      "object_person_id": "0lu_mmj_s8t_AAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "王翳卒，子王之侯立",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "依明示子、生育或母稱保存來源主張；繼位本身不作父子，祖先不作父親，不補闕代、母名或確切時段。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "0lu_mmj_s8t_AAAA": "翁（越世家越王候選）",
+    "0lu_mmj_s8t_AAAAA": "翳（越世家候選）",
+    "0lu_mmj_s8t_AAAAAA": "之侯（越世家候選）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "0lu_mmj_s8t_AAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji041-006",
+      "subject_person_id": "0lu_mmj_s8t_AAAAA",
+      "predicate": "father",
+      "object_person_id": "0lu_mmj_s8t_AAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "王翁卒，子王翳立",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "依明示子、生育或母稱保存來源主張；繼位本身不作父子，祖先不作父親，不補闕代、母名或確切時段。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji041-007",
+      "subject_person_id": "0lu_mmj_s8t_AAAAAA",
+      "predicate": "father",
+      "object_person_id": "0lu_mmj_s8t_AAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "王翳卒，子王之侯立",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "依明示子、生育或母稱保存來源主張；繼位本身不作父子，祖先不作父親，不補闕代、母名或確切時段。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji041-011",
+      "person_id": "0lu_mmj_s8t_AAAAA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-041-yue",
+          "source_id": "s-shiji-041-yue",
+          "paragraph_id": "c-shiji-041-yue:p015",
+          "person_mention_id": "c-shiji-041-yue:m015-0026",
+          "quote_passage_ref": "data/corpus/shiji/041.json"
+        }
+      ],
+      "source_term": "王翳卒",
+      "interpretation_note": "明示生死或敘事已實行的命令；相對年數需再核，不任意換算當年。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

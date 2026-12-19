@@ -245,6 +245,54 @@
       "interpretation_note": "明示授封與文獻用稱分存，紀年承接及換算待補；廢勿王明示終點，不以死亡自動終止全部稱號。厲王追謚用稱不等同生前即位。",
       "reviewer": "Codex（AI 代理）",
       "period": "未定 → 未定"
+    },
+    {
+      "id": "th-xintangshu-071a-branches-p002-m0014-10",
+      "person_id": "yqp_nlb_p1p_ACAF",
+      "title": "趙敬肅王",
+      "kind": "royal_rank",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "source_id": "s-xintangshu-071a-branches-ws14169160",
+          "chapter_id": "c-xintangshu-071a-branches",
+          "paragraph_id": "c-xintangshu-071a-branches:p002",
+          "person_mention_id": "c-xintangshu-071a-branches:p002:m0014",
+          "quote_passage_ref": "data/corpus/xintangshu/071a-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-xintangshu-071a-branches-p002-m0014-10:a01",
+          "paragraph_id": "c-xintangshu-071a-branches:p002",
+          "start": 10,
+          "end": 14,
+          "surface": "趙敬肅王",
+          "person_mention_id": "c-xintangshu-071a-branches:p002:m0014",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
   "addresses": [
@@ -533,6 +581,54 @@
       ]
     },
     {
+      "number": 71,
+      "category": "",
+      "title": "新唐書卷71上（宰相世系表序）",
+      "paragraph_id": "c-xintangshu-071a-branches:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-071a-branches:p002"
+      ],
+      "mention_ids": [
+        "c-xintangshu-071a-branches:p002:m0014",
+        "c-xintangshu-071a-branches:p002:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-071a-branches:p002:m0014": "c-xintangshu-071a-branches:p002",
+        "c-xintangshu-071a-branches:p002:m0017": "c-xintangshu-071a-branches:p002"
+      },
+      "mention_id": "c-xintangshu-071a-branches:p002:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-071a-branches:p002:m0014",
+          "mention_ids": [
+            "c-xintangshu-071a-branches:p002:m0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-xintangshu-071a-branches:p002:m0017",
+          "mention_ids": [
+            "c-xintangshu-071a-branches:p002:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071a",
+      "chapter_id": "c-xintangshu-071a-branches",
+      "source_id": "s-xintangshu-071a-branches-ws14169160",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/071a-branches.json",
+      "quote_span": [
+        0,
+        67
+      ]
+    },
+    {
       "number": 112,
       "category": "liezhuan",
       "title": "平津侯主父列傳第五十二",
@@ -773,6 +869,13 @@
       "chapter_ref": "data/corpus/shiji/118.json"
     },
     {
+      "chapter_id": "c-xintangshu-071a-branches",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071a",
+      "source_id": "s-xintangshu-071a-branches-ws14169160",
+      "chapter_ref": "data/corpus/xintangshu/071a-branches.json"
+    },
+    {
       "chapter_id": "table-chapter-shiji-017",
       "work_id": "w-shiji",
       "book_id": "b-shiji-017",
@@ -843,12 +946,46 @@
       },
       "interpretation_note": "依明示子、生、母與局部世系主語保存，不因繼位或太子稱本身補父子，不補未名成員及同父同母。",
       "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-xintangshu-071a-branches-p002-m0024",
+      "predicate": "father",
+      "subject_person_id": "yqp_nlb_p1p_ACAFA",
+      "object_person_id": "yqp_nlb_p1p_ACAF",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "彭祖生",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "source_id": "s-xintangshu-071a-branches-ws14169160",
+          "chapter_id": "c-xintangshu-071a-branches",
+          "paragraph_id": "c-xintangshu-071a-branches:p002",
+          "subject_person_mention_id": "c-xintangshu-071a-branches:p002:m0024",
+          "object_person_mention_id": "c-xintangshu-071a-branches:p002:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-071a-branches:p002",
+            "start": 17,
+            "end": 20,
+            "surface": "彭祖生"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/071a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "lyq_p1r_87n": "賈夫人（五宗世家候選）",
     "yqp_nlb_p1p_ACA": "劉啟",
     "yqp_nlb_p1p_ACAF": "趙王彭祖",
+    "yqp_nlb_p1p_ACAFA": "劉蒼〔陰城思侯〕",
     "yqp_nlb_p1p_ACAI": "勝（景帝子）"
   },
   "dates": [
@@ -1144,6 +1281,39 @@
       },
       "interpretation_note": "依明示子、生、母與局部世系主語保存，不因繼位或太子稱本身補父子，不補未名成員及同父同母。",
       "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-xintangshu-071a-branches-p002-m0024",
+      "predicate": "father",
+      "subject_person_id": "yqp_nlb_p1p_ACAFA",
+      "object_person_id": "yqp_nlb_p1p_ACAF",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "彭祖生",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "source_id": "s-xintangshu-071a-branches-ws14169160",
+          "chapter_id": "c-xintangshu-071a-branches",
+          "paragraph_id": "c-xintangshu-071a-branches:p002",
+          "subject_person_mention_id": "c-xintangshu-071a-branches:p002:m0024",
+          "object_person_mention_id": "c-xintangshu-071a-branches:p002:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-071a-branches:p002",
+            "start": 17,
+            "end": 20,
+            "surface": "彭祖生"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/071a-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "assembled_identity": {

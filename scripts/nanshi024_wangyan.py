@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangyan', 'c-nanqishu-035-hedong-xuan-yan', 'c-nanqishu-006-wangyan-jianwu-four')
 F='source-evidence/nanshi024-wangyan/frames.json'
-FS='7d038e884465aff2c4ba474afe5842f1ee58d82c5aeb1b46150fe1ffe9c3b88e'
+FS='6f099ba11b32d94a9657b379ad3cfa24e64afe52953bda58347ca8df5ca23731'
 R='source-evidence/nanshi024-wangyan/reading.json'
 RS='fdf55191d8b4781b1afce0a33e7dcbc2ae52bf3d1e3aea724f48829621d4c749'
-PROPOSALS={'tp-nanshi024-wangyan-jiangzhou': ('c-nanshi-024-wangyan:p004', '4f715debd3fa6e540bafba7d99b86b9e1057c88cea65f6c4ec5649beb9d7869b', 'fe7e3c33f0a2907bbca151b162fab5cbaee8c7d20df1256609b45aaade88fe9e')}
+PROPOSALS={'tp-nanshi024-wangyan-jiangzhou': ('c-nanshi-024-wangyan:p004', '4f715debd3fa6e540bafba7d99b86b9e1057c88cea65f6c4ec5649beb9d7869b', '6c3a5bee2f37bc42375d4de1c3f271a8c4e733789bb572e8505dfa7f311575b1')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -61,11 +61,11 @@ def proposal_valid(q,ch):
 def ruler_holding(row,chapter,root):
     if chapter.get('id')!='c-nanshi-024-wangyan' or errors(chapter,root):return False
     try:
-        att,=row['attestations'];para=next(p for p in chapter['paragraphs'] if p['id']==att['paragraph_id']);ref,=[r for r in chapter['annotation']['person_reference_occurrences']if r['id']==att['person_reference_id']];return row in frame(chapter,root)['offices'] and row['title']==att['surface']=='長史' and row['person_id']==ref['person_id']=='kix_r92_2ed' and ref['surface']=='齊武帝' and para['text'][ref['start']:att['end']]=='齊武帝爲長史' and att['person_mention_id'] is None
+        att,=row['attestations'];para=next(p for p in chapter['paragraphs'] if p['id']==att['paragraph_id']);ref,=[r for r in chapter['annotation']['person_reference_occurrences']if r['id']==att['person_reference_id']];return row in frame(chapter,root)['offices'] and row['title']==att['surface']=='長史' and row['person_id']==ref['person_id']=='47p_kjh_ez7_I' and ref['surface']=='齊武帝' and para['text'][ref['start']:att['end']]=='齊武帝爲長史' and att['person_mention_id'] is None
     except (KeyError,ValueError,TypeError,StopIteration):return False
 
 
 def annal_date_valid(date,event,role,chapters,root):
     try:
-        ch=chapters['c-nanqishu-006-wangyan-jianwu-four'];p,=ch['paragraphs'];b=date['annal_locator'];src=source(root,ch['source']['raw_path'],ch['source']['raw_file_sha256']).splitlines();assert role=='life_event'and not errors(ch,root) and event in frame(ch,root)['life']and event['id']=='le-nanshi024-wangyan-yan-annal'and event['person_id']=='i08_s4b_5bb'and event['normalized_date']==date and date['original_quote']==p['text']=='丙辰，尚書令王晏伏誅。'and b['month']==1 and b['ganzhi']=='丙辰' and b['year']==4 and b['era']=='建武';return all(src[a['line']-1][a['start']:a['end']]==a['quote']for a in b['anchors'])and date['year']==date['era_year']==497 and date['references'][0]['columns']=={'dynasty':'齊','era_name':'建武','first_year':'494','last_year':'498'}
+        ch=chapters['c-nanqishu-006-wangyan-jianwu-four'];p,=ch['paragraphs'];b=date['annal_locator'];src=source(root,ch['source']['raw_path'],ch['source']['raw_file_sha256']).splitlines();assert role=='life_event'and not errors(ch,root) and event in frame(ch,root)['life']and event['id']=='le-nanshi024-wangyan-yan-annal'and event['person_id']=='7r6_k52_qji_ABDACABBB'and event['normalized_date']==date and date['original_quote']==p['text']=='丙辰，尚書令王晏伏誅。'and b['month']==1 and b['ganzhi']=='丙辰' and b['year']==4 and b['era']=='建武';return all(src[a['line']-1][a['start']:a['end']]==a['quote']for a in b['anchors'])and date['year']==date['era_year']==497 and date['references'][0]['columns']=={'dynasty':'齊','era_name':'建武','first_year':'494','last_year':'498'}
     except (AssertionError,KeyError,TypeError,IndexError,ValueError,OSError):return False

@@ -25,11 +25,11 @@ class ChulingquWitnessTests(unittest.TestCase):
                 p, = chapter['paragraphs']
                 demotion, = [a for a in chapter['annotation']['narrative_readings']
                              if a['event_type'] == 'demotion']
-                self.assertEqual(demotion['person_ids'], ['6fs_tis_zoa_AA', 'w4m_9tw_147_AA'])
+                self.assertEqual(demotion['person_ids'], ['6fs_tis_zoa_AA', 'egx_xax_4ic_BCAA'])
                 self.assertIn(demotion['source_anchor']['surface'], p['text'])
                 mother, = [a for a in read(stem + '-assertions.json')['assertions'] if a['predicate'] == 'mother']
                 self.assertEqual((mother['subject_person_id'], mother['object_person_id']),
-                                 ('w4m_9tw_147_AA', 'nxr_ok6_sn7'))
+                                 ('egx_xax_4ic_BCAA', 'nxr_ok6_sn7'))
                 if base.startswith('nanshi'):
                     self.assertIn('而卒', p['text'])
                     death, = read(stem + '-life-events.json')['events']

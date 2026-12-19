@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-052-xieshu',)
 F='source-evidence/song052-xieshu/frames.json'
-FS='ae7c6ba750bd7f20d6183c4abf7a223a3246e83be5a7f1287532c508da1860ef'
+FS='d9584107efae9c85934bb4830f3ccc4239b0ab519f8a0ef74886d50dc9802a71'
 R='source-evidence/song052-xieshu/reading.json'
 RS='38d659f4d26ea65bb4a1c68e4cb81ff8fb03188fe7d4c2a00e7645a460af215b'
 PROPOSALS={'tp-song052-xieshu-wujun': ('c-songshu-052-xieshu:p005', 'ffb8a60923f1eb4d8ee83d3da94ba00a86ce569313051fb2503865d50a123346', '49f067c961862d891eca7c646c3c70824547cb58f4d183afca2fb68b9bd9b325')}

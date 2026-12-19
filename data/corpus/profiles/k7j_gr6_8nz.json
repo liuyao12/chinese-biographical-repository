@@ -299,6 +299,45 @@
       ]
     },
     {
+      "number": 100,
+      "category": "",
+      "title": "北史卷100（人物世系選段）",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-100-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-beishi-100-ancestry:p001:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-100-ancestry:p001:m0001": "c-beishi-100-ancestry:p001"
+      },
+      "mention_id": "c-beishi-100-ancestry:p001:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-100-ancestry:p001:m0001",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "chapter_id": "c-beishi-100-ancestry",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
+    {
       "number": 109,
       "category": "liezhuan",
       "title": "李將軍列傳第四十九",
@@ -341,6 +380,13 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-beishi-100-ancestry",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json"
+    },
+    {
       "chapter_id": "c-shiji-073-baiwang",
       "work_id": "w-shiji",
       "book_id": "b-shiji-073",
@@ -363,6 +409,40 @@
     }
   ],
   "relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-r1",
+      "predicate": "ancestor",
+      "subject_person_id": "z0w_d70_mst",
+      "object_person_id": "k7j_gr6_8nz",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "信孫元曠",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0014",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 12,
+            "end": 16,
+            "surface": "信孫元曠"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji109-001",
       "subject_person_id": "27j_f4p_jwp",
@@ -388,7 +468,8 @@
   ],
   "related_people": {
     "27j_f4p_jwp": "李廣",
-    "k7j_gr6_8nz": "李信"
+    "k7j_gr6_8nz": "李信",
+    "z0w_d70_mst": "李元曠"
   },
   "dates": [],
   "name_components": [],
@@ -396,6 +477,40 @@
     "k7j_gr6_8nz"
   ],
   "preferred_relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-r1",
+      "predicate": "ancestor",
+      "subject_person_id": "z0w_d70_mst",
+      "object_person_id": "k7j_gr6_8nz",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "信孫元曠",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0014",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 12,
+            "end": 16,
+            "surface": "信孫元曠"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-shiji109-001",
       "subject_person_id": "27j_f4p_jwp",

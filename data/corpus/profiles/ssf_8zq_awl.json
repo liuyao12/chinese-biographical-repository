@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "東海王彊",
-    "東海恭王彊"
+    "東海恭王彊",
+    "彊"
   ],
   "titles": [],
   "addresses": [],
@@ -49,6 +50,45 @@
       "quote_span": [
         6,
         58
+      ]
+    },
+    {
+      "number": 23,
+      "category": "",
+      "title": "竇融、竇固、竇憲及竇章",
+      "paragraph_id": "c-houhanshu-023-northern:l40",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-023-northern:l40"
+      ],
+      "mention_ids": [
+        "c-houhanshu-023-northern:l40:m0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-023-northern:l40:m0028": "c-houhanshu-023-northern:l40"
+      },
+      "mention_id": "c-houhanshu-023-northern:l40:m0028",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-023-northern:l40:m0028",
+          "mention_ids": [
+            "c-houhanshu-023-northern:l40:m0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "chapter_id": "c-houhanshu-023-northern",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json",
+      "quote_span": [
+        0,
+        120
       ]
     },
     {
@@ -101,6 +141,13 @@
       "chapter_ref": "data/corpus/houhanshu/010a-han-family.json"
     },
     {
+      "chapter_id": "c-houhanshu-023-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json"
+    },
+    {
       "chapter_id": "c-sanguozhi-059-fen",
       "work_id": "w-sanguozhi",
       "book_id": "b-sanguozhi-059",
@@ -111,7 +158,7 @@
   "relations": [
     {
       "id": "a-han-family-zhangdoumom-qiang-father-010a",
-      "subject_person_id": "xzs_vdu_zvs",
+      "subject_person_id": "ssf_8zq_awl_A",
       "object_person_id": "ssf_8zq_awl",
       "predicate": "father",
       "qualifiers": {
@@ -145,7 +192,7 @@
   ],
   "related_people": {
     "ssf_8zq_awl": "劉彊〔東海王，諸葛恪引古〕",
-    "xzs_vdu_zvs": "沘陽公主"
+    "ssf_8zq_awl_A": "沘陽公主"
   },
   "dates": [],
   "name_components": [],
@@ -155,7 +202,7 @@
   "preferred_relations": [
     {
       "id": "a-han-family-zhangdoumom-qiang-father-010a",
-      "subject_person_id": "xzs_vdu_zvs",
+      "subject_person_id": "ssf_8zq_awl_A",
       "object_person_id": "ssf_8zq_awl",
       "predicate": "father",
       "qualifiers": {

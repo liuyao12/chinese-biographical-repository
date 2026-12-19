@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "id": "vcz_cx7_88z_AAADA",
+  "canonical_person_id": "vcz_cx7_88z_AAADA",
+  "label": "李長雅",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "長雅"
+  ],
+  "titles": [
+    {
+      "id": "th-beishi-060-continued-p002-m0408-428",
+      "person_id": "vcz_cx7_88z_AAADA",
+      "title": "河州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-beishi-060-continued-p002-m0408-428:a01",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "start": 428,
+          "end": 432,
+          "surface": "河州刺史",
+          "person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 15,
+      "category": "",
+      "title": "周書卷15（人物世系選段）",
+      "paragraph_id": "c-zhoushu-015-continued:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-015-continued:p006"
+      ],
+      "mention_ids": [
+        "c-zhoushu-015-continued:p006:m0089"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-015-continued:p006:m0089": "c-zhoushu-015-continued:p006"
+      },
+      "mention_id": "c-zhoushu-015-continued:p006:m0089",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-015-continued:p006:m0089",
+          "mention_ids": [
+            "c-zhoushu-015-continued:p006:m0089"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "chapter_id": "c-zhoushu-015-continued",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/015-continued.json",
+      "quote_span": [
+        54,
+        144
+      ]
+    },
+    {
+      "number": 60,
+      "category": "",
+      "title": "北史卷60（人物世系選段）",
+      "paragraph_id": "c-beishi-060-continued:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-060-continued:p002"
+      ],
+      "mention_ids": [
+        "c-beishi-060-continued:p002:m0408"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-060-continued:p002:m0408": "c-beishi-060-continued:p002"
+      },
+      "mention_id": "c-beishi-060-continued:p002:m0408",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-060-continued:p002:m0408",
+          "mention_ids": [
+            "c-beishi-060-continued:p002:m0408"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-060",
+      "chapter_id": "c-beishi-060-continued",
+      "source_id": "s-beishi-060-continued-ws14168382",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/060-continued.json",
+      "quote_span": [
+        373,
+        510
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-060-continued",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-060",
+      "source_id": "s-beishi-060-continued-ws14168382",
+      "chapter_ref": "data/corpus/beishi/060-continued.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-015-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "chapter_ref": "data/corpus/zhoushu/015-continued.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-060-continued-p002-m0408",
+      "predicate": "father",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "vcz_cx7_88z_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子長雅嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0357",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 407,
+            "end": 411,
+            "surface": "子長雅嗣"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-060-continued-p002-r12",
+      "predicate": "spouse",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "ce8_yhf_283_AAAAAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚隋文帝女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0417",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 412,
+            "end": 417,
+            "surface": "尚隋文帝女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-015-continued-p006-m0089",
+      "predicate": "father",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "vcz_cx7_88z_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子長雅嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-015",
+          "source_id": "s-zhoushu-015-continued-ws14167777",
+          "chapter_id": "c-zhoushu-015-continued",
+          "paragraph_id": "c-zhoushu-015-continued:p006",
+          "subject_person_mention_id": "c-zhoushu-015-continued:p006:m0089",
+          "object_person_mention_id": "c-zhoushu-015-continued:p006:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-015-continued:p006",
+            "start": 88,
+            "end": 92,
+            "surface": "子長雅嗣"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "ce8_yhf_283_AAAAAAD": "楊氏〔襄國公主〕",
+    "vcz_cx7_88z_AAAD": "李綸",
+    "vcz_cx7_88z_AAADA": "李長雅"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-zhoushu-015-continued-p006-m0089",
+      "person_id": "vcz_cx7_88z_AAADA",
+      "surname": "李",
+      "ming": "長雅",
+      "title": null,
+      "chapter_id": "c-zhoushu-015-continued",
+      "paragraph_id": "c-zhoushu-015-continued:p006",
+      "person_mention_ids": [
+        "c-zhoushu-015-continued:p006:m0089"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-015",
+      "source_id": "s-zhoushu-015-continued-ws14167777",
+      "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+    }
+  ],
+  "person_ids": [
+    "vcz_cx7_88z_AAADA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-060-continued-p002-m0408",
+      "predicate": "father",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "vcz_cx7_88z_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子長雅嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0357",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 407,
+            "end": 411,
+            "surface": "子長雅嗣"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-060-continued-p002-r12",
+      "predicate": "spouse",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "ce8_yhf_283_AAAAAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚隋文帝女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-060",
+          "source_id": "s-beishi-060-continued-ws14168382",
+          "chapter_id": "c-beishi-060-continued",
+          "paragraph_id": "c-beishi-060-continued:p002",
+          "subject_person_mention_id": "c-beishi-060-continued:p002:m0408",
+          "object_person_mention_id": "c-beishi-060-continued:p002:m0417",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-060-continued:p002",
+            "start": 412,
+            "end": 417,
+            "surface": "尚隋文帝女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/060-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-015-continued-p006-m0089",
+      "predicate": "father",
+      "subject_person_id": "vcz_cx7_88z_AAADA",
+      "object_person_id": "vcz_cx7_88z_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子長雅嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-015",
+          "source_id": "s-zhoushu-015-continued-ws14167777",
+          "chapter_id": "c-zhoushu-015-continued",
+          "paragraph_id": "c-zhoushu-015-continued:p006",
+          "subject_person_mention_id": "c-zhoushu-015-continued:p006:m0089",
+          "object_person_mention_id": "c-zhoushu-015-continued:p006:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-015-continued:p006",
+            "start": 88,
+            "end": 92,
+            "surface": "子長雅嗣"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/015-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

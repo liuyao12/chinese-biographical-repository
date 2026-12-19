@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "f90_933_c35_B",
+  "canonical_person_id": "f90_933_c35_B",
+  "label": "利孫（齊書所稱猗盧子）",
+  "identity_note": "利孫（齊書所稱猗盧子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "利孫"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "南齊書卷五十七·北魏（原題魏虜）",
+      "paragraph_id": "c-nanqishu-057-northern-wei-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanqishu-057-northern-wei-complete:p001"
+      ],
+      "mention_ids": [
+        "c-nanqishu-057-northern-wei-complete:p001:m0041"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanqishu-057-northern-wei-complete:p001:m0041": "c-nanqishu-057-northern-wei-complete:p001"
+      },
+      "mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0041",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0041",
+          "mention_ids": [
+            "c-nanqishu-057-northern-wei-complete:p001:m0041"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-057",
+      "chapter_id": "c-nanqishu-057-northern-wei-complete",
+      "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+      "work_title": "南齊書",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json",
+      "quote_span": [
+        6,
+        74
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanqishu-057-northern-wei-complete",
+      "work_id": "w-nanqishu",
+      "book_id": "b-nanqishu-057",
+      "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+      "chapter_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-qi057-lisun-father",
+      "subject_person_id": "f90_933_c35_B",
+      "object_person_id": "f90_933_c35",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "猗盧遣子曰利孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p001",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0041",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0036",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊書記名為利孫；魏書所記晉并州援軍人名另校。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "f90_933_c35": "猗盧",
+    "f90_933_c35_B": "利孫（齊書所稱猗盧子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "f90_933_c35_B"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-qi057-lisun-father",
+      "subject_person_id": "f90_933_c35_B",
+      "object_person_id": "f90_933_c35",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "猗盧遣子曰利孫"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-057",
+          "chapter_id": "c-nanqishu-057-northern-wei-complete",
+          "source_id": "s-nanqishu-057-northern-wei-complete-ws1999801",
+          "paragraph_id": "c-nanqishu-057-northern-wei-complete:p001",
+          "subject_person_mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0041",
+          "object_person_mention_id": "c-nanqishu-057-northern-wei-complete:p001:m0036",
+          "quote_passage_ref": "data/corpus/nanqishu/057-northern-wei-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "齊書記名為利孫；魏書所記晉并州援軍人名另校。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

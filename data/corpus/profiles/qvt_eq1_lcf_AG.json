@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "id": "qvt_eq1_lcf_AG",
+  "canonical_person_id": "qvt_eq1_lcf_AG",
+  "label": "新安公主〔梁武帝妹〕",
+  "identity_note": "依南史21、陳書本傳及其本紀的具名或稱謂身份，互證檔保留完整固定原證。",
+  "review": "ai_provisional",
+  "names": [
+    "新安穆公主"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 17,
+      "category": "",
+      "title": "陳書卷十七·王沖",
+      "paragraph_id": "c-chenshu-017-wangchong-complete:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-chenshu-017-wangchong-complete:p001"
+      ],
+      "mention_ids": [
+        "c-chenshu-017-wangchong-complete:p001:m0040"
+      ],
+      "mention_paragraph_ids": {
+        "c-chenshu-017-wangchong-complete:p001:m0040": "c-chenshu-017-wangchong-complete:p001"
+      },
+      "mention_id": "c-chenshu-017-wangchong-complete:p001:m0040",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-chenshu-017-wangchong-complete:p001:m0040",
+          "mention_ids": [
+            "c-chenshu-017-wangchong-complete:p001:m0040"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "chapter_id": "c-chenshu-017-wangchong-complete",
+      "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json",
+      "quote_span": [
+        5,
+        145
+      ]
+    },
+    {
+      "number": 17,
+      "category": "",
+      "title": "陳書卷十七·袁樞",
+      "paragraph_id": "c-chenshu-017-yuanshu-complete:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-chenshu-017-yuanshu-complete:p003"
+      ],
+      "mention_ids": [
+        "c-chenshu-017-yuanshu-complete:p003:m0324"
+      ],
+      "mention_paragraph_ids": {
+        "c-chenshu-017-yuanshu-complete:p003:m0324": "c-chenshu-017-yuanshu-complete:p003"
+      },
+      "mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+          "mention_ids": [
+            "c-chenshu-017-yuanshu-complete:p003:m0324"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "chapter_id": "c-chenshu-017-yuanshu-complete",
+      "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/017-yuanshu-complete.json",
+      "quote_span": [
+        289,
+        386
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-chenshu-017-wangchong-complete",
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+    },
+    {
+      "chapter_id": "c-chenshu-017-yuanshu-complete",
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+      "chapter_ref": "data/corpus/chenshu/017-yuanshu-complete.json"
+    },
+    {
+      "chapter_id": "c-nanshi-021-wangchong",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-021",
+      "source_id": "s-nanshi-021-wangchong-ws1752646",
+      "chapter_ref": "data/corpus/nanshi/021-wangchong.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-chen017-chong-mother",
+      "subject_person_id": "7r6_k52_qji_ABAAAAAABAA",
+      "object_person_id": "qvt_eq1_lcf_AG",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "沖母"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-wangchong-complete",
+          "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-wangchong-complete:p001",
+          "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0000",
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0040",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本卷本句兩端親稱及所在字位。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-chen017-xinan-father",
+      "subject_person_id": "qvt_eq1_lcf_AG",
+      "object_person_id": "qvt_eq1_lcf_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁(之)[文]帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-yuanshu-complete",
+          "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-yuanshu-complete:p003",
+          "subject_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+          "object_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0315",
+          "quote_passage_ref": "data/corpus/chenshu/017-yuanshu-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "限固定數位校訂的「文」字讀法，殿本該處刻「之」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-chen017-xinan-spouse",
+      "subject_person_id": "qvt_eq1_lcf_AG",
+      "object_person_id": "7r6_k52_qji_ABAAAAAABA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王氏無追拜之事"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-yuanshu-complete",
+          "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-yuanshu-complete:p003",
+          "subject_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+          "object_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0335",
+          "quote_passage_ref": "data/corpus/chenshu/017-yuanshu-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以王沖傳所敘父茂璋、母新安穆公主比對，此例夫稱王氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "7r6_k52_qji_ABAAAAAABA": "王茂璋",
+    "7r6_k52_qji_ABAAAAAABAA": "王沖〔字長深〕",
+    "qvt_eq1_lcf_A": "蕭順之",
+    "qvt_eq1_lcf_AG": "新安公主〔梁武帝妹〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_references": [
+    {
+      "start": 36,
+      "end": 37,
+      "surface": "母",
+      "id": "c-nanshi-021-wangchong:p001:r0036",
+      "paragraph_id": "c-nanshi-021-wangchong:p001",
+      "person_id": "qvt_eq1_lcf_AG",
+      "referent_role": "third_person",
+      "note": "本句按敘述視點回指主。",
+      "chapter_id": "c-nanshi-021-wangchong",
+      "book_id": "b-nanshi-021",
+      "work_id": "w-nanshi",
+      "source_id": "s-nanshi-021-wangchong-ws1752646",
+      "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
+    },
+    {
+      "start": 42,
+      "end": 46,
+      "surface": "新安公主",
+      "id": "c-nanshi-021-wangchong:p001:r0042",
+      "paragraph_id": "c-nanshi-021-wangchong:p001",
+      "person_id": "qvt_eq1_lcf_AG",
+      "referent_role": "third_person",
+      "note": "本句按敘述視點回指主。",
+      "chapter_id": "c-nanshi-021-wangchong",
+      "book_id": "b-nanshi-021",
+      "work_id": "w-nanshi",
+      "source_id": "s-nanshi-021-wangchong-ws1752646",
+      "quote_passage_ref": "data/corpus/nanshi/021-wangchong.json"
+    }
+  ],
+  "person_ids": [
+    "qvt_eq1_lcf_AG"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-chen017-chong-mother",
+      "subject_person_id": "7r6_k52_qji_ABAAAAAABAA",
+      "object_person_id": "qvt_eq1_lcf_AG",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "沖母"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-wangchong-complete",
+          "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-wangchong-complete:p001",
+          "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0000",
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p001:m0040",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本卷本句兩端親稱及所在字位。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-chen017-xinan-father",
+      "subject_person_id": "qvt_eq1_lcf_AG",
+      "object_person_id": "qvt_eq1_lcf_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "梁(之)[文]帝女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-yuanshu-complete",
+          "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-yuanshu-complete:p003",
+          "subject_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+          "object_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0315",
+          "quote_passage_ref": "data/corpus/chenshu/017-yuanshu-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "限固定數位校訂的「文」字讀法，殿本該處刻「之」。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-chen017-xinan-spouse",
+      "subject_person_id": "qvt_eq1_lcf_AG",
+      "object_person_id": "7r6_k52_qji_ABAAAAAABA",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "王氏無追拜之事"
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-yuanshu-complete",
+          "source_id": "s-chenshu-017-yuanshu-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-yuanshu-complete:p003",
+          "subject_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0324",
+          "object_person_mention_id": "c-chenshu-017-yuanshu-complete:p003:m0335",
+          "quote_passage_ref": "data/corpus/chenshu/017-yuanshu-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "以王沖傳所敘父茂璋、母新安穆公主比對，此例夫稱王氏。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

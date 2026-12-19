@@ -397,7 +397,38 @@
       "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-f96c6b9e96c20ec4",
+      "person_id": "jss_82r_1ct_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "吳郡吳",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "吳郡吳",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-046",
+          "source_id": "s-nanqishu-046-luhuixiao-complete-ws1511897",
+          "chapter_id": "c-nanqishu-046-luhuixiao-complete",
+          "paragraph_id": "c-nanqishu-046-luhuixiao-complete:p001",
+          "person_mention_id": "c-nanqishu-046-luhuixiao-complete:p001:m0002",
+          "quote_passage_ref": "data/corpus/nanqishu/046-luhuixiao-complete.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "吳郡吳",
+      "quote": "　　陸慧曉字叔明，吳郡吳人也。祖萬載，侍中。父子真，元嘉中爲海陵太守。時中書舍人秋當親幸，家在海陵，假還葬父，子真不與相聞。當請發民治橋，又以妨農不許。彭城王義康聞而賞焉。自臨海太守眼疾歸，爲中散大夫，卒。"
+    }
+  ],
   "occurrences": [
     {
       "number": 23,
@@ -848,7 +879,7 @@
     },
     {
       "id": "a-liang027-chui-father",
-      "subject_person_id": "war_qdw_fs5",
+      "subject_person_id": "jss_82r_1ct_AAB",
       "object_person_id": "jss_82r_1ct_AA",
       "predicate": "father",
       "qualifiers": {
@@ -875,7 +906,7 @@
     },
     {
       "id": "a-chen023-chui-father",
-      "subject_person_id": "war_qdw_fs5",
+      "subject_person_id": "jss_82r_1ct_AAB",
       "object_person_id": "jss_82r_1ct_AA",
       "predicate": "father",
       "qualifiers": {
@@ -1015,7 +1046,7 @@
     "jss_82r_1ct_A": "陸子真（陸慧曉父，宋海陵太守）",
     "jss_82r_1ct_AA": "陸慧曉（字叔明，陳書作惠曉）",
     "jss_82r_1ct_AAAA": "陸繕（字士繻，諡安子）",
-    "war_qdw_fs5": "陸倕"
+    "jss_82r_1ct_AAB": "陸倕"
   },
   "dates": [],
   "name_components": [],
@@ -1138,7 +1169,7 @@
     },
     {
       "id": "a-liang027-chui-father",
-      "subject_person_id": "war_qdw_fs5",
+      "subject_person_id": "jss_82r_1ct_AAB",
       "object_person_id": "jss_82r_1ct_AA",
       "predicate": "father",
       "qualifiers": {
@@ -1165,7 +1196,7 @@
     },
     {
       "id": "a-chen023-chui-father",
-      "subject_person_id": "war_qdw_fs5",
+      "subject_person_id": "jss_82r_1ct_AAB",
       "object_person_id": "jss_82r_1ct_AA",
       "predicate": "father",
       "qualifiers": {

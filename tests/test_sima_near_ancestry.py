@@ -26,7 +26,7 @@ class SimaNearAncestry(unittest.TestCase):
         self.assertFalse(remote['qualifiers']['adopted_for_family_tree'])
         members={m['person_id'] for m in self.f['members']}
         self.assertNotIn(remote['object_person_id'],members)
-        self.assertNotIn('2to_ofg_fuz',members)
+        self.assertNotIn('iqs_91w_s5e_ABA',members)
         required={p for a in fathers for p in (a['subject_person_id'],a['object_person_id'])}
         required.update(a['subject_person_id'] for a in self.a if a['id']=='a-jinshu001-lang-elder-brother')
         self.assertTrue(required <= members)

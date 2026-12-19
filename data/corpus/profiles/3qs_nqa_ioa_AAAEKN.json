@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "3qs_nqa_ioa_AAAEKN",
+  "canonical_person_id": "3qs_nqa_ioa_AAAEKN",
+  "label": "宋孝武帝第十二皇女（子鸞同生妹）",
+  "identity_note": "宋書卷八十的孝武皇室。同生的繫母另以子鸞傳和卷首皇子母序兩層證據記錄。",
+  "review": "ai_provisional",
+  "names": [],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-080-yinshuyi-wyd",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-080",
+      "source_id": "s-songshu-080-yinshuyi-wyd1739",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
+    },
+    {
+      "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-080",
+      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+      "chapter_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nanshi011-yinshuyi-s-sister",
+      "subject_person_id": "3qs_nqa_ioa_AAAEKO",
+      "object_person_id": "3qs_nqa_ioa_AAAEKN",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "同生弟妹並死",
+        "nanshi011_yinshuyi_reading": "s-sister",
+        "shared_mother": true
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-080",
+          "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+          "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+          "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+          "subject_person_mention_id": "c-songshu-080-yinshuyi-ziluan:p005:m0024",
+          "object_person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0047",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+            "surface": "同生弟妹並死",
+            "start": 44,
+            "end": 50
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳明書子鸞同生妹，下引詔為第十二皇女；無名。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "3qs_nqa_ioa_AAAEKN": "宋孝武帝第十二皇女（子鸞同生妹）",
+    "3qs_nqa_ioa_AAAEKO": "新安王子鸞"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_references": [
+    {
+      "id": "c-songshu-080-yinshuyi-wyd:p010:r0018",
+      "surface": "妹",
+      "start": 18,
+      "end": 19,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "paragraph_id": "c-songshu-080-yinshuyi-wyd:p010",
+      "referent_role": "third_person",
+      "note": "按卷八十子鸞傳、皇子母序或禮議。",
+      "chapter_id": "c-songshu-080-yinshuyi-wyd",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-wyd1739",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
+    },
+    {
+      "id": "c-songshu-080-yinshuyi-wyd:p011:r0000",
+      "surface": "第十二皇女",
+      "start": 0,
+      "end": 5,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "paragraph_id": "c-songshu-080-yinshuyi-wyd:p011",
+      "referent_role": "third_person",
+      "note": "按卷八十子鸞傳、皇子母序或禮議。",
+      "chapter_id": "c-songshu-080-yinshuyi-wyd",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-wyd1739",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
+    },
+    {
+      "id": "c-songshu-080-yinshuyi-wyd:p011:r0019",
+      "surface": "皇女",
+      "start": 19,
+      "end": 21,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "paragraph_id": "c-songshu-080-yinshuyi-wyd:p011",
+      "referent_role": "third_person",
+      "note": "按卷八十子鸞傳、皇子母序或禮議。",
+      "chapter_id": "c-songshu-080-yinshuyi-wyd",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-wyd1739",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-wyd.json"
+    },
+    {
+      "id": "c-songshu-080-yinshuyi-ziluan:p005:r0047",
+      "surface": "妹",
+      "start": 47,
+      "end": 48,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "referent_role": "third_person",
+      "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+      "note": "按當段敘事主語與爵位繫人。",
+      "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+    },
+    {
+      "id": "c-songshu-080-yinshuyi-ziluan:p005:r0200",
+      "surface": "第十二皇女",
+      "start": 200,
+      "end": 205,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "referent_role": "third_person",
+      "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+      "note": "按當段敘事主語與爵位繫人。",
+      "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+    },
+    {
+      "id": "c-songshu-080-yinshuyi-ziluan:p005:r0225",
+      "surface": "皇女",
+      "start": 225,
+      "end": 227,
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "referent_role": "third_person",
+      "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+      "note": "按當段敘事主語與爵位繫人。",
+      "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+      "book_id": "b-songshu-080",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+      "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+    }
+  ],
+  "person_ids": [
+    "3qs_nqa_ioa_AAAEKN"
+  ],
+  "inferred_parent_paths": [
+    {
+      "connection": "father",
+      "generation_distance": 1,
+      "parent_person_id": "3qs_nqa_ioa_AAAEK",
+      "source_assertion_id": null,
+      "parent_connection": {
+        "type": "shared_father_through_siblings",
+        "sibling_assertion_ids": [
+          "a-nanshi011-yinshuyi-s-sister"
+        ],
+        "sibling_father_assertion_id": "a-nanshi011-yinshuyi-s-father-子鸞"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-080",
+          "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+          "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+          "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+          "subject_person_mention_id": "c-songshu-080-yinshuyi-ziluan:p005:m0024",
+          "object_person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0047",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+            "surface": "同生弟妹並死",
+            "start": 44,
+            "end": 50
+          },
+          "source_assertion_id": "a-nanshi011-yinshuyi-s-sister",
+          "source_term": "同生弟妹並死",
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+        },
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-080",
+          "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+          "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+          "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p001",
+          "subject_person_mention_id": "c-songshu-080-yinshuyi-ziluan:p001:m0005",
+          "object_person_reference_id": "c-songshu-080-yinshuyi-ziluan:p001:r0011",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p001",
+            "surface": "孝武帝第八子",
+            "start": 11,
+            "end": 17
+          },
+          "source_assertion_id": "a-nanshi011-yinshuyi-s-father-子鸞",
+          "source_term": "孝武帝第八子",
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+        }
+      ],
+      "status": "contextual_provisional",
+      "human_reviewed": false,
+      "interpretation_note": "子鸞的同生妹，第十二皇女；子鸞本傳直言其為孝武帝第八子。",
+      "person_id": "3qs_nqa_ioa_AAAEKN"
+    }
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nanshi011-yinshuyi-s-sister",
+      "subject_person_id": "3qs_nqa_ioa_AAAEKO",
+      "object_person_id": "3qs_nqa_ioa_AAAEKN",
+      "predicate": "sister",
+      "qualifiers": {
+        "source_term": "同生弟妹並死",
+        "nanshi011_yinshuyi_reading": "s-sister",
+        "shared_mother": true
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-080",
+          "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+          "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+          "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+          "subject_person_mention_id": "c-songshu-080-yinshuyi-ziluan:p005:m0024",
+          "object_person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0047",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+            "surface": "同生弟妹並死",
+            "start": 44,
+            "end": 50
+          },
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳明書子鸞同生妹，下引詔為第十二皇女；無名。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-nanshi011-yinshuyi-song-sibling-十二女",
+      "person_id": "3qs_nqa_ioa_AAAEKN",
+      "event_type": "death",
+      "source_term": "並死",
+      "source_anchor": {
+        "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+        "surface": "並死",
+        "start": 48,
+        "end": 50
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-080",
+          "source_id": "s-songshu-080-yinshuyi-ziluan-ws2261200",
+          "chapter_id": "c-songshu-080-yinshuyi-ziluan",
+          "paragraph_id": "c-songshu-080-yinshuyi-ziluan:p005",
+          "person_reference_id": "c-songshu-080-yinshuyi-ziluan:p005:r0047",
+          "quote_passage_ref": "data/corpus/songshu/080-yinshuyi-ziluan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同生弟妹皆死，後詔可循第十二皇女、第二十二皇子子師回指。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

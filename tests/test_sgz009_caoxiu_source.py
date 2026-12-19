@@ -20,7 +20,7 @@ class CaoXiuSource(unittest.TestCase):
    for a,b in zip(p['mentions'],p['mentions'][1:]):self.assertLessEqual(a['end'],b['start'])
   ps=ET.fromstring((R/'corpus/sanguozhi/009-caoxiu.xml').read_text()).findall('p');self.assertEqual([''.join(p.itertext())for p in ps],[p['text']for p in self.ps])
  def test_emperor_changes_inside_complete_body(self):
-  self.assertEqual(self.mention(5,'帝征孫權','帝')['person_id'],'tix_jqk_w1o');self.assertEqual(self.mention(5,'眀帝即位','眀帝')['person_id'],'932_46f_026');self.assertEqual(self.mention(5,'太和二年帝為','帝')['person_id'],'932_46f_026');self.assertEqual(self.mention(7,'初文帝分','文帝')['person_id'],'tix_jqk_w1o')
+  self.assertEqual(self.mention(5,'帝征孫權','帝')['person_id'],'dad_b77_b38_E');self.assertEqual(self.mention(5,'眀帝即位','眀帝')['person_id'],'dad_b77_b38_EA');self.assertEqual(self.mention(5,'太和二年帝為','帝')['person_id'],'dad_b77_b38_EA');self.assertEqual(self.mention(7,'初文帝分','文帝')['person_id'],'dad_b77_b38_E')
  def test_not_taizu_biological_or_adoptive_son(self):
   xiu='h7n_w5t_i1c_AA';taizu='dad_b77_b38';self.assertFalse(any(a['subject_person_id']==xiu and a['object_person_id']==taizu and a['predicate']in['father','adoptive_father']for a in self.a));self.assertEqual(self.mention(3,'此吾家千里駒','此')['person_id'],xiu);self.assertEqual(self.mention(3,'其實帥也','其')['person_id'],xiu)
  def test_direct_father_and_nonexhaustive_succession(self):

@@ -1,3 +1,5 @@
+import {linkChapter} from './ren-wen-crossrefs.js';
+import {showNotice} from './siku.js';
 import {setReadingDirectory} from './reading-directory.js';
 import {revealSourceTarget} from './reading-layout.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
@@ -11,6 +13,7 @@ import {safeSourceURL} from './historical-tables.js';
 import {mountHistoricalTable} from './historical-table-view.js';
 import {bindPersonCards} from './cbr-person.js';
 import {historicalTableMarkup} from './historical-table-markup.js';
+showNotice('w-shiji');
 const $ = id => document.getElementById(id);
 let index, people, selected, category = 'all', ticket = 0;
 const cache = new Map();
@@ -96,6 +99,7 @@ async function render(keepReadingState = false) {
   if (current !== ticket) return;
   const chapter = cache.get(entry.path); selected = {...entry, chapter};
   $('corpus-content').innerHTML = heading + `<p class="corpus-note">${ui('Select an underlined name to see its profile and sources.')}</p><div class="reading-source-links"><p class="witness-link">${ext(chapter.source.permalink, 'Fixed source version')}</p><details class="corpus-sources"><summary>${ui('Source & edition')}</summary><p class="corpus-note">${ui('Annotation in progress · no independently reviewed edition claimed')}</p><nav class="chapter-pagination"><a href="${h(entry.path)}">${ui('Download chapter JSON')}</a></nav><p data-original>${h(chapter.source.extent)}</p><p data-original>${h(chapter.source.rights)}</p><p data-original>${h(chapter.source.normalization?.note || '')}</p><p><code>${h(chapter.id)}</code> · <code>${h(chapter.work_id)}</code> · <code>${h(chapter.book_id)}</code></p></details></div>${commentaryControls(chapter)}<article class="corpus-text" data-chapter-id="${h(chapter.id)}">${chapter.paragraphs.map(p => chapterParagraph(p, people, null, workTitles, referentInterpretations(chapter, p.id, people))).join('')}</article>${navigation(entry)}`;
+  linkChapter($('corpus-content'),chapter,chapter.paragraphs);
   removeTextPersonCards = bindPersonCards($('corpus-content'));
   removeWorkTitles=bindWorkTitles($('corpus-content'));
   commentaryController=bindCommentaryControls($('corpus-content'),chapter,commentaryState);

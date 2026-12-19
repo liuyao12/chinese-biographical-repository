@@ -12,7 +12,68 @@
     "高昭劉皇后"
   ],
   "titles": [],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-c7cc1a769882409e",
+      "person_id": "gm4_alk_hn7_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "廣陵",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "廣陵",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-020",
+          "source_id": "s-nanqishu-020-liuzhirong-ancestry-ws2074177",
+          "chapter_id": "c-nanqishu-020-liuzhirong-ancestry",
+          "paragraph_id": "c-nanqishu-020-liuzhirong-ancestry:p001",
+          "person_mention_id": "c-nanqishu-020-liuzhirong-ancestry:p001:m0006",
+          "quote_passage_ref": "data/corpus/nanqishu/020-liuzhirong-ancestry.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "廣陵",
+      "quote": "高昭劉皇后諱智容，廣陵人也。祖玄之，父壽之，竝員外郎。"
+    },
+    {
+      "id": "pa-origin-41bb2de2b31ac31f",
+      "person_id": "gm4_alk_hn7_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "廣陵",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "廣陵",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-011",
+          "source_id": "s-nanshi-011-liuzhirong-ws2288359",
+          "chapter_id": "c-nanshi-011-liuzhirong",
+          "paragraph_id": "c-nanshi-011-liuzhirong:p001",
+          "person_mention_id": "c-nanshi-011-liuzhirong:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanshi/011-liuzhirong.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "廣陵",
+      "quote": "高昭劉皇后諱智容，廣陵人也。祖玄之，父壽之，並員外郎。后母桓氏，夢吞玉勝生后，時有紫光滿室，以告壽之。壽之曰：「恨非是男。」桓笑曰：「雖女亦足興家矣。」後寢臥，見有羽蓋蔭其上，家人試察之，常見其上掩藹如有雲氣。"
+    }
+  ],
   "occurrences": [
     {
       "number": 2,
@@ -857,7 +918,7 @@
     {
       "id": "a-nanshi-011-liuzhirong-3",
       "predicate": "mother",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "qualifiers": {
         "source_term": "生太子及豫章王嶷",
@@ -1019,7 +1080,7 @@
     {
       "id": "a-nanshi-011-liuzhirong-3-izumo",
       "predicate": "mother",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "qualifiers": {
         "source_term": "生太子及豫章王嶷",
@@ -1125,7 +1186,7 @@
     },
     {
       "id": "a-nanshi-042-zhaohou-children-mother-wudi",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "predicate": "mother",
       "qualifiers": {
@@ -1182,11 +1243,11 @@
   ],
   "related_people": {
     "47p_kjh_ez7": "齊太祖道成",
+    "47p_kjh_ez7_I": "齊世祖賾",
     "gm4_alk_hn7": "劉玄之",
     "gm4_alk_hn7_A": "劉壽之",
     "gm4_alk_hn7_AA": "劉智容",
     "ijh_3fs_6u2": "豫章王嶷",
-    "kix_r92_2ed": "齊世祖賾",
     "tob_4dh_0fe": "桓氏（齊高昭劉皇后母）"
   },
   "dates": [],
@@ -2578,7 +2639,7 @@
     {
       "id": "a-nanshi-011-liuzhirong-3",
       "predicate": "mother",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "qualifiers": {
         "source_term": "生太子及豫章王嶷",
@@ -2740,7 +2801,7 @@
     {
       "id": "a-nanshi-011-liuzhirong-3-izumo",
       "predicate": "mother",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "qualifiers": {
         "source_term": "生太子及豫章王嶷",
@@ -2846,7 +2907,7 @@
     },
     {
       "id": "a-nanshi-042-zhaohou-children-mother-wudi",
-      "subject_person_id": "kix_r92_2ed",
+      "subject_person_id": "47p_kjh_ez7_I",
       "object_person_id": "gm4_alk_hn7_AA",
       "predicate": "mother",
       "qualifiers": {

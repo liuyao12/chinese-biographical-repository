@@ -5,9 +5,9 @@ import hashlib
 
 CIDS=('c-nanqishu-040-zijing', 'c-nanqishu-040-zijing-mother', 'c-nanshi-044-zijing-nan', 'c-nanqishu-005-zijing-an')
 F='source-evidence/nanqi040-zijing/frames.json'
-FS='f24520206a7431b0fd957782d667a80f7951c50772c9e2d04fe9dde6e7cc7759'
+FS='1b56c6f13e66f1f75424452b8c08e75b2be0aa977f6870ccc5505345570947f5'
 R='source-evidence/nanqi040-zijing/reading.json'
-RS='fa8ab972c2a60dea3dffda65f2357381946c53662fcd9ef109e8655b5b409c9e'
+RS='9475cefeaf28b4f77d491092a543fa80e57bce44c332de8d357c89af2337e1ce'
 PROPOSALS={}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()

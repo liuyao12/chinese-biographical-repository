@@ -1,3 +1,4 @@
+import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 export const timelineURL = id => 'timeline.html' + (id ? '#' + encodeURIComponent(id) : '');
 
 export function titlePeriods(person) {
@@ -13,6 +14,7 @@ export function titlePeriods(person) {
 }
 
 export function timelineName(person) {
+  if (person.timelineTitle) return person.timelineTitle + ' ' + (person.heading || person.label);
   const names = person.name || {};
   const clanLabel = names.surname && !names.ming && person.label?.startsWith(names.surname + '氏')
     ? names.surname + '氏' : '';
@@ -20,5 +22,5 @@ export function timelineName(person) {
   const title = names.title && (names.dynasty && !names.title.startsWith(names.dynasty)
     ? '[' + names.dynasty + ']' + names.title : names.title);
   const clan = names.hala ? '〔' + names.hala + '〕' : '';
-  return title && (fullName || clan) ? title + ' ' + clan + (fullName || '氏') : person.heading || person.label;
+  return title && (fullName || clan) ? title + ' ' + clan + (fullName || '氏') : titleFirstLabel(person.label, person.heading);
 }

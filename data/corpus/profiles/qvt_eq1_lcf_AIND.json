@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "id": "qvt_eq1_lcf_AIND",
+  "canonical_person_id": "qvt_eq1_lcf_AIND",
+  "label": "蕭方矩（改名元良，愍懷太子）",
+  "identity_note": "蕭方矩（改名元良，愍懷太子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "元良"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 17,
+      "category": "",
+      "title": "陳書卷十七·王沖",
+      "paragraph_id": "c-chenshu-017-wangchong-complete:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-chenshu-017-wangchong-complete:p002"
+      ],
+      "mention_ids": [
+        "c-chenshu-017-wangchong-complete:p002:m0070"
+      ],
+      "mention_paragraph_ids": {
+        "c-chenshu-017-wangchong-complete:p002:m0070": "c-chenshu-017-wangchong-complete:p002"
+      },
+      "mention_id": "c-chenshu-017-wangchong-complete:p002:m0070",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-chenshu-017-wangchong-complete:p002:m0070",
+          "mention_ids": [
+            "c-chenshu-017-wangchong-complete:p002:m0070"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "chapter_id": "c-chenshu-017-wangchong-complete",
+      "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+      "work_title": "陳書",
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json",
+      "quote_span": [
+        35,
+        105
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-chenshu-017-wangchong-complete",
+      "work_id": "w-chenshu",
+      "book_id": "b-chenshu-017",
+      "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+      "chapter_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-chen017-yuanliang-father",
+      "subject_person_id": "qvt_eq1_lcf_AIND",
+      "object_person_id": "qvt_eq1_lcf_AIN",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝第四子元良",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "qvt_eq1_lcf_AIN",
+          "ordinal": 4,
+          "scope": "sons_of_parent",
+          "position": "unspecified",
+          "source_term": "第四子",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-wangchong-complete",
+          "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-wangchong-complete:p002",
+          "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p002:m0070",
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p002:m0038",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本卷本句兩端親稱及所在字位。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "qvt_eq1_lcf_AIN": "湘東王繹",
+    "qvt_eq1_lcf_AIND": "蕭方矩（改名元良，愍懷太子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "qvt_eq1_lcf_AIND"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-chen017-yuanliang-father",
+      "subject_person_id": "qvt_eq1_lcf_AIND",
+      "object_person_id": "qvt_eq1_lcf_AIN",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "元帝第四子元良",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "qvt_eq1_lcf_AIN",
+          "ordinal": 4,
+          "scope": "sons_of_parent",
+          "position": "unspecified",
+          "source_term": "第四子",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-chenshu",
+          "book_id": "b-chenshu-017",
+          "chapter_id": "c-chenshu-017-wangchong-complete",
+          "source_id": "s-chenshu-017-wangchong-complete-ws1544244",
+          "paragraph_id": "c-chenshu-017-wangchong-complete:p002",
+          "subject_person_mention_id": "c-chenshu-017-wangchong-complete:p002:m0070",
+          "object_person_mention_id": "c-chenshu-017-wangchong-complete:p002:m0038",
+          "quote_passage_ref": "data/corpus/chenshu/017-wangchong-complete.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按本卷本句兩端親稱及所在字位。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

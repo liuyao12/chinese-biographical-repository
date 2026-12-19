@@ -13,11 +13,11 @@ HUA = '7r6_k52_qji_ABAAFAB'
 ISSUED_REFERENCES = {
     (10, 224): ('奴子', HUA, 'addressee', '奴子怠懈，行不及我'),
     (10, 232): ('我', '58f_d92_1b5', 'speaker_self', '奴子怠懈，行不及我'),
-    (14, 166): ('殿下', '3bh_k4m_fg4', 'third_person', '必是殿下出行'),
-    (16, 39): ('廢主', '0ab_f5d_337', 'third_person', '廢主若存'),
-    (16, 92): ('少主', '3bh_k4m_fg4', 'third_person', '以少主仰待耳'),
-    (16, 120): ('上', '3bh_k4m_fg4', 'third_person', '上即位'),
-    (22, 144): ('上', '3bh_k4m_fg4', 'third_person', '上思誅羨之之功'),
+    (14, 166): ('殿下', '3qs_nqa_ioa_AAAE', 'third_person', '必是殿下出行'),
+    (16, 39): ('廢主', '3qs_nqa_ioa_AAAD', 'third_person', '廢主若存'),
+    (16, 92): ('少主', '3qs_nqa_ioa_AAAE', 'third_person', '以少主仰待耳'),
+    (16, 120): ('上', '3qs_nqa_ioa_AAAE', 'third_person', '上即位'),
+    (22, 144): ('上', '3qs_nqa_ioa_AAAE', 'third_person', '上思誅羨之之功'),
 }
 
 

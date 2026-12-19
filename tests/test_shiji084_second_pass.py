@@ -29,7 +29,7 @@ class QuJiaSecondPassTests(unittest.TestCase):
         self.assertIn('屈平曰',p['text'])
         parallel=json.loads((ROOT/'corpus/shiji/040.json').read_text())['paragraphs'][77]
         self.assertIn('昭雎曰',parallel['text'])
-        self.assertEqual({m['person_id'] for m in c['paragraphs'][7]['mentions'] if m['surface']=='頃襄王'}, {'pgu_6kt_nz1'})
+        self.assertEqual({m['person_id'] for m in c['paragraphs'][7]['mentions'] if m['surface']=='頃襄王'}, {'42z_cse_1ka_AAB'})
 
     def test_qugai_spellings_share_identity_without_rewriting_fate(self):
         from scripts.person_bundle import bundle
@@ -47,7 +47,7 @@ class QuJiaSecondPassTests(unittest.TestCase):
     def test_huai_release_parallel_does_not_identify_zhengxiu_child(self):
         c=json.loads((ROOT/'corpus/shiji/070.json').read_text())
         p=c['paragraphs'][22]
-        self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] in ('楚懷王','楚王','懷王')},{'c2w_s7g_en0'})
+        self.assertEqual({m['person_id'] for m in p['mentions'] if m['surface'] in ('楚懷王','楚王','懷王')},{'42z_cse_1ka_AA'})
         self.assertIn('子母俱遷江南',p['text'])
         relations=json.loads((ROOT/'corpus/shiji/084-assertions.json').read_text())['assertions']
         self.assertFalse(any(a['predicate']=='mother' and a.get('object_person_id')=='ify_oqo_7fy' for a in relations))

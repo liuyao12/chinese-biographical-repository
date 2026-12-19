@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "id": "3qs_nqa_ioa_AAAEG",
+  "canonical_person_id": "3qs_nqa_ioa_AAAEG",
+  "label": "海鹽公主（宋文帝第四女，趙倩妻）",
+  "identity_note": "海鹽公主（宋文帝第四女，趙倩妻），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-046-zhao-family-witness",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-046",
+      "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+      "chapter_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+    },
+    {
+      "chapter_id": "c-songshu-046-zhaoqian-complete",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-046",
+      "source_id": "s-songshu-046-zhaoqian-complete-ws2118581",
+      "chapter_ref": "data/corpus/songshu/046-zhaoqian-complete.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song046-zhao-haiyan-father",
+      "subject_person_id": "3qs_nqa_ioa_AAAEG",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝第四女海鹽公主",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        },
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0022",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0017",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋文帝第四女；原稱海鹽公主，與晉恭帝女司馬茂英別人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song046-zhao-qian-spouse",
+      "subject_person_id": "r5n_x7v_cwf_ACAA",
+      "object_person_id": "3qs_nqa_ioa_AAAEG",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚文帝第四女海鹽公主",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_mention_id": "c-songshu-046-zhao-family-witness:p003:m0014",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0022",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "倩尚主，後離婚，此條記曾婚。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song046-zhao-haiyan-mother",
+      "subject_person_id": "3qs_nqa_ioa_AAAEG",
+      "object_person_id": "znv_mpm_bqm",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "主所生蔣美人",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        },
+        "lineage": "maternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0083",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0086",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生指生母，蔣為生母，無其本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "3qs_nqa_ioa_AAAE": "宋太祖義隆",
+    "3qs_nqa_ioa_AAAEG": "海鹽公主（宋文帝第四女，趙倩妻）",
+    "r5n_x7v_cwf_ACAA": "趙倩（趙伯符子）",
+    "znv_mpm_bqm": "蔣美人（海鹽公主生母）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_references": [
+    {
+      "id": "c-songshu-046-zhao-family-witness:p003:r0022",
+      "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+      "start": 22,
+      "end": 26,
+      "surface": "海鹽公主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhao-family-witness",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+    },
+    {
+      "id": "c-songshu-046-zhao-family-witness:p003:r0048",
+      "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+      "start": 48,
+      "end": 50,
+      "surface": "公主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhao-family-witness",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+    },
+    {
+      "id": "c-songshu-046-zhao-family-witness:p003:r0083",
+      "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+      "start": 83,
+      "end": 84,
+      "surface": "主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhao-family-witness",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+    },
+    {
+      "id": "c-songshu-046-zhaoqian-complete:p001:r0009",
+      "paragraph_id": "c-songshu-046-zhaoqian-complete:p001",
+      "start": 9,
+      "end": 13,
+      "surface": "海鹽公主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhaoqian-complete",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhaoqian-complete-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhaoqian-complete.json"
+    },
+    {
+      "id": "c-songshu-046-zhaoqian-complete:p001:r0035",
+      "paragraph_id": "c-songshu-046-zhaoqian-complete:p001",
+      "start": 35,
+      "end": 37,
+      "surface": "公主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhaoqian-complete",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhaoqian-complete-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhaoqian-complete.json"
+    },
+    {
+      "id": "c-songshu-046-zhaoqian-complete:p001:r0070",
+      "paragraph_id": "c-songshu-046-zhaoqian-complete:p001",
+      "start": 70,
+      "end": 71,
+      "surface": "主",
+      "person_id": "3qs_nqa_ioa_AAAEG",
+      "referent_role": "third_person",
+      "note": "依本段敘事、稱謂及語者受者定。",
+      "chapter_id": "c-songshu-046-zhaoqian-complete",
+      "book_id": "b-songshu-046",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-046-zhaoqian-complete-ws2118581",
+      "quote_passage_ref": "data/corpus/songshu/046-zhaoqian-complete.json"
+    }
+  ],
+  "person_ids": [
+    "3qs_nqa_ioa_AAAEG"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song046-zhao-haiyan-father",
+      "subject_person_id": "3qs_nqa_ioa_AAAEG",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝第四女海鹽公主",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        },
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0022",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0017",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "宋文帝第四女；原稱海鹽公主，與晉恭帝女司馬茂英別人。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song046-zhao-qian-spouse",
+      "subject_person_id": "r5n_x7v_cwf_ACAA",
+      "object_person_id": "3qs_nqa_ioa_AAAEG",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚文帝第四女海鹽公主",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_mention_id": "c-songshu-046-zhao-family-witness:p003:m0014",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0022",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "倩尚主，後離婚，此條記曾婚。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-song046-zhao-haiyan-mother",
+      "subject_person_id": "3qs_nqa_ioa_AAAEG",
+      "object_person_id": "znv_mpm_bqm",
+      "predicate": "mother",
+      "qualifiers": {
+        "source_term": "主所生蔣美人",
+        "source_clause_binding": {
+          "kind": "song046_zhao_exact_family"
+        },
+        "lineage": "maternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-046",
+          "chapter_id": "c-songshu-046-zhao-family-witness",
+          "source_id": "s-songshu-046-zhao-family-witness-ws2118581",
+          "paragraph_id": "c-songshu-046-zhao-family-witness:p003",
+          "subject_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0083",
+          "object_person_reference_id": "c-songshu-046-zhao-family-witness:p003:r0086",
+          "quote_passage_ref": "data/corpus/songshu/046-zhao-family-witness.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "所生指生母，蔣為生母，無其本名。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

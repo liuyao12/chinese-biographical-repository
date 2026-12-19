@@ -15,9 +15,9 @@ class ZhangerIdentityTests(unittest.TestCase):
         self.assertIn('禽趙王歇',parallel['text'])
     def test_wuji_glyph_and_jizha_title_are_not_rewritten(self):
         p=self.paragraph('089','p001')
-        self.assertTrue(any(m['surface']=='魏公子毋忌' and m['person_id']=='h8u_hld_5su' for m in p['mentions']))
+        self.assertTrue(any(m['surface']=='魏公子毋忌' and m['person_id']=='eva_gs1_9n5_AAAAAB' for m in p['mentions']))
         p=self.paragraph('089','p030')
-        self.assertTrue(any(m['surface']=='延陵季子' and m['person_id']=='5dm_e40_rqh_AAAAAAAAAAAAAAAAAAD' for m in p['mentions']))
+        self.assertTrue(any(m['surface']=='延陵季子' and m['person_id']=='jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD' for m in p['mentions']))
         self.assertIn('大伯',p['text'])
         self.assertIn('季札封於延陵，故號曰延陵季子',self.paragraph('031','p008')['text'])
     def test_deaths_exclude_substitute_and_unassigned_group_suicides(self):

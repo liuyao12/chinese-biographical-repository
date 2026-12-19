@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "id": "jai_n7f_2lj_A",
+  "canonical_person_id": "jai_n7f_2lj_A",
+  "label": "廑",
+  "identity_note": "依《夏本紀》敘事建立；不憑同名跨卷合併。",
+  "review": "ai_provisional",
+  "names": [
+    "帝廑"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji002-015",
+      "person_id": "jai_n7f_2lj_A",
+      "title": "帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote_passage_ref": "data/corpus/shiji/002.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji002-015:a001",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "start": 81,
+          "end": 82,
+          "surface": "帝",
+          "person_mention_id": "c-shiji-002-xia:m033-0081",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-002-xia",
+              "source_id": "s-shiji-002-xia",
+              "paragraph_id": "c-shiji-002-xia:p033",
+              "quote_passage_ref": "data/corpus/shiji/002.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "依明言立或踐位保存即位事件；原文子或弟另由親屬主張解析，不以即位推出父子。帝為本文用稱，非後世追造頭銜。年月及終點未知，不以段前前任崩推定同年或精確日。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 2,
+      "category": "benji",
+      "title": "夏本紀第二",
+      "paragraph_id": "c-shiji-002-xia:p033",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-002-xia:p033"
+      ],
+      "mention_ids": [
+        "c-shiji-002-xia:m033-0081",
+        "c-shiji-002-xia:m033-0085"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-002-xia:m033-0081": "c-shiji-002-xia:p033",
+        "c-shiji-002-xia:m033-0085": "c-shiji-002-xia:p033"
+      },
+      "mention_id": "c-shiji-002-xia:m033-0081",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-002-xia:m033-0081",
+          "mention_ids": [
+            "c-shiji-002-xia:m033-0081"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-002-xia:m033-0085",
+          "mention_ids": [
+            "c-shiji-002-xia:m033-0085"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-002",
+      "chapter_id": "c-shiji-002-xia",
+      "source_id": "s-shiji-002-xia",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/002.json",
+      "quote_span": [
+        46,
+        183
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r018-c00",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r018-c00-m000",
+        "start": 0,
+        "end": 2,
+        "surface": "帝廑",
+        "person_id": "jai_n7f_2lj_A",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-002-xia",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-002",
+      "source_id": "s-shiji-002-xia",
+      "chapter_ref": "data/corpus/shiji/002.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji002-021",
+      "subject_person_id": "jai_n7f_2lj_A",
+      "predicate": "father",
+      "object_person_id": "jai_n7f_2lj",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝扃崩，子帝廑立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "jai_n7f_2lj": "扃",
+    "jai_n7f_2lj_A": "廑"
+  },
+  "dates": [],
+  "historicity": "legendary_tradition",
+  "name_components": [],
+  "person_ids": [
+    "jai_n7f_2lj_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji002-021",
+      "subject_person_id": "jai_n7f_2lj_A",
+      "predicate": "father",
+      "object_person_id": "jai_n7f_2lj",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "quote": "帝扃崩，子帝廑立"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "legendary_tradition"
+      },
+      "interpretation_note": "僅記來源明示的親屬關係，不把繼位推成父子。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji002-017",
+      "person_id": "jai_n7f_2lj_A",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-002-xia",
+          "source_id": "s-shiji-002-xia",
+          "paragraph_id": "c-shiji-002-xia:p033",
+          "person_mention_id": "c-shiji-002-xia:m033-0081",
+          "quote_passage_ref": "data/corpus/shiji/002.json"
+        }
+      ],
+      "source_term": "帝廑崩",
+      "interpretation_note": "明言崩或死才保存死亡；繼位與父子分開，不以帝系序列反推年。桀走鳴條不等於原文明言卒於鳴條，故不補該卒地。上古傳說。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

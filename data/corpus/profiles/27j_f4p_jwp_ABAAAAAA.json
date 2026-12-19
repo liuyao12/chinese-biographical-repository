@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "id": "27j_f4p_jwp_ABAAAAAA",
+  "canonical_person_id": "27j_f4p_jwp_ABAAAAAA",
+  "label": "李次公",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "次公"
+  ],
+  "titles": [
+    {
+      "id": "th-beishi-100-ancestry-p001-m0211-207",
+      "person_id": "27j_f4p_jwp_ABAAAAAA",
+      "title": "巴郡太守",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-beishi-100-ancestry-p001-m0211-207:a01",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "start": 207,
+          "end": 211,
+          "surface": "巴郡太守",
+          "person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 100,
+      "category": "",
+      "title": "北史卷100（人物世系選段）",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-100-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-beishi-100-ancestry:p001:m0211"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-100-ancestry:p001:m0211": "c-beishi-100-ancestry:p001"
+      },
+      "mention_id": "c-beishi-100-ancestry:p001:m0211",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p001:m0211"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "chapter_id": "c-beishi-100-ancestry",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json",
+      "quote_span": [
+        176,
+        293
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-100-ancestry",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0211",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生巴郡太守次公",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0199",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 206,
+            "end": 213,
+            "surface": "生巴郡太守次公"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0221",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "次公生臨淮太守軌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0221",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 214,
+            "end": 222,
+            "surface": "次公生臨淮太守軌"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "27j_f4p_jwp_ABAAAAA": "李本〔字上明〕",
+    "27j_f4p_jwp_ABAAAAAA": "李次公",
+    "27j_f4p_jwp_ABAAAAAAA": "李軌〔字逸文〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-100-ancestry-p001-m0211",
+      "person_id": "27j_f4p_jwp_ABAAAAAA",
+      "surname": "李",
+      "ming": "次公",
+      "title": null,
+      "chapter_id": "c-beishi-100-ancestry",
+      "paragraph_id": "c-beishi-100-ancestry:p001",
+      "person_mention_ids": [
+        "c-beishi-100-ancestry:p001:m0211"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+    }
+  ],
+  "person_ids": [
+    "27j_f4p_jwp_ABAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-100-ancestry-p001-m0211",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生巴郡太守次公",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0199",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 206,
+            "end": 213,
+            "surface": "生巴郡太守次公"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p001-m0221",
+      "predicate": "father",
+      "subject_person_id": "27j_f4p_jwp_ABAAAAAAA",
+      "object_person_id": "27j_f4p_jwp_ABAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "次公生臨淮太守軌",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p001",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p001:m0221",
+          "object_person_mention_id": "c-beishi-100-ancestry:p001:m0211",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p001",
+            "start": 214,
+            "end": 222,
+            "surface": "次公生臨淮太守軌"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "唐代北史序傳所列遠世，缺同時材料逐代核實。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

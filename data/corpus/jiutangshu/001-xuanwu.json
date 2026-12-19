@@ -1,0 +1,193 @@
+{
+  "format_version": "0.2",
+  "record_type": "marked_chapter",
+  "id": "c-jiutangshu-001-xuanwu",
+  "work_id": "w-jiutangshu",
+  "book_id": "b-jiutangshu-001",
+  "source_id": "s-jiutangshu-001-xuanwu-ws14168496",
+  "title": "舊唐書卷一　武德三年及九年六月",
+  "source": {
+    "title": "舊唐書 (維基文庫點校本)/卷1",
+    "provider": "Wikisource",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14168496",
+    "permalink": "https://zh.wikisource.org/w/index.php?oldid=14168496",
+    "revision_id": 14168496,
+    "accessed_on": "2026-12-17",
+    "edition": "維基文庫固定修訂，未校印本或原拓。",
+    "extent": "高祖紀。第79、189行年題分列，第88行封王、第202行誅建成、元吉。年題與當月選文間從略。",
+    "text_scope": "partial_chapter",
+    "image_verified": false,
+    "review_status": "text_checked",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights": "古代正文及維基文庫數位轉錄，保留見證歸屬。",
+    "section_locator": "高祖紀。第79、189行年題分列，第88行封王、第202行誅建成、元吉。年題與當月選文間從略。",
+    "normalization": {
+      "extraction_note": "分段選錄原始碼，篇內行號自一數。年題取自維基文庫編排，與正文分記，未以編年日序作另見行刑時刻。"
+    }
+  },
+  "annotation": {
+    "status": "in_progress",
+    "completion_note": "高祖紀。第79、189行年題分列，第88行封王、第202行誅建成、元吉。年題與當月選文間從略。",
+    "reviewer": "Codex（AI代理）",
+    "human_reviewed": false,
+    "model": null,
+    "death_bounds": [
+      {
+        "id": "db-jiutangshu-001-xuanwu-l88-m0069",
+        "person_id": "qwt_zhw_3ki_AAA",
+        "status": "editorial_inference",
+        "calendar": "chinese_civil",
+        "not_before": 620,
+        "not_after": 626,
+        "lower_event_id": "th-jiutangshu-001-xuanwu-l88-m0069-72",
+        "mention_id": "c-jiutangshu-001-xuanwu:l88:m0069",
+        "biography_mention_id": "c-jiutangshu-064-guanlong:jiancheng-sons-and-posthumous:m0011",
+        "before_event": {
+          "paragraph_id": "c-jiutangshu-001-xuanwu:l202",
+          "date_expression": "六月庚申",
+          "exclusive": true
+        },
+        "execution_list_paragraph_id": "c-zizhitongjian-191-xuanwu:l250",
+        "interpretation_note": "《舊唐書》載武德三年六月封太原王，傳稱「早卒」。《通鑑》所列被誅五子無承宗，推卒於封王後、武德九年六月庚申玄武門之變前。",
+        "human_reviewed": false,
+        "reviewer": "Codex（AI代理）",
+        "model": null
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "id": "c-jiutangshu-001-xuanwu:l88",
+      "text": "武德三年\n\n六月壬辰，徙封楚王杜伏威為吳王，賜姓李氏，加授東南道行臺尚書令。丙午，親錄囚徒。封皇子元景為趙王，元昌為魯王，元亨為酆王；皇孫承宗為太原王，承道為安陸王，承乾為恆山王，恪為長沙王，泰為宜都王。",
+      "text_layer": "received_chapter",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0049",
+          "start": 49,
+          "end": 51,
+          "surface": "元景",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AF",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李元景〔荊王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0055",
+          "start": 55,
+          "end": 57,
+          "surface": "元昌",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AG",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李元昌〔漢王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0061",
+          "start": 61,
+          "end": 63,
+          "surface": "元亨",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AE",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李元亨〔酆王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0069",
+          "start": 69,
+          "end": 71,
+          "surface": "承宗",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AAA",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李承宗〔太原王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0076",
+          "start": 76,
+          "end": 78,
+          "surface": "承道",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AAB",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李承道〔安陸王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0083",
+          "start": 83,
+          "end": 85,
+          "surface": "承乾",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИA",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李承乾〔恆山王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0090",
+          "start": 90,
+          "end": 91,
+          "surface": "恪",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИC",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李恪〔吳王〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l88:m0096",
+          "start": 96,
+          "end": 97,
+          "surface": "泰",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AИB",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李泰〔濮王〕"
+        }
+      ],
+      "witness_locator": {
+        "revision_id": 14168496,
+        "source_lines": [
+          79,
+          88
+        ],
+        "heading_line": 79
+      }
+    },
+    {
+      "id": "c-jiutangshu-001-xuanwu:l202",
+      "text": "武德九年\n\n六月庚申，秦王以皇太子建成與齊王元吉同謀害己，率兵誅之。詔立秦王為皇太子，繼統萬機，大赦天下。",
+      "text_layer": "received_chapter",
+      "annotation_status": "in_progress",
+      "mentions": [
+        {
+          "id": "c-jiutangshu-001-xuanwu:l202:m0017",
+          "start": 17,
+          "end": 19,
+          "surface": "建成",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AA",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李建成〔隱太子〕"
+        },
+        {
+          "id": "c-jiutangshu-001-xuanwu:l202:m0022",
+          "start": 22,
+          "end": 24,
+          "surface": "元吉",
+          "kind": "person",
+          "person_id": "qwt_zhw_3ki_AC",
+          "identification_status": "contextual_provisional",
+          "interpretation_note": "李元吉〔巢王〕"
+        }
+      ],
+      "witness_locator": {
+        "revision_id": 14168496,
+        "source_lines": [
+          189,
+          202
+        ],
+        "heading_line": 189
+      }
+    }
+  ],
+  "text_sha256": "2c1bae4d8fecaf7d5477ba12c1d6492eb6dadb4b4cfed4e5b3c39d2b1da778cd"
+}

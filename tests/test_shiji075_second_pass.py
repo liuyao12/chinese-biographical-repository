@@ -29,7 +29,7 @@ class MengchangEvidenceTests(unittest.TestCase):
 
     def test_residence_does_not_become_origin_or_burial(self):
         addresses = self.read('addresses', 'assertions')
-        own = [a for a in addresses if a['person_id'] == '7pl_s0g_rkh']
+        own = [a for a in addresses if a['person_id'] == '7s4_7ac_lhn_AA']
         self.assertFalse(any(a['relation'] in ('biographical_origin', 'birth_place', 'death_place', 'burial_place') for a in own))
         self.assertFalse(any(a['evidence'][0]['paragraph_id'].endswith(':p005') for a in own))
 

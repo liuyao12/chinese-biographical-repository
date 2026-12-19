@@ -6,11 +6,11 @@ const read = async file => JSON.parse(await readFile(new URL('../' + file, impor
 const summary = id => read('data/corpus/summaries/' + id + '.json');
 
 test('Guanlong consort and the Sui family trace to the same 宇文述', async () => {
-  const fatherId = 'zyu_yrx_2pz';
+  const fatherId = '3tg_ku8_ygx_AAAA';
   const [father, consort, huaji, ancestry, registry] = await Promise.all([
     summary(fatherId),
-    summary('6gq_ul8_fue'),
-    summary('zyu_yrx_2pz_A'),
+    summary('3tg_ku8_ygx_AAAAB'),
+    summary('3tg_ku8_ygx_AAAAA'),
     read('corpus/xintangshu/079-yuwen-shu-identities.json'),
     read('registry/persons.json'),
   ]);

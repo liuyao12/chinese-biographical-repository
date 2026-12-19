@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-songshu-093-ruanwanling', 'c-nanshi-024-ruanwanling', 'c-jinshu-049-ruanyu-family')
 F='source-evidence/nanshi024-ruanwanling/frames.json'
-FS='6de98ee75b9bf02a41c7f7332ea12937fd8f32a58b2417939513077a2733e53d'
+FS='5d67cde42f7362571766442bf5973cbc3bed83c9d31b31bd5475598d0f7cc4da'
 R='source-evidence/nanshi024-ruanwanling/reading.json'
 RS='082517ddb64d627a6ec08169190d17fcbe15fb0048f079f381054bf621301570'
-PROPOSALS={'tp-ruanwanling-mishu': ('c-songshu-093-ruanwanling:p002', '12998c1693cbe6f0539a3d9a8733e1be7854f9fba367bbfff27d0e533a43aeb9', '546ff858c8babb2c1f6e71f664c624defb77ee9f74ae41b0c1ce15a798e90aec'), 'tp-ruanwanling-jishi': ('c-songshu-093-ruanwanling:p002', '12998c1693cbe6f0539a3d9a8733e1be7854f9fba367bbfff27d0e533a43aeb9', 'bc48b6a88b626ebdcecc24e2573b0020002f423a65cdb7a002407630b678a25b')}
+PROPOSALS={'tp-ruanwanling-mishu': ('c-songshu-093-ruanwanling:p002', '12998c1693cbe6f0539a3d9a8733e1be7854f9fba367bbfff27d0e533a43aeb9', '0f9b25925ade25aefda5ef1d3f5f27d8af0a7b695f50860854c8e54c4ca3cafa'), 'tp-ruanwanling-jishi': ('c-songshu-093-ruanwanling:p002', '12998c1693cbe6f0539a3d9a8733e1be7854f9fba367bbfff27d0e533a43aeb9', '6b41a7fc96cfa4f6730665ece4baafc9c4f055771a753158bedcd58f51c88c0d')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

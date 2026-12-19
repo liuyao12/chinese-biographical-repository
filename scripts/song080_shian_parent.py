@@ -5,7 +5,7 @@ def valid(assertion, evidence, chapter):
     if (chapter.get('id') != 'c-songshu-080-shian-zizhen-parent'
             or chapter['source'].get('revision_id') != 2261200 or evidence.get('quote') != clause
             or (assertion.get('predicate'), assertion.get('subject_person_id'), assertion.get('object_person_id'))
-                != ('father', 'hx8_st4_jdd_H', 'hx8_st4_jdd')
+                != ('father', '3qs_nqa_ioa_AAAEKH', '3qs_nqa_ioa_AAAEK')
             or assertion['qualifiers'].get('source_term') != '孝武帝第十一子'):
         return False
     p = next((p for p in chapter['paragraphs'] if p['id'] == evidence.get('paragraph_id')), {})

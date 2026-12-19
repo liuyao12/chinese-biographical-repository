@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-jiutangshu-012-branches",
+  "events": [
+    {
+      "id": "le-jiutangshu-012-branches-p001-m0005",
+      "person_id": "kva_4gj_0ry_ABAABAAA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-012-branches:p001",
+        "start": 24,
+        "end": 25,
+        "surface": "卒"
+      },
+      "status": "source_attested",
+      "date_expression": "九月庚申",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-012",
+          "source_id": "s-jiutangshu-012-branches-ws14168547",
+          "chapter_id": "c-jiutangshu-012-branches",
+          "paragraph_id": "c-jiutangshu-012-branches:p001",
+          "quote": "辛亥，宰相劉從一以疾辭任，授戶部尚書。庚申劉從一卒。",
+          "person_mention_id": "c-jiutangshu-012-branches:p001:m0005"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 785,
+        "year": 785,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "九月庚申",
+        "status": "editorial_provisional",
+        "original_quote": "辛亥，宰相劉從一以疾辭任，授戶部尚書。庚申劉從一卒。",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-012",
+            "source_id": "s-jiutangshu-012-branches-ws14168547",
+            "chapter_id": "c-jiutangshu-012-branches",
+            "paragraph_id": "c-jiutangshu-012-branches:p001",
+            "quote": "辛亥，宰相劉從一以疾辭任，授戶部尚書。庚申劉從一卒。",
+            "person_mention_id": "c-jiutangshu-012-branches:p001:m0005"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（貞元）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "貞元",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "貞元",
+              "first_year": "785",
+              "last_year": "805"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 785,
+          "end_ce_year": 805,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "貞元",
+          "source_era_name": "貞元"
+        },
+        "rationale": "本卷所繫貞元元年，據原文年次或本紀月日。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

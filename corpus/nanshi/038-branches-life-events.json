@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-nanshi-038-branches",
+  "events": [
+    {
+      "id": "le-nanshi-038-branches-p001-m0009",
+      "person_id": "mgo_0pm_n6l_ABAAADAA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-nanshi-038-branches:p001",
+        "start": 48,
+        "end": 49,
+        "surface": "卒"
+      },
+      "status": "source_attested",
+      "date_expression": "太清三年",
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-038",
+          "source_id": "s-nanshi-038-branches-ws14168160",
+          "chapter_id": "c-nanshi-038-branches",
+          "paragraph_id": "c-nanshi-038-branches:p001",
+          "quote": "侯景圍城既急，帝召津問策。對曰：「陛下有邵陵，臣有仲禮，不忠不孝，賊何由可平。」太清三年，城陷，卒。",
+          "person_mention_id": "c-nanshi-038-branches:p001:m0009"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 549,
+        "year": 549,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "太清三年",
+        "status": "editorial_provisional",
+        "original_quote": "侯景圍城既急，帝召津問策。對曰：「陛下有邵陵，臣有仲禮，不忠不孝，賊何由可平。」太清三年，城陷，卒。",
+        "evidence": [
+          {
+            "work_id": "w-nanshi",
+            "book_id": "b-nanshi-038",
+            "source_id": "s-nanshi-038-branches-ws14168160",
+            "chapter_id": "c-nanshi-038-branches",
+            "paragraph_id": "c-nanshi-038-branches:p001",
+            "quote": "侯景圍城既急，帝召津問策。對曰：「陛下有邵陵，臣有仲禮，不忠不孝，賊何由可平。」太清三年，城陷，卒。",
+            "person_mention_id": "c-nanshi-038-branches:p001:m0009"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（太清）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "太清",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "梁",
+              "era_name": "太清",
+              "first_year": "547",
+              "last_year": "549"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 547,
+          "end_ce_year": 549,
+          "regnal_year": 3,
+          "source_number": "三",
+          "era_name": "太清",
+          "source_era_name": "太清"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

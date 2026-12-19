@@ -55,7 +55,7 @@ class StrengthNameContext(unittest.TestCase):
     def test_relative_interval_is_not_a_short_death_year(self):
         e=next(e for e in read('corpus/shiji/002-life-events.json')['events'] if e['id']=='le-shiji002-003')
         self.assertIsNone(e['date_expression'])
-        self.assertEqual(e['person_id'],'ddb_l4j_4j2')
+        self.assertEqual(e['person_id'],'iqs_91w_s5e_ABACAAAAB')
         self.assertEqual(e['source_term'],'十七年而帝舜崩')
         self.assertIn('帝舜薦禹於天',e['evidence'][0]['quote'])
     def test_retired_ids_have_no_editable_references_or_files(self):

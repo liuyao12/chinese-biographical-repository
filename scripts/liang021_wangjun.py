@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-021-wangjun-wangcong', 'c-nanqishu-040-xiaozizhen-wangjun')
 F='source-evidence/liang021-wangjun/frames.json'
-FS='0f05cfb2fa8ea6438218fa2dfa6e9106b0666691567a611d4cc21b66d6bec75e'
+FS='b2ca9bd7fe0bde5ada83d5e01f87dc067c2eabe00945295735d09c0c71f2c4ef'
 R='source-evidence/liang021-wangjun/reading.json'
 RS='d8ccf4c683344dac6aa07cf9894f40546d2260582a973ba19ef11747210d6e4c'
 PROPOSALS={'tp-liang021-wangjun-2': ('c-liangshu-021-wangjun-wangcong:p002', '117706757ad2a9dd6fe47d8b5183f868c80378df81226a2b17c996bd2ed0e203', 'c41fe801a0942db990a4ea11691f35b3d07a36e2f5dbf9b21ddeae08086b2078'), 'tp-liang021-wangjun-4': ('c-liangshu-021-wangjun-wangcong:p004', 'e9e4064703258507e1db1fd4017f186832af8abe806ead2d8f8881c537ee53f6', '1880ef4f328792d47eea7639ae373db42b6ae20cb507a45c1f5ad1bab1fb9ea6')}

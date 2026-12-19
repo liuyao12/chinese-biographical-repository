@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "id": "8j2_0m4_x5p_AE",
+  "canonical_person_id": "8j2_0m4_x5p_AE",
+  "label": "樂廣女〔衛玠妻〕",
+  "identity_note": "保留本傳明載身份，各處別稱及同名者依本條來源分辨。",
+  "review": "ai_provisional",
+  "names": [
+    "女",
+    "妻"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 2,
+      "category": "",
+      "title": "言語及劉注虞預晉書、晉陽秋、衛玠別傳所記樂廣家人與卒事",
+      "paragraph_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shishuoxinyu-002-jin043-leguang:wei-marriage"
+      ],
+      "mention_ids": [
+        "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003": "c-shishuoxinyu-002-jin043-leguang:wei-marriage"
+      },
+      "mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
+          "mention_ids": [
+            "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shishuoxinyu",
+      "book_id": "b-shishuoxinyu-002",
+      "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
+      "source_id": "s-shishuoxinyu-002-jin043-leguang",
+      "work_title": "世說新語",
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json",
+      "quote_span": [
+        0,
+        5
+      ]
+    },
+    {
+      "number": 36,
+      "category": "",
+      "title": "衛玠傳所記妻父樂廣及妻先亡",
+      "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-036-jin043-leguang:inlaw"
+      ],
+      "mention_ids": [
+        "c-jinshu-036-jin043-leguang:inlaw:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-036-jin043-leguang:inlaw:m0001": "c-jinshu-036-jin043-leguang:inlaw"
+      },
+      "mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+          "mention_ids": [
+            "c-jinshu-036-jin043-leguang:inlaw:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "chapter_id": "c-jinshu-036-jin043-leguang",
+      "source_id": "s-jinshu-036-jin043-leguang",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/036-jin043-leguang.json",
+      "quote_span": [
+        0,
+        28
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-036-jin043-leguang",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-036",
+      "source_id": "s-jinshu-036-jin043-leguang",
+      "chapter_ref": "data/corpus/jinshu/036-jin043-leguang.json"
+    },
+    {
+      "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
+      "work_id": "w-shishuoxinyu",
+      "book_id": "b-shishuoxinyu-002",
+      "source_id": "s-shishuoxinyu-002-jin043-leguang",
+      "chapter_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-w043-le-wei-spouse",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "412_2d3_654",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "玠妻父樂廣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "chapter_id": "c-jinshu-036-jin043-leguang",
+          "source_id": "s-jinshu-036-jin043-leguang",
+          "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
+          "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-w043-le-wei-father",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "8j2_0m4_x5p_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "妻父樂廣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "chapter_id": "c-jinshu-036-jin043-leguang",
+          "source_id": "s-jinshu-036-jin043-leguang",
+          "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
+          "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-w043-le-wei-daughter",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "8j2_0m4_x5p_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "樂廣女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-shishuoxinyu",
+          "book_id": "b-shishuoxinyu-002",
+          "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
+          "source_id": "s-shishuoxinyu-002-jin043-leguang",
+          "paragraph_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage",
+          "subject_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
+          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "412_2d3_654": "衛玠",
+    "8j2_0m4_x5p_A": "樂廣",
+    "8j2_0m4_x5p_AE": "樂廣女〔衛玠妻〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "8j2_0m4_x5p_AE"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-w043-le-wei-spouse",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "412_2d3_654",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "玠妻父樂廣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "chapter_id": "c-jinshu-036-jin043-leguang",
+          "source_id": "s-jinshu-036-jin043-leguang",
+          "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
+          "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-w043-le-wei-father",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "8j2_0m4_x5p_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "妻父樂廣"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-036",
+          "chapter_id": "c-jinshu-036-jin043-leguang",
+          "source_id": "s-jinshu-036-jin043-leguang",
+          "paragraph_id": "c-jinshu-036-jin043-leguang:inlaw",
+          "subject_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0001",
+          "object_person_mention_id": "c-jinshu-036-jin043-leguang:inlaw:m0003",
+          "quote_passage_ref": "data/corpus/jinshu/036-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-w043-le-wei-daughter",
+      "subject_person_id": "8j2_0m4_x5p_AE",
+      "object_person_id": "8j2_0m4_x5p_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "樂廣女"
+      },
+      "evidence": [
+        {
+          "work_id": "w-shishuoxinyu",
+          "book_id": "b-shishuoxinyu-002",
+          "chapter_id": "c-shishuoxinyu-002-jin043-leguang",
+          "source_id": "s-shishuoxinyu-002-jin043-leguang",
+          "paragraph_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage",
+          "subject_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0003",
+          "object_person_mention_id": "c-shishuoxinyu-002-jin043-leguang:wei-marriage:m0001",
+          "quote_passage_ref": "data/corpus/shishuoxinyu/002-jin043-leguang.json"
+        }
+      ],
+      "interpretation_note": "此條按本句所明言。",
+      "status": "source_attested",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

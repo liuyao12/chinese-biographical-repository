@@ -1,12 +1,18 @@
 # coding: utf-8
 from scripts.name_aliases import names_for_evidence
+from scripts.passage_refs import PassageCatalog
 import copy,json,unittest
 from pathlib import Path
 from scripts.table_title_holdings import table_title_errors
 from scripts.table_evidence import load_tables
 from scripts.person_bundle import validate_name_component_alternatives
 R=Path(__file__).resolve().parents[1]
-def load(f):return json.loads((R/f).read_text())
+def load(f):
+ d=json.loads((R/f).read_text())
+ return catalog().expand(d) if f.startswith('exports/persons/') else d
+from functools import lru_cache
+@lru_cache(maxsize=1)
+def catalog():return PassageCatalog(R)
 ORIGINAL_GRANTS = set({'th-table-shiji020-r052-founding-grant', 'th-table-shiji020-r045-founding-grant', 'th-table-shiji020-r062-founding-grant', 'th-table-shiji020-r053-founding-grant', 'th-table-shiji020-r056-founding-grant', 'th-table-shiji020-r054-founding-grant', 'th-table-shiji020-r055-founding-grant', 'th-table-shiji020-r046-founding-grant'})
 def holdings():return [h for h in load('corpus/shiji/020-table-title-events.json')['holdings'] if h['id'] in ORIGINAL_GRANTS]
 class NativeTableTitles(unittest.TestCase):

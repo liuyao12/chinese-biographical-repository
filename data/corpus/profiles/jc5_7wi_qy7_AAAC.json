@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "jc5_7wi_qy7_AAAC",
+  "canonical_person_id": "jc5_7wi_qy7_AAAC",
+  "label": "蕭氏〔康懷正妻〕",
+  "identity_note": "誌稱一女，未載名。",
+  "review": "ai_provisional",
+  "names": [
+    "一女"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": null,
+      "category": "",
+      "title": "蕭處仁墓誌",
+      "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-xiaochuren-excerpts:p001"
+      ],
+      "mention_ids": [
+        "c-epitaph-xiaochuren-excerpts:p001:m0962"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-xiaochuren-excerpts:p001:m0962": "c-epitaph-xiaochuren-excerpts:p001"
+      },
+      "mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+          "mention_ids": [
+            "c-epitaph-xiaochuren-excerpts:p001:m0962"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-xiaochuren",
+      "book_id": "b-epitaph-xiaochuren-excerpts",
+      "chapter_id": "c-epitaph-xiaochuren-excerpts",
+      "source_id": "s-epitaph-xiaochuren-excerpts-study",
+      "work_title": "蕭處仁墓誌",
+      "chapter_ref": "data/corpus/epitaph-xiaochuren/excerpts.json",
+      "quote_span": [
+        927,
+        1064
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-epitaph-xiaochuren-excerpts",
+      "work_id": "w-epitaph-xiaochuren",
+      "book_id": "b-epitaph-xiaochuren-excerpts",
+      "source_id": "s-epitaph-xiaochuren-excerpts-study",
+      "chapter_ref": "data/corpus/epitaph-xiaochuren/excerpts.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-epitaph-xiaochuren-excerpts-p001-m0962",
+      "predicate": "father",
+      "subject_person_id": "jc5_7wi_qy7_AAAC",
+      "object_person_id": "jc5_7wi_qy7_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "一女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xiaochuren",
+          "book_id": "b-epitaph-xiaochuren-excerpts",
+          "source_id": "s-epitaph-xiaochuren-excerpts-study",
+          "chapter_id": "c-epitaph-xiaochuren-excerpts",
+          "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+          "object_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+            "start": 962,
+            "end": 964,
+            "surface": "一女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xiaochuren/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-epitaph-xiaochuren-excerpts-p001-marriage-m0962",
+      "predicate": "spouse",
+      "subject_person_id": "jc5_7wi_qy7_AAAC",
+      "object_person_id": "xih_udv_wtn",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "適襄州節度副使康長子懷正"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xiaochuren",
+          "book_id": "b-epitaph-xiaochuren-excerpts",
+          "source_id": "s-epitaph-xiaochuren-excerpts-study",
+          "chapter_id": "c-epitaph-xiaochuren-excerpts",
+          "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+          "object_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0975",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+            "start": 965,
+            "end": 977,
+            "surface": "適襄州節度副使康長子懷正"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xiaochuren/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "jc5_7wi_qy7_AAA": "蕭處仁",
+    "jc5_7wi_qy7_AAAC": "蕭氏〔康懷正妻〕",
+    "xih_udv_wtn": "康懷正"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "jc5_7wi_qy7_AAAC"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-epitaph-xiaochuren-excerpts-p001-m0962",
+      "predicate": "father",
+      "subject_person_id": "jc5_7wi_qy7_AAAC",
+      "object_person_id": "jc5_7wi_qy7_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "一女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xiaochuren",
+          "book_id": "b-epitaph-xiaochuren-excerpts",
+          "source_id": "s-epitaph-xiaochuren-excerpts-study",
+          "chapter_id": "c-epitaph-xiaochuren-excerpts",
+          "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+          "object_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+            "start": 962,
+            "end": 964,
+            "surface": "一女"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xiaochuren/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-epitaph-xiaochuren-excerpts-p001-marriage-m0962",
+      "predicate": "spouse",
+      "subject_person_id": "jc5_7wi_qy7_AAAC",
+      "object_person_id": "xih_udv_wtn",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "適襄州節度副使康長子懷正"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xiaochuren",
+          "book_id": "b-epitaph-xiaochuren-excerpts",
+          "source_id": "s-epitaph-xiaochuren-excerpts-study",
+          "chapter_id": "c-epitaph-xiaochuren-excerpts",
+          "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0962",
+          "object_person_mention_id": "c-epitaph-xiaochuren-excerpts:p001:m0975",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-xiaochuren-excerpts:p001",
+            "start": 965,
+            "end": 977,
+            "surface": "適襄州節度副使康長子懷正"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-xiaochuren/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

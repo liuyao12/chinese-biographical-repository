@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "gpf_jcl_85k_AAD",
+  "canonical_person_id": "gpf_jcl_85k_AAD",
+  "label": "胡茂世（胡藩第十七子）",
+  "identity_note": "胡茂世（胡藩第十七子），見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "茂世"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 50,
+      "category": "",
+      "title": "胡藩子孫及爵系",
+      "paragraph_id": "c-songshu-050-hu-fan-household:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshu-050-hu-fan-household:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-050-hu-fan-household:p001:m0103"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-050-hu-fan-household:p001:m0103": "c-songshu-050-hu-fan-household:p001"
+      },
+      "mention_id": "c-songshu-050-hu-fan-household:p001:m0103",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-050-hu-fan-household:p001:m0103",
+          "mention_ids": [
+            "c-songshu-050-hu-fan-household:p001:m0103"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-050",
+      "chapter_id": "c-songshu-050-hu-fan-household",
+      "source_id": "s-songshu-050-hu-fan-household-ws2371899",
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-hu-fan-household.json",
+      "quote_span": [
+        68,
+        199
+      ]
+    },
+    {
+      "number": 50,
+      "category": "",
+      "title": "胡誕世、胡茂世",
+      "paragraph_id": "c-songshu-050-hudanmao:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshu-050-hudanmao:p001"
+      ],
+      "mention_ids": [
+        "c-songshu-050-hudanmao:p001:m0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-050-hudanmao:p001:m0017": "c-songshu-050-hudanmao:p001"
+      },
+      "mention_id": "c-songshu-050-hudanmao:p001:m0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-050-hudanmao:p001:m0017",
+          "mention_ids": [
+            "c-songshu-050-hudanmao:p001:m0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-050",
+      "chapter_id": "c-songshu-050-hudanmao",
+      "source_id": "s-songshu-050-hudanmao-ws2371899",
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/050-hudanmao.json",
+      "quote_span": [
+        0,
+        67
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-songshu-050-hu-fan-household",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-050",
+      "source_id": "s-songshu-050-hu-fan-household-ws2371899",
+      "chapter_ref": "data/corpus/songshu/050-hu-fan-household.json"
+    },
+    {
+      "chapter_id": "c-songshu-050-hudanmao",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-050",
+      "source_id": "s-songshu-050-hudanmao-ws2371899",
+      "chapter_ref": "data/corpus/songshu/050-hudanmao.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-song050-maoshi-fan",
+      "subject_person_id": "gpf_jcl_85k_AAD",
+      "object_person_id": "gpf_jcl_85k_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "藩第十六子誕世、第十七子茂世",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-050",
+          "chapter_id": "c-songshu-050-hu-fan-household",
+          "source_id": "s-songshu-050-hu-fan-household-ws2371899",
+          "paragraph_id": "c-songshu-050-hu-fan-household:p001",
+          "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0103",
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同一名下並舉十六、十七子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "gpf_jcl_85k_AA": "胡藩",
+    "gpf_jcl_85k_AAD": "胡茂世（胡藩第十七子）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "gpf_jcl_85k_AAD"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-song050-maoshi-fan",
+      "subject_person_id": "gpf_jcl_85k_AAD",
+      "object_person_id": "gpf_jcl_85k_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "藩第十六子誕世、第十七子茂世",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-050",
+          "chapter_id": "c-songshu-050-hu-fan-household",
+          "source_id": "s-songshu-050-hu-fan-household-ws2371899",
+          "paragraph_id": "c-songshu-050-hu-fan-household:p001",
+          "subject_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0103",
+          "object_person_mention_id": "c-songshu-050-hu-fan-household:p001:m0021",
+          "quote_passage_ref": "data/corpus/songshu/050-hu-fan-household.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同一名下並舉十六、十七子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

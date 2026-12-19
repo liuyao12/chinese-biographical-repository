@@ -29,6 +29,6 @@ class LiGuangCourtIdentities(unittest.TestCase):
   assertions=load('corpus/shiji/109-assertions.json')['assertions']
   self.assertFalse(any(a['predicate']=='mother'and a['subject_person_id']in ['27j_f4p_jwp_AA','27j_f4p_jwp_AB']for a in assertions))
  def test_weiqing_identity_preserves_appointment_sequence(self):
-  self.assertEqual(person('109',10,'大將軍'),'5dd_l1c_6g8');self.assertEqual(person('109',11,'大將軍'),'5dd_l1c_6g8');self.assertIn('即軍中拜車騎將軍青為大將軍',paragraph('111',6)['text'])
+  self.assertEqual(person('109',10,'大將軍'),'8s7_pof_xsh_A');self.assertEqual(person('109',11,'大將軍'),'8s7_pof_xsh_A');self.assertIn('即軍中拜車騎將軍青為大將軍',paragraph('111',6)['text'])
  def test_right_kings_remain_event_specific(self):
   self.assertEqual(person('109',11,'右賢王'),'cs1_ann_ert');self.assertNotEqual(person('109',17,'右賢王'),'cs1_ann_ert')

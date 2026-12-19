@@ -90,13 +90,21 @@ class Concordance(unittest.TestCase):
   # The original fixture remains an audit of the former person-only annotation.
   # Exactly one reviewed correction expands a name inside a cited work title.
   expected=J(R/'tests/fixtures/occurrence-concordance/original-anchors.json');by={p['id']:p for p in d['paragraphs']};corrected=0
+  mapping=J(R/'source-evidence/xunyou-ancestor-assembly/rekey-fidelity.json')['historical_rekey_mapping']
+  pei=J(R/'source-evidence/continued/retirement-rkt_eme_zs3.json')['historical_rekey_mapping']
+  onward=J(R/'source-evidence/branches/retirement-t4b_ak9_4nx.json')['historical_rekey_mapping']
+  pei={key:onward.get(value,value) for key,value in pei.items()}
   mid='c-sanguozhi-010-xunyu-xunyou-jiaxu:full:u012:m0011';wid='w-pingyuan-ni-heng-zhuan'
   for p in expected:
    current=by[p['id']];self.assertEqual(current['text'],p['text']);mentions={m['id']:m for m in current['mentions']}
    for m in p['mentions']:
     actual=mentions[m['id']]
     if m['id']!=mid:
-     expected_m=copy.deepcopy(m);mapping=J(R/'source-evidence/xunyou-ancestor-assembly/rekey-fidelity.json')['historical_rekey_mapping'];expected_m['person_id']=mapping.get(expected_m.get('person_id'),expected_m.get('person_id'));self.assertEqual({k:actual.get(k)for k in m},expected_m);continue
+     expected_m=copy.deepcopy(m)
+     before=mapping.get(m.get('person_id'),m.get('person_id'))
+     expected_m['person_id']=pei.get(before,before)
+     self.assertEqual({k:actual.get(k)for k in m},expected_m)
+     continue
     corrected+=1
     self.assertEqual(m,{'id':mid,'start':11,'end':13,'surface':'禰衡','person_id':'727_51c_19b'})
     self.assertEqual(actual,{'id':mid,'start':9,'end':14,'surface':'平原禰衡傳','kind':'work','person_id':None,'work_id':wid,'status':'source_explicit'})

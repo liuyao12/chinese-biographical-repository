@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "id": "ja7_263_wil",
+  "canonical_person_id": "ja7_263_wil",
+  "label": "李禮之",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "禮之"
+  ],
+  "titles": [
+    {
+      "id": "th-beishi-100-ancestry-p006-m0339-343",
+      "person_id": "ja7_263_wil",
+      "title": "司徒騎兵參軍",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-beishi-100-ancestry-p006-m0339-343:a01",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "start": 343,
+          "end": 349,
+          "surface": "司徒騎兵參軍",
+          "person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 100,
+      "category": "",
+      "title": "北史卷100（人物世系選段）",
+      "paragraph_id": "c-beishi-100-ancestry:p006",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-100-ancestry:p006"
+      ],
+      "mention_ids": [
+        "c-beishi-100-ancestry:p006:m0339"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-100-ancestry:p006:m0339": "c-beishi-100-ancestry:p006"
+      },
+      "mention_id": "c-beishi-100-ancestry:p006:m0339",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "mention_ids": [
+            "c-beishi-100-ancestry:p006:m0339"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "chapter_id": "c-beishi-100-ancestry",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json",
+      "quote_span": [
+        304,
+        399
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-100-ancestry",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "chapter_ref": "data/corpus/beishi/100-ancestry.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-100-ancestry-p006-r46",
+      "predicate": "brother",
+      "subject_person_id": "ja7_263_wil",
+      "object_person_id": "o17_i2e_a5k",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "壽之弟禮之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "object_person_mention_id": "c-beishi-100-ancestry:p006:m0317",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p006",
+            "start": 336,
+            "end": 341,
+            "surface": "壽之弟禮之"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之弟。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p006-r47",
+      "predicate": "spouse",
+      "subject_person_id": "i9i_xvs_q1d",
+      "object_person_id": "ja7_263_wil",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "妻鄭氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p006:m0352",
+          "object_person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p006",
+            "start": 351,
+            "end": 354,
+            "surface": "妻鄭氏"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "i9i_xvs_q1d": "鄭氏〔李禮之妻〕",
+    "ja7_263_wil": "李禮之",
+    "o17_i2e_a5k": "李壽之"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-100-ancestry-p006-m0339",
+      "person_id": "ja7_263_wil",
+      "surname": "李",
+      "ming": "禮之",
+      "title": null,
+      "chapter_id": "c-beishi-100-ancestry",
+      "paragraph_id": "c-beishi-100-ancestry:p006",
+      "person_mention_ids": [
+        "c-beishi-100-ancestry:p006:m0339"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-100",
+      "source_id": "s-beishi-100-ancestry-ws14168467",
+      "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+    }
+  ],
+  "person_ids": [
+    "ja7_263_wil"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-100-ancestry-p006-r46",
+      "predicate": "brother",
+      "subject_person_id": "ja7_263_wil",
+      "object_person_id": "o17_i2e_a5k",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "壽之弟禮之"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "object_person_mention_id": "c-beishi-100-ancestry:p006:m0317",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p006",
+            "start": 336,
+            "end": 341,
+            "surface": "壽之弟禮之"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之弟。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-100-ancestry-p006-r47",
+      "predicate": "spouse",
+      "subject_person_id": "i9i_xvs_q1d",
+      "object_person_id": "ja7_263_wil",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "妻鄭氏"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-100",
+          "source_id": "s-beishi-100-ancestry-ws14168467",
+          "chapter_id": "c-beishi-100-ancestry",
+          "paragraph_id": "c-beishi-100-ancestry:p006",
+          "subject_person_mention_id": "c-beishi-100-ancestry:p006:m0352",
+          "object_person_mention_id": "c-beishi-100-ancestry:p006:m0339",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-100-ancestry:p006",
+            "start": 351,
+            "end": 354,
+            "surface": "妻鄭氏"
+          },
+          "quote_passage_ref": "data/corpus/beishi/100-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

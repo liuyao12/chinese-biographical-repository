@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "bau_6jh_5mh_A",
+  "canonical_person_id": "bau_6jh_5mh_A",
+  "label": "竇統",
+  "identity_note": "依本段人名、親屬及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "統"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 30,
+      "category": "",
+      "title": "周書卷30（竇熾第二子恭）",
+      "paragraph_id": "c-zhoushu-030-clans:ancestry",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-030-clans:ancestry"
+      ],
+      "mention_ids": [
+        "c-zhoushu-030-clans:ancestry:m0025"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-030-clans:ancestry:m0025": "c-zhoushu-030-clans:ancestry"
+      },
+      "mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+          "mention_ids": [
+            "c-zhoushu-030-clans:ancestry:m0025"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "chapter_id": "c-zhoushu-030-clans",
+      "source_id": "s-zhoushu-030-clans-ws14167809",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/030-clans.json",
+      "quote_span": [
+        0,
+        111
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-zhoushu-030-clans",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-clans-ws14167809",
+      "chapter_ref": "data/corpus/zhoushu/030-clans.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-zhoushu-030-clans-ancestry-m0025",
+      "predicate": "father",
+      "subject_person_id": "bau_6jh_5mh_A",
+      "object_person_id": "bau_6jh_5mh",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "章子統",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "subject_person_mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+          "object_person_mention_id": "c-zhoushu-030-clans:ancestry:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-clans:ancestry",
+            "start": 23,
+            "end": 26,
+            "surface": "章子統"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "bau_6jh_5mh": "竇章",
+    "bau_6jh_5mh_A": "竇統"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-zhoushu-030-clans-ancestry-m0025",
+      "person_id": "bau_6jh_5mh_A",
+      "surname": "竇",
+      "ming": "統",
+      "title": null,
+      "chapter_id": "c-zhoushu-030-clans",
+      "paragraph_id": "c-zhoushu-030-clans:ancestry",
+      "person_mention_ids": [
+        "c-zhoushu-030-clans:ancestry:m0025"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-clans-ws14167809",
+      "quote_passage_ref": "data/corpus/zhoushu/030-clans.json"
+    }
+  ],
+  "person_ids": [
+    "bau_6jh_5mh_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-zhoushu-030-clans-ancestry-m0025",
+      "predicate": "father",
+      "subject_person_id": "bau_6jh_5mh_A",
+      "object_person_id": "bau_6jh_5mh",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "章子統",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-clans-ws14167809",
+          "chapter_id": "c-zhoushu-030-clans",
+          "paragraph_id": "c-zhoushu-030-clans:ancestry",
+          "subject_person_mention_id": "c-zhoushu-030-clans:ancestry:m0025",
+          "object_person_mention_id": "c-zhoushu-030-clans:ancestry:m0017",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-clans:ancestry",
+            "start": 23,
+            "end": 26,
+            "surface": "章子統"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -70,7 +70,7 @@ def errors(chapter, root):
             a = event['source_anchor']
             if by_id[a['paragraph_id']]['text'][a['start']:a['end']] != a['surface']:
                 return ['謝超宗敘事錨點與本文不合']
-        chao, yuan, yong, cai = 'aa6_83c_juy_CDAABA', 'x6r_6az_6zn', 'tfp_yjk_ts4', 'aa6_83c_juy_CDAABAA'
+        chao, yuan, yong, cai = 'aa6_83c_juy_CDAABA', 'xxh_xtr_3f9_ABB', 'tfp_yjk_ts4', 'aa6_83c_juy_CDAABAA'
         punishments = [e['person_ids'][0] for e in events if e['event_type'] == 'disqualification']
         final_reports = {e['event_type']: e['person_ids'][0] for e in events
                          if e['event_type'] in ('death_order', 'exoneration', 'death_in_custody')}

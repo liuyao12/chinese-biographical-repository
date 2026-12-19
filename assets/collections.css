@@ -1,0 +1,17 @@
+body { color: #263c43; background: #fbfaf6; max-width: 62rem; margin: auto; padding: 1rem 4vw; font: 1rem/1.7 "Songti SC", serif; }
+h1, h2 { margin: .3em 0; font-weight: 600; }
+h3 { font-size: 1rem; margin-bottom: 0; color: #76522d; }
+a { color: #185774; text-decoration: none; }
+a:hover { text-decoration: underline; }
+nav, article p { display: flex; flex-wrap: wrap; gap: .35em 1em; }
+nav a, #list a { padding: .2em .55em; }
+[aria-current] { background: #f3e7cf; color: #783f1f; }
+header p, small { font: .88rem/1.65 system-ui, sans-serif; color: #5d6767; }
+main { display: grid; grid-template-columns: minmax(13rem,32%) minmax(0,1fr); gap: 2rem; border-top: 1px solid #cfc8b8; padding-top: 1rem; }
+input { box-sizing: border-box; width: 100%; padding: .6em; font: inherit; color: inherit; border: 1px solid #b7c5c9; }
+#list { max-height: 60vh; overflow-y: auto; }
+#list a { display: block; }
+article { overflow-wrap: anywhere; }
+article p, ul { margin: .4em 0; }
+ul { padding-left: 1.2em; }
+@media (max-width: 620px) { main { display: block; } #list { max-height: 18vh; border-bottom: 1px solid #cfc8b8; } h1 { font-size: 1.5rem; } }

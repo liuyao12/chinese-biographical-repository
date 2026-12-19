@@ -13,7 +13,7 @@ class Song93Tansheng(unittest.TestCase):
         self.assertFalse(song_errors(ch,ROOT))
         self.assertFalse(title_errors(titles,ch,ROOT))
         bad=deepcopy(ch)
-        next(p for p in bad['paragraphs'] if p['id'].endswith('line068'))['mentions'][-1]['person_id']='hx8_st4_jdd'
+        next(p for p in bad['paragraphs'] if p['id'].endswith('line068'))['mentions'][-1]['person_id']='3qs_nqa_ioa_AAAEK'
         self.assertTrue(song_errors(bad,ROOT))
         title=next(h for h in titles['holdings'] if h['id']=='th-songshu-093-68-30')
         title['title']='會稽太守'

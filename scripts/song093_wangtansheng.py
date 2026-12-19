@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangtansheng',)
 F='source-evidence/song093-wangtansheng/frames.json'
-FS='b109d67ce705d2470b2d455de82201fb0136ac1bc948db6ab5b60e2c487a45ed'
+FS='46db4a411278f394b77dd3b54b26249cac027ee8e3576937f93d5d0f718f6155'
 R='source-evidence/song093-wangtansheng/reading.json'
 RS='a32418c233dd8098e4b91735a59d33c6acc72f8bcdbe9de5421c31bc79661353'
 PROPOSALS={}
@@ -43,8 +43,8 @@ S_PATH='source-evidence/nan023-wanghuan/ws1962755.wikitext'
 S_HASH='006115bbb0fa72042b9926f19b6ffbc952b7955b7f3a9fdf9c6fb3be71cb98aa'
 S_RAW='-{曇}-生好文義，以謙和見稱。歴顯位，吏部尚書，太常卿。大明末，爲呉興太守。太宗初，四方同逆，戰敗奔會稽，歸降被宥，終-{於}-中散大夫。'
 S_TEXT_HASH='6a721c25ec2686b96c803cac0863381cd5fb6950cb75723f1fd8f9a93ac13bf3'
-S_MIDS=[('c-songshu-093-recluses:line068:m0000', '7r6_k52_qji_ABDACABA'), ('c-songshu-093-recluses:line068:m0035', 'cti_o52_4nz')]
-S_READ_HASH='e05ae2aaa7c00ed0dd13527245ee92d5e5256e599aacdb04a748008e77595005'
+S_MIDS=[('c-songshu-093-recluses:line068:m0000', '7r6_k52_qji_ABDACABA'), ('c-songshu-093-recluses:line068:m0035', '3qs_nqa_ioa_AAAEI')]
+S_READ_HASH='e19b121eff98826b71aef35f26eaf5705f19eb074241ab4ff2b5e61b731b5045'
 S_TITLES='8aef0cc04fe1ad5b8f2f546bfc1dd13e5c64eb6484934a57bd87b8c2953b8c9d'
 
 def song_errors(ch,root):

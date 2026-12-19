@@ -1,0 +1,80 @@
+* { box-sizing:border-box }
+:root {
+  --ink:#262f2a;
+  --green:#254e40;
+  --muted:#616961;
+  --rust:#8e4129;
+  --rule:#d5d5c9;
+  --book:"Songti TC","Noto Serif CJK TC","Source Han Serif TC","PMingLiU",serif;
+  color:var(--ink);
+  background:#faf9f4;
+  font:16px/1.6 system-ui,sans-serif;
+  scroll-padding-top:1.25rem;
+}
+body { margin:0 }
+a { color:var(--green); text-underline-offset:.23em; text-decoration-color:#89a596; text-decoration-thickness:1px }
+a:hover { color:var(--rust); text-decoration-color:currentColor }
+:focus-visible { outline:2px solid var(--rust); outline-offset:4px }
+header,header nav,.locale { display:flex; align-items:center; flex-wrap:wrap }
+header {
+  justify-content:space-between;
+  padding:.9rem 5vw;
+  border-bottom:1px solid var(--rule);
+  gap:.6rem 1.5rem;
+}
+header nav { gap:1.25rem; font-size:.93rem }
+header a { text-decoration:none }
+.brand { font:700 1.7rem var(--book); letter-spacing:.09em }
+.brand small { font:600 .63rem system-ui; letter-spacing:.14em }
+button { cursor:pointer; font:inherit; border:none; padding:.4rem .6rem; background:transparent; color:var(--green) }
+button[aria-pressed=true] { background:#e4ebe3; font-weight:650 }
+main,footer { width:min(69rem,90%); margin:auto }
+.intro { padding:clamp(2rem,6vw,4.25rem) 0 2rem }
+.series { font-size:.83rem; color:var(--rust); letter-spacing:.14em; font-weight:650 }
+h1,h2,h3,p { margin:0 }
+h1,h2,h3 { font-family:var(--book); text-wrap:balance; line-height:1.4; color:var(--green) }
+h1 { margin:.4rem 0 .75rem; font-size:clamp(2.05rem,5.25vw,3.7rem); letter-spacing:.08em }
+.intro p { font:1.18rem/1.9 var(--book); max-width:43em }
+.intro .credit { font:.87rem/1.75 system-ui; color:var(--muted); margin-top:1rem }
+.reading { display:grid; grid-template-columns:14rem minmax(0,1fr); gap:clamp(2rem,6vw,5.5rem); border-top:2px solid var(--green) }
+.contents { position:sticky; top:1rem; align-self:start; padding-top:1.4rem }
+.contents a { display:grid; grid-template-columns:2rem auto; text-decoration:none; border-bottom:1px solid var(--rule); padding:1.1rem 0 }
+.contents span { color:var(--rust); font-family:var(--book) }
+.contents small { grid-column:2; color:var(--muted); margin-top:.15rem }
+article { padding:2.5rem 0 3rem; max-width:46rem; border-bottom:1px solid var(--rule) }
+article:last-child { border:none }
+article:target .series { text-decoration:underline; text-underline-offset:.35em }
+article h2 { font-size:clamp(1.72rem,3.5vw,2.32rem); margin:.5rem 0 .85rem }
+article h3 { margin-top:1.75rem; font-size:1.35rem }
+.persons { display:flex; align-items:baseline; flex-wrap:wrap; gap:.4rem 1.15rem; font-size:.94rem; margin-bottom:1.6rem }
+.persons span,.note { color:var(--muted) }
+article p { margin-top:.9rem; font:1.14rem/2 var(--book); overflow-wrap:anywhere }
+article .lead { font-weight:600; font-size:1.28rem; line-height:1.85 }
+aside { background:#f3eee4; border-left:3px solid #b06747; padding:1.25rem 1.5rem; margin:1.6rem 0 }
+aside b { color:var(--rust) }
+aside p { margin-top:.45rem; font-size:1.06rem }
+.note,footer p { font:.96rem/1.9 system-ui }
+.top { display:inline-block; margin-top:1.4rem; font-size:.87rem }
+footer { padding:2.25rem 0 4rem; border-top:2px solid var(--green) }
+footer p { max-width:55rem; margin-top:.75rem; color:var(--muted) }
+@media (max-width:800px) {
+  .reading { display:block }
+  .contents { position:static; padding-top:0 }
+  .contents a { display:flex; gap:.65rem; align-items:baseline; padding:.8rem 0; flex-wrap:wrap }
+  .contents small { margin-left:auto; font-size:.8rem }
+  header nav { gap:.6rem; font-size:.86rem }
+  article { padding:2rem 0 }
+  article p { font-size:1.08rem }
+}
+@media (max-width:470px) {
+  .contents small { display:none }
+  .intro p,article .lead { font-size:1.1rem }
+  aside { padding:1rem }
+}
+@media print {
+  .reading { display:block }
+  header,.contents,.top { display:none }
+  article + article { break-before:page }
+  h2,h3 { break-after:avoid }
+  aside { break-inside:avoid }
+}

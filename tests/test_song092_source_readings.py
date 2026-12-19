@@ -66,7 +66,7 @@ class SongshuOfficialReadings(unittest.TestCase):
         chapter = load(path + '.json')
         paragraphs = {p['id']: p for p in chapter['paragraphs']}
         shared = [r for r in load(path + '-titles.json')['holdings'] if r['title'] == '散騎常侍']
-        self.assertEqual({r['person_id'] for r in shared}, {'bd2_8y8_397', 'vhw_07a_wzm_AB'})
+        self.assertEqual({r['person_id'] for r in shared}, {'7xf_6fy_qh7_A', 'vhw_07a_wzm_AB'})
         anchors = {r['attestations'][0]['person_mention_id'] for r in shared}
         first = chapter['paragraphs'][0]
         self.assertEqual({m['surface'] for m in first['mentions'] if m['id'] in anchors}, {'王歆之', '孔默之'})

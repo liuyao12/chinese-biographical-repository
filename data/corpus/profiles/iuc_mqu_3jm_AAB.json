@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "iuc_mqu_3jm_AAB",
+  "canonical_person_id": "iuc_mqu_3jm_AAB",
+  "label": "周稚〔周劄次子〕",
+  "identity_note": "周稚〔周劄次子〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "稚"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 58,
+      "category": "",
+      "title": "晉書卷五十八·周澹",
+      "paragraph_id": "c-jinshu-058-zhou-dan:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-058-zhou-dan:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-058-zhou-dan:p001:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-058-zhou-dan:p001:m0012": "c-jinshu-058-zhou-dan:p001"
+      },
+      "mention_id": "c-jinshu-058-zhou-dan:p001:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-dan:p001:m0012",
+          "mention_ids": [
+            "c-jinshu-058-zhou-dan:p001:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "chapter_id": "c-jinshu-058-zhou-dan",
+      "source_id": "s-jinshu-058-zhou-dan-ws1775463",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-dan.json",
+      "quote_span": [
+        0,
+        21
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-058-zhou-dan",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "source_id": "s-jinshu-058-zhou-dan-ws1775463",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-dan.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin058-volume-zhou-zhi-father",
+      "subject_person_id": "iuc_mqu_3jm_AAB",
+      "object_person_id": "iuc_mqu_3jm_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-dan",
+          "source_id": "s-jinshu-058-zhou-dan-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-dan:p001",
+          "subject_person_mention_id": "c-jinshu-058-zhou-dan:p001:m0012",
+          "object_person_mention_id": "c-jinshu-058-zhou-dan:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-dan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段以次子承劄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "iuc_mqu_3jm_AA": "周劄〔字宣季〕",
+    "iuc_mqu_3jm_AAB": "周稚〔周劄次子〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "iuc_mqu_3jm_AAB"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin058-volume-zhou-zhi-father",
+      "subject_person_id": "iuc_mqu_3jm_AAB",
+      "object_person_id": "iuc_mqu_3jm_AA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "次子稚"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-dan",
+          "source_id": "s-jinshu-058-zhou-dan-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-dan:p001",
+          "subject_person_mention_id": "c-jinshu-058-zhou-dan:p001:m0012",
+          "object_person_mention_id": "c-jinshu-058-zhou-dan:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-dan.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段以次子承劄。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

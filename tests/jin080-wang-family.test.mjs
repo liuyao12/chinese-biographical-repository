@@ -36,7 +36,7 @@ test('第七叔是劉注自案，譜引公榦、晉書公幹',()=>{
   assert.equal(p.find(x=>x.id.endsWith(':wangshipu')).attribution.quoted_work,'王氏譜')
   assert.equal(line(98).mentions.find(x=>x.surface==='公幹').person_id,p.find(x=>x.id.endsWith(':wangshipu')).mentions.find(x=>x.surface==='公榦').person_id)
   const kin=read('corpus/shishuoxinyu/009-wang080-short-assertions.json').assertions.find(k=>k.predicate==='paternal_uncle')
-  assert.deepEqual([kin.subject_person_id,kin.object_person_id],['326_faf_cd3_BA','sm1_jfi_7k2'])
+  assert.deepEqual([kin.subject_person_id,kin.object_person_id],['2hq_5un_2av_ABA','2hq_5un_2av_AF'])
 })
 test('會稽同日紀事、謝道韞父與夫及徽獻卒次分證',()=>{
   const ev=read('corpus/jinshu/010-wang080-short-life-events.json').events[0]

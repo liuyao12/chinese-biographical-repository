@@ -58,7 +58,7 @@ class WangBiaoZhiReceivedUnit(unittest.TestCase):
         self.assertEqual([ref['source_position']['first_line'] for ref in empress['references']], [40, 50])
         self.assertTrue(all(ref['image_verified'] is False for ref in empress['references']))
         emperor = self.decisions['d-jin076-biaozhi-tianzi-mudi']
-        self.assertEqual(emperor['person_id'], '84i_4jp_gmc')
+        self.assertEqual(emperor['person_id'], 'qpk_4pt_y6r_A')
         self.assertNotEqual(emperor['person_id'], 'dkn_ge4_286_AAAAAAAF')
 
     def test_sons_use_actual_adjacent_paragraphs_without_implied_order_or_mother(self):

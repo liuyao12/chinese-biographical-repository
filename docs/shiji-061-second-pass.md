@@ -21,7 +21,7 @@
 
 既有 th-shiji061-006 文王改為 posthumous_grant，保存「西伯卒，武王載木主，號為文王」的死亡、授號原詞及句序；來源沒有諡字，不硬作 posthumous_naming。其他五筆稱號保持原ID與未知起訖。
 
-三項既有同指決定增補《周本紀》第七段來源及相符人物錨點：eq-shiji061-boyi 增 ob6_rla_gka，eq-shiji061-shuqi 增 dzg_1wj_d9x，eq-shiji061-wen 增西伯昌、文王的明示敘事。代表ID維持 eh7_raa_ap6、ktv_rwx_hp3、y4i_pjk_4gn_A；不另建互相衝突的代表，不改已發ID與原文。
+三項既有同指決定增補《周本紀》第七段來源及相符人物錨點：eq-shiji061-boyi 增 ob6_rla_gka，eq-shiji061-shuqi 增 dzg_1wj_d9x，eq-shiji061-wen 增西伯昌、文王的明示敘事。代表ID維持 98v_uic_i4i_A、98v_uic_i4i_B、y4i_pjk_4gn_A；不另建互相衝突的代表，不改已發ID與原文。
 
 僅核讀數位正文，影像未核；固定修訂及字形處理沿用卷篇來源記錄，不宣稱校定印本。中子原語、完整匿名者、版本與傳說性仍待覆核，未宣稱全篇完成；新篇未接入公開閱讀器。
 

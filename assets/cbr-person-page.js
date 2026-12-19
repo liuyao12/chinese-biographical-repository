@@ -1,3 +1,7 @@
+import {linkSources} from './ren-wen-crossrefs.js';
+import {portraitHTML, portraitSources} from './portrait.js';
+import {summarizeNameComponents} from './name-components.js';
+import {directoryReading} from './directory-reading.js';
 import {loadPerson, loadFamily, loadProfileSourceRef, personCard} from './cbr-person.js';
 import {resolveProfilePassages} from './passage-refs.js';
 import {profileReturnLink} from './profile-return.js';
@@ -6,6 +10,15 @@ import {escapeHTML} from './core.js';
 import {timelineURL} from './cbr-family-timeline.js';
 
 let request = 0;
+
+// Study links describe the scope of the essays, not genealogical assertions.
+const tangStudies = new Map([
+  ...['qwt_zhw_3ki_AW', 'r79_nmy_bv0_BAAC', 'r79_nmy_bv0_BA', 'r79_nmy_bv0_B'].map(id => [id, 'dou']),
+  ...['qwt_zhw_3ki_AИQ', 'r79_nmy_bv0_BAABA', '5zm_9fi_d2k'].map(id => [id, 'suian']),
+  ...['qwt_zhw_3ki_AИP', 'nsp_6nq_wdq_ABAB', 'd3o_c06_5hf'].map(id => [id, 'nanping']),
+  ...['qwt_zhw_3ki_AИT', '1bg_y8e_3z0_AAB', '1bg_y8e_3z0_AA', 'qwt_zhw_3ki_AX'].map(id => [id, 'chai']),
+  ...['qwt_zhw_3ki_AИΦ', 'a16_d7f_d7e_AAABADA', 'q5x_ixn_ueb', 'qwt_zhw_3ki_AИΠ', 'a16_d7f_d7e_AAACAAB', '8ql_kox_3mb_A'].map(id => [id, 'xincheng']),
+]);
 
 function setReturnLink(person) {
   const back = document.getElementById('cbr-person-table-back');
@@ -34,6 +47,8 @@ function disclosures(root) {
 function addSectionNavigation(root, person) {
   const sections = [['person-family','Family members'], ['profile-passage-citations','Passage citations'], ['profile-table-citations','Table citations'], ['person-references','Contextual mentions']];
   const links = [`<a class="profile-timeline-link" href="${escapeHTML(timelineURL(person.id))}">${ui('Family timeline')}</a>`];
+  const study = tangStudies.get(person.id);
+  if (study) links.push(`<a class="profile-study-link" href="tang-families.html#${study}">${ui('Tang family studies')}</a>`);
   for (const [name, label] of sections) {
     const section = root.querySelector('.' + name);
     if (!section) continue;
@@ -53,7 +68,16 @@ function addSectionNavigation(root, person) {
     section.focus({preventScroll:true});
     section.scrollIntoView({block:'start'});
   });
-  root.querySelector('h1').after(nav);
+  const heading = root.querySelector('h1');
+  const {names} = summarizeNameComponents(person.name_components,person.preferred_name_component_readings);
+  const id = person.canonical_person_id || person.id;
+  const top = document.createElement('div');
+  top.className = 'rw-person-top';
+  top.innerHTML = portraitHTML(id,names?.surname || directoryReading(person)?.surname,person.label) + '<div></div>';
+  heading.before(top);
+  top.lastElementChild.append(heading,nav);
+  top.insertAdjacentHTML('afterend',portraitSources(id));
+  linkSources(top,person);
 }
 
 async function render() {
@@ -77,7 +101,7 @@ async function render() {
     root.innerHTML = personCard(preview, true, 'main', null)
       + '<p class="person-family-loading" role="status">正在載入家族關係…</p>';
     addSectionNavigation(root, preview);
-    document.title = preview.label + ' · 人文';
+    document.title = (root.querySelector('h1')?.textContent || preview.label) + ' · 人文';
 
     const [p, ref, familyResult] = await Promise.all([
       loadPerson(id, preview).catch(() => preview),

@@ -39,7 +39,7 @@ class MinistersIdentity(unittest.TestCase):
   ch=read('corpus/shiji/096.json');p=next(p for p in ch['paragraphs'] if p['id'].endswith(':p023'));self.assertEqual(next(m['person_id'] for m in p['mentions'] if m['surface']=='陳平'),'rwg_skp_gbq')
   people={p['id'] for p in read('registry/persons.json')['persons']};self.assertTrue({'rwg_skp_gbq','i3f_9l9_g53'}<=people)
  def test_existing_jin_reference_has_no_self_candidate_after_identification(self):
-  row=next(v for v in read('source-evidence/jin043-wangrong-source/identity-review.json') if v['key']=='liang');self.assertEqual(row['person_id'],'ea5_zvr_hlp');self.assertEqual(row['same_surface_candidates'],[])
+  row=next(v for v in read('source-evidence/jin043-wangrong-source/identity-review.json') if v['key']=='liang');self.assertEqual(row['person_id'],'31t_28w_hda_A');self.assertEqual(row['same_surface_candidates'],[])
  def test_cross_chapter_decisions_preserve_ai_review_qualification(self):
   by={d['id']:d for d in read('corpus/shiji/130-identities.json')['decisions']}
   for row in self.rows:

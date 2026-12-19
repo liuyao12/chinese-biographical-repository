@@ -10,8 +10,8 @@ class LeYiSecondPassTests(unittest.TestCase):
         chapter = json.loads((ROOT / 'corpus/shiji/080.json').read_text())
         paragraph = next(p for p in chapter['paragraphs'] if p['id'].endswith(':p011'))
         kings = [m['person_id'] for m in paragraph['mentions'] if m['surface'] == '吳王']
-        self.assertEqual(kings, ['5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAA',
-                                 '5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAAA'])
+        self.assertEqual(kings, ['jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+                                 'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'])
         self.assertIn('夫差弗是也', paragraph['text'])
 
     def test_fuchai_succession_and_campaign_share_one_person(self):
@@ -23,7 +23,7 @@ class LeYiSecondPassTests(unittest.TestCase):
             candidates.append(next(m['person_id'] for m in p['mentions']
                                    if m['surface'] == '太子夫差'))
             self.assertIn('取番', p['text'])
-        self.assertEqual(candidates, ['5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAAA'] * 2)
+        self.assertEqual(candidates, ['jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'] * 2)
         people = json.loads((ROOT / 'registry/persons.json').read_text())['persons']
         self.assertNotIn('5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAAB', {p['id'] for p in people})
 

@@ -5,14 +5,14 @@
   "assertions": [
     {
       "id": "a-early-tang-pingyang-third",
-      "subject_person_id": "2b3_f0j_0m0_X",
-      "object_person_id": "2b3_f0j_0m0",
+      "subject_person_id": "qwt_zhw_3ki_AX",
+      "object_person_id": "qwt_zhw_3ki_A",
       "predicate": "father",
       "qualifiers": {
         "source_term": "高祖第三女",
         "lineage": "paternal",
         "birth_order": {
-          "parent_person_id": "2b3_f0j_0m0",
+          "parent_person_id": "qwt_zhw_3ki_A",
           "scope": "daughters_of_parent",
           "ordinal": 3,
           "position": "unspecified",
@@ -45,14 +45,14 @@
     },
     {
       "id": "a-early-tang-xiangcheng-first",
-      "subject_person_id": "6qq_rkp_x1d_N",
-      "object_person_id": "6qq_rkp_x1d",
+      "subject_person_id": "qwt_zhw_3ki_AИN",
+      "object_person_id": "qwt_zhw_3ki_AИ",
       "predicate": "father",
       "qualifiers": {
         "source_term": "太宗長女",
         "lineage": "paternal",
         "birth_order": {
-          "parent_person_id": "6qq_rkp_x1d",
+          "parent_person_id": "qwt_zhw_3ki_AИ",
           "scope": "daughters_of_parent",
           "ordinal": 1,
           "position": "eldest",
@@ -85,8 +85,8 @@
     },
     {
       "id": "a-early-tang-xiaorui-yu-huiyao",
-      "subject_person_id": "4rb_rq0_ufv",
-      "object_person_id": "0va_s3x_wb4_BAZ",
+      "subject_person_id": "qvt_eq1_lcf_AIJBAZA",
+      "object_person_id": "qvt_eq1_lcf_AIJBAZ",
       "predicate": "father",
       "qualifiers": {
         "source_term": "蕭瑀子銳",
@@ -112,6 +112,44 @@
       ],
       "interpretation_note": "同句明記蕭瑀子銳，與《舊唐書》傳末承嗣者合。",
       "status": "source_attested",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-tanghuiyao-006-guanlong-ranks-nanping-wang",
+      "predicate": "spouse",
+      "subject_person_id": "qwt_zhw_3ki_AИP",
+      "object_person_id": "nsp_6nq_wdq_ABAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "敬直尚南平公主",
+        "marriage_date": {
+          "year": 637,
+          "date_expression": "貞觀十一年",
+          "source_term": "十一年",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:nanping"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-tanghuiyao",
+          "book_id": "b-tanghuiyao-006",
+          "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+          "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+          "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:nanping",
+          "quote": "十一年，侍中王珪子敬直尚南平公主。禮有婦見舅姑之儀，近代以來，公主出降，此禮皆廢。珪曰：「今主上欽明，動循法制，吾受公主謁見，豈爲身榮，所以成國家之美耳！」遂與其妻就位而坐，令公主親執笲，行盥饋之道，禮成而退，物議韙之。自是公主下降，有舅姑者皆備禮，自珪始也。",
+          "subject_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0012",
+          "object_person_mention_id": "c-tanghuiyao-006-guanlong-ranks:nanping:m0009",
+          "relationship_anchor": {
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:nanping",
+            "start": 9,
+            "end": 16,
+            "surface": "敬直尚南平公主"
+          }
+        }
+      ],
+      "interpretation_note": null,
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

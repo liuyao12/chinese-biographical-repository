@@ -16,7 +16,7 @@ def posthumous_gift_valid(holding, paragraphs, mentions, life_events=None):
     if basis.get('kind') == 'jin043_shangai_gift':
         pid = 'c-jinshu-043-shantao:line043'
         p = paragraphs.get(pid)
-        if p is None or holding.get('person_id') != '96a_987_925_A' or holding.get('title') != '長水校尉':
+        if p is None or holding.get('person_id') != 'let_bbo_dbf_AA' or holding.get('title') != '長水校尉':
             return False
         if isinstance(p, tuple):
             p = p[-1]

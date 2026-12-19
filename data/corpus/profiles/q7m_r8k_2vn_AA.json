@@ -3354,7 +3354,68 @@
       "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-5d96533c406fc9ad",
+      "person_id": "q7m_r8k_2vn_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "琅邪臨沂",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "琅邪臨沂",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-049",
+          "source_id": "s-nanqishu-049-ws2261984-wanghuan",
+          "chapter_id": "c-nanqishu-049-wanghuan",
+          "paragraph_id": "c-nanqishu-049-wanghuan:p001",
+          "person_mention_id": "c-nanqishu-049-wanghuan:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanqishu/049-wanghuan.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "琅邪臨沂",
+      "quote": "王奐字彥孫，琅邪臨沂人也。祖僧朗，宋左光祿、儀同。父粹，黃門郎。奐出繼從祖中書令球，故字彥孫。"
+    },
+    {
+      "id": "pa-origin-205113d49ace8185",
+      "person_id": "q7m_r8k_2vn_AA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "琅邪臨沂",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "琅邪臨沂",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-049",
+          "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984",
+          "chapter_id": "c-nanqishu-049-wanghuan-complete",
+          "paragraph_id": "c-nanqishu-049-wanghuan-complete:p001",
+          "person_mention_id": "c-nanqishu-049-wanghuan-complete:p001:m0000",
+          "quote_passage_ref": "data/corpus/nanqishu/049-wanghuan-complete.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "琅邪臨沂",
+      "quote": "王奐字彥孫，琅邪臨沂人也。祖僧朗，宋左光祿、儀同。父粹，黃門郎。奐出繼從祖中書令球，故字彥孫。"
+    }
+  ],
   "occurrences": [
     {
       "number": 3,
@@ -5398,7 +5459,7 @@
     },
     {
       "id": "a-liangshu-021-wangfen-m0011-brother-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "predicate": "father",
       "object_person_id": "q7m_r8k_2vn_AA",
       "status": "source_attested",
@@ -5509,7 +5570,7 @@
     {
       "id": "a-nanqishu049-wanghuan-ritual-succession",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "status": "source_attested",
       "qualifiers": {
@@ -5690,7 +5751,7 @@
     },
     {
       "id": "a-qi057-wangsu-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {
@@ -5786,7 +5847,7 @@
     },
     {
       "id": "a-nan023-wangfen-su-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {
@@ -5842,7 +5903,7 @@
     {
       "id": "a-nan023-wanghuan-uncle",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn_F",
       "predicate": "paternal_uncle",
       "qualifiers": {
         "source_term": "彧兄子也",
@@ -5870,7 +5931,7 @@
     {
       "id": "a-nan023-wanghuan-uncle-again",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn_F",
       "predicate": "paternal_uncle",
       "qualifiers": {
         "source_term": "叔父景文",
@@ -5898,7 +5959,7 @@
     {
       "id": "a-nan023-wanghuan-successor",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "qualifiers": {
         "source_term": "奐繼從祖球",
@@ -5927,7 +5988,7 @@
     },
     {
       "id": "a-nan023-wanghuan-yun-cousin",
-      "subject_person_id": "hh2_pun_92k",
+      "subject_person_id": "q7m_r8k_2vn_CA",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "agnatic_cousin",
       "qualifiers": {
@@ -6091,7 +6152,7 @@
     {
       "id": "a-nan023-wangqiu-huan-successor",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "qualifiers": {
         "source_term": "無子，從孫奐為後",
@@ -6120,7 +6181,7 @@
     },
     {
       "id": "a-nan023-wanghuan-su-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {
@@ -6148,10 +6209,7 @@
     }
   ],
   "related_people": {
-    "1tc_q18_x7v": "王彧",
-    "3c9_d1d_870_B": "王球",
-    "hh2_pun_92k": "王蘊〔宋元徽刺史〕",
-    "l1w_swd_dj8": "王肅〔北魏尚書令〕",
+    "7r6_k52_qji_ABAAEAB": "王球",
     "q7m_r8k_2vn": "王僧朗",
     "q7m_r8k_2vn_A": "王粹",
     "q7m_r8k_2vn_AA": "王奐",
@@ -6161,8 +6219,11 @@
     "q7m_r8k_2vn_AAB": "王融（王奐長子）",
     "q7m_r8k_2vn_AAC": "王彪（王奐第三子）",
     "q7m_r8k_2vn_AAG": "王奐女（殷叡妻）",
+    "q7m_r8k_2vn_AAH": "王肅〔北魏尚書令〕",
     "q7m_r8k_2vn_AB": "王份",
-    "q7m_r8k_2vn_AC": "王伷（王奐弟）"
+    "q7m_r8k_2vn_AC": "王伷（王奐弟）",
+    "q7m_r8k_2vn_CA": "王蘊〔宋元徽刺史〕",
+    "q7m_r8k_2vn_F": "王彧"
   },
   "dates": [],
   "name_components": [
@@ -6174,10 +6235,6 @@
       "paragraph_id": "c-nanshi-023-wanghuan:p001",
       "status": "editorial_provisional",
       "human_reviewed": false,
-      "work_id": "w-nanshi",
-      "book_id": "b-nanshi-023",
-      "source_id": "s-nanshi-023-ws2478204-wanghuan",
-      "quote_passage_ref": "data/corpus/nanshi/023-wanghuan.json",
       "aliases": [
         {
           "value": "道明",
@@ -6188,7 +6245,11 @@
           "type": "xiaozhi",
           "source_form": "小字彥孫"
         }
-      ]
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-023",
+      "source_id": "s-nanshi-023-ws2478204-wanghuan",
+      "quote_passage_ref": "data/corpus/nanshi/023-wanghuan.json"
     }
   ],
   "source_reading_cases": [
@@ -7650,7 +7711,7 @@
       "end_codepoint": 41,
       "human_reviewed": false,
       "birth_father": "q7m_r8k_2vn_A",
-      "adoptive_parent": "3c9_d1d_870_B",
+      "adoptive_parent": "7r6_k52_qji_ABAAEAB",
       "paternal_grandfather": "q7m_r8k_2vn",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
@@ -7682,7 +7743,7 @@
       "start_codepoint": 64,
       "end_codepoint": 69,
       "human_reviewed": false,
-      "other_person_id": "hh2_pun_92k",
+      "other_person_id": "q7m_r8k_2vn_CA",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
     },
@@ -7794,7 +7855,7 @@
       "end_codepoint": 70,
       "human_reviewed": false,
       "reporter": "q7m_r8k_2vn_AA",
-      "accuser": "z6r_wtu_wuj",
+      "accuser": "rfj_zkr_p9t_A",
       "victim": "rsy_qes_ab1",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
@@ -7929,7 +7990,7 @@
       "start_codepoint": 36,
       "end_codepoint": 50,
       "human_reviewed": false,
-      "speaker_id": "ceq_pnr_q0e",
+      "speaker_id": "9ac_ddl_9iz_AA",
       "addressee_id": "q7m_r8k_2vn_AA",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
@@ -7990,7 +8051,7 @@
         "q7m_r8k_2vn_AAD",
         "q7m_r8k_2vn_AAE"
       ],
-      "son_in_law": "ceq_pnr_q0e",
+      "son_in_law": "9ac_ddl_9iz_AA",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
     },
@@ -8038,7 +8099,7 @@
       "start_codepoint": 0,
       "end_codepoint": 4,
       "human_reviewed": false,
-      "other_person_id": "1tc_q18_x7v_B",
+      "other_person_id": "q7m_r8k_2vn_FB",
       "chapter_id": "c-nanqishu-049-wanghuan-complete",
       "source_id": "s-nanqishu-049-wanghuan-complete-ws2261984"
     },
@@ -8471,7 +8532,7 @@
     },
     {
       "id": "a-liangshu-021-wangfen-m0011-brother-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "predicate": "father",
       "object_person_id": "q7m_r8k_2vn_AA",
       "status": "source_attested",
@@ -8582,7 +8643,7 @@
     {
       "id": "a-nanqishu049-wanghuan-ritual-succession",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "status": "source_attested",
       "qualifiers": {
@@ -8763,7 +8824,7 @@
     },
     {
       "id": "a-qi057-wangsu-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {
@@ -8859,7 +8920,7 @@
     },
     {
       "id": "a-nan023-wangfen-su-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {
@@ -8915,7 +8976,7 @@
     {
       "id": "a-nan023-wanghuan-uncle",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn_F",
       "predicate": "paternal_uncle",
       "qualifiers": {
         "source_term": "彧兄子也",
@@ -8943,7 +9004,7 @@
     {
       "id": "a-nan023-wanghuan-uncle-again",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "1tc_q18_x7v",
+      "object_person_id": "q7m_r8k_2vn_F",
       "predicate": "paternal_uncle",
       "qualifiers": {
         "source_term": "叔父景文",
@@ -8971,7 +9032,7 @@
     {
       "id": "a-nan023-wanghuan-successor",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "qualifiers": {
         "source_term": "奐繼從祖球",
@@ -9000,7 +9061,7 @@
     },
     {
       "id": "a-nan023-wanghuan-yun-cousin",
-      "subject_person_id": "hh2_pun_92k",
+      "subject_person_id": "q7m_r8k_2vn_CA",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "agnatic_cousin",
       "qualifiers": {
@@ -9164,7 +9225,7 @@
     {
       "id": "a-nan023-wangqiu-huan-successor",
       "subject_person_id": "q7m_r8k_2vn_AA",
-      "object_person_id": "3c9_d1d_870_B",
+      "object_person_id": "7r6_k52_qji_ABAAEAB",
       "predicate": "ritual_successor_of",
       "qualifiers": {
         "source_term": "無子，從孫奐為後",
@@ -9193,7 +9254,7 @@
     },
     {
       "id": "a-nan023-wanghuan-su-father",
-      "subject_person_id": "l1w_swd_dj8",
+      "subject_person_id": "q7m_r8k_2vn_AAH",
       "object_person_id": "q7m_r8k_2vn_AA",
       "predicate": "father",
       "qualifiers": {

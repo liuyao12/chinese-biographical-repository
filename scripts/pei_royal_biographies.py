@@ -8,7 +8,7 @@ CIDS = ('c-nanshi-011-peihuizhao', 'c-nanqishu-020-peihuizhao', 'c-nanshi-042-yu
 UNITS = 'source-evidence/qinan-pei/units.json'
 UNITS_SHA = '1be59cceb2de8a12a9f70916b3888a60af69b63c29c813108d7e0fef6f551f53'
 FRAMES = 'source-evidence/qinan-pei/kinship-frames.json'
-FRAMES_SHA = '57b6881b47ac50c0c0659ded6515435ac545df0fb247f252abdd451a914c758a'
+FRAMES_SHA = '7b5298a8bd07d0c517b7e7fe7ae8da0df19454d2bf7d2af3422140af912ab90c'
 DEATHS = 'source-evidence/qinan-pei/death-frames.json'
 DEATHS_SHA = '75ce81d17fa1b429a511a2feb83acbc98ce30393c549ff8711a837fe2d0beed5'
 

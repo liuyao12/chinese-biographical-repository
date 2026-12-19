@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-011-helingwan-family', 'c-songshu-041-helingwan-family')
 F='source-evidence/nanshi011-helingwan/frames.json'
-FS='0a1f7819da56fab735e0156c4a5e46c882615566c46118f75c75d237eae44afc'
+FS='f607e840c30aaababc4c435026ab7942405e488ffe744c609bd4163e5eab7b04'
 R='source-evidence/nanshi011-helingwan/reading.json'
 RS='dee7219609c98858475c6b460ceb254b070fb27108df6b21eb1fe7fee76b0b89'
 PROPOSALS={}

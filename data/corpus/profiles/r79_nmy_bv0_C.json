@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "id": "r79_nmy_bv0_C",
+  "canonical_person_id": "r79_nmy_bv0_C",
+  "label": "竇岳",
+  "identity_note": "依本段人名、親屬及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "岳"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 30,
+      "category": "",
+      "title": "周書卷三十　竇熾、毅及賢子孫",
+      "paragraph_id": "c-zhoushu-030-northern:l44",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-030-northern:l44"
+      ],
+      "mention_ids": [
+        "c-zhoushu-030-northern:l44:m0006"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-030-northern:l44:m0006": "c-zhoushu-030-northern:l44"
+      },
+      "mention_id": "c-zhoushu-030-northern:l44:m0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-030-northern:l44:m0006",
+          "mention_ids": [
+            "c-zhoushu-030-northern:l44:m0006"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "chapter_id": "c-zhoushu-030-northern",
+      "source_id": "s-zhoushu-030-northern-ws14167809",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/030-northern.json",
+      "quote_span": [
+        0,
+        107
+      ]
+    },
+    {
+      "number": 61,
+      "category": "",
+      "title": "北史卷61（竇熾父略、閻慶上世）",
+      "paragraph_id": "c-beishi-061-clans:dou",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-061-clans:dou"
+      ],
+      "mention_ids": [
+        "c-beishi-061-clans:dou:m2479"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-061-clans:dou:m2479": "c-beishi-061-clans:dou"
+      },
+      "mention_id": "c-beishi-061-clans:dou:m2479",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-061-clans:dou:m2479",
+          "mention_ids": [
+            "c-beishi-061-clans:dou:m2479"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "chapter_id": "c-beishi-061-clans",
+      "source_id": "s-beishi-061-clans-ws14168385",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/061-clans.json",
+      "quote_span": [
+        2444,
+        2499
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-061-clans",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "source_id": "s-beishi-061-clans-ws14168385",
+      "chapter_ref": "data/corpus/beishi/061-clans.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-030-northern",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-030",
+      "source_id": "s-zhoushu-030-northern-ws14167809",
+      "chapter_ref": "data/corpus/zhoushu/030-northern.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-061-clans-dou-m2479",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_C",
+      "object_person_id": "r79_nmy_bv0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "熾兄子毅。毅字天武。父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "subject_person_mention_id": "c-beishi-061-clans:dou:m2479",
+          "object_person_mention_id": "c-beishi-061-clans:dou:m0083",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-clans:dou",
+            "start": 2468,
+            "end": 2480,
+            "surface": "熾兄子毅。毅字天武。父岳"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-clans.json"
+        }
+      ],
+      "interpretation_note": "熾父略，毅稱熾兄子，父岳。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-061-clans-dou-m2471",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_CA",
+      "object_person_id": "r79_nmy_bv0_C",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "subject_person_mention_id": "c-beishi-061-clans:dou:m2471",
+          "object_person_mention_id": "c-beishi-061-clans:dou:m2479",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-clans:dou",
+            "start": 2478,
+            "end": 2480,
+            "surface": "父岳"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-northern-l44-m0000",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_CA",
+      "object_person_id": "r79_nmy_bv0_C",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-northern-ws14167809",
+          "chapter_id": "c-zhoushu-030-northern",
+          "paragraph_id": "c-zhoushu-030-northern:l44",
+          "subject_person_mention_id": "c-zhoushu-030-northern:l44:m0000",
+          "object_person_mention_id": "c-zhoushu-030-northern:l44:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-northern:l44",
+            "start": 5,
+            "end": 7,
+            "surface": "父岳"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "r79_nmy_bv0": "竇略",
+    "r79_nmy_bv0_C": "竇岳",
+    "r79_nmy_bv0_CA": "竇毅〔神武公〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-beishi-061-clans-dou-m2479",
+      "person_id": "r79_nmy_bv0_C",
+      "surname": "竇",
+      "ming": "岳",
+      "title": null,
+      "chapter_id": "c-beishi-061-clans",
+      "paragraph_id": "c-beishi-061-clans:dou",
+      "person_mention_ids": [
+        "c-beishi-061-clans:dou:m2479"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-061",
+      "source_id": "s-beishi-061-clans-ws14168385",
+      "quote_passage_ref": "data/corpus/beishi/061-clans.json"
+    }
+  ],
+  "person_ids": [
+    "r79_nmy_bv0_C"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-061-clans-dou-m2479",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_C",
+      "object_person_id": "r79_nmy_bv0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "熾兄子毅。毅字天武。父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "subject_person_mention_id": "c-beishi-061-clans:dou:m2479",
+          "object_person_mention_id": "c-beishi-061-clans:dou:m0083",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-clans:dou",
+            "start": 2468,
+            "end": 2480,
+            "surface": "熾兄子毅。毅字天武。父岳"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-clans.json"
+        }
+      ],
+      "interpretation_note": "熾父略，毅稱熾兄子，父岳。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-beishi-061-clans-dou-m2471",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_CA",
+      "object_person_id": "r79_nmy_bv0_C",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-061",
+          "source_id": "s-beishi-061-clans-ws14168385",
+          "chapter_id": "c-beishi-061-clans",
+          "paragraph_id": "c-beishi-061-clans:dou",
+          "subject_person_mention_id": "c-beishi-061-clans:dou:m2471",
+          "object_person_mention_id": "c-beishi-061-clans:dou:m2479",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-061-clans:dou",
+            "start": 2478,
+            "end": 2480,
+            "surface": "父岳"
+          },
+          "quote_passage_ref": "data/corpus/beishi/061-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-030-northern-l44-m0000",
+      "predicate": "father",
+      "subject_person_id": "r79_nmy_bv0_CA",
+      "object_person_id": "r79_nmy_bv0_C",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父岳",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-030",
+          "source_id": "s-zhoushu-030-northern-ws14167809",
+          "chapter_id": "c-zhoushu-030-northern",
+          "paragraph_id": "c-zhoushu-030-northern:l44",
+          "subject_person_mention_id": "c-zhoushu-030-northern:l44:m0000",
+          "object_person_mention_id": "c-zhoushu-030-northern:l44:m0006",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-030-northern:l44",
+            "start": 5,
+            "end": 7,
+            "surface": "父岳"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/030-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

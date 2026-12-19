@@ -30,7 +30,7 @@ test('樂廣各說保留各自原句、的確引用色層及既有楊氏三號',
 });
 test('成都王妃及衛玠妻按婚配原句分錄，武昌太守同名另列',()=>{
  const men=read('registry/persons.json').persons,c=proof.children_count.children_defined_by_marriage;
- assert.equal(new Set(c).size,2);for(const id of c)assert.equal(men.find(x=>x.id===id).family_path.parent_person_id,'591_360_8ca');
+ assert.equal(new Set(c).size,2);for(const id of c)assert.equal(men.find(x=>x.id===id).family_path.parent_person_id,'8j2_0m4_x5p_A');
  const a=read('corpus/jinshu/036-jin043-leguang-assertions.json').assertions;assert.ok(a.some(x=>x.subject_person_id===c[1]&&x.object_person_id==='412_2d3_654'&&x.predicate==='spouse'));
  assert.ok(main.paragraphs.at(-2).mentions.some(m=>m.surface==='五男'&&m.kind==='unresolved'));
  assert.ok(proof.homonyms.some(h=>h.this_id!==h.other_id&&h.status==='unresolved_same_person'));

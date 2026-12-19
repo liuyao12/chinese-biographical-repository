@@ -14,7 +14,7 @@ class ZichanCrossReferencesTests(unittest.TestCase):
         ch = load('corpus/shiji/042.json')
         para = next(p for p in ch['paragraphs'] if p['id'].endswith(':p039'))
         mentions = {m['surface']: m['person_id'] for m in para['mentions']}
-        self.assertEqual(mentions['延陵季子'], '5dm_e40_rqh_AAAAAAAAAAAAAAAAAAD')
+        self.assertEqual(mentions['延陵季子'], 'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD')
         self.assertEqual(mentions['季子'], mentions['延陵季子'])
         self.assertEqual(mentions['子産'], 'qjs_3hl_6ck_A')
 

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-093-wangsu', 'c-nanshi-024-wangsu', 'c-songshu-093-zhubainian-ancestry')
 F='source-evidence/nanshi024-wangsu/frames.json'
-FS='3b9a3db98047a8b7ab4f7f96c4ae4f9ed4c2df17aa3d70b700639042e6ce78e5'
+FS='55b46be3bef8c0c890cd87609a80de60bcc9e9a8681e2e12b94da94f6a666283'
 R='source-evidence/nanshi024-wangsu/reading.json'
 RS='7a868266cc2aec3f8bf72231a777e634772d80b3b523daa79526aef991f49768'
 PROPOSALS={'tp-nanshi024-wangsu-cangcao': ('c-songshu-093-wangsu:p002', 'b7b11cea01158e277c732c555021ef7f6e288c8502e25dbde72dd69f1770126c', 'f16649466e3b19b1922ebe09e4b6cc5625d95b3d2fded2cc897aa57a149592c6'), 'tp-nanshi024-wangsu-zhongsheren': ('c-songshu-093-wangsu:p002', 'b7b11cea01158e277c732c555021ef7f6e288c8502e25dbde72dd69f1770126c', '7c6977130c7ec44752107fc6368f243e31df60a87d34116dab7c155d318da946')}

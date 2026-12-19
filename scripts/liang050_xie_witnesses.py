@@ -89,10 +89,10 @@ def errors(chapter, root):
                 return ['梁書謝氏敘事與引文字位不合']
         if source_id == ZHENG:
             ancestors = [r['person_id'] for r in ann['person_reference_occurrences'] if r['surface'] == '高祖']
-            if ancestors != ['684_eaa_511'] + ['fo7_f8v_rmf'] * 5:
+            if ancestors != ['aa6_83c_juy_ABD'] + ['qvt_eq1_lcf_AI'] * 5:
                 return ['傳首高祖景仁與後文五處梁高祖須各繫其人']
             collection = next(e for e in ann['narrative_readings'] if e['event_type'] == 'collection')
-            if collection['person_ids'] != ['p93_tgr_t8r_AA', '684_eaa_511_AAAA']:
+            if collection['person_ids'] != ['p93_tgr_t8r_AA', 'aa6_83c_juy_ABDAAAA']:
                 return ['王籍為編者，二十卷為謝徵文']
         return problems
     except (KeyError, IndexError, TypeError, ValueError, StopIteration, OSError):

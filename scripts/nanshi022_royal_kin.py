@@ -12,7 +12,7 @@ FRAMES = {
     'nanping-sibling': (22, '鑠妃湛妹也', '妹', '鑠妃湛妹也', '湛', 'sister'),
 }
 ROLES = {
-    '東陽獻公主': '3bh_k4m_fg4_A', '文帝': '3bh_k4m_fg4', '僧綽': '7r6_k52_qji_ABAAAAEA',
+    '東陽獻公主': '3qs_nqa_ioa_AAAEA', '文帝': '3qs_nqa_ioa_AAAE', '僧綽': '7r6_k52_qji_ABAAAAEA',
     '誕': '9d4_1cb_fb9', '湛之': 'spx_gk1_rrr', '鑠': 'ece_336_e4c', '湛': 'o1i_tao_gu1',
 }
 WIVES = {'誕': 'spx_gk1_rrr_A', '鑠': 'vwx_acg_r0a'}

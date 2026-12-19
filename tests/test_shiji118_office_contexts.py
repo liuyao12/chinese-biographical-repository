@@ -23,10 +23,10 @@ class HuainanOfficeContexts(unittest.TestCase):
     def test_actual_named_princes_remain_persons(self):
         p=next(p for p in self.c['paragraphs'] if p['id'].endswith('p027'))
         self.assertTrue(any(m['surface']=='太子爽' and m['person_id']=='yqp_nlb_p1p_AFCA' for m in p['mentions']))
-        self.assertEqual(self.ms['c-shiji-118-huainan:m021-0916'][1]['person_id'],'5dd_l1c_6g8')
+        self.assertEqual(self.ms['c-shiji-118-huainan:m021-0916'][1]['person_id'],'8s7_pof_xsh_A')
     def test_four_final_plan_targets_have_source_specific_identity_decisions(self):
         decisions={d['id']:d for d in json.loads((ROOT/'corpus/shiji/118-identities.json').read_text())['decisions']}
-        for key,pid,suffixes in [('d-shiji118-qing-final-plan','5dd_l1c_6g8',['m021-0579','m021-0899']),('d-shiji118-hong-final-plan','q69_35n_f3h',['m021-0903','m021-0923'])]:
+        for key,pid,suffixes in [('d-shiji118-qing-final-plan','8s7_pof_xsh_A',['m021-0579','m021-0899']),('d-shiji118-hong-final-plan','q69_35n_f3h',['m021-0903','m021-0923'])]:
             d=decisions[key];self.assertEqual(d['person_id'],pid);self.assertEqual(d['identification_basis']['target_mention_ids'],['c-shiji-118-huainan:'+s for s in suffixes]);self.assertFalse(d['human_reviewed']);self.assertTrue(all('/73c4d2ba067d99a6de924ac952fd6921a958c7e7/' in r['url'] for r in d['references']))
             for s in suffixes:self.assertEqual(self.ms['c-shiji-118-huainan:'+s][1]['person_id'],pid)
     def test_forged_office_list_does_not_inherit_those_identities(self):

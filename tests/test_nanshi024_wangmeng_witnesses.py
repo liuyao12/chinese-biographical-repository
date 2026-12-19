@@ -21,7 +21,7 @@ class WangMengReadings(unittest.TestCase):
             stem = f'corpus/{path}'
             chapter = load(stem + '.json')
             events = {e['id']: e for e in load(stem + '-life-events.json')['events']}
-            death, = [e for e in events.values() if e['person_id'] == '72e_1a7_3ac_AAAA']
+            death, = [e for e in events.values() if e['person_id'] == '7r6_k52_qji_ABDBBBAAAAAA']
             evidence, = death['evidence']
             self.assertIn(original, evidence['quote'])
             self.assertIsNone(death['date_expression'])
@@ -31,7 +31,7 @@ class WangMengReadings(unittest.TestCase):
                 if not holding['mode'].startswith('posthumous'):
                     continue
                 self.assertTrue(funeral_award(holding, chapter, events, ROOT))
-                wrong_son = dict(holding, person_id='72e_1a7_3ac_AAAAA')
+                wrong_son = dict(holding, person_id='7r6_k52_qji_ABDBBBAAAAAAA')
                 self.assertFalse(funeral_award(wrong_son, chapter, events, ROOT))
                 self.assertFalse(funeral_award(holding, chapter, {}, ROOT))
 
