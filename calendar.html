@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>歷史日曆 · 人文 CBR</title>
+  <link rel="stylesheet" href="assets/lunar.css">
+  <script type="module" src="assets/lunar.js"></script>
+</head>
+<body>
+<header><a href="./" class="brand">人文</a><a href="cbr.html" data-i18n="Person index">人物索引</a>
+  <a href="./?section=sources" data-i18n="Book catalogue">史書目錄</a>
+  <div><button data-set-locale="zh-Hant">中文</button><button data-set-locale="en">English</button></div>
+</header>
+<main>
+  <h1 data-i18n="Historical calendar">歷史日曆</h1>
+  <p class="intro" data-i18n="Dates follow the annals’ calendar. Counts include unreviewed proposals.">按史書紀年所用曆日編排，計數含未經人工覆核的候選紀事。</p>
+  <form id="filters">
+    <label><span data-i18n="Calendar dynasty">紀年朝代</span><select id="dynasty"></select></label>
+    <label><span data-i18n="Event type">事件類別</span><select id="category"></select></label>
+    <label><span data-i18n="Source book">史料</span><select id="source"></select></label>
+    <label><span data-i18n="Significance">重要程度</span><select id="importance"></select></label>
+    <button type="reset" data-i18n="Clear filters">清除篩選</button>
+  </form>
+  <div id="status" role="status" aria-live="polite" data-i18n="Loading the calendar…">正在載入日曆…</div>
+  <div class="layout">
+    <aside>
+      <div class="switch"><button id="regular" data-i18n="Regular months">平月</button><button id="intercalary" data-i18n="Intercalary months">閏月</button><button id="special" data-i18n="Wu Zhou month names">武周異名</button></div>
+      <nav id="months" aria-label="月"></nav>
+      <div id="days" aria-label="日"></div>
+      <p id="explain" class="muted"></p>
+      <button id="ahead" data-i18n="Next 40 days · editorial selection">未來四十日 · 選題</button>
+      <p class="links">
+        <a href="data/lunar/lookahead.json" download data-i18n="Editorial calendar JSON">選題日曆 JSON</a>
+        <a href="data/lunar/coverage.json" data-i18n="Coverage">收錄統計</a>
+        <a href="data/lunar/discrepancies.json" data-i18n="Discrepancies">曆日疑例</a>
+      </p>
+    </aside>
+    <section aria-live="polite"><h2 id="date"></h2><div id="records"></div></section>
+  </div>
+  <footer>
+    <p data-i18n="Headlines are provisional. Follow each citation to the witness. The modern calendar is used only for scheduling in China Standard Time.">標題及節錄待核，原文可循引文回查。現行農曆僅用於按北京時間排期。</p>
+    <a href="https://zh.wikisource.org/">維基文庫貢獻者</a> ·
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
+    <a href="https://authority.dila.edu.tw/downloads/authority_time_chinese.2012-02.zip">法鼓佛教學院 DDBC Time Authority 2012-02</a> ·
+    <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>
+    <p data-i18n="Transcriptions excerpted and indexed. Modern quotations retain their original rights.">數位轉錄經節錄、編索。現代著作短引保留原權利。</p>
+  </footer>
+</main>
+</body>
+</html>

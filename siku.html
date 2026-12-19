@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四庫全書總目提要 · 正史類 · 人文</title>
+  <script src="assets/locale-init.js"></script>
+  <link rel="stylesheet" href="assets/profile.css">
+  <link rel="stylesheet" href="assets/i18n.css">
+  <link rel="stylesheet" href="assets/public-reading.css">
+  <link rel="stylesheet" href="assets/ren-wen.css">
+  <link rel="stylesheet" href="assets/siku.css">
+</head>
+<body class="sk-page">
+<header>
+  <a class="brand" href="./"><span>人文</span><span>REN-WEN</span></a>
+  <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
+    <a href="./?section=sources" data-i18n="Book catalogue">史書目錄</a>
+    <a href="siku.html" aria-current="page">四庫全書總目</a>
+    <a href="cbr.html" data-i18n="Person index">人物索引</a>
+    <a href="works.html" data-i18n="Works · 文">著作</a>
+    <div aria-label="介面語言" class="language-switch" data-i18n-aria-label="Interface language" role="group">
+      <button type="button" data-set-locale="zh-Hant" aria-pressed="true" lang="zh-Hant">中文</button>
+      <button type="button" data-set-locale="en" aria-pressed="false" lang="en">English</button>
+    </div>
+  </nav>
+  <small data-release-info class="release-info"></small>
+</header>
+<main class="sk-grid">
+  <aside class="sk-left">
+    <h1 lang="zh-Hant">欽定四庫全書總目</h1>
+    <div class="sk-meta">浙本 · 史部 · 正史類</div>
+    <details id="sk-directory" open>
+      <summary data-i18n="Contents">目錄</summary>
+      <input type="search" id="sk-search" placeholder="書名或卷次" aria-label="書名或卷次"
+        data-i18n-placeholder="Book title or volume" data-i18n-aria-label="Book title or volume">
+      <nav id="sk-list" aria-label="卷篇目錄" data-i18n-aria-label="Chapter directory"></nav>
+      <p id="sk-empty" hidden data-i18n="No matching works. Try another title or author.">無相符著作</p>
+    </details>
+  </aside>
+  <details id="sk-side" open>
+    <summary data-i18n="Notes and section totals">校記與類末</summary>
+    <div id="sk-notes"></div>
+    <div id="sk-close"></div>
+  </details>
+  <div id="sk-text" lang="zh-Hant"><p role="status" data-i18n="Loading sources…">正在載入文獻…</p></div>
+</main>
+<script type="module" src="assets/siku-view.js"></script>
+<script type="module" src="assets/release-info.js"></script>
+</body>
+</html>
