@@ -613,6 +613,45 @@
         0,
         48
       ]
+    },
+    {
+      "number": 69,
+      "category": "",
+      "title": "竇武家世",
+      "paragraph_id": "c-houhanshu-069-northern:l4",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-069-northern:l4"
+      ],
+      "mention_ids": [
+        "c-houhanshu-069-northern:l4:m0070"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-069-northern:l4:m0070": "c-houhanshu-069-northern:l4"
+      },
+      "mention_id": "c-houhanshu-069-northern:l4:m0070",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-069-northern:l4:m0070",
+          "mention_ids": [
+            "c-houhanshu-069-northern:l4:m0070"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-069",
+      "chapter_id": "c-houhanshu-069-northern",
+      "source_id": "s-houhanshu-069-northern-ws14158234",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/069-northern.json",
+      "quote_span": [
+        35,
+        172
+      ]
     }
   ],
   "table_occurrences": [],
@@ -644,6 +683,13 @@
       "book_id": "b-houhanshu-064",
       "source_id": "s-houhanshu-064-luzhi",
       "chapter_ref": "data/corpus/houhanshu/064-luzhi.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-069-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-069",
+      "source_id": "s-houhanshu-069-northern-ws14158234",
+      "chapter_ref": "data/corpus/houhanshu/069-northern.json"
     },
     {
       "chapter_id": "c-sanguozhi-010-xunyu-xunyou-jiaxu",
@@ -811,10 +857,43 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-houhanshu-069-northern-l4-marriage-m0063",
+      "predicate": "spouse",
+      "subject_person_id": "uoo_3lo_4z0_ABAAA",
+      "object_person_id": "yqp_nlb_p1p_ACAOAAAAAAADAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "桓帝以為貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-069",
+          "source_id": "s-houhanshu-069-northern-ws14158234",
+          "chapter_id": "c-houhanshu-069-northern",
+          "paragraph_id": "c-houhanshu-069-northern:l4",
+          "subject_person_mention_id": "c-houhanshu-069-northern:l4:m0063",
+          "object_person_mention_id": "c-houhanshu-069-northern:l4:m0070",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-069-northern:l4",
+            "start": 70,
+            "end": 76,
+            "surface": "桓帝以為貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/069-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "kun_w8q_lc6": "匽明",
+    "uoo_3lo_4z0_ABAAA": "竇妙〔桓思皇后〕",
     "yqp_nlb_p1p_ACAOAAAAAAAD": "劉開（河閒孝王）",
     "yqp_nlb_p1p_ACAOAAAAAAADA": "劉翼（蠡吾侯）",
     "yqp_nlb_p1p_ACAOAAAAAAADAA": "劉志",
@@ -1105,6 +1184,38 @@
       "status": "source_attested",
       "interpretation_note": "據所引正文，親屬端點按原句所指。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhanshu-069-northern-l4-marriage-m0063",
+      "predicate": "spouse",
+      "subject_person_id": "uoo_3lo_4z0_ABAAA",
+      "object_person_id": "yqp_nlb_p1p_ACAOAAAAAAADAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "桓帝以為貴人"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-069",
+          "source_id": "s-houhanshu-069-northern-ws14158234",
+          "chapter_id": "c-houhanshu-069-northern",
+          "paragraph_id": "c-houhanshu-069-northern:l4",
+          "subject_person_mention_id": "c-houhanshu-069-northern:l4:m0063",
+          "object_person_mention_id": "c-houhanshu-069-northern:l4:m0070",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-069-northern:l4",
+            "start": 70,
+            "end": 76,
+            "surface": "桓帝以為貴人"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/069-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

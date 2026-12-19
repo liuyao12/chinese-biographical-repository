@@ -28,7 +28,7 @@ class HanVerifiedNamesTest(unittest.TestCase):
         self.assertTrue(any('故名病已' in ref['quote'] for ref in name['references']))
 
     def test_anonymous_empress_title_does_not_supply_a_given_name(self):
-        name = self.name('4eo_och_ovo_A')
+        name = self.name('uoo_3lo_4z0_AAA')
         self.assertEqual((name['surname'], name['ming'], name['title']),
                          ('竇', None, '章德皇后'))
         self.assertIn('諱某', name['quote'])

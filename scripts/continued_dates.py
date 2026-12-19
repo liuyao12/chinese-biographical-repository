@@ -9,6 +9,82 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-houhanshu-069-northern:l24@2': (
+        's-houhanshu-069-northern-ws14158234', '76ac9e6cc791c39d735db5e8c7130a1857272c91b8340ea24ec1183e13ca589c',
+        '皆自殺', 11, '武、紹走', 168, '建寧', '元', 168, 172, '武、紹走',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
+    'c-zhoushu-030-northern:l44@0': (
+        's-zhoushu-030-northern-ws14167809', '6c960155b93c583a8ff973fa3ddd7d8a2323a63e89d6e188872d3173e3d84a57',
+        '薨於州', 85, '二年', 582, '開皇', '二', 581, 600, '二年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-zizhitongjian-150-northern:l15@25': (
+        's-zizhitongjian-150-northern-ws14175079', 'd13888bbe3ded6f20e21c86d5a76739e43ffe42df4c602f344d2798b2308ee41',
+        '戰死', 57, '普通五年', 524, '正光', '五', 520, 525, '普通五年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-beishi-005-northern:l58@14': (
+        's-beishi-005-northern-ws14168264', 'ada9ccf1bd6ba680126497f74dc4ce1b189260356a708daf74470993dea76425',
+        '薨', 78, '夏五月', 544, '大統', '十', 535, 551, '夏五月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-suishu-039-northern:l68@46': (
+        's-suishu-039-northern-ws14167965', '57b085a35344ef353187dde7b4f74bd6befc60a80cc29bf2249403472dfa18c3',
+        '遂見害', 418, '煬帝即位', 604, '仁壽', '四', 601, 604, '煬帝即位',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-douluqinwang-excerpts:p001@2': (
+        's-epitaph-douluqinwang-excerpts-study', '51f91aa8bb4d5d22a0d79eb7288b20aab2459364a97c59f058834a9601012e90',
+        '即长安颁政里之私第', 83, '景龙三年十一月廿二日', 709, '景龍', '三', 707, 710, '景龙三年十一月廿二日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-doulu-guifei-excerpts:p001@26': (
+        's-epitaph-doulu-guifei-excerpts-study', '7aee0d29dbb02b37d20ca775782c9c76a13b578daa5f7df9faa1fff46dc3f672',
+        '薨于亲仁里第', 529, '开元廿八年夏四月', 740, '開元', '二十八', 713, 741, '开元廿八年夏四月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-hebaliang-excerpts:p001@2': (
+        's-epitaph-hebaliang-excerpts-study', '2a8d8f0ebcc4bf8e376f3710c73b929ed32be161298c0dcff3b484dbc4111d79',
+        '薨于京城宣阳里第', 191, '贞观廿二年五月廿三日', 648, '貞觀', '二十二', 627, 649, '贞观廿二年五月廿三日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-060-northern:l45@54': (
+        's-jiutangshu-060-northern-ws14168865', '8dc3d2ef5426b60ecdf7d52ced6dca6c1dd2fa7b0af79d3c813b2fd8266edb31',
+        '暴薨', 1316, '十四年', 640, '貞觀', '十四', 627, 649, '十四年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-lishangdan-excerpts:p001@247': (
+        's-epitaph-lishangdan-excerpts-study', '92713be33cb28efe08d36343a945835919f88a579acb4ee3c252aa7a317712a7',
+        '终于私第', 331, '天宝二载', 743, '天寶', '二', 742, 756, '天宝二载',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-cuidoulu-excerpts:p001@10': (
+        's-epitaph-cuidoulu-excerpts-study', '7414a1607d12b16150fafef04737b8ecceb22df3d1294bb1aadf59f0c3c5f231',
+        '卒於洛阳县毓德里之私第', 152, '天宝四载三月廿四日', 745, '天寶', '四', 742, 756, '天宝四载三月廿四日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-095-northern:l7@46': (
+        's-jiutangshu-095-northern-ws14168945', '53661e6376ec711c412f030c89c6c6240604ca07e5a85b99fdeabd5c1b91d9ec',
+        '九載卒', 114, '九載', 750, '天寶', '九', 742, 756, '九載',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-095-northern:l7@51': (
+        's-jiutangshu-095-northern-ws14168945', '53661e6376ec711c412f030c89c6c6240604ca07e5a85b99fdeabd5c1b91d9ec',
+        '至德二載卒', 157, '至德二載', 757, '至德', '二', 756, 758, '至德二載',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-xintangshu-005-northern:l262@56': (
+        's-xintangshu-005-northern-ws14168989', 'e5167b8cfe9bd0534e9b957d7a75f60c3c8fc8dd1c661b60d2ce9dd88326e424',
+        '薨', 57, '辛巳', 724, '開元', '十二', 713, 741, '辛巳',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-houhanshu-004-northern:l97@53': (
+        's-houhanshu-004-northern-ws14158161', '8ac48db3787bcc39e077ed65d66fd0f59cfb777bbebec88a2403af6fecd895f2',
+        '到皆自殺', 125, '四年', 92, '永元', '四', 89, 105, '四年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
+    'c-houhanshu-004-northern:l97@119': (
+        's-houhanshu-004-northern-ws14158161', '8ac48db3787bcc39e077ed65d66fd0f59cfb777bbebec88a2403af6fecd895f2',
+        '到皆自殺', 125, '四年', 92, '永元', '四', 89, 105, '四年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
+    'c-houhanshu-004-northern:l97@121': (
+        's-houhanshu-004-northern-ws14158161', '8ac48db3787bcc39e077ed65d66fd0f59cfb777bbebec88a2403af6fecd895f2',
+        '到皆自殺', 125, '四年', 92, '永元', '四', 89, 105, '四年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
+    'c-houhanshu-004-northern:l225@51': (
+        's-houhanshu-004-northern-ws14158161', '47aab42b0ba4c82b035af23af26e528a6b60d353a1ece22660ad7f04c83ad468',
+        '崩', 53, '閏月辛巳', 97, '永元', '九', 89, 105, '閏月辛巳',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
+    'c-houhanshu-008-northern:l111@34': (
+        's-houhanshu-008-northern-ws14158268', '95b776735ce820ef2bad423d51deb1d14f011d90706a650e8e4cde7807f9cc0c',
+        '崩', 36, '癸巳', 172, '熹平', '元', 172, 178, '癸巳',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1'),
     'c-quantangwen-565-households:l2@2': (
         's-quantangwen-565-households-ws480537', '16238a0f0330e3e0e2d240c63fc6c8fc60280a8204568c874de0b31fd9a2b1ec',
         '卒於其家', 405, '十年正月，病遂殆。甲午', 815, '元和', '十', 806, 820, '十年正月，病遂殆。甲午',

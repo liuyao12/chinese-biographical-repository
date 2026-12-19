@@ -7,7 +7,8 @@
   "review": "ai_provisional",
   "names": [
     "隆基",
-    "玄宗第三子"
+    "玄宗第三子",
+    "玄宗"
   ],
   "titles": [
     {
@@ -138,6 +139,45 @@
         0,
         31
       ]
+    },
+    {
+      "number": 83,
+      "category": "",
+      "title": "玄宗、肅宗公主",
+      "paragraph_id": "c-xintangshu-083-northern:l183",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-083-northern:l183"
+      ],
+      "mention_ids": [
+        "c-xintangshu-083-northern:l183:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-083-northern:l183:m0000": "c-xintangshu-083-northern:l183"
+      },
+      "mention_id": "c-xintangshu-083-northern:l183:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-083-northern:l183:m0000",
+          "mention_ids": [
+            "c-xintangshu-083-northern:l183:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "chapter_id": "c-xintangshu-083-northern",
+      "source_id": "s-xintangshu-083-northern-ws14173165",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/083-northern.json",
+      "quote_span": [
+        0,
+        35
+      ]
     }
   ],
   "table_occurrences": [],
@@ -155,6 +195,13 @@
       "book_id": "b-jiutangshu-010",
       "source_id": "s-jiutangshu-010-imperial-2317162",
       "chapter_ref": "data/corpus/jiutangshu/010-imperial.json"
+    },
+    {
+      "chapter_id": "c-xintangshu-083-northern",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-083",
+      "source_id": "s-xintangshu-083-northern-ws14173165",
+      "chapter_ref": "data/corpus/xintangshu/083-northern.json"
     }
   ],
   "relations": [
@@ -223,12 +270,46 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-xintangshu-083-northern-l183-m0009",
+      "predicate": "father",
+      "subject_person_id": "qwt_zhw_3ki_AИΨJLB",
+      "object_person_id": "qwt_zhw_3ki_AИΨJL",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-northern-ws14173165",
+          "chapter_id": "c-xintangshu-083-northern",
+          "paragraph_id": "c-xintangshu-083-northern:l183",
+          "subject_person_mention_id": "c-xintangshu-083-northern:l183:m0009",
+          "object_person_mention_id": "c-xintangshu-083-northern:l183:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-northern:l183",
+            "start": 5,
+            "end": 6,
+            "surface": "女"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
     "qwt_zhw_3ki_AИΨJ": "李旦（唐睿宗）",
     "qwt_zhw_3ki_AИΨJL": "李隆基（唐玄宗）",
-    "qwt_zhw_3ki_AИΨJLA": "李亨（唐肅宗）"
+    "qwt_zhw_3ki_AИΨJLA": "李亨（唐肅宗）",
+    "qwt_zhw_3ki_AИΨJLB": "衛國公主"
   },
   "dates": [],
   "name_components": [
@@ -328,6 +409,39 @@
       "status": "source_attested",
       "interpretation_note": "按原文父子或養子用語；異說不強行裁定。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-083-northern-l183-m0009",
+      "predicate": "father",
+      "subject_person_id": "qwt_zhw_3ki_AИΨJLB",
+      "object_person_id": "qwt_zhw_3ki_AИΨJL",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-083",
+          "source_id": "s-xintangshu-083-northern-ws14173165",
+          "chapter_id": "c-xintangshu-083-northern",
+          "paragraph_id": "c-xintangshu-083-northern:l183",
+          "subject_person_mention_id": "c-xintangshu-083-northern:l183:m0009",
+          "object_person_mention_id": "c-xintangshu-083-northern:l183:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-083-northern:l183",
+            "start": 5,
+            "end": 6,
+            "surface": "女"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/083-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }

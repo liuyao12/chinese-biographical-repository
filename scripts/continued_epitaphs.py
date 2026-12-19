@@ -3,6 +3,151 @@
 from hashlib import sha256
 
 
+# Each transcription has its own offsets. Kinship and date bindings survive CBR rekeys.
+_NORTHERN = {
+    'cuidoulu': (
+        '7414a1607d12b16150fafef04737b8ecceb22df3d1294bb1aadf59f0c3c5f231',
+        'a83d27fa916c2263bcb8971a7385d4ccdb1ac5d2b9a8234ed1367b64354b743e',
+        'https://www.diancangwang.cn/lishizhuanji/9ca4ef7fd967/37bd7e6f6a23.html',
+        [8, 10, 62, 72, 88],
+        [('father', 10, 88, '父志静', None), ('father', 72, 62, '夫人大王父也', None), ('father', 88, 72, '祖玄俨', None), ('spouse', 10, 8, '归於崔氏', None)],
+        [(10, '豆盧', None, None), (62, '豆盧', '楷', None), (72, '豆盧', '玄儼', None), (88, '豆盧', '志靜', None)],
+        [],
+        [(10, '卒於洛阳县毓德里之私第', '天宝四载三月廿四日', 745)],
+        [(10, '存秋六十有六', 66)],
+    ),
+    'douhansheng': (
+        'd570d05b0de354016d17002b611d5b87e87ba35f55e31ce97bea512e6ddc3696',
+        None,
+        'https://zh.wikisource.org/w/index.php?oldid=2561802',
+        [3, 69, 80, 302],
+        [('ancestor', 3, 69, '祖略', None), ('father', 3, 80, '父熾', None), ('spouse', 3, 302, '夫人從政月峽', None)],
+        [(3, '竇', '含生', None)],
+        [(3, '扶風平陵')],
+        [(3, '薨于成都之錦城', '天和五年四月二十二日', 570)],
+        [(3, '春秋二十', 20)],
+    ),
+    'doulu-guifei': (
+        '7aee0d29dbb02b37d20ca775782c9c76a13b578daa5f7df9faa1fff46dc3f672',
+        '25d441c58c058250ac8a9be49bf26ac89c6582f7ca49f63096344b4dc98e763a',
+        'https://www.meiwendi.com/history/20703.html',
+        [2, 26, 54, 296, 324],
+        [('father', 26, 54, '王考也', None), ('raised_by', 324, 26, '敕令妃养惠庄太子为己子', None), ('spouse', 26, 2, '故贵妃', None)],
+        [(26, '豆盧', None, None)],
+        [],
+        [(26, '薨于亲仁里第', '开元廿八年夏四月', 740)],
+        [(26, '岁七十有九', 79)],
+    ),
+    'doulu-guifei-lineage': (
+        '6346f6d0caf2cde0fe5594eb92581ebece237a7ae50ac174045b61aa6779b6c6',
+        None,
+        'https://bkso.baidu.com/item/%E8%B1%86%E5%8D%A2%E8%B4%B5%E5%A6%83/0?fromModule=lemma_inlink',
+        [23, 48],
+        [('father', 48, 23, '大父也', None)],
+        [],
+        [],
+        [],
+        [],
+    ),
+    'doulukuan': (
+        '4daa42026e68bd56001a8c30ba7ad5d136681487a1a29c913e4a019d84b30aea',
+        '65e0e1ad0fa4712104b12264b53c5d537254a36de587e83cb1e81460961d8417',
+        'https://www.shidianguji.com/book/CADAL02090550/chapter/1lb2ezkb0q9t2',
+        [3, 59, 77, 130, 175, 194],
+        [('father', 130, 77, '雄之女', None), ('father', 175, 3, '长子', 1), ('father', 194, 3, '次子', 2), ('spouse', 130, 3, '妻杨氏', None)],
+        [(130, '楊', None, None), (194, '豆盧', '承基', None)],
+        [],
+        [(3, '薨于京城之宏德里第', '永徽元年六月四。日', 650)],
+        [(3, '春秋六十有九', 69)],
+    ),
+    'douluqinwang': (
+        '51f91aa8bb4d5d22a0d79eb7288b20aab2459364a97c59f058834a9601012e90',
+        None,
+        'https://www.sohu.com/a/779491500_121124392',
+        [2, 12, 47],
+        [('father', 2, 47, '父仁业', None)],
+        [(2, '豆盧', '望', [{'type': 'zi', 'value': '思齐'}])],
+        [],
+        [(2, '即长安颁政里之私第', '景龙三年十一月廿二日', 709)],
+        [(2, '春秋八十有六', 86)],
+    ),
+    'hebaliang': (
+        '2a8d8f0ebcc4bf8e376f3710c73b929ed32be161298c0dcff3b484dbc4111d79',
+        'e68f02503ccc93a9bfa524e4af05aacafbee19b8db5736bc378bbba965ebd950',
+        'https://www.kl6mw.com/dfzy/sczl/wwgjp/bmymz/201808/t20180806_930507.html',
+        [2, 20, 62, 106],
+        [('father', 2, 106, '父威', None), ('father', 62, 20, '曾祖台', None), ('father', 106, 62, '祖颎', None)],
+        [(2, '賀拔', '亮', [{'type': 'zi', 'value': '景玄'}]), (20, '賀拔', '台', None), (62, '賀拔', '熲', None), (106, '賀拔', '威', None)],
+        [(2, '河南洛阳')],
+        [(2, '薨于京城宣阳里第', '贞观廿二年五月廿三日', 648)],
+        [(2, '春秋七十有五', 75)],
+    ),
+    'lishangdan': (
+        '92713be33cb28efe08d36343a945835919f88a579acb4ee3c252aa7a317712a7',
+        'a83d27fa916c2263bcb8971a7385d4ccdb1ac5d2b9a8234ed1367b64354b743e',
+        'https://www.diancangwang.cn/lishizhuanji/9ca4ef7fd967/37bd7e6f6a23.html',
+        [2, 65, 105, 197, 247, 253, 261],
+        [('father', 2, 197, '父崇义', None), ('father', 247, 261, '怀素之女', None), ('spouse', 247, 2, '夫人河南豆卢氏', None)],
+        [(2, '李', '尚旦', None), (247, '豆盧', None, None), (261, '豆盧', '懷素', None)],
+        [(2, '陇西狄道'), (247, '河南')],
+        [(247, '终于私第', '天宝二载', 743)],
+        [(247, '享年八十有三', 83)],
+    ),
+}
+
+
+def _northern_reading(c, records, binding):
+    p, = c['paragraphs']
+    assert p['id'] == c['id'] + ':p001' and p['text_layer'] == 'epitaph_as_modernly_transcribed'
+    digest = sha256(p['text'].encode()).hexdigest()
+    assert binding == dict(kind='northern_clans', source_id=c['source_id'],
+                           paragraph_id=p['id'], paragraph_sha256=digest)
+    witness = c['source']['transcription_witness']
+    assert witness['original_stone_or_rubbing_image_verified'] is False
+    positions = {m['person_id']: m['start'] for m in p['mentions']}
+    assert len(positions) == len(p['mentions'])
+    sets = {r['record_type']: r for r in records}
+    assert len(sets) == len(records)
+    links = sets.pop('person_assertion_set', {}).get('assertions', [])
+    names = sets.pop('person_name_component_set', {}).get('records', [])
+    places = sets.pop('person_address_assertion_set', {}).get('assertions', [])
+    events = sets.pop('person_life_event_assertion_set', {}).get('events', [])
+    assert not sets
+    ages = c['annotation'].get('age_assertions', [])
+    for age in ages:
+        event, = [e for e in events if e['person_id'] == age['person_id']]
+        assert age['age_context']['life_event_id'] == event['id']
+        assert age['birth_year_derivation']['year'] == event['normalized_date']['year'] - age['value'] + 1
+    return (
+        digest, witness.get('document_sha256'), c['source']['url'],
+        sorted(positions.values()),
+        sorted((a['predicate'], positions[a['subject_person_id']], positions[a['object_person_id']],
+                a['qualifiers']['source_term'], (a['qualifiers'].get('birth_order') or {}).get('ordinal')) for a in links),
+        sorted((positions[n['person_id']], n['surname'], n['ming'], n.get('aliases')) for n in names),
+        sorted((positions[a['person_id']], a['source_term']) for a in places),
+        sorted((positions[e['person_id']], e['source_term'], e['date_expression'],
+                e['normalized_date']['year']) for e in events),
+        sorted((positions[a['person_id']], a['source_term'], a['value']) for a in ages),
+    )
+
+
+def validate_northern(c, records, binding):
+    slug = c['id'][10:-9]
+    assert c['id'] == f'c-epitaph-{slug}-excerpts'
+    assert c['source_id'] == f's-epitaph-{slug}-excerpts-study'
+    assert _northern_reading(c, records, binding) == _NORTHERN[slug]
+    for record in records:
+        for name in record.get('records', []):
+            if slug == 'douluqinwang':
+                display = name['display_reading']
+                assert display['source_value'] == name['ming'] == '望'
+                assert display['scope'] == 'this_record' and display['fields'] == {'ming': '欽望'}
+                assert display['status'] == 'editorial_provisional'
+                assert display['basis'] and display['human_reviewed'] is False
+            else:
+                assert 'display_reading' not in name
+
+
 def validate_tang_wives(c, records, binding):
     """Bind kin, ages and dates to the two transcriptions, independent of person IDs."""
     wang = c['id'] == 'c-epitaph-wangzhangsun-excerpts'

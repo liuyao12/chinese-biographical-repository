@@ -392,6 +392,45 @@
       ]
     },
     {
+      "number": 180,
+      "category": "",
+      "title": "楊諒起兵",
+      "paragraph_id": "c-zizhitongjian-180-northern:l48",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-180-northern:l48"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-180-northern:l48:m0093"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-180-northern:l48:m0093": "c-zizhitongjian-180-northern:l48"
+      },
+      "mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+          "mention_ids": [
+            "c-zizhitongjian-180-northern:l48:m0093"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-180",
+      "chapter_id": "c-zizhitongjian-180-northern",
+      "source_id": "s-zizhitongjian-180-northern-ws14175143",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/180-northern.json",
+      "quote_span": [
+        58,
+        194
+      ]
+    },
+    {
       "number": null,
       "category": "",
       "title": "大隋故通議大夫大理卿楚國公墓誌銘",
@@ -467,6 +506,13 @@
       "book_id": "b-zhoushu-019",
       "source_id": "s-zhoushu-019-continued-ws14167785",
       "chapter_ref": "data/corpus/zhoushu/019-continued.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-180-northern",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-180",
+      "source_id": "s-zizhitongjian-180-northern-ws14175143",
+      "chapter_ref": "data/corpus/zizhitongjian/180-northern.json"
     }
   ],
   "relations": [
@@ -668,6 +714,72 @@
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-zizhitongjian-180-northern-l48-m0037",
+      "predicate": "father",
+      "subject_person_id": "ihq_dec_98j_AAAC",
+      "object_person_id": "ihq_dec_98j_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "毓，勣之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-180",
+          "source_id": "s-zizhitongjian-180-northern-ws14175143",
+          "chapter_id": "c-zizhitongjian-180-northern",
+          "paragraph_id": "c-zizhitongjian-180-northern:l48",
+          "subject_person_mention_id": "c-zizhitongjian-180-northern:l48:m0037",
+          "object_person_mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-180-northern:l48",
+            "start": 91,
+            "end": 97,
+            "surface": "毓，勣之子也"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/180-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-180-northern-l48-m0053",
+      "predicate": "father",
+      "subject_person_id": "ihq_dec_98j_AAAD",
+      "object_person_id": "ihq_dec_98j_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "其弟懿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-180",
+          "source_id": "s-zizhitongjian-180-northern-ws14175143",
+          "chapter_id": "c-zizhitongjian-180-northern",
+          "paragraph_id": "c-zizhitongjian-180-northern:l48",
+          "subject_person_mention_id": "c-zizhitongjian-180-northern:l48:m0053",
+          "object_person_mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-180-northern:l48",
+            "start": 51,
+            "end": 54,
+            "surface": "其弟懿"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/180-northern.json"
+        }
+      ],
+      "interpretation_note": "毓之弟，毓為勣子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
@@ -676,6 +788,7 @@
     "ihq_dec_98j_AAAA": "豆盧氏〔漢王妃〕",
     "ihq_dec_98j_AAAB": "豆盧賢",
     "ihq_dec_98j_AAAC": "豆盧毓",
+    "ihq_dec_98j_AAAD": "豆盧懿",
     "ihq_dec_98j_AB": "豆盧寧"
   },
   "dates": [
@@ -1017,6 +1130,72 @@
         }
       ],
       "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-180-northern-l48-m0037",
+      "predicate": "father",
+      "subject_person_id": "ihq_dec_98j_AAAC",
+      "object_person_id": "ihq_dec_98j_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "毓，勣之子也",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-180",
+          "source_id": "s-zizhitongjian-180-northern-ws14175143",
+          "chapter_id": "c-zizhitongjian-180-northern",
+          "paragraph_id": "c-zizhitongjian-180-northern:l48",
+          "subject_person_mention_id": "c-zizhitongjian-180-northern:l48:m0037",
+          "object_person_mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-180-northern:l48",
+            "start": 91,
+            "end": 97,
+            "surface": "毓，勣之子也"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/180-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zizhitongjian-180-northern-l48-m0053",
+      "predicate": "father",
+      "subject_person_id": "ihq_dec_98j_AAAD",
+      "object_person_id": "ihq_dec_98j_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "其弟懿",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-180",
+          "source_id": "s-zizhitongjian-180-northern-ws14175143",
+          "chapter_id": "c-zizhitongjian-180-northern",
+          "paragraph_id": "c-zizhitongjian-180-northern:l48",
+          "subject_person_mention_id": "c-zizhitongjian-180-northern:l48:m0053",
+          "object_person_mention_id": "c-zizhitongjian-180-northern:l48:m0093",
+          "relationship_anchor": {
+            "paragraph_id": "c-zizhitongjian-180-northern:l48",
+            "start": 51,
+            "end": 54,
+            "surface": "其弟懿"
+          },
+          "quote_passage_ref": "data/corpus/zizhitongjian/180-northern.json"
+        }
+      ],
+      "interpretation_note": "毓之弟，毓為勣子。",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null

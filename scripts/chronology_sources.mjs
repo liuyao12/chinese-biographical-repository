@@ -7,6 +7,18 @@ import {dateDetail} from '../assets/event-date.js';
 // A month in the annal can precede several unrelated entries. Use only
 // the specific readings checked against the dated death clauses.
 const deathReadings = new Map([
+  ['le-houhanshu-069-northern-l24-m0002', ['武、紹走', '九月丁亥']],
+  ['le-epitaph-doulukuan-excerpts-p001-m0003', ['永徽元年六月四。日', '六月四日']],
+  ['le-epitaph-doulu-guifei-excerpts-p001-m0026', ['开元廿八年夏四月', '四月甲申']],
+  ['le-epitaph-douluqinwang-excerpts-p001-m0002', ['景龙三年十一月廿二日', '十一月廿二日']],
+  ['le-epitaph-hebaliang-excerpts-p001-m0002', ['贞观廿二年五月廿三日', '五月廿三日']],
+  ['le-epitaph-cuidoulu-excerpts-p001-m0010', ['天宝四载三月廿四日', '三月廿四日']],
+  ['le-beishi-008-northern-l37-m0031', ['閏月戊戌', '閏二月戊戌']],
+  ['le-houhanshu-004-northern-l225-m0051', ['閏月辛巳', '閏八月辛巳']],
+  ['le-houhanshu-008-northern-l111-m0034', ['癸巳', '六月癸巳']],
+  ['le-xintangshu-005-northern-l262-m0056', ['辛巳', '十一月辛巳']],
+  ['le-xintangshu-009-northern-l339-m0161', ['庚子', '十二月庚子']],
+  ['le-zizhitongjian-276-northern-l19-m0072', ['癸酉', '七月癸酉']],
   ['le-jiutangshu-011-households-l327-m0108', ['乙未', '四月乙未']],
   ['le-zizhitongjian-185-households-l14-m0461', ['丙辰', '三月丙辰']],
   ['le-quantangwen-565-households-l2-m0002', ['十年正月，病遂殆。甲午', '正月甲午']],

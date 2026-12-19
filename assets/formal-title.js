@@ -1,6 +1,9 @@
 // Select an attested holding for the heading where several survive.
 // Each selected record must still belong to this person and retain its source.
 const HEADING_HOLDINGS = new Set([
+  'th-weishu-weishou-080-northern-l99-m0079-209', // 賀拔岳改封清水郡公
+  'th-zhoushu-014-northern-l29-m0302-381', // 賀拔仲華琅邪公
+  'th-houhanshu-069-northern-l4-m0001-330', // 竇武更封聞喜侯
   'th-suishu-055-households-l29-m0002-175', // 獨孤楷進封汝陽郡公
   'th-jiutangshu-057-households-l11-m0001-760', // 裴寂魏國公
   'th-jiutangshu-004-kinship-l41-m0020-16', // 褚遂良進河南郡公
@@ -115,6 +118,16 @@ const clanNames = new Map([
 // Each editorial reading is attached to a named occurrence in one witness.
 // In particular, the rank retained in an epitaph can differ from an earlier grant.
 const continuedNames = new Map([
+  ["inz_3gi_ybe",["賀拔仁","武","c-beishi-053-northern","l79","s-beishi-053-northern-ws14168368",14168368,81,null]],
+  ["uoo_3lo_4z0",["竇融","戴","c-houhanshu-023-northern","l42","s-houhanshu-023-northern-ws14158095",14158095,42,null]],
+  ["vpw_cw8_40v_A",["竇固","文","c-houhanshu-023-northern","l51","s-houhanshu-023-northern-ws14158095",14158095,51,null]],
+  ["3t8_ngb_5wm_A",["李孝恭","元","c-jiutangshu-060-northern","l45","s-jiutangshu-060-northern-ws14168865",14168865,48,null]],
+  ["ihq_dec_98j_AABAAA",["豆盧欽望","元","c-jiutangshu-090-northern","l100","s-jiutangshu-090-northern-ws14168935",14168935,104,null]],
+  ["ihq_dec_98j_AAAC",["豆盧毓","湣","c-suishu-039-northern","l68","s-suishu-039-northern-ws14167965",14167965,68,null]],
+  ["qea_8re_21l_AB",["賀拔勝","貞獻","c-zhoushu-014-northern","l29","s-zhoushu-014-northern-ws14167774",14167774,33,null]],
+  ["qea_8re_21l_AC",["賀拔岳","武壯","c-zhoushu-014-northern","l56","s-zhoushu-014-northern-ws14167774",14167774,56,null]],
+  ["r79_nmy_bv0_A",["竇熾","恭","c-zhoushu-030-northern","l33","s-zhoushu-030-northern-ws14167809",14167809,35,null]],
+  ["r79_nmy_bv0_CA",["竇毅","肅","c-zhoushu-030-northern","l44","s-zhoushu-030-northern-ws14167809",14167809,48,null]],
   ["t4b_ak9_4nx_ABBAAAAAABBA",["裴矩","敬","c-jiutangshu-063-households","l38","s-jiutangshu-063-households-ws14168871",14168871,38,null]],
   ["ap3_0ov_fr3_AA",["楊恭仁","孝","c-jiutangshu-062-households","l31","s-jiutangshu-062-households-ws14168869",14168869,31,null]],
   ["y6o_wxm_5o6_A",["獨孤楷","恭","c-suishu-055-households","l29","s-suishu-055-households-ws14167997",14167997,29,null]],

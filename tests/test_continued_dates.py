@@ -16,6 +16,19 @@ def data(name):
 
 
 class ContinuedDates(unittest.TestCase):
+    def test_doulu_deaths_are_witness_specific(self):
+        for name, year, age in [('douluqinwang', 709, 86), ('doulu-guifei', 740, 79)]:
+            stem = 'epitaph-' + name + '/excerpts'
+            chapter = data(stem)
+            chapters = {chapter['id']: chapter}
+            event, = data(stem + '-life-events')['events']
+            nd = event['normalized_date']
+            self.assertEqual(year, nd['year'])
+            record, = chapter['annotation']['age_assertions']
+            self.assertEqual(record['birth_year_derivation']['year'], year - age + 1)
+            self.assertTrue(valid(nd, event, chapters))
+            self.assertFalse(valid(dict(nd, year=year + 1), event, chapters))
+
     def test_dugu_tongli_and_wife_have_separate_dates(self):
         stem = 'quantangwen/393-households'
         chapter = data(stem)

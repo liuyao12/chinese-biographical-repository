@@ -18,6 +18,60 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_named_care_preserves_roles(self):
+        from scripts.non_parental_family import non_parental_relation_valid
+        for stem in ('houhanshu/004-han-family', 'epitaph-doulu-guifei/excerpts', 'jiutangshu/095-northern'):
+            chapter = read(ROOT / 'corpus' / (stem + '.json'))
+            ps = {p['id']: (chapter['id'], p) for p in chapter['paragraphs']}
+            rows = read(ROOT / 'corpus' / (stem + '-assertions.json'))['assertions']
+            care, = [a for a in rows if a['predicate'] == 'raised_by']
+            self.assertTrue(non_parental_relation_valid(care, ps))
+            self.assertFalse(non_parental_relation_valid(dict(care, predicate='mother'), ps))
+            swapped = dict(care, subject_person_id=care['object_person_id'], object_person_id=care['subject_person_id'])
+            self.assertFalse(non_parental_relation_valid(swapped, ps))
+            ps[care['evidence'][0]['paragraph_id']][1]['text'] += '。'
+            self.assertFalse(non_parental_relation_valid(care, ps))
+
+    def test_dou_and_heba_adoptions(self):
+        from scripts.continued_adoption import valid
+        for volume in ('014', '030'):
+            stem = ROOT / 'corpus/zhoushu'
+            chapter = read(stem / f'{volume}-northern.json')
+            ps = {p['id']: (chapter['id'], p) for p in chapter['paragraphs']}
+            rows = read(stem / f'{volume}-northern-assertions.json')['assertions']
+            heir, = [a for a in rows if a['predicate'] == 'adoptive_father']
+            child = heir['subject_person_id']
+            birth, = [a for a in rows if a['predicate'] == 'father' and a['subject_person_id'] == child]
+            self.assertTrue(matches(child, birth['object_person_id']))
+            self.assertFalse(matches(child, heir['object_person_id']))
+            self.assertTrue(valid(heir, ps, 'adoptive_father'))
+            heir['object_person_id'] = birth['object_person_id']
+            self.assertFalse(valid(heir, ps, 'adoptive_father'))
+
+    def test_northern_inscriptions(self):
+        from scripts.continued_epitaphs import validate_northern
+        for name in ('doulukuan', 'douluqinwang', 'doulu-guifei', 'doulu-guifei-lineage',
+                     'douhansheng', 'hebaliang', 'cuidoulu', 'lishangdan'):
+            root = ROOT / 'corpus' / ('epitaph-' + name)
+            c = read(root / 'excerpts.json')
+            sets = [read(p) for p in root.glob('excerpts-*.json') if p.stem != 'excerpts-titles']
+            binding = c['annotation']['epitaph_fact_binding']
+            validate_northern(c, sets, binding)
+            if name == 'douluqinwang':
+                other = deepcopy(sets)
+                names, = [s['records'] for s in other if s['record_type'] == 'person_name_component_set']
+                names[0]['display_reading']['fields']['ming'] = '欽肅'
+                with self.assertRaises(AssertionError):
+                    validate_northern(c, other, binding)
+            mutated = deepcopy(sets)
+            kin, = [s for s in mutated if s['record_type'] == 'person_assertion_set']
+            kin['assertions'][0]['qualifiers']['source_term'] = '子'
+            with self.assertRaises(AssertionError):
+                validate_northern(c, mutated, binding)
+            c['paragraphs'][0]['text'] += '。'
+            with self.assertRaises(AssertionError):
+                validate_northern(c, sets, binding)
+
     def test_pei_fan_both_fathers(self):
         from scripts.continued_adoption import valid
         stem = ROOT / 'corpus/beishi'

@@ -6,9 +6,167 @@
   "identity_note": "以固定數位見證的親屬、用稱與敘事情境識別。",
   "review": "ai_provisional",
   "names": [
-    "趙僭王招"
+    "趙僭王招",
+    "柱國殿下",
+    "招"
   ],
-  "titles": [],
+  "titles": [
+    {
+      "id": "th-zhoushu-013-northern-l22-m0003-56",
+      "person_id": "tni_m8t_28z_E",
+      "title": "趙國公",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": "武成初",
+          "evidence": [
+            {
+              "work_id": "w-zhoushu",
+              "book_id": "b-zhoushu-013",
+              "source_id": "s-zhoushu-013-northern-ws14167771",
+              "chapter_id": "c-zhoushu-013-northern",
+              "paragraph_id": "c-zhoushu-013-northern:l22",
+              "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+              "quote_passage_ref": "data/corpus/zhoushu/013-northern.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-northern-ws14167771",
+          "chapter_id": "c-zhoushu-013-northern",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "quote_passage_ref": "data/corpus/zhoushu/013-northern.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-013-northern-l22-m0003-56:a01",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "start": 56,
+          "end": 59,
+          "surface": "趙國公",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "usage": "narrative",
+          "date_expression": "武成初"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "武成初 → 未定"
+    },
+    {
+      "id": "th-zhoushu-013-northern-l22-m0003-70",
+      "person_id": "tni_m8t_28z_E",
+      "title": "柱國",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-northern-ws14167771",
+          "chapter_id": "c-zhoushu-013-northern",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "quote_passage_ref": "data/corpus/zhoushu/013-northern.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-013-northern-l22-m0003-70:a01",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "start": 70,
+          "end": 72,
+          "surface": "柱國",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-zhoushu-013-northern-l22-m0003-75",
+      "person_id": "tni_m8t_28z_E",
+      "title": "益州總管",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-013",
+          "source_id": "s-zhoushu-013-northern-ws14167771",
+          "chapter_id": "c-zhoushu-013-northern",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "quote_passage_ref": "data/corpus/zhoushu/013-northern.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-013-northern-l22-m0003-75:a01",
+          "paragraph_id": "c-zhoushu-013-northern:l22",
+          "start": 75,
+          "end": 79,
+          "surface": "益州總管",
+          "person_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
   "addresses": [],
   "occurrences": [
     {
@@ -49,19 +207,143 @@
         24,
         104
       ]
+    },
+    {
+      "number": 13,
+      "category": "",
+      "title": "周書卷十三　趙王招在蜀",
+      "paragraph_id": "c-zhoushu-013-northern:l22",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-013-northern:l22"
+      ],
+      "mention_ids": [
+        "c-zhoushu-013-northern:l22:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-013-northern:l22:m0003": "c-zhoushu-013-northern:l22"
+      },
+      "mention_id": "c-zhoushu-013-northern:l22:m0003",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-013-northern:l22:m0003",
+          "mention_ids": [
+            "c-zhoushu-013-northern:l22:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "chapter_id": "c-zhoushu-013-northern",
+      "source_id": "s-zhoushu-013-northern-ws14167771",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/013-northern.json",
+      "quote_span": [
+        0,
+        80
+      ]
+    },
+    {
+      "number": null,
+      "category": "",
+      "title": "竇含生墓誌",
+      "paragraph_id": "c-epitaph-douhansheng-excerpts:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-douhansheng-excerpts:p001"
+      ],
+      "mention_ids": [
+        "c-epitaph-douhansheng-excerpts:p001:m0302"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-douhansheng-excerpts:p001:m0302": "c-epitaph-douhansheng-excerpts:p001"
+      },
+      "mention_id": "c-epitaph-douhansheng-excerpts:p001:m0302",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-douhansheng-excerpts:p001:m0302",
+          "mention_ids": [
+            "c-epitaph-douhansheng-excerpts:p001:m0302"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-douhansheng",
+      "book_id": "b-epitaph-douhansheng-excerpts",
+      "chapter_id": "c-epitaph-douhansheng-excerpts",
+      "source_id": "s-epitaph-douhansheng-excerpts-study",
+      "work_title": "竇含生墓誌",
+      "chapter_ref": "data/corpus/epitaph-douhansheng/excerpts.json",
+      "quote_span": [
+        267,
+        406
+      ]
     }
   ],
   "table_occurrences": [],
   "sources": [
+    {
+      "chapter_id": "c-epitaph-douhansheng-excerpts",
+      "work_id": "w-epitaph-douhansheng",
+      "book_id": "b-epitaph-douhansheng-excerpts",
+      "source_id": "s-epitaph-douhansheng-excerpts-study",
+      "chapter_ref": "data/corpus/epitaph-douhansheng/excerpts.json"
+    },
     {
       "chapter_id": "c-zhoushu-013-guanlong",
       "work_id": "w-zhoushu",
       "book_id": "b-zhoushu-013",
       "source_id": "s-zhoushu-013-guanlong-ws2432582",
       "chapter_ref": "data/corpus/zhoushu/013-guanlong.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-013-northern",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-013",
+      "source_id": "s-zhoushu-013-northern-ws14167771",
+      "chapter_ref": "data/corpus/zhoushu/013-northern.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-epitaph-douhansheng-excerpts-p001-marriage-m0003",
+      "predicate": "spouse",
+      "subject_person_id": "r79_nmy_bv0_AD",
+      "object_person_id": "tni_m8t_28z_E",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "夫人從政月峽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-douhansheng",
+          "book_id": "b-epitaph-douhansheng-excerpts",
+          "source_id": "s-epitaph-douhansheng-excerpts-study",
+          "chapter_id": "c-epitaph-douhansheng-excerpts",
+          "paragraph_id": "c-epitaph-douhansheng-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-douhansheng-excerpts:p001:m0003",
+          "object_person_mention_id": "c-epitaph-douhansheng-excerpts:p001:m0302",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-douhansheng-excerpts:p001",
+            "start": 344,
+            "end": 350,
+            "surface": "夫人從政月峽"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-douhansheng/excerpts.json"
+        }
+      ],
+      "interpretation_note": "依夫爵及任地繫於招。武成二年繫冊拜，婚日闕。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0059-father-m0000",
       "subject_person_id": "tni_m8t_28z_E",
@@ -97,6 +379,7 @@
     }
   ],
   "related_people": {
+    "r79_nmy_bv0_AD": "竇含生",
     "tni_m8t_28z": "宇文泰（周文帝）",
     "tni_m8t_28z_E": "宇文招〔趙王〕"
   },
@@ -126,6 +409,38 @@
     "tni_m8t_28z_E"
   ],
   "preferred_relations": [
+    {
+      "id": "a-epitaph-douhansheng-excerpts-p001-marriage-m0003",
+      "predicate": "spouse",
+      "subject_person_id": "r79_nmy_bv0_AD",
+      "object_person_id": "tni_m8t_28z_E",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "夫人從政月峽"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-douhansheng",
+          "book_id": "b-epitaph-douhansheng-excerpts",
+          "source_id": "s-epitaph-douhansheng-excerpts-study",
+          "chapter_id": "c-epitaph-douhansheng-excerpts",
+          "paragraph_id": "c-epitaph-douhansheng-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-douhansheng-excerpts:p001:m0003",
+          "object_person_mention_id": "c-epitaph-douhansheng-excerpts:p001:m0302",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-douhansheng-excerpts:p001",
+            "start": 344,
+            "end": 350,
+            "surface": "夫人從政月峽"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-douhansheng/excerpts.json"
+        }
+      ],
+      "interpretation_note": "依夫爵及任地繫於招。武成二年繫冊拜，婚日闕。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "id": "a-jiapu-zhoushu-013-guanlong-wen-sons-m0059-father-m0000",
       "subject_person_id": "tni_m8t_28z_E",

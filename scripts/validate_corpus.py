@@ -38,11 +38,17 @@ def direct_source_age_valid(age):
         'c-quantangwen-393-households:l4': ('享壽六十有四', '終於會稽，享壽六十有四。'),
         'c-quantangwen-229-households:l2': ('享年六十有五', '享年六十有五，開元十四年正月二日，薨於官舍。'),
         'c-epitaph-wangzhangsun-excerpts:p001': ('春秋五十有四', '薨于汝州私第春秋五十有四夫人'),
+        'c-epitaph-doulu-guifei-excerpts:p001': ('岁七十有九', '甲申薨于亲仁里第，岁七十有九。'),
+        'c-epitaph-cuidoulu-excerpts:p001': ('存秋六十有六', '存秋六十有六，天宝四载三月廿四日，卒於洛阳县毓德里之私第也。'),
+        'c-epitaph-lishangdan-excerpts:p001': ('享年八十有三', '享年八十有三，终于私第。'),
+        'c-epitaph-douluqinwang-excerpts:p001': ('春秋八十有六', '即长安颁政里之私第，春秋八十有六'),
+        'c-epitaph-doulukuan-excerpts:p001': ('春秋六十有九', '薨于京城之宏德里第，春秋六十有九。'),
+        'c-epitaph-hebaliang-excerpts:p001': ('春秋七十有五', '薨于京城宣阳里第，春秋七十有五。'),
     }
     evidence = age.get('evidence') or []
     if len(evidence) == 1 and evidence[0].get('paragraph_id') in clauses:
         term, clause = clauses[evidence[0]['paragraph_id']]
-        return (age.get('source_term') == term and number == term[2:]
+        return (age.get('source_term') == term and number == (term[1:] if term.startswith('岁') else term[2:])
                 and type(age.get('value')) is int and age['value'] == source_age_number(number)
                 and age.get('age_context', {}).get('kind') == 'at_death'
                 and evidence[0].get('quote', '').count(clause) == 1)

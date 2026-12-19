@@ -1109,7 +1109,7 @@ export const chronology = {
   "u1d_knc_baz": {"label":"虞慶則","paragraph":"c-suishu-040-guanlong:bio-guanlong-yu-qingze","death":{"year":597,"era":"開皇十七年","references":["通178:166"]}},
   "goh_vpj_95z_A": {"label":"高熲","paragraph":"c-suishu-041-guanlong:bio-guanlong-gao-jiong","death":{"year":607,"era":"大業三年","references":["通180:170"]}},
   "8u6_4qv_s6w": {"label":"賀若弼","paragraph":"c-suishu-052-guanlong:bio-guanlong-heruo-bi","death":{"year":607,"era":"大業三年","references":["通180:170"]}},
-  "fm2_09a_e2z": {"label":"竇武","paragraph":"c-houhanshu-009-xiandi-early:accession-zhongping06","death":{"year":168,"era":"建寧元年","references":["通56:35"]}},
+  "uoo_3lo_4z0_ABAA": {"label":"竇武","paragraph":"c-houhanshu-009-xiandi-early:accession-zhongping06","death":{"year":168,"era":"建寧元年","references":["通56:35"]}},
   "p6s_2qn_p8n": {"label":"平原侯植","paragraph":"c-sanguozhi-010-xunyu-xunyou-jiaxu:full:u024","death":{"year":232,"era":"太和六年","references":["蜀19:129"]},"birth":{"year":192,"references":["蜀19:129"],"age":41,"at":232}},
   "qtm_fq1_1ca": {"label":"張飛","paragraph":"c-sanguozhi-009-caoxiu:p003","death":{"year":221,"era":"章武元年","references":["通69:101"]}},
   "zba_hzr_ebw": {"label":"馬援","paragraph":"c-nanqishu-033-wangsengqian:p003","death":{"year":49,"era":"建武二十五年","references":["通44:53"]}},

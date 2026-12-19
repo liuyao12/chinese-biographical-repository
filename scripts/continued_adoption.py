@@ -8,6 +8,12 @@ from hashlib import sha256
 # The offsets apply to the complete hashed excerpt, irrespective of CBR rekeys.
 _YU = '39247cac95bcb514357e597ecebd0361bdfbe1c9c89c49d38e1bed836106d5f2'
 _BRANCH_CASES = {'adoptive_father': {
+    'c-zhoushu-030-northern:l44': (
+        14167809, '6c960155b93c583a8ff973fa3ddd7d8a2323a63e89d6e188872d3173e3d84a57',
+        (288, '德藏'), (263, '紹宣'), 275, '紹宣無子，仍以紹宣兄孝宣子德藏為嗣'),
+    'c-zhoushu-014-northern:l29': (
+        14167774, '3b4f29f19bf077846320a916f067ec56b345592d406b640b1fd5c314e59f2db0',
+        (302, '仲華'), (3, '勝'), 294, '勝無子，以弟岳子仲華嗣'),
     'c-beishi-038-households:l78': (
         14168335, 'adbdc011c104a511c0081af3957e7ac12d0579abe5b0bfb4278f62c09b116217',
         (1692, '樊'), (330, '讓之', 1696, '讓之'), 1694, '出後讓之'),
@@ -59,6 +65,41 @@ def _named(a, evidence, paragraph, role, offsets):
     return True
 
 
+# 養 and 以爲己子 establish care. No transfer of the biological lineage is implied.
+_CARE = {
+    'c-houhanshu-004-han-family:line011-c000': (
+        's-houhanshu-004-han-family-ws2457366', 'e30bccb1cdf4634d5e08dfb03ac35e6465118671699c6474efb3f1df1022fa9e',
+        (0, '孝和皇帝'), (20, '竇皇后'), 29, '竇后養帝以爲己子'),
+    'c-epitaph-doulu-guifei-excerpts:p001': (
+        's-epitaph-doulu-guifei-excerpts-study', '7aee0d29dbb02b37d20ca775782c9c76a13b578daa5f7df9faa1fff46dc3f672',
+        (324, '惠庄太子'), (26, '豆卢氏'), 320, '敕令妃养惠庄太子为己子'),
+    'c-jiutangshu-095-northern:l36': (
+        's-jiutangshu-095-northern-ws14168945', '897fab87ddf7e20641ec8eb1a01cf32d8a75bb14087c92aea0f0f9edafad63c1',
+        (318, '珣'), (4, '捴'), 313, '初養讓帝子珣'),
+}
+
+
+def care_valid(a, paragraphs):
+    try:
+        e, = a['evidence']
+        chapter, p = paragraphs[e['paragraph_id']]
+        source, digest, child, senior, pos, term = _CARE[p['id']]
+        layer = 'epitaph_as_modernly_transcribed' if source.endswith('-study') else 'received_chapter'
+        return (a['predicate'] == 'raised_by' and a['status'] == 'source_attested'
+                and a['qualifiers'] == dict(source_term=term, care_basis='named_child_care')
+                and e['chapter_id'] == chapter == p['id'].split(':')[0]
+                and e['source_id'] == source and e['paragraph_id'] == p['id']
+                and p['text_layer'] == layer and e['quote'] == p['text']
+                and sha256(p['text'].encode()).hexdigest() == digest
+                and e['relationship_anchor'] == dict(paragraph_id=p['id'], start=pos,
+                                                      end=pos + len(term), surface=term)
+                and p['text'].startswith(term, pos) and a['subject_person_id'] != a['object_person_id']
+                and _named(a, e, p, 'subject', child)
+                and _named(a, e, p, 'object', senior))
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return False
+
+
 def valid(a, paragraphs, predicate):
     """Reject a swapped role, a different edition, or a changed reading of the passage."""
     try:
@@ -67,7 +108,7 @@ def valid(a, paragraphs, predicate):
         book = e['book_id'][2:]
         group = chapter.rsplit('-', 1)[-1]
         revision, digest, child, senior, pos, term = (_BRANCH_CASES[predicate][p['id']]
-            if group in ('branches', 'households') else _CASES[predicate][book])
+            if group in ('branches', 'households', 'northern') else _CASES[predicate][book])
         if predicate == 'adoptive_father':
             qualifiers = dict(source_term=term, adoption_basis='continued_named_heir',
                               modern_legal_status='not_inferred')

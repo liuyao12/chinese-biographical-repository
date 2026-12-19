@@ -49,6 +49,84 @@
         12,
         58
       ]
+    },
+    {
+      "number": 10,
+      "category": "",
+      "title": "章德皇后及妹",
+      "paragraph_id": "c-houhanshu-010a-northern:l75",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-010a-northern:l75"
+      ],
+      "mention_ids": [
+        "c-houhanshu-010a-northern:l75:m0154"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-010a-northern:l75:m0154": "c-houhanshu-010a-northern:l75"
+      },
+      "mention_id": "c-houhanshu-010a-northern:l75:m0154",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-010a-northern:l75:m0154",
+          "mention_ids": [
+            "c-houhanshu-010a-northern:l75:m0154"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "chapter_id": "c-houhanshu-010a-northern",
+      "source_id": "s-houhanshu-010a-northern-ws14157971",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/010a-northern.json",
+      "quote_span": [
+        119,
+        204
+      ]
+    },
+    {
+      "number": 23,
+      "category": "",
+      "title": "竇融、竇固、竇憲及竇章",
+      "paragraph_id": "c-houhanshu-023-northern:l40",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-023-northern:l40"
+      ],
+      "mention_ids": [
+        "c-houhanshu-023-northern:l40:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-023-northern:l40:m0030": "c-houhanshu-023-northern:l40"
+      },
+      "mention_id": "c-houhanshu-023-northern:l40:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-023-northern:l40:m0030",
+          "mention_ids": [
+            "c-houhanshu-023-northern:l40:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "chapter_id": "c-houhanshu-023-northern",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json",
+      "quote_span": [
+        0,
+        120
+      ]
     }
   ],
   "table_occurrences": [],
@@ -59,12 +137,26 @@
       "book_id": "b-houhanshu-010a",
       "source_id": "s-houhanshu-010a-han-family-ws8737760",
       "chapter_ref": "data/corpus/houhanshu/010a-han-family.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-010a-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-010a",
+      "source_id": "s-houhanshu-010a-northern-ws14157971",
+      "chapter_ref": "data/corpus/houhanshu/010a-northern.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-023-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json"
     }
   ],
   "relations": [
     {
       "id": "a-han-family-zhangdou-zhangdoumom-mother-010a",
-      "subject_person_id": "4eo_och_ovo_A",
+      "subject_person_id": "uoo_3lo_4z0_AAA",
       "object_person_id": "ssf_8zq_awl_A",
       "predicate": "mother",
       "qualifiers": {
@@ -97,7 +189,7 @@
     {
       "id": "a-han-family-zhangdoumom-douxun-spouse-010a",
       "subject_person_id": "ssf_8zq_awl_A",
-      "object_person_id": "4eo_och_ovo",
+      "object_person_id": "uoo_3lo_4z0_AA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "勳尚東海恭王彊女沘陽公主"
@@ -158,13 +250,45 @@
       "reviewer": "Codex（AI 代理）",
       "human_reviewed": false,
       "model": null
+    },
+    {
+      "id": "a-houhanshu-023-northern-l40-marriage-m0030",
+      "predicate": "spouse",
+      "subject_person_id": "ssf_8zq_awl_A",
+      "object_person_id": "uoo_3lo_4z0_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚東海恭王彊女沘陽公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l40",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l40:m0030",
+          "object_person_mention_id": "c-houhanshu-023-northern:l40:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l40",
+            "start": 23,
+            "end": 34,
+            "surface": "尚東海恭王彊女沘陽公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
-    "4eo_och_ovo": "竇勳",
-    "4eo_och_ovo_A": "竇氏（章德皇后）",
     "ssf_8zq_awl": "劉彊〔東海王，諸葛恪引古〕",
-    "ssf_8zq_awl_A": "沘陽公主"
+    "ssf_8zq_awl_A": "沘陽公主",
+    "uoo_3lo_4z0_AA": "竇勳",
+    "uoo_3lo_4z0_AAA": "竇氏（章德皇后）"
   },
   "dates": [],
   "name_components": [],
@@ -174,7 +298,7 @@
   "preferred_relations": [
     {
       "id": "a-han-family-zhangdou-zhangdoumom-mother-010a",
-      "subject_person_id": "4eo_och_ovo_A",
+      "subject_person_id": "uoo_3lo_4z0_AAA",
       "object_person_id": "ssf_8zq_awl_A",
       "predicate": "mother",
       "qualifiers": {
@@ -207,7 +331,7 @@
     {
       "id": "a-han-family-zhangdoumom-douxun-spouse-010a",
       "subject_person_id": "ssf_8zq_awl_A",
-      "object_person_id": "4eo_och_ovo",
+      "object_person_id": "uoo_3lo_4z0_AA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "勳尚東海恭王彊女沘陽公主"
@@ -266,6 +390,38 @@
       "status": "source_attested",
       "interpretation_note": "據所引正文，親屬端點按原句所指。",
       "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhanshu-023-northern-l40-marriage-m0030",
+      "predicate": "spouse",
+      "subject_person_id": "ssf_8zq_awl_A",
+      "object_person_id": "uoo_3lo_4z0_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "尚東海恭王彊女沘陽公主"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l40",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l40:m0030",
+          "object_person_mention_id": "c-houhanshu-023-northern:l40:m0021",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l40",
+            "start": 23,
+            "end": 34,
+            "surface": "尚東海恭王彊女沘陽公主"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
       "model": null
     }
