@@ -28,14 +28,15 @@ test('Yu Jiaxi references distinguish the 13 catalogue entries from the independ
 });
 test('Periodical pages, secondary quotations and unresolved entries remain distinct',()=>{
   const notices=entries.filter(e=>e.yu?.reading.volume);
-  assert.equal(notices.filter(e=>e.yu.reading.excerpt).length,7);
+  assert.equal(notices.filter(e=>e.yu.reading.excerpt).length,6);
+  assert.deepEqual(notices.filter(e=>e.yu.reading.transcription).map(e=>e.title),['北史']);
   assert.equal(notices.filter(e=>yuHTML(e).includes('僅據篇目')).length,6);
   for(const e of notices){
     const r=e.yu.reading;
-    if(!r.excerpt) continue;
+    if(!r.excerpt && !r.transcription) continue;
     for(const history of [true,false]) {
       const html=yuHTML(e,history);
-      assert.ok(html.includes(r.excerpt));
+      if(r.excerpt) assert.ok(html.includes(r.excerpt));
       assert.equal(html.includes('期刊本全文書影'), e.title==='北史');
       assert.equal(html.includes('校勘記轉引'), e.title==='北齊書');
       assert.ok(html.includes('#'+e.id+'-passage'));
@@ -47,6 +48,46 @@ test('Periodical pages, secondary quotations and unresolved entries remain disti
         assert.ok(html.includes('#page='+i+'"'));
         assert.ok(html.includes('/page'+i+'-960px-'));
       }
+    }
+  }
+});
+test('Beishi preserves the six journal pages and small type in both margins',()=>{
+  const entry=byWork.get('w-beishi');
+  const {scan,transcription:t,excerpt}=entry.yu.reading;
+  assert.equal(excerpt,undefined);
+  assert.equal(t.witness_id,scan.id);
+  assert.equal(scan.sha1,'45b4c5c796029efb8770ca21e2f1541f222e95a1');
+  assert.equal(t.human_reviewed,false);
+  const {pages,paragraphs}=t;
+  assert.deepEqual(paragraphs.map(p=>p.role),Array(3).fill(['quotation','comment']).flat());
+  assert.deepEqual(pages.map(b=>b.printed),[5,6,7,8,9,10]);
+  assert.deepEqual(pages.map(b=>{
+    const p=paragraphs.find(p=>p.id===b.paragraph_id);
+    return Array.from(p.text).slice(b.offset,b.offset+5).join('');
+  }),['延壽既與修','以為短也。','為限斷，非','及退，又安','帝紀者，皆','亦有李崇此']);
+  const text=paragraphs.map(p=>p.text).join('\n\n');
+  assert.equal(createHash('sha256').update(text).digest('hex'),t.text_sha256);
+  assert.match(text,/未嘗細考也。$/);
+  assert.doesNotMatch(text,/洛陽伽藍記/);
+  const notes=paragraphs.flatMap(p=>{
+    let last=0;
+    const chars=Array.from(p.text);
+    return p.notes.map(({start,end})=>{
+      assert.ok(last<=start && start<end && end<=chars.length);
+      last=end;
+      return chars.slice(start,end).join('');
+    });
+  });
+  assert.equal(notes.length,19);
+  for(const history of [true,false]){
+    const html=yuHTML(entry,history);
+    assert.deepEqual([...html.matchAll(/class="sk-page-link" href="[^"]+#page=(\d+)"/g)].map(m=>+m[1]),[9,10,11,12,13,14]);
+    assert.equal((html.match(/aria-label="PDF · \d+">〔\d+〕<\/a>/g)||[]).length,6);
+    assert.deepEqual([...html.matchAll(/<small>(.*?)<\/small>/g)].map(m=>m[1]),notes);
+    for(const p of paragraphs){
+      assert.ok(p.id.startsWith(t.id+':'));
+      const body=html.split('id="'+p.id+'" data-source-text>')[1].split(/<\/(?:p|blockquote)>/)[0];
+      assert.equal(body.replace(/<a .*?<\/a>|<\/?small>/g,''),p.text);
     }
   }
 });

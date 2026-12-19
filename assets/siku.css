@@ -56,6 +56,16 @@
   margin:.65rem 0; padding:0 .65rem; border-left:2px solid var(--rw-ochre);
   font:17px/1.8 var(--rw-song); color:var(--rw-ink);
 }
+.sk-yu:has(.sk-transcription):is(:target,.sk-fragment) { background:transparent; border-top-color:var(--rw-ochre); }
+.sk-transcription .sk-meta { margin:.4rem 0; }
+.sk-transcription .sk-heading { font:600 16px/1.8 var(--rw-song); margin-top:1em; }
+.sk-transcription h4 { color:var(--rw-ochre); font-size:13px; }
+.sk-transcription blockquote { font-size:15px; color:#51584f; text-align:justify; }
+.sk-transcription small { color:#565e52; font-size:.85em; }
+.sk-transcription small::before { content:'〈'; }
+.sk-transcription small::after { content:'〉'; }
+.sk-page-link { font:600 12px system-ui; white-space:nowrap; vertical-align:super; line-height:0; }
+.sk-original summary { cursor:pointer; }
 .sk-scan { margin:.6rem 0; }
 .sk-controls {
   position:sticky; top:0; z-index:1; background:#fcfbf6; padding:3px 0;
@@ -92,6 +102,7 @@ body:has(.sk-enlarged[open]) { overflow:hidden; }
 #sk-notes p,#sk-close p { font-size:15px; line-height:1.8; margin:8px 0; }
 #sk-notes .sk-credit p { font:12px/1.7 system-ui; color:inherit; }
 #sk-close:not(:empty) { flex:none; max-height:46%; border-top:2px solid var(--rw-ochre); padding-top:10px; margin-top:12px; }
+#sk-notes:has(.sk-transcription) + #sk-close:not(:empty) { max-height:22%; }
 #sk-close p:first-of-type { color:var(--rw-ochre); font-size:16px; }
 .sk-route { display:inline-block; margin:5px 0 10px; color:var(--rw-ink); }
 .sk-history-body p { font-size:16px; line-height:1.9; }
@@ -115,8 +126,8 @@ body:has(.sk-enlarged[open]) { overflow:hidden; }
   #sk-side { grid-column:2; }
   .sk-left h1,.sk-left .sk-meta { display:none; }
   .sk-grid summary { min-height:46px; border-bottom:1px solid var(--rw-rule); }
-  .sk-grid details[open] { height:65dvh; border-bottom:1px solid var(--rw-rule); }
-  .sk-grid details[open] > summary { position:sticky; top:0; background:#fcfbf6; z-index:1; }
+  .sk-grid :is(#sk-directory,#sk-side)[open] { height:65dvh; border-bottom:1px solid var(--rw-rule); }
+  .sk-grid :is(#sk-directory,#sk-side)[open] > summary { position:sticky; top:0; background:#fcfbf6; z-index:1; }
   #sk-side[open] { height:65dvh; }
   .sk-grid #sk-side:not([open]) { height:46px; }
   #sk-list { max-height:calc(65dvh - 105px); }
