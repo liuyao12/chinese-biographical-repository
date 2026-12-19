@@ -42,7 +42,8 @@ def run(extend=False):
     sources, passages, ledger = {}, {}, []
     package = Path(__file__).parent
     components = [
-        package / name for name in ("tables.py", "sources.py", "parser.py")
+        package / name
+        for name in ("tables.py", "sources.py", "parser.py", "chronology.py")
     ] + [package.parent / "chinese_civil_years.py"]
     version = DDBC_HASH + digest(b"".join(p.read_bytes() for p in components))
     ctx = Context()

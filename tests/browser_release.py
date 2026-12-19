@@ -248,6 +248,24 @@ with sync_playwright() as pw:
         goto('calendar.html?month=11&day=30')
         expect(page.locator('#eclipse-178 blockquote')).to_have_count(3)
         page.screenshot(path=str(a.output/'lunar-desktop.png'))
+        goto('calendar.html?month=1&day=1')
+        expect(page.locator('#zhou-enthrone-557 blockquote')).to_have_count(3)
+        page.locator('#zhou-enthrone-557 a[href="#zhou-pardon-557"]').click()
+        expect(page.locator('#zhou-pardon-557')).to_be_in_viewport()
+        goto('calendar.html?month=10&day=2')
+        expect(page.locator('#liang-era-555 .warning')).to_have_count(2)
+        expect(page.locator('#liang-enthrone-555')).to_contain_text('九月廿九')
+        goto('calendar.html?month=5&day=18#song-death-479')
+        expect(page.locator('#song-death-479 blockquote')).to_have_count(5)
+        expect(page.locator('#song-death-479')).to_be_in_viewport()
+        page.locator('#source').select_option('songshu')
+        expect(page.locator('#song-death-479 blockquote')).to_have_count(5)
+        expect(page.locator('#song-title-479')).to_have_count(0)
+        page.locator('button[type=reset]').click()
+        expect(page.locator('#song-title-479')).to_have_count(1)
+        page.locator('#ahead').click()
+        expect(page.locator('#records article .meta button').first).to_be_visible(timeout=45000)
+        report['calendarCollation']=True
         report['historicalCalendar']=True
         assert not report['pageErrors'],report['pageErrors']
         assert not report['failedRequests'],report['failedRequests']

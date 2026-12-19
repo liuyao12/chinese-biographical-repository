@@ -53,6 +53,14 @@ class CalendarTest(unittest.TestCase):
         self.assertIsNone(resolve([replace(r, last=r.first + 10)], phase="晦")[0])
         self.assertIsNone(resolve([replace(r, start=4)], number=3)[0])
 
+    def test_disputed_stem_does_not_replace_the_month(self):
+        blocks = [("p", "p", "建初四年十一月（丙）〔壬〕戌，詔曰。壬子，記事。", [])]
+        variant, following = scan("houhanshu-003", blocks, Context(), self.t)
+        self.assertEqual(variant["original"], "十一月（丙）〔壬〕戌")
+        self.assertEqual(variant["reason"], "variant")
+        self.assertIsNone(variant["jdn"])
+        self.assertEqual((following["month"], following["day"]), (11, 1))
+
     def test_scope(self):
         ctx = Context()
         list(
@@ -129,6 +137,52 @@ class CalendarTest(unittest.TestCase):
 
 
 class ProjectionTest(unittest.TestCase):
+    def test_reign_transitions_and_nested_edict(self):
+        cases = {
+            e["id"]: e
+            for m in (1, 4, 5, 6, 8, 9, 12)
+            for e in load(f"month-{m}")
+            if e["significance"] == 2
+        }
+        for k, civil, evidence in (
+            ("han-demote-124", (124, 9, 7), 3),
+            ("han-recall-125", (125, 12, 20), 1),
+            ("song-death-479", (479, 5, 18), 5),
+            ("song-burial-479", (479, 6, 15), 5),
+            ("gao-huan-547", (547, 1, 8), 7),
+            ("gao-announce-547", (547, 6, 12), 3),
+            ("gao-mourning-550", (550, 1, 11), 4),
+        ):
+            e = cases[k]
+            self.assertEqual((e["year"], e["month"], e["day"]), civil, k)
+            self.assertEqual(len(e["assertions"]), evidence, k)
+        self.assertEqual(cases["song-death-479"]["polity"], "南齊")
+        self.assertEqual(
+            cases["qi-recruit-479"]["assertions"][1]["original"], "（辛）〔丁〕未"
+        )
+        self.assertEqual(cases["qi-recruit-479"]["assertions"][1]["reason"], "variant")
+        self.assertEqual(
+            cases["qi-recruit-479"]["assertions"][2]["calendar"]["day"], 10
+        )
+        self.assertEqual(len(cases["qi-crown-479"]["same_entry"]), 11)
+        self.assertIn("wei-heir-549", cases["gao-cheng-549"]["same_entry"])
+        self.assertEqual(
+            [a["calendar"]["day"] for a in cases["gao-rites-547"]["assertions"][2:]],
+            [17, 17],
+        )
+        review = load("review")
+        self.assertEqual(
+            sum(
+                a["before_jdn"] is not None and a["after_jdn"] is not None
+                for a in review["changes"]
+            ),
+            review["changed_unique_days"],
+        )
+        self.assertEqual(
+            sum(bool(a["before_reason"] and a["after_jdn"]) for a in review["changes"]),
+            review["prior_discrepancies_resolved"],
+        )
+
     def test_inventory_and_stats(self):
         src = load("sources")
         self.assertEqual(
@@ -190,7 +244,15 @@ class ProjectionTest(unittest.TestCase):
                         ]
                     else:
                         quote = a["quote"]
-                    self.assertIn(a["original"], quote)
+                    if "date_span" in a:
+                        i, j = a["date_span"]
+                        self.assertEqual(j - i, len(a["original"]))
+                        self.assertLessEqual(j, a["quote_span"][0])
+                        self.assertEqual(
+                            len(quote), a["quote_span"][1] - a["quote_span"][0]
+                        )
+                    else:
+                        self.assertIn(a["original"], quote)
                 index[
                     m,
                     e["day"],
@@ -201,6 +263,40 @@ class ProjectionTest(unittest.TestCase):
                     tuple(books),
                 ] += 1
         self.assertEqual(index, Counter((*r[:-1], tuple(r[-1])) for r in load("index")))
+        review = load("review")
+        for targets in review["prior_event_targets"].values():
+            self.assertTrue(set(targets).issubset(events))
+        self.assertEqual(
+            sum(len(ids) - 1 for ids in review["split_anchors"].values()),
+            load("coverage")["totals"]["extra_actions"],
+        )
+        for ids in review["split_anchors"].values():
+            for k in ids:
+                self.assertTrue((set(ids) - {k}).issubset(events[k]["same_entry"]))
+        for k in review["multiple_books"]:
+            self.assertGreater(
+                len({a["key"].rsplit("-", 1)[0] for a in events[k]["assertions"]}), 1
+            )
+        for k in (
+            "zhou-enthrone-557",
+            "zhou-altar-557",
+            "zhou-court-557",
+            "zhou-gong-557",
+            "zhou-pardon-557",
+        ):
+            self.assertEqual(events[k]["jdn"], 1924548)
+            self.assertEqual(len(events[k]["assertions"]), 3)
+            self.assertEqual(events[k]["assertions"][1]["reason"], "month_only")
+        self.assertEqual(
+            events["liang-enthrone-555"]["assertions"][-1]["calendar"]["jdn"], 1924073
+        )
+        self.assertEqual(
+            events["liang-era-555"]["assertions"][-1]["calendar"]["jdn"], 1924096
+        )
+        self.assertEqual(events["chen-command-555"]["day"], 5)
+        self.assertEqual(
+            events["chen-command-555"]["assertions"][-1]["reason"], "missing_month"
+        )
         self.assertEqual(
             events["changan-316"]["assertions"][1]["reason"], "invalid_cycle"
         )
