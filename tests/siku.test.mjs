@@ -26,6 +26,30 @@ test('Yu Jiaxi references distinguish the 13 catalogue entries from the independ
     return Array.from(e.paragraphs.find(p=>p.id===r.paragraph_id).text).slice(r.start,r.end).join('');
   }),targets);
 });
+test('Periodical pages, secondary quotations and unresolved entries remain distinct',()=>{
+  const notices=entries.filter(e=>e.yu?.reading.volume);
+  assert.equal(notices.filter(e=>e.yu.reading.excerpt).length,7);
+  assert.equal(notices.filter(e=>yuHTML(e).includes('僅據篇目')).length,6);
+  for(const e of notices){
+    const r=e.yu.reading;
+    if(!r.excerpt) continue;
+    for(const history of [true,false]) {
+      const html=yuHTML(e,history);
+      assert.ok(html.includes(r.excerpt));
+      assert.equal(html.includes('期刊本全文書影'), e.title==='北史');
+      assert.equal(html.includes('校勘記轉引'), e.title==='北齊書');
+      assert.ok(html.includes('#'+e.id+'-passage'));
+      if(!r.scan) continue;
+      const [first,last,passage]=e.title==='北史'?[9,14,'惟其以姓為類，分卷無法']:[113,113,'論辭重複'];
+      assert.equal(Array.from(e.paragraphs[0].text).slice(r.start,r.end).join(''),passage);
+      assert.equal((html.match(/<figure/g)||[]).length,last-first+1);
+      for(let i=first;i<=last;i++){
+        assert.ok(html.includes('#page='+i+'"'));
+        assert.ok(html.includes('/page'+i+'-960px-'));
+      }
+    }
+  }
+});
 test('Each printed passage has one stable location in the two pinned witnesses',()=>{
   assert.equal(new Set(entries.map(e=>e.id)).size,entries.length);
   assert.deepEqual(volumes.map(v=>v.source.revision),[13500207,13500209]);
