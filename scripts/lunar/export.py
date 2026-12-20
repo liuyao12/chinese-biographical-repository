@@ -8,6 +8,8 @@ from .editorial import READINGS, BIRTHS, ALTERNATIVES
 from .sources import dumps, write
 from .tables import resolve
 from .comparisons import compare
+from .actions import actions, collations, match_key
+from .review import date_id, review
 
 OUT = LOCK.parent
 ERRORS = {
@@ -26,6 +28,7 @@ FIELDS = (
     "duplicates",
     "discrepancies",
     "month_only",
+    "extra_actions",
 )
 
 
@@ -37,8 +40,11 @@ def source_assertion(a, passages):
     pid = a["paragraph_id"]
     start, end = a["quote_span"]
     text = passages[pid]
-    if not 0 <= start < end <= len(text) or not text[start:end].startswith(
-        a["original"]
+    date_start, date_end = a.get("date_span", (start, start + len(a["original"])))
+    if (
+        not 0 <= date_start < date_end <= end <= len(text)
+        or not 0 <= start < end
+        or text[date_start:date_end] != a["original"]
     ):
         raise ValueError(a["id"])
     if a["year_ref"]:
@@ -57,13 +63,16 @@ def source_assertion(a, passages):
             "quote_span",
             "original",
             "year_ref",
+            "year_note",
             "month_ref",
             "ddbc",
             "relative_to",
             "reason",
         )
-        if a[k] is not None
+        if a.get(k) is not None
     }
+    if "date_span" in a:
+        evidence["date_span"] = a["date_span"]
     if not pid.startswith("c-"):
         evidence["quote"] = text[start:end]
     return evidence
@@ -74,11 +83,14 @@ def assemble(ledger, passages, counts):
     if len(by_id) != len(ledger):
         raise ValueError("non-unique anchor")
     used = set()
+    claims = set()
     events = []
 
     def event(name, rows, title, desc, category, people, places, note, rank):
         a = rows[0]
-        if not a["jdn"] or any(r["jdn"] and r["jdn"] != a["jdn"] for r in rows):
+        if not a["jdn"] or any(
+            r["jdn"] and r["jdn"] != a["jdn"] and not r.get("dissent") for r in rows
+        ):
             raise ValueError(name)
         for ref in ALTERNATIVES.get(name, ()):
             alt = by_id[ref]
@@ -87,8 +99,12 @@ def assemble(ledger, passages, counts):
             rows.append(alt)
         evidence = []
         for i, r in enumerate(rows):
+            claim = (r["id"], *r["quote_span"])
+            if claim in claims or r["id"] in used and "date_span" not in r:
+                raise ValueError(claim)
+            claims.add(claim)
             if r["id"] in used:
-                raise ValueError(r["id"])
+                counts[r["key"]]["extra_actions"] += 1
             used.add(r["id"])
             counts[r["key"]]["duplicates" if i else "events"] += 1
             assertion = source_assertion(r, passages)
@@ -117,6 +133,8 @@ def assemble(ledger, passages, counts):
             )
         )
 
+    for name, rows, title, cat, people, places, note in collations(by_id, passages):
+        event(name, rows, title, title + "。", cat, people, places, note, 2)
     for name, refs, title, desc, cat, people, places, note in READINGS:
         rows = [by_id[i] for i in refs.split()]
         event(name, rows, title, desc, cat, people.split(), places.split(), note, 2)
@@ -124,15 +142,11 @@ def assemble(ledger, passages, counts):
     for a in ledger:
         if not a["jdn"] or a["id"] in used or not a["headline"]:
             continue
-        # No automatic identity based on date, name, pontifical title or death alone.
-        text = re.sub(r"[，。、；「」： ]", "", a["description"])
-        group = (
-            (a["jdn"], a["polity"], text)
-            if (len(text) >= 10 or text in ("日有食之", "日有蝕之", "京師地震"))
-            and len(a["description"]) < 120
-            else a["id"]
-        )
-        groups[group].append(a)
+        for part in actions(a, passages):
+            group = match_key(part)
+            if any(r["key"] == part["key"] for r in groups[group]):
+                group = (part["id"], part["quote_span"][0])
+            groups[group].append(part)
     for rows in groups.values():
         a = rows[0]
         rank = int(
@@ -143,17 +157,35 @@ def assemble(ledger, passages, counts):
                 )
             )
         )
+        identity = a["id"]
+        if a.get("action_index"):
+            identity += "#" + str(a["quote_span"][0])
+        notes = []
+        if len(rows) > 1:
+            notes.append("同一表日、紀年政權與相合語句，暫併待核。")
+        if any("date_span" in r for r in rows):
+            notes.append("同一日期下分列數事。暫依原句所繫之日。")
         event(
-            "cal-" + digest(a["id"].encode())[:20],
+            "cal-" + digest(identity.encode())[:20],
             rows,
             a["headline"],
             a["description"],
             a["category"],
             a["people"],
             a["places"],
-            "同日同曆紀事文字相同，暫合。" if len(rows) > 1 else None,
+            "".join(notes) or None,
             rank,
         )
+    related = defaultdict(list)
+    for e in events:
+        for a in e["assertions"]:
+            related[date_id(a)].append(e["id"])
+    for e in events:
+        siblings = {
+            k for a in e["assertions"] for k in related[date_id(a)] if k != e["id"]
+        }
+        if siblings:
+            e["same_entry"] = sorted(siblings)
     return events
 
 
@@ -256,6 +288,7 @@ def export(sources, passages, ledger, tables):
                         "reason",
                         "ddbc",
                         "year_ref",
+                        "year_note",
                         "month_ref",
                         "quote_span",
                     )
@@ -274,6 +307,7 @@ def export(sources, passages, ledger, tables):
                         event=e["id"],
                         key=a["key"],
                         paragraph_id=a["paragraph_id"],
+                        date_span=a.get("date_span"),
                         quote_span=a["quote_span"],
                         original=a["original"],
                         ddbc=a["ddbc"],
@@ -286,7 +320,9 @@ def export(sources, passages, ledger, tables):
     for e in events:
         e["status"] = "editorial_provisional"
         e["human_reviewed"] = False
-    events.sort(key=lambda e: (e["jdn"], e["id"]))
+    # Python's stable sort preserves the order of the editorial readings and
+    # of the source clauses where no finer chronological order is asserted.
+    events.sort(key=lambda e: e["jdn"])
     if len({e["id"] for e in events}) != len(events):
         raise ValueError("duplicate event")
     totals = Counter()
@@ -315,6 +351,7 @@ def export(sources, passages, ledger, tables):
         write(OUT / name, dumps(data) + "\n")
 
     save("coverage.json", stats)
+    save("review.json", review(ledger, events))
     save("comparisons.json", list(compare(tables)))
     save("supplements.json", supplements)
     save("discrepancies.json", discrepancies)
